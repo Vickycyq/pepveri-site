@@ -6,8 +6,12 @@ B2B 汽配外贸独立站，Hugo 构建，20 种语言，视觉参考 fulfill-la
 
 ```bash
 hugo server          # http://localhost:1313
-hugo                 # 构建到 public/
+hugo --minify        # 构建到 public/（生产构建）
 ```
+
+## 部署
+
+源码在 Git 仓库，`public/` 为构建产物（已 gitignore）。通过 GitHub 连接 Cloudflare Pages 自动构建：Build command `hugo --minify`，output `public`，环境变量 `HUGO_VERSION=0.118.2`，绑定域名 `pepveri.com`。完整步骤见 `docs/cloudflare-deploy.md`。
 
 ## 语言
 
