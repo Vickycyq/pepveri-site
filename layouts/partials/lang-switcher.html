@@ -1,0 +1,21 @@
+{{ $trans := dict }}
+{{ range .AllTranslations }}
+  {{ $trans = merge $trans (dict .Language.Lang .Permalink) }}
+{{ end }}
+<div class="lang" id="langSwitch">
+  <button class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">
+    <svg class="globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18a15 15 0 0 1 0-18"/></svg>
+    <span>{{ .Site.Language.LanguageName }}</span>
+    <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m6 9 6 6 6-6"/></svg>
+  </button>
+  <div class="lang-menu">
+    {{ range .Sites }}
+    {{ $code := .Language.Lang }}
+    {{ $href := index $trans $code | default .Home.Permalink }}
+    <a href="{{ $href }}" class="{{ if eq $code $.Site.Language.Lang }}current{{ end }}">
+      <span>{{ .Language.LanguageName }}</span>
+      <small>{{ upper $code }}</small>
+    </a>
+    {{ end }}
+  </div>
+</div>

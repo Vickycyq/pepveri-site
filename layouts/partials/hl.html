@@ -1,0 +1,2 @@
+{{- /* Renders **accent** markers inside an i18n string as <em class="hl"> */ -}}
+{{- . | replaceRE `\*\*(.+?)\*\*` `<em class="hl">$1</em>` | safeHTML -}}

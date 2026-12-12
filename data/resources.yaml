@@ -1,0 +1,77 @@
+# Resources hub — categories and subcategories
+# Each sub entry needs: name, path (absolute site path, matches production URLs on pepveri.com)
+categories:
+  - id: auto-parts-sourcing-basics
+    title: "China Auto Parts Sourcing Basics"
+    desc: "Start here if you are new to importing auto parts from China — how the industrial clusters work, what the sourcing workflow looks like, and the vocabulary buyers use every day."
+    i18n:
+      es:
+        title: "Fundamentos del abastecimiento de autopartes en China"
+        desc: "Empiece aquí si es nuevo en la importación de autopartes desde China: cómo funcionan los clústeres industriales, cómo es el flujo de abastecimiento y el vocabulario que usan los compradores."
+      pt:
+        title: "Fundamentos do sourcing de autopeças na China"
+        desc: "Comece aqui se você é novo na importação de autopeças da China: como funcionam os clusters industriais, como é o fluxo de sourcing e o vocabulário que os compradores usam."
+      de:
+        title: "Grundlagen der Autoteile-Beschaffung in China"
+        desc: "Hier starten, wenn Sie neu im Import von Autoteilen aus China sind: wie die Industriecluster funktionieren, wie der Beschaffungsprozess abläuft und welche Begriffe Einkäufer täglich nutzen."
+    icon: "book"
+    subs:
+      - name: "Industrial Clusters and Local Markets"
+        path: "/resources/auto-parts-sourcing-basics/industrial-clusters-markets/"
+      - name: "China Auto Part Sourcing Guide"
+        path: "/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/"
+      - name: "Auto Parts Terms"
+        path: "/resources/auto-parts-sourcing-basics/auto-parts-terms/"
+
+  - id: sourcing-considerations
+    title: "Sourcing Considerations"
+    desc: "The decisions that separate a smooth order from a costly one: which channel to buy from, how to audit a factory, when customisation pays off, and how landed cost really adds up."
+    i18n:
+      es:
+        title: "Decisiones de abastecimiento"
+        desc: "Las decisiones que separan un pedido fluido de uno costoso: de qué canal comprar, cómo auditar una fábrica, cuándo conviene personalizar y cómo se forma realmente el costo landed."
+      pt:
+        title: "Decisões de sourcing"
+        desc: "As decisões que separam um pedido tranquilo de um caro: de qual canal comprar, como auditar uma fábrica, quando a personalização compensa e como o custo landed realmente se forma."
+      de:
+        title: "Beschaffungsentscheidungen"
+        desc: "Die Entscheidungen, die eine reibungslose Bestellung von einer teuren trennen: welcher Kanal, wie eine Fabrik geprüft wird, wann Anpassung sich lohnt und wie Landed Costs wirklich entstehen."
+    icon: "checklist"
+    wide: true
+    subs:
+      - name: "Supplier Channels and Markets"
+        path: "/resources/sourcing-considerations/supplier-channels-local-markets/"
+      - name: "Supplier Audit and Verification"
+        path: "/resources/sourcing-considerations/supplier-verification-factory-audit/"
+      - name: "Product Customization"
+        path: "/resources/sourcing-considerations/product-development-customization/"
+      - name: "Category Sourcing Guides"
+        path: "/resources/sourcing-considerations/category-auto-parts-sourcing-guides/"
+      - name: "Cost, Terms and Payment"
+        path: "/resources/sourcing-considerations/incoterms-landed-cost-payment/"
+      - name: "Logistics and Shipping"
+        path: "/resources/sourcing-considerations/auto-parts-logistics-shipping/"
+      - name: "Risks and Compliance"
+        path: "/resources/sourcing-considerations/auto-parts-risks-scams-compliance/"
+
+  - id: auto-parts-sourcing-services
+    title: "Sourcing Services"
+    desc: "How a sourcing partner actually works — what we handle on your behalf, what the process and quotation look like, and import requirements by destination country."
+    i18n:
+      es:
+        title: "Servicios de abastecimiento"
+        desc: "Cómo trabaja realmente un socio de abastecimiento: qué gestionamos por usted, cómo son el proceso y la cotización, y los requisitos de importación por país de destino."
+      pt:
+        title: "Serviços de sourcing"
+        desc: "Como um parceiro de sourcing realmente trabalha: o que cuidamos por você, como são o processo e a cotação, e os requisitos de importação por país de destino."
+      de:
+        title: "Beschaffungsleistungen"
+        desc: "Wie ein Beschaffungspartner wirklich arbeitet: was wir für Sie übernehmen, wie Prozess und Angebot aussehen und welche Importanforderungen je Zielland gelten."
+    icon: "truck"
+    subs:
+      - name: "Our Sourcing Services"
+        path: "/resources/auto-parts-sourcing-services/auto-parts-sourcing-services/"
+      - name: "Process & Quote Guide"
+        path: "/resources/auto-parts-sourcing-services/sourcing-process-faq-quote/"
+      - name: "Country Import Guides"
+        path: "/resources/auto-parts-sourcing-services/import-auto-parts-by-country/"

@@ -1,0 +1,159 @@
+baseURL = "https://pepveri.com/"
+title = "Pepveri Auto Parts"
+defaultContentLanguage = "en"
+defaultContentLanguageInSubdir = false
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term"]
+paginate = 12
+summaryLength = 30
+
+# Section pages are content holders only — no section RSS feed
+[outputs]
+  section = ["HTML"]
+
+[params]
+  brand = "Pepveri"
+  tagline = "China Auto Spare Part Supply"
+  email = "business@pepveri.com"
+  phone = "+86 13128275412"
+  whatsapp = "85298744501"
+  address = "Shenzhen, Guangdong, China"
+  marketsLine = "Middle East · South America · North America · Africa"
+  ogImage = "images/og-default.jpg"
+  # Where the RFQ / VIN forms deliver leads.
+  #   FormSubmit (no signup — confirm the activation email once):
+  #     formEndpoint = "https://formsubmit.co/ajax/business@pepveri.com"
+  #   Web3Forms (needs an access key from web3forms.com — keeps your address private):
+  #     formEndpoint = "https://api.web3forms.com/submit"  +  formKey = "your-access-key"
+  # Leave empty to fall back to the visitor's mail client (mailto:).
+  formEndpoint = "https://formsubmit.co/ajax/business@pepveri.com"
+  formKey = ""
+
+[params.author]
+  name = "Pepveri Auto Parts"
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[minify]
+  minifyOutput = false
+
+[languages.en]
+  languageName = "English"
+  languageCode = "en-US"
+  weight = 1
+  title = "Pepveri Auto Parts | China Auto Spare Part Supply"
+
+[languages.es]
+  languageName = "Español"
+  languageCode = "es-ES"
+  weight = 2
+  title = "Pepveri Repuestos | Proveedor B2B de autopartes de China"
+
+[languages.pt]
+  languageName = "Português"
+  languageCode = "pt-BR"
+  weight = 3
+  title = "Pepveri Autopeças | Fornecedor B2B de autopeças da China"
+
+[languages.de]
+  languageName = "Deutsch"
+  languageCode = "de-DE"
+  weight = 4
+  title = "Pepveri Autoteile | B2B-Lieferant für Autoteile aus China"
+
+[languages.fr]
+  languageName = "Français"
+  languageCode = "fr-FR"
+  weight = 5
+  title = "Pepveri Pièces Auto | Fournisseur B2B de pièces détachées chinoises"
+
+[languages.it]
+  languageName = "Italiano"
+  languageCode = "it-IT"
+  weight = 6
+  title = "Pepveri Ricambi Auto | Fornitore B2B di ricambi dalla Cina"
+
+[languages.pl]
+  languageName = "Polski"
+  languageCode = "pl-PL"
+  weight = 7
+  title = "Pepveri Części Samochodowe | Dostawca B2B z Chin"
+
+[languages.ru]
+  languageName = "Русский"
+  languageCode = "ru-RU"
+  weight = 8
+  title = "Pepveri Автозапчасти | B2B-поставщик запчастей из Китая"
+
+[languages.hu]
+  languageName = "Magyar"
+  languageCode = "hu-HU"
+  weight = 9
+  title = "Pepveri Autóalkatrészek | B2B beszállító Kínából"
+
+[languages.th]
+  languageName = "ไทย"
+  languageCode = "th-TH"
+  weight = 10
+  title = "Pepveri อะไหล่รถยนต์ | ซัพพลายเออร์ B2B จากจีน"
+
+[languages.vi]
+  languageName = "Tiếng Việt"
+  languageCode = "vi-VN"
+  weight = 11
+  title = "Pepveri Phụ tùng ô tô | Nhà cung cấp B2B từ Trung Quốc"
+
+[languages.id]
+  languageName = "Bahasa Indonesia"
+  languageCode = "id-ID"
+  weight = 12
+  title = "Pepveri Suku Cadang Mobil | Pemasok B2B dari Tiongkok"
+
+[languages.ja]
+  languageName = "日本語"
+  languageCode = "ja-JP"
+  weight = 13
+  title = "Pepveri 自動車部品 | 中国B2Bサプライヤー"
+
+[languages.ko]
+  languageName = "한국어"
+  languageCode = "ko-KR"
+  weight = 14
+  title = "Pepveri 자동차 부품 | 중국 B2B 공급업체"
+
+[languages.sv]
+  languageName = "Svenska"
+  languageCode = "sv-SE"
+  weight = 15
+  title = "Pepveri Bildelar | B2B-leverantör av bildelar från Kina"
+
+[languages.nb]
+  languageName = "Norsk"
+  languageCode = "nb-NO"
+  weight = 16
+  title = "Pepveri Bildeler | B2B-leverandør fra Kina"
+
+[languages.fi]
+  languageName = "Suomi"
+  languageCode = "fi-FI"
+  weight = 17
+  title = "Pepveri Autonosat | B2B-toimittaja Kiinasta"
+
+[languages.da]
+  languageName = "Dansk"
+  languageCode = "da-DK"
+  weight = 18
+  title = "Pepveri Bildele | B2B-leverandør fra Kina"
+
+[languages.kk]
+  languageName = "Қазақша"
+  languageCode = "kk-KZ"
+  weight = 19
+  title = "Pepveri Автобөлшектер | Қытайдан B2B жеткізуші"
+
+[languages.uz]
+  languageName = "Oʻzbekcha"
+  languageCode = "uz-UZ"
+  weight = 20
+  title = "Pepveri Avto ehtiyot qismlar | Xitoydan B2B yetkazib beruvchi"

@@ -1,0 +1,11 @@
+<div class="proc-timeline">
+  {{ range $i, $n := (slice "proc.1" "proc.2" "proc.3" "proc.4") }}
+  <div class="proc-step reveal">
+    <div class="proc-rail"><span class="proc-dot">{{ add $i 1 }}</span></div>
+    <div class="proc-card">
+      <h3>{{ T $n }}</h3>
+      <p>{{ T (printf "%sd" $n) }}</p>
+    </div>
+  </div>
+  {{ end }}
+</div>

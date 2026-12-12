@@ -1,0 +1,29 @@
+{{- /* Alternating image / copy rows for the four sourcing services.
+      Titles reuse nav.svc1–4 so the menu and the section stay in sync. */ -}}
+{{- $rows := slice
+  (dict "id" "auto-spare-parts" "img" "supplier-matching.jpg" "n" (T "nav.svc1") "d" (T "svc.p1") "items" (slice (T "svc.a1") (T "svc.a2") (T "svc.a3") (T "svc.a4")))
+  (dict "id" "cnc-machining" "img" "cnc-machining.jpg" "n" (T "nav.svc2") "d" (T "svc.p2") "items" (slice (T "svc.b1") (T "svc.b2") (T "svc.b3") (T "svc.b4")))
+  (dict "id" "carbon-fiber" "img" "carbon-fiber.jpg" "n" (T "nav.svc3") "d" (T "svc.p3") "items" (slice (T "svc.c1") (T "svc.c2") (T "svc.c3") (T "svc.c4")))
+  (dict "id" "private-label" "img" "private-label.jpg" "n" (T "nav.svc4") "d" (T "svc.p4") "items" (slice (T "svc.d1") (T "svc.d2") (T "svc.d3") (T "svc.d4")))
+-}}
+<div class="svc-rows">
+  {{ range $i, $r := $rows }}
+  <article class="svc-row{{ if eq (mod $i 2) 1 }} svc-row--flip{{ end }} reveal" id="{{ $r.id }}">
+    <div class="svc-row-media">
+      <img src="{{ printf "images/svc/%s" $r.img | relURL }}" alt="{{ $r.n }}" width="1000" height="625" loading="lazy">
+    </div>
+    <div class="svc-row-body">
+      <h3><span class="svc-n">{{ printf "%02d" (add $i 1) }} /</span>{{ $r.n }}</h3>
+      <p>{{ $r.d }}</p>
+      <ul class="svc-checks">
+        {{ range $r.items }}
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.2"/><path d="M8.2 12.4l2.6 2.6 5-5.2"/></svg>
+          <span>{{ . }}</span>
+        </li>
+        {{ end }}
+      </ul>
+    </div>
+  </article>
+  {{ end }}
+</div>

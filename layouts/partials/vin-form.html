@@ -1,0 +1,78 @@
+{{/* VIN & fitment review form — mailto handoff, no backend (v1) */}}
+<form class="vin-card" id="vinForm" data-email="{{ .Site.Params.email }}" data-msg-contact="{{ T "vin.contactNote" }}"
+      data-endpoint="{{ .Site.Params.formEndpoint }}" data-key="{{ .Site.Params.formKey }}">
+  <span class="v-eyebrow">{{ T "vin.eyebrow" }}</span>
+  <h2 class="v-title">{{ T "vin.title" }}</h2>
+  <p class="v-sub">{{ T "vin.sub" }}</p>
+
+  <p class="v-req"><strong>{{ T "vin.reqLabel" }}</strong> {{ T "vin.req" }}</p>
+
+  <div class="field">
+    <label for="vin-vin">{{ T "vin.vin" }}</label>
+    <input type="text" id="vin-vin" name="vin" placeholder="{{ T "vin.vinPh" }}" autocapitalize="characters" spellcheck="false">
+    <p class="v-help">{{ T "vin.vinHelp" }}</p>
+  </div>
+
+  <div class="field">
+    <label for="vin-part">{{ T "vin.part" }}</label>
+    <input type="text" id="vin-part" name="part" placeholder="{{ T "vin.partPh" }}">
+  </div>
+
+  <div class="field">
+    <label for="vin-oe">{{ T "vin.oe" }}</label>
+    <div class="oe-row">
+      <input type="text" id="vin-oe" name="oe" placeholder="{{ T "vin.oePh" }}">
+      <button type="button" class="oe-btn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2"/><path d="M9 12h6"/></svg>
+        {{ T "vin.oeBtn" }}
+      </button>
+    </div>
+    <p class="v-help">{{ T "vin.oeHelp" }}</p>
+  </div>
+
+  <div class="field">
+    <span class="v-label">{{ T "vin.photos" }}</span>
+    <label class="upload">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4M8 8l4-4 4 4"/><path d="M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg>
+      <strong>{{ T "vin.upMain" }}</strong>
+      <span>{{ T "vin.upSub" }}</span>
+      <input type="file" id="vin-files" name="files" multiple accept=".pdf,.xls,.xlsx,.csv,.png,.jpg,.jpeg">
+    </label>
+    <p class="v-files" id="vinFiles"></p>
+  </div>
+
+  <p class="v-contact-note">{{ T "vin.contactNote" }}</p>
+
+  <div class="field-row">
+    <div class="field">
+      <label for="vin-email">{{ T "rfq.email" }}</label>
+      <input type="email" id="vin-email" name="email" placeholder="john@company.com">
+    </div>
+    <div class="field">
+      <label for="vin-phone">{{ T "vin.phone" }}</label>
+      <input type="tel" id="vin-phone" name="phone" placeholder="+1 234 567 8900">
+    </div>
+  </div>
+
+  <details class="v-more">
+    <summary>
+      <span>
+        <strong>{{ T "vin.more" }}</strong>
+        <em>{{ T "vin.moreSub" }}</em>
+      </span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+    </summary>
+    <div class="v-more-body">
+      <div class="field" style="margin-bottom:0;">
+        <textarea id="vin-notes" name="notes" rows="3" placeholder="{{ T "vin.moreSub" }}"></textarea>
+      </div>
+    </div>
+  </details>
+
+  <button type="submit" class="btn btn-primary btn-block v-submit">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.3 2.4 2.4 4.6-4.9"/></svg>
+    {{ T "vin.submit" }}
+  </button>
+  <p class="v-privacy">{{ T "vin.privacy" }}</p>
+  <div class="form-ok" id="vinOk">{{ T "rfq.ok" }}</div>
+</form>

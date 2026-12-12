@@ -1,0 +1,156 @@
+{{ define "main" }}
+
+{{/* ---------- HERO ---------- */}}
+<section class="hero">
+  <div class="container">
+    <div class="hero-inner reveal">
+      <span class="badge">{{ T "hero.badge" }}</span>
+      <h1>{{ T "hero.title" }} <span class="accent">{{ T "hero.titleAccent" }}</span></h1>
+      <p class="hero-sub">{{ T "hero.sub" }}</p>
+
+      <p class="hero-note">{{ T "hero.note" }}</p>
+
+      <div class="hero-actions">
+        <a href="#rfq" class="btn btn-primary">{{ T "hero.cta" }}</a>
+        <a href="#categories" class="btn btn-ghost">{{ T "hero.cta2" }}</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+{{/* ---------- QUICK LINKS ---------- */}}
+<section class="quick">
+  <div class="container">
+    <div class="quick-grid">
+      {{ range (slice "1" "2" "3") }}
+      <a class="quick-item reveal" href="{{ "products/" | relLangURL }}">
+        <div class="quick-txt">
+          <h3>{{ T (printf "quick.%s" .) }}</h3>
+          <p>{{ T (printf "quick.%sd" .) }}</p>
+        </div>
+        <span class="quick-ar" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M12 6l6 6-6 6"/></svg>
+        </span>
+      </a>
+      {{ end }}
+    </div>
+  </div>
+</section>
+
+{{/* ---------- CATEGORIES ---------- */}}
+<section class="section" id="categories">
+  <div class="container">
+    {{ partial "section-head.html" (dict "eyebrow" "cat.eyebrow" "title" "cat.title" "sub" "cat.sub") }}
+
+        {{ $cats := slice
+      (dict "img" "brake-system.jpg" "n" (T "cat.1") "d" (T "cat.1d"))
+      (dict "img" "suspension-steering.jpg" "n" (T "cat.2") "d" (T "cat.2d"))
+      (dict "img" "steering-system.jpg" "n" (T "cat.7") "d" (T "cat.7d"))
+      (dict "img" "engine-parts.jpg" "n" (T "cat.3") "d" (T "cat.3d"))
+      (dict "img" "transmission-system.jpg" "n" (T "cat.8") "d" (T "cat.8d"))
+      (dict "img" "cooling-system.jpg" "n" (T "cat.4") "d" (T "cat.4d"))
+      (dict "img" "filters-wear-parts.jpg" "n" (T "cat.5") "d" (T "cat.5d"))
+      (dict "img" "body-parts.jpg" "n" (T "cat.6") "d" (T "cat.6d"))
+      (dict "img" "lighting.jpg" "n" (T "cat.9") "d" (T "cat.9d"))
+    }}
+
+    <div class="cat-grid">
+      {{ range $i, $c := $cats }}
+      <article class="cat-card reveal">
+        <div class="cat-media">
+          <span class="cat-idx">{{ printf "%02d" (add $i 1) }}</span>
+          <img src="{{ printf "images/%s?v=4" $c.img | relURL }}" alt="{{ $c.n }}" width="1200" height="900" loading="lazy">
+        </div>
+        <div class="cat-body">
+          <h3>{{ $c.n }}</h3>
+          <p>{{ $c.d }}</p>
+          <a class="cat-link" href="{{ "products/" | relLangURL }}#categories">{{ T "cat.link" }} <span class="ar">→</span></a>
+        </div>
+      </article>
+      {{ end }}
+    </div>
+  </div>
+</section>
+
+{{/* ---------- SOURCING ROUTES ---------- */}}
+<section class="section" style="padding-top: 0;">
+  <div class="container">
+    <div class="route-grid">
+      {{ partial "route-card.html" (dict
+        "img" "images/ev-hybrid-sourcing.jpg"
+        "eyebrow" (T "ev.eyebrow")
+        "title" (T "ev.title")
+        "sub" (T "ev.sub")
+        "tags" (slice "OE / Reference List" "Mixed-SKU BOM" "EV & Hybrid")
+        "cta" (T "ev.cta")) }}
+      {{ partial "route-card.html" (dict
+        "img" "images/cnc-machining-sourcing.jpg"
+        "eyebrow" (T "cnc.eyebrow")
+        "title" (T "cnc.title")
+        "sub" (T "cnc.sub")
+        "tags" (slice "CNC Turning" "CNC Milling" "Carbon Fiber")
+        "cta" (T "cnc.cta")) }}
+    </div>
+  </div>
+</section>
+
+{{/* ---------- BRANDS ---------- */}}
+<section class="section section--alt">
+  <div class="container">
+    {{ partial "section-head.html" (dict "eyebrow" "brand.eyebrow" "title" "brand.title" "sub" "brand.sub") }}
+    {{ partial "brand-wall.html" (dict "id" "brandToggle") }}
+  </div>
+</section>
+
+{{/* ---------- SERVICES ---------- */}}
+<section class="section">
+  <div class="container">
+    {{ partial "section-head.html" (dict "eyebrow" "svc.eyebrow" "title" "svc.title" "sub" "svc.sub") }}
+    {{ partial "svc-rows.html" . }}
+  </section>
+
+{{/* ---------- PROCESS ---------- */}}
+<section class="section section--deep">
+  <div class="container">
+    {{ partial "section-head.html" (dict "eyebrow" "proc.eyebrow" "title" "proc.title" "sub" "proc.sub") }}
+    {{ partial "proc-timeline.html" . }}
+  </section>
+
+{{/* ---------- FAQ ---------- */}}
+<section class="section section--alt">
+  <div class="container">
+    {{ partial "section-head.html" (dict "eyebrow" "faq.eyebrow" "title" "faq.title") }}
+    <div class="faq">
+      {{ range $i, $n := (slice "faq.q1" "faq.q2" "faq.q3" "faq.q4" "faq.q5") }}
+      <details class="reveal">
+        <summary>{{ T $n }}</summary>
+        <p>{{ T (printf "faq.a%s" (strings.TrimPrefix "faq.q" $n)) }}</p>
+      </details>
+      {{ end }}
+    </div>
+  </div>
+</section>
+
+{{/* ---------- RFQ ---------- */}}
+<section class="section" id="rfq">
+  <div class="container">
+    <div class="rfq-wrap">
+      <div class="reveal">
+        <span class="eyebrow">{{ T "rfq.eyebrow" }}</span>
+        <h2>{{ partial "hl.html" (T "rfq.title") }}</h2>
+        <p>{{ T "rfq.sub" }}</p>
+        <ul class="rfq-benefits">
+          {{ range (slice "rfq.b2" "rfq.b3" "rfq.b4") }}
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+            <span>{{ T . }}</span>
+          </li>
+          {{ end }}
+        </ul>
+      </div>
+      <div class="reveal">{{ partial "rfq-form.html" . }}</div>
+    </div>
+  </div>
+</section>
+
+{{ end }}

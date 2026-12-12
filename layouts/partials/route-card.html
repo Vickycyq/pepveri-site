@@ -1,0 +1,16 @@
+{{ $iw := "1200" }}{{ $ih := "900" }}
+{{ if in .img "ev-hybrid" }}{{ $iw = "1151" }}{{ $ih = "863" }}{{ end }}
+<article class="route-card reveal"{{ with .id }} id="{{ . }}"{{ end }}>
+  <div class="route-media">
+    <img src="{{ .img | relURL }}?v=4" alt="{{ .title }}" width="{{ $iw }}" height="{{ $ih }}" loading="lazy">
+  </div>
+  <div class="route-body">
+    <span class="eyebrow">{{ .eyebrow }}</span>
+    <h3>{{ .title }}</h3>
+    <p>{{ .sub }}</p>
+    <div class="route-tags">
+      {{ range .tags }}<span class="tag">{{ . }}</span>{{ end }}
+    </div>
+    <a href="#rfq" class="btn btn-primary route-btn">{{ .cta }}</a>
+  </div>
+</article>

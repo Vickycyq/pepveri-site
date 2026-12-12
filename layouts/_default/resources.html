@@ -1,0 +1,56 @@
+{{ define "main" }}
+
+{{ $cats := site.Data.resources.categories }}
+{{ $top := slice }}
+{{ $wide := slice }}
+{{ range $cats }}
+  {{ if .wide }}
+    {{ $wide = $wide | append . }}
+  {{ else }}
+    {{ $top = $top | append . }}
+  {{ end }}
+{{ end }}
+
+<section class="page-hero res-hero">
+  <div class="container">
+    <div class="breadcrumb"><a href="{{ "/" | relLangURL }}">{{ T "nav.home" }}</a> / {{ T "nav.resources" }}</div>
+    <span class="hero-tag">{{ T "res.tag" }}</span>
+    <h1>{{ T "res.title" }}</h1>
+    <p>{{ T "res.lead" }}</p>
+  </div>
+</section>
+
+<section class="section res-section">
+  <div class="container">
+    {{ $all := where (index site.Sites 0).RegularPages "Section" "articles" }}
+    {{ $subs := 0 }}{{ range $cats }}{{ $subs = add $subs (len .subs) }}{{ end }}
+    {{ $subText := "" }}
+    {{ if gt (len $all) 0 }}
+      {{ $subText = i18n "res.browseSub" (dict "total" (len $all) "cats" (len $cats)) }}
+    {{ else }}
+      {{ $subText = i18n "res.browseSubEmpty" (dict "cats" (len $cats) "subs" $subs) }}
+    {{ end }}
+    {{ partial "section-head.html" (dict "eyebrow" "res.browseTag" "title" "res.browseTitle" "subText" $subText) }}
+
+    <div class="res-grid">
+      {{ range $top }}
+        {{ partial "res-card.html" (dict "cat" . "wide" false) }}
+      {{ end }}
+      {{ range $wide }}
+        {{ partial "res-card.html" (dict "cat" . "wide" true) }}
+      {{ end }}
+    </div>
+
+    <p class="res-note">{{ T "res.note" }}</p>
+  </div>
+</section>
+
+<section class="section section--deep">
+  <div class="container" style="text-align:center;">
+    <h2>{{ partial "hl.html" (T "rfq.title") }}</h2>
+    <p style="max-width:620px;margin:0 auto 28px;">{{ T "rfq.sub" }}</p>
+    <a href="{{ "contact/" | relLangURL }}#rfq" class="btn btn-primary">{{ T "nav.quote" }}</a>
+  </div>
+</section>
+
+{{ end }}

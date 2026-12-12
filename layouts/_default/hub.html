@@ -1,0 +1,116 @@
+{{ define "main" }}
+
+{{/* Which sub-topic this hub represents: the last path segment of its URL.
+     Works for /resources/<cat>/<sub>/ and /<lang>/resources/<cat>/<sub>/. */}}
+{{ $trim := strings.TrimSuffix "/" (strings.TrimPrefix "/" .Params.url) }}
+{{ $seg := split $trim "/" }}
+{{ $subSlug := index $seg (sub (len $seg) 1) }}
+
+{{/* Articles in the current language that sit under this sub-topic. */}}
+{{ $arts := slice }}
+{{ range where .Site.RegularPages "Section" "articles" }}
+  {{ if in .Params.url (printf "/%s/" $subSlug) }}
+    {{ $arts = $arts | append . }}
+  {{ end }}
+{{ end }}
+{{ $arts = sort $arts "Params.weight" }}
+
+{{/* Category this hub sits in, from data/resources.yaml */}}
+{{ $cat := dict "title" "" "subs" slice }}
+{{ range site.Data.resources.categories }}
+  {{ if eq .id $.Params.cat }}{{ $cat = . }}{{ end }}
+{{ end }}
+{{ $catTitle := $cat.title }}
+{{ with index $cat.i18n site.Language.Lang }}{{ $catTitle = .title }}{{ end }}
+{{ $ri18n := site.Data.resources_i18n | default dict }}
+{{ with index $ri18n site.Language.Lang }}{{ with index . $cat.id }}{{ $catTitle = .title }}{{ end }}{{ end }}
+
+{{/* Which sibling hubs already exist (so we never link to a 404) */}}
+{{ $hubUrls := slice }}
+{{ range where site.RegularPages "Section" "hubs" }}{{ $hubUrls = $hubUrls | append .RelPermalink }}{{ end }}
+
+{{/* ---------- HERO ---------- */}}
+<section class="page-hero page-hero--center hub-hero">
+  <div class="container">
+    <nav class="breadcrumb">
+      <a href="{{ "/" | relLangURL }}">{{ T "nav.home" }}</a> /
+      <a href="{{ "resources/" | relLangURL }}">{{ T "nav.resources" }}</a> /
+      <strong>{{ .Title }}</strong>
+    </nav>
+    <span class="hero-tag">{{ $catTitle }}{{ if $arts }} · {{ len $arts }} {{ if eq (len $arts) 1 }}{{ T "hub.articleWord" }}{{ else }}{{ T "hub.articles" }}{{ end }}{{ end }}</span>
+    {{ $h1 := .Title }}
+    {{ with .Params.accent }}{{ $h1 = replace $h1 . (printf `<span class="accent">%s</span>` .) 1 }}{{ end }}
+    <h1>{{ $h1 | safeHTML }}</h1>
+    <p>{{ .Params.lead }}</p>
+  </div>
+</section>
+
+{{/* ---------- ARTICLES ---------- */}}
+<section class="section hub-section">
+  <div class="container">
+    {{ if $arts }}
+    <div class="hub-grid">
+      {{ range $i, $a := $arts }}
+      {{ $faqs := len (findRE "<details" $a.Content) }}
+      <a class="hub-card reveal" href="{{ $a.RelPermalink }}">
+        <span class="hub-num">{{ printf "%s %02d" (T "hub.articleWord") (add $i 1) }}</span>
+        <h3>{{ $a.Title }}</h3>
+        <p>{{ $a.Params.description | default ($a.Summary | plainify | truncate 150 "") }}</p>
+        <div class="hub-foot">
+          <span>{{ if gt $faqs 0 }}{{ i18n "hub.faqs" (dict "n" $faqs) }}{{ else }}{{ T "hub.guide" }}{{ end }}</span>
+          <span class="go">{{ T "hub.read" }} →</span>
+        </div>
+      </a>
+      {{ end }}
+    </div>
+    {{ else }}
+    {{/* No published article in this hub yet */}}
+    <div class="hub-empty reveal">
+      <span class="hub-empty-ico">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><path d="M9 8h7M9 12h5"/></svg>
+      </span>
+      <h2>{{ T "hub.emptyTitle" }}</h2>
+      <p>{{ T "hub.emptyText" }}</p>
+      <div class="hub-empty-actions">
+        <a href="{{ "contact/" | relLangURL }}#rfq" class="btn btn-primary">{{ T "hub.emptyCta" }}</a>
+        <a href="{{ "resources/" | relLangURL }}" class="btn btn-ghost">{{ T "hub.emptyBack" }}</a>
+      </div>
+    </div>
+    {{ end }}
+
+    {{/* ---------- SIBLINGS ---------- */}}
+    {{/* Link to the sibling hub in this language when it exists, otherwise
+         fall back to the English page. Names come from data/resources.yaml,
+         overridden by the translated hub title when we have one. */}}
+    {{ $langPrefix := "" }}{{ if ne site.Language.Lang "en" }}{{ $langPrefix = printf "/%s" site.Language.Lang }}{{ end }}
+    {{ $langHubs := where .Site.RegularPages "Section" "hubs" }}
+    {{ $sibs := slice }}
+    {{ range $cat.subs }}
+      {{ $p := .path }}{{ $name := .name }}
+      {{ $cand := printf "%s%s" $langPrefix $p }}
+      {{ range $langHubs }}{{ if eq .RelPermalink $cand }}{{ $p = $cand }}{{ $name = .Title }}{{ end }}{{ end }}
+      {{ if ne $p $.Params.url }}{{ $sibs = $sibs | append (dict "path" $p "name" $name) }}{{ end }}
+    {{ end }}
+    {{ with $sibs }}
+    <div class="hub-siblings">
+      <h2>{{ T "hub.moreIn" }} <span>{{ $catTitle }}</span></h2>
+      <ul>
+        {{ range . }}
+        <li><a href="{{ .path }}">{{ .name }}<span>→</span></a></li>
+        {{ end }}
+      </ul>
+    </div>
+    {{ end }}
+  </div>
+</section>
+
+{{/* ---------- CTA ---------- */}}
+<section class="section section--deep">
+  <div class="container" style="text-align:center;">
+    <h2>{{ partial "hl.html" (T "rfq.title") }}</h2>
+    <p style="max-width:620px;margin:0 auto 28px;">{{ T "rfq.sub" }}</p>
+    <a href="{{ "contact/" | relLangURL }}#rfq" class="btn btn-primary">{{ T "nav.quote" }}</a>
+  </div>
+</section>
+
+{{ end }}

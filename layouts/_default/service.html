@@ -1,0 +1,68 @@
+{{ define "main" }}
+
+<section class="page-hero page-hero--center">
+  <div class="container">
+    <span class="badge badge--solid">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68 1.65 1.65 0 0 0 10 3.17V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9v.09a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+      {{ T "svc.eyebrow" }}
+    </span>
+    <h1>{{ T "page.service.title" }}</h1>
+    <p>{{ T "page.service.sub" }}</p>
+  </div>
+</section>
+
+{{/* ---------- SERVICES ---------- */}}
+<section class="section" id="services">
+  <div class="container">
+    {{ partial "section-head.html" (dict "title" "svc.title" "sub" "svc.sub") }}
+    {{ partial "svc-rows.html" . }}
+  </div>
+</section>
+
+{{/* ---------- PROCESS ---------- */}}
+<section class="section section--deep">
+  <div class="container">
+    {{ partial "section-head.html" (dict "eyebrow" "proc.eyebrow" "title" "proc.title" "sub" "proc.sub") }}
+    {{ partial "proc-timeline.html" . }}
+  </div>
+</section>
+
+{{/* ---------- MARKETS ---------- */}}
+<section class="section">
+  <div class="container">
+    {{ partial "section-head.html" (dict "eyebrow" "mkt.eyebrow" "title" "mkt.title" "sub" "mkt.sub") }}
+    <div class="mkt-grid">
+      {{ range $i, $n := (slice "mkt.1" "mkt.2" "mkt.3" "mkt.4") }}
+      <div class="mkt-card reveal">
+        <h3>{{ T $n }}</h3>
+        <p>{{ T (printf "%sd" $n) }}</p>
+      </div>
+      {{ end }}
+    </div>
+  </div>
+</section>
+
+{{/* ---------- FAQ ---------- */}}
+<section class="section section--alt">
+  <div class="container">
+    {{ partial "section-head.html" (dict "eyebrow" "faq.eyebrow" "title" "faq.title") }}
+    <div class="faq">
+      {{ range $i, $n := (slice "faq.q1" "faq.q2" "faq.q3" "faq.q4" "faq.q5") }}
+      <details class="reveal">
+        <summary>{{ T $n }}</summary>
+        <p>{{ T (printf "faq.a%s" (strings.TrimPrefix "faq.q" $n)) }}</p>
+      </details>
+      {{ end }}
+    </div>
+  </div>
+</section>
+
+<section class="section section--deep">
+  <div class="container" style="text-align:center;">
+    <h2>{{ partial "hl.html" (T "rfq.title") }}</h2>
+    <p style="max-width:620px;margin:0 auto 28px;">{{ T "rfq.sub" }}</p>
+    <a href="{{ "contact/" | relLangURL }}#rfq" class="btn btn-primary">{{ T "nav.quote" }}</a>
+  </div>
+</section>
+
+{{ end }}

@@ -1,0 +1,39 @@
+{{ define "main" }}
+
+<section class="page-hero">
+  <div class="container">
+    <div class="breadcrumb"><a href="{{ "/" | relLangURL }}">{{ T "nav.home" }}</a> / {{ T "nav.contact" }}</div>
+    <h1>{{ T "page.contact.title" }}</h1>
+    <p>{{ T "page.contact.sub" }}</p>
+  </div>
+</section>
+
+<section class="section" id="rfq">
+  <div class="container">
+    <div class="rfq-wrap">
+      <div class="reveal">
+        <span class="eyebrow">{{ T "rfq.eyebrow" }}</span>
+        <h2>{{ partial "hl.html" (T "rfq.title") }}</h2>
+        <p>{{ T "rfq.sub" }}</p>
+        <ul class="rfq-benefits">
+          {{ range (slice "rfq.b1" "rfq.b2" "rfq.b3" "rfq.b4") }}
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+            <span>{{ T . }}</span>
+          </li>
+          {{ end }}
+        </ul>
+
+        <div class="contact-cards">
+          <div class="contact-card"><b>{{ T "contact.email" }}</b><span>{{ .Site.Params.email }}</span></div>
+          <div class="contact-card"><b>{{ T "contact.phone" }}</b><span>{{ .Site.Params.phone }}</span></div>
+          <div class="contact-card"><b>WhatsApp</b><a href="{{ partial "wa-link.html" . }}" target="_blank" rel="noopener">+{{ .Site.Params.whatsapp }}</a></div>
+          <div class="contact-card"><b>{{ T "contact.addr" }}</b><span>{{ .Site.Params.address }}</span></div>
+        </div>
+      </div>
+      <div class="reveal">{{ partial "rfq-form.html" . }}</div>
+    </div>
+  </div>
+</section>
+
+{{ end }}

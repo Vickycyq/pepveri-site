@@ -1,0 +1,9 @@
+{{- /* Centered section heading: pill eyebrow + big title + lead.
+     Title strings may contain **accent** markers, rendered as <em class="hl">.
+     Params: eyebrow (i18n key), title (i18n key), sub (i18n key, optional),
+     subText (already-rendered string, optional — wins over sub) */ -}}
+<div class="section-head reveal">
+  {{ with .eyebrow }}<span class="eyebrow">{{ T . }}</span>{{ end }}
+  <h2>{{ T .title | replaceRE `\*\*(.+?)\*\*` `<em class="hl">$1</em>` | safeHTML }}</h2>
+  {{ if .subText }}<p>{{ .subText }}</p>{{ else }}{{ with .sub }}<p>{{ T . }}</p>{{ end }}{{ end }}
+</div>

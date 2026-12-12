@@ -1,0 +1,17 @@
+# Hugo build output (Cloudflare Pages builds this from source)
+/public/
+
+# Hugo cache / lock
+.hugo_build.lock
+/resources/_gen/
+
+# WorkBuddy internal markers
+.wbapp_*.genie
+.workbuddy/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/

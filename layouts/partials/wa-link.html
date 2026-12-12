@@ -1,0 +1,9 @@
+{{- /* WhatsApp deep link with a pre-filled, localised opening message. */ -}}
+{{- $num := site.Params.whatsapp -}}
+{{- $text := T "wa.text" -}}
+{{- if $text -}}
+{{- $q := $text | urlquery | replaceRE "\\+" "%20" -}}
+https://wa.me/{{ $num }}?text={{ $q | safeURL }}
+{{- else -}}
+https://wa.me/{{ $num }}
+{{- end -}}

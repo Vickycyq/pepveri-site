@@ -1,0 +1,49 @@
+items:
+  - name: Toyota
+    logo: toyota.webp
+  - name: Nissan
+    logo: nissan.webp
+  - name: Hyundai
+    logo: hyundai.webp
+  - name: Kia
+    logo: kia.webp
+  - name: Suzuki
+    logo: suzuki.webp
+  - name: Isuzu
+    logo: isuzu.webp
+  - name: Mitsubishi
+    logo: mitsubishi.webp
+  - name: Ford
+    logo: ford.webp
+  - name: Chevrolet
+    logo: chevrolet.webp
+  - name: GMC
+    logo: gmc.webp
+  - name: Tesla
+    logo: tesla.webp
+  - name: Mercedes-Benz
+    logo: mercedes-benz.webp
+  - name: BMW
+    logo: bmw.webp
+  - name: Volkswagen
+    logo: volkswagen.webp
+  - name: Audi
+    logo: audi.webp
+  - name: BYD
+    logo: byd.webp
+  - name: Chery
+    logo: chery.webp
+  - name: Geely
+    logo: geely.webp
+  - name: MG
+    logo: mg.webp
+  - name: SAIC
+    logo: saic.webp
+  - name: GWM
+    logo: gwm.webp
+  - name: Haval
+    logo: haval.webp
+  - name: Changan
+    logo: changan.webp
+  - name: JAC
+    logo: jac.webp

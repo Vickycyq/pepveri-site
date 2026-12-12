@@ -1,0 +1,81 @@
+{{/* Footer — 5 columns: brand · Main Menu · Service · Auto Parts · Contact */}}
+{{ $prodSub := slice
+  (dict "key" "cat.1" "url" ("products/#brake-system" | relLangURL))
+  (dict "key" "cat.2" "url" ("products/#suspension-steering" | relLangURL))
+  (dict "key" "cat.7" "url" ("products/#steering-system" | relLangURL))
+  (dict "key" "cat.3" "url" ("products/#engine-parts" | relLangURL))
+  (dict "key" "cat.8" "url" ("products/#transmission-system" | relLangURL))
+  (dict "key" "cat.4" "url" ("products/#cooling-system" | relLangURL))
+  (dict "key" "cat.5" "url" ("products/#filters-wear-parts" | relLangURL))
+  (dict "key" "cat.9" "url" ("products/#lighting" | relLangURL))
+  (dict "key" "ev.title" "url" ("products/#ev-hybrid" | relLangURL))
+  (dict "key" "cnc.title" "url" ("products/#cnc-parts" | relLangURL))
+}}
+{{ $svcSub := slice
+  (dict "key" "nav.svc1" "url" ("service/#auto-spare-parts" | relLangURL))
+  (dict "key" "nav.svc2" "url" ("service/#cnc-machining" | relLangURL))
+  (dict "key" "nav.svc3" "url" ("service/#carbon-fiber" | relLangURL))
+  (dict "key" "nav.svc4" "url" ("service/#private-label" | relLangURL))
+}}
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="{{ "images/logo.png" | relURL }}" alt="{{ .Site.Params.brand }}" width="1242" height="200" loading="lazy">
+        <p>{{ T "foot.about" }}</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>{{ T "foot.mainMenu" }}</h4>
+        <ul>
+          <li><a href="{{ "/" | relLangURL }}">{{ T "nav.home" }}</a></li>
+          <li><a href="{{ "products/" | relLangURL }}">{{ T "nav.products" }}</a></li>
+          <li><a href="{{ "service/" | relLangURL }}">{{ T "nav.service" }}</a></li>
+          <li><a href="{{ "about/" | relLangURL }}">{{ T "nav.about" }}</a></li>
+          <li><a href="{{ "resources/" | relLangURL }}">{{ T "nav.resources" }}</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>{{ T "nav.service" }}</h4>
+        <ul>
+          {{ range $svcSub }}
+          <li><a href="{{ .url }}">{{ T .key }}</a></li>
+          {{ end }}
+        </ul>
+      </div>
+
+      <div class="footer-col footer-col--wide">
+        <h4>{{ T "nav.products" }}</h4>
+        <div class="footer-subcols">
+          <ul>
+            {{ range first 5 $prodSub }}
+            <li><a href="{{ .url }}">{{ T .key }}</a></li>
+            {{ end }}
+          </ul>
+          <ul>
+            {{ range after 5 $prodSub }}
+            <li><a href="{{ .url }}">{{ T .key }}</a></li>
+            {{ end }}
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>{{ T "foot.contact" }}</h4>
+        <ul>
+          <li><a href="mailto:{{ .Site.Params.email }}">{{ .Site.Params.email }}</a></li>
+          <li><a href="tel:{{ .Site.Params.phone | replaceRE " " "" }}">{{ .Site.Params.phone }}</a></li>
+          <li><a href="{{ partial "wa-link.html" . }}" target="_blank" rel="noopener">WhatsApp: +{{ .Site.Params.whatsapp }}</a></li>
+          <li><span>{{ .Site.Params.address }}</span></li>
+          <li><span>{{ T "foot.markets" }}</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; {{ now.Year }} {{ .Site.Params.brand }}. {{ T "foot.rights" }}</span>
+      <span>{{ .Site.Params.tagline }}</span>
+    </div>
+  </div>
+</footer>

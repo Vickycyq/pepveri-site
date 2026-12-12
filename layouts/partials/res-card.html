@@ -1,0 +1,69 @@
+{{ $cat := .cat }}
+{{ $isWide := .wide }}
+{{ $icon := $cat.icon }}
+{{/* Localised category name and blurb, English as fallback */}}
+{{ $catTitle := $cat.title }}{{ $catDesc := $cat.desc }}
+{{ with index $cat.i18n site.Language.Lang }}{{ $catTitle = .title }}{{ $catDesc = .desc }}{{ end }}
+{{/* Per-language category names live in data/resources_i18n.yaml so the main
+     data file stays readable; it wins over the inline i18n block. */}}
+{{ $ri18n := site.Data.resources_i18n | default dict }}
+{{ with index $ri18n site.Language.Lang }}{{ with index . $cat.id }}{{ $catTitle = .title }}{{ $catDesc = .desc }}{{ end }}{{ end }}
+{{/* Counts come from the published article pages of the current language, so
+     each language shows its own numbers. */}}
+{{ $arts := where site.RegularPages "Section" "articles" }}
+{{ $hubs := where site.RegularPages "Section" "hubs" }}
+{{/* Every hub in every language, so a row can still link to the English page
+     when this language has no translation yet */}}
+{{ $hubUrls := slice }}
+{{ range site.Sites }}{{ range where .RegularPages "Section" "hubs" }}{{ $hubUrls = $hubUrls | append .RelPermalink }}{{ end }}{{ end }}
+{{ $langPrefix := "" }}{{ if ne site.Language.Lang "en" }}{{ $langPrefix = printf "/%s" site.Language.Lang }}{{ end }}
+{{ $counts := slice }}
+{{ $total := 0 }}
+{{ range $cat.subs }}
+  {{ $sub := . }}
+  {{ $seg := split (strings.TrimSuffix "/" (strings.TrimPrefix "/" $sub.path)) "/" }}
+  {{ $subSlug := index $seg (sub (len $seg) 1) }}
+  {{ $n := 0 }}
+  {{ range $arts }}{{ if in .Params.url (printf "/%s/" $subSlug) }}{{ $n = add $n 1 }}{{ end }}{{ end }}
+  {{ $counts = $counts | append $n }}
+  {{ $total = add $total $n }}
+{{ end }}
+<article class="res-card{{ if $isWide }} wide{{ end }} reveal">
+  <div class="res-head">
+    <div class="r-ico">
+      {{ if eq $icon "book" }}
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+      {{ else if eq $icon "checklist" }}
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m3 7 2 2 3-3"/><path d="m3 17 2 2 3-3"/><path d="M13 8h8M13 18h8"/></svg>
+      {{ else }}
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M1 4h13v11H1z"/><path d="M14 8h4l3 3v4h-7z"/><circle cx="5.5" cy="18.5" r="2"/><circle cx="17.5" cy="18.5" r="2"/></svg>
+      {{ end }}
+    </div>
+    <h3>{{ $catTitle }} <span class="count{{ if eq $total 0 }} count--zero{{ end }}">({{ $total }})</span></h3>
+    <p class="r-desc">{{ $catDesc }}</p>
+  </div>
+  <ul class="res-sub">
+    {{ range $i, $sub := $cat.subs }}
+    {{ $n := index $counts $i }}
+    {{/* Prefer the translated hub page in this language, fall back to English */}}
+    {{ $target := $sub.path }}{{ $name := $sub.name }}
+    {{ $cand := printf "%s%s" $langPrefix $sub.path }}
+    {{ range $hubs }}{{ if eq .RelPermalink $cand }}{{ $target = $cand }}{{ $name = .Title }}{{ end }}{{ end }}
+    {{ if in $hubUrls $target }}
+    <li class="linked">
+      <a href="{{ $target }}">
+        <span class="sub-name">{{ $name }}</span>
+        <span class="sub-count">({{ $n }})</span>
+        <span class="arrow">→</span>
+      </a>
+    </li>
+    {{ else }}
+    {{/* No topic page behind this sub-topic yet: keep it readable but not clickable. */}}
+    <li class="pending">
+      <span class="sub-name">{{ $name }}</span>
+      <span class="sub-count">(0)</span>
+    </li>
+    {{ end }}
+    {{ end }}
+  </ul>
+</article>

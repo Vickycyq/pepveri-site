@@ -1,0 +1,72 @@
+{{ $lang := .Site.Language.Lang }}
+{{ $prodSub := slice
+  (dict "key" "cat.1" "url" ("products/#brake-system" | relLangURL))
+  (dict "key" "cat.2" "url" ("products/#suspension-steering" | relLangURL))
+  (dict "key" "cat.7" "url" ("products/#steering-system" | relLangURL))
+  (dict "key" "cat.3" "url" ("products/#engine-parts" | relLangURL))
+  (dict "key" "cat.8" "url" ("products/#transmission-system" | relLangURL))
+  (dict "key" "cat.4" "url" ("products/#cooling-system" | relLangURL))
+  (dict "key" "cat.5" "url" ("products/#filters-wear-parts" | relLangURL))
+  (dict "key" "cat.9" "url" ("products/#lighting" | relLangURL))
+  (dict "key" "ev.title" "url" ("products/#ev-hybrid" | relLangURL))
+  (dict "key" "cnc.title" "url" ("products/#cnc-parts" | relLangURL))
+}}
+{{ $svcSub := slice
+  (dict "key" "nav.svc1" "url" ("service/#auto-spare-parts" | relLangURL))
+  (dict "key" "nav.svc2" "url" ("service/#cnc-machining" | relLangURL))
+  (dict "key" "nav.svc3" "url" ("service/#carbon-fiber" | relLangURL))
+  (dict "key" "nav.svc4" "url" ("service/#private-label" | relLangURL))
+}}
+{{ $pages := slice
+  (dict "key" "nav.home" "url" ("/" | relLangURL))
+  (dict "key" "nav.products" "url" ("products/" | relLangURL) "sub" $prodSub)
+  (dict "key" "nav.service" "url" ("service/" | relLangURL) "sub" $svcSub)
+  (dict "key" "nav.about" "url" ("about/" | relLangURL))
+  (dict "key" "nav.resources" "url" ("resources/" | relLangURL))
+}}
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="{{ "/" | relLangURL }}">
+      <img src="{{ "images/logo.png" | relURL }}" alt="{{ .Site.Params.brand }}" width="1242" height="200">
+      <span class="logo-text">
+        <span>{{ .Site.Params.tagline }}</span>
+      </span>
+    </a>
+
+    <nav class="nav" id="siteNav">
+      <ul>
+        {{ range $pages }}
+        {{ $active := eq $.RelPermalink .url }}
+        {{/* Topic pages live at /resources/<category>/<sub>/ but are stored in a
+             separate section, so light up Resources by path instead of URL. */}}
+        {{ if and (eq .key "nav.resources") (hasPrefix $.RelPermalink .url) }}{{ $active = true }}{{ end }}
+        <li class="nav-item{{ with .sub }} has-sub{{ end }}">
+          <a href="{{ .url }}" class="{{ if $active }}active{{ end }}">
+            <span>{{ T .key }}</span>
+            {{ with .sub }}
+            <svg class="nav-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+            {{ end }}
+          </a>
+          {{ with .sub }}
+          <div class="nav-sub">
+            <ul class="nav-sub-list{{ if gt (len .) 6 }} nav-sub-list--2{{ end }}">
+              {{ range . }}
+              <li><a href="{{ .url }}">{{ T .key }}</a></li>
+              {{ end }}
+            </ul>
+          </div>
+          {{ end }}
+        </li>
+        {{ end }}
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      {{ partial "lang-switcher.html" . }}
+      <a href="{{ "contact/" | relLangURL }}#rfq" class="btn btn-primary btn-sm">{{ T "nav.quote" }}</a>
+      <button class="nav-burger" id="navBurger" aria-label="Menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>

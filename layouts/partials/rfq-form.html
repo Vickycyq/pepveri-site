@@ -1,0 +1,40 @@
+<form class="rfq-form" id="rfqForm" data-email="{{ .Site.Params.email }}"
+      data-endpoint="{{ .Site.Params.formEndpoint }}" data-key="{{ .Site.Params.formKey }}"
+      data-msg-sent="{{ T "rfq.okSent" }}" data-msg-mail="{{ T "rfq.ok" }}">
+  <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;height:0;width:0;opacity:0">
+  <div class="field-row">
+    <div class="field">
+      <label for="rfq-name">{{ T "rfq.name" }}</label>
+      <input type="text" id="rfq-name" name="name" required placeholder="{{ T "rfq.namePh" }}">
+    </div>
+    <div class="field">
+      <label for="rfq-email">{{ T "rfq.email" }}</label>
+      <input type="email" id="rfq-email" name="email" required placeholder="you@company.com">
+    </div>
+  </div>
+
+  <div class="field-row">
+    <div class="field">
+      <label for="rfq-company">{{ T "rfq.company" }}</label>
+      <input type="text" id="rfq-company" name="company" placeholder="{{ T "rfq.companyPh" }}">
+    </div>
+    <div class="field">
+      <label for="rfq-market">{{ T "rfq.market" }}</label>
+      <input type="text" id="rfq-market" name="market" placeholder="{{ T "rfq.marketPh" }}">
+    </div>
+  </div>
+
+  <div class="field">
+    <label for="rfq-parts">{{ T "rfq.parts" }}</label>
+    <input type="text" id="rfq-parts" name="parts" placeholder="{{ T "rfq.partsPh" }}">
+  </div>
+
+  <div class="field">
+    <label for="rfq-message">{{ T "rfq.message" }}</label>
+    <textarea id="rfq-message" name="message" placeholder="{{ T "rfq.messagePh" }}"></textarea>
+  </div>
+
+  <button type="submit" class="btn btn-primary btn-block">{{ T "rfq.submit" }}</button>
+  <p class="form-note">{{ T "rfq.note" }}</p>
+  <div class="form-ok" id="rfqOk">{{ T "rfq.ok" }}</div>
+</form>

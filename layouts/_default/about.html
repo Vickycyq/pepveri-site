@@ -1,0 +1,128 @@
+{{ define "main" }}
+
+{{/* ---------- HERO ---------- */}}
+<section class="page-hero page-hero--center vl-hero">
+  <div class="container">
+    <span class="badge badge--solid">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V8l7-4 7 4v13"/><path d="M9 21v-6h6v6"/><path d="M9 11h.01M15 11h.01"/></svg>
+      {{ T "ab.eyebrow" }}
+    </span>
+    <h1>{{ T "ab.title" }} <span class="accent">{{ T "ab.titleAccent" }}</span></h1>
+    <p>{{ T "ab.sub" }}</p>
+    <div class="vl-hero-actions">
+      <a href="{{ "contact/" | relLangURL }}" class="btn btn-primary">
+        {{ T "ab.cta1" }}
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:16px;height:16px"><path d="M5 12h13M12 6l6 6-6 6"/></svg>
+      </a>
+      <a href="{{ partial "wa-link.html" . }}" class="btn btn-ghost" target="_blank" rel="noopener">
+        {{ T "find.cta2" }}
+      </a>
+    </div>
+    <p class="vl-meta">{{ T "ab.meta" }}</p>
+  </div>
+</section>
+
+{{/* ---------- 1. WHO WE ARE ---------- */}}
+<section class="section">
+  <div class="container">
+    <div class="split">
+      <div class="split-media reveal">
+        <img src="{{ "images/about-warehouse.jpg" | relURL }}" alt="{{ T "ab.imgAlt" }}" width="1920" height="1440">
+      </div>
+      <div class="reveal">
+        <span class="eyebrow">{{ T "ab.whoEyebrow" }}</span>
+        <h2>{{ T "ab.whoTitle" | replaceRE `\*\*(.+?)\*\*` `<em class="hl">$1</em>` | safeHTML }}</h2>
+        <p>{{ T "ab.whoP1" }}</p>
+        <p>{{ T "ab.whoP2" }}</p>
+        <ul class="ab-tags">
+          {{ range (slice "1" "2" "3" "4" "5" "6" "7") }}
+          <li>{{ T (printf "ab.t%s" .) }}</li>
+          {{ end }}
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+{{/* ---------- 2. FULL CHINA-SIDE WORKFLOW ---------- */}}
+<section class="section section--alt">
+  <div class="container">
+    {{ partial "section-head.html" (dict "eyebrow" "ab.flowEyebrow" "title" "ab.flowTitle" "sub" "ab.flowSub") }}
+    <div class="ab-flow">
+      {{ range $i := seq 1 9 }}
+      <div class="ab-step reveal">
+        <span class="ab-n">{{ printf "%02d" $i }}</span>
+        <h3>{{ T (printf "ab.f%d" $i) }}</h3>
+        <p>{{ T (printf "ab.f%dd" $i) }}</p>
+      </div>
+      {{ end }}
+    </div>
+  </div>
+</section>
+
+{{/* ---------- 3. WHY BUYERS STAY ---------- */}}
+<section class="section">
+  <div class="container">
+    {{ partial "section-head.html" (dict "eyebrow" "ab.advEyebrow" "title" "ab.advTitle" "sub" "ab.advSub") }}
+    <div class="vl-steps">
+      {{ range $i := seq 1 6 }}
+      <article class="vl-step reveal">
+        <div class="vl-ico">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+        </div>
+        <h3>{{ T (printf "ab.a%d" $i) }}</h3>
+        <p>{{ T (printf "ab.a%dd" $i) }}</p>
+      </article>
+      {{ end }}
+    </div>
+  </div>
+</section>
+
+{{/* ---------- 4. WHO WE SERVE ---------- */}}
+<section class="section section--alt">
+  <div class="container">
+    <div class="ab-serve reveal">
+      <span class="eyebrow">{{ T "ab.serveEyebrow" }}</span>
+      <h2>{{ T "ab.serveTitle" | replaceRE `\*\*(.+?)\*\*` `<em class="hl">$1</em>` | safeHTML }}</h2>
+      <p>{{ T "ab.serveSub" }}</p>
+      <ul class="ab-chips">
+        {{ range (slice "1" "2" "3" "4" "5" "6" "7") }}
+        <li>{{ T (printf "ab.g%s" .) }}</li>
+        {{ end }}
+      </ul>
+    </div>
+  </div>
+</section>
+
+{{/* ---------- 5. MISSION ---------- */}}
+<section class="section section--deep">
+  <div class="container">
+    <div class="ab-mission reveal">
+      <span class="eyebrow">{{ T "ab.missionEyebrow" }}</span>
+      <p class="ab-quote">{{ T "ab.mission" | replaceRE `\*\*(.+?)\*\*` `<em class="hl">$1</em>` | safeHTML }}</p>
+      <p class="ab-quote-sub">{{ T "ab.missionSub" }}</p>
+    </div>
+  </div>
+</section>
+
+{{/* ---------- 6. CTA ---------- */}}
+<section class="section" id="contact">
+  <div class="container">
+    <div class="ab-cta reveal">
+      <h2>{{ T "ab.ctaTitle" }}</h2>
+      <p>{{ T "ab.ctaSub" }}</p>
+      <div class="ab-cta-actions">
+        <a href="{{ "contact/" | relLangURL }}" class="btn btn-primary">
+          {{ T "ab.ctaBtn" }}
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:16px;height:16px"><path d="M5 12h13M12 6l6 6-6 6"/></svg>
+        </a>
+        <a href="{{ partial "wa-link.html" . }}" class="btn btn-ghost" target="_blank" rel="noopener">{{ T "find.cta2" }}</a>
+      </div>
+      <p class="ab-cta-note">
+        {{ .Site.Params.email }} · WhatsApp +{{ .Site.Params.whatsapp }}
+      </p>
+    </div>
+  </div>
+</section>
+
+{{ end }}

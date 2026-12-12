@@ -1,0 +1,109 @@
+{{ define "main" }}
+
+{{ $catID := .Params.category }}
+{{ $catTitle := .Params.categoryTitle }}
+{{ $subs := slice }}
+{{ range site.Data.resources.categories }}
+  {{ if eq .id $catID }}{{ $subs = .subs }}{{ end }}
+{{ end }}
+{{/* The article URL is .../<category>/<sub>/<slug>/, so the segment before the
+     slug tells us which hub page it belongs to (works with a language prefix). */}}
+{{ $seg := split (strings.TrimSuffix "/" (strings.TrimPrefix "/" .Params.url)) "/" }}
+{{ $subSlug := "" }}{{ if gt (len $seg) 2 }}{{ $subSlug = index $seg (sub (len $seg) 2) }}{{ end }}
+{{ $hub := dict "name" "" "path" "" }}
+{{ range $subs }}
+  {{ if in .path (printf "/%s/" $subSlug) }}{{ $hub = . }}{{ end }}
+{{ end }}
+{{/* Prefer the hub page in this language, fall back to the English one */}}
+{{ $langPrefix := "" }}{{ if ne site.Language.Lang "en" }}{{ $langPrefix = printf "/%s" site.Language.Lang }}{{ end }}
+{{ $hubs := where .Site.RegularPages "Section" "hubs" }}
+{{ $hubPath := $hub.path }}{{ $hubName := $hub.name }}
+{{ range $hubs }}
+  {{ if eq .RelPermalink (printf "%s%s" $langPrefix $hub.path) }}
+    {{ $hubPath = .RelPermalink }}{{ $hubName = .Title }}
+  {{ end }}
+{{ end }}
+
+<article class="art">
+  <section class="page-hero art-hero">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="{{ "/" | relLangURL }}">{{ T "nav.home" }}</a> /
+        <a href="{{ "resources/" | relLangURL }}">{{ T "nav.resources" }}</a>
+        / {{ $catTitle }}{{ with $hubName }} /
+        <a href="{{ $hubPath }}">{{ . }}</a>{{ end }}
+      </div>
+      <h1>{{ .Title }}</h1>
+      {{ with .Params.lead }}<p>{{ . }}</p>{{ end }}
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container art-wrap">
+      <div class="art-body">
+        {{ .Content }}
+        <div class="art-cta">
+          <div>
+            <h3>{{ T "art.ctaTitle" }}</h3>
+            <p>{{ T "art.ctaSub" }}</p>
+          </div>
+          <a href="{{ "contact/" | relLangURL }}#rfq" class="btn btn-primary">{{ T "nav.quote" }}</a>
+        </div>
+      </div>
+
+      <aside class="art-side">
+        <h4>{{ T "art.sideTitle" }}</h4>
+        <ul class="res-sub">
+          {{ range $subs }}
+          {{ $p := .path }}{{ $nm := .name }}
+          {{ $cand := printf "%s%s" $langPrefix $p }}
+          {{ range $hubs }}{{ if eq .RelPermalink $cand }}{{ $p = $cand }}{{ $nm = .Title }}{{ end }}{{ end }}
+          {{ if ne $p $hubPath }}
+          <li class="linked">
+            <a href="{{ $p }}"><span>{{ $nm }}</span><span class="arrow">→</span></a>
+          </li>
+          {{ end }}
+          {{ end }}
+        </ul>
+        <a class="art-back" href="{{ "resources/" | relLangURL }}">← {{ T "art.back" }}</a>
+      </aside>
+    </div>
+  </section>
+</article>
+
+{{/* Structured data rebuilt from front matter so translated copies stay correct */}}
+{{ $u := strings.TrimSuffix "/" .Permalink }}
+{{ $org := dict "@type" "Organization" "name" "Pepveri" "url" site.BaseURL }}
+{{ $articleImage := (.Params.image | default site.Params.ogImage) | absURL }}
+{{ $article := dict
+  "@type" "Article"
+  "@id" (printf "%s#article" $u)
+  "headline" .Title
+  "description" (.Params.description | default .Summary)
+  "image" $articleImage
+  "mainEntityOfPage" (dict "@type" "WebPage" "@id" $u)
+  "author" $org
+  "publisher" $org
+  "datePublished" (.Date.Format "2006-01-02")
+  "dateModified" (.Lastmod.Format "2006-01-02")
+  "inLanguage" .Language.Lang }}
+{{ $crumbs := dict
+  "@type" "BreadcrumbList"
+  "@id" (printf "%s#breadcrumb" $u)
+  "itemListElement" (slice
+    (dict "@type" "ListItem" "position" 1 "name" (T "nav.home") "item" (absURL "/"))
+    (dict "@type" "ListItem" "position" 2 "name" (T "nav.resources") "item" (absURL "resources/"))
+    (dict "@type" "ListItem" "position" 3 "name" $catTitle "item" ("resources/" | absLangURL))
+    (dict "@type" "ListItem" "position" 4 "name" .Title "item" .Permalink)) }}
+{{ $graph := slice $article $crumbs }}
+{{ with .Params.faqs }}
+  {{ $qs := slice }}
+  {{ range . }}
+    {{ $qs = $qs | append (dict "@type" "Question" "name" .q
+        "acceptedAnswer" (dict "@type" "Answer" "text" .a)) }}
+  {{ end }}
+  {{ $graph = $graph | append (dict "@type" "FAQPage" "@id" (printf "%s#faq" $u) "mainEntity" $qs) }}
+{{ end }}
+<script type="application/ld+json">{{ (dict "@context" "https://schema.org" "@graph" $graph) | jsonify | safeJS }}</script>
+
+{{ end }}

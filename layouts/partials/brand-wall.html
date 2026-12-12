@@ -1,0 +1,30 @@
+{{- $id := .id | default "brandToggle" -}}
+<div class="brand-wrap">
+  <div class="brand-grid">
+    {{ range first 10 site.Data.brands.items }}
+    <div class="brand-tile reveal">
+      <img src="{{ printf "images/brands/%s" .logo | relURL }}" alt="{{ .name }} logo" width="400" height="250" loading="lazy">
+      <span class="brand-name">{{ .name }}</span>
+    </div>
+    {{ end }}
+  </div>
+
+  <input type="checkbox" id="{{ $id }}" class="brand-toggle-input" hidden>
+  <div class="brand-more">
+    <div class="brand-grid">
+      {{ range after 10 site.Data.brands.items }}
+      <div class="brand-tile">
+        <img src="{{ printf "images/brands/%s" .logo | relURL }}" alt="{{ .name }} logo" width="400" height="250" loading="lazy">
+        <span class="brand-name">{{ .name }}</span>
+      </div>
+      {{ end }}
+    </div>
+  </div>
+
+  <label class="brand-toggle" for="{{ $id }}">
+    <span class="t-show">{{ T "brand.showAll" }}</span>
+    <span class="t-hide">{{ T "brand.showLess" }}</span>
+    <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+  </label>
+</div>
+<p class="brand-note">{{ T "brand.note" }}</p>
