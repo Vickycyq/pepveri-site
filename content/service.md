@@ -1,5 +1,5 @@
 ---
 title: "Service"
 layout: "service"
-description: "Auto parts sourcing services from China: verified supplier matching, AQL quality control, multi-supplier consolidation and private label packaging."
+description: "Auto parts sourcing service from China: sourcing agent support, verified factories, AQL quality control, private label packaging and one-stop consolidation."
 ---

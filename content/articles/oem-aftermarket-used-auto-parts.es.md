@@ -1,5 +1,5 @@
 ---
-title: "OEM versus mercado de repuestos versus repuestos de automóviles usados: diferencias de abastecimiento en el mercado chino"
+title: "OEM frente a mercado de repuestos frente a repuestos de automóviles usados: diferencias de abastecimiento en el mercado chino"
 description: "OEM, mercado de repuestos y autopartes usadas son tres negocios diferentes. Descubra cómo se fabrica, cotiza y obtiene cada uno de ellos en China, con datos reales del mercado y una guía para la decisión del comprador."
 lead: "OEM, mercado de repuestos y autopartes usadas son tres negocios diferentes. Descubra cómo se fabrica, cotiza y obtiene cada uno de ellos en China, con datos reales del mercado y una guía para la decisión del comprador."
 layout: "article"
@@ -20,15 +20,18 @@ faqs:
     a: "Las piezas remanufacturadas se reconstruyen según las especificaciones originales a partir de núcleos usados, y los componentes desgastados se reemplazan y prueban. La producción de remanufactura de China superó los 40 mil millones de CNY en 2025, pero está por debajo del 10% del mercado de posventa, frente a más del 70% en los mercados occidentales maduros."
   - q: "¿Qué es el número OE y por qué es importante?"
     a: "El número OE es el número de pieza del equipo original. Es la forma más fiable de hacer coincidir una pieza con un vehículo. Las fotos pueden inducir a error, pero un número OE más el VIN le permite al proveedor confirmar la versión exacta antes de realizar el pedido."
-  - q: "¿Por qué las piezas \"originales\" son mucho más caras en China?"
+  - q: "¿Por qué las piezas “originales” son mucho más caras en China?"
     a: "Parte de la brecha es la relación piezas-vehículo completo, que supera el 400% en muchos modelos. Parte de esto es marca: el código OE a menudo pertenece a la fábrica contratada, no al fabricante de automóviles. La misma pieza puede venderse por mucho menos en envases genéricos."
   - q: "¿Las piezas de vehículos eléctricos se manejan de la misma manera en el mercado de repuestos?"
     a: "No. La reparación de transmisiones eléctricas está dominada por los fabricantes de automóviles y las redes autorizadas a través de cerraduras OTA, acceso a datos y herramientas de diagnóstico. Los talleres independientes del mercado de repuestos luchan por profundizar en la reparación de vehículos eléctricos. En su lugar, obtenga componentes de vehículos eléctricos de grupos certificados."
   - q: "¿Qué categoría debería obtener un pequeño comprador de China?"
     a: "Comience con piezas de desgaste del mercado de accesorios para pedidos mixtos pequeños. Utilice piezas usadas para modelos más antiguos o raros. Reserve piezas con especificaciones OEM para compradores con volumen y relación con proveedores. Un agente de abastecimiento puede verificar qué categoría vende realmente un proveedor."
+
 ---
 
-OEM versus mercado de repuestos versus repuestos de automóviles usados: los términos se utilizan de manera vaga. Un vendedor llama a una pieza "original". Un comprador supone que salió de la línea de montaje. No fue así. Comprender la diferencia entre estas tres categorías es el primer paso para abastecerlos bien en China. No son una escala de precios. Son tres negocios diferentes, con fábricas diferentes, clientes diferentes y reglas diferentes. Esta guía los separa y le muestra cómo comprar cada uno.
+
+
+OEM frente a mercado de repuestos frente a repuestos de automóviles usados: los términos se utilizan de manera vaga. Un vendedor llama a una pieza “original”. Un comprador supone que salió de la línea de montaje. No fue así. Comprender la diferencia entre estas tres categorías es el primer paso para abastecerlos bien en China. No son una escala de precios. Son tres negocios diferentes, con fábricas diferentes, clientes diferentes y reglas diferentes. Esta guía los separa y le muestra cómo comprar cada uno.
 
 ## Tres categorías, tres negocios diferentes
 
@@ -46,7 +49,7 @@ Una línea separa a los OEM del resto: quién define las especificaciones y qui�
 
 Cada categoría premia una habilidad diferente. OEM recompensa la certificación y las relaciones. El mercado de accesorios premia la cobertura y el precio del modelo. Las piezas usadas recompensan las redes de inspección y abastecimiento.
 
-Un comprador que trata a los tres por igual pagará de más o comprará algo equivocado. Imagínese esto. El propietario de un taller de reparación pregunta en un puesto de Guangzhou por faros "originales". El vendedor le muestra una pieza en un embalaje genérico con el mismo número OE que la pieza del concesionario. Es una pieza de posventa fabricada por la misma fábrica contratada. El comprador no se deja engañar, pero tampoco compra lo que piensa. Conocer la categoría cambia el precio que debe pagar.
+Un comprador que trata a los tres por igual pagará de más o comprará algo equivocado. Imagínese esto. El propietario de un taller de reparación pregunta en un puesto de Guangzhou por faros “originales”. El vendedor le muestra una pieza en un embalaje genérico con el mismo número OE que la pieza del concesionario. Es una pieza de posventa fabricada por la misma fábrica contratada. El comprador no se deja engañar, pero tampoco compra lo que piensa. Conocer la categoría cambia el precio que debe pagar.
 
 La [guía de la cadena de suministro de autopartes de China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/) explica cómo estos canales se ubican dentro del sistema más amplio.
 
@@ -64,7 +67,7 @@ Para un comprador, esto significa dos cosas. En primer lugar, una auténtica pie
 
 ### ¿Por qué las piezas OEM se filtran al mercado de repuestos?
 
-Aquí está la parte que confunde a todos. La misma fábrica que suministra la línea de montaje suele vender una versión en el mercado de repuestos. Las herramientas y el proceso son los mismos. El packaging y el canal son diferentes.
+Aquí está la parte que confunde a todos. La misma fábrica que suministra la línea de montaje suele vender una versión en el mercado de repuestos. Las herramientas y el proceso son los mismos. El embalaje y el canal son diferentes.
 
 Un fabricante de filtros de aire en Hebei puede suministrar la línea de montaje de una marca alemana y también vender el filtro idéntico en una caja genérica. La pieza del concesionario lleva la etiqueta del fabricante del automóvil y un precio elevado. La pieza genérica lleva la marca propia de la fábrica contratada y un precio reducido. Ambos pueden salir de la misma línea.
 
@@ -72,9 +75,9 @@ Las exportaciones de autopartes de China aumentaron de alrededor de 75.600 millo
 
 ## Piezas de repuesto: la categoría más amplia
 
-La categoría de repuestos del mercado de repuestos es donde la mayoría de los compradores realmente compran, incluso cuando dicen "OEM".
+La categoría de repuestos del mercado de repuestos es donde la mayoría de los compradores realmente compran, incluso cuando dicen “OEM”.
 
-### Piezas originales, de marca, copias y de "misma calidad"
+### Piezas originales, de marca, copias y de “misma calidad”
 
 Los compradores chinos utilizan cinco etiquetas que no se corresponden claramente con el inglés. Clasificarlos es importante:
 
@@ -83,18 +86,18 @@ Los compradores chinos utilizan cinco etiquetas que no se corresponden clarament
 | 原厂件 (yuanchang jian) | Pieza vendida en el canal del fabricante de automóviles, a menudo fabricada por una fábrica contratada. | canal OEM |
 | 品牌件 (pinpai jian) | Marca conocida, a menudo un proveedor OEM que vende bajo su propio nombre. | Mercado de accesorios, genuino |
 | 副厂件 (fuchang jian) | Fabricante independiente, amplia gama de calidad. | Mercado de accesorios, variable |
-| 同质件 (tongzhi jian) | Reclamó "misma calidad" que el original, sin verificar | Mercado de accesorios, solo reclamo |
+| 同质件 (tongzhi jian) | Reclamó “misma calidad” que el original, sin verificar | Mercado de accesorios, solo reclamo |
 | 再制造件 (zaizhizao jian) | Núcleo usado reconstruido según las especificaciones y probado | Remanufacturado |
 
 Una pieza de marca de Bosch, Mann o Mahle puede ser idéntica a la pieza del distribuidor y costar mucho menos en un embalaje genérico. Una pieza de copia puede tener el mismo aspecto y fallar en servicio. La etiqueta por sí sola dice muy poco. El número OE, las especificaciones del material y el informe de prueba le brindan más información.
 
 ### La escala de precios explicada
 
-¿A qué se debe la enorme brecha? La relación entre piezas y vehículos completos en China (el costo de cada pieza de un automóvil versus el precio del automóvil) supera el 400% para muchos modelos convencionales. Un solo faro puede equivaler al 2,5% del precio del coche. Los distribuidores añaden su propio margen además.
+¿A qué se debe la enorme brecha? La relación entre piezas y vehículos completos en China (el costo de cada pieza de un automóvil frente a el precio del automóvil) supera el 400% para muchos modelos convencionales. Un solo faro puede equivaler al 2,5% del precio del coche. Los distribuidores añaden su propio margen además.
 
 Una comparación común: el mismo parachoques puede costar 2000 CNY en un concesionario 4S, 800 CNY como pieza de repuesto de marca y menos de 500 CNY como pieza usada. La pieza original puede tener una prima del 300% al 800% sobre lo que cobra la fábrica contratada.
 
-Un comprador en Guangzhou descubrió que el faro "original" y el faro de repuesto tenían el mismo código de lote. La diferencia fue la caja. Eso es, en pocas palabras, el mercado de recambios. Nuestra [guía de mercados mayoristas](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-wholesale-markets-guide/) muestra dónde se venden estas piezas.
+Un comprador en Guangzhou descubrió que el faro “original” y el faro de repuesto tenían el mismo código de lote. La diferencia fue la caja. Eso es, en pocas palabras, el mercado de recambios. Nuestra [guía de mercados mayoristas](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-wholesale-markets-guide/) muestra dónde se venden estas piezas.
 
 ## Piezas usadas y remanufacturadas: la tercera opción
 
@@ -122,7 +125,7 @@ Para un comprador, las piezas remanufacturadas ofrecen un camino intermedio: ren
 
 Coloque las etiquetas una al lado de la otra y la imagen se volverá clara.
 
-| necesidad del comprador | Mejor categoría | Precio típico versus nuevo | Cantidad mínima de pedido | Verificación de claves |
+| necesidad del comprador | Mejor categoría | Precio típico frente a nuevo | Cantidad mínima de pedido | Verificación de claves |
 |---|---|---|---|---|
 | Coche nuevo en garantía. | canal OEM | 100% (referencia) | Canal de distribuidores | Factura del distribuidor |
 | Pieza de desgaste rutinario, presupuesto propio. | Mercado de accesorios, marca genuina. | 30–70% | 50–500 unidades | Número OE + marca |
@@ -136,7 +139,7 @@ El patrón es sencillo. Cuanto más específica y crítica para la seguridad sea
 
 Los promedios globales engañan a los compradores que se abastecen en China. La estructura aquí es diferente y avanza rápidamente.
 
-### Cuota AM 30,7% vs global 37,6%
+### Cuota AM 30,7% frente a global 37,6%
 
 En 2025, el suministro de OEM representó el 69,3% del mercado de piezas de China, mientras que el mercado de repuestos representó el 30,7%. A nivel global, el OEM fue el 62,4% y el mercado de posventa el 37,6%. El mercado de repuestos de China es aproximadamente siete puntos más pequeño.
 
@@ -154,7 +157,7 @@ China también está avanzando hacia nuevas energías más rápido que cualquier
 
 Cada categoría tiene trampas. Conocerlos es parte del buen abastecimiento.
 
-- **"Original" no siempre es original.** El código OE a menudo pertenece a la fábrica contratada, no al fabricante de automóviles. Una prueba de la industria encontró que las piezas con una etiqueta original fueron muestreadas en un 10%, mientras que las piezas con etiqueta de marca de la misma línea fueron muestreadas en un 30%.
+- **“Original” no siempre es original.** El código OE a menudo pertenece a la fábrica contratada, no al fabricante de automóviles. Una prueba de la industria encontró que las piezas con una etiqueta original fueron muestreadas en un 10%, mientras que las piezas con etiqueta de marca de la misma línea fueron muestreadas en un 30%.
 - **Las copias baratas pueden ser peligrosas.** Los medios estatales expusieron un brazo de control hecho de hierro fundido de baja calidad disfrazado de hierro dúctil. La resistencia a la fatiga cayó un 60%. Un sensor de oxígeno falso provocó una falla en la ECU y un aumento del 40% en el consumo de combustible.
 - **Es necesario verificar los certificados.** Verifique IATF 16949 en el sitio web del organismo emisor. Confirme que la dirección coincida con la fábrica donde está comprando.
 - **El equipamiento supera el precio.** Haga coincidir primero el número OE y luego el VIN. Realice una prueba de ajuste de una muestra antes de un contenedor.
@@ -219,7 +222,7 @@ Las piezas remanufacturadas se reconstruyen según las especificaciones original
 El número OE es el número de pieza del equipo original. Es la forma más fiable de hacer coincidir una pieza con un vehículo. Las fotos pueden inducir a error, pero un número OE más el VIN le permite al proveedor confirmar la versión exacta antes de realizar el pedido.
 </details>
 
-**6. ¿Por qué las piezas \"originales\" son mucho más caras en China?**
+**6. ¿Por qué las piezas “originales” son mucho más caras en China?**
 
 <details>
 <summary>Respuesta</summary>
@@ -244,8 +247,8 @@ Comience con piezas de desgaste del mercado de accesorios para pedidos mixtos pe
 </details>
 
 ## Recursos relacionados
-- [Ruedas forjadas versus ruedas fundidas: diferencias y abastecimiento en China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/forged-vs-cast-wheels-sourcing-china/): evalúe la construcción de las ruedas.
-- [Piezas de automóvil de fibra de carbono versus fibra de vidrio: diferencias visuales y de calidad](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-vs-fiberglass-auto-parts-differences/): material detrás de cada grado.
+- [Ruedas forjadas frente a ruedas fundidas: diferencias y abastecimiento en China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/forged-vs-cast-wheels-sourcing-china/): evalúe la construcción de las ruedas.
+- [Piezas de automóvil de fibra de carbono frente a fibra de vidrio: diferencias visuales y de calidad](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-vs-fiberglass-auto-parts-differences/): material detrás de cada grado.
 - [Piezas de automóvil de fibra de carbono: preimpregnado, laminado húmedo y carbón seco](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-auto-parts-prepreg-wet-layup-dry-carbon/): en qué se diferencian los tres procesos de carbono.
 - [Piezas de automóvil mecanizadas CNC: abastecimiento en China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/cnc-machined-auto-parts-sourcing-china/): cómo obtener piezas mecanizadas personalizadas.
 - [Abastecimiento de repuestos para automóviles en China: niveles de calidad y errores](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/): cómo se desglosa el nivel del mercado de repuestos.
@@ -260,7 +263,7 @@ Comience con piezas de desgaste del mercado de accesorios para pedidos mixtos pe
 - [Diferencias entre fábrica, comerciante, distribuidor y mayorista](https://pepveri.com/es/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/): qué tipo de proveedor se adapta a su pedido.
 - [Datos y tendencias de exportación de autopartes de China 2026](https://pepveri.com/es/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-export-data-trends/): los números decodificados para los compradores.
 - [Cómo encontrar proveedores confiables de autopartes en China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/find-reliable-auto-parts-suppliers/): el proceso completo de descubrimiento e investigación de proveedores.
-- [Mercados de fibra de carbono versus fábricas especializadas](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/carbon-fiber-markets-vs-factories/): qué ruta de abastecimiento encaja.
+- [Mercados de fibra de carbono frente a fábricas especializadas](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/carbon-fiber-markets-vs-factories/): qué ruta de abastecimiento encaja.
 - [Clústeres de fibra de carbono y autopartes compuestas de China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/carbon-fiber-auto-parts-clusters/): fibra, modificación y piezas estructurales.
 
 - [Guía de la cadena de suministro de autopartes de China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/): desde el material hasta la exportación.
@@ -269,7 +272,7 @@ Comience con piezas de desgaste del mercado de accesorios para pedidos mixtos pe
 - [Riesgos comunes de abastecimiento y cómo ayuda un agente](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/): evite estafas y envíos incorrectos.
 - [Visite los mercados y fábricas de autopartes de China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/): planifique un viaje en persona.
 - [Mercados mayoristas de autopartes de Guangzhou](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangzhou-wholesale-auto-parts-markets/): una ruta de tres días.
-- [Clúster de posventa de Wenzhou y Rui'an](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/): piezas de desgaste a escala.
+- [Clúster de posventa de Wenzhou y Rui’an](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/): piezas de desgaste a escala.
 - [Paneles de carrocería y piezas de choque de Changzhou](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/changzhou-auto-parts-hub/) — Piezas de carrocería de calidad OEM.
 - [Centros de autopartes de Guangdong](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangdong-auto-parts-hubs/) — Guangzhou, Foshan y Shenzhen.
 - [Cómo examinar a los proveedores de autopartes en China](https://pepveri.com/es/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/): auditorías y muestras.

@@ -28,6 +28,8 @@ faqs:
     a: "Sí, pero ajusta el plan. Los puestos del mercado se adaptan a lotes pequeños y mixtos. La mayoría de las fábricas quieren volumen. Para pedidos pequeños, utilice el mercado para encontrar piezas en existencia y luego cree un pedido de prueba antes de hablar sobre herramientas."
 ---
 
+
+
 ¿Planea visitar los mercados y fábricas de autopartes de China para realizar compras en persona? Cambia el juego. Dejas de confiar en las fotos. Tocas la pieza, ves la línea y miras al proveedor a los ojos. Pero un mal viaje de abastecimiento a China supone una pérdida de una semana y una buena cantidad de dinero. Esta guía le muestra cómo planificar toda la visita, desde la visa en su pasaporte hasta la auditoría de 30 minutos en el taller.
 
 ## Visa First: Las reglas de 2026 que cambian el viaje
@@ -53,15 +55,15 @@ Las reglas de visa cambian. Confirme la lista actual con la Administración Naci
 
 Si no es de un país elegible, o su ruta no incluye un tercer país, necesita una visa M para negocios. La visa M cubre actividades comerciales y comerciales: abastecimiento, negociación y reunión con proveedores.
 
-La carta de invitación es el documento clave. Puede obtener uno a través del sistema de registro de compradores de la Feria de Cantón o de un socio comercial o proveedor chino. Solicite de cuatro a ocho semanas antes de su viaje. Una credencial de comprador o un registro de exposición no es una visa. Sólo te permite atravesar la puerta de la feria.
+La carta de invitación es el documento clave. Puede obtener uno a través del sistema de registro de compradores de la Feria de Cantón o de un socio comercial o proveedor chino. Solicite de cuatro a ocho semanas antes de su viaje. Una credencial de comprador o un registro de exposición no es una visa. Solo te permite atravesar la puerta de la feria.
 
 Un comprador asumió que su inscripción en la feria era suficiente y se presentó en el consulado sin una carta de invitación. Se perdió los dos primeros días de la feria. Envíe la solicitud de invitación con anticipación y luego planifique su visita a China en torno a las fechas en las que realmente pueda ingresar.
 
 ## Construya el viaje en torno a una meta, no a una ciudad
 
-Un error común cuando visitas China es planificar por ciudad. "Haré Guangzhou y luego Shenzhen". Ésa es una ruta, no una meta. Los buenos viajes de abastecimiento en persona comienzan con una pregunta: ¿necesito amplitud o profundidad?
+Un error común cuando visitas China es planificar por ciudad. “Haré Guangzhou y luego Shenzhen”. Ésa es una ruta, no una meta. Los buenos viajes de abastecimiento en persona comienzan con una pregunta: ¿necesito amplitud o profundidad?
 
-### Viaje al mercado versus viaje a la fábrica: dos trabajos diferentes
+### Viaje al mercado frente a viaje a la fábrica: dos trabajos diferentes
 
 Los mercados y las fábricas resuelven problemas diferentes. Mezclarlos es una pérdida de tiempo en cualquier viaje de abastecimiento a China.
 
@@ -99,7 +101,7 @@ En un puesto de piezas desmontadas, es posible que el vendedor no tenga el núme
 
 ### Preguntar el precio en niveles
 
-Nunca tomes la primera cita. Los precios dentro de un edificio pueden variar entre un 20% y un 40%. Haga la misma pregunta en tres puestos: "¿Cuál es el precio de 50, 100 y 500 piezas?" Escribe las respuestas.
+Nunca tomes la primera cita. Los precios dentro de un edificio pueden variar entre un 20% y un 40%. Haga la misma pregunta en tres puestos: “¿Cuál es el precio de 50, 100 y 500 piezas?” Escribe las respuestas.
 
 Los niveles te dicen más que el número. Un puesto que retiene existencias hará bajar el precio a medida que aumente el volumen. Un comerciante sin acciones le dará un número fijo. La forma de la respuesta te indica con quién estás tratando.
 
@@ -138,7 +140,7 @@ Algunas señales le indican que se detenga en una visita a la fábrica. Se puede
 | Bandera roja | lo que puede significar | que hacer |
 |---|---|---|
 | Precio 30% por debajo del mercado, sin desglose de costes | Cotización de cebo o material de calidad inferior. | Solicite las especificaciones del material por escrito. |
-| Sin dirección de fábrica, sólo una oficina comercial | Intermediario haciéndose pasar por creador | Solicite un video en vivo del taller |
+| Sin dirección de fábrica, solo una oficina comercial | Intermediario haciéndose pasar por creador | Solicite un video en vivo del taller |
 | La dirección del certificado difiere de la de la planta. | Certificado de empresa prestada o hermana | Verificar en el sitio del organismo emisor |
 | No se puede proporcionar un número de lote o calor | Sin trazabilidad real | Detenerse antes de las muestras |
 | Pago anticipado completo, sin inspección de terceros | Acaparamiento de efectivo, control de calidad débil | Ofrecer un depósito más inspección. |
@@ -167,7 +169,7 @@ Volar para buscar abastecimiento en persona no siempre es la respuesta. Conozca 
 
 - **Cuesta dinero real.** Los vuelos, hoteles y un intérprete pueden costar miles de dólares antes de comprar una pieza. Para una prueba pequeña, una videollamada y una muestra paga pueden ser suficientes.
 - **Ves un turno, un día.** Un piso limpio el martes no es prueba de hábitos limpios el sábado por la noche.
-- **El idioma todavía se interpone en el camino.** Traiga un intérprete que conozca las partes, no sólo la conversación. La diferencia entre una bomba de agua y una carcasa de bomba de agua es importante.
+- **El idioma todavía se interpone en el camino.** Traiga un intérprete que conozca las partes, no solo la conversación. La diferencia entre una bomba de agua y una carcasa de bomba de agua es importante.
 - **Las mejores fábricas pueden decir que no.** Las grandes plantas OEM a menudo ignoran a los pequeños compradores. Una visita no cambia su plan de capacidad.
 - **El seguimiento importa más que el viaje.** Los contactos que hagas no valen nada a menos que envíes la muestra, las especificaciones y el pedido en el plazo de una semana.
 
@@ -240,8 +242,8 @@ Sí, pero ajusta el plan. Los puestos del mercado se adaptan a lotes pequeños y
 </details>
 
 ## Recursos relacionados
-- [Ruedas forjadas versus ruedas fundidas: diferencias y abastecimiento en China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/forged-vs-cast-wheels-sourcing-china/): evalúe la construcción de las ruedas.
-- [Piezas de automóvil de fibra de carbono versus fibra de vidrio: diferencias visuales y de calidad](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-vs-fiberglass-auto-parts-differences/): distinga el carbono de la fibra de vidrio.
+- [Ruedas forjadas frente a ruedas fundidas: diferencias y abastecimiento en China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/forged-vs-cast-wheels-sourcing-china/): evalúe la construcción de las ruedas.
+- [Piezas de automóvil de fibra de carbono frente a fibra de vidrio: diferencias visuales y de calidad](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-vs-fiberglass-auto-parts-differences/): distinga el carbono de la fibra de vidrio.
 - [Piezas de automóvil de fibra de carbono: preimpregnado, laminado húmedo y carbón seco](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-auto-parts-prepreg-wet-layup-dry-carbon/): en qué se diferencian los tres procesos de carbono.
 - [Piezas de automóvil mecanizadas CNC: abastecimiento en China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/cnc-machined-auto-parts-sourcing-china/): cómo obtener piezas mecanizadas personalizadas.
 - [Abastecimiento de repuestos para automóviles en China: niveles de calidad y errores](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/): indique el grado antes de comprar.
@@ -256,16 +258,16 @@ Sí, pero ajusta el plan. Los puestos del mercado se adaptan a lotes pequeños y
 - [Diferencias entre fábrica, comerciante, distribuidor y mayorista](https://pepveri.com/es/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/): qué tipo de proveedor se adapta a su pedido.
 - [Datos y tendencias de exportación de autopartes de China 2026](https://pepveri.com/es/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-export-data-trends/): los números decodificados para los compradores.
 - [Cómo encontrar proveedores confiables de autopartes en China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/find-reliable-auto-parts-suppliers/): el proceso completo de descubrimiento e investigación de proveedores.
-- [Mercados de fibra de carbono versus fábricas especializadas](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/carbon-fiber-markets-vs-factories/): qué ruta de abastecimiento encaja.
+- [Mercados de fibra de carbono frente a fábricas especializadas](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/carbon-fiber-markets-vs-factories/): qué ruta de abastecimiento encaja.
 - [Clústeres de fibra de carbono y autopartes compuestas de China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/carbon-fiber-auto-parts-clusters/): fibra, modificación y piezas estructurales.
-- [OEM versus mercado de repuestos versus repuestos de automóviles usados](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/oem-aftermarket-used-auto-parts/): tres categorías, tres métodos de abastecimiento.
+- [OEM frente a mercado de repuestos frente a repuestos de automóviles usados](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/oem-aftermarket-used-auto-parts/): tres categorías, tres métodos de abastecimiento.
 - [Riesgos comunes en el abastecimiento de autopartes y cómo ayuda un agente](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/): evite estafas y envíos defectuosos.
 
 - [Descripción general de los clústeres industriales de autopartes de China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-industrial-clusters/): el mapa nacional completo.
 - [Guía de mercados mayoristas de autopartes de China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-wholesale-markets-guide/): elija primero el mercado correcto.
 - [Mercados mayoristas de autopartes de Guangzhou](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangzhou-wholesale-auto-parts-markets/): una ruta de compra de tres días.
 - [Centros de autopartes de Guangdong](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangdong-auto-parts-hubs/) — Guangzhou, Foshan y Shenzhen.
-- [Clúster de posventa de Wenzhou y Rui'an](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/): piezas de desgaste a escala.
+- [Clúster de posventa de Wenzhou y Rui’an](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/): piezas de desgaste a escala.
 - [Paneles de carrocería y piezas de choque de Changzhou](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/changzhou-auto-parts-hub/) — Piezas de carrocería de calidad OEM.
 - [Abastecimiento de moldes de Ningbo y Yuyao](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/ningbo-yuyao-mold-sourcing/): la ruta de las herramientas.
 - [Clúster de autopartes de Taizhou](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/taizhou-auto-parts-cluster/): motores y motocicletas.

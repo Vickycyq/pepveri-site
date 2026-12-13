@@ -1,7 +1,7 @@
 ---
-title: "How to Verify Chinese Auto Parts Suppliers Before Placing Bulk Orders"
-description: "A bulk-order verification checklist: check the legal entity, read the IATF 16949 scope, demand PPAP and Cpk evidence, trace the material, and structure payment as risk control."
-lead: "A bulk-order verification checklist: check the legal entity, read the IATF 16949 scope, demand PPAP and Cpk evidence, trace the material, and structure payment as risk control."
+title: "Verify Chinese Auto Parts Suppliers Before Bulk Orders"
+description: "Verify Chinese auto parts suppliers before bulk orders: legal entity, IATF 16949 scope, PPAP and Cpk evidence, material trace and payment controls."
+lead: "Verify Chinese auto parts suppliers before bulk orders: legal entity, IATF 16949 scope, PPAP and Cpk evidence, material trace and payment controls."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "China Auto Parts Sourcing Basics"

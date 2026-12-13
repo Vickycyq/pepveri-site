@@ -11,24 +11,27 @@ date: "2026-12-11"
 draft: false
 faqs:
   - q: "¿Qué es una auditoría de capacidad de una fábrica?"
-    a: "\"Es una verificación de si un proveedor realmente puede producir y entregar su volumen a tiempo. Una auditoría de capacidad va más allá del número del folleto. Prueba el paso del cuello de botella, el tiempo de ciclo real, las horas de turno, OEE, desechos y cuánta capacidad ya está comprometida con otros clientes\"."
+    a: "Es una comprobación de si un proveedor realmente puede producir y entregar su volumen a tiempo. Una auditoría de capacidad va más allá del número del folleto. Prueba el paso del cuello de botella, el tiempo de ciclo real, las horas de turno, la OEE, el desperdicio y cuánta capacidad ya está comprometida con otros clientes."
   - q: "¿Cuál es la diferencia entre capacidad teórica y efectiva?"
-    a: "\"La capacidad teórica supone que la línea funciona sin parar, sin instalación, sin averías y sin desperdicios. La capacidad efectiva resta los cambios, el mantenimiento, el tiempo de inactividad y las piezas rechazadas. El número efectivo de piezas buenas es el que afecta la fecha de entrega\"."
+    a: "La capacidad teórica supone que la línea funciona sin parar, sin instalación, sin averías y sin desperdicios. La capacidad efectiva resta cambios, mantenimiento, tiempo de inactividad y piezas rechazadas. El número de piezas buenas efectivo es el que afecta su fecha de entrega."
   - q: "¿Cómo encuentro el cuello de botella en una fábrica?"
-    a: "\"Recorra el proceso y descubra dónde se acumula el trabajo en curso. Una planta puede tener diez líneas de montaje rápidas y un pequeño horno de curado. El horno establece la producción real. Calcule la capacidad en cada estación y utilice la cifra más baja, no la suma de todas las máquinas\"."
+    a: "Recorra el proceso y descubra dónde se acumula el trabajo en progreso. Una planta puede tener diez líneas de montaje rápidas y un pequeño horno de curado. El horno establece la potencia real. Calcule la capacidad en cada estación y utilice la cifra más baja, no la suma de todas las máquinas."
   - q: "¿Qué es OEE y por qué es importante para la capacidad?"
-    a: "\"OEE significa Eficacia General del Equipo. Multiplica la disponibilidad, el rendimiento y la calidad. Convierte la velocidad nominal de una máquina en las piezas buenas que una línea realmente produce. Una fábrica que afirma tener plena capacidad pero que funciona al 60 por ciento de OEE no puede entregar el número del folleto\"."
+    a: "OEE significa Efectividad General del Equipo. Multiplica disponibilidad, rendimiento y calidad. Convierte la velocidad nominal de una máquina en las piezas buenas que una línea realmente produce. Una fábrica que afirma tener plena capacidad pero que funciona al 60 por ciento de OEE no puede entregar el número del folleto."
   - q: "¿Qué es la capacidad comprometida?"
-    a: "\"Es la parte de la producción ya prometida a otros clientes. Una planta con 100.000 unidades de capacidad mensual y 95.000 comprometidas tiene sólo 5.000 para usted. Pida ver el cronograma de producción o el trabajo pendiente. La capacidad total significa poco sin capacidad disponible\"."
+    a: "Es la proporción de producción ya prometida a otros clientes. Una planta con 100.000 unidades de capacidad mensual y 95.000 comprometidas tiene solo 5.000 para ti. Solicite ver el cronograma de producción o el trabajo pendiente. La capacidad total significa poco sin capacidad disponible."
   - q: "¿Cómo puede una orden de prueba verificar la capacidad?"
-    a: "\"Una prueba piloto pagada de 500 a 1000 piezas expone el tiempo real del ciclo, la tasa de desperdicio y el tiempo de actividad. Mida las piezas buenas en comparación con los días prometidos. Un proveedor que rechaza una pequeña prueba le está diciendo que su reclamo no se mantendrá\"."
+    a: "Una ejecución piloto paga de 500 a 1000 piezas expone el tiempo de ciclo real, la tasa de desechos y el tiempo de actividad. Mida las piezas buenas con los días prometidos. Un proveedor que rechaza una pequeña prueba le está diciendo que el reclamo no se mantendrá."
   - q: "¿Pueden las facturas de electricidad demostrar la capacidad de la fábrica?"
-    a: "\"Son una pista útil. Una planta que afirma producir las 24 horas del día pero que muestra facturas de energía bajas está funcionando muy por debajo de lo que afirma. Combine los registros de servicios públicos con los recibos de materias primas, los registros de envío y el cronograma en vivo. Ningún documento demuestra la capacidad por sí solo\"."
+    a: "Son una pista útil. Una planta que afirma producir las 24 horas del día pero que muestra facturas de energía bajas está funcionando muy por debajo de lo que afirma. Combine registros de servicios públicos con recibos de materias primas, registros de envío y cronograma en vivo. Ningún documento demuestra la capacidad por sí solo."
   - q: "¿Qué tasa de utilización debo buscar en un proveedor?"
-    a: "\"Muchos compradores prefieren aproximadamente entre el 70 y el 85 por ciento. Eso deja espacio para su pedido y para un mal día. Un proveedor cercano al 100 por ciento no tiene reserva, por lo que un pequeño retraso o un pedido urgente de otra persona retrasará su entrega. Trate el rango como una guía\"."
+    a: "Muchos compradores prefieren aproximadamente entre el 70 y el 85 por ciento. Eso deja espacio para tu pedido y para un mal día. Un proveedor cercano al 100 por ciento no tiene reserva, por lo que un pequeño retraso o un pedido urgente de otra persona retrasará su entrega. Trate el rango como una guía."
   - q: "¿Qué señales de alerta muestran que una afirmación de capacidad es falsa?"
-    a: "\"El mismo número para cada producto, una cotización aceptada sin verificar el cronograma, sin desglose de turnos o tiempo de ciclo, máquinas inactivas sin explicación, una negativa a mostrar el trabajo atrasado y una fábrica que no ejecutará un piloto. Cualquiera de los dos debería detener el pedido\"."
+    a: "El mismo número para cada producto, una cotización aceptada sin verificar el cronograma, sin desglose de turnos o tiempos de ciclo, máquinas inactivas sin explicación, negativa a mostrar el trabajo atrasado y una fábrica que no ejecutará un piloto. Cualquiera de los dos debería detener el pedido."
+
 ---
+
+
 
 Un importador estadounidense aprobó a un proveedor de estampado después de una auditoría limpia. El folleto reclamaba 500.000 ejemplares al mes. El primer pedido de 20.000 soportes se retrasó ocho semanas. La planta tenía una estación de desbarbado por la que pasaban todos. No podía seguir el ritmo y nadie lo había controlado. Existe una auditoría de capacidad de fábrica para detectar exactamente esto. El precio y las muestras le indican lo que un proveedor puede fabricar una vez. La capacidad le indica si pueden producir su volumen, todos los meses, a tiempo. Esta guía le muestra cómo verificar el número en lugar de confiar en él.
 
@@ -38,7 +41,7 @@ La capacidad no es un número para toda una planta. Pertenece a una parte concre
 
 Escribe cuatro cosas antes de preguntarle a alguien cuántas piezas puede hacer. Tu dibujo parcial. Tu volumen mensual. Su estándar de calidad. Tu ventana de entrega. Una fábrica puede tener una gran capacidad para un producto diferente, en una línea que su parte no puede utilizar. Envía esos cuatro detalles con la pregunta. Un proveedor que debe responder frente a un sorteo real te da un número que puedes comprobar. Quien responde antes de leer la especificación está citando una plantilla.
 
-Un comprador pidió capacidad a un fabricante de engranajes y obtuvo "100.000 al mes". Luego preguntó cuántos se aplicaban a su equipo de precisión. La respuesta fue 12.000, porque sólo una línea de molienda podía mantener su tolerancia. Misma fábrica, mismo gerente honesto, número muy diferente. Pregunta por tu parte.
+Un comprador pidió capacidad a un fabricante de engranajes y obtuvo “100.000 al mes”. Luego preguntó cuántos se aplicaban a su equipo de precisión. La respuesta fue 12.000, porque solo una línea de molienda podía mantener su tolerancia. Misma fábrica, mismo gerente honesto, número muy diferente. Pregunta por tu parte.
 
 Ésta es la primera regla de una auditoría de capacidad de una fábrica. Rechace la respuesta general cada vez.
 
@@ -111,7 +114,7 @@ Un importador pidió a un proveedor de Zhejiang que imprimiera la producción de
 
 ## Verificación cruzada con registros y señales
 
-Sólo se pueden preparar documentos. Utilice varias pistas independientes que coincidan.
+Solo se pueden preparar documentos. Utilice varias pistas independientes que coincidan.
 
 - **Facturas de electricidad y agua.** Una planta que afirma funcionar las 24 horas pero que muestra un bajo consumo de energía está funcionando a una fracción de eso.
 - **Recibos de materia prima.** El material entrante debe respaldar la salida que afirma.
@@ -124,7 +127,7 @@ Sólo se pueden preparar documentos. Utilice varias pistas independientes que co
 
 Un comprador en Dubái cotejó las facturas de servicios públicos y las entregas de materias primas de un proveedor de motores. Ambos apuntaron a aproximadamente la mitad de la producción declarada. Dividió el pedido en dos plantas en lugar de depender de una. El plazo de entrega se mantuvo durante un trimestre muy ocupado. Este es el tipo de resultado que no se obtiene en una auditoría de capacidad de fábrica realizada únicamente en papel, porque cada documento que el proveedor decidió enviar era coherente con la afirmación.
 
-Ninguno de estos demuestra la capacidad por sí solo. Juntos forman una imagen. Si la imagen no concuerda con la cita, créala. Nuestra [guía de auditoría remota](https://pepveri.com/es/resources/sourcing-considerations/supplier-verification-factory-audit/virtual-factory-audit-auto-parts/) muestra cómo recolectar gran parte de esto sin volar.
+Ninguno de estos demuestra la capacidad por sí solo. Juntos forman una imagen. Si la imagen no concuerda con la cotización, desconfíe. Nuestra [guía de auditoría remota](https://pepveri.com/es/resources/sourcing-considerations/supplier-verification-factory-audit/virtual-factory-audit-auto-parts/) muestra cómo recolectar gran parte de esto sin volar.
 
 ## Pruébelo con una prueba
 
@@ -150,7 +153,7 @@ Los mismos errores aparecen programa tras programa.
 
 - **Se acepta un número para cada pieza.** La capacidad es específica de la pieza.
 - **Confiar en la velocidad de la placa de identificación.** Ignora todas las pérdidas del mundo real.
-- **Contando todas las máquinas.** Sólo importan las que se ajustan a su pieza.
+- **Contando todas las máquinas.** Solo importan las que se ajustan a su pieza.
 - **Ignorando el cuello de botella.** La estación más lenta marca la línea.
 - **Omitiendo la capacidad comprometida.** La producción disponible es la que puedes comprar.
 - **Pruebas en la temporada tranquila.** Pregunte qué sucede en su punto máximo.
@@ -201,7 +204,7 @@ OEE significa Efectividad General del Equipo. Multiplica disponibilidad, rendimi
 <details>
 <summary>Respuesta</summary>
 
-Es la proporción de producción ya prometida a otros clientes. Una planta con 100.000 unidades de capacidad mensual y 95.000 comprometidas tiene sólo 5.000 para ti. Solicite ver el cronograma de producción o el trabajo pendiente. La capacidad total significa poco sin capacidad disponible.
+Es la proporción de producción ya prometida a otros clientes. Una planta con 100.000 unidades de capacidad mensual y 95.000 comprometidas tiene solo 5.000 para ti. Solicite ver el cronograma de producción o el trabajo pendiente. La capacidad total significa poco sin capacidad disponible.
 
 </details>
 

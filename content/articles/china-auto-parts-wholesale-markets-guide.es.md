@@ -1,6 +1,6 @@
 ---
-title: "Guía de mercados mayoristas de autopartes de China: qué mercado se adapta a sus necesidades de abastecimiento"
-description: "Una guía para el comprador de los mercados mayoristas de autopartes de China. Qué mercados siguen funcionando, qué vende cada uno y cómo comprar piezas usadas, SKU mixtos y componentes para vehículos eléctricos sin perder un viaje."
+title: "Mercados mayoristas de autopartes de China: guía del comprador"
+description: "Guía de los mercados mayoristas de autopartes de China: qué mercados siguen funcionando, qué vende cada uno y cómo comprar SKU mixtos sin perder un viaje."
 lead: "Una guía para el comprador de los mercados mayoristas de autopartes de China. Qué mercados siguen funcionando, qué vende cada uno y cómo comprar piezas usadas, SKU mixtos y componentes para vehículos eléctricos sin perder un viaje."
 layout: "article"
 category: "auto-parts-sourcing-basics"
@@ -27,6 +27,8 @@ faqs:
   - q: "¿Cómo envío piezas compradas en varios mercados?"
     a: "Utilice un reenviador para consolidar. Marque cada caja, solicite embalaje de calidad para exportación y compare el transporte marítimo con las opciones ferroviarias. Una lista de embalaje mantiene bajos los costos y los errores."
 ---
+
+
 
 Los mercados mayoristas de autopartes de China no son lo que eran hace cinco años. Algunos de los nombres más famosos han desaparecido. Otros se mudaron a nuevos distritos. Un comprador que sigue una antigua publicación de blog sobre los mercados mayoristas de autopartes de China puede terminar en un lote vacío.
 
@@ -58,7 +60,7 @@ La transparencia de precios añade una cuarta presión. Según se informa, alred
 
 El resultado es un mercado en movimiento, no un mercado en colapso. El comercio todavía ocurre. Simplemente se mueve.
 
-Algunos mercados mayoristas de autopartes de China se están adaptando. Shiyan Auto Parts City mantuvo a más de 1.000 comerciantes y puso al 70% de ellos en línea. Las ventas en línea ahora superan los 6 mil millones de CNY al año. Otros mercados agregaron diseños de "tienda frontal, almacén trasero", donde el stand es una sala de exposición y el stock real se encuentra cerca. El Wufangtianya de Beijing funciona de esta manera. Usted inspecciona una muestra por adelantado y luego el vendedor retira la pieza de un almacén al otro lado de la ciudad.
+Algunos mercados mayoristas de autopartes de China se están adaptando. Shiyan Auto Parts City mantuvo a más de 1.000 comerciantes y puso al 70% de ellos en línea. Las ventas en línea ahora superan los 6 mil millones de CNY al año. Otros mercados agregaron diseños de “tienda frontal, almacén trasero”, donde el stand es una sala de exposición y el stock real se encuentra cerca. El Wufangtianya de Beijing funciona de esta manera. Usted inspecciona una muestra por adelantado y luego el vendedor retira la pieza de un almacén al otro lado de la ciudad.
 
 Ese modelo conserva la mejor parte del mercado (toca una parte, hace una pregunta, queda con un contacto) y al mismo tiempo reduce la carga del alquiler. Es por eso que los mercados mayoristas de repuestos para automóviles de China, bien administrados, todavía superan a los sitios web que venden repuestos no estándar. Un sitio web no puede decirle que un soporte está roto. Una cabina puede.
 
@@ -80,7 +82,7 @@ Aquí es donde los mercados mayoristas de autopartes de China ganan a las fábri
 
 Predominan las piezas de desgaste: filtros, pastillas de freno, correas, bombillas, limpiaparabrisas. La cantidad mínima de pedido es baja porque ya existe stock. Pregunte cómo cambia el precio en 50, 100 y 500 piezas. Los niveles de volumen mueven el número más que el regateo.
 
-El propietario de una cadena de reparaciones de Dubai caminó una vez por un edificio en Guangzhou durante una mañana. Recogió once citas. Escogió tres proveedores y envió un contenedor. Ese es el mercado en su máxima expresión.
+El propietario de una cadena de reparaciones de Dubai caminó una vez por un edificio en Guangzhou durante una mañana. Recogió once cotizaciones. Escogió tres proveedores y envió un contenedor. Ese es el mercado en su máxima expresión.
 
 ### Vehículos comerciales y repuestos pesados.
 
@@ -96,7 +98,7 @@ En su lugar, obtenga componentes para vehículos eléctricos de grupos industria
 
 ## Los principales mercados de un vistazo
 
-Utilice esta tabla para filtrar los mercados mayoristas de autopartes de China, no para clasificarlos. "Nuevo" significa piezas nuevas. "Usado" significa stock desmantelado.
+Utilice esta tabla para filtrar los mercados mayoristas de autopartes de China, no para clasificarlos. “Nuevo” significa piezas nuevas. “Usado” significa stock desmantelado.
 
 | Mercado | Ciudad | Fortaleza principal | Nuevo / Usado | MOQ típico | Lo mejor para |
 |---|---|---|---|---|---|
@@ -136,7 +138,7 @@ Esta es la regla que aplicamos en nuestro [proceso de investigación de proveedo
 
 Nunca compre desde la primera cotización. Los precios varían entre un 20% y un 40% dentro de un edificio del mercado de autopartes.
 
-Haga la misma pregunta en tres stands: "¿Cuál es el precio de 50, 100 y 500 piezas?" Escribe las respuestas. La brecha entre niveles le indica quién tiene acciones reales y quién simplemente está retransmitiendo.
+Haga la misma pregunta en tres stands: “¿Cuál es el precio de 50, 100 y 500 piezas?” Escribe las respuestas. La brecha entre niveles le indica quién tiene acciones reales y quién simplemente está retransmitiendo.
 
 Un comprador nos dijo una vez que ahorró un 18% en pastillas de freno simplemente pidiendo el nivel de 100 piezas en lugar del de 50 piezas. No regateó en absoluto. Cambió la pregunta sobre la cantidad.
 
@@ -154,7 +156,7 @@ La mayoría de los compradores pierden el tiempo porque tratan los mercados mayo
 
 ### Prepárate antes de volar
 
-Envíe su lista de piezas a tres puestos con una semana de antelación. Pídale a cada uno que confirme existencias y cotice una banda de precios. Reserva los que respondan. Un vendedor que responde con números reales merece tu vuelo. Quien sólo dice "ven a visitarnos" no lo es.
+Envíe su lista de piezas a tres puestos con una semana de antelación. Pídale a cada uno que confirme existencias y cotice una banda de precios. Reserva los que respondan. Un vendedor que responde con números reales merece tu vuelo. Quien solo dice “ven a visitarnos” no lo es.
 
 Contrate un intérprete que conozca las partes, no los asuntos generales. Un buen intérprete conoce la diferencia entre una bomba de agua y una carcasa de bomba de agua. Ese conocimiento salva un día.
 
@@ -269,8 +271,8 @@ Utilice un reenviador para consolidar. Marque cada caja, solicite embalaje de ca
 </details>
 
 ## Recursos relacionados
-- [Ruedas forjadas versus ruedas fundidas: diferencias y abastecimiento en China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/forged-vs-cast-wheels-sourcing-china/): evalúe la construcción de las ruedas.
-- [Piezas de automóvil de fibra de carbono versus fibra de vidrio: diferencias visuales y de calidad](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-vs-fiberglass-auto-parts-differences/): distinga el carbono de la fibra de vidrio.
+- [Ruedas forjadas frente a ruedas fundidas: diferencias y abastecimiento en China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/forged-vs-cast-wheels-sourcing-china/): evalúe la construcción de las ruedas.
+- [Piezas de automóvil de fibra de carbono frente a fibra de vidrio: diferencias visuales y de calidad](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-vs-fiberglass-auto-parts-differences/): distinga el carbono de la fibra de vidrio.
 - [Piezas de automóvil de fibra de carbono: preimpregnado, laminado húmedo y carbón seco](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-auto-parts-prepreg-wet-layup-dry-carbon/): en qué se diferencian los tres procesos de carbono.
 - [Piezas de automóvil mecanizadas CNC: abastecimiento en China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/cnc-machined-auto-parts-sourcing-china/): cómo obtener piezas mecanizadas personalizadas.
 - [Abastecimiento de repuestos para automóviles en China: niveles de calidad y errores](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/): indique el grado antes de comprar.
@@ -285,16 +287,16 @@ Utilice un reenviador para consolidar. Marque cada caja, solicite embalaje de ca
 - [Diferencias entre fábrica, comerciante, distribuidor y mayorista](https://pepveri.com/es/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/): qué tipo de proveedor se adapta a su pedido.
 - [Datos y tendencias de exportación de autopartes de China 2026](https://pepveri.com/es/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-export-data-trends/): los números decodificados para los compradores.
 - [Cómo encontrar proveedores confiables de autopartes en China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/find-reliable-auto-parts-suppliers/): el proceso completo de descubrimiento e investigación de proveedores.
-- [Mercados de fibra de carbono versus fábricas especializadas](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/carbon-fiber-markets-vs-factories/): qué ruta de abastecimiento encaja.
+- [Mercados de fibra de carbono frente a fábricas especializadas](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/carbon-fiber-markets-vs-factories/): qué ruta de abastecimiento encaja.
 - [Clústeres de fibra de carbono y autopartes compuestas de China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/carbon-fiber-auto-parts-clusters/): fibra, modificación y piezas estructurales.
-- [OEM versus mercado de repuestos versus repuestos de automóviles usados](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/oem-aftermarket-used-auto-parts/): tres categorías, tres métodos de abastecimiento.
+- [OEM frente a mercado de repuestos frente a repuestos de automóviles usados](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/oem-aftermarket-used-auto-parts/): tres categorías, tres métodos de abastecimiento.
 - [Riesgos comunes en el abastecimiento de autopartes y cómo ayuda un agente](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/): evite estafas y envíos defectuosos.
 - [Visite los mercados y fábricas de autopartes de China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/): planifique su viaje de abastecimiento en persona.
 
 - [Descripción general de los clústeres industriales de autopartes de China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-industrial-clusters/): el mapa nacional completo.
 - [Mercados mayoristas de autopartes de Guangzhou](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangzhou-wholesale-auto-parts-markets/): una ruta de compra de tres días.
 - [Centros de autopartes de Guangdong](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangdong-auto-parts-hubs/) — Guangzhou, Foshan y Shenzhen.
-- [Clúster de posventa de Wenzhou y Rui'an](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/): piezas de desgaste a escala.
+- [Clúster de posventa de Wenzhou y Rui’an](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/): piezas de desgaste a escala.
 - [Paneles de carrocería y piezas de choque de Changzhou](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/changzhou-auto-parts-hub/) — Piezas de carrocería de calidad OEM.
 - [Abastecimiento de moldes de Ningbo y Yuyao](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/ningbo-yuyao-mold-sourcing/): la ruta de las herramientas.
 - [Clúster de autopartes de Taizhou](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/taizhou-auto-parts-cluster/): motores y motocicletas.

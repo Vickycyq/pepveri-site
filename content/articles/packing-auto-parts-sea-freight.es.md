@@ -11,28 +11,31 @@ date: "2026-12-12"
 draft: false
 faqs:
   - q: "¿Por qué las autopartes necesitan un embalaje especial para el transporte marítimo?"
-    a: "\"Un contenedor pasa entre 25 y 40 días de cambios de temperatura, humedad superior al 70%, condensación y vibraciones constantes. Los embalajes que funcionan en un camión a menudo fallan en el mar. El cartón ondulado puede perder aproximadamente la mitad de su resistencia a la compresión con una humedad elevada\"."
+    a: "Un contenedor atraviesa de 25 a 40 días de cambios de temperatura, humedad superior al 70%, condensación y vibración constante. Los embalajes que funcionan en un camión suelen fallar en el mar. El cartón ondulado puede perder aproximadamente la mitad de su resistencia a la compresión con mucha humedad."
   - q: "¿Qué es la NIMF 15 y la necesito?"
-    a: "\"Es el estándar internacional para el embalaje de madera. Las cajas, paletas y material de estiba de madera maciza deben recibir un tratamiento térmico a 56°C durante 30 minutos y llevar el sello IPPC. La madera que no cumpla con las normas puede ser rechazada o fumigada a su cargo\"."
-  - q: "¿Cómo puedo evitar que las piezas de automóvil se oxiden en un contenedor?"
-    a: "\"Utilice tres capas juntas: papel o película VCI cerca de la superficie metálica, una barrera contra la humedad alrededor de la pieza y un desecante dentro del recinto. El aceite por sí solo no es suficiente en un viaje largo por mar y los flejes de acero pueden provocar óxido\"."
-  - q: "¿Qué es la lluvia de contenedores y cómo puedo prevenirla?"
-    a: "\"Es condensación que se forma cuando un contenedor se enfría por la noche y la humedad del aire gotea sobre la carga. Contrólela con desecante, carga seca, barreras contra la humedad y tarjetas indicadoras de humedad. Un contenedor de 40 pies a menudo necesita de 12 a 14 kg de desecante de cloruro de calcio\"."
+    a: "Es el estándar internacional para embalajes de madera. Las cajas, paletas y material de estiba de madera maciza deben recibir un tratamiento térmico a 56°C durante 30 minutos y llevar el sello IPPC. La madera que no cumpla las normas podrá ser rechazada o fumigada a su cargo."
+  - q: "¿Cómo evito que las piezas de automóvil se oxiden en un contenedor?"
+    a: "Utilice tres capas juntas: papel o película VCI cerca de la superficie metálica, una barrera contra la humedad alrededor de la pieza y un desecante dentro del gabinete. El petróleo por sí solo no es suficiente en un largo viaje por mar y los flejes de acero pueden provocar oxidación."
+  - q: "¿Qué es la lluvia de contenedores y cómo la evito?"
+    a: "Es la condensación que se forma cuando un contenedor se enfría por la noche y la humedad del aire gotea sobre la carga. Controlarlo con desecante, carga seca, barreras de humedad y tarjetas indicadoras de humedad. Un contenedor de 40 pies suele necesitar de 12 a 14 kg de desecante de cloruro de calcio."
   - q: "¿Puedo reclamar una indemnización si se daña el embalaje?"
-    a: "\"A menudo sólo en parte. Los transportistas y las aseguradoras excluyen el embalaje insuficiente, y la responsabilidad suele tener un límite por paquete, por ejemplo, 666,67 DEG según las normas pertinentes. Una pieza de alto valor dañada por un embalaje deficiente puede dejarle a usted con la mayor parte de la pérdida\"."
+    a: "A menudo solo en parte. Los transportistas y aseguradores excluyen el embalaje insuficiente y la responsabilidad suele tener un límite por bulto, por ejemplo, 666,67 DEG según las normas pertinentes. Una pieza de alto valor dañada por un embalaje deficiente puede ocasionarle la mayor parte de la pérdida."
   - q: "Caja, cajón o palet, ¿cuál debo utilizar?"
-    a: "\"Las piezas ligeras de menos de 15 kg pueden viajar en cajas de cartón resistentes. Los componentes electrónicos frágiles necesitan espuma y protección antiestática. Las unidades pesadas de más de 150 libras necesitan cajas ISPM 15 con refuerzo interno. Los pedidos a granel se envían en palés con envoltura elástica\"."
+    a: "Las piezas ligeras de menos de 15 kg pueden viajar en cajas de cartón resistentes. Los dispositivos electrónicos frágiles necesitan espuma y protección antiestática. Las unidades pesadas de más de 150 libras necesitan cajas ISPM 15 con refuerzo interno. Los pedidos a granel van sobre palés con film plástico."
   - q: "¿Cuánto desecante necesito?"
-    a: "\"Depende del tamaño del contenedor y de la duración del viaje. Un contenedor de 20 pies normalmente usa de 6 a 8 kg de cloruro de calcio; uno de 40 pies usa de 12 a 14 kg. Coloque postes en las paredes y bolsas encima de la carga, y agregue tarjetas de humedad dentro de los paquetes sellados\"."
+    a: "Depende del tamaño del contenedor y de la duración del viaje. Un contenedor de 20 pies suele utilizar de 6 a 8 kg de cloruro de calcio; uno de 40 pies usa de 12 a 14 kg. Coloque postes en las paredes y bolsas encima de la carga, y agregue tarjetas de humedad dentro de paquetes sellados."
   - q: "¿Qué debo decirle a mi proveedor sobre el embalaje antes de la producción?"
-    a: "\"Especifique el método de embalaje en la orden de compra, exija madera NIMF 15 cuando se utilice, solicite fotografías durante el embalaje y vincule el pago final a una inspección del embalaje. Una especificación que se deja verbalmente es una especificación que no se puede reclamar\"."
+    a: "Especifique el método de embalaje en la orden de compra, exija madera NIMF 15 cuando se utilice, solicite fotografías en el momento del embalaje y vincule el pago final a una inspección del embalaje. Una especificación que se deja verbalmente es una especificación que no puedes reclamar."
   - q: "¿Cómo reviso el embalaje sin visitar la fábrica?"
-    a: "\"Solicite un video en vivo de la línea de empaque, fotografías del interior de la caja antes de cerrarla, el desecante y el VCI utilizados, y el sello IPPC. Nuestra guía de auditoría virtual muestra cómo realizar esa verificación\"."
+    a: "Solicite un video en vivo de la línea de empaque, fotografías del interior de la caja antes de cerrarla, el desecante y VCI utilizados y el sello IPPC. Nuestra guía de auditoría virtual muestra cómo realizar esa verificación."
+
 ---
+
+
 
 Un importador de Rotterdam abrió un contenedor y encontró una carcasa de diferencial con una oreja de montaje rota. La caja parecía sólida cuando la fábrica envió las fotos. Los flejes de acero rozaron una esquina, la pieza de fundición se desplazó con el balanceo del barco y la pieza por valor de 1.850 dólares se convirtió en chatarra. El transportista citó el embalaje como causa y se negó. La aseguradora citó la misma cláusula. La oferta de acuerdo ascendía a 666,67 DEG, unos 900 dólares, e incluso eso requería lucha.
 
-Empacar autopartes para transporte marítimo no es un ejercicio de cinta adhesiva y plástico de burbujas. Es ingeniería de riesgos. El contenedor hará cosas específicas con su carga durante 25 a 40 días, y la documentación que usted firme decidirá quién paga y cuándo lo hace. Esta guía cubre ambas mitades: cómo empacar y cómo las reglas de reclamo dan forma a lo que realmente significa "suficientemente bueno".
+Empacar autopartes para transporte marítimo no es un ejercicio de cinta adhesiva y plástico de burbujas. Es ingeniería de riesgos. El contenedor hará cosas específicas con su carga durante 25 a 40 días, y la documentación que usted firme decidirá quién paga y cuándo lo hace. Esta guía cubre ambas mitades: cómo empacar y cómo las reglas de reclamo dan forma a lo que realmente significa “suficientemente bueno”.
 
 ## Lo que realmente hace un contenedor a su embalaje
 
@@ -62,7 +65,7 @@ Imagínese un ensamblaje de precisión de 2000 dólares, un paquete, dañado por
 
 Esa asimetría es todo el argumento. El embalaje no es una línea de costes que se optimice. Es la única parte del riesgo de tránsito que usted controla totalmente.
 
-### Cómo debe ser un "embalaje adecuado"
+### Cómo debe ser un “embalaje adecuado”
 
 Las aduanas y los inspectores aplican una prueba aproximada: ¿un transportista razonable, conociendo la carga y la ruta, la habría embalado de esta manera? En la práctica, eso significa un método documentado, materiales adecuados al peso y sujeción interna para que la pieza no pueda moverse. Una especificación escrita en la orden de compra convierte una decisión tomada en un hecho. Sin él, cada disputa se convierte en una discusión que se pierde con la experiencia.
 
@@ -72,7 +75,7 @@ Un buen embalaje de exportación para autopartes aborda cuatro riesgos a la vez.
 
 | Dimensión | Principal fuente de riesgo | Acción central | Fallo típico |
 |---|---|---|---|
-| Humedad | 70–95% HR, lluvia de contenedores, carga húmeda | Película barrera, desecante, contenedor seco. | Floración de óxido, moho, etiquetas disueltas. |
+| Humedad | 70–95% HR, lluvia de contenedores, carga húmeda | Película barrera, desecante, contenedor seco. | Floración de óxido, molde, etiquetas disueltas. |
 | Choque y vibración | Movimiento del barco, manejo, tramos por carretera. | Bloqueo de espuma, suspensión, sin espacio libre. | Piezas de fundición agrietadas, soportes doblados, superficies irritadas |
 | Corrosión | Humedad más acero desnudo, metales mixtos | Papel o película VCI, aceite, sin flejes de acero. | Cojinetes agarrotados, caras mecanizadas picadas |
 | Apilado y carga | Peso arriba, rollo de contenedor | Cajas de cartón, tableros de borde, plan de carga clasificados | Capa inferior aplastada, palet colapsado |
@@ -103,7 +106,7 @@ No existe una caja universal. Haga coincidir el paquete con el peso, la fragilid
 
 ### La especificación de embalaje que pertenece a la orden de compra.
 
-Escríbalo como una instrucción, no como un deseo. "Una unidad por caja, espuma de 30 mm en todas las caras, sin movimiento libre cuando se agita, caja marcada con el número de pieza y el peso bruto". Luego agregue las reglas de la caja y el tratamiento de la madera. Una fábrica seguirá unas especificaciones escritas porque también les protege en caso de disputa.
+Escríbalo como una instrucción, no como un deseo. “Una unidad por caja, espuma de 30 mm en todas las caras, sin movimiento libre cuando se agita, caja marcada con el número de pieza y el peso bruto”. Luego agregue las reglas de la caja y el tratamiento de la madera. Una fábrica seguirá unas especificaciones escritas porque también les protege en caso de disputa.
 
 ## NIMF 15: La regla de las cajas de madera que puede rechazar un contenedor
 
@@ -121,7 +124,7 @@ Un comprador que enviaba soportes de aluminio mecanizados en una caja de pino si
 
 La madera diseñada está exenta: la madera contrachapada, OSB, tableros de partículas y MDF se tratan como procesados ​​y no necesitan marca IPPC, siempre que no contengan componentes de madera maciza. Las cajas de plástico y los paneles alveolares de alta resistencia también están exentos. Si su proveedor fabrica cajas de madera contrachapada y una plataforma de madera contrachapada, se salta la NIMF 15 por completo y, a menudo, obtiene una caja más liviana y consistente.
 
-Pregunte cuál usan antes de la producción. "Siempre utilizamos madera" no es una respuesta. La [guía de clasificación HS](https://pepveri.com/es/resources/sourcing-considerations/incoterms-landed-cost-payment/hs-code-carbon-fiber-auto-parts/) es un recordatorio útil de que los materiales de embalaje también pueden cambiar la forma en que se declara un envío, especialmente cuando la madera o los materiales compuestos dominan la carga.
+Pregunte cuál usan antes de la producción. “Siempre utilizamos madera” no es una respuesta. La [guía de clasificación HS](https://pepveri.com/es/resources/sourcing-considerations/incoterms-landed-cost-payment/hs-code-carbon-fiber-auto-parts/) es un recordatorio útil de que los materiales de embalaje también pueden cambiar la forma en que se declara un envío, especialmente cuando la madera o los materiales compuestos dominan la carga.
 
 ## Lluvia de Contenedores: Desecantes, Barreras y VCI
 
@@ -137,7 +140,7 @@ Se lucha en tres frentes a la vez: eliminar la fuente de humedad, ralentizar la 
 
 ### El sistema VCI de tres partes
 
-El inhibidor de corrosión volátil no es un recubrimiento. Libera moléculas que se depositan en el metal y retardan la oxidación. Sólo funciona dentro de un recinto, por eso se presenta como sistema:
+El inhibidor de corrosión volátil no es un recubrimiento. Libera moléculas que se depositan en el metal y retardan la oxidación. Solo funciona dentro de un recinto, por eso se presenta como sistema:
 
 1. **papel o película VCI** envuelto a unos 30 cm de la superficie metálica desnuda.
 2. **Una bolsa de barrera o una caja de cartón forrada** que retiene el vapor alrededor de la pieza.
@@ -239,7 +242,7 @@ Es la condensación que se forma cuando un contenedor se enfría por la noche y 
 <details>
 <summary><strong>5. ¿Puedo reclamar una indemnización si se daña el embalaje?</strong></summary>
 
-A menudo sólo en parte. Los transportistas y aseguradores excluyen el embalaje insuficiente y la responsabilidad suele tener un límite por bulto, por ejemplo, 666,67 DEG según las normas pertinentes. Una pieza de alto valor dañada por un embalaje deficiente puede ocasionarle la mayor parte de la pérdida.
+A menudo solo en parte. Los transportistas y aseguradores excluyen el embalaje insuficiente y la responsabilidad suele tener un límite por bulto, por ejemplo, 666,67 DEG según las normas pertinentes. Una pieza de alto valor dañada por un embalaje deficiente puede ocasionarle la mayor parte de la pérdida.
 
 </details>
 

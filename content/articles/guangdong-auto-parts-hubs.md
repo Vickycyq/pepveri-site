@@ -1,7 +1,7 @@
 ---
-title: "Guangdong Auto Parts Hubs: Guangzhou, Foshan & Shenzhen"
-description: "Guangzhou, Foshan and Shenzhen are three different auto parts markets. Learn what each hub makes, real MOQ ranges, and how to source EV, electronics and modification parts."
-lead: "Guangzhou, Foshan and Shenzhen are three different auto parts markets. Learn what each hub makes, real MOQ ranges, and how to source EV, electronics and modification parts."
+title: "Guangdong Auto Parts Suppliers: Guangzhou, Foshan, Shenzhen"
+description: "Guangdong auto parts suppliers in Guangzhou, Foshan and Shenzhen: what each hub makes, real MOQ ranges, and how to source EV and modification parts."
+lead: "Guangdong auto parts suppliers in Guangzhou, Foshan and Shenzhen: what each hub makes, real MOQ ranges, and how to source EV and modification parts."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "China Auto Parts Sourcing Basics"

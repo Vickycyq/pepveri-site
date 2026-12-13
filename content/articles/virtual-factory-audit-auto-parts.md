@@ -1,7 +1,7 @@
 ---
-title: "Virtual Factory Audit for Auto Parts: What to Check Without Visiting China"
-description: "Audit an auto parts supplier without flying to China. A live walk script, document cross-checks, red flags and when to add a third-party inspector."
-lead: "Audit an auto parts supplier without flying to China. A live walk script, document cross-checks, red flags and when to add a third-party inspector."
+title: "Virtual Factory Audit for Auto Parts Without Visiting China"
+description: "Virtual factory audit for auto parts: a live walk script, document cross-checks, red flags and when to add a third-party inspector."
+lead: "Virtual factory audit for auto parts: a live walk script, document cross-checks, red flags and when to add a third-party inspector."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Sourcing Considerations"

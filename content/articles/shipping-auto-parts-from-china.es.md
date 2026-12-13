@@ -1,6 +1,6 @@
 ---
 title: "Envío de autopartes desde China: opciones de transporte para importadores"
-description: "¿Marítimo, aéreo, LCL, FCL o ferrocarril? Compare el costo, el tiempo de tránsito y el peso facturable de las autopartes enviadas desde China, con ejemplos de tarifas de 2026."
+description: "Envío de autopartes desde China: marítimo, aéreo, LCL, FCL y ferrocarril comparados por coste, plazo y peso facturable, con ejemplos de tarifas de 2026."
 lead: "¿Marítimo, aéreo, LCL, FCL o ferrocarril? Compare el costo, el tiempo de tránsito y el peso facturable de las autopartes enviadas desde China, con ejemplos de tarifas de 2026."
 layout: "article"
 category: "sourcing-considerations"
@@ -10,37 +10,40 @@ weight: 50
 date: "2026-12-12"
 draft: false
 faqs:
-  - q: "¿Cuál es la forma más económica de enviar autopartes desde China?"
-    a: "\"Para pedidos de más de un metro cúbico que no son urgentes, el transporte marítimo LCL suele ser más barato: aproximadamente entre 35 y 180 dólares por metro cúbico, dependiendo de la ruta y la temporada. Un contenedor completo se vuelve más barato por unidad por encima de 12 a 15 metros cúbicos. El avión cuesta mucho más por kilo, pero llega en días\"."
-  - q: "¿Cuánto tarda el transporte marítimo de piezas de automóvil desde China?"
-    a: "\"De puerto a puerto, alrededor de 18 a 25 días a la costa oeste de EE. UU. y de 30 a 40 días a la costa este. Puerta a puerta agrega aproximadamente de cinco a diez días para el despacho y la entrega local. La temporada alta y la congestión portuaria pueden agregar más\"."
+  - q: "¿Cuál es la forma más barata de enviar autopartes desde China?"
+    a: "Para pedidos de más de un metro cúbico que no son urgentes, el transporte marítimo LCL suele ser más barato, entre 35 y 180 dólares por CBM, según la ruta y la temporada. Un contenedor lleno se vuelve más barato por unidad por encima de 12 a 15 CBM. El avión cuesta mucho más por kilo pero llega en días."
+  - q: "¿Cuánto tiempo tarda el transporte marítimo desde China para las piezas de automóviles?"
+    a: "De puerto a puerto, entre 18 y 25 días hasta la costa oeste de EE. UU. y entre 30 y 40 días hasta la costa este. Puerta a puerta agrega aproximadamente de cinco a diez días para el despacho y la entrega local. La temporada alta y la congestión portuaria pueden añadir más."
   - q: "¿Cuándo debo utilizar el transporte aéreo para autopartes?"
-    a: "\"Cuando el envío es pequeño, urgente o de alto valor por kilo. Unos 80 kg de sensores pueden volar por unos cientos de dólares en aproximadamente una semana. Si un desabastecimiento para una línea de reparación, el flete es más barato que las ventas perdidas\"."
+    a: "Cuando el envío sea pequeño, urgente o de alto valor por kilo. Alrededor de 80 kg de sensores pueden volar por unos cientos de dólares en aproximadamente una semana. Si un desabastecimiento detiene una línea de reparación, el flete es más barato que las ventas perdidas."
   - q: "¿Qué es el peso facturable y por qué es importante?"
-    a: "\"Los transportistas facturan el mayor entre el peso real y el peso volumétrico. El aire usa aproximadamente 1 CBM equivale a 167 kg; el mar usa 1 CBM equivale a 1.000 kg. Las piezas de automóviles densas, como las pastillas de freno, se facturan por peso real, por lo que el embalaje y la densidad determinan el precio\"."
-  - q: "LCL o FCL, ¿cómo decido?"
-    a: "\"Utilice LCL por debajo de 12 a 15 CBM y pague sólo por el espacio que utilice. Por encima de eso, un contenedor lleno suele ser más barato por unidad y evita retrasos en la consolidación. FCL también reduce la manipulación, lo cual es importante para las piezas compuestas frágiles\"."
-  - q: "¿Debo enviar DDP o encargarme yo mismo de la aduana?"
-    a: "\"DDP da un precio y transfiere el despacho al vendedor o transportista, pero confirma quién es el importador registrado y que el precio de los aranceles se fija a las tasas actuales. Bajo FOB o CIF usted controla al corredor pero maneja la entrada\"."
+    a: "Los transportistas facturan el mayor entre el peso real y el peso volumétrico. El aire utiliza aproximadamente 1 CBM equivale a 167 kg; mar utiliza 1 CBM equivale a 1.000 kg. Las piezas de automóviles densas, como las pastillas de freno, se facturan por peso real, por lo que el embalaje y la densidad determinan el precio."
+  - q: "LCL o FCL, ¿cómo lo decido?"
+    a: "Utilice LCL por debajo de 12 a 15 CBM y pague solo por el espacio que utilice. Por encima de eso, un contenedor lleno suele ser más económico por unidad y evita retrasos en la consolidación. FCL también reduce la manipulación, lo cual es importante para las piezas compuestas frágiles."
+  - q: "¿Debo enviar DDP o manejar la aduana yo mismo?"
+    a: "DDP proporciona un precio y traslada la autorización al vendedor o transportista, pero confirma quién es el importador registrado y que el precio de los derechos se aplica a las tasas actuales. Bajo FOB o CIF usted controla al corredor pero maneja la entrada."
   - q: "¿Cómo envío baterías de litio o bolsas de aire en un pedido de autopartes?"
-    a: "\"Se trata de mercancías peligrosas. Necesitan documentación ONU 38.3 para pilas de litio, declaraciones correctas y un transportista certificado para esa clase. Nunca las mezcle en un contenedor estándar sin avisar al transportista\"."
+    a: "Estas son mercancías peligrosas. Necesitan documentación ONU 38.3 para celdas de litio, declaraciones correctas y un transportista certificado para la clase. Nunca los mezcle en un recipiente estándar sin avisar al transportista."
   - q: "¿Por qué retuvieron mi contenedor en el puerto?"
-    a: "\"Las causas comunes son una clasificación HS incorrecta, documentos faltantes, un examen aleatorio o una tarifa impaga. El almacenamiento y la detención pueden costar entre 100 y 300 dólares por día. La documentación precisa antes de la salida es más barata que arreglarla a la llegada\"."
-  - q: "¿Cómo puedo comparar dos cotizaciones de transporte de manera justa?"
-    a: "\"Pregunte si cada cotización incluye cargos de origen, cargos de destino, recargos, seguro y entrega. Compare la cifra total con un sello de fecha, porque las tarifas varían según la temporada y los precios del combustible\"."
+    a: "Las causas más comunes son una clasificación HS incorrecta, documentos faltantes, un examen aleatorio o una tarifa impaga. El almacenamiento y la detención pueden costar entre 100 y 300 dólares al día. La documentación precisa antes de la salida es más barata que arreglarla a la llegada."
+  - q: "¿Cómo comparo dos cotizaciones de flete de manera justa?"
+    a: "Pregunta si cada cotización incluye cargos de origen, cargos de destino, recargos, seguros y entrega. Compare la cifra total con un sello de fecha, porque las tarifas varían según la temporada y los precios del combustible."
+
 ---
+
+
 
 Un comprador en Houston pidió 1,2 CBM de pastillas y filtros de freno. Su transportista cotizó 70 dólares por el trayecto marítimo. El avión habría costado 2.800 dólares. Se hizo a la mar, el barco giró dos veces y el cargamento aterrizó en la sexta semana. Para entonces, su cuenta de flota más grande la había comprado a otra persona. Su siguiente pedido fue aéreo y le costó 2.300 dólares más que la opción marítima, que seguía siendo más barata que la cuenta que perdió.
 
-Ésa es la forma real del envío de autopartes desde China. La pregunta nunca es "cuál es la tarifa más barata". Es "lo que me cuesta un día de retraso y qué modo se ajusta a este orden". Las tarifas de esta guía son rangos de planificación recopilados a finales de 2026. Trátelos como un punto de partida para una conversación con un transportista, no como un precio cotizable.
+Ésa es la forma real del envío de autopartes desde China. La pregunta nunca es “cuál es la tarifa más barata”. Es “lo que me cuesta un día de retraso y qué modo se ajusta a este orden”. Las tarifas de esta guía son rangos de planificación recopilados a finales de 2026. Trátelos como un punto de partida para una conversación con un transportista, no como un precio cotizable.
 
 ## La cotización del flete no es el costo de envío
 
-El número de un transportista suele cubrir una pierna. El movimiento completo tiene cuatro partes: cargos de origen en China, flete internacional, cargos de destino en su puerto y la entrega más entrada en aduana. Una cita que solo dice "$70" responde a la segunda parte.
+El número de un transportista suele cubrir una pierna. El movimiento completo tiene cuatro partes: cargos de origen en China, flete internacional, cargos de destino en su puerto y la entrega más entrada en aduana. Una cotización que solo dice “$70” responde a la segunda parte.
 
 El resto llega más tarde como factura aparte. Así es como una cotización marítima de $70 se convierte en $600 en manejo de terminal, tarifas de documentos y transporte por carretera. Nuestra guía de [Incoterms para la importación de autopartes](https://pepveri.com/es/resources/sourcing-considerations/incoterms-landed-cost-payment/incoterms-for-auto-parts-import/) explica quién está enganchado en cada línea. Este artículo se centra en las opciones físicas: qué modo, cómo se factura y cuánto tiempo lleva.
 
-Dos hábitos mantienen las citas honestas. Solicite una cifra total en la puerta de su almacén y solicite la fecha de vigencia de la tarifa. Las tarifas al contado del océano varían semanalmente. Una cita de hace seis semanas es historia. Obtenga esas dos respuestas y el envío de autopartes desde China se convertirá en una comparación en lugar de una negociación.
+Dos hábitos mantienen las cotizaciones honestas. Solicite una cifra total en la puerta de su almacén y solicite la fecha de vigencia de la tarifa. Las tarifas al contado del océano varían semanalmente. Una cotización de hace seis semanas ya no sirve. Obtenga esas dos respuestas y el envío de autopartes desde China se convertirá en una comparación en lugar de una negociación.
 
 ### ¿Por qué las autopartes se encuentran en un incómodo lugar intermedio?
 
@@ -56,7 +59,7 @@ Hay cinco opciones realistas para un importador comercial. Cada uno tiene un ran
 | Transporte aéreo | $ 5 a 10 por kg | 5 a 10 días | 30–300 kg, alto valor por kilo |
 | LCL de mar | $35-180 por metro cúbico | 30–45 días | 1 a 12 metros cúbicos |
 | Mar FCL | $1,500–5,500 por 20 pies | 25 a 40 días | Por encima de 12 a 15 CBM |
-| Ferrocarril China-Europa | Precio por contenedor o CBM | 15–25 días | Sólo Europa, destinos de interior |
+| Ferrocarril China-Europa | Precio por contenedor o CBM | 15–25 días | Solo Europa, destinos de interior |
 
 El transporte aéreo a mediados de octubre de 2026 costaba entre 39 y 50 RMB por kilo desde China, aproximadamente entre 5,90 y 7,50 dólares, según los mismos informes semanales de mercado que rastrean las tarifas al contado en el océano. Se trata de una banda de planificación, no de una tarifa de contrato.
 
@@ -107,7 +110,7 @@ Los compradores maduros no eligen un modo una sola vez. Pusieron un gatillo. Cua
 
 El aire no ayuda con mercancías peligrosas que carecen de papeleo, y no ayuda con una pieza que está mal. Cualquier cosa que tenga celdas de litio, bolsas de aire o amortiguadores presurizados necesita una clase declarada y un transportista que se encargue de ello. La [guía de abastecimiento de autopartes para vehículos eléctricos](https://pepveri.com/es/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/) cubre esos envíos en detalle.
 
-## Transporte marítimo: LCL vs FCL y el punto de equilibrio
+## Transporte marítimo: LCL frente a FCL y el punto de equilibrio
 
 Por debajo de cierto volumen, compartes un contenedor. Encima, alquilas uno. Para el envío de autopartes desde China, el crossover ocupa entre 12 y 15 CBM en la mayoría de los carriles de EE. UU. y se mueve con la tarifa al contado.
 
@@ -171,7 +174,7 @@ Haga un presupuesto antes de comparar cotizaciones, o la comparación no tendrá
 
 | Costo | rango típico | Notas |
 |---|---|---|
-| Origen THC, documentos, autorización de exportación. | $200–500 por envío | A menudo oculto en una tarifa de "flete" |
+| Origen THC, documentos, autorización de exportación. | $200–500 por envío | A menudo oculto en una tarifa de “flete” |
 | THC de destino y tarifas de terminal | $300–800 por envío | Facturado a la llegada |
 | Entrada y agente de aduanas | $100–250 por entrada | bono más |
 | Estadía y detención | $100–300 por día | Comienza después del tiempo libre. |
@@ -243,7 +246,7 @@ Los transportistas facturan el mayor entre el peso real y el peso volumétrico. 
 <details>
 <summary><strong>5. LCL o FCL, ¿cómo lo decido?</strong></summary>
 
-Utilice LCL por debajo de 12 a 15 CBM y pague sólo por el espacio que utilice. Por encima de eso, un contenedor lleno suele ser más económico por unidad y evita retrasos en la consolidación. FCL también reduce la manipulación, lo cual es importante para las piezas compuestas frágiles.
+Utilice LCL por debajo de 12 a 15 CBM y pague solo por el espacio que utilice. Por encima de eso, un contenedor lleno suele ser más económico por unidad y evita retrasos en la consolidación. FCL también reduce la manipulación, lo cual es importante para las piezas compuestas frágiles.
 
 </details>
 

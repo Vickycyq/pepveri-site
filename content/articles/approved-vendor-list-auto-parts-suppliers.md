@@ -1,7 +1,7 @@
 ---
-title: "Ranking & Managing Auto Parts Suppliers After Audit: Approved Vendor List Strategy"
-description: "Turn a passed audit into ongoing control. Build an approved vendor list, score suppliers, set KPI triggers, run CAPA loops and keep a backup source warm."
-lead: "Turn a passed audit into ongoing control. Build an approved vendor list, score suppliers, set KPI triggers, run CAPA loops and keep a backup source warm."
+title: "Approved Vendor List for Auto Parts Suppliers"
+description: "Build an approved vendor list for auto parts suppliers: scoring, KPI triggers, CAPA loops and a backup source kept warm."
+lead: "Build an approved vendor list for auto parts suppliers: scoring, KPI triggers, CAPA loops and a backup source kept warm."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Sourcing Considerations"

@@ -1,6 +1,6 @@
 ---
 title: "Cómo calcular el costo en destino de autopartes importadas de China"
-description: "Una fórmula paso a paso de los costos en destino para autopartes de China: aranceles, Sección 301, MPF, HMF, honorarios de intermediarios, ejemplos resueltos y los costos ocultos que los compradores pasan por alto."
+description: "Cómo calcular el costo en destino de autopartes importadas de China: aranceles, Sección 301, MPF, HMF, código HS y costes ocultos con ejemplos."
 lead: "Una fórmula paso a paso de los costos en destino para autopartes de China: aranceles, Sección 301, MPF, HMF, honorarios de intermediarios, ejemplos resueltos y los costos ocultos que los compradores pasan por alto."
 layout: "article"
 category: "sourcing-considerations"
@@ -10,25 +10,28 @@ weight: 20
 date: "2026-12-11"
 draft: false
 faqs:
-  - q: "¿Cuál es el costo en destino en la importación de autopartes?"
-    a: "\"Es el costo total de una pieza cuando llega a su almacén: precio del producto, flete, seguro, derechos, aranceles, tasas aduaneras, cargos de agente y entrega local. La factura del proveedor es sólo la primera línea\"."
-  - q: "¿Cómo calculo el costo de destino por unidad?"
-    a: "\"Suma cada línea de costo para el envío, luego divídela por la cantidad de unidades. Mantén los cargos fijos, como los honorarios del corredor y el MPF, como líneas separadas para que puedas ver cómo cambian con el tamaño del pedido\"."
-  - q: "¿El arancel se calcula sobre el valor FOB o CIF?"
-    a: "\"En Estados Unidos, el arancel se basa en el valor de la transacción, generalmente el valor FOB en el puerto extranjero; se excluyen el flete y el seguro. La UE y la mayoría de los países que realizan valoraciones en la OMC utilizan una base CIF, por lo que el valor imponible incluye el flete y el seguro\"."
+  - q: "¿Cuál es el costo de descarga en la importación de autopartes?"
+    a: "Es el costo total de una pieza cuando llega a su almacén: precio del producto, flete, seguro, derechos, aranceles, tasas aduaneras, cargos de intermediario y entrega local. La factura del proveedor es solo la primera línea."
+  - q: "¿Cómo calculo el costo de descarga por unidad?"
+    a: "Sume cada línea de costo del envío y luego divida por la cantidad de unidades. Mantenga los cargos fijos, como las tarifas de los corredores y el MPF, como líneas separadas para que pueda ver cómo cambian según el tamaño del pedido."
+  - q: "¿El impuesto se calcula sobre el valor FOB o CIF?"
+    a: "En Estados Unidos, el impuesto se basa en el valor de la transacción, generalmente el valor FOB en el puerto extranjero; Se excluyen los fletes y los seguros. La UE y la mayoría de los países que valoran la OMC utilizan una base CIF, por lo que el valor imponible incluye flete y seguro."
   - q: "¿Qué son MPF ​​y HMF?"
-    a: "\"MPF es la tarifa de procesamiento de mercancías, 0,3464% del valor ingresado dentro de un mínimo y máximo legal. HMF es la tarifa de mantenimiento del puerto, 0,125%, que se aplica únicamente a los envíos marítimos. Ambas son tarifas federales de EE. UU.\"."
-  - q: "¿Cómo afecta la Sección 301 al costo de entrega de autopartes?"
-    a: "\"Muchas autopartes de origen chino tienen un arancel adicional de la Sección 301 además de la tarifa HTS normal. La tarifa depende de la clasificación del producto. Confirme siempre la cifra actual de su código de 10 dígitos antes de fijar el precio\"."
-  - q: "¿Qué costes ocultos olvidan los importadores?"
-    a: "\"Diferenciales de conversión de moneda, tarifas de transferencia, exámenes aduaneros, demoras y detenciones, pruebas de productos, recargos en temporada alta, entregas en áreas remotas y derechos pagados sobre productos devueltos que no se pueden recuperar\"."
+    a: "MPF es la tarifa de procesamiento de mercancías, 0,3464% del valor ingresado dentro de un mínimo y un máximo legales. HMF es la tarifa de mantenimiento del puerto, 0,125 %, que se aplica únicamente a los envíos marítimos. Ambas son tarifas federales de EE. UU."
+  - q: "¿Cómo afecta la Sección 301 al costo en destino de las autopartes?"
+    a: "Muchas autopartes de origen chino están sujetas a un arancel adicional de la Sección 301 además de la tasa HTS normal. La tarifa depende de la clasificación del producto. Confirme siempre la cifra actual de su código de 10 dígitos antes de cotizar."
+  - q: "¿Qué costos ocultos olvidan los importadores?"
+    a: "Diferenciales de conversión de moneda, tarifas de transferencia, exámenes aduaneros, demoras y detenciones, pruebas de productos, recargos en temporada alta, entregas en áreas remotas y derechos pagados sobre productos devueltos que no se pueden recuperar."
   - q: "¿Por qué mi costo de destino por unidad disminuye cuando pido más?"
-    a: "\"Los costes fijos, como los honorarios de los intermediarios, las fianzas y el MPF mínimo, se reparten entre más unidades. El flete también mejora con el volumen. Por eso, un pedido de prueba pequeño puede parecer caro por pieza\"."
+    a: "Los costos fijos, como los honorarios de los corredores, los bonos y el mínimo de MPF, se distribuyen entre más unidades. El transporte de mercancías también mejora con el volumen. Esta es la razón por la que un pedido de prueba pequeño puede parecer caro por pieza."
   - q: "¿Necesito un agente de aduanas para calcular esto?"
-    a: "\"Para un envío con tarifas acumuladas o un valor superior al umbral de entrada informal, vale la pena pagar la tarifa de un corredor autorizado. También pueden confirmar su código HTS y la tarifa actual\"."
+    a: "Para un envío con tarifas acumuladas o un valor superior al umbral de entrada informal, vale la pena pagar los honorarios de un corredor autorizado. También pueden confirmar su código HTS y la tarifa actual."
   - q: "¿Cuál es el error más común en materia de costos de destino?"
-    a: "\"Utilizar el precio de factura del proveedor como costo de los bienes. Fijar el precio de una pieza antes de agregar aranceles, tarifas y entrega puede convertir un margen saludable en una pérdida sin previo aviso en sus datos de ventas\"."
+    a: "Utilizar el precio de factura del proveedor como costo de los bienes. Fijar el precio de una pieza antes de agregar impuestos, tarifas y entrega puede convertir un margen saludable en una pérdida sin previo aviso en sus datos de ventas."
+
 ---
+
+
 
 Un distribuidor fijó el precio de una pastilla de freno en $5,00 procedente de una fábrica de Shanghai y fijó su margen minorista en torno a esa cifra. Seis meses más tarde descubrió que la pieza en realidad costaba 7,45 dólares. Los derechos, un arancel de China, las tarifas y el transporte por carretera habían sumado un 49%. Cada venta había sido más pequeña de lo que parecía. Había creado un modelo de precios en la factura e ignoró todo lo posterior.
 
@@ -46,7 +49,7 @@ Tres razones hacen que esto sea más importante en las autopartes.
 - Los productos de origen chino pueden tener un arancel adicional de la Sección 301 además del tipo base.
 - Las autopartes son voluminosas, por lo que los costos de transporte y portuarios suman dinero real por unidad.
 
-Un comprador que fija el precio en la factura no gana simplemente menos. Vende con pérdidas y sólo lo ve cuando cierra el trimestre.
+Un comprador que fija el precio en la factura no gana simplemente menos. Vende con pérdidas y solo lo ve cuando cierra el trimestre.
 
 ### El número que pertenece a su modelo de precios
 
@@ -72,7 +75,7 @@ La fórmula de trabajo es una suma. Anótalo una vez y úsalo en cada pedido.
 | bono y corredor | corredor o fiador | Por entrada o anual | En la entrada |
 | Entrega local | empresa de transporte | Por envío | Después de la autorización |
 
-### Tarifas gubernamentales versus precios de mercado
+### Tarifas gubernamentales frente a precios de mercado
 
 Dos grupos se comportan de manera diferente. Duty, MPF y HMF se establecen por regla. Puedes buscarlos. Se cotizan fletes, honorarios de intermediarios y transporte por carretera. Se mueven según la demanda, el combustible y la temporada. Mantenlos en columnas separadas en tu hoja para que puedas saber qué número cambió cuando se mueve el total.
 
@@ -118,7 +121,7 @@ El deber comienza con la clasificación HS de su pieza. El Sistema Armonizado ut
 
 Para una pieza de origen chino, la línea de derechos puede tener dos capas. La primera es la tarifa HTS normal. El segundo es cualquier derecho adicional de la Sección 301 que se aplique a ese código. Estos se apilan; no se reemplazan entre sí.
 
-Las tarifas y listas han cambiado repetidamente. Trate cualquier figura de un artículo como un ejemplo de planificación, no como una cita. Confirme la tasa actual para su código exacto de 10 dígitos con CBP o un corredor autorizado antes de establecer un precio.
+Las tarifas y listas han cambiado repetidamente. Trate cualquier figura de un artículo como un ejemplo de planificación, no como una cotización. Confirme la tasa actual para su código exacto de 10 dígitos con CBP o un corredor autorizado antes de establecer un precio.
 
 Los errores de clasificación son costosos. Un error de un dígito puede cambiar la tasa en dos dígitos y exponerlo a sanciones. Cuando una parte pueda razonablemente estar comprendida en dos códigos, solicite una resolución vinculante. La [guía de datos de exportación](https://pepveri.com/es/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-export-data-trends/) muestra cómo se definen las categorías en las estadísticas comerciales, lo que ayuda a formular la pregunta.
 

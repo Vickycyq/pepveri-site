@@ -1,7 +1,7 @@
 ---
-title: "Sourcing EV Auto Parts from China: Compliance, Shipping & Fitment"
-description: "A buyer's guide to EV auto parts sourcing from China. The four part families, UN38.3 and Class 9 shipping, software matching and warranty risk."
-lead: "A buyer's guide to EV auto parts sourcing from China. The four part families, UN38.3 and Class 9 shipping, software matching and warranty risk."
+title: "Sourcing EV Parts from China: Compliance & Fitment"
+description: "EV parts supplier in China: sourcing guide to part families, UN38.3 and Class 9 shipping, software matching and warranty risk."
+lead: "EV parts supplier in China: sourcing guide to part families, UN38.3 and Class 9 shipping, software matching and warranty risk."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Sourcing Considerations"

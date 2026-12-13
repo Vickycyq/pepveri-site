@@ -1,6 +1,6 @@
 ---
-title: "Adquisición de piezas de automóvil para vehículos eléctricos de China: cumplimiento, envío y ajuste"
-description: "Una guía para el comprador sobre el abastecimiento de piezas de automóviles para vehículos eléctricos en China. Las cuatro familias de componentes, envío UN38.3 y Clase 9, coincidencia de software y riesgo de garantía."
+title: "Abastecimiento de piezas para vehículos eléctricos de China"
+description: "Abastecimiento de piezas para vehículos eléctricos de China: cuatro familias de componentes, envío UN38.3 y Clase 9, coincidencia de software y riesgo de garantía."
 lead: "Una guía para el comprador sobre el abastecimiento de piezas de automóviles para vehículos eléctricos en China. Las cuatro familias de componentes, envío UN38.3 y Clase 9, coincidencia de software y riesgo de garantía."
 layout: "article"
 category: "sourcing-considerations"
@@ -11,24 +11,27 @@ date: "2026-12-11"
 draft: false
 faqs:
   - q: "¿Puedo importar paquetes de baterías para vehículos eléctricos desde China?"
-    a: "\"Sí, pero se envían como mercancías peligrosas de Clase 9. Necesita un informe completo de prueba ONU 38.3, una declaración correcta de mercancías peligrosas, un embalaje que cumpla con las normas y un transportista certificado para conjuntos de litio. Nunca reserve un paquete de baterías como carga normal\"."
+    a: "Sí, pero se envían como mercancías peligrosas de Clase 9. Necesita un informe de prueba completo según ONU 38.3, una declaración correcta de mercancías peligrosas, un embalaje que cumpla con las normas y un transportista certificado para conjuntos de litio. Nunca reserve una batería como carga normal."
   - q: "¿Por qué un taller no puede simplemente reemplazar una celda defectuosa en la batería de un vehículo eléctrico chino?"
-    a: "\"La mayoría de los paquetes modernos utilizan una construcción de celda a paquete con adhesivos estructurales que son difíciles de quitar sin dañar las celdas cercanas. Incluso después de una reparación física, necesita el software OEM para reequilibrar el paquete y borrar los códigos de falla del BMS, o el automóvil permanecerá inmovilizado\"."
+    a: "La mayoría de los paquetes modernos utilizan una construcción de celda a paquete con adhesivos estructurales que son difíciles de quitar sin dañar las celdas cercanas. Incluso después de una reparación física, necesita el software OEM para reequilibrar el paquete y borrar los códigos de falla del BMS, o el automóvil permanecerá inmovilizado."
   - q: "¿Cuáles son las tres partes eléctricas de un vehículo eléctrico?"
-    a: "\"Son la batería, el motor de tracción y la unidad de control eléctrico, que incluye el inversor. En muchos vehículos eléctricos chinos, una falla en uno de estos significa que se reemplaza todo el conjunto en lugar de repararse. Eso influye tanto en el costo como en la ruta de abastecimiento\"."
-  - q: "¿Qué es el 38.3 de las Naciones Unidas y quién debe proporcionarlo?"
-    a: "\"Es un conjunto de ocho pruebas de transporte para pilas y baterías de litio, numeradas del T1 al T8. Pídale al fabricante de las pilas el informe completo, no un resumen del vendedor. La aduana puede confiscar un envío que llegue sin él\"."
-  - q: "¿Las piezas de vehículos eléctricos procedentes de China vienen con garantía?"
-    a: "\"No asuma que es así. Los vehículos de exportación paralela a menudo no están cubiertos por la garantía oficial en el mercado de destino. Obtenga los términos escritos del vendedor para su VIN y país. Muchos importadores fijan el precio de una reserva de garantía o compran una cobertura de terceros\"."
-  - q: "¿Puedo adquirir motores e inversores para vehículos eléctricos directamente de proveedores de nivel 1?"
-    a: "\"A menudo sí, para ensambles funcionalmente equivalentes. Confirme por escrito el número de pieza, la ruta de inicialización del software, los límites de la garantía y el cumplimiento del mercado de destino antes de realizar el pedido. Por lo general, no se puede comprar una unidad de marca de automóvil, pero se puede comprar el ensamble del fabricante\"."
+    a: "Son la batería, el motor de tracción y la unidad de control eléctrico, que incluye el inversor. En muchos vehículos eléctricos chinos, una falla en uno de estos significa que se reemplaza todo el conjunto en lugar de repararse. Eso influye tanto en el costo como en la ruta de abastecimiento."
+  - q: "¿Qué es ONU 38.3 y quién debe proporcionarlo?"
+    a: "Se trata de un conjunto de ocho pruebas de transporte para pilas y baterías de litio, numeradas del T1 al T8. Pídale al fabricante de celdas el informe completo, no un resumen del vendedor. La aduana puede confiscar un envío que llegue sin él."
+  - q: "¿Las piezas de vehículos eléctricos de China vienen con garantía?"
+    a: "No lo asumas. Los vehículos de exportación paralela a menudo quedan fuera de la garantía oficial en el mercado de destino. Obtenga los términos escritos del vendedor para su VIN y país. Muchos importadores fijan el precio de una reserva de garantía o compran cobertura de terceros."
+  - q: "¿Puedo obtener motores e inversores para vehículos eléctricos directamente de proveedores de nivel 1?"
+    a: "A menudo sí, para conjuntos funcionalmente equivalentes. Confirme por escrito el número de pieza, la ruta de inicialización del software, los límites de la garantía y el cumplimiento del mercado de destino antes de realizar el pedido. Por lo general, no se puede comprar una unidad de marca de automóvil, pero se puede comprar el ensamblaje del fabricante."
   - q: "¿Qué es un OBC y qué debo comprobar antes de comprar uno?"
-    a: "\"El cargador integrado convierte la entrada de CA en CC para la batería. Verifique el voltaje de entrada, la potencia nominal, el tipo de conector y la compatibilidad del protocolo con su vehículo. Para Europa y EE. UU., confirme los certificados de conformidad y EMC de su mercado\"."
-  - q: "¿Cómo verifico a un proveedor chino de repuestos para vehículos eléctricos?"
-    a: "\"Haga un mapa de quién fabrica realmente la pieza, confirme que IATF 16949 cubre el sitio de fabricación y verifique el acceso al diagnóstico y la puesta en servicio. Para conjuntos de baterías, trabaje con un socio de servicio autorizado en China que pueda emitir facturas rastreables y documentos de exportación\"."
+    a: "El cargador integrado convierte la entrada de CA en CC para la batería. Verifique el voltaje de entrada, la potencia nominal, el tipo de conector y la compatibilidad del protocolo con su vehículo. Para Europa y EE. UU., confirme los certificados de conformidad y EMC de su mercado."
+  - q: "¿Cómo verifico un proveedor chino de repuestos para vehículos eléctricos?"
+    a: "Mapee quién fabrica realmente la pieza, confirme que IATF 16949 cubre el sitio de fabricación y verifique el acceso al diagnóstico y la puesta en servicio. Para conjuntos de baterías, trabaje con un socio de servicio autorizado en China que pueda emitir facturas rastreables y documentos de exportación."
   - q: "¿Son los repuestos para vehículos eléctricos de China más baratos que los OEM?"
-    a: "\"Por lo general, pero el precio unitario es sólo un bloque del costo de entrega. Agregue el flete de mercancías peligrosas, pruebas de cumplimiento, una reserva de garantía y posible reelaboración para la comparación del software. Modele todo esto antes de comparar una cotización con un precio OEM\"."
+    a: "Por lo general, pero el precio unitario es solo un bloque del costo de entrega. Agregue transporte de mercancías peligrosas, pruebas de cumplimiento, una reserva de garantía y posible reelaboración para la comparación de software. Modele todo esto antes de comparar una cotización con un precio OEM."
+
 ---
+
+
 
 Un taller recibió un módulo de batería de repuesto de un vendedor chino. La caja parecía correcta. El precio era la mitad de lo que cotizaba el concesionario. Nunca pasó por la aduana porque el vendedor envió un resumen de prueba de una página en lugar del informe completo ONU 38.3. El envío permaneció en el puerto mientras el automóvil permanecía en el ascensor.
 
@@ -69,7 +72,7 @@ Un importador de Gulf realizó un primer pedido de filtros y suspensión para lo
 
 ### Comience con la familia que puede inspeccionar
 
-El grupo eléctrico y de carrocería general es el punto de entrada más fácil. Un sensor o una pantalla se envía como cualquier otra pieza y falla como cualquier otra pieza. Le enseña cómo un proveedor cotiza, empaqueta y reacciona ante un defecto. Sólo entonces deberás agregar hardware de carga o baterías.
+El grupo eléctrico y de carrocería general es el punto de entrada más fácil. Un sensor o una pantalla se envía como cualquier otra pieza y falla como cualquier otra pieza. Le enseña cómo un proveedor cotiza, empaqueta y reacciona ante un defecto. Solo entonces deberás agregar hardware de carga o baterías.
 
 El volumen detrás de esto es real. El Golfo importó alrededor de 7.400 millones de dólares en vehículos eléctricos chinos en 2025, un aumento del 92%. Las marcas chinas representaron más del 20% de las ventas de automóviles nuevos en todo el CCG, y BYD por sí sola poseía aproximadamente el 60% del mercado de vehículos eléctricos de Oriente Medio. Las ventas de vehículos eléctricos en Arabia Saudita crecieron un 78% en 2025 a aproximadamente 44.800 unidades, y las ventas de BYD allí aumentaron un 277% en el primer semestre de 2026. Las piezas de repuesto siguen la flota vendida, no el ciclo de noticias. Nuestra [guía de datos de exportación](https://pepveri.com/es/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-export-data-trends/) pone estas cifras en contexto.
 
@@ -92,7 +95,7 @@ Esa postura proviene de la arquitectura. Los diseños de celda a paquete unen la
 
 La regla parece un desperdicio hasta que ves la construcción. Las células unidas en un paquete no se pueden separar limpiamente. Un módulo de control que ha aprendido un VIN no puede simplemente trasladarse a otro automóvil. La banda de costos en la tabla refleja esa realidad: el paquete domina, mientras que un contactor es una compra pequeña.
 
-Trate los productos electrónicos recuperados como un canal único, no como un canal de suministro. A menos que pueda documentar la procedencia, el estado de seguridad, la ruta del software y la legalidad local, está comprando un problema con un número de pieza. Un comprador adquirió un BMS "probado" de un desmantelador. Llevaba códigos de falla de su vehículo original y no se podía restablecer. El auto no arrancaba.
+Trate los productos electrónicos recuperados como un canal único, no como un canal de suministro. A menos que pueda documentar la procedencia, el estado de seguridad, la ruta del software y la legalidad local, está comprando un problema con un número de pieza. Un comprador adquirió un BMS “probado” de un desmantelador. Llevaba códigos de falla de su vehículo original y no se podía restablecer. El auto no arrancaba.
 
 ## Abastecimiento de baterías: ONU 38.3 y los documentos que deben ser reales
 
@@ -106,7 +109,7 @@ Las baterías de litio se mueven bajo normas de mercancías peligrosas. El docum
 - Embalaje aprobado por la ONU con las marcas adecuadas.
 - Un transportista certificado para conjuntos de litio del peso correspondiente.
 
-La Aduana confiscó un envío cuyo vendedor sólo proporcionó un resumen de la prueba. El comprador ya había pagado a la fábrica. Las células quedaron varadas y se perdió la fecha de instalación. Un informe completo del fabricante de células cuesta poco en comparación con un contenedor perdido.
+La Aduana confiscó un envío cuyo vendedor solo proporcionó un resumen de la prueba. El comprador ya había pagado a la fábrica. Las células quedaron varadas y se perdió la fecha de instalación. Un informe completo del fabricante de células cuesta poco en comparación con un contenedor perdido.
 
 El plazo de entrega añade otra variable. Un paquete personalizado normalmente se ejecuta entre 25 y 45 días después de la aprobación del dibujo, con un depósito del 30 % y un 70 % antes del envío entre los integradores más pequeños. En 2026, China restableció un impuesto al consumo del 2% sobre las baterías de litio y anunció la eliminación del reembolso a la exportación de baterías en enero de 2027. El momento del pedido es ahora una decisión de precios, no solo de logística.
 
@@ -142,7 +145,7 @@ Por lo general, no se puede comprar un motor de marca de automóvil. A menudo, p
 
 ### Mapee al fabricante antes de mapear el precio
 
-Pregunte qué empresa fabrica la batería, el motor y el cargador integrado para el modelo específico que respalda. Un fabricante de nivel 1, como un fabricante de baterías o unidades de disco, puede vender un conjunto equivalente que no tenga la marca del automóvil. Ésa es una ruta legítima cuando la documentación está completa. Un comerciante que no puede nombrar al fabricante no es una ruta, sólo un margen de beneficio.
+Pregunte qué empresa fabrica la batería, el motor y el cargador integrado para el modelo específico que respalda. Un fabricante de nivel 1, como un fabricante de baterías o unidades de disco, puede vender un conjunto equivalente que no tenga la marca del automóvil. Ésa es una ruta legítima cuando la documentación está completa. Un comerciante que no puede nombrar al fabricante no es una ruta, solo un margen de beneficio.
 
 La base de proveedores de China tiene una escala detrás. La primera zona de demostración de carga e intercambio de baterías inteligentes, completada en Jiangsu a finales de 2024, abarca casi 500 kilómetros cuadrados y cuenta con alrededor de 1.300 pilas de carga que dan servicio a más de 500.000 vehículos eléctricos. Las fábricas que prestan servicios a esa flota nacional también ofrecen piezas de calidad para exportación. Para elegir el socio adecuado aún es necesario realizar una [auditoría de fábrica](https://pepveri.com/es/resources/sourcing-considerations/supplier-verification-factory-audit/factory-capacity-audit-auto-parts/) real.
 

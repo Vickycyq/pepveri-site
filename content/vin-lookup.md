@@ -1,5 +1,5 @@
 ---
 title: "VIN & OE Lookup"
 layout: "vin-lookup"
-description: "Find auto parts by VIN or OE number. A manual fitment review for importers, wholesalers and repair networks — vehicle identity, part numbers, supplier options and the checks that still need doing before a bulk order."
+description: "VIN parts lookup and OE number lookup for importers — a manual fitment review with supplier options and the checks needed before a bulk order."
 ---

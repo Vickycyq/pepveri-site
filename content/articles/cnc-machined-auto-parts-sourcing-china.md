@@ -1,7 +1,7 @@
 ---
-title: "CNC Machined Auto Parts: What They Are and How to Source Custom CNC Parts in China"
-description: "Learn what CNC machined auto parts are, which process fits your design, how to send drawings, vet a China supplier and verify quality with FAI and CMM reports."
-lead: "Learn what CNC machined auto parts are, which process fits your design, how to send drawings, vet a China supplier and verify quality with FAI and CMM reports."
+title: "CNC Machined Auto Parts in China: Sourcing Guide"
+description: "CNC machined auto parts in China: choose the process, send drawings, vet a supplier and verify quality with FAI and CMM reports."
+lead: "CNC machined auto parts in China: choose the process, send drawings, vet a supplier and verify quality with FAI and CMM reports."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "China Auto Parts Sourcing Basics"

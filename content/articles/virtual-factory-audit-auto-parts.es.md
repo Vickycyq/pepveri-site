@@ -11,24 +11,27 @@ date: "2026-12-11"
 draft: false
 faqs:
   - q: "¿Puedo verificar a un proveedor chino de autopartes sin visitarlo en persona?"
-    a: "\"Sí, pero con límites. Una auditoría de video en vivo más verificaciones de documentos pueden confirmar que el sitio existe, que las máquinas funcionan y que las personas conocen su proceso. No puede probar la trazabilidad del lote o que la fábrica realizó su pedido exacto. Agregue una inspección de terceros cuando hay mucho en juego\"."
+    a: "Sí, pero con límites. Una auditoría de video en vivo más verificaciones de documentos pueden confirmar que el sitio existe, que las máquinas funcionan y que las personas conocen su proceso. No puede probar la trazabilidad del lote ni que la fábrica haya realizado su pedido exacto. Agregue inspección de terceros cuando haya mucho en juego."
   - q: "¿Por qué debería rechazar un vídeo grabado de fábrica?"
-    a: "\"Los clips se reutilizan entre vendedores. Un recorrido grabado muestra lo que alguien quiere que veas, filmado cuando le conviene. Solicita una llamada en vivo donde diriges la caminata, solicita una parada no programada en el almacén y observa cómo reacciona el proveedor ante preguntas inesperadas\"."
+    a: "Los clips se reutilizan entre vendedores. Un recorrido grabado muestra lo que alguien quiere que veas, filmado cuando le conviene. Solicite una llamada en vivo donde dirija la caminata, solicite una parada no programada en el almacén y observe cómo reacciona el proveedor ante preguntas inesperadas."
   - q: "¿Qué debo buscar en un paseo por una fábrica en vivo?"
-    a: "\"Observe el recorrido desde la entrada, pasando por el almacén de materias primas, la línea de producción, los trabajos en curso, la inspección y la zona de embalaje. Busque las placas de identificación de las máquinas, las tarjetas de lote, las etiquetas de calibración y el trabajo activo. Una pared de productos terminados por sí sola demuestra muy poco\"."
+    a: "Observe el recorrido desde la puerta a través del almacenamiento de materia prima, la línea de producción, el trabajo en progreso, la inspección y el área de empaque. Busque placas de identificación de máquinas, tarjetas de lotes, etiquetas de calibración y trabajo activo. Un muro de productos terminados por sí solo demuestra muy poco."
   - q: "¿Cómo sé que el vídeo es realmente su fábrica?"
-    a: "\"Pídales que muestren la licencia comercial y el letrero de la fábrica en la misma toma, con la fecha de hoy escrita en papel. Verifique el nombre con el registro de la USCC. Pregunte a los trabajadores qué están haciendo. Verifique la dirección en un mapa. Varias pequeñas confirmaciones superan a un video pulido\"."
+    a: "Pídales que muestren la licencia comercial y el letrero de la fábrica en la misma toma, con la fecha de hoy escrita en papel. Verifique el nombre con el registro de la USCC. Pregunte a los trabajadores qué están ganando. Verifique la dirección en un mapa. Varias pequeñas confirmaciones superan un vídeo pulido."
   - q: "¿Qué no puede verificar una auditoría virtual?"
-    a: "\"No puede probar quién realmente fabricó su lote, la capacidad mensual real, si los certificados cubren esa línea o si el proveedor subcontrata. Para eso, necesita registros de lote, informes de prueba, una inspección de un tercero o una visita in situ antes de un pedido grande\"."
+    a: "No puede demostrar quién realmente fabricó su lote, la capacidad mensual real, si los certificados cubren esa línea o si el proveedor subcontrata. Para estos, necesita registros de lotes, informes de pruebas, una inspección de un tercero o una visita al sitio antes de realizar un pedido grande."
   - q: "¿Cuándo debo pagar por una inspección de fábrica por parte de un tercero?"
-    a: "\"Cuando el primer pedido es grande, la pieza está relacionada con la seguridad, no se tienen antecedentes con el proveedor o el video generó dudas. Un inspector puede verificar la línea, presenciar muestras y confirmar documentos en el sitio por una fracción de una pérdida potencial\"."
+    a: "Cuando el primer pedido es grande, la pieza es de seguridad, no tienes antecedentes con el proveedor o el vídeo generó dudas. Un inspector puede verificar la línea, presenciar muestras y confirmar documentos en el sitio por una fracción de una pérdida potencial."
   - q: "¿Cuál es la diferencia entre una auditoría virtual y una presencial?"
-    a: "\"Una auditoría virtual es rápida, económica y buena para la detección. Una auditoría en el sitio le permite tocar piezas, abrir máquinas, verificar la calibración y leer registros de lotes sin filtros. Utilice la auditoría virtual para realizar listas cortas y en el sitio antes de comprometerse con el volumen\"."
+    a: "Una auditoría virtual es rápida, económica y buena para la detección. Una auditoría in situ le permite tocar piezas, abrir máquinas, comprobar la calibración y leer registros de lotes sin filtros. Utilice virtual para preseleccionar y en el sitio antes de comprometerse con el volumen."
   - q: "¿Qué documentos debo cotejar durante una videollamada?"
-    a: "\"La licencia comercial y su código de 18 dígitos, el alcance de cualquier certificado IATF 16949 o ISO, un certificado de material reciente y el nombre del beneficiario del banco. Cada uno debe coincidir con el nombre y el sitio que está viendo en la cámara\"."
+    a: "La licencia comercial y su código de 18 dígitos, el alcance de cualquier certificado IATF 16949 o ISO, un certificado de material reciente y el nombre del beneficiario del banco. Cada uno debe coincidir con el nombre y el sitio que estás viendo en la cámara."
   - q: "¿Cuáles son las señales de alerta en una auditoría de fábrica virtual?"
-    a: "\"Rechazar una llamada en vivo, caídas de señal en momentos clave, mostrar solo piezas terminadas, un letrero que no coincide con la licencia, una cotización que no se ajusta al tamaño de la planta y muestras que llegan de una dirección diferente. Dos de estos dos factores deberían detener el pedido\"."
+    a: "Rechazar una llamada en vivo, caídas de señal en momentos clave, mostrar solo piezas terminadas, un cartel que no coincide con la licencia, una cotización que no se ajusta al tamaño de la planta y muestras que llegan de otra dirección. Dos de estos deberían detener el pedido."
+
 ---
+
+
 
 Un comprador en Polonia necesitaba calificar a un proveedor de piezas de frenos. Los vuelos eran caros y su visa estaba pendiente. El proveedor envió un vídeo pulido y muestras perfectas. Se saltó la llamada en vivo. La primera producción provino de un taller más pequeño y más barato, y el ajuste era de un milímetro. Una caminata de diez minutos en vivo lo habría atrapado.
 
@@ -62,13 +65,13 @@ Una llamada en vivo tiene un costo para el proveedor. Deberán estar en planta, 
 
 Pregunta por pequeñas sorpresas durante el paseo. La reacción importa más que la respuesta.
 
-- "Vuelve al almacén de materias primas y abre una bolsa de lotes".
-- "Pregúntele a un operador qué pieza está ejecutando y muéstreme la orden de trabajo".
-- "Sostenga el teléfono contra el cartel de la pared y la licencia de una sola vez".
-- "Deténgase en el banco de inspección y enséñeme el primer informe de hoy".
-- "Camine hasta el área de carga. ¿Qué está empacado para su envío en este momento?"
+- “Vuelve al almacén de materias primas y abre una bolsa de lotes”.
+- “Pregúntele a un operador qué pieza está ejecutando y muéstreme la orden de trabajo”.
+- “Sostenga el teléfono contra el cartel de la pared y la licencia de una sola vez”.
+- “Deténgase en el banco de inspección y enséñeme el primer informe de hoy”.
+- “Camine hasta el área de carga. ¿Qué está empacado para su envío en este momento?”
 
-Un proveedor que gestiona una línea real los maneja fácilmente. Quien pide prestado un taller empieza a poner excusas. Un comprador de Guangdong pidió a una "fábrica" ​​que le mostrara la máquina con la que fabricaba su muestra. La llamada terminó. Dos días después, el mismo vendedor lo citó con un nombre de empresa diferente.
+Un proveedor que gestiona una línea real los maneja fácilmente. Quien pide prestado un taller empieza a poner excusas. Un comprador de Guangdong pidió a una “fábrica” ​​que le mostrara la máquina con la que fabricaba su muestra. La llamada terminó. Dos días después, el mismo vendedor lo citó con un nombre de empresa diferente.
 
 ## La agenda de auditoría virtual de 60 minutos
 
@@ -79,12 +82,12 @@ Un recorrido en video aleatorio es una pérdida de tiempo. Ejecute una agenda fi
 | 0-5 minutos | Introducción e identidad | Licencia en cámara, nombre coincide con contacto |
 | 5 a 15 minutos | almacén de materia prima | Grados, etiquetas de lotes, condiciones de almacenamiento. |
 | 15 a 30 minutos | Línea de montaje | Máquinas en funcionamiento, placas de identificación, órdenes de trabajo. |
-| 30 a 40 minutos | Trabajo en progreso | Piezas en etapas, no sólo productos terminados. |
+| 30 a 40 minutos | Trabajo en progreso | Piezas en etapas, no solo productos terminados. |
 | 40-50 minutos | Inspección y laboratorio | Medidores, etiquetas de calibración, configuración de pruebas, registros |
 | 50-55 minutos | Embalaje y despacho | Cajas, etiquetas, stock, envío para quién. |
 | 55 a 60 minutos | Preguntas | Propiedad del proceso, subcontratación, capacidad. |
 
-Siga el mismo orden con todos los candidatos. Luego sus notas se alinean y una auditoría de fábrica virtual se convierte en una comparación justa en lugar de una serie de impresiones. Pregunte quién es el propietario de cada paso del proceso. Un proveedor que dice "hacemos de todo" en un sitio pequeño está exagerando la verdad u ocultando al subcontratista. Escriba los nombres de las máquinas y los números de lote que vea. Cuando hable con el próximo proveedor, las mismas preguntas serán más agudas.
+Siga el mismo orden con todos los candidatos. Luego sus notas se alinean y una auditoría de fábrica virtual se convierte en una comparación justa en lugar de una serie de impresiones. Pregunte quién es el propietario de cada paso del proceso. Un proveedor que dice “hacemos de todo” en un sitio pequeño está exagerando la verdad u ocultando al subcontratista. Escriba los nombres de las máquinas y los números de lote que vea. Cuando hable con el próximo proveedor, las mismas preguntas serán más agudas.
 
 Un importador utilizó esto con tres proveedores de discos de freno. Dos mostraron líneas claras y respondieron libremente. El tercero colocó la cámara en una pared de productos terminados y se negó a entrar en la sala de máquinas. Él era el más barato. También fue el único al que abandonó el comprador.
 
@@ -94,7 +97,7 @@ Un vídeo y un documento significan más juntos que separados. El truco consiste
 
 ### Los cuatro nombres que deben coincidir
 
-Comience con la licencia comercial. Solicita la Clave Unificada de Crédito Social de 18 dígitos y consúltala en el registro nacional. Confirme que el nombre de la empresa coincida con la persona en la llamada y el nombre que aparece en el letrero de la fábrica. Compruebe que el alcance incluya la fabricación, no sólo las ventas. Una oficina de ventas con ámbito comercial no puede ser la planta que estás viendo, muestre lo que muestre el vídeo.
+Comience con la licencia comercial. Solicita la Clave Unificada de Crédito Social de 18 dígitos y consúltala en el registro nacional. Confirme que el nombre de la empresa coincida con la persona en la llamada y el nombre que aparece en el letrero de la fábrica. Compruebe que el alcance incluya la fabricación, no solo las ventas. Una oficina de ventas con ámbito comercial no puede ser la planta que estás viendo, muestre lo que muestre el vídeo.
 
 Luego verifique los certificados. Un certificado IATF 16949 o ISO 9001 nombra un sitio y un alcance. Confirme que el sitio es el edificio en su pantalla y que el alcance cubre su parte. Un certificado en poder de una oficina comercial no cubre un taller cercano. Para obtener una lectura detallada sobre el alcance del certificado, consulte [cómo verificar proveedores antes de realizar pedidos al por mayor](https://pepveri.com/es/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/).
 
@@ -105,15 +108,15 @@ Haga coincidir el dinero al final. El banco beneficiario en la proforma debe lle
 - Alcance del certificado = su categoría de pieza.
 - Etiqueta de lote en la cámara = lote en el paquete de documentos.
 
-Un comprador polaco detectó una vez un desajuste de esta manera. El cartel del vídeo decía una empresa; la licencia nombraba a otro. El vendedor la llamó "empresa hermana". El comprador pidió una única entidad contractual y cesaron las respuestas. Ese silencio salvó su depósito.
+Un comprador polaco detectó una vez un desajuste de esta manera. El cartel del vídeo decía una empresa; la licencia nombraba a otro. El vendedor la llamó “empresa hermana”. El comprador pidió una única entidad contractual y cesaron las respuestas. Ese silencio salvó su depósito.
 
 ## Las señales de alerta que ponen fin a una auditoría virtual
 
-Algunas señales son inofensivas. Otros deberían detener el pedido. Una auditoría de fábrica virtual sólo es útil si está dispuesto a finalizarla antes de tiempo. Esté atento a estos.
+Algunas señales son inofensivas. Otros deberían detener el pedido. Una auditoría de fábrica virtual solo es útil si está dispuesto a finalizarla antes de tiempo. Esté atento a estos.
 
 - Rechazo de una llamada en vivo o retrasos interminables en la programación.
 - Señal que cae cada vez que la cámara gira hacia producción.
-- Sólo piezas terminadas en exhibición, no hay trabajos en progreso.
+- Solo piezas terminadas en exhibición, no hay trabajos en progreso.
 - Un cartel en la pared que no coincide con la licencia.
 - Una cotización muy por debajo de la capacidad aparente de la planta.
 - Muestras enviadas desde una ciudad diferente a la de fábrica.
@@ -135,7 +138,7 @@ Tres situaciones justifican el coste:
 
 Un importador de Dubái envió un primer pedido de brazos de suspensión por un valor superior a su presupuesto anual de abastecimiento. Pagó a un inspector para que presenciara el lote. El inspector descubrió que el proveedor había cambiado el compuesto para bujes de la muestra aprobada. El pedido se retuvo y el cambio se corrigió antes del envío. La inspección costó una fracción de un retiro.
 
-## Virtual versus presencial: una mesa de decisiones
+## Virtual frente a presencial: una mesa de decisiones
 
 Ningún método es siempre correcto. Relacione el método con el riesgo y la etapa.
 
@@ -144,7 +147,7 @@ Ningún método es siempre correcto. Relacione el método con el riesgo y la eta
 | Primer contacto, muchos candidatos | Sí | No |
 | Pedido de prueba pequeño, pieza de bajo riesgo | Sí | No |
 | Proveedor en una región diferente | Sí | Tal vez |
-| Pieza estructural o de seguridad | Sólo detección | Si, antes del volumen |
+| Pieza estructural o de seguridad | Solo detección | Si, antes del volumen |
 | Gran primera tirada de producción | No | Sí |
 | Renovar un proveedor a largo plazo | Comprobación rápida | Auditoría completa periódica |
 | Disputa o fallo de calidad | primer paso | Hacer un seguimiento |

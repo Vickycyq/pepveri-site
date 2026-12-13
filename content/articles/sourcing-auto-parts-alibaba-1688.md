@@ -1,7 +1,7 @@
 ---
-title: "Sourcing Auto Parts on Alibaba & 1688: Tips for Aftermarket Buyers"
-description: "A practical guide to buying aftermarket parts on Alibaba and 1688 — match by OE number, filter out vapor stock, use platform tools, and verify factory and part before you pay."
-lead: "A practical guide to buying aftermarket parts on Alibaba and 1688 — match by OE number, filter out vapor stock, use platform tools, and verify factory and part before you pay."
+title: "Sourcing Auto Parts on Alibaba & 1688: Buyer's Guide"
+description: "Sourcing auto parts on Alibaba and 1688: match by OE number, filter vapor stock, use platform tools and verify the factory before you pay."
+lead: "Sourcing auto parts on Alibaba and 1688: match by OE number, filter vapor stock, use platform tools and verify the factory before you pay."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "China Auto Parts Sourcing Basics"

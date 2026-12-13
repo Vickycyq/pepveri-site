@@ -1,6 +1,6 @@
 ---
-title: "Herramientas y fabricación de moldes para autopartes en China: riesgos, plazos de entrega y propiedad"
-description: "¿A quién pertenece el molde que pagaste en China? Plazos de entrega de herramientas reales, cláusulas de propiedad, trampas de pago y cómo evitar situaciones de rehenes en las herramientas."
+title: "Fabricación de moldes para autopartes en China: propiedad y plazos"
+description: "Fabricación de moldes para autopartes en China: quién es propietario del molde, plazos reales, cláusulas de propiedad y cómo evitar disputas con el proveedor."
 lead: "¿A quién pertenece el molde que pagaste en China? Plazos de entrega de herramientas reales, cláusulas de propiedad, trampas de pago y cómo evitar situaciones de rehenes en las herramientas."
 layout: "article"
 category: "sourcing-considerations"
@@ -10,25 +10,28 @@ weight: 20
 date: "2026-12-11"
 draft: false
 faqs:
-  - q: "¿A quién pertenece un molde de inyección fabricado en China?"
-    a: "\"El comprador, pero sólo si un acuerdo de herramientas firmado por la empresa que posee el molde nombra al comprador como propietario y se paga el precio de las herramientas. Según el artículo 783 del Código Civil chino, un fabricante de moldes al que se le debe un pago puede quedarse con el molde terminado a menos que el contrato excluya esto. Establezca la cláusula antes del primer depósito\"."
+  - q: "¿Quién es el propietario de un molde de inyección fabricado en China?"
+    a: "El comprador, pero solo si un acuerdo de herramientas firmado por la empresa que posee el molde nombra al comprador como propietario y se paga el precio de las herramientas. Según el artículo 783 del Código Civil chino, un fabricante de moldes al que se le debe un pago puede quedarse con el molde terminado, a menos que el contrato lo excluya. Implemente la cláusula antes del primer depósito."
   - q: "¿Cuánto tiempo tardan las herramientas para piezas de automóviles en China?"
-    a: "\"Planifique de 10 a 16 semanas de principio a fin. Esto es aproximadamente una semana para cotizaciones, una para evaluación, de 6 a 10 semanas para construir la herramienta, de 1 a 2 semanas para muestras y revisiones, y de 1 a 6 semanas para envío. Las muestras de aluminio T1 pueden llegar en 7 a 15 días; un molde de acero de una sola cavidad demora de 4 a 8 semanas; un molde automotriz grande, de 10 a 14 semanas. Agregue dos semanas si su proyecto cruza el Año Nuevo Chino\"."
+    a: "Planifique de 10 a 16 semanas de principio a fin. Esto es aproximadamente una semana para cotizaciones, otra para evaluación, de 6 a 10 semanas para crear la herramienta, de 1 a 2 semanas para muestras y revisiones, y de 1 a 6 semanas para envío. Las muestras de aluminio T1 pueden llegar en 7 a 15 días; un molde de acero de una sola cavidad tarda de 4 a 8 semanas; un molde automotriz grande de 10 a 14 semanas. Agregue dos semanas si su proyecto cruza el Año Nuevo Chino."
   - q: "¿Qué es una muestra T1 y en qué se diferencia de la T0?"
-    a: "\"T0 es la primera prueba interna de la fábrica, realizada sin usted, a menudo con marcas de hundimiento visibles y destellos. T1 es la primera muestra inyectada en la resina especificada y se le envía con un informe dimensional. T2 es una ejecución de corrección si T1 no se imprime. Firme la muestra dorada solo después de pasar las dimensiones y la función T1 o T2\"."
+    a: "T0 es la primera prueba interna de la fábrica, que se ejecuta sin usted, a menudo con marcas de hundimiento visibles y destellos. T1 es la primera muestra tomada en la resina especificada y se le envía con un informe dimensional. T2 es una corrida de corrección si T1 no logra imprimir. Firme la muestra dorada solo después de pasar las dimensiones T1 o T2 y la función."
   - q: "¿Qué es el uso de rehenes y cómo puedo evitarlo?"
-    a: "\"Es cuando un proveedor se niega a entregar su molde durante una disputa de precio o calidad. Evítelo con una cláusula de propiedad explícita, una etiqueta de activo físico con el nombre de su empresa, un derecho incondicional de retiro dentro de un número determinado de días y una cláusula de depósito que indique que la fábrica retiene la herramienta solo para sus pedidos\"."
-  - q: "¿Debo pagar el 100 % por adelantado por las herramientas?"
-    a: "\"No. Pagar el total elimina su influencia durante el muestreo. Una estructura común es un depósito del 50 % en el pedido de herramientas, un 30 % en las muestras T1 aprobadas y un 20 % después de la muestra dorada y una ejecución piloto. Vincule cada pago a un documento objetivo, como un informe de CMM, no a una promesa verbal\"."
-  - q: "¿Alguna vez las herramientas gratuitas son un buen negocio?"
-    a: "\"A veces, pero lea la letra pequeña. En un esquema amortizado, la fábrica generalmente mantiene la propiedad legal y distribuye el costo del molde sobre un volumen determinado, como 50.000 piezas. Si el precio de la pieza se mantiene alto después de ese volumen, o si desea mover el molde, tiene poca influencia. Los moldes libres también suelen construirse en acero blando con una vida útil mucho más corta\"."
-  - q: "¿Qué grado de acero debería utilizar el molde de mis piezas de automóvil?"
-    a: "Haga coincidir el acero con el volumen y la resina. P20 o 718 se adapta aproximadamente a 100.000 a 300.000 disparos; 718H o NAK80 se adapta a 300.000 a 500.000; S136 o H13 endurecido se adapta a 500.000 a 1.000.000 o más. Solicite el certificado de fábrica y una lectura de dureza, porque el grado en el La cita no es prueba del acero en el bloque."
+    a: "Es cuando un proveedor se niega a liberar su molde durante una disputa de precio o calidad. Evítelo con una cláusula de propiedad explícita, una etiqueta de activo físico con el nombre de su empresa, un derecho incondicional de retirada dentro de un número determinado de días y una cláusula de depósito que indique que la fábrica conserva la herramienta solo para sus pedidos."
+  - q: "¿Debo pagar el 100% por adelantado por las herramientas?"
+    a: "No. Pagar el total elimina su apalancamiento durante el muestreo. Una estructura común es el depósito del 50 % en el pedido de herramientas, el 30 % en las muestras T1 aprobadas y el 20 % después de la muestra dorada y una ejecución piloto. Vincule cada pago a un documento objetivo, como un informe de CMM, no a una promesa verbal."
+  - q: "¿Las herramientas gratuitas son alguna vez una buena oferta?"
+    a: "A veces, pero lee la letra pequeña. En un esquema amortizado, la fábrica generalmente mantiene la propiedad legal y distribuye el costo del molde sobre un volumen determinado, por ejemplo 50.000 piezas. Si el precio por pieza se mantiene alto después de ese volumen, o si desea mover el molde, tiene poca influencia. Los moldes libres también suelen construirse en acero blando con una vida útil mucho más corta."
+  - q: "¿Qué grado de acero debería utilizar el molde de mis autopartes?"
+    a: "Combina el acero con el volumen y la resina. P20 o 718 se adaptan aproximadamente a entre 100.000 y 300.000 disparos; 718H o NAK80 se adapta a 300.000 a 500.000; endurecido S136 o H13 se adapta a 500.000 a 1.000.000 o más. Solicite el certificado de fábrica y una lectura de dureza, porque el grado en la cotización no es prueba del acero en el bloque."
   - q: "¿Puedo enviar mi molde a otra fábrica?"
-    a: "\"Sí. Los moldes se declaran según HS 8480.71 y las cajas de madera maciza necesitan tratamiento NIMF 15. Envíe los archivos de diseño, los certificados de acero, los documentos del canal caliente, el diseño de enfriamiento, las piezas de repuesto, el informe dimensional final y las muestras aprobadas con la herramienta. Su nuevo moldeador realizará su primera prueba con esas referencias\"."
+    a: "Sí. Los moldes se declaran según HS 8480.71 y las cajas de madera maciza necesitan el tratamiento NIMF 15. Envíe los archivos de diseño, certificados de acero, documentos de canal caliente, diseño de enfriamiento, repuestos, informe dimensional final y muestras aprobadas con la herramienta. Su nuevo moldeador realizará su primera prueba con esas referencias."
   - q: "¿Qué debo comprobar antes del primer pago de herramientas?"
-    a: "\"Un acuerdo de herramientas firmado por la empresa que realmente posee el molde, su licencia comercial, el grado de acero y el recuento de cavidades escrito en el pedido, un DFM aprobado y una simulación de llenado, y una placa de identificación clara y un plan de número de activos. Si el proveedor se resiste a cualquiera de estos, trátelo como una señal de alerta\"."
+    a: "Un acuerdo de herramientas firmado por la empresa que realmente posee el molde, su licencia comercial, el grado de acero y el número de cavidades escrito en el pedido, un DFM aprobado y una simulación de llenado, y una placa de identificación clara y un plan de número de activos. Si el proveedor se resiste a alguna de estas opciones, trátelo como una señal de alerta."
+
 ---
+
+
 
 Un comprador europeo pagó 18.000 dólares por un molde de inyección. Las muestras pasaron. Seis meses después pidió trasladar la herramienta a una segunda fábrica. La primera fábrica se negó. El molde, dijeron, era suyo. No tenía ninguna cláusula que señalar. La herramienta estaba en un taller al que no podía llegar.
 
@@ -72,17 +75,17 @@ El estándar del mercado es una liberación por etapas ligada a evidencia físic
 
 Vincula cada etapa a un documento, no a una promesa. Solicitar informe de máquina de medición de coordenadas en la T1. Solicite un informe de aceptación firmado en el momento del pago final. Un proveedor que agradece esto está acostumbrado a los compradores serios.
 
-### La trampa amortizada del "molde libre"
+### La trampa amortizada del “molde libre”
 
 Una oferta amortizada parece generosa. Una fábrica dice que construirá el molde de 15.000 dólares de forma gratuita y recuperará el coste de las primeras 50.000 piezas. Lea la letra pequeña. Dos cosas salen mal.
 
-En primer lugar, la fábrica suele conservar la propiedad legal. No puede mover la herramienta si el precio por pieza se mantiene alto después de 50.000 piezas. Un comprador polaco se enteró de esto después de que su precio unitario se mantuviera en 4,10 dólares por 70.000 piezas. El molde estaba "libre", por lo que no tenía ningún activo que mover.
+En primer lugar, la fábrica suele conservar la propiedad legal. No puede mover la herramienta si el precio por pieza se mantiene alto después de 50.000 piezas. Un comprador polaco se enteró de esto después de que su precio unitario se mantuviera en 4,10 dólares por 70.000 piezas. El molde estaba “libre”, por lo que no tenía ningún activo que mover.
 
-En segundo lugar, los moldes libres suelen utilizar acero blando barato. La herramienta "gratuita" de un comprador murió tras 20.000 disparos. Una herramienta endurecida con aproximadamente el mismo coste por pieza habría costado medio millón. Consulte nuestra [guía de valores para agentes de abastecimiento](https://pepveri.com/es/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) para saber cómo un agente valora estas compensaciones.
+En segundo lugar, los moldes libres suelen utilizar acero blando barato. La herramienta “gratuita” de un comprador murió tras 20.000 disparos. Una herramienta endurecida con aproximadamente el mismo coste por pieza habría costado medio millón. Consulte nuestra [guía de valores para agentes de abastecimiento](https://pepveri.com/es/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) para saber cómo un agente valora estas compensaciones.
 
 ## Plazo de entrega de herramientas en China, desglosado por etapa
 
-Los compradores suelen fijar el precio del acero y olvidarse de todo lo que lo rodea. En la fabricación de moldes y herramientas para autopartes en China, la construcción del molde es sólo una parte del calendario.
+Los compradores suelen fijar el precio del acero y olvidarse de todo lo que lo rodea. En la fabricación de moldes y herramientas para autopartes en China, la construcción del molde es solo una parte del calendario.
 
 ### Cómo se ve realmente el calendario
 
@@ -121,13 +124,13 @@ Los ensayos parecen parecidos, pero cada uno responde a una pregunta diferente. 
 - **T2** es una ejecución de corrección si T1 no alcanza el dibujo.
 - **Muestra dorada** es la unidad aprobada que la producción futura debe igualar.
 
-Una vez, un comprador firmó una muestra T1 porque "parecía correcta". Las dimensiones eran de 0,4 mm en un saliente de montaje. La pieza no encajaba nada. La solución costó 3.200 dólares y tres semanas.
+Una vez, un comprador firmó una muestra T1 porque “parecía correcta”. Las dimensiones eran de 0,4 mm en un saliente de montaje. La pieza no encajaba nada. La solución costó 3.200 dólares y tres semanas.
 
 ### Correcciones seguras para el acero y con adición de acero
 
 No todas las reparaciones cuestan lo mismo. Los cambios seguros para el acero eliminan material del molde, por lo que la pieza gana material. Estos suelen ser gratuitos. Los cambios de adición de acero devuelven material al molde, por lo que la pieza pierde material. Estos pueden costar entre $500 y $3000 dependiendo del trabajo.
 
-Pregunte en qué categoría cae un defecto antes de aprobar la reparación. Los criterios cosméticos escritos también ayudan. "No hay marcas de hundimiento visibles en la cara A" es un estándar. La "buena apariencia" es un argumento a punto de suceder.
+Pregunte en qué categoría cae un defecto antes de aprobar la reparación. Los criterios cosméticos escritos también ayudan. “No hay marcas de hundimiento visibles en la cara A” es un estándar. La “buena apariencia” es un argumento a punto de suceder.
 
 Si su pieza debe coincidir con una referencia original, nuestra [guía de números de pieza OE](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-part-number-sourcing-auto-parts-china/) explica cómo escribir esa referencia en la solicitud.
 
@@ -141,7 +144,7 @@ La calidad del acero es donde una cotización baja suele ocultar sus ahorros. Co
 | 718H/NAK80 | 30–40 HRC | 300.000 a 500.000 disparos | Piezas cosméticas de alto brillo | un poco más largo |
 | H13/8407 | 46–52 CDH | 500.000–1 millón+ de disparos | Troqueles de producción, rellenos de nailon. | +15–20% |
 | S136 inoxidable | 48–52 CDH | 500.000–1 millón+ de disparos | Resinas corrosivas, médicas. | +15–20% |
-| S50C suave | Menos de 25 HRC | Alrededor de 20.000 disparos | Moldes promocionales "gratuitos" | Vida rápida y corta |
+| S50C suave | Menos de 25 HRC | Alrededor de 20.000 disparos | Moldes promocionales “gratuitos” | Vida rápida y corta |
 
 ### Cómo los proveedores degradan el acero sin mentir
 
@@ -165,11 +168,11 @@ Una promesa verbal no le ayudará en una disputa. En lo que respecta a la fabric
 
 ### La cláusula de rescisión que más importa
 
-La propiedad por sí sola no elimina el moho del edificio. Una cláusula de derecho de expulsión con una fecha límite sí lo es. Escribe el número de días. Escribe quién paga el embalaje. Escriba que no se debe pagar ninguna tarifa de almacenamiento o transferencia.
+La propiedad por sí sola no elimina el molde del edificio. Una cláusula de derecho de expulsión con una fecha límite sí lo es. Escribe el número de días. Escribe quién paga el embalaje. Escriba que no se debe pagar ninguna tarifa de almacenamiento o transferencia.
 
 Si una fábrica se niega a firmar uno de estos siete, trate la negativa como un dato. Te dice cómo terminará la relación.
 
-## Sacar el moho de China
+## Sacar el molde de China
 
 Se puede trasladar un molde a una nueva fábrica, y muchos compradores lo hacen. Planifique el aspecto aduanero antes de reservar un transportista.
 
@@ -195,7 +198,7 @@ Ser dueño del molde no siempre es el resultado correcto. Sea honesto acerca de 
 - Los moldes extranjeros son difíciles de reparar rápidamente. Una herramienta local te proporciona un técnico a una hora de distancia.
 - La transferencia cuesta dinero y tiempo. En un programa de bajo volumen, es posible que los ahorros no cubran la mudanza.
 
-Si su verdadero problema es un proveedor en el que no puede confiar, mover el molde trata el síntoma. Nuestra [guía de riesgos de abastecimiento](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/) cubre un conjunto más amplio de problemas, y una [verificación in situ](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) puede mostrarle dónde se encuentra realmente la herramienta. Para opciones regionales, la [guía de moho de Ningbo y Yuyao](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/ningbo-yuyao-mold-sourcing/) mapea los distritos.
+Si su verdadero problema es un proveedor en el que no puede confiar, mover el molde trata el síntoma. Nuestra [guía de riesgos de abastecimiento](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/) cubre un conjunto más amplio de problemas, y una [verificación in situ](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) puede mostrarle dónde se encuentra realmente la herramienta. Para opciones regionales, la [guía de molde de Ningbo y Yuyao](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/ningbo-yuyao-mold-sourcing/) mapea los distritos.
 
 ## Una lista de verificación de herramientas antes de cortar el acero
 
@@ -231,7 +234,7 @@ Realice el trabajo de fabricación de moldes y herramientas para autopartes en C
 <details>
 <summary><strong>1. ¿Quién es el propietario de un molde de inyección fabricado en China?</strong></summary>
 
-El comprador, pero sólo si un acuerdo de herramientas firmado por la empresa que posee el molde nombra al comprador como propietario y se paga el precio de las herramientas. Según el artículo 783 del Código Civil chino, un fabricante de moldes al que se le debe un pago puede quedarse con el molde terminado, a menos que el contrato lo excluya. Implemente la cláusula antes del primer depósito.
+El comprador, pero solo si un acuerdo de herramientas firmado por la empresa que posee el molde nombra al comprador como propietario y se paga el precio de las herramientas. Según el artículo 783 del Código Civil chino, un fabricante de moldes al que se le debe un pago puede quedarse con el molde terminado, a menos que el contrato lo excluya. Implemente la cláusula antes del primer depósito.
 
 </details>
 

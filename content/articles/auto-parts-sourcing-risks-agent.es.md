@@ -17,7 +17,7 @@ faqs:
   - q: "¿Cuánto cobra un agente de abastecimiento en China?"
     a: "La mayoría de los agentes cobran una comisión del 5 al 10 % sobre el valor del pedido, y las tarifas caen al 3 % al 5 % en pedidos repetidos de gran tamaño. Los honorarios fijos del proyecto oscilan entre 300 y 2500 dólares. La inspección generalmente se factura por separado a entre $150 y $400 por visita."
   - q: "¿Un agente de abastecimiento previene las estafas?"
-    a: "Un buen agente reduce el riesgo al verificar proveedores, verificar los datos bancarios e inspeccionar los productos antes del envío. Pero los agentes corren su propio riesgo. Evite a cualquiera que ofrezca una \"comisión del 0%\", que generalmente se recupera mediante márgenes de precios ocultos o sobornos de los proveedores."
+    a: "Un buen agente reduce el riesgo al verificar proveedores, verificar los datos bancarios e inspeccionar los productos antes del envío. Pero los agentes corren su propio riesgo. Evite a cualquiera que ofrezca una “comisión del 0%”, que generalmente se recupera mediante márgenes de precios ocultos o sobornos de los proveedores."
   - q: "¿Qué es el cebo y el cambio en el abastecimiento?"
     a: "El proveedor envía muestras perfectas y luego las sustituye por materiales más baratos en la producción a granel. Evítelo con un estándar de muestra firmado, una inspección en línea al 50 % y 75 % de la producción y una verificación previa al envío con la muestra original."
   - q: "¿Es más seguro pagar a través de Alibaba Trade Assurance?"
@@ -26,7 +26,10 @@ faqs:
     a: "Un agente que le cobra una tarifa de servicio y en secreto recibe un soborno del 5 al 15% de la fábrica. Esto eleva el precio unitario y corrompe la selección de proveedores. Exigir una cláusula escrita de no devolución y el derecho a ver las facturas originales de fábrica."
   - q: "¿Puedo abastecerme de forma segura sin un agente?"
     a: "Sí, si tiene conocimientos del idioma chino, experiencia en control de calidad y tiempo para auditar a los proveedores. La mayoría de los compradores primerizos y medianos recurren a un agente porque evitar un envío incorrecto puede costar más que años de tarifas."
+
 ---
+
+
 
 Adquirir autopartes de China puede reducir sus costos en un tercio. También puede costarle un contenedor de chatarra y la pérdida de un cliente. La brecha entre esos dos resultados es la gestión de riesgos. Esta guía cubre los riesgos de adquirir autopartes en los mercados chinos (con cifras reales) y muestra exactamente cómo un agente de abastecimiento reduce cada uno de ellos. También cubre los riesgos que crean los agentes, porque un mal agente es peor que ningún agente.
 
@@ -56,9 +59,9 @@ El primer riesgo es el propio proveedor. En una pantalla, cada empresa parece un
 
 ### Fábricas fantasma y empresas comerciales
 
-Una empresa fantasma tiene un sitio web, un stand y una licencia comercial, pero no produce. Una empresa comercial es real, pero compra a las fábricas y oculta la fuente. Aproximadamente la mitad de los listados de "fábricas" de autopartes son comerciantes. Cotizan bien y no pueden controlar el molde, la revisión o el recubrimiento.
+Una empresa fantasma tiene un sitio web, un stand y una licencia comercial, pero no produce. Una empresa comercial es real, pero compra a las fábricas y oculta la fuente. Aproximadamente la mitad de los listados de “fábricas” de autopartes son comerciantes. Cotizan bien y no pueden controlar el molde, la revisión o el recubrimiento.
 
-Un comprador encargó 500 rotores de freno a un "fabricante". Cuando pidió ver la fundición, el proveedor le ofreció un álbum de fotos. Se rechazó un recorrido en video en vivo. Se alejó. Un segundo comprador pagó el depósito y luego se enteró de que los productos procedían de tres talleres diferentes sin ningún estándar de calidad común.
+Un comprador encargó 500 rotores de freno a un “fabricante”. Cuando pidió ver la fundición, el proveedor le ofreció un álbum de fotos. Se rechazó un recorrido en video en vivo. Se alejó. Un segundo comprador pagó el depósito y luego se enteró de que los productos procedían de tres talleres diferentes sin ningún estándar de calidad común.
 
 ### Cómo verifica un agente antes de pagar
 
@@ -77,7 +80,7 @@ El segundo riesgo aparece después de aprobar la muestra.
 
 ### La muestra que yace
 
-Cebar y cambiar es sencillo. El proveedor envía una muestra perfecta, a menudo seleccionada personalmente. Lo apruebas y realizas el pedido al por mayor. Durante la producción se introduce material más barato. El acabado varía. Faltan componentes. Los productos técnicamente "coinciden con las especificaciones" en el papel, porque las especificaciones eran vagas.
+Cebar y cambiar es sencillo. El proveedor envía una muestra perfecta, a menudo seleccionada personalmente. Lo apruebas y realizas el pedido al por mayor. Durante la producción se introduce material más barato. El acabado varía. Faltan componentes. Los productos técnicamente “coinciden con las especificaciones” en el papel, porque las especificaciones eran vagas.
 
 Un importador estadounidense pidió 1.000 unidades de un componente a 8 dólares cada una. Las muestras fueron impecables. Llegó a granel con plástico inferior que se agrietó. Perdió 280.000 dólares en devoluciones y reembolsos. Otro comprador encontró controladores de altavoz que eran 0,30 dólares más baratos de lo especificado y baterías de 1.800 mAh en lugar de 2.500 mAh. Un cheque de un tercero lo detectó antes del envío y negoció un descuento del 45% sobre las unidades aceptadas.
 
@@ -86,7 +89,7 @@ Un importador estadounidense pidió 1.000 unidades de un componente a 8 dólares
 El cebo y el cambio se detienen durante la producción, no en el puerto.
 
 - Firme un estándar de muestra **** con una fecha. Indique que la muestra aprobada define la calidad a granel.
-- Especificar los materiales por escrito, hasta el grado. "Plástico" no es una especificación. "PC+ABS, grado X" es.
+- Especificar los materiales por escrito, hasta el grado. “Plástico” no es una especificación. “PC+ABS, grado X” es.
 - Ejecute **inspecciones en línea al 50% y 75%** de la producción. Saque unidades aleatorias de la línea, no de una pila terminada.
 - Realice una **inspección previa al envío** con AQL 2,5. Presupuesto entre 300 y 500 dólares. Previene pérdidas muchas veces mayores.
 
@@ -98,7 +101,7 @@ El tercer riesgo afecta a su cuenta bancaria, no a su almacén.
 
 ### El secuestro de correo electrónico
 
-El desvío de pagos es brutalmente efectivo. Un hacker compromete el correo electrónico del proveedor y vigila la correspondencia. Cuando vence una factura grande, envían una factura actualizada con "nuevos datos bancarios debido a un cambio de política". El comprador paga la cuenta equivocada.
+El desvío de pagos es brutalmente efectivo. Un hacker compromete el correo electrónico del proveedor y vigila la correspondencia. Cuando vence una factura grande, envían una factura actualizada con “nuevos datos bancarios debido a un cambio de política”. El comprador paga la cuenta equivocada.
 
 Un importador canadiense había trabajado en una fábrica de Ningbo durante dos años. Un pago de 67.000 dólares fue redirigido a través de un hilo de correo electrónico secuestrado. Recuperó 23.000 dólares. El resto pasó por cuentas en varios países y no pudo ser rastreado.
 
@@ -161,11 +164,11 @@ La tarifa debe cubrir el abastecimiento de proveedores, la comparación de cotiz
 
 Este es el capítulo que la mayoría de los sitios web de agentes se saltan. Pertenece aquí. Un mal agente crea riesgo en lugar de eliminarlo.
 
-### La trampa de la "comisión del 0%"
+### La trampa de la “comisión del 0%”
 
 Nadie trabaja gratis. A un agente que anuncia una comisión del 0% se le paga en otro lugar. Las rutas comunes suponen un margen de beneficio del 10 al 25 % sobre la cotización de fábrica, una tarifa oculta en el flete o un diferencial cambiario. El titular parece barato. La factura cuenta una historia diferente.
 
-Un comprador eligió un agente porque la tarifa era cero. Su precio unitario estuvo un 18% por encima de la cotización de mercado que tenía de otro proveedor. El agente "libre" le costó más de lo que le hubiera costado una tarifa del 5%.
+Un comprador eligió un agente porque la tarifa era cero. Su precio unitario estuvo un 18% por encima de la cotización de mercado que tenía de otro proveedor. El agente “libre” le costó más de lo que le hubiera costado una tarifa del 5%.
 
 ### Marcas ocultas y de doble inmersión
 
@@ -180,7 +183,7 @@ Protéjase con los términos del contrato:
 
 Pregunte directamente a un agente qué pagos recibe de los proveedores. Una respuesta honesta es una buena señal. El silencio no lo es.
 
-## Agente de abastecimiento versus empresa comercial versus bricolaje
+## Agente de abastecimiento frente a empresa comercial frente a bricolaje
 
 El modelo que mejor se adapte a sus necesidades depende del volumen, el lenguaje y la tolerancia al riesgo.
 
@@ -194,7 +197,7 @@ El modelo que mejor se adapte a sus necesidades depende del volumen, el lenguaje
 | Lo mejor para | Orden del primero al décimo, SKU mixtos | Repeticiones de pedidos rápidas y sencillas | Compradores experimentados con habilidades de control de calidad. |
 | Riesgo principal | Mal agente con sobornos | Pagar de más sin saberlo | Fraudes y errores de instalación. |
 
-Los importadores experimentados con largas relaciones con las fábricas a veces abandonan al agente y pagan sólo por una inspección independiente. Eso es razonable. Para un primer pedido, o cuando se hacen malabarismos con varios mercados y fábricas, un agente normalmente se amortiza evitando un envío defectuoso. Nuestra [guía de visita a China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) cubre la opción en persona.
+Los importadores experimentados con largas relaciones con las fábricas a veces abandonan al agente y pagan solo por una inspección independiente. Eso es razonable. Para un primer pedido, o cuando se hacen malabarismos con varios mercados y fábricas, un agente normalmente se amortiza evitando un envío defectuoso. Nuestra [guía de visita a China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) cubre la opción en persona.
 
 ## Preguntas frecuentes
 
@@ -227,7 +230,7 @@ La mayoría de los agentes cobran una comisión del 5 al 10 % sobre el valor del
 <details>
 <summary>Respuesta</summary>
 
-Un buen agente reduce el riesgo al verificar proveedores, verificar los datos bancarios e inspeccionar los productos antes del envío. Pero los agentes corren su propio riesgo. Evite a cualquiera que ofrezca una "comisión del 0%", que generalmente se recupera mediante márgenes de precios ocultos o sobornos de los proveedores.
+Un buen agente reduce el riesgo al verificar proveedores, verificar los datos bancarios e inspeccionar los productos antes del envío. Pero los agentes corren su propio riesgo. Evite a cualquiera que ofrezca una “comisión del 0%”, que generalmente se recupera mediante márgenes de precios ocultos o sobornos de los proveedores.
 </details>
 
 **5. ¿Qué es el cebo y el cambio en el abastecimiento?**
@@ -263,8 +266,8 @@ Sí, si tiene conocimientos del idioma chino, experiencia en control de calidad 
 </details>
 
 ## Recursos relacionados
-- [Ruedas forjadas versus ruedas fundidas: diferencias y abastecimiento en China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/forged-vs-cast-wheels-sourcing-china/): evalúe la construcción de las ruedas.
-- [Piezas de automóvil de fibra de carbono versus fibra de vidrio: diferencias visuales y de calidad](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-vs-fiberglass-auto-parts-differences/): distinga el carbono de la fibra de vidrio.
+- [Ruedas forjadas frente a ruedas fundidas: diferencias y abastecimiento en China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/forged-vs-cast-wheels-sourcing-china/): evalúe la construcción de las ruedas.
+- [Piezas de automóvil de fibra de carbono frente a fibra de vidrio: diferencias visuales y de calidad](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-vs-fiberglass-auto-parts-differences/): distinga el carbono de la fibra de vidrio.
 - [Piezas de automóvil de fibra de carbono: preimpregnado, laminado húmedo y carbón seco](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-auto-parts-prepreg-wet-layup-dry-carbon/): en qué se diferencian los tres procesos de carbono.
 - [Piezas de automóvil mecanizadas por CNC: abastecimiento en China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/cnc-machined-auto-parts-sourcing-china/): evite lotes de mecanizado defectuosos.
 - [Abastecimiento de repuestos para automóviles en China: niveles de calidad y errores](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/): evite el grado incorrecto.
@@ -279,9 +282,9 @@ Sí, si tiene conocimientos del idioma chino, experiencia en control de calidad 
 - [Diferencias entre fábrica, comerciante, distribuidor y mayorista](https://pepveri.com/es/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/): qué tipo de proveedor se adapta a su pedido.
 - [Datos y tendencias de exportación de autopartes de China 2026](https://pepveri.com/es/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-export-data-trends/): los números decodificados para los compradores.
 - [Cómo encontrar proveedores confiables de autopartes en China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/find-reliable-auto-parts-suppliers/): el proceso completo de descubrimiento e investigación de proveedores.
-- [Mercados de fibra de carbono versus fábricas especializadas](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/carbon-fiber-markets-vs-factories/): qué ruta de abastecimiento encaja.
+- [Mercados de fibra de carbono frente a fábricas especializadas](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/carbon-fiber-markets-vs-factories/): qué ruta de abastecimiento encaja.
 - [Clústeres de fibra de carbono y autopartes compuestas de China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/carbon-fiber-auto-parts-clusters/): fibra, modificación y piezas estructurales.
-- [OEM versus mercado de repuestos versus repuestos de automóviles usados](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/oem-aftermarket-used-auto-parts/): tres categorías, tres métodos de abastecimiento.
+- [OEM frente a mercado de repuestos frente a repuestos de automóviles usados](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/oem-aftermarket-used-auto-parts/): tres categorías, tres métodos de abastecimiento.
 
 - [Cómo examinar a los proveedores de autopartes en China](https://pepveri.com/es/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/): la lista de verificación de documentos.
 - [Explicación de la calidad de las autopartes chinas](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/): pruebe la afirmación de un proveedor.
@@ -293,7 +296,7 @@ Sí, si tiene conocimientos del idioma chino, experiencia en control de calidad 
 - [Descripción general de los conglomerados industriales de autopartes de China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-industrial-clusters/): el mapa nacional.
 - [Mercados mayoristas de autopartes de Guangzhou](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangzhou-wholesale-auto-parts-markets/): una ruta de tres días.
 - [Centros de autopartes de Guangdong](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangdong-auto-parts-hubs/) — Guangzhou, Foshan y Shenzhen.
-- [Clúster de posventa de Wenzhou y Rui'an](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/): piezas de desgaste a escala.
+- [Clúster de posventa de Wenzhou y Rui’an](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/): piezas de desgaste a escala.
 - [Paneles de carrocería y piezas de choque de Changzhou](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/changzhou-auto-parts-hub/) — Piezas de carrocería de calidad OEM.
 - [Envío de autopartes desde China](https://pepveri.com/es/resources/sourcing-considerations/incoterms-landed-cost-payment/shipping-auto-parts-from-china/) — opciones de flete.
 - [Piezas y componentes para vehículos eléctricos de China](https://pepveri.com/es/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/): categorías y estándares.

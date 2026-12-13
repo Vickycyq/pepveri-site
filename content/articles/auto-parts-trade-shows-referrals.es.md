@@ -11,22 +11,25 @@ date: "2026-12-11"
 draft: false
 faqs:
   - q: "¿Siguen mereciendo la pena las ferias comerciales para conseguir repuestos para automóviles?"
-    a: "\"Sí, para crear rápidamente una lista corta verificada. Automechanika Shanghai 2025 atrajo a 7.465 expositores de 44 países en 383.000 metros cuadrados. Puede inspeccionar muestras físicas, juzgar la profundidad técnica y reunirse con varios proveedores en un solo lugar. Vaya con una lista corta, no solo un pasaporte\"."
+    a: "Sí, para crear rápidamente una lista corta verificada. Automechanika Shanghai 2025 atrajo a 7.465 expositores de 44 países en 383.000 metros cuadrados. Puede inspeccionar muestras físicas, evaluar la profundidad técnica y reunirse con varios proveedores en un solo lugar. Vaya con una lista corta, no solo un pasaporte."
   - q: "¿Puedo utilizar un directorio de ferias comerciales sin asistir?"
-    a: "\"Sí. Las listas de expositores son públicas. Descargue el directorio, filtre por categoría y país, luego envíe un correo electrónico a las empresas coincidentes con la misma pregunta técnica que haría en una plataforma. Pregunte a qué ferias asisten y el número de su stand. Puede comparar la respuesta con el directorio oficial: una respuesta vaga es una señal\"."
+    a: "Sí. Las listas de expositores son públicas. Descargue el directorio, filtre por categoría y país, luego envíe un correo electrónico a las empresas coincidentes con la misma pregunta técnica que haría en una plataforma. Pregunte a qué espectáculos asisten y el número de su stand. Puede comparar la respuesta con el directorio oficial: una respuesta vaga es una señal."
   - q: "¿Qué debo grabar en cada cabina?"
-    a: "\"Capture seis campos: foto del producto, la tarjeta de presentación de la persona con la que realmente tratará, precio vinculado a una cantidad, MOQ, tiempo de entrega y su impresión: fábrica o comerciante, rápido o lento. Después de cuarenta puestos, todo parece igual. Una mesa compartida mantiene la comparación honesta\"."
+    a: "Capture seis campos: foto del producto, la tarjeta de presentación de la persona con la que realmente tratará, precio vinculado a una cantidad, MOQ, tiempo de entrega y su impresión: fábrica o comerciante, rápido o lento. Después de cuarenta stands todo parece igual. Una tabla compartida mantiene la comparación honesta."
   - q: "¿Cómo verifico a un proveedor que conocí en una feria?"
-    a: "\"Dentro de 24 a 48 horas, obtenga el nombre legal chino exacto y la USCC de 18 dígitos, compruébelo en gsxt.gov.cn para conocer el estado activo y el alcance de fabricación, revise los registros judiciales y de deudores deshonestos, y confirme que el beneficiario en la factura proforma coincide con la entidad autorizada. Nunca transfiera un depósito a una cuenta personal\"."
+    a: "En un plazo de 24 a 48 horas, obtenga el nombre legal chino exacto y la USCC de 18 dígitos, compruébelo en gsxt.gov.cn para conocer el estado activo y el alcance de fabricación, revise los registros judiciales y de deudores deshonestos, y confirme que el beneficiario en la factura proforma coincide con la entidad autorizada. Nunca transfiera un depósito a una cuenta personal."
   - q: "¿Un stand grande significa que un proveedor es una fábrica real?"
-    a: "\"No. Un stand muestra que el expositor pagó por el espacio y envió los productos, lo cual es un filtro útil de bajo costo, no una prueba de propiedad. Pregunte dónde está la fábrica, solicite un video del taller en vivo y conocimientos de embarque recientes. Un fabricante genuino agradece una visita a la fábrica después de la feria; un intermediario comercial se pone en pie\"."
+    a: "No. Un stand muestra que el expositor pagó por el espacio y envió los productos, lo cual es un filtro útil de bajo costo, no una prueba de propiedad. Pregunte dónde está la fábrica, solicite un video del taller en vivo y conocimientos de embarque recientes. Un fabricante genuino agradece una visita a la fábrica después de la feria; un intermediario comercial se detiene."
   - q: "¿Son confiables las referencias para encontrar proveedores?"
-    a: "\"A menudo son los mejores clientes potenciales. Una recomendación de alguien que ya ha realizado tres pedidos a un proveedor supera a una insignia de plataforma. Pero haga una pregunta específica (una categoría de pieza, un MOQ y un mercado de destino) no \"conoce a un buen proveedor\". Y verifique la referencia a través de la misma lista de verificación\"."
+    a: "A menudo son los mejores clientes potenciales. Una recomendación de alguien que ya ha realizado tres pedidos a un proveedor supera a una insignia de plataforma. Pero haga una pregunta específica (una categoría de pieza, un MOQ y un mercado de destino) y no “¿conoce un buen proveedor?”. Y verificar la referencia a través de la misma lista de verificación."
   - q: "¿Puedo encontrar el proveedor de un competidor?"
-    a: "\"En EE.UU., los registros de importación son públicos. Servicios como ImportGenius, Panjiva e ImportYeti muestran qué fábrica en el extranjero suministra una marca. El Reino Unido y la UE no publican los mismos datos a nivel de envío. Utilícelos para crear una lista corta y luego verifíquela de forma independiente\"."
+    a: "En Estados Unidos, los registros de importación son públicos. Servicios como ImportGenius, Panjiva e ImportYeti muestran qué fábrica en el extranjero suministra una marca. El Reino Unido y la UE no publican los mismos datos a nivel de envío. Úselo para crear una lista corta y luego verifíquela de forma independiente."
   - q: "¿Debo hacer un pedido en la feria?"
-    a: "\"Por lo general, no. Recopile cotizaciones y muestras, obtenga respuestas escritas a sus preguntas y luego compare antes de comprometerse. Un proveedor que tarda en responder antes del pedido rara vez acelera después. Envíe muestras a casa por mensajería y califíquelas según sus especificaciones antes de realizar un pedido piloto\"."
+    a: "Generalmente no. Recopile cotizaciones y muestras, obtenga respuestas escritas a sus preguntas y luego compare antes de comprometerse. Un proveedor que tarda en responder antes del pedido rara vez acelera después. Envíe muestras a casa por mensajería y califíquelas según sus especificaciones antes de realizar un pedido piloto."
+
 ---
+
+
 
 Las ferias comerciales y las referencias de autopartes generan mejores oportunidades de venta de proveedores que las búsquedas en plataformas frías, pero solo si las trabaja con un sistema. Un programa te brinda muestras físicas y respuestas cara a cara. Una referencia le brinda la experiencia probada de otra persona. Ambos terminan con una pregunta difícil: ¿es esta una fábrica real donde puedo pagar con seguridad? Esta guía cubre todo el camino: utilizar el directorio público de expositores como primer filtro gratuito, registrar los campos correctos en cada stand, verificar cada cliente potencial dentro de las 48 horas y convertir las tarjetas de presentación en un pedido piloto.
 
@@ -64,7 +67,7 @@ Una estructura viable de cuatro días se ve así.
 
 ### Haga coincidir su categoría con la sala
 
-No intentes cubrir todo el espectáculo. Elija una o dos familias de productos antes de llegar. Los frenos, la suspensión, las ruedas y la electrónica se encuentran en diferentes secciones, con diferentes expectativas de certificación. Un comprador que llega con "autopartes" como resumen recogerá catálogos. Un comprador que llegue con "cilindros maestros de freno, números OE adjuntos" recibirá cotizaciones.
+No intentes cubrir todo el espectáculo. Elija una o dos familias de productos antes de llegar. Los frenos, la suspensión, las ruedas y la electrónica se encuentran en diferentes secciones, con diferentes expectativas de certificación. Un comprador que llega con “autopartes” como resumen recogerá catálogos. Un comprador que llegue con “cilindros maestros de freno, números OE adjuntos” recibirá cotizaciones.
 
 Prepare un breve paquete de abastecimiento antes del viaje. Incluya las referencias exactas de OE, la aplicación del vehículo, la cantidad objetivo, el mercado de destino y sus requisitos de embalaje. Un exportador pide a los compradores que envíen esa hoja con antelación para que la reunión comience con las especificaciones en lugar de con la presentación de la empresa. Las reuniones funcionan mejor cuando la otra parte puede prepararse.
 
@@ -112,9 +115,9 @@ Una recomendación de alguien que ha realizado tres pedidos al mismo proveedor v
 
 ### Haz una pregunta específica
 
-Las referencias fracasan cuando la pregunta es vaga. "¿Conoce un buen proveedor?" produce silencio, porque nadie quiere recomendar a la persona equivocada. Dale a la red algo estrecho con lo que trabajar.
+Las referencias fracasan cuando la pregunta es vaga. “¿Conoce un buen proveedor?” produce silencio, porque nadie quiere recomendar a la persona equivocada. Dale a la red algo estrecho con lo que trabajar.
 
-Una pregunta mejor nombra la categoría, la restricción y el mercado: "¿Quién fabrica pastillas de freno con un pedido mínimo de menos de 500 y las envía a un almacén de EE. UU.?" Alguien puede responder eso. Foros industriales, grupos de importadores, asociaciones comerciales y comunidades de compradores privados intercambian este tipo de información todas las semanas. Las personas que responden mejor suelen ser otros compradores, no vendedores.
+Una pregunta mejor nombra la categoría, la restricción y el mercado: “¿Quién fabrica pastillas de freno con un pedido mínimo de menos de 500 y las envía a un almacén de EE. UU.?” Alguien puede responder eso. Foros industriales, grupos de importadores, asociaciones comerciales y comunidades de compradores privados intercambian este tipo de información todas las semanas. Las personas que responden mejor suelen ser otros compradores, no vendedores.
 
 Trate una remisión como una cálida introducción, no como una decisión finalizada. Ejecute las mismas cuatro comprobaciones. Un proveedor puede ser honesto y aún así equivocarse respecto a su parte, su volumen o su mercado de destino. La experiencia del amigo te dice por dónde empezar a buscar. No elimina su debida diligencia.
 
@@ -130,7 +133,7 @@ Algunas señales le indican que se detenga antes de gastar tiempo o dinero.
 
 - **Presión para realizar pedidos en el stand.** Un proveedor que necesita el depósito hoy está gestionando una cuota, no una relación.
 - **Solo muestras gratuitas de una vitrina.** Las muestras gratuitas están adaptadas para ganar volumen. Pague por una muestra de producción y pruébela como la usaría su cliente.
-- **Un stand sin ubicación de fábrica.** Pregunte dónde se fabrican los productos. Una respuesta que se queda en "tenemos socios" es un comerciante, no un productor.
+- **Un stand sin ubicación de fábrica.** Pregunte dónde se fabrican los productos. Una respuesta que se queda en “tenemos socios” es un comerciante, no un productor.
 - **Números de certificado que no pueden producir.** Un logotipo en una pared no es un certificado. Pregunta por el número y el organismo emisor.
 - **Rechazo de un vídeo en directo o de una visita a la fábrica.** Las imágenes grabadas son habituales entre los intermediarios. Vivir es la diferencia.
 - **Pago a una cuenta personal o no relacionada.** Esto finaliza la conversación inmediatamente.
@@ -156,7 +159,7 @@ Las ferias comerciales y las referencias le brindan mejores puntos de partida qu
 <details>
 <summary>Respuesta</summary>
 
-Sí, para crear rápidamente una lista corta verificada. Automechanika Shanghai 2025 atrajo a 7.465 expositores de 44 países en 383.000 metros cuadrados. Puede inspeccionar muestras físicas, evaluar la profundidad técnica y reunirse con varios proveedores en un solo lugar. Vaya con una lista corta, no sólo un pasaporte.
+Sí, para crear rápidamente una lista corta verificada. Automechanika Shanghai 2025 atrajo a 7.465 expositores de 44 países en 383.000 metros cuadrados. Puede inspeccionar muestras físicas, evaluar la profundidad técnica y reunirse con varios proveedores en un solo lugar. Vaya con una lista corta, no solo un pasaporte.
 </details>
 
 **2. ¿Puedo utilizar un directorio de ferias comerciales sin asistir?**
@@ -196,7 +199,7 @@ No. Un stand muestra que el expositor pagó por el espacio y envió los producto
 <details>
 <summary>Respuesta</summary>
 
-A menudo son los mejores clientes potenciales. Una recomendación de alguien que ya ha realizado tres pedidos a un proveedor supera a una insignia de plataforma. Pero haga una pregunta específica (una categoría de pieza, un MOQ y un mercado de destino) y no "¿conoce un buen proveedor?". Y verificar la referencia a través de la misma lista de verificación.
+A menudo son los mejores clientes potenciales. Una recomendación de alguien que ya ha realizado tres pedidos a un proveedor supera a una insignia de plataforma. Pero haga una pregunta específica (una categoría de pieza, un MOQ y un mercado de destino) y no “¿conoce un buen proveedor?”. Y verificar la referencia a través de la misma lista de verificación.
 </details>
 
 **7. ¿Puedo encontrar el proveedor de un competidor?**
@@ -228,8 +231,8 @@ Generalmente no. Recopile cotizaciones y muestras, obtenga respuestas escritas a
 - [Clasificación y gestión de proveedores de autopartes después de la auditoría: estrategia AVL](https://pepveri.com/es/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/): clasifique y administre proveedores después de la auditoría.
 - [Auditoría de capacidad de fábrica de autopartes: ¿Puede su proveedor entregar su volumen?](https://pepveri.com/es/resources/sourcing-considerations/supplier-verification-factory-audit/factory-capacity-audit-auto-parts/): verifique que puedan entregar su volumen.
 - [Auditoría virtual de fábrica de autopartes: qué verificar sin visitar China](https://pepveri.com/es/resources/sourcing-considerations/supplier-verification-factory-audit/virtual-factory-audit-auto-parts/): verifique al proveedor sin volar.
-- [Ruedas forjadas versus ruedas fundidas: diferencias y abastecimiento en China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/forged-vs-cast-wheels-sourcing-china/): evalúe la construcción de las ruedas.
-- [Piezas de automóvil de fibra de carbono versus fibra de vidrio: diferencias visuales y de calidad](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-vs-fiberglass-auto-parts-differences/): distinga el carbono de la fibra de vidrio.
+- [Ruedas forjadas frente a ruedas fundidas: diferencias y abastecimiento en China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/forged-vs-cast-wheels-sourcing-china/): evalúe la construcción de las ruedas.
+- [Piezas de automóvil de fibra de carbono frente a fibra de vidrio: diferencias visuales y de calidad](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-vs-fiberglass-auto-parts-differences/): distinga el carbono de la fibra de vidrio.
 - [Piezas de automóvil de fibra de carbono: preimpregnado, laminado húmedo y carbón seco](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-auto-parts-prepreg-wet-layup-dry-carbon/): en qué se diferencian los tres procesos de carbono.
 - [Piezas de automóvil mecanizadas CNC: abastecimiento en China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/cnc-machined-auto-parts-sourcing-china/): cómo obtener piezas mecanizadas personalizadas.
 - [Abastecimiento de repuestos para automóviles en China: niveles de calidad y errores](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/): indique el grado antes de comprar.
@@ -250,7 +253,7 @@ Generalmente no. Recopile cotizaciones y muestras, obtenga respuestas escritas a
 - [Cómo importar autopartes de China](https://pepveri.com/es/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/): el proceso completo.
 - [Certificaciones de autopartes: IATF 16949, DOT, E-Mark](https://pepveri.com/es/resources/sourcing-considerations/supplier-verification-factory-audit/auto-parts-compliance-certifications/) — certificados por mercado.
 - [Explicación de la calidad de las autopartes chinas](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/): pruebe un proveedor.
-- [OEM versus mercado de repuestos versus repuestos de automóviles usados](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/oem-aftermarket-used-auto-parts/): tres categorías de abastecimiento.
+- [OEM frente a mercado de repuestos frente a repuestos de automóviles usados](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/oem-aftermarket-used-auto-parts/): tres categorías de abastecimiento.
 
 ## Trabaje con un socio de abastecimiento Pepveri
 

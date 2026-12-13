@@ -1,7 +1,7 @@
 ---
-title: "OE, OEM, VIN, Genuine and Aftermarket Auto Parts: What Is the Difference for Buyers"
-description: "Decode OE, OEM, OES, genuine and aftermarket auto parts. Learn how VIN and OE numbers work together, spot false OE quality claims and buy the right grade."
-lead: "Decode OE, OEM, OES, genuine and aftermarket auto parts. Learn how VIN and OE numbers work together, spot false OE quality claims and buy the right grade."
+title: "OE vs OEM Auto Parts: VIN, OES and Aftermarket"
+description: "OE vs OEM auto parts decoded, plus OES meaning, VIN vs OE number and genuine vs aftermarket grades, so you buy the right part."
+lead: "OE vs OEM auto parts decoded, plus OES meaning, VIN vs OE number and genuine vs aftermarket grades, so you buy the right part."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "China Auto Parts Sourcing Basics"

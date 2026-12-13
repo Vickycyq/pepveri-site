@@ -1,7 +1,7 @@
 ---
-title: "China Carbon Fiber & Composite Auto Parts Industrial Clusters"
-description: "China's carbon fiber auto parts industry is three layers, not one market. Learn which cluster makes raw fiber, modification parts and structural components — and how to source each one."
-lead: "China's carbon fiber auto parts industry is three layers, not one market. Learn which cluster makes raw fiber, modification parts and structural components — and how to source each one."
+title: "China Carbon Fiber Auto Parts Industrial Clusters"
+description: "China carbon fiber auto parts industrial clusters: which region makes raw fiber, modification parts and structural components, and how to source each."
+lead: "China carbon fiber auto parts industrial clusters: which region makes raw fiber, modification parts and structural components, and how to source each."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "China Auto Parts Sourcing Basics"

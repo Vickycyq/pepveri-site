@@ -1,6 +1,6 @@
 ---
-title: "Guía de cumplimiento de autopartes: IATF 16949, ECE, CCC y reglas de importación"
-description: "Una guía del comprador sobre el cumplimiento de piezas de automóviles: IATF 16949, ISO 9001, ECE R90, E-mark, CCC y DOT. Descubra qué certificado se adapta a cada mercado."
+title: "Certificaciones de autopartes: IATF 16949, ECE R90, CCC y DOT"
+description: "Certificaciones de autopartes y homologación ECE R90 para pastillas de freno: IATF 16949, ISO 9001, E-mark, CCC y DOT según el mercado de destino."
 lead: "Una guía del comprador sobre el cumplimiento de piezas de automóviles: IATF 16949, ISO 9001, ECE R90, E-mark, CCC y DOT. Descubra qué certificado se adapta a cada mercado."
 layout: "article"
 category: "sourcing-considerations"
@@ -11,24 +11,27 @@ date: "2026-12-12"
 draft: false
 faqs:
   - q: "¿Cuál es la diferencia entre IATF 16949 e ISO 9001?"
-    a: "\"ISO 9001 es un estándar general de gestión de calidad para cualquier industria. IATF 16949 se basa en requisitos específicos de la automoción. Ninguno de los dos certifica un producto; ambos describen cómo una fábrica gestiona la calidad\"."
+    a: "ISO 9001 es un estándar general de gestión de calidad para cualquier industria. IATF 16949 se basa en requisitos específicos de la automoción. Ninguno de los dos certifica un producto; ambos describen cómo una fábrica gestiona la calidad."
   - q: "¿Es obligatoria la IATF 16949 para repuestos de automóviles?"
-    a: "\"Normalmente no. En la práctica, es un requisito para los proveedores de nivel 1 de los fabricantes de vehículos. Para repuestos puros del mercado de accesorios es voluntario, aunque algunos compradores lo exigen. Los contratos con los clientes y los manuales de los proveedores deciden\"."
+    a: "Normalmente no. En la práctica, es un requisito para los proveedores de nivel 1 de los fabricantes de vehículos. Para repuestos puros del mercado de accesorios es voluntario, aunque algunos compradores lo exigen. Los contratos con los clientes y los manuales de los proveedores deciden."
   - q: "¿Un certificado IATF 16949 significa que las piezas son buenas?"
-    a: "\"No. Significa que la fábrica cuenta con un sistema de calidad automotriz documentado. Aún se necesitan pruebas a nivel de producto, como ECE R90 para pastillas de freno, un informe dimensional o PPAP para una pieza específica\"."
+    a: "No. Significa que la fábrica ejecuta un sistema de calidad automotriz documentado. Aún necesita evidencia a nivel de producto, como ECE R90 para pastillas de freno, un informe dimensional o PPAP para una pieza específica."
   - q: "¿Cómo verifico un certificado IATF 16949?"
-    a: "\"Utilice la verificación de validez del certificado de la IATF, confirme que el organismo emisor tiene contrato con la IATF y verifique que el alcance cubra el sitio de fabricación real. Un certificado en una sede no cubre la planta de una ciudad diferente\"."
+    a: "Utilice la verificación de validez del certificado de la IATF, confirme que el organismo emisor tiene contrato con la IATF y verifique que el alcance cubra el sitio de fabricación real. Un certificado en una sede no cubre la planta de otra ciudad."
   - q: "¿Qué es ECE R90 y qué piezas lo necesitan?"
-    a: "\"ECE R90 es una normativa de la ONU para piezas de repuesto de fricción de frenos vendidas en Europa. Las pruebas comparan el rendimiento con la pieza original, incluido el rendimiento en frío, la sensibilidad a la velocidad, el desvanecimiento y la recuperación, la compresibilidad y la resistencia al corte\"."
+    a: "ECE R90 es una normativa de la ONU para piezas de repuesto de fricción de frenos vendidas en Europa. Las pruebas comparan el rendimiento con la pieza original, incluido el rendimiento en frío, la sensibilidad a la velocidad, la decoloración y la recuperación, la compresibilidad y la resistencia al corte."
   - q: "¿Cuál es la diferencia entre ECE R90 y E-mark?"
-    a: "\"La R90 se aplica a las piezas de fricción de los frenos. Una marca E según un reglamento de la ONU se aplica a otras categorías, como la iluminación. El número de reglamento importa; una marca para una categoría no se transfiere a otra\"."
+    a: "R90 se aplica a las piezas de fricción del freno. Una marca E según un reglamento de la ONU se aplica a otras categorías, como la iluminación. El número de reglamento importa; una calificación para una categoría no se transfiere a otra."
   - q: "¿Qué cambió con la certificación CCC en 2026?"
-    a: "\"El Anuncio 57 de SAMR trasladó siete categorías de piezas de automóviles de la autodeclaración a la certificación de terceros. Las solicitudes se abrieron el 1 de julio de 2026, la conversión vence el 31 de diciembre de 2026 y el certificado y la marca se vuelven obligatorios el 1 de enero de 2027\"."
+    a: "El Anuncio 57 de SAMR trasladó siete categorías de piezas de automóviles de la autodeclaración a la certificación de terceros. Las solicitudes se abrieron el 1 de julio de 2026, la conversión debe realizarse antes del 31 de diciembre de 2026 y el certificado y la marca serán obligatorios el 1 de enero de 2027."
   - q: "¿Las autopartes necesitan la aprobación del DOT en los Estados Unidos?"
-    a: "\"Estados Unidos generalmente utiliza la autocertificación del fabricante según FMVSS en lugar de un sistema de aprobación de tipo. Una pieza con una marca E no cumple automáticamente en los EE. UU. Pregunte con qué estándar certifica el proveedor\"."
+    a: "Estados Unidos generalmente utiliza la autocertificación del fabricante según FMVSS en lugar de un sistema de aprobación de tipo. Una pieza con una marca E no cumple automáticamente con los requisitos en los EE. UU. Pregunte qué estándar certifica el proveedor."
   - q: "¿Qué certificaciones debo solicitar en un primer pedido de posventa?"
-    a: "\"Comience con las reglas del mercado para la pieza específica. Solicite IATF 16949 o ISO 9001 como señal del sistema, el certificado de producto relevante para el destino y un informe de prueba de muestra. Verifique todos los documentos antes del pago\"."
+    a: "Comience con las reglas del mercado para la parte específica. Solicite IATF 16949 o ISO 9001 como señal del sistema, el certificado de producto relevante para el destino y un informe de prueba de muestra. Verifique cada documento antes del pago."
+
 ---
+
+
 
 Un distribuidor alemán compró 2.000 juegos de pastillas de freno de una fábrica con un certificado IATF 16949 válido. Las almohadillas estaban bien hechas. El responsable de calidad de su cliente pidió el número de aprobación ECE R90 impreso en la caja, no encontró ninguno y rechazó la entrega. El producto no se puede vender legalmente como pieza de repuesto en la UE. El certificado era auténtico, la fábrica era competente y el envío aún no se podía vender.
 
@@ -46,7 +49,7 @@ Los dos son independientes. Una planta con un sistema de certificación sólido 
 
 ### Por qué la confusión es estructural
 
-Los proveedores enumeran cada certificado en una página, con una fuente y con un logotipo en la pared. Nada en esa página le dice qué documento cubre qué. Un comprador que pregunta "¿está certificado?" obtiene un sí, y el sí es cierto pero inútil.
+Los proveedores enumeran cada certificado en una página, con una fuente y con un logotipo en la pared. Nada en esa página le dice qué documento cubre qué. Un comprador que pregunta “¿está certificado?” obtiene un sí, y el sí es cierto pero inútil.
 
 En su lugar, haga dos preguntas separadas. ¿Qué sistema de calidad cubre este sitio de fabricación? ¿Y qué aprobación de producto cubre este número de pieza para mi mercado? Las respuestas provienen de diferentes documentos y diferentes organismos.
 
@@ -60,7 +63,7 @@ ISO 9001 es la norma general de gestión de calidad. Cualquier industria puede s
 | Requisito básico | Ninguno | La norma ISO 9001 debe estar vigente. |
 | Historial de desempeño | No requerido | 12 meses de datos de calidad, o una carta de conformidad si es más reciente |
 | ciclo de auditoría | 3 años más vigilancia | 3 años más vigilancia anual |
-| Expedido por | Cualquier organismo acreditado | Sólo organismos de certificación contratados por la IATF |
+| Expedido por | Cualquier organismo acreditado | Solo organismos de certificación contratados por la IATF |
 | Cubiertas | Sistema de gestión | Sistema más requisitos específicos de automoción |
 
 ### La regla de los 12 meses que hace tropezar a las nuevas fábricas
@@ -69,7 +72,7 @@ La IATF exige que un sitio muestre doce meses de datos de desempeño antes de la
 
 ### El cronograma de revisión de 2026
 
-La norma ISO 9001 se revisó en septiembre de 2026, por lo que los certificados pasarán a la nueva versión durante un período de transición. IATF 16949 permanece en la edición de 2016, y se espera la próxima edición para mediados de 2027. Las dos líneas de tiempo no avanzan juntas. Un proveedor que afirma hoy "IATF 16949:2026" describe algo que aún no existe.
+La norma ISO 9001 se revisó en septiembre de 2026, por lo que los certificados pasarán a la nueva versión durante un período de transición. IATF 16949 permanece en la edición de 2016, y se espera la próxima edición para mediados de 2027. Las dos líneas de tiempo no avanzan juntas. Un proveedor que afirma hoy “IATF 16949:2026” describe algo que aún no existe.
 
 ## Verificación IATF 16949: lo que debe comprobar un comprador
 
@@ -77,7 +80,7 @@ Un certificado en PDF es fácil de editar y este es el paso de cualquier guía d
 
 1. **Busque la verificación de validez del certificado de la IATF** en el sitio web de la IATF. La base de datos es la autoridad, no el PDF.
 2. **Confirme que el organismo de certificación** aparece en la lista de contratistas de la IATF. Un certificado de un organismo que no figura en la lista es una decoración.
-3. **Lea el alcance.** Debe nombrar el sitio de fabricación real y el alcance del producto. "Oficina de ventas" o "sede" en el ámbito es una señal de alerta cuando la mercancía proviene de una planta en otra ciudad.
+3. **Lea el alcance.** Debe nombrar el sitio de fabricación real y el alcance del producto. “Oficina de ventas” o “sede” en el ámbito es una señal de alerta cuando la mercancía proviene de una planta en otra ciudad.
 4. **Compruebe las fechas de caducidad y vigilancia.** Un certificado suspendido por una auditoría fallida todavía parece válido en el PDF.
 
 ### La trampa del sitio específico
@@ -159,11 +162,11 @@ Eso te transfiere el trabajo a ti. Una lámpara vendida conforme debe llevar el 
 
 ### Tres supuestos que fallan
 
-- **"Tiene una marca E, por lo que cumple con la ley de EE. UU."** No la tiene. Estándar diferente, prueba diferente, marcado diferente.
-- **"La fábrica dijo que está aprobado por el DOT."** No hay ningún certificado de aprobación que conservar. Hay una autocertificación y un marcado. Solicite el informe de prueba que hay detrás.
-- **"Amazon o un mercado aceptó el listado, por lo que cumple."** Los listados no son aprobaciones.
+- **“Tiene una marca E, por lo que cumple con la ley de EE. UU.”** No la tiene. Estándar diferente, prueba diferente, marcado diferente.
+- **“La fábrica dijo que está aprobado por el DOT.”** No hay ningún certificado de aprobación que conservar. Hay una autocertificación y un marcado. Solicite el informe de prueba que hay detrás.
+- **“Amazon o un mercado aceptó el listado, por lo que cumple.”** Los listados no son aprobaciones.
 
-Para un pedido con destino a EE. UU., haga una pregunta directa: qué estándar FMVSS afirma cumplir esta pieza y quién firmó el informe de prueba. Un proveedor que no puede responder no ha realizado el trabajo y la responsabilidad recae en el importador registrado. Nuestra nota sobre [diferencias entre piezas OE, OEM y de posventa](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-oem-vin-genuine-aftermarket-parts-difference/) es útil aquí, porque "calidad OEM" es una frase de marketing, no un estado de cumplimiento.
+Para un pedido con destino a EE. UU., haga una pregunta directa: qué estándar FMVSS afirma cumplir esta pieza y quién firmó el informe de prueba. Un proveedor que no puede responder no ha realizado el trabajo y la responsabilidad recae en el importador registrado. Nuestra nota sobre [diferencias entre piezas OE, OEM y de posventa](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-oem-vin-genuine-aftermarket-parts-difference/) es útil aquí, porque “calidad OEM” es una frase de marketing, no un estado de cumplimiento.
 
 ## La certificación no es aprobación: PPAP, auditoría y ajuste de segunda parte
 
@@ -279,7 +282,7 @@ Comience con las reglas del mercado para la parte específica. Solicite IATF 169
 - [Estrategia de lista de proveedores aprobada para proveedores de autopartes](https://pepveri.com/es/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/): realiza un seguimiento del vencimiento del certificado como KPI del proveedor.
 - [Trazabilidad del material de fibra de carbono](https://pepveri.com/es/resources/sourcing-considerations/supplier-verification-factory-audit/carbon-fiber-material-traceability/): cómo se construye la evidencia de lote a pieza.
 - [Niveles de calidad de repuestos para automóviles del mercado de accesorios](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/): qué dice el estado de aprobación sobre el nivel que está comprando.
-- [OE, OEM, VIN y piezas originales frente a repuestos](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-oem-vin-genuine-aftermarket-parts-difference/): por qué la "calidad OEM" no es una afirmación de cumplimiento.
+- [OE, OEM, VIN y piezas originales frente a repuestos](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-oem-vin-genuine-aftermarket-parts-difference/): por qué la “calidad OEM” no es una afirmación de cumplimiento.
 - [Obtención de piezas de automóvil por número de pieza OE](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-part-number-sourcing-auto-parts-china/): evidencia de compatibilidad que la certificación no puede brindarle.
 - [Clasificación HS, derechos y costos ocultos para autopartes compuestas de fibra de carbono](https://pepveri.com/es/resources/sourcing-considerations/incoterms-landed-cost-payment/hs-code-carbon-fiber-auto-parts/): la parte aduanera del mismo archivo.
 - [Envío de autopartes desde China: opciones de flete para importadores](https://pepveri.com/es/resources/sourcing-considerations/incoterms-landed-cost-payment/shipping-auto-parts-from-china/): movimientos que dependen de que la documentación sea correcta.

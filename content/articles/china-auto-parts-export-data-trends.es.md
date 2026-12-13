@@ -11,24 +11,25 @@ date: "2026-12-11"
 draft: false
 faqs:
   - q: "¿Cuánto exportará China en autopartes en 2025?"
-    a: "Depende de la definición. Las exportaciones generales de autopartes alcanzaron alrededor de 95,1 mil millones de dólares, un aumento del 2,4% según datos de aduanas de la CAAM. La cifra más estrecha de \"piezas de automóvil tradicionales\" fue de 95,7 mil millones de dólares, un aumento del 2,6%. La categoría HS 8708 llegó a 59,1 mil millones de dólares, un aumento del 4,07%. La diferencia es el alcance estadístico, no un error."
+    a: "Depende de la definición. Las exportaciones generales de autopartes alcanzaron alrededor de 95.1 mil millones de dólares, un aumento del 2,4% según datos de aduanas de la CAAM. La cifra más reducida de “autopartes tradicionales” fue de 95.700 millones de dólares, un aumento del 2,6%. La categoría HS 8708 ascendió a 59.100 millones de dólares, un aumento del 4,07%. La brecha es de alcance estadístico, no de error."
   - q: "¿Por qué difieren tanto las cifras de exportación de autopartes de China?"
-    a: "\"Porque las fuentes utilizan límites diferentes. Una definición amplia incluye neumáticos, vidrios y baterías. Una definición estrecha sólo cuenta las piezas HS 8708. Ninguna de las dos cosas está mal, pero no se pueden sumar. Siempre verifique qué definición usa un número antes de compararlo\"."
+    a: "Porque las fuentes usan límites diferentes. Una definición amplia incluye neumáticos, cristales y baterías. Uno estrecho solo cuenta con piezas HS 8708. Ninguno de los dos está mal, pero no se pueden sumar. Siempre verifique qué definición usa un número antes de compararlo."
   - q: "¿Están creciendo o desacelerando las exportaciones de autopartes?"
-    a: "\"Ambas, dependiendo de la categoría. Las piezas tradicionales crecieron entre un 2% y un 4% en 2025, después de un crecimiento anterior de dos dígitos. En 2026, el ritmo se recuperó a alrededor del 8% en los primeros ocho meses. Las categorías lentas están maduras; las rápidas son nuevas energías y componentes inteligentes\"."
+    a: "Ambos, dependiendo de la categoría. Las piezas tradicionales crecieron entre un 2% y un 4% en 2025, después de un crecimiento anterior de dos dígitos. En 2026, el ritmo se recuperó a alrededor del 8% en los primeros ocho meses. Las categorías lentas son maduras; los rápidos son nueva energía y componentes inteligentes."
   - q: "¿Qué autopartes exporta más China?"
-    a: "\"Las piezas de carrocería lideraron con alrededor de 10 mil millones de dólares en 2025, seguidas por los sistemas de frenos con 8,1 mil millones de dólares y los sistemas de ruedas con 7 mil millones de dólares. Los neumáticos fueron una categoría importante con 19,2 mil millones de dólares. Las piezas clave representaron el 46,4% de las exportaciones de piezas tradicionales\"."
+    a: "Las piezas de carrocería lideraron con alrededor de 10 mil millones de dólares en 2025, seguidas por los sistemas de frenos con 8,1 mil millones de dólares y los sistemas de ruedas con 7 mil millones de dólares. Los neumáticos fueron una categoría importante con 19.200 millones de dólares. Las piezas clave representaron el 46,4% de las exportaciones de piezas tradicionales."
   - q: "¿Cómo están cambiando los componentes de los vehículos eléctricos la combinación de exportaciones de China?"
-    a: "\"Las piezas de vehículos de nueva energía crecieron alrededor del 58,6% y los componentes inteligentes un 72,4% en 2025, muy por encima de las piezas tradicionales. Las exportaciones de baterías de iones de litio alcanzaron los 76.700 millones de dólares, con baterías eléctricas de 47.600 millones de dólares y casi el 70% de la cuota de mercado mundial\"."
+    a: "Las piezas de vehículos de nueva energía crecieron alrededor del 58,6% y los componentes inteligentes un 72,4% en 2025, muy por encima de las piezas tradicionales. Las exportaciones de baterías de iones de litio alcanzaron los 76.700 millones de dólares, mientras que las baterías eléctricas alcanzaron los 47.600 millones de dólares y casi el 70% de la cuota de mercado mundial."
   - q: "¿Cómo afectaron los aranceles estadounidenses a las exportaciones de autopartes de China?"
-    a: "\"Estados Unidos aumentó los aranceles sobre las autopartes a alrededor del 25%, elevando la tasa efectiva en algunas categorías al 47,5%. La participación de China en las importaciones de autopartes estadounidenses cayó de alrededor del 20% al 7,4%. Las exportaciones no colapsaron; se desplazaron hacia México, el sudeste asiático y el Medio Oriente\"."
+    a: "Estados Unidos aumentó los aranceles sobre autopartes a alrededor del 25%, elevando la tasa efectiva en algunas categorías al 47,5%. La participación de China en las importaciones estadounidenses de autopartes cayó de alrededor del 20% al 7,4%. Las exportaciones no colapsaron; se desplazaron hacia México, el sudeste asiático y el Medio Oriente."
   - q: "¿Qué países compran más autopartes chinas?"
-    a: "\"Estados Unidos siguió siendo el mercado individual más grande en 2025 con alrededor del 18%, seguido por México con un 7,6% y Japón con un 7,4%. México superó a Japón y Alemania cuando los proveedores chinos construyeron plantas allí para atender a América del Norte\"."
+    a: "Estados Unidos siguió siendo el mercado individual más grande en 2025 con alrededor del 18%, seguido de México con un 7,6% y Japón con un 7,4%. México superó a Japón y Alemania cuando los proveedores chinos construyeron plantas allí para atender a América del Norte."
   - q: "¿Qué significan estos datos para un comprador que se abastece en China?"
-    a: "\"Significa que la base de suministro es estable pero cambiante. Las piezas tradicionales siguen siendo competitivas, mientras que los vehículos eléctricos y los componentes inteligentes son los que crecen más rápidamente. Verifique la exposición arancelaria para su destino y verifique si un proveedor exporta directamente o desde una planta en el extranjero\"."
----
+    a: "Significa que la base de suministro es estable pero cambiante. Las piezas tradicionales siguen siendo competitivas, mientras que los vehículos eléctricos y los componentes inteligentes son los sectores donde la capacidad está creciendo más rápidamente. Verifique la exposición arancelaria de su destino y verifique si un proveedor exporta directamente o desde una planta en el extranjero."
 
 ---
+
+
 
 Los datos y las tendencias de las exportaciones de autopartes de China cuentan una historia que la mayoría de los titulares se equivocan. El total es grande pero apenas crece. Las categorías que contiene se están separando. Algunas están estancadas, otras están en auge. Los aranceles han rediseñado el mapa del destino de los productos. Si se estudian los datos de exportación de autopartes de China, estas cifras no son trivialidades. Le indican dónde los precios son estables, dónde está mejorando la capacidad y dónde su envío puede enfrentarse a un obstáculo. Esta guía lee los datos de la forma que un comprador necesita.
 
@@ -100,7 +101,7 @@ El desglose por categorías es donde los datos de exportación de autopartes de 
 
 Las piezas clave (cuadros y sistemas de frenos en particular) dominan el segmento de alto valor. Las piezas de carrocería y frenos llevan códigos específicos. Los acondicionadores de aire y los compresores fueron la categoría tradicional de más rápido crecimiento con alrededor del 21,5%.
 
-Un comprador utilizó esta tabla para cambiar su plan de abastecimiento. Había estado comprando accesorios genéricos, donde el crecimiento fue del 1,9% y la competencia de precios era brutal. Movió parte de su presupuesto a paneles de carrocería, donde los proveedores chinos estaban ganando participación rápidamente. Los datos le indicaron dónde se estaba construyendo la capacidad, no sólo dónde se encontraba el volumen. Para conocer las fábricas detrás de estas categorías, consulte el [mapa de conglomerados industriales](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-industrial-clusters/).
+Un comprador utilizó esta tabla para cambiar su plan de abastecimiento. Había estado comprando accesorios genéricos, donde el crecimiento fue del 1,9% y la competencia de precios era brutal. Movió parte de su presupuesto a paneles de carrocería, donde los proveedores chinos estaban ganando participación rápidamente. Los datos le indicaron dónde se estaba construyendo la capacidad, no solo dónde se encontraba el volumen. Para conocer las fábricas detrás de estas categorías, consulte el [mapa de conglomerados industriales](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-industrial-clusters/).
 
 ## La verdadera historia está en la estructura
 
@@ -142,7 +143,7 @@ Debajo de los datos de destino se esconde un cambio estructural. Los proveedores
 
 En 2025, la inversión en el extranjero de los fabricantes de vehículos chinos superó por primera vez la inversión nacional. Le siguieron los proveedores de repuestos. Las plantas en México, Tailandia y Hungría ahora atienden directamente a los clientes locales. Europa importó alrededor de 8.200 millones de euros de piezas de automóviles de China en 2025, y otros 5.000 millones de euros en el primer semestre de 2026, un aumento interanual del 23%.
 
-Esto cambia lo que significa "abastecerse de China". La empresa puede ser china, el proceso puede ser el mismo, pero el envío podría salir desde Monterrey o Bangkok. Pregúntele a un proveedor desde dónde se envían físicamente los productos. Afecta el tiempo de entrega, los deberes y su documentación. La [guía de cómo importar](https://pepveri.com/es/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/) explica el aspecto del papeleo.
+Esto cambia lo que significa “abastecerse de China”. La empresa puede ser china, el proceso puede ser el mismo, pero el envío podría salir desde Monterrey o Bangkok. Pregúntele a un proveedor desde dónde se envían físicamente los productos. Afecta el tiempo de entrega, los deberes y su documentación. La [guía de cómo importar](https://pepveri.com/es/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/) explica el aspecto del papeleo.
 
 ### Convierta los datos de tendencias en una decisión de abastecimiento
 
@@ -153,7 +154,7 @@ Los datos de exportación de autopartes de China solo son útiles si cambian lo 
 - **Para vehículos eléctricos y componentes inteligentes**, pague por la verificación técnica. El crecimiento es real, pero también lo es la variación en la calidad entre fábricas.
 - **Para destinos expuestos a tarifas**, modele el costo de destino antes de negociar el precio franco fábrica. Un arancel del 47,5% anula un ahorro que parecía atractivo sobre el papel.
 
-Un comprador de compresores utilizó esta lógica para adelantarse a sus competidores. Observó el crecimiento de la categoría del 21,5%, contrató a un segundo proveedor mientras los precios aún eran razonables y mantuvo la oferta cuando la demanda se redujo. Las tendencias de exportación de autopartes de China recompensan a los compradores que actúan según la dirección, no sólo según la cotización actual. Para conocer las verificaciones detrás de los datos, consulte nuestra [guía de investigación de proveedores](https://pepveri.com/es/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/).
+Un comprador de compresores utilizó esta lógica para adelantarse a sus competidores. Observó el crecimiento de la categoría del 21,5%, contrató a un segundo proveedor mientras los precios aún eran razonables y mantuvo la oferta cuando la demanda se redujo. Las tendencias de exportación de autopartes de China recompensan a los compradores que actúan según la dirección, no solo según la cotización actual. Para conocer las verificaciones detrás de los datos, consulte nuestra [guía de investigación de proveedores](https://pepveri.com/es/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/).
 
 ## ¿Qué provincias exportan más?
 
@@ -165,7 +166,7 @@ El mapa exportador se alinea con los clusters industriales.
 | Zhejiang | 8.700 millones de RMB | Piezas de desgaste, moldes, electrónica. |
 | Jiangsu | 6,33 mil millones de RMB | Paneles de carrocería, piezas de precisión. |
 
-Estos tres representaron alrededor del 49,5% de las exportaciones nacionales de repuestos en ese mes. Sólo el delta del río Yangtze supera regularmente el 40%. Por eso es importante el conocimiento de los clusters. Si sabes qué provincia hace tu parte, sabes por dónde empezar a buscar. La [guía de Wenzhou y Rui'an](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) y la [guía de centros de Guangdong](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangdong-auto-parts-hubs/) mapean dos de las regiones más grandes.
+Estos tres representaron alrededor del 49,5% de las exportaciones nacionales de repuestos en ese mes. Solo el delta del río Yangtze supera regularmente el 40%. Por eso es importante el conocimiento de los clusters. Si sabes qué provincia hace tu parte, sabes por dónde empezar a buscar. La [guía de Wenzhou y Rui’an](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) y la [guía de centros de Guangdong](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangdong-auto-parts-hubs/) mapean dos de las regiones más grandes.
 
 ## Preguntas frecuentes
 
@@ -174,7 +175,7 @@ Estos tres representaron alrededor del 49,5% de las exportaciones nacionales de 
 <details>
 <summary>Respuesta</summary>
 
-Depende de la definición. Las exportaciones generales de autopartes alcanzaron alrededor de 95.1 mil millones de dólares, un aumento del 2,4% según datos de aduanas de la CAAM. La cifra más reducida de "autopartes tradicionales" fue de 95.700 millones de dólares, un aumento del 2,6%. La categoría HS 8708 ascendió a 59.100 millones de dólares, un aumento del 4,07%. La brecha es de alcance estadístico, no de error.
+Depende de la definición. Las exportaciones generales de autopartes alcanzaron alrededor de 95.1 mil millones de dólares, un aumento del 2,4% según datos de aduanas de la CAAM. La cifra más reducida de “autopartes tradicionales” fue de 95.700 millones de dólares, un aumento del 2,6%. La categoría HS 8708 ascendió a 59.100 millones de dólares, un aumento del 4,07%. La brecha es de alcance estadístico, no de error.
 </details>
 
 **2. ¿Por qué difieren tanto las cifras de exportación de autopartes de China?**
@@ -182,7 +183,7 @@ Depende de la definición. Las exportaciones generales de autopartes alcanzaron 
 <details>
 <summary>Respuesta</summary>
 
-Porque las fuentes usan límites diferentes. Una definición amplia incluye neumáticos, cristales y baterías. Uno estrecho sólo cuenta con piezas HS 8708. Ninguno de los dos está mal, pero no se pueden sumar. Siempre verifique qué definición usa un número antes de compararlo.
+Porque las fuentes usan límites diferentes. Una definición amplia incluye neumáticos, cristales y baterías. Uno estrecho solo cuenta con piezas HS 8708. Ninguno de los dos está mal, pero no se pueden sumar. Siempre verifique qué definición usa un número antes de compararlo.
 </details>
 
 **3. ¿Están creciendo o desacelerando las exportaciones de autopartes?**
@@ -246,8 +247,8 @@ Significa que la base de suministro es estable pero cambiante. Las piezas tradic
 - [Clasificación y gestión de proveedores de autopartes después de la auditoría: estrategia AVL](https://pepveri.com/es/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/): clasifique y administre proveedores después de la auditoría.
 - [Auditoría de capacidad de fábrica de autopartes: ¿Puede su proveedor entregar su volumen?](https://pepveri.com/es/resources/sourcing-considerations/supplier-verification-factory-audit/factory-capacity-audit-auto-parts/): verifique que puedan entregar su volumen.
 - [Auditoría virtual de fábrica de autopartes: qué verificar sin visitar China](https://pepveri.com/es/resources/sourcing-considerations/supplier-verification-factory-audit/virtual-factory-audit-auto-parts/): verifique al proveedor sin volar.
-- [Ruedas forjadas versus ruedas fundidas: diferencias y abastecimiento en China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/forged-vs-cast-wheels-sourcing-china/): evalúe la construcción de las ruedas.
-- [Piezas de automóvil de fibra de carbono versus fibra de vidrio: diferencias visuales y de calidad](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-vs-fiberglass-auto-parts-differences/): distinga el carbono de la fibra de vidrio.
+- [Ruedas forjadas frente a ruedas fundidas: diferencias y abastecimiento en China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/forged-vs-cast-wheels-sourcing-china/): evalúe la construcción de las ruedas.
+- [Piezas de automóvil de fibra de carbono frente a fibra de vidrio: diferencias visuales y de calidad](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-vs-fiberglass-auto-parts-differences/): distinga el carbono de la fibra de vidrio.
 - [Piezas de automóvil de fibra de carbono: preimpregnado, laminado húmedo y carbón seco](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-auto-parts-prepreg-wet-layup-dry-carbon/): en qué se diferencian los tres procesos de carbono.
 - [Piezas de automóvil mecanizadas CNC: abastecimiento en China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/cnc-machined-auto-parts-sourcing-china/): cómo obtener piezas mecanizadas personalizadas.
 - [Abastecimiento de repuestos para automóviles en China: niveles de calidad y errores](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/): combinación de grados en el mercado de exportación.
@@ -266,13 +267,13 @@ Significa que la base de suministro es estable pero cambiante. Las piezas tradic
 - [Cómo encontrar proveedores confiables de autopartes en China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/find-reliable-auto-parts-suppliers/): descubrimiento y verificación.
 - [Guía de mercados mayoristas de autopartes de China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-wholesale-markets-guide/): elija el mercado correcto.
 - [Riesgos comunes de abastecimiento y cómo ayuda un agente](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/): evite estafas y envíos incorrectos.
-- [OEM versus mercado de repuestos versus repuestos de automóviles usados](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/oem-aftermarket-used-auto-parts/): tres categorías de abastecimiento.
+- [OEM frente a mercado de repuestos frente a repuestos de automóviles usados](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/oem-aftermarket-used-auto-parts/): tres categorías de abastecimiento.
 - [Clústeres de autopartes compuestas y de fibra de carbono de China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/carbon-fiber-auto-parts-clusters/): una categoría de rápido crecimiento.
 - [Piezas y componentes para vehículos eléctricos de China](https://pepveri.com/es/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/): categorías y estándares.
 - [Cómo importar autopartes de China](https://pepveri.com/es/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/): el proceso completo.
 - [Envío de autopartes desde China](https://pepveri.com/es/resources/sourcing-considerations/incoterms-landed-cost-payment/shipping-auto-parts-from-china/) — opciones de flete.
 - [Certificaciones de autopartes: IATF 16949, DOT, E-Mark](https://pepveri.com/es/resources/sourcing-considerations/supplier-verification-factory-audit/auto-parts-compliance-certifications/) — certificados por mercado.
-- [Clúster de posventa de Wenzhou y Rui'an](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/): piezas de desgaste a escala.
+- [Clúster de posventa de Wenzhou y Rui’an](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/): piezas de desgaste a escala.
 
 ## Trabaje con un socio de abastecimiento Pepveri
 

@@ -1,7 +1,7 @@
 ---
-title: "Aftermarket Auto Parts Sourcing from China: Quality Tiers & Common Mistakes"
-description: "Understand the four quality tiers of aftermarket auto parts in China, how to verify each one with real evidence, which tier fits each part, and the mistakes that cost buyers money."
-lead: "Understand the four quality tiers of aftermarket auto parts in China, how to verify each one with real evidence, which tier fits each part, and the mistakes that cost buyers money."
+title: "Aftermarket Auto Parts Quality Tiers in China: Buyer's Guide"
+description: "Compare aftermarket auto parts quality tiers from China, verify each tier with real evidence, and see which grade fits your part and budget."
+lead: "Compare aftermarket auto parts quality tiers from China, verify each tier with real evidence, and see which grade fits your part and budget."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "China Auto Parts Sourcing Basics"

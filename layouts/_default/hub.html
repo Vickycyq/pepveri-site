@@ -45,6 +45,17 @@
   </div>
 </section>
 
+{{/* ---------- INTRO + FAQ ---------- */}}
+{{ with .Content }}
+<section class="section hub-content-section">
+  <div class="container">
+    <div class="art-body hub-body">
+      {{ . }}
+    </div>
+  </div>
+</section>
+{{ end }}
+
 {{/* ---------- ARTICLES ---------- */}}
 <section class="section hub-section">
   <div class="container">

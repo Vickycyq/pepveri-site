@@ -11,24 +11,27 @@ date: "2026-12-11"
 draft: false
 faqs:
   - q: "¿Qué código HS se utiliza para las autopartes de fibra de carbono?"
-    a: "\"Comúnmente se aplican dos partidas. Los artículos de fibra de carbono para uso no eléctrico se incluyen en 6815.11 a 6815.13. Las piezas especialmente diseñadas para vehículos de motor pueden clasificarse en 8708. El código correcto depende de la función y la construcción de la pieza, no sólo de su material\"."
+    a: "Normalmente se aplican dos títulos. Los artículos de fibra de carbono para uso no eléctrico se incluyen en las partidas 6815.11 a 6815.13. Las piezas especialmente diseñadas para vehículos de motor pueden clasificarse en 8708. El código correcto depende de la función y la construcción de la pieza, no solo de su material."
   - q: "¿La fibra de carbono está libre de impuestos en los Estados Unidos?"
-    a: "\"El tipo NMF bajo 6815.11 es gratuito, y 8708 conlleva un 2,5%. Pero los productos de origen chino pueden tener derechos adicionales de la Sección 301, y se ha aplicado un recargo del 10% o 12,5% a muchos orígenes desde julio de 2026. Verifique la cifra actual antes de fijar el precio\"."
+    a: "El tipo NMF previsto en 6815.11 es gratuito y el tipo 8708 es del 2,5 por ciento. Pero los productos de origen chino pueden tener derechos adicionales de la Sección 301, y desde julio de 2026 se aplica un recargo del 10% o 12,5% a muchos orígenes. Verifique la cifra actual antes de fijar el precio."
   - q: "¿Debo clasificar un spoiler de fibra de carbono en 6815 o 8708?"
-    a: "\"Depende de si la pieza está diseñada especialmente para una gama de vehículos específica. Un componente de carrocería específico para un modelo suele pertenecer al 8708; un artículo genérico de carbono puede quedar en el 6815. En caso de duda, solicite una resolución vinculante\"."
+    a: "Depende de si la pieza está diseñada especialmente para una gama de vehículos específica. Un componente de carrocería específico del modelo suele pertenecer al 8708; un artículo genérico de carbono puede permanecer en 6815. En caso de duda, solicite una resolución vinculante."
   - q: "¿Cuál es la base impositiva para las piezas de fibra de carbono en la UE?"
-    a: "\"La UE utiliza el valor CIF, que incluye bienes, transporte y seguros. Las piezas HS 8708 tienen un promedio de alrededor del 2,7% de arancel, y el IVA de importación del 17 al 27% se cobra sobre el valor pagado. El IVA generalmente es recuperable para las empresas registradas\"."
+    a: "La UE utiliza el valor CIF, que incluye bienes, fletes y seguros. Las piezas HS 8708 tienen un promedio de derechos de alrededor del 2,7 por ciento, y se aplica un IVA de importación del 17 al 27 por ciento sobre el valor pagado. El IVA suele ser recuperable para las empresas registradas."
   - q: "¿Por qué la aduana rechazó mi clasificación de fibra de carbono?"
-    a: "\"Las razones comunes incluyen la falta de detalles del material, la descripción de una pieza específica de un vehículo como un artículo de carbono genérico u la omisión del contenido de carbono y el módulo específico. Los elementos de la declaración, como la composición y el uso, deben respaldar el código\"."
+    a: "Las razones más comunes incluyen la falta de detalles del material, la descripción de una pieza específica de un vehículo como un artículo de carbono genérico u la omisión del contenido de carbono y el módulo específico. Los elementos de la declaración, como la composición y el uso, deben respaldar el código."
   - q: "¿Se aplica la Sección 301 a las piezas de fibra de carbono procedentes de China?"
-    a: "\"Puede. Los productos de origen chino bajo 6815 y 8708 pueden estar sujetos a un arancel adicional de la Sección 301. La tasa exacta depende de la subpartida y de los avisos actuales, así que verifique con un corredor en lugar de asumir que el código de material lo evita\"."
+    a: "Puede. Los productos de origen chino incluidos en los artículos 6815 y 8708 pueden estar sujetos a un derecho adicional de la Sección 301. La tarifa exacta depende del subtítulo y de los avisos actuales, así que verifique con un corredor en lugar de asumir que el código del material lo evita."
   - q: "¿Qué documentos respaldan una clasificación de piezas compuestas?"
-    a: "Una factura comercial con material y uso, una lista de empaque, el conocimiento de embarque, un certificado de origen, certificados de materiales que nombren la fibra y la resina, y en su caso el plano aprobado o el informe de desviación."
+    a: "Factura comercial con material y uso, lista de empaque, conocimiento de embarque, certificado de origen, certificados de materiales que nombren la fibra y resina, y en su caso el plano aprobado o informe de desviación."
   - q: "¿Puedo utilizar una resolución vinculante para reducir el riesgo?"
-    a: "\"Sí. Una decisión vinculante sobre información arancelaria le proporciona una posición aduanera por escrito para un producto definido. Lleva tiempo, pero es más barato que una reclasificación repetida y una multa en cada envío\"."
-  - q: "¿Cómo evito costes sorpresa en un pedido de fibra de carbono?"
-    a: "\"Clasifique antes de cotizar, modele todos los derechos acumulados, confirme la base de derechos para su mercado y agregue una línea de contingencia. Nuestra guía de costos logísticos muestra cómo crear la hoja completa\"."
+    a: "Sí. Una decisión vinculante sobre información arancelaria le proporciona una posición aduanera por escrito para un producto definido. Lleva tiempo, pero es más barato que una reclasificación repetida y una penalización en cada envío."
+  - q: "¿Cómo evito costos sorpresa en un pedido de fibra de carbono?"
+    a: "Clasifique antes de cotizar, modele todas las tareas acumuladas, confirme la base de las tareas para su mercado y agregue una línea de contingencia. Nuestra guía de costos logísticos muestra cómo construir la hoja completa."
+
 ---
+
+
 
 Un comprador envió un kit de carrocería de fibra de carbono y lo declaró bajo 6815, el encabezado de artículos de fibra de carbono. La Aduana lo reclasificó como pieza de vehículo de motor en 8708. El derecho base pasó de libre al 2,5% y los recargos de China siguieron la partida de pieza. La factura llegó después de que se vendieran las piezas. El margen ya se había gastado.
 
@@ -41,7 +44,7 @@ La mayoría de los compradores utilizan un atajo mental para las autopartes: es 
 - **Por material:** los artículos de fibra de carbono para uso no eléctrico se clasifican en la partida 6815.
 - **Por función:** las piezas especialmente diseñadas para vehículos de motor se encuentran en 8708.
 
-Cuál gana depende de la construcción y el uso de la pieza, no de cómo la llame la página de marketing. "Autopartes de fibra de carbono" es una descripción del producto, no una respuesta de aduanas. Esta es la razón por la que el código HS para autopartes de fibra de carbono no se puede elegir únicamente a partir del nombre del material. Hay que establecer para qué sirve la pieza y para qué fue diseñada.
+Cuál gana depende de la construcción y el uso de la pieza, no de cómo la llame la página de marketing. “Autopartes de fibra de carbono” es una descripción del producto, no una respuesta de aduanas. Esta es la razón por la que el código HS para autopartes de fibra de carbono no se puede elegir únicamente a partir del nombre del material. Hay que establecer para qué sirve la pieza y para qué fue diseñada.
 
 Una marca de tuning importó carcasas de espejos de carbono y las declaró como artículos de carbono. La Aduana preguntó por qué un componente fabricado para la plataforma de un vehículo no era una pieza de vehículo. El comprador no pudo demostrar la intención del diseño. El envío fue retenido mientras se revisaba la clasificación.
 
@@ -97,11 +100,11 @@ Si una parte podría razonablemente clasificarse bajo dos títulos, solicite a l
 
 Un importador europeo de difusores de carbono utilizó una decisión arancelaria vinculante después de que dos envíos fueran cuestionados. La sentencia tardó semanas en obtenerse. Puso fin a las repetidas retenciones y permitió que el equipo de ventas fijara precios con confianza. El costo de la aplicación estaba muy por debajo del tiempo de almacenamiento y intermediación que reemplazó.
 
-Este artículo proporciona un marco, no una conclusión legal. Sólo un agente o una autoridad aduanera puede clasificar su pieza específica.
+Este artículo proporciona un marco, no una conclusión legal. Solo un agente o una autoridad aduanera puede clasificar su pieza específica.
 
 ## Tasas de derechos que realmente pagará en 2026
 
-La tarifa base es solo la primera línea. Desde 2025, medidas adicionales han cambiado drásticamente el total. Estas cifras son referencias de planificación, no citas. Las tarifas cambian mediante aviso y su código de diez dígitos controla el resultado. El código HS para autopartes de fibra de carbono determina cuál de estas líneas se aplica, así que establezca la clasificación antes de modelar el costo.
+La tarifa base es solo la primera línea. Desde 2025, medidas adicionales han cambiado drásticamente el total. Estas cifras son referencias de planificación, no cotizaciones. Las tarifas cambian mediante aviso y su código de diez dígitos controla el resultado. El código HS para autopartes de fibra de carbono determina cuál de estas líneas se aplica, así que establezca la clasificación antes de modelar el costo.
 
 | Cargar | Base | Figura de planificación | Se aplica a |
 |---|---|---|---|
@@ -154,7 +157,7 @@ Una clasificación sobrevive a una auditoría cuando el archivo la admite. Const
 - Marca, modelo y especificaciones cuando corresponda.
 - Número GTIN o CAS cuando el sistema aduanero los solicite.
 
-La propia descripción del proveedor puede perjudicarte. Si la factura dice "lámina de carbón" pero usted declara una pieza de vehículo dedicada según 8708, los dos documentos no están de acuerdo. Solicite a la fábrica que describa la pieza según su función y ajuste reales.
+La propia descripción del proveedor puede perjudicarte. Si la factura dice “lámina de carbón” pero usted declara una pieza de vehículo dedicada según 8708, los dos documentos no están de acuerdo. Solicite a la fábrica que describa la pieza según su función y ajuste reales.
 
 Nuestra [guía de trazabilidad de fibra de carbono](https://pepveri.com/es/resources/sourcing-considerations/supplier-verification-factory-audit/carbon-fiber-material-traceability/) muestra cómo los registros de lote vinculan un lote de fibra con una pieza terminada. La [guía de fábrica de compuestos](https://pepveri.com/es/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/carbon-fiber-composite-factories-china/) explica qué proveedores emiten datos de materiales utilizables.
 

@@ -1,7 +1,7 @@
 ---
-title: "What Is an OE Part Number & How to Use It When Sourcing Auto Parts from China"
-description: "Learn what an OE part number is, how to read brand formats, find the right number, handle supersessions and cross-references, and write a China RFQ that gets the correct part."
-lead: "Learn what an OE part number is, how to read brand formats, find the right number, handle supersessions and cross-references, and write a China RFQ that gets the correct part."
+title: "OE Part Number Lookup: Source Parts by OE Number"
+description: "OE part number lookup for China sourcing: read brand formats, handle supersessions, cross-reference parts and write an RFQ that gets the correct part."
+lead: "OE part number lookup for China sourcing: read brand formats, handle supersessions, cross-reference parts and write an RFQ that gets the correct part."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "China Auto Parts Sourcing Basics"

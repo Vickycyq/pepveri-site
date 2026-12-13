@@ -1,7 +1,7 @@
 ---
-title: "How to Find Reliable Carbon Fiber Composite Factories for Auto Parts in China"
-description: "Compare carbon cloth traders, hand-layup workshops and autoclave factories in China. Learn which process fits your part, what records to request and how to verify real capability."
-lead: "Compare carbon cloth traders, hand-layup workshops and autoclave factories in China. Learn which process fits your part, what records to request and how to verify real capability."
+title: "Carbon Fiber Auto Parts Supplier in China: Factory Guide"
+description: "Compare carbon fiber auto parts suppliers in China: cloth traders, hand-layup workshops and autoclave factories, plus the records that prove real capability."
+lead: "Compare carbon fiber auto parts suppliers in China: cloth traders, hand-layup workshops and autoclave factories, plus the records that prove real capability."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "China Auto Parts Sourcing Basics"

@@ -1,7 +1,7 @@
 ---
-title: "Auto Parts Compliance Guide: IATF 16949, ECE, CCC and Import Rules"
-description: "A buyer's guide to auto parts compliance: IATF 16949, ISO 9001, ECE R90, E-mark, CCC and DOT. Learn which certificate fits which market."
-lead: "A buyer's guide to auto parts compliance: IATF 16949, ISO 9001, ECE R90, E-mark, CCC and DOT. Learn which certificate fits which market."
+title: "Auto Parts Compliance Certifications: IATF, ECE, CCC"
+description: "Auto parts compliance certifications explained: IATF 16949, ISO 9001, ECE R90, E-mark, CCC and DOT, and which one fits your market."
+lead: "Auto parts compliance certifications explained: IATF 16949, ISO 9001, ECE R90, E-mark, CCC and DOT, and which one fits your market."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Sourcing Considerations"

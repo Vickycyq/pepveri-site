@@ -10,7 +10,7 @@ weight: 80
 date: "2026-12-11"
 draft: false
 faqs:
-  - q: "¿Por qué se llama a Ningbo la capital del moho de China?"
+  - q: "¿Por qué se llama a Ningbo la capital del molde de China?"
     a: "La producción de moldes y elementos de fijación de Ningbo representa aproximadamente el 21% y el 20% del mercado nacional de China. Cada distrito se especializa: Ninghai en moldes de plástico de gran tamaño, Beilun en fundición a presión, Yuyao en moldes de plástico de precisión, Cixi en moldes para electrodomésticos y Yinzhou en moldes de piezas de automóviles."
   - q: "¿Cuánto cuesta un molde de inyección en Yuyao?"
     a: "Una herramienta sencilla de una sola cavidad cuesta entre 800 y 2000 USD con una muestra T1 en unas dos semanas. Una herramienta de dos cavidades de complejidad media con acciones laterales cuesta entre 2.500 y 6.000 dólares. Las complejas herramientas de canal caliente cuestan entre 8.000 y 18.000 dólares."
@@ -23,20 +23,22 @@ faqs:
   - q: "¿Cómo evito el bloqueo del molde con un proveedor chino?"
     a: "Coloque la propiedad del molde a su nombre en el contrato, registre el número del molde y solicite una cláusula de transferencia de herramientas. Inspeccione la herramienta antes del pago final. Muchos compradores se saltan esto y luego no pueden trasladar la producción sin pagar nuevamente."
   - q: "¿Puedo hacer un molde para menos de 5.000 unidades?"
-    a: "Sí. Los bajos costos de herramientas de Yuyao a menudo hacen viables tiradas pequeñas donde Shenzhen o Europa no pueden. Una herramienta de 1.500 USD repartida en 3.000 unidades añade sólo 0,50 USD por pieza. Solicite una herramienta sencilla sin acciones secundarias innecesarias."
+    a: "Sí. Los bajos costos de herramientas de Yuyao a menudo hacen viables tiradas pequeñas donde Shenzhen o Europa no pueden. Una herramienta de 1.500 USD repartida en 3.000 unidades añade solo 0,50 USD por pieza. Solicite una herramienta sencilla sin acciones secundarias innecesarias."
   - q: "¿Cómo llego a Yuyao desde Shanghái?"
     a: "Yuyao se encuentra a unos 40 minutos del centro de la ciudad de Ningbo y del puerto de Ningbo-Zhoushan. El tren de alta velocidad lo conecta con Shanghai y Hangzhou. La mayoría de los compradores vuelan a Ningbo o Shanghai y luego reservan un automóvil para visitar el distrito."
 ---
 
-El abastecimiento de moldes de Ningbo y Yuyao comienza con una corrección. Ningbo no es un mercado de moldes. Son siete distritos, cada uno con su propia especialidad. Ninghai fabrica grandes moldes de plástico. Beilun fabrica moldes de fundición a presión. Yuyao fabrica moldes de plástico de precisión. Cixi fabrica moldes para electrodomésticos. Yinzhou fabrica moldes para piezas de automóviles. Si envía una solicitud de cotización a "Ningbo", obtendrá cotizaciones de las tiendas equivocadas. Si adaptas el molde al distrito, ahorrarás semanas. Esta guía le brinda una ruta de tres días y los números para juzgar una cotización.
+
+
+El abastecimiento de moldes de Ningbo y Yuyao comienza con una corrección. Ningbo no es un mercado de moldes. Son siete distritos, cada uno con su propia especialidad. Ninghai fabrica grandes moldes de plástico. Beilun fabrica moldes de fundición a presión. Yuyao fabrica moldes de plástico de precisión. Cixi fabrica moldes para electrodomésticos. Yinzhou fabrica moldes para piezas de automóviles. Si envía una solicitud de cotización a “Ningbo”, obtendrá cotizaciones de las tiendas equivocadas. Si adaptas el molde al distrito, ahorrarás semanas. Esta guía le brinda una ruta de tres días y los números para juzgar una cotización.
 
 La escala es difícil de ignorar. La producción de moldes de Ningbo representa aproximadamente el 21% del mercado nacional. La ciudad fijó un objetivo de 30 mil millones de CNY en producción de moldes regulados para 2025. En 2025, reportó 43,7 mil millones de CNY en valor de moldes, un aumento del 9,2%. Allí operan más de 860 empresas de moldes reguladas. Yuyao agrega su propia capa. Es la capital del plástico de China, con un comercio superior a los 60.000 millones de CNY y más de 6.000 fabricantes.
 
-## Por qué Ningbo es la capital del moho de China y por qué es importante el distrito
+## Por qué Ningbo es la capital del molde de China y por qué es importante el distrito
 
 El título se gana. Pero lo útil es el mapa, no el eslogan.
 
-### Siete distritos, siete especialidades de moho
+### Siete distritos, siete especialidades de molde
 
 Así es como la región divide el trabajo:
 
@@ -144,7 +146,7 @@ Haga las mismas cinco preguntas en cada tienda para poder comparar las respuesta
 - ¿Cuál es el tiempo del ciclo para una inyección?
 - ¿Dónde quedará mi molde después del pedido y a quién pertenece?
 
-Un comprador que hizo estas preguntas en cuatro tiendas Yuyao obtuvo cuatro respuestas muy diferentes. Dos citaron acero blando para una herramienta que realizaría un millón de disparos. Uno se saltó el tratamiento térmico en el precio. Sólo uno dio una respuesta completa con certificados. Escogió esa tienda y pagó un 15% más. La herramienta realizó 1,2 millones de disparos sin problemas. Las cotizaciones baratas habrían fracasado.
+Un comprador que hizo estas preguntas en cuatro tiendas Yuyao obtuvo cuatro respuestas muy diferentes. Dos citaron acero blando para una herramienta que realizaría un millón de disparos. Uno se saltó el tratamiento térmico en el precio. Solo uno dio una respuesta completa con certificados. Escogió esa tienda y pagó un 15% más. La herramienta realizó 1,2 millones de disparos sin problemas. Las cotizaciones baratas habrían fracasado.
 
 ### Por qué el puerto de Ningbo cambia la economía
 
@@ -156,7 +158,7 @@ Un comprador en México pidió un molde y 10.000 piezas en un contenedor. El mol
 
 [Aprende cómo funcionan los fletes y los Incoterms en nuestra guía de envíos](https://pepveri.com/es/resources/sourcing-considerations/incoterms-landed-cost-payment/shipping-auto-parts-from-china/).
 
-## Cómo juzgar una cotización de moho
+## Cómo juzgar una cotización de molde
 
 Un número bajo no siempre es una buena cotización. Mira cinco cosas.
 
@@ -179,7 +181,7 @@ Solicite muestras T1, T2 y T3. T1 comprueba la forma. Los controles T2 encajan. 
 
 ## Acero, mecanizado en cinco ejes y la cuestión de la precisión
 
-Las herramientas baratas sólo lo son si duran. La diferencia entre un molde bueno y uno malo a menudo se reduce al acero y al mecanizado.
+Las herramientas baratas solo lo son si duran. La diferencia entre un molde bueno y uno malo a menudo se reduce al acero y al mecanizado.
 
 ### Lo que realmente dicen los datos de la industria
 
@@ -200,7 +202,7 @@ Un solo caso muestra el valor. Un fabricante de moldes utiliza un sistema de con
 
 Los talleres de moldes modernos realizan análisis de flujo antes de cortar acero. El software simula cómo el plástico fundido llena la cavidad. Predice líneas de soldadura, trampas de aire y deformaciones. Una herramienta china, Zhuchao Cloud, ejecuta simulación de fundición a presión en una plataforma en la nube.
 
-Solicite ver el informe de simulación. Un taller que invierte en CAE normalmente piensa en su pieza, no sólo en la herramienta. Un buen informe muestra dónde se asienta la puerta, cómo se enfría la pieza y dónde puede deformarse.
+Solicite ver el informe de simulación. Un taller que invierte en CAE normalmente piensa en su pieza, no solo en la herramienta. Un buen informe muestra dónde se asienta la puerta, cómo se enfría la pieza y dónde puede deformarse.
 
 Un comprador de una carcasa de lámpara se saltó este paso. La primera muestra T1 tenía una línea de soldadura visible en la cara. El taller tuvo que volver a cortar la puerta y agregar un respiradero. Se perdieron dos semanas. Una revisión de diez minutos del informe de flujo lo habría detectado antes de que se cortara el acero.
 
@@ -222,7 +224,7 @@ Para ver los controles de calidad, consulte [nuestra guía de calidad de autopar
 
 ## Preguntas frecuentes
 
-**1. ¿Por qué se llama a Ningbo la capital del moho de China?**
+**1. ¿Por qué se llama a Ningbo la capital del molde de China?**
 
 <details>
 <summary>Respuesta</summary>
@@ -275,7 +277,7 @@ Coloque la propiedad del molde a su nombre en el contrato, registre el número d
 <details>
 <summary>Respuesta</summary>
 
-Sí. Los bajos costos de herramientas de Yuyao a menudo hacen viables tiradas pequeñas donde Shenzhen o Europa no pueden. Una herramienta de 1.500 USD repartida en 3.000 unidades añade sólo 0,50 USD por pieza. Solicite una herramienta sencilla sin acciones secundarias innecesarias.
+Sí. Los bajos costos de herramientas de Yuyao a menudo hacen viables tiradas pequeñas donde Shenzhen o Europa no pueden. Una herramienta de 1.500 USD repartida en 3.000 unidades añade solo 0,50 USD por pieza. Solicite una herramienta sencilla sin acciones secundarias innecesarias.
 </details>
 
 **8. ¿Cómo llego a Yuyao desde Shanghái?**
@@ -287,8 +289,8 @@ Yuyao se encuentra a unos 40 minutos del centro de la ciudad de Ningbo y del pue
 </details>
 
 ## Recursos relacionados
-- [Ruedas forjadas versus ruedas fundidas: diferencias y abastecimiento en China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/forged-vs-cast-wheels-sourcing-china/): evalúe la construcción de las ruedas.
-- [Piezas de automóvil de fibra de carbono versus fibra de vidrio: diferencias visuales y de calidad](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-vs-fiberglass-auto-parts-differences/): distinga el carbono de la fibra de vidrio.
+- [Ruedas forjadas frente a ruedas fundidas: diferencias y abastecimiento en China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/forged-vs-cast-wheels-sourcing-china/): evalúe la construcción de las ruedas.
+- [Piezas de automóvil de fibra de carbono frente a fibra de vidrio: diferencias visuales y de calidad](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-vs-fiberglass-auto-parts-differences/): distinga el carbono de la fibra de vidrio.
 - [Piezas de automóvil de fibra de carbono: preimpregnado, laminado húmedo y carbón seco](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-auto-parts-prepreg-wet-layup-dry-carbon/): en qué se diferencian los tres procesos de carbono.
 - [Piezas de automóvil mecanizadas por CNC: abastecimiento de China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/cnc-machined-auto-parts-sourcing-china/): mecanizado y herramientas en un solo viaje.
 - [Abastecimiento de repuestos para automóviles en China: niveles de calidad y errores](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/): indique el grado antes de comprar.
@@ -303,16 +305,16 @@ Yuyao se encuentra a unos 40 minutos del centro de la ciudad de Ningbo y del pue
 - [Diferencias entre fábrica, comerciante, distribuidor y mayorista](https://pepveri.com/es/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/): qué tipo de proveedor se adapta a su pedido.
 - [Datos y tendencias de exportación de autopartes de China 2026](https://pepveri.com/es/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-export-data-trends/): los números decodificados para los compradores.
 - [Cómo encontrar proveedores confiables de autopartes en China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/find-reliable-auto-parts-suppliers/): el proceso completo de descubrimiento e investigación de proveedores.
-- [Mercados de fibra de carbono versus fábricas especializadas](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/carbon-fiber-markets-vs-factories/): qué ruta de abastecimiento encaja.
+- [Mercados de fibra de carbono frente a fábricas especializadas](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/carbon-fiber-markets-vs-factories/): qué ruta de abastecimiento encaja.
 - [Clústeres de fibra de carbono y autopartes compuestas de China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/carbon-fiber-auto-parts-clusters/): fibra, modificación y piezas estructurales.
-- [OEM versus mercado de repuestos versus repuestos de automóviles usados](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/oem-aftermarket-used-auto-parts/): tres categorías, tres métodos de abastecimiento.
+- [OEM frente a mercado de repuestos frente a repuestos de automóviles usados](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/oem-aftermarket-used-auto-parts/): tres categorías, tres métodos de abastecimiento.
 - [Riesgos comunes en el abastecimiento de autopartes y cómo ayuda un agente](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/): evite estafas y envíos defectuosos.
 - [Visite los mercados y fábricas de autopartes de China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/): planifique su viaje de abastecimiento en persona.
 - [Guía de mercados mayoristas de autopartes de China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-wholesale-markets-guide/): elija el mercado correcto antes de volar.
 
 - [Descripción general de los clústeres industriales de autopartes de China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-industrial-clusters/): el mapa nacional completo.
 - [Centro de paneles de carrocería y piezas de choque de Changzhou](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/changzhou-auto-parts-hub/) — Piezas de carrocería de calidad OEM.
-- [Wenzhou y Rui'an: grupo de posventa de gama completa de Zhejiang](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/): frenos, filtros y sensores.
+- [Wenzhou y Rui’an: grupo de posventa de gama completa de Zhejiang](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/): frenos, filtros y sensores.
 - [Clúster de autopartes de Taizhou](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/taizhou-auto-parts-cluster/): motores, motocicletas y engranajes.
 - [Centros de autopartes de Guangdong](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangdong-auto-parts-hubs/) — Guangzhou, Foshan y Shenzhen.
 - [Clúster de repuestos para automóviles de Sichuan y Chongqing](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/sichuan-chongqing-auto-parts-cluster/): motores y repuestos para vehículos eléctricos.

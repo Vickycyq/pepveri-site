@@ -1,7 +1,7 @@
 ---
-title: "Piezas de automóvil OE, OEM, VIN, originales y de posventa: ¿Cuál es la diferencia para los compradores?"
-description: "Decodifica piezas de automóviles OE, OEM, OES, originales y de posventa. Descubra cómo funcionan juntos los números VIN y OE, detecte afirmaciones falsas de calidad de OE y compre el grado correcto."
-lead: "Decodifica piezas de automóviles OE, OEM, OES, originales y de posventa. Descubra cómo funcionan juntos los números VIN y OE, detecte afirmaciones falsas de calidad de OE y compre el grado correcto."
+title: "Diferencia entre piezas OE y OEM, OES, VIN y posventa"
+description: "Diferencia entre piezas OE y OEM, OES y posventa: qué significa OES, cómo usar el VIN frente al número OE y cómo detectar afirmaciones falsas de calidad OE."
+lead: "Diferencia entre piezas OE y OEM, OES y posventa: qué significa OES, cómo usar el VIN frente al número OE y cómo detectar afirmaciones falsas de calidad OE."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Conceptos básicos del abastecimiento de piezas de automóviles en China"
@@ -11,30 +11,31 @@ date: "2026-12-11"
 draft: false
 faqs:
   - q: "¿Cuál es la diferencia entre las piezas de automóvil OE y OEM?"
-    a: "\"OE describe la pieza instalada en la fábrica, o el número de referencia del fabricante. OEM correctamente significa la empresa que fabricó esa pieza para el fabricante del vehículo. En el comercio minorista, los vendedores suelen utilizar OEM para referirse a la caja con la marca del concesionario. Verifique el número y el fabricante, no la palabra en el listado\"."
-  - q: "¿Son iguales las piezas originales y las piezas OEM?"
-    a: "\"Pueden ser la misma pieza física de la misma línea, pero no son el mismo producto. Las piezas originales vienen en el embalaje del fabricante del vehículo con su número y garantía. Las piezas OEM llevan la marca y el número del fabricante del componente y se venden fuera del canal del concesionario. Verifique la referencia exacta antes de asumir la equivalencia\"."
+    a: "OE describe la pieza montada en fábrica, o el número de referencia del fabricante de la misma. OEM propiamente hablando significa la empresa que fabricó esa pieza para el fabricante del vehículo. En el comercio minorista, los vendedores suelen utilizar OEM para referirse a la caja con la marca del distribuidor. Verifique el número y el fabricante, no la palabra en el listado."
+  - q: "¿Son iguales las piezas de marca original y las piezas OEM?"
+    a: "Pueden ser la misma pieza física de la misma línea, pero no son el mismo producto. Las piezas de marca original vienen en el embalaje del fabricante del vehículo con su número y garantía. Las piezas OEM llevan la marca y el número del fabricante del componente y se venden fuera del canal de distribuidores. Verifique la referencia exacta antes de asumir la equivalencia."
   - q: "¿Qué significa OES en autopartes?"
-    a: "Proveedor de Equipo Original. Identifica una empresa que suministra repuestos a un fabricante de vehículos y también vende bajo su propia marca. Una caja OES no es automáticamente idéntica a la pieza genuina. Verifique el número de proveedor, la referencia cruzada y la aplicación."
+    a: "Proveedor de equipos originales. Identifica una empresa que suministra piezas a un fabricante de vehículos y también vende bajo su propia marca. Una caja OES no es automáticamente idéntica a la pieza original. Consulta el número de proveedor, la referencia cruzada y la solicitud."
   - q: "¿Un VIN me dice qué pieza encaja?"
-    a: "\"Un VIN identifica el vehículo exacto, no la pieza. Revela el motor, la planta, el año del modelo y la versión, lo que reduce el catálogo. Aún necesita el número de pieza OE, la fecha de producción y los códigos de opción para confirmar el ajuste. Una decodificación de VIN es un punto de partida, no una garantía\"."
+    a: "Un VIN identifica el vehículo exacto, no la pieza. Revela motor, planta, año del modelo y acabado, lo que reduce el catálogo. Aún necesita el número de pieza OE, la fecha de producción y los códigos de opción para confirmar el ajuste. Una decodificación de VIN es un punto de partida, no una garantía."
   - q: "¿Qué es un número OE y es prueba de autenticidad?"
-    a: "\"Un número OE es la referencia del fabricante del vehículo para una pieza, que se utiliza para encontrar y verificar el artículo correcto. No es prueba de que una pieza sea genuina. Los números también se reemplazan, por lo que un número anterior puede convertirse en una pieza más nueva. Confirme la fuente y la referencia actual\"."
+    a: "Un número OE es la referencia del fabricante del vehículo para una pieza y se utiliza para encontrar y verificar el artículo correcto. No es prueba de que una pieza sea genuina. Los números también se reemplazan, por lo que un número anterior puede resolverse en una parte más nueva. Confirme la fuente y la referencia actual."
   - q: "¿Las piezas de repuesto anulan mi garantía?"
-    a: "\"En los Estados Unidos, no. Según la Ley de Garantía Magnuson-Moss, el uso de piezas no originales o recicladas no anula automáticamente la garantía. El fabricante debe demostrar que la pieza causó la falla antes de rechazar un reclamo. Las reglas difieren en otros mercados\"."
+    a: "En Estados Unidos, no. Según la Ley de Garantía Magnuson-Moss, el uso de piezas recicladas o no originales no anula automáticamente la garantía. El fabricante debe demostrar que la pieza causó la falla antes de rechazar un reclamo. Las reglas difieren en otros mercados."
   - q: "¿Qué significa la calidad OE en un listado de piezas?"
-    a: "\"Es una afirmación de cumplimiento por parte del vendedor, no una certificación. Dice que la pieza está destinada a coincidir con la especificación original. Solicite el número de referencia, los datos de prueba, las especificaciones del material y la referencia cruzada. Sin evidencia, la frase no tiene peso\"."
+    a: "Es un reclamo de cumplimiento por parte del vendedor, no una certificación. Dice que la pieza está destinada a coincidir con la especificación original. Solicite el número de referencia, datos de prueba, especificaciones del material y referencia cruzada. Sin pruebas, la frase no tiene peso."
   - q: "¿Por qué dos anuncios de la misma pieza tienen precios diferentes?"
-    a: "\"Por lo general, el grado, la marca, el canal y lo que se incluye difieren. Una cotización puede ser genuina con garantía, otra una caja del proveedor OE, otra una copia económica sin casquillos ni pernos. Compare primero el número de pieza, el lado, la cantidad, el contenido y los términos de devolución\"."
+    a: "Por lo general, el grado, la marca, el canal y lo que se incluye difieren. Una cotización puede ser genuina con garantía, otra una caja del proveedor OE, otra una copia económica sin casquillos ni pernos. Primero compare el número de pieza, el lado, la cantidad, el contenido y los términos de devolución."
   - q: "¿Puedo confiar en una pieza porque llega en un embalaje de marca?"
-    a: "\"No. El embalaje es lo más fácil de copiar. Verifique la identidad del proveedor, el rastro de la factura, la coherencia de la etiqueta y los registros de lote. Para piezas relacionadas con la seguridad, guarde fotografías de la caja y la etiqueta con los documentos de su pedido\"."
----
+    a: "No. El embalaje es lo más fácil de copiar. Verifique la identidad del proveedor, el rastro de la factura, la coherencia de las etiquetas y los registros de lotes. Para piezas relacionadas con la seguridad, guarde fotografías de la caja y la etiqueta con los documentos de su pedido."
 
 ---
 
-Tres proveedores cotizan el mismo brazo de control. Uno lo llama genuino. Uno dice OEM. Uno dice calidad OE. Los precios son $42, $26 y $11. No puedes juzgar ninguna de esas citas hasta que sepas lo que significa cada palabra.
 
-OE vs OEM vs autopartes del mercado de repuestos no es una prueba de vocabulario. Si lo hace mal, enviará la pieza equivocada, perderá un reclamo de garantía o pagará por un logotipo que nunca necesitó. Esta guía define cada etiqueta. Muestra cómo funcionan juntos los números VIN y OE. Termina con una tabla de decisiones que puede utilizar en la siguiente cotización.
+
+Tres proveedores cotizan el mismo brazo de control. Uno lo llama genuino. Uno dice OEM. Uno dice calidad OE. Los precios son $42, $26 y $11. No puede juzgar ninguna de esas cotizaciones hasta saber qué significa cada palabra.
+
+OE frente a OEM frente a autopartes del mercado de repuestos no es una prueba de vocabulario. Si lo hace mal, enviará la pieza equivocada, perderá un reclamo de garantía o pagará por un logotipo que nunca necesitó. Esta guía define cada etiqueta. Muestra cómo funcionan juntos los números VIN y OE. Termina con una tabla de decisiones que puede utilizar en la siguiente cotización.
 
 ## Las cinco etiquetas que más confunden los compradores
 
@@ -48,33 +49,33 @@ Los vendedores usan estas palabras a la ligera. Cada uno tiene un significado li
 | Mercado de accesorios | fabricante independiente | Marca propia o sin marca | Mercado abierto | Nada por si solo |
 | Usado / remanufacturado | Otro vehículo o un taller de reconstrucción | Ninguno o marca de la tienda | Desmanteladores | Solo condición |
 
-Un comprador con el que trabajé pidió a tres fábricas una bomba de agua. Los tres escribieron "calidad OEM" en la cotización. Sólo uno podría nombrar al proveedor original y mostrar una referencia cruzada. Ese proveedor ganó el pedido. La palabra en la página no lo decidió. La evidencia lo hizo.
+Un comprador con el que trabajé pidió a tres fábricas una bomba de agua. Los tres escribieron “calidad OEM” en la cotización. Solo uno pudo nombrar al proveedor original y mostrar una referencia cruzada. Ese proveedor ganó el pedido. La palabra en la página no lo decidió. La evidencia lo hizo.
 
-### Por qué "OEM" tiene dos significados
+### Por qué “OEM” tiene dos significados
 
 OEM significa fabricante de equipos originales. En ingeniería, significa la empresa que fabricó la pieza para el fabricante del vehículo. Bosch, Aisin, TRW y Denso son fabricantes de equipos originales de muchos modelos.
 
 En el comercio minorista, la palabra se fue desviando. Ahora, una lista que dice OEM a menudo significa la caja del concesionario con el logotipo del automóvil. Dos compradores pueden leer la misma palabra e imaginar dos productos diferentes.
 
-Haga una pregunta para solucionarlo. "¿Te refieres a la fábrica que lo construyó o a la pieza de marca del distribuidor?" Un proveedor que conoce la respuesta comprende el negocio. Un proveedor que se protege está adivinando.
+Haga una pregunta para solucionarlo. “¿Te refieres a la fábrica que lo construyó o a la pieza de marca del distribuidor?” Un proveedor que conoce la respuesta comprende el negocio. Un proveedor que se protege está adivinando.
 
 ### Dónde encaja OES
 
 OES significa Proveedor de Equipo Original. Se trata de una empresa que abastece a fabricantes de vehículos y también vende bajo su propio nombre.
 
-Aquí está la trampa. Un proveedor puede fabricar una pieza para la fábrica y otra pieza diferente para el mercado de repuestos. Ambos llevan la misma marca. Sólo uno coincide con el dibujo original. Consultar el número de proveedor y la referencia cruzada. Nunca compre basándose únicamente en la reputación de la marca.
+Aquí está la trampa. Un proveedor puede fabricar una pieza para la fábrica y otra pieza diferente para el mercado de repuestos. Ambos llevan la misma marca. Solo uno coincide con el dibujo original. Consultar el número de proveedor y la referencia cruzada. Nunca compre basándose únicamente en la reputación de la marca.
 
 ## Piezas de automóvil originales frente a piezas de automóvil OEM: misma línea, caja diferente
 
 Imagine una pastilla de freno para un sedán alemán. El compuesto de fricción sale de una línea. La mitad de la producción se destina a cajas con el logotipo del fabricante de automóviles. La otra mitad va en cajas con el logo del especialista en fricción. Mismo compuesto. Envases diferentes. Precio diferente.
 
-La caja genuina cuesta más porque incluye la garantía del fabricante, el margen del distribuidor y una larga obligación de servicio. La caja del proveedor cuesta menos. Ninguno de los cuadros prueba que el compuesto sea idéntico. Sólo el número de pieza y la hoja de especificaciones lo hacen.
+La caja genuina cuesta más porque incluye la garantía del fabricante, el margen del distribuidor y una larga obligación de servicio. La caja del proveedor cuesta menos. Ninguno de los cuadros prueba que el compuesto sea idéntico. Solo el número de pieza y la hoja de especificaciones lo hacen.
 
 Este es el corazón de las piezas de automóvil OE, OEM y de posventa. La parte física puede coincidir. El paquete comercial nunca lo hace.
 
-Un comprador de flotas en Hamburgo lo descubrió por las malas. Cambió 40 automóviles de pastillas de concesionario a pastillas de marca de proveedor después de hacer coincidir el número de referencia. Las almohadillas se desgastaron al mismo ritmo. Ahorró un 38 por ciento por eje. No habría activado sólo la palabra OEM. Cambió porque los números coincidían.
+Un comprador de flotas en Hamburgo lo descubrió por las malas. Cambió 40 automóviles de pastillas de concesionario a pastillas de marca de proveedor después de hacer coincidir el número de referencia. Las almohadillas se desgastaron al mismo ritmo. Ahorró un 38 por ciento por eje. No habría activado solo la palabra OEM. Cambió porque los números coincidían.
 
-## Número VIN vs OE: dos trabajos diferentes
+## Número VIN frente a OE: dos trabajos diferentes
 
 Los compradores los mezclan todo el tiempo. No son rivales. Responden diferentes preguntas.
 
@@ -117,7 +118,7 @@ Cada segundo listado dice calidad OE. La frase significa que el vendedor pretend
 Pruebe la afirmación con cuatro preguntas:
 
 - ¿A qué número OE reemplaza esta pieza?
-- Which factory made it?
+- ¿Qué fábrica la fabricó?
 - ¿Qué informe de prueba respalda la especificación?
 - ¿Qué referencia cruzada utilizas?
 
@@ -145,7 +146,7 @@ Los compradores temen que cualquier pieza que no sea del distribuidor anule la g
 
 La Ley de Garantía Magnuson-Moss dice que un fabricante no puede anular una garantía solo porque utilizó una pieza no original o reciclada. El fabricante debe demostrar que la pieza causó el daño antes de rechazar un reclamo. Otros mercados establecen sus propias reglas. Consulte las leyes locales antes de asumir la misma protección.
 
-Los seguros y la seguridad funcionan de manera diferente. Una aseguradora puede requerir piezas originales para la reparación estructural. Un contrato de arrendamiento puede especificar piezas del distribuidor. Lea la política antes de buscar.
+Los seguros y la seguridad funcionan de manera diferente. Una aseguradora puede requerir piezas de marca original para la reparación estructural. Un contrato de arrendamiento puede especificar piezas de marca del concesionario. Lea la política antes de buscar.
 
 Para frenos, dirección, bolsas de aire y piezas de alto voltaje, eleve el nivel de evidencia. Una etiqueta barata importa menos que un fabricante rastreable, un informe de prueba y una aplicación clara. Nuestra [guía de verificación de pedidos al por mayor](https://pepveri.com/es/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) muestra cómo recopilar esa evidencia.
 
@@ -153,7 +154,7 @@ Para frenos, dirección, bolsas de aire y piezas de alto voltaje, eleve el nivel
 
 Una caja convincente es barata de imprimir. Un holograma es más barato. Ninguno de los dos te dice quién hizo la pieza del interior.
 
-Check four things instead:
+Compruebe cuatro cosas en su lugar:
 
 - **Identidad del proveedor.** ¿El nombre de la empresa coincide con la factura y la cuenta bancaria?
 - **Rastro de la factura.** ¿Puede el vendedor mostrar dónde la compró?
@@ -162,23 +163,23 @@ Check four things instead:
 
 Guarde fotos de la caja y la etiqueta con su pedido. Si surge un reclamo meses después, esas fotos son su evidencia.
 
-El riesgo de falsificación aumenta con las piezas populares. Una pastilla de freno que se vende en grandes volúmenes atrae a imitadores. Un paréntesis raro a menudo no es así. Un precio muy por debajo del mercado es la señal más antigua del libro.
+El riesgo de falsificación aumenta con las piezas populares. Una pastilla de freno que se vende en grandes volúmenes atrae a imitadores. Un paréntesis raro a menudo no es así. Un precio muy por debajo del mercado es el truco más clásico del libro.
 
 ## ¿Qué grado debería comprar?
 
-Haga coincidir la calificación con el trabajo. Utilice esta tabla como punto de partida. Hace que las piezas de automóviles OE, OEM y posventa de un juego de nombres se conviertan en una decisión de compra.
+Haga coincidir la calificación con el trabajo. Utilice esta tabla como punto de partida. Convierte un juego de etiquetas confusas en una decisión de compra clara.
 
-| Situation | Sensible starting point | Por qué |
+| Situación | Punto de partida razonable | Por qué |
 |---|---|---|
-| Coche nuevo en garantía. | Genuine or dealer channel | Keeps the claim path simple |
-| Pieza de servicio de rutina | Proveedor de equipo original de calidad o mercado de repuestos probado | Mismo ajuste, menor costo |
-| Módulo electrónico complejo | Genuino, compatible con VIN | La codificación y las revisiones son importantes |
-| Componente crítico para la seguridad | Proveedor genuino o OE rastreable | El costo del fracaso excede el ahorro. |
-| Moldura o panel de carrocería descatalogado | pieza genuina usada | No existe stock nuevo |
-| Actualización de rendimiento | Mercado de repuestos especializado y documentado | La intención del diseño supera la etiqueta |
-| Programa de marca privada | Fabricante de posventa con sus especificaciones | Tu controlas el dibujo. |
+| Coche nuevo en garantía | pieza original de marca o canal de concesionario | mantiene sencillo el camino de la reclamación |
+| Pieza de mantenimiento habitual | proveedor de equipo original contrastado o posventa probado | mismo ajuste, menor coste |
+| Módulo electrónico complejo | original de marca, compatible con el VIN | la codificación y las revisiones importan |
+| Componente crítico para la seguridad | original de marca o proveedor OE rastreable | el coste de un fallo supera el ahorro |
+| Moldura o panel de carrocería descatalogado | pieza original usada | no queda stock nuevo |
+| Mejora de rendimiento | posventa especializada y documentada | la intención de diseño pesa más que la etiqueta |
+| Programa de marca propia | fabricante de posventa con sus especificaciones | usted controla el dibujo |
 
-Un pequeño operador de flotas en Polonia utilizó esta mesa para una combinación de filtros, discos de freno y carcasas de espejos. Compró filtros de una marca de posventa, discos de un proveedor de equipo original y espejos usados. Conservó piezas originales para los módulos electrónicos. Su factura anual de repuestos cayó un 22 por ciento sin un aumento en los reclamos de garantía.
+Un pequeño operador de flotas en Polonia utilizó esta mesa para una combinación de filtros, discos de freno y carcasas de espejos. Compró filtros de una marca de posventa, discos de un proveedor de equipo original y espejos usados. Conservó piezas de marca original para los módulos electrónicos. Su factura anual de repuestos cayó un 22 por ciento sin un aumento en los reclamos de garantía.
 
 Si necesita ayuda para elegir el canal de suministro detrás de cada grado, nuestra [comparación de fábricas, comerciantes y mayoristas](https://pepveri.com/es/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/) lo desglosa.
 
@@ -209,12 +210,12 @@ Para obtener una visión más amplia de los costos, lea nuestras [notas sobre MO
 OE describe la pieza montada en fábrica, o el número de referencia del fabricante de la misma. OEM propiamente hablando significa la empresa que fabricó esa pieza para el fabricante del vehículo. En el comercio minorista, los vendedores suelen utilizar OEM para referirse a la caja con la marca del distribuidor. Verifique el número y el fabricante, no la palabra en el listado.
 </details>
 
-**2. ¿Son iguales las piezas originales y las piezas OEM?**
+**2. ¿Son iguales las piezas de marca original y las piezas OEM?**
 
 <details>
 <summary>Respuesta</summary>
 
-Pueden ser la misma pieza física de la misma línea, pero no son el mismo producto. Las piezas originales vienen en el embalaje del fabricante del vehículo con su número y garantía. Las piezas OEM llevan la marca y el número del fabricante del componente y se venden fuera del canal de distribuidores. Verifique la referencia exacta antes de asumir la equivalencia.
+Pueden ser la misma pieza física de la misma línea, pero no son el mismo producto. Las piezas de marca original vienen en el embalaje del fabricante del vehículo con su número y garantía. Las piezas OEM llevan la marca y el número del fabricante del componente y se venden fuera del canal de distribuidores. Verifique la referencia exacta antes de asumir la equivalencia.
 </details>
 
 **3. ¿Qué significa OES en autopartes?**
@@ -286,14 +287,14 @@ No. El embalaje es lo más fácil de copiar. Verifique la identidad del proveedo
 - [Clasificación y gestión de proveedores de autopartes después de la auditoría: estrategia AVL](https://pepveri.com/es/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/): clasifique y administre proveedores después de la auditoría.
 - [Auditoría de capacidad de fábrica de autopartes: ¿Puede su proveedor entregar su volumen?](https://pepveri.com/es/resources/sourcing-considerations/supplier-verification-factory-audit/factory-capacity-audit-auto-parts/): verifique que puedan entregar su volumen.
 - [Auditoría virtual de fábrica de autopartes: qué verificar sin visitar China](https://pepveri.com/es/resources/sourcing-considerations/supplier-verification-factory-audit/virtual-factory-audit-auto-parts/): verifique al proveedor sin volar.
-- [Ruedas forjadas versus ruedas fundidas: diferencias y abastecimiento en China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/forged-vs-cast-wheels-sourcing-china/): evalúe la construcción de las ruedas.
-- [Piezas de automóvil de fibra de carbono versus fibra de vidrio: diferencias visuales y de calidad](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-vs-fiberglass-auto-parts-differences/): distinga el carbono de la fibra de vidrio.
+- [Ruedas forjadas frente a ruedas fundidas: diferencias y abastecimiento en China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/forged-vs-cast-wheels-sourcing-china/): evalúe la construcción de las ruedas.
+- [Piezas de automóvil de fibra de carbono frente a fibra de vidrio: diferencias visuales y de calidad](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-vs-fiberglass-auto-parts-differences/): distinga el carbono de la fibra de vidrio.
 - [Piezas de automóvil de fibra de carbono: preimpregnado, laminado húmedo y carbón seco](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-auto-parts-prepreg-wet-layup-dry-carbon/): en qué se diferencian los tres procesos de carbono.
 - [Piezas de automóvil mecanizadas CNC: abastecimiento en China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/cnc-machined-auto-parts-sourcing-china/): cómo obtener piezas mecanizadas personalizadas.
 - [Abastecimiento de repuestos para automóviles en China: niveles de calidad y errores](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/): se explican los cuatro grados de calidad.
 - [¿Qué es un número de pieza OE y cómo utilizarlo en el abastecimiento de China?](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-part-number-sourcing-auto-parts-china/): lea el número en una pieza real.
 
-- [OEM versus mercado de repuestos versus repuestos de automóviles usados](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/oem-aftermarket-used-auto-parts/): qué canal se adapta a su pedido.
+- [OEM frente a mercado de repuestos frente a repuestos de automóviles usados](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/oem-aftermarket-used-auto-parts/): qué canal se adapta a su pedido.
 - [Cómo encontrar proveedores confiables de autopartes en China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/find-reliable-auto-parts-suppliers/): conceptos básicos de descubrimiento e investigación.
 - [Verificar proveedores antes de realizar pedidos al por mayor](https://pepveri.com/es/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) — PPAP, Cpk e hitos de pago.
 - [Diferencias entre fábrica, comerciante, distribuidor y mayorista](https://pepveri.com/es/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/): tipos de proveedores comparados.

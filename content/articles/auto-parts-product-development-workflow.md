@@ -1,7 +1,7 @@
 ---
-title: "Auto Parts Product Development & Customization from China: Full Workflow"
-description: "A buyer's guide to custom auto parts development in China. Seven gates from concept to production, DFM, samples, tooling, pilot runs, PPAP and protecting your design."
-lead: "A buyer's guide to custom auto parts development in China. Seven gates from concept to production, DFM, samples, tooling, pilot runs, PPAP and protecting your design."
+title: "Custom Auto Parts Development in China: Full Workflow"
+description: "Custom auto parts development in China, step by step: DFM, samples, tooling, pilot runs, PPAP and design protection."
+lead: "Custom auto parts development in China, step by step: DFM, samples, tooling, pilot runs, PPAP and design protection."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Sourcing Considerations"

@@ -1,7 +1,7 @@
 ---
-title: "Auto Parts Industrial Clusters in Zhejiang: Wenzhou & Rui'an"
-description: "Inside the Wenzhou and Rui'an auto parts cluster. Learn what Rui'an makes, who it suits, real MOQ ranges, and how to source aftermarket parts there."
-lead: "Inside the Wenzhou and Rui'an auto parts cluster. Learn what Rui'an makes, who it suits, real MOQ ranges, and how to source aftermarket parts there."
+title: "Wenzhou Auto Parts Cluster: Rui'an Supply & MOQ Guide"
+description: "Wenzhou auto parts cluster guide: what Rui'an makes, who it suits, real MOQ ranges and how to source aftermarket parts there."
+lead: "Wenzhou auto parts cluster guide: what Rui'an makes, who it suits, real MOQ ranges and how to source aftermarket parts there."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "China Auto Parts Sourcing Basics"

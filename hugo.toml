@@ -42,13 +42,13 @@ summaryLength = 30
   languageName = "English"
   languageCode = "en-US"
   weight = 1
-  title = "Pepveri Auto Parts | China Auto Spare Part Supply"
+  title = "Pepveri | China Auto Parts Supplier"
 
 [languages.es]
   languageName = "Español"
   languageCode = "es-ES"
   weight = 2
-  title = "Pepveri Repuestos | Proveedor B2B de autopartes de China"
+  title = "Proveedor de Autopartes de China | Pepveri"
 
 [languages.pt]
   languageName = "Português"

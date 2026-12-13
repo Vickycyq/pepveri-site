@@ -1,7 +1,7 @@
 ---
 title: "Incoterms for Auto Parts Import: EXW, FOB, CIF, DAP & DDP"
-description: "Which Incoterm fits auto parts imports from China? Compare EXW, FOB, CIF, DAP and DDP on cost, risk and 2026 duty rules."
-lead: "Which Incoterm fits auto parts imports from China? Compare EXW, FOB, CIF, DAP and DDP on cost, risk and 2026 duty rules."
+description: "Incoterms for auto parts import: compare EXW, FOB vs CIF, DAP and DDP on cost, risk and 2026 duty rules."
+lead: "Incoterms for auto parts import: compare EXW, FOB vs CIF, DAP and DDP on cost, risk and 2026 duty rules."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Sourcing Considerations"

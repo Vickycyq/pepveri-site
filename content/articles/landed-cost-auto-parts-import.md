@@ -1,7 +1,7 @@
 ---
-title: "How to Calculate Landed Cost for Auto Parts Imported from China"
-description: "A step-by-step landed cost formula for auto parts from China: duty, Section 301, MPF, HMF, broker fees, worked examples and the hidden costs buyers miss."
-lead: "A step-by-step landed cost formula for auto parts from China: duty, Section 301, MPF, HMF, broker fees, worked examples and the hidden costs buyers miss."
+title: "How to Calculate Landed Cost for Auto Parts Imports"
+description: "Landed cost for auto parts imports from China: duty, Section 301, MPF, HMF, broker fees, worked examples and the hidden costs buyers miss."
+lead: "Landed cost for auto parts imports from China: duty, Section 301, MPF, HMF, broker fees, worked examples and the hidden costs buyers miss."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Sourcing Considerations"

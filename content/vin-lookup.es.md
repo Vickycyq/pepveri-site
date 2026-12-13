@@ -1,5 +1,5 @@
 ---
-title: "Encuentre piezas de automóvil por VIN o Número de equipo original"
+title: "Buscar piezas por VIN y consultar el número OE"
 layout: "vin-lookup"
-description: "Una revisión manual de ajuste para importadores, mayoristas y redes de reparación. Leemos la evidencia que envía, mostramos lo que aún no está claro y acordamos la siguiente verificación antes de un p"
+description: "Busque piezas por VIN con revisión manual de ajuste para compradores B2B. Leemos la evidencia, señalamos lo que no está claro y acordamos la siguiente verificación antes del pedido al por mayor."
 ---

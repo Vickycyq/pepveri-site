@@ -1,6 +1,6 @@
 ---
-title: "Piezas de automóvil mecanizadas por CNC: qué son y cómo obtener piezas CNC personalizadas en China"
-description: "Aprenda qué son las piezas de automóvil mecanizadas por CNC, qué proceso se adapta a su diseño, cómo enviar dibujos, examinar a un proveedor de China y verificar la calidad con informes FAI y CMM."
+title: "Piezas mecanizadas CNC de automóvil: abastecimiento en China"
+description: "Piezas mecanizadas CNC de automóvil: qué proceso conviene a su diseño, cómo enviar planos, evaluar a un proveedor chino y verificar calidad con informes FAI y CMM."
 lead: "Aprenda qué son las piezas de automóvil mecanizadas por CNC, qué proceso se adapta a su diseño, cómo enviar dibujos, examinar a un proveedor de China y verificar la calidad con informes FAI y CMM."
 layout: "article"
 category: "auto-parts-sourcing-basics"
@@ -11,26 +11,27 @@ date: "2026-12-11"
 draft: false
 faqs:
   - q: "¿Qué son las piezas de automóvil mecanizadas por CNC?"
-    a: "\"Son componentes cortados a partir de un bloque sólido de metal o plástico mediante herramientas controladas por computadora. Un programa digital guía el cortador, por lo que la forma, la tolerancia y el acabado de la superficie provienen del dibujo y no de un molde. El CNC se adapta a tolerancias estrictas, geometría compleja y volúmenes bajos a medios\"."
+    a: "Son componentes cortados de un bloque sólido de metal o plástico mediante herramientas controladas por computadora. Un programa digital guía el cortador, por lo que la forma, la tolerancia y el acabado superficial provienen del dibujo y no de un molde. El CNC se adapta a tolerancias estrictas, geometría compleja y volúmenes bajos a medios."
   - q: "¿Cuándo debo utilizar CNC en lugar de fundición o estampado?"
-    a: "\"Utilice CNC para prototipos, volúmenes bajos, tolerancias estrictas y piezas que cambian con frecuencia. La fundición o el estampado ganan en formas simples de gran volumen una vez que se paga por las herramientas. Un punto de equilibrio común se sitúa entre cientos y miles de piezas, dependiendo de la herramienta\"."
+    a: "Utilice CNC para prototipos, volúmenes bajos, tolerancias estrictas y piezas que cambian con frecuencia. La fundición o el estampado ganan en formas simples de gran volumen una vez que se paga por las herramientas. Un punto de equilibrio común se sitúa entre cientos y miles de piezas, dependiendo de la herramienta."
   - q: "¿Cuál es la diferencia entre fresado CNC y torneado CNC?"
-    a: "\"El fresado hace girar la herramienta alrededor de una pieza de trabajo fija y crea caras planas, ranuras y cavidades. El torneado hace girar la pieza de trabajo contra una herramienta fija y crea ejes, pasadores y elementos redondos. Muchas piezas necesitan ambas cosas, a menudo en una sola configuración\"."
+    a: "El fresado hace girar la herramienta alrededor de una pieza de trabajo fija y crea caras planas, ranuras y cavidades. El torneado hace girar la pieza de trabajo contra una herramienta fija y crea ejes, pasadores y elementos redondos. Muchas piezas necesitan ambas cosas, a menudo en una sola configuración."
   - q: "¿Necesito un CNC de 5 ejes para mi pieza?"
-    a: "Solo si la geometría lo necesita. El mecanizado de cinco ejes alcanza superficies complejas en una sola configuración y reduce el error de manipulación, pero la tarifa por hora es mayor. Un simple soporte en una máquina de 3 ejes es más barato. Pídale al proveedor que justifique el número de ejes en su plano."
+    a: "Solo si la geometría lo necesita. El mecanizado de cinco ejes alcanza superficies complejas en una sola configuración y reduce el error de manipulación, pero la tarifa por hora es mayor. Un soporte simple en una máquina de 3 ejes es más económico. Pídale al proveedor que justifique el recuento de ejes en su dibujo."
   - q: "¿Qué tolerancia puede tener un taller chino de CNC?"
-    a: "\"Muchos talleres citan más o menos 0,01 mm como capacidad de producción estándar. Las características seleccionadas pueden alcanzar los 0,005 mm y el rectificado puede llegar a los 0,002 mm. Pregunte qué características mantienen la tolerancia, en qué material, cómo se mide y si se controla la temperatura\"."
+    a: "Muchos talleres cotizan más o menos 0,01 mm como capacidad de producción estándar. Las características seleccionadas pueden alcanzar 0,005 mm y el rectificado puede alcanzar 0,002 mm. Pregunte qué características mantienen la tolerancia, en qué material, cómo se mide y si se controla la temperatura."
   - q: "¿Qué es la inspección del primer artículo y por qué es importante?"
-    a: "\"FAI es una verificación dimensional completa de la primera pieza o lote pequeño, asignada a cada llamada en su dibujo. Detecta errores antes de la producción en volumen. Solicite un informe FAI con datos de CMM y apruebe la muestra antes de que el proveedor continúe\"."
+    a: "FAI es una verificación dimensional completa de la primera pieza o lote pequeño, asignada a cada leyenda de su dibujo. Detecta errores antes de la producción en volumen. Exigir un informe FAI con datos de CMM y aprobar la muestra antes de que el proveedor continúe."
   - q: "¿Cómo verifico un proveedor de mecanizado CNC en China?"
-    a: "\"Verifique la licencia comercial y el Código Unificado de Crédito Social en el registro nacional. Verifique que el alcance del certificado cubra el mecanizado CNC en el sitio donde se fabrica su pieza. Solicite una lista de máquinas, un informe de CMM y comentarios de DFM antes de colocar el volumen\"."
+    a: "Consultar la licencia comercial y el Código Unificado de Crédito Social en el registro nacional. Verifique que el alcance del certificado cubra el mecanizado CNC en el sitio de fabricación de su pieza. Solicite una lista de máquinas, un informe de CMM y comentarios de DFM antes de colocar el volumen."
   - q: "¿Por qué dos presupuestos de CNC difieren tanto?"
-    a: "\"La cotización puede ocultar diferentes materiales, horas de máquina, costos de instalación, acabados y alcance de la inspección. Un precio muy por debajo del campo generalmente significa una calidad más barata, operaciones omitidas o menos controles. Solicite un desglose de los artículos antes de comparar\"."
+    a: "La cotización puede ocultar diferentes materiales, horas de máquina, costos de instalación, acabados y alcance de la inspección. Un precio muy por debajo del campo generalmente significa una calificación más barata, operaciones omitidas o menos controles. Solicite un desglose de las partidas antes de comparar."
   - q: "¿Qué archivos debo enviar para una cotización de CNC?"
-    a: "Envíe un archivo 3D STEP o IGES más un dibujo 2D en PDF o DWG. Marque tolerancias, material, acabado superficial, puntos de referencia y cualquier orientación izquierda o derecha. Un proveedor que hace preguntas sobre el dibujo suele estar más seguro que uno que cotiza en una hora."
----
+    a: "Envía un archivo 3D STEP o IGES más un dibujo 2D en PDF o DWG. Marque tolerancias, material, acabado superficial, puntos de referencia y cualquier orientación izquierda o derecha. Un proveedor que hace preguntas sobre el dibujo suele estar más seguro que uno que cotiza en una hora."
 
 ---
+
+
 
 Un comprador encargó 2.000 soportes de aluminio en una tienda de Dongguan. No hay informe del primer artículo. No hay controles durante la ejecución. Las piezas llegaron a Texas con un 40 por ciento fuera de tolerancia. El retrabajo cuesta más que el pedido original.
 
@@ -48,7 +49,7 @@ Una marca de modificación en California necesitaba 300 espaciadores de aluminio
 
 ## Procesos de mecanizado CNC: ¿Cuál se adapta a su pieza?
 
-La mayoría de los compradores dicen "CNC" como si fuera un solo proceso. Es una familia de métodos. Elija el incorrecto y pagará por configuraciones que no necesita.
+La mayoría de los compradores dicen “CNC” como si fuera un solo proceso. Es una familia de métodos. Elija el incorrecto y pagará por configuraciones que no necesita.
 
 | Proceso | como funciona | Lo mejor para | Piezas típicas |
 |---|---|---|---|
@@ -95,12 +96,12 @@ Una marca de iluminación encargó 1.500 carcasas anodizadas. La mitad de las pi
 
 ## Cómo preparar dibujos y archivos para un taller CNC de China
 
-Tu dibujo es el contrato. Un dibujo vago invita a una cita vaga y a una parte que no encaja. Envía un archivo 3D STEP o IGES junto con un dibujo 2D en PDF o DWG. La calidad de las piezas de automóvil mecanizadas por CNC comienza aquí, mucho antes de que la máquina funcione.
+Tu dibujo es el contrato. Un dibujo vago invita a una cotización vaga y a una pieza que no encaja. Envía un archivo 3D STEP o IGES junto con un dibujo 2D en PDF o DWG. La calidad de las piezas de automóvil mecanizadas por CNC comienza aquí, mucho antes de que la máquina funcione.
 
 Marque estos elementos claramente:
 
 - Cada tolerancia y qué características son críticas
-- El grado exacto del material, no sólo "aluminio"
+- El grado exacto del material, no solo “aluminio”
 - Acabado superficial, color y cualquier especificación de revestimiento.
 - Puntos de referencia y caras de referencia.
 - Orientación izquierda o derecha donde importa
@@ -111,18 +112,18 @@ Escribe el idioma del dibujo en inglés sencillo. Evite la taquigrafía local. U
 
 Mira cómo responde el proveedor. Una buena tienda devuelve comentarios de DFM. Señala una tolerancia demasiado ajustada para el material, sugiere un radio mayor o pregunta sobre el acabado. Una cotización devuelta en una hora sin preguntas a menudo significa que nadie abrió el archivo con atención.
 
-Un equipo de ingenieros envió un soporte con una esquina interna más ajustada que el radio de la herramienta. Tres tiendas lo cotizaron. Sólo uno señaló el problema antes de cortar. Ese proveedor le ahorró al comprador un lote fallido y un rediseño.
+Un equipo de ingenieros envió un soporte con una esquina interna más ajustada que el radio de la herramienta. Tres tiendas lo cotizaron. Solo uno señaló el problema antes de cortar. Ese proveedor le ahorró al comprador un lote fallido y un rediseño.
 
 Si necesita ayuda para organizar la comunicación con los proveedores, nuestra [guía para encontrar proveedores confiables de repuestos para automóviles](https://pepveri.com/es/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/find-reliable-auto-parts-suppliers/) cubre el proceso más amplio.
 
 ## Cómo obtener piezas CNC personalizadas en China
 
-El abastecimiento de piezas de automóvil mecanizadas por CNC en China recompensa un pedido de selección fijo. China tiene miles de talleres CNC. Abarcan desde plantas certificadas IATF 16949 que prestan servicios a fabricantes de automóviles hasta pequeños talleres con máquinas antiguas de 3 ejes. La etiqueta "proveedor de CNC" no dice casi nada. Utilice un orden de selección fijo.
+El abastecimiento de piezas de automóvil mecanizadas por CNC en China recompensa un pedido de selección fijo. China tiene miles de talleres CNC. Abarcan desde plantas certificadas IATF 16949 que prestan servicios a fabricantes de automóviles hasta pequeños talleres con máquinas antiguas de 3 ejes. La etiqueta “proveedor de CNC” no dice casi nada. Utilice un orden de selección fijo.
 
-1. **Consulta la persona jurídica.** Solicita la licencia comercial y la Clave Unificada de Crédito Social de 18 dígitos. Verifíquelo en el Sistema Nacional de Publicidad de Información Crediticia Empresarial. Verificar que el alcance incluya la manufactura, no sólo el comercio.
+1. **Consulta la persona jurídica.** Solicita la licencia comercial y la Clave Unificada de Crédito Social de 18 dígitos. Verifíquelo en el Sistema Nacional de Publicidad de Información Crediticia Empresarial. Verificar que el alcance incluya la manufactura, no solo el comercio.
 2. **Lea el alcance del certificado.** ISO 9001 es la base. IATF 16949 es importante para la producción en serie de automóviles. El alcance debe cubrir el mecanizado CNC en el sitio donde se fabricará su pieza. Un certificado de sede no cuenta.
-3. **Solicite la lista de máquinas.** Solicite marca, modelo, número de ejes, envolvente de trabajo y año. Un taller con fresadoras de sólo 3 ejes no puede mantener una geometría compleja de 5 ejes en una sola configuración. Pregunte también por las herramientas de inspección. La base es una MMC, un comparador óptico y un probador de rugosidad de superficies.
-4. **Prueba la respuesta de ingeniería.** Envía un dibujo moderadamente complejo. Juzgue los comentarios de DFM, no sólo el precio.
+3. **Solicite la lista de máquinas.** Solicite marca, modelo, número de ejes, envolvente de trabajo y año. Un taller con fresadoras de solo 3 ejes no puede mantener una geometría compleja de 5 ejes en una sola configuración. Pregunte también por las herramientas de inspección. La base es una MMC, un comparador óptico y un probador de rugosidad de superficies.
+4. **Prueba la respuesta de ingeniería.** Envía un dibujo moderadamente complejo. Juzgue los comentarios de DFM, no solo el precio.
 5. **Solicite una cotización por artículo en línea.** El material, el tiempo de la máquina, la configuración, el acabado, la inspección y el embalaje deben aparecer por separado. Un solo número oculta de dónde provienen los ahorros.
 6. **Firma un acuerdo de confidencialidad antes de compartir archivos.** Documenta cómo la tienda restringe el acceso a tu diseño. Las herramientas y los dibujos son sus activos.
 
@@ -165,7 +166,7 @@ Un comprador pagó 40 dólares por pieza por cinco prototipos y 4,20 dólares ca
 ## Errores comunes de abastecimiento
 
 - **Buscar la cotización más baja.** Muy por debajo del mercado normalmente significa material más barato, menos cheques o intermediarios.
-- **Aceptar "tenemos un estricto control de calidad."** Solicitar documentos. Las fotos y las palabras no son evidencia.
+- **Aceptar “tenemos un estricto control de calidad.”** Solicitar documentos. Las fotos y las palabras no son evidencia.
 - **Saltarse FAI.** Este es el seguro más barato en abastecimiento de CNC.
 - **Enviando un dibujo incompleto.** La tolerancia faltante o las notas finales se convierten en disputas después del pago.
 - **Ignorando IP.** Sin NDA, sin control de acceso, sin cláusula sobre quién es el propietario de las herramientas.
@@ -205,7 +206,7 @@ El fresado hace girar la herramienta alrededor de una pieza de trabajo fija y cr
 <details>
 <summary>Respuesta</summary>
 
-Sólo si la geometría lo necesita. El mecanizado de cinco ejes alcanza superficies complejas en una sola configuración y reduce el error de manipulación, pero la tarifa por hora es mayor. Un soporte simple en una máquina de 3 ejes es más económico. Pídale al proveedor que justifique el recuento de ejes en su dibujo.
+Solo si la geometría lo necesita. El mecanizado de cinco ejes alcanza superficies complejas en una sola configuración y reduce el error de manipulación, pero la tarifa por hora es mayor. Un soporte simple en una máquina de 3 ejes es más económico. Pídale al proveedor que justifique el recuento de ejes en su dibujo.
 </details>
 
 **5. ¿Qué tolerancia puede tener un taller chino de CNC?**
@@ -261,8 +262,8 @@ Envía un archivo 3D STEP o IGES más un dibujo 2D en PDF o DWG. Marque toleranc
 - [Clasificación y gestión de proveedores de autopartes después de la auditoría: estrategia AVL](https://pepveri.com/es/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/): clasifique y administre proveedores después de la auditoría.
 - [Auditoría de capacidad de fábrica de autopartes: ¿Puede su proveedor entregar su volumen?](https://pepveri.com/es/resources/sourcing-considerations/supplier-verification-factory-audit/factory-capacity-audit-auto-parts/): verifique que puedan entregar su volumen.
 - [Auditoría virtual de fábrica de autopartes: qué verificar sin visitar China](https://pepveri.com/es/resources/sourcing-considerations/supplier-verification-factory-audit/virtual-factory-audit-auto-parts/): verifique al proveedor sin volar.
-- [Ruedas forjadas versus ruedas fundidas: diferencias y abastecimiento en China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/forged-vs-cast-wheels-sourcing-china/): el mecanizado detrás de una rueda forjada.
-- [Piezas de automóvil de fibra de carbono versus fibra de vidrio: diferencias visuales y de calidad](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-vs-fiberglass-auto-parts-differences/): mecanizado de ambos materiales.
+- [Ruedas forjadas frente a ruedas fundidas: diferencias y abastecimiento en China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/forged-vs-cast-wheels-sourcing-china/): el mecanizado detrás de una rueda forjada.
+- [Piezas de automóvil de fibra de carbono frente a fibra de vidrio: diferencias visuales y de calidad](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-vs-fiberglass-auto-parts-differences/): mecanizado de ambos materiales.
 - [Piezas de automóvil de fibra de carbono: preimpregnados, laminado húmedo y carbón seco](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-auto-parts-prepreg-wet-layup-dry-carbon/): mecanizado después del curado.
 
 - [Cómo verificar proveedores de autopartes antes de pedidos al por mayor](https://pepveri.com/es/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) — PPAP, Cpk e hitos de pago.

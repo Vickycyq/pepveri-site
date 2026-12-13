@@ -1,6 +1,6 @@
 ---
-title: "Mercados mayoristas de repuestos para automóviles de Guangzhou: una ruta de abastecimiento de tres días"
-description: "Ruta de tres días para compradores por los mercados mayoristas de repuestos para automóviles de Guangzhou. Dónde ir, qué vende cada mercado, niveles reales de MOQ y cómo comprar piezas usadas de forma segura."
+title: "Mercado mayorista de autopartes en Guangzhou: ruta de tres días"
+description: "Ruta de tres días por el mercado mayorista de autopartes en Guangzhou: dónde ir, qué vende cada mercado, MOQ reales y cómo comprar piezas usadas con seguridad."
 lead: "Ruta de tres días para compradores por los mercados mayoristas de repuestos para automóviles de Guangzhou. Dónde ir, qué vende cada mercado, niveles reales de MOQ y cómo comprar piezas usadas de forma segura."
 layout: "article"
 category: "auto-parts-sourcing-basics"
@@ -27,6 +27,8 @@ faqs:
   - q: "¿Cómo envío piezas compradas en Guangzhou?"
     a: "Utilice un reenviador para consolidar todos los mercados. Pida a cada puesto que empaque según las especificaciones de su etiqueta y marque cada caja. Una sola lista de empaque y un contenedor mantienen bajos los costos de flete."
 ---
+
+
 
 Los mercados de autopartes de Guangzhou son la forma más rápida de obtener miles de números de piezas en un solo viaje. También son el lugar más fácil para perder tres días. La ciudad cuenta con más de una docena de distritos mayoristas, cada uno con una especialidad diferente. Algunos venden piezas nuevas. Algunos venden piezas desmontadas de coches de lujo. Algunos se centran en microcoches o componentes de vehículos eléctricos. Esta guía le ofrece una ruta que funciona. El primer día cubre partes nuevas en Baiyun. El segundo día cubre piezas usadas en Huadu. El tercer día convierte los contactos en puestos de venta en relaciones reales con proveedores.
 
@@ -60,7 +62,7 @@ El Centro de Comercio de Autopartes de Anhua se encuentra en el número 999 de C
 
 En abril de 2025, el sitio acogió la Feria Internacional de Primavera de Autopartes de Guangzhou. Más de 500 expositores mostraron productos. Los organizadores esperaban 5.000 compradores. La feria transcurrió paralelamente a la Feria de Cantón, con autobuses lanzadera hasta el recinto de Pazhou.
 
-Camine por los pisos primero. No compre nada. Tenga en cuenta los números de puesto que coinciden con su categoría. Luego regresa y compara los precios en tres puestos. Haga esta pregunta en chino: 最低多少, o "¿cuál es el precio más bajo?" Fotografíe el letrero del puesto con la etiqueta del precio en el marco. Olvidarás los números para el almuerzo.
+Camine por los pisos primero. No compre nada. Tenga en cuenta los números de puesto que coinciden con su categoría. Luego regresa y compara los precios en tres puestos. Haga esta pregunta en chino: 最低多少, o “¿cuál es el precio más bajo?” Fotografíe el letrero del puesto con la etiqueta del precio en el marco. Olvidarás los números para el almuerzo.
 
 - Ideal para: micropartes de automóviles, repuestos de automóviles importados, repuestos de camiones, iluminación y accesorios.
 - MOQ: a menudo de 50 a 300 piezas por SKU
@@ -69,7 +71,7 @@ Camine por los pisos primero. No compre nada. Tenga en cuenta los números de pu
 
 ### Tarde: Sanyuanli y Yongfu Road
 
-Sanyuanli es una de las zonas de autopartes más antiguas de Guangzhou. Sólo Wanli Auto Parts Plaza tiene más de 250 tiendas en 30.000 metros cuadrados. Es conocido por piezas de automóviles nacionales y componentes de aire acondicionado. El cercano mercado de Anhua Sanyuanli se centra en microcoches, camionetas ligeras, camionetas y lámparas.
+Sanyuanli es una de las zonas de autopartes más antiguas de Guangzhou. Solo Wanli Auto Parts Plaza tiene más de 250 tiendas en 30.000 metros cuadrados. Es conocido por piezas de automóviles nacionales y componentes de aire acondicionado. El cercano mercado de Anhua Sanyuanli se centra en microcoches, camionetas ligeras, camionetas y lámparas.
 
 Yongfu Road atraviesa el distrito de Yuexiu. El mercado Jin Yongfu es uno de los centros mayoristas más antiguos de la ciudad. Se encuentra cerca de Guangyuan East Road. Los lugareños lo conocen por su iluminación y bombillas HID. La cercana ciudad de Hua Nan Auto Parts tiene 180 salas de exposición y 200 oficinas. Maneja marcas de lujo europeas como Mercedes, BMW y Porsche.
 
@@ -116,7 +118,7 @@ Un distribuidor de Chile planeó su viaje para la feria de abril. Tenía program
 
 ### Convertir un contacto de pérdida en una auditoría de fábrica
 
-Un contacto de pérdida es sólo un comienzo. Muchos propietarios de puestos son comerciantes, no fábricas. Aquí se explica cómo averiguarlo.
+Un contacto de pérdida es solo un comienzo. Muchos propietarios de puestos son comerciantes, no fábricas. Aquí se explica cómo averiguarlo.
 
 - Solicite un recorrido en video en vivo por el taller.
 - Solicitar la licencia comercial. Haga coincidir el nombre con la cuenta bancaria.
@@ -171,14 +173,14 @@ Imprime esta tabla. Entregue una copia a su intérprete. Mantiene el viaje encam
 
 No necesitas hablar chino con fluidez. Necesitas cuatro líneas.
 
-- **最低多少** — "¿Cuál es el precio más bajo?" Úselo después de haber visto otros dos puestos.
-- **最小起订量** — "¿Cuál es el pedido mínimo?" Pregunta esto antes del precio unitario.
-- **50/100/500 多少钱** — "¿Cuánto a 50, 100, 500?" Los niveles de volumen mueven el precio más que el regateo.
-- **能发样品吗** — "¿Puedes enviar una muestra?" Un verdadero proveedor puede hacerlo.
+- **最低多少** — “¿Cuál es el precio más bajo?” Úselo después de haber visto otros dos puestos.
+- **最小起订量** — “¿Cuál es el pedido mínimo?” Pregunta esto antes del precio unitario.
+- **50/100/500 多少钱** — “¿Cuánto a 50, 100, 500?” Los niveles de volumen mueven el precio más que el regateo.
+- **能发样品吗** — “¿Puedes enviar una muestra?” Un verdadero proveedor puede hacerlo.
 
 Di los números en voz alta y muéstralos en tu teléfono. Los vendedores escribirán los precios en una calculadora. Toma una foto de esa pantalla.
 
-Un comprador de España utilizó sólo estas cuatro líneas. Obtuvo un 20% de descuento en un pedido de iluminación, no discutiendo, sino haciendo la pregunta sobre el MOQ en tres puestos. La tercera cotización incluía un descuento en el precio de 100 piezas que el primer vendedor nunca ofreció.
+Un comprador de España utilizó solo estas cuatro líneas. Obtuvo un 20% de descuento en un pedido de iluminación, no discutiendo, sino haciendo la pregunta sobre el MOQ en tres puestos. La tercera cotización incluía un descuento en el precio de 100 piezas que el primer vendedor nunca ofreció.
 
 ### Una lista de verificación de inspección de piezas usadas
 
@@ -202,7 +204,7 @@ Antes de pagar por una pieza desmantelada, verifique lo siguiente:
 - **Usando tres reenviadores.** Consolide todo en un solo contenedor.
 - **Buscando el precio unitario más bajo.** Una pieza usada sin garantía puede costar más en devoluciones.
 
-Un importador utilizó tres transportistas para tres mercados. Su factura de flete estuvo un 35% por encima de una sola carga consolidada. Mismas mercancías, mismos puertos. Sólo cambió la coordinación.
+Un importador utilizó tres transportistas para tres mercados. Su factura de flete estuvo un 35% por encima de una sola carga consolidada. Mismas mercancías, mismos puertos. Solo cambió la coordinación.
 
 [Consulte nuestra guía de envío](https://pepveri.com/es/resources/sourcing-considerations/incoterms-landed-cost-payment/shipping-auto-parts-from-china/) para conocer las opciones de transporte y los tiempos de tránsito.
 
@@ -273,8 +275,8 @@ Utilice un reenviador para consolidar todos los mercados. Pida a cada puesto que
 </details>
 
 ## Recursos relacionados
-- [Ruedas forjadas versus ruedas fundidas: diferencias y abastecimiento en China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/forged-vs-cast-wheels-sourcing-china/): evalúe la construcción de las ruedas.
-- [Piezas de automóvil de fibra de carbono versus fibra de vidrio: diferencias visuales y de calidad](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-vs-fiberglass-auto-parts-differences/): distinga el carbono de la fibra de vidrio.
+- [Ruedas forjadas frente a ruedas fundidas: diferencias y abastecimiento en China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/forged-vs-cast-wheels-sourcing-china/): evalúe la construcción de las ruedas.
+- [Piezas de automóvil de fibra de carbono frente a fibra de vidrio: diferencias visuales y de calidad](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-vs-fiberglass-auto-parts-differences/): distinga el carbono de la fibra de vidrio.
 - [Piezas de automóvil de fibra de carbono: preimpregnado, laminado húmedo y carbón seco](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-auto-parts-prepreg-wet-layup-dry-carbon/): en qué se diferencian los tres procesos de carbono.
 - [Piezas de automóvil mecanizadas CNC: abastecimiento en China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/cnc-machined-auto-parts-sourcing-china/): cómo obtener piezas mecanizadas personalizadas.
 - [Abastecimiento de repuestos para automóviles en China: niveles de calidad y errores](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/): indique el grado antes de comprar.
@@ -289,9 +291,9 @@ Utilice un reenviador para consolidar todos los mercados. Pida a cada puesto que
 - [Diferencias entre fábrica, comerciante, distribuidor y mayorista](https://pepveri.com/es/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/): qué tipo de proveedor se adapta a su pedido.
 - [Datos y tendencias de exportación de autopartes de China 2026](https://pepveri.com/es/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-export-data-trends/): los números decodificados para los compradores.
 - [Cómo encontrar proveedores confiables de autopartes en China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/find-reliable-auto-parts-suppliers/): el proceso completo de descubrimiento e investigación de proveedores.
-- [Mercados de fibra de carbono versus fábricas especializadas](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/carbon-fiber-markets-vs-factories/): qué ruta de abastecimiento encaja.
+- [Mercados de fibra de carbono frente a fábricas especializadas](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/carbon-fiber-markets-vs-factories/): qué ruta de abastecimiento encaja.
 - [Clústeres de fibra de carbono y autopartes compuestas de China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/carbon-fiber-auto-parts-clusters/): fibra, modificación y piezas estructurales.
-- [OEM versus mercado de repuestos versus repuestos de automóviles usados](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/oem-aftermarket-used-auto-parts/): tres categorías, tres métodos de abastecimiento.
+- [OEM frente a mercado de repuestos frente a repuestos de automóviles usados](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/oem-aftermarket-used-auto-parts/): tres categorías, tres métodos de abastecimiento.
 - [Riesgos comunes en el abastecimiento de autopartes y cómo ayuda un agente](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/): evite estafas y envíos defectuosos.
 - [Visite los mercados y fábricas de autopartes de China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/): planifique su viaje de abastecimiento en persona.
 - [Guía de mercados mayoristas de autopartes de China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-wholesale-markets-guide/): elija el mercado correcto antes de volar.
@@ -299,7 +301,7 @@ Utilice un reenviador para consolidar todos los mercados. Pida a cada puesto que
 - [Centros de autopartes de Guangdong: Guangzhou, Foshan y Shenzhen](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangdong-auto-parts-hubs/): el mapa de los tres centros.
 - [Descripción general de los conglomerados industriales de autopartes de China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-industrial-clusters/): el panorama nacional completo.
 - [Centro de paneles de carrocería y piezas de choque de Changzhou](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/changzhou-auto-parts-hub/) — Piezas de carrocería de calidad OEM.
-- [Wenzhou y Rui'an: grupo de posventa de gama completa de Zhejiang](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/): frenos, filtros y sensores.
+- [Wenzhou y Rui’an: grupo de posventa de gama completa de Zhejiang](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/): frenos, filtros y sensores.
 - [Viaje de herramientas a Ningbo y Yuyao](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/ningbo-yuyao-mold-sourcing/): la ruta del molde de tres días.
 - [Guía del grupo de repuestos para automóviles de Taizhou](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/taizhou-auto-parts-cluster/): motores y motocicletas.
 - [Clúster de autopartes de Sichuan y Chongqing](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/sichuan-chongqing-auto-parts-cluster/): motores, componentes de vehículos pesados ​​y vehículos eléctricos.
@@ -311,7 +313,7 @@ Utilice un reenviador para consolidar todos los mercados. Pida a cada puesto que
 - [Certificaciones de autopartes: IATF 16949, ISO 9001, DOT, E-Mark](https://pepveri.com/es/resources/sourcing-considerations/supplier-verification-factory-audit/auto-parts-compliance-certifications/) — certificados por mercado.
 - [Envío de autopartes desde China](https://pepveri.com/es/resources/sourcing-considerations/incoterms-landed-cost-payment/shipping-auto-parts-from-china/): modos de transporte y tiempos de tránsito.
 - [Códigos SA de autopartes y derechos de importación](https://pepveri.com/es/resources/sourcing-considerations/incoterms-landed-cost-payment/hs-code-carbon-fiber-auto-parts/) — clasificación y derechos por destino.
-- [Repuestos OEM versus repuestos](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-oem-vin-genuine-aftermarket-parts-difference/): qué ruta se adapta a su negocio.
+- [Repuestos OEM frente a repuestos](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-oem-vin-genuine-aftermarket-parts-difference/): qué ruta se adapta a su negocio.
 - [Piezas y componentes para vehículos eléctricos de China](https://pepveri.com/es/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/): categorías y estándares.
 
 ## Trabaje con un socio de abastecimiento Pepveri

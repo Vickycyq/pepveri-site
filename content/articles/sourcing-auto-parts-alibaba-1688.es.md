@@ -1,7 +1,7 @@
 ---
-title: "Adquisición de repuestos para automóviles en Alibaba y 1688: consejos para compradores del mercado de repuestos"
-description: "Una guía práctica para comprar piezas de repuesto en Alibaba y 1688: coteje por número de OE, filtre el stock de vapor, utilice herramientas de plataforma y verifique la fábrica y la pieza antes de pagar."
-lead: "Una guía práctica para comprar piezas de repuesto en Alibaba y 1688: coteje por número de OE, filtre el stock de vapor, utilice herramientas de plataforma y verifique la fábrica y la pieza antes de pagar."
+title: "Abastecimiento de autopartes en Alibaba 1688: guía del comprador"
+description: "Abastecimiento de autopartes en Alibaba y 1688: coteje por número OE, filtre el inventario ficticio, verifique la fábrica y la pieza antes de pagar."
+lead: "Abastecimiento de autopartes en Alibaba y 1688: coteje por número OE, filtre el inventario ficticio, verifique la fábrica y la pieza antes de pagar."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Conceptos básicos del abastecimiento de piezas de automóviles en China"
@@ -11,22 +11,25 @@ date: "2026-12-11"
 draft: false
 faqs:
   - q: "¿Debería conseguir piezas de repuesto en Alibaba o 1688?"
-    a: "\"Utilice ambos. Alibaba es más fácil para un primer pedido: inglés, Trade Assurance y proveedores listos para exportar. También conlleva un sobreprecio y muchos comerciantes sin existencias reales. 1688 se acerca más a los precios de fábrica, pero es solo chino y necesita un agente o servicio de compras. Muchos compradores hacen referencia a Alibaba y luego compran SKU repetidos en 1688\"."
+    a: "Utilice ambos. Alibaba es más fácil para un primer pedido: inglés, Trade Assurance y proveedores listos para exportar. También conlleva una prima de precio y muchos comerciantes sin acciones reales. 1688 se acerca más a los precios de fábrica, pero es solo para chinos y necesita un agente o servicio de compras. Muchos compradores comparan sus precios con Alibaba y luego compran SKU repetidos en 1688."
   - q: "¿Cómo me aseguro de que una pieza se ajuste al vehículo?"
-    a: "\"Comience con el número OE, no con una foto. Agregue el VIN, los años del modelo y la variante del mercado. Confirme las especificaciones estructurales por escrito: tamaño de rosca, diámetro de la junta y presión de derivación para un filtro; número de dientes y convención de longitud para una correa. Pídale al proveedor que confirme el ajuste con un catálogo independiente antes de tomar la muestra\"."
-  - q: "¿Qué es el \"stock de vapor\" en Alibaba?"
-    a: "\"Listados que parecen abundantes pero están respaldados por poco inventario real. Para un SUV chino, existían cientos de listados, pero sólo tres o cuatro exportadores tenían stock de almacén verificado y conocimiento de equipamiento. La prueba es un video de almacén en vivo con sus SKU específicos y una marca de tiempo actual. Los comerciantes no pueden producirlo; los accionistas sí pueden\"."
+    a: "Comience con el número OE, no con una foto. Agregue el VIN, los años del modelo y la variante de mercado. Confirme las especificaciones estructurales por escrito: tamaño de rosca, diámetro de junta y presión de derivación para un filtro; Convención sobre el número de dientes y la longitud de una correa. Pídale al proveedor que confirme el ajuste con un catálogo independiente antes de realizar el muestreo."
+  - q: "¿Qué es el “inventario ficticio” en Alibaba?"
+    a: "Anuncios que parecen abundantes pero que están respaldados por poco inventario real. Para un SUV chino, existían cientos de listados, pero solo tres o cuatro exportadores tenían conocimientos verificados sobre existencias en almacén y accesorios. La prueba es un vídeo del almacén en vivo con sus SKU específicos y una marca de tiempo actual. Los comerciantes no pueden producirlo; los almacenistas pueden hacerlo."
   - q: "¿Cómo uso la herramienta de comparación de precios de 1688?"
-    a: "\"Busque el número de OE o una combinación de marca y pieza. Abra el panel de comparación para ver el precio unitario, MOQ, condiciones de pago y la tasa de disputa reciente para cada proveedor. La tasa de disputa promedio de la plataforma es aproximadamente 2,9%. Los proveedores con una insignia de auditoría en el sitio tienen resultados mucho más bajos. No elija el precio unitario más bajo si la MOQ y la tasa de disputa son peores\"."
+    a: "Busque el número OE o una combinación de marca y pieza. Abra el panel de comparación para ver el precio unitario, MOQ, condiciones de pago y la tasa de disputa reciente para cada proveedor. La tasa promedio de disputas de la plataforma es de alrededor del 2,9%. Los proveedores con una insignia de auditoría in situ obtienen resultados mucho más bajos. No elija el precio unitario más bajo si el MOQ y la tasa de disputas son peores."
   - q: "¿Qué insignias de 1688 realmente significan algo?"
-    a: "\"La verificación in situ significa que un tercero revisó la planta. El director de la fábrica en línea significa una respuesta rápida por video: esas fábricas responden en cinco minutos aproximadamente el 91% de las veces. El suministro transfronterizo significa que se revisaron las calificaciones de exportación. Anxinbuy ofrece reembolsos y sanciones por falsificaciones. Las insignias reducen el ruido; no reemplazan la inspección\"."
+    a: "La verificación in situ significa que un tercero verificó la planta. El director de fábrica en línea significa una respuesta rápida por video: esas fábricas responden en cinco minutos aproximadamente el 91% de las veces. El suministro transfronterizo significa que se revisaron las calificaciones de exportación. Anxinbuy ofrece reembolsos y sanciones por falsificaciones. Las insignias reducen el ruido; no reemplazan la inspección."
   - q: "¿Necesito una inspección antes del envío?"
-    a: "\"Sí, especialmente en un primer pedido. Solicite fotos o videos de su pieza de referencia, medidos según sus especificaciones, antes del pago final. Para la electrónica del automóvil, saltarse una verificación de fábrica está vinculado a una tasa de disputas de alrededor del 23%, muy por encima del promedio de la plataforma. Un agente de abastecimiento puede realizar la auditoría y la inspección localmente\"."
+    a: "Sí, especialmente en un primer pedido. Solicite fotos o videos de su pieza de referencia, medidos según sus especificaciones, antes del pago final. En el caso de la electrónica del automóvil, saltarse un control de fábrica está vinculado a una tasa de disputas de alrededor del 23%, muy por encima del promedio de la plataforma. Un agente de abastecimiento puede realizar la auditoría y la inspección localmente."
   - q: "¿Qué certificaciones debe tener un proveedor de repuestos?"
-    a: "\"Para el grado automotriz, IATF 16949 es más importante que la norma ISO 9001 genérica. Para la UE, verifique la marca E y REACH; para los EE. UU., DOT o SAE en piezas de seguridad. Verifique siempre el número del certificado, su alcance y el lote que cubre. Los productos sin un número de marca E enfrentan una alta tasa de retención aduanera en Europa\"."
+    a: "Para el grado automotriz, IATF 16949 es más importante que la norma ISO 9001 genérica. Para la UE, verifique la marca E y REACH; para EE. UU., DOT o SAE en piezas de seguridad. Verifique siempre el número del certificado, su alcance y el lote que cubre. Los productos sin un número de marca E se enfrentan a una alta tasa de retención aduanera en Europa."
   - q: "¿Cómo debería ser una primera orden de prueba?"
-    a: "\"Manténgalo entre $ 1,500 y $ 2,000 en 12 a 20 SKU: filtros, frenos, enfriamiento y una pieza de colisión. Envíe por aire para comprimir el circuito de retroalimentación. Verifique el ajuste, el material y el embalaje a su llegada. Un piloto pequeño y medido le enseña más que un gran pedido optimista\"."
+    a: "Manténgalo entre $ 1,500 y $ 2,000 en 12 a 20 SKU: filtros, frenos, enfriamiento y una pieza de colisión. Envíe por aire para comprimir el circuito de retroalimentación. Compruebe el mobiliario, el material y el embalaje a su llegada. Un piloto pequeño y mesurado te enseña más que una gran orden optimista."
+
 ---
+
+
 
 El abastecimiento de autopartes en Alibaba y 1688 recompensa a los compradores que se preparan. Las plataformas cuentan con miles de proveedores, pero el mismo número OE puede dar lugar a tres piezas diferentes y solo una puede adaptarse a su vehículo. Los compradores del mercado de repuestos se enfrentan a un problema específico: una foto no es una especificación. Esta guía le brinda el método de trabajo: coteje por número de OE, lea las señales de la plataforma, verifique la fábrica y la pieza antes del pago y comience con un pedido piloto de tamaño para aprender, no para apostar.
 
@@ -41,7 +44,7 @@ El número de equipo original es el identificador más seguro que tiene. Reúna 
 - Fotos de la parte antigua, sus marcas y sus conectores.
 - La posición: izquierda o derecha, con o sin sensor, antes o después del lifting facial
 
-Luego solicite al proveedor que confirme por escrito el ajuste con un catálogo de piezas independiente. Un vendedor que dice "sí, encaja" sin comprobar la variante te está diciendo lo que quieres oír. La clásica falla del mercado de accesorios es una parte de la versión de mercado incorrecta: mismo nombre de modelo, diferentes puntos de montaje.
+Luego solicite al proveedor que confirme por escrito el ajuste con un catálogo de piezas independiente. Un vendedor que dice “sí, encaja” sin comprobar la variante te está diciendo lo que quieres oír. La clásica falla del mercado de accesorios es una parte de la versión de mercado incorrecta: mismo nombre de modelo, diferentes puntos de montaje.
 
 ### Las especificaciones estructurales que deciden el ajuste.
 
@@ -57,17 +60,17 @@ Para cada categoría, ciertos números importan más que el precio. Conozca la p
 
 Una vez, un comprador consiguió 400 filtros haciendo coincidir solo la foto. El hilo encaja. La presión de derivación no. El motor funcionó bien en ciudad y falló a altas revoluciones. La especificación estuvo en la hoja de datos del proveedor todo el tiempo; nadie la solicitó.
 
-### Utilice la búsqueda de imágenes sólo para los casos confusos
+### Utilice la búsqueda de imágenes solo para los casos confusos
 
 La búsqueda de imágenes tiene su lugar. Cuando el número OE es ilegible o la pieza es un soporte no estándar, cargar una foto puede revelar el molde genérico correcto. En 1688, la búsqueda de imágenes genera mejores conversiones que la búsqueda de palabras clave para piezas no estándar. Trátelo como una herramienta de descubrimiento y luego confirme la coincidencia con una referencia cruzada de OE. Nunca permita que una coincidencia visual reemplace una especificación escrita.
 
-## Alibaba: filtrar el "stock de vapor"
+## Alibaba: filtrar el “inventario ficticio”
 
-Alibaba parece abundante. Esa abundancia es en parte real y en parte una ilusión. Los vendedores enumeran números de piezas similares, a veces del mismo almacén, para que parezcan más grandes. En un mercado chino de SUV, existían cientos de listados para un solo modelo. Sólo tres o cuatro exportadores independientes tenían existencias de almacén verificadas y conocimientos genuinos sobre el montaje. El resto eran escaparates duplicados y comerciantes que se abastecían después de que llegaba el pedido.
+Alibaba parece abundante. Esa abundancia es en parte real y en parte una ilusión. Los vendedores enumeran números de piezas similares, a veces del mismo almacén, para que parezcan más grandes. En un mercado chino de SUV, existían cientos de listados para un solo modelo. Solo tres o cuatro exportadores independientes tenían existencias de almacén verificadas y conocimientos genuinos sobre el montaje. El resto eran escaparates duplicados y comerciantes que se abastecían después de que llegaba el pedido.
 
-Esto es importante porque un accionista realiza envíos hoy. Un operador sin fuentes de stock, produce o consolida después de que usted paga, lo que agrega de 7 a 30 días y una capa de incertidumbre.
+Esto es importante porque un distribuidor con existencias reales envía hoy mismo. Un operador sin fuentes de stock, produce o consolida después de que usted paga, lo que agrega de 7 a 30 días y una capa de incertidumbre.
 
-### Las señales de confianza que predicen un accionista real
+### Las señales de confianza que identifican a un distribuidor con almacén real
 
 Utilice las señales de la plataforma como filtros duros, no como decoración.
 
@@ -78,7 +81,7 @@ Utilice las señales de la plataforma como filtros duros, no como decoración.
 
 ### Ejecute la prueba de vídeo del almacén
 
-Solicite un vídeo del almacén en vivo que muestre sus SKU exactos en el estante, con una marca de tiempo en el marco. Un accionista puede caminar hasta el contenedor y sacar la caja. Un comerciante no puede hacerlo porque la mercancía no está allí.
+Solicite un vídeo del almacén en vivo que muestre sus SKU exactos en el estante, con una marca de tiempo en el marco. Un almacenista puede caminar hasta el contenedor y sacar la caja. Un comerciante no puede hacerlo porque la mercancía no está allí.
 
 Un comprador envió una lista de doce números de piezas y pidió un vídeo. Seis proveedores guardaron silencio. Dos enviaron material promocional antiguo. Uno caminó por el pasillo, abrió una caja y leyó la etiqueta. Ese proveedor recibió el pedido. La prueba no midió el precio. Midió la realidad.
 
@@ -86,7 +89,7 @@ Haga dos preguntas más en la misma llamada: cuál es su tiempo de resolución c
 
 ## 1688: Utilice las herramientas de detección propias de la plataforma
 
-1688 es la plataforma doméstica. Es más barato y es sólo para chinos. Su ventaja para los compradores del mercado de repuestos es un conjunto de herramientas estructuradas de las que a menudo carecen los listados de estilo Alibaba. Úselos en lugar de adivinar.
+1688 es la plataforma doméstica. Es más barato y es solo para chinos. Su ventaja para los compradores del mercado de repuestos es un conjunto de herramientas estructuradas de las que a menudo carecen los listados de estilo Alibaba. Úselos en lugar de adivinar.
 
 ### La herramienta de comparación de precios, paso a paso
 
@@ -125,7 +128,7 @@ El pago es el momento en el que el riesgo salta. Antes de eso, todavía puedes m
 
 Ejecute estos tres pasos en orden.
 
-- **Compruebe la licencia.** En China, verifique la licencia comercial en el sistema nacional de información crediticia. El alcance del negocio debe incluir la fabricación de su categoría de piezas, no sólo las ventas. Un vendedor de conjuntos de frenos sin ese alcance no es un productor legítimo.
+- **Compruebe la licencia.** En China, verifique la licencia comercial en el sistema nacional de información crediticia. El alcance del negocio debe incluir la fabricación de su categoría de piezas, no solo las ventas. Un vendedor de conjuntos de frenos sin ese alcance no es un productor legítimo.
 - **Compre una muestra.** La mayoría de las 1688 muestras de autopartes cuestan menos de 50 yuanes. Siente el material, mide las dimensiones, compara el acabado. Los compradores que toman muestras muestran tasas de repetición entre un 30% y un 40% más altas, porque detectan los problemas antes de escalar.
 - **Solicite un informe de prueba.** Para piezas electrónicas y de seguridad, solicite un informe de un tercero vinculado a su lote. En 1688, un comprador puede solicitar un informe de calidad con el pedido y la plataforma ofrece una compensación cuando los productos no cumplen con las especificaciones indicadas.
 
@@ -136,7 +139,7 @@ Un cheque en línea no es suficiente para un pedido grande. Auditores externos c
 El logotipo de un certificado en un listado significa poco. Tres detalles lo hacen real.
 
 - El número del certificado debe ser visible y verificable ante el organismo emisor.
-- El alcance debe cubrir a su familia parcial, no sólo a la empresa en general.
+- El alcance debe cubrir a su familia parcial, no solo a la empresa en general.
 - El informe debe hacer referencia al lote que está comprando, con valores de prueba que coincidan con sus especificaciones.
 
 Para piezas de seguridad del mercado de repuestos, la IATF 16949 tiene más peso que la ISO 9001 genérica. Insistir en ella filtra a muchos proveedores débiles antes de la negociación, porque una operación falsa no puede mantener las auditorías anuales.
@@ -190,12 +193,12 @@ Utilice ambos. Alibaba es más fácil para un primer pedido: inglés, Trade Assu
 Comience con el número OE, no con una foto. Agregue el VIN, los años del modelo y la variante de mercado. Confirme las especificaciones estructurales por escrito: tamaño de rosca, diámetro de junta y presión de derivación para un filtro; Convención sobre el número de dientes y la longitud de una correa. Pídale al proveedor que confirme el ajuste con un catálogo independiente antes de realizar el muestreo.
 </details>
 
-**3. ¿Qué es el \"stock de vapor\" en Alibaba?**
+**3. ¿Qué es el “inventario ficticio” en Alibaba?**
 
 <details>
 <summary>Respuesta</summary>
 
-Anuncios que parecen abundantes pero que están respaldados por poco inventario real. Para un SUV chino, existían cientos de listados, pero sólo tres o cuatro exportadores tenían conocimientos verificados sobre existencias en almacén y accesorios. La prueba es un vídeo del almacén en vivo con sus SKU específicos y una marca de tiempo actual. Los comerciantes no pueden producirlo; los accionistas pueden hacerlo.
+Anuncios que parecen abundantes pero que están respaldados por poco inventario real. Para un SUV chino, existían cientos de listados, pero solo tres o cuatro exportadores tenían conocimientos verificados sobre existencias en almacén y accesorios. La prueba es un vídeo del almacén en vivo con sus SKU específicos y una marca de tiempo actual. Los comerciantes no pueden producirlo; los almacenistas pueden hacerlo.
 </details>
 
 **4. ¿Cómo uso la herramienta de comparación de precios de 1688?**
@@ -251,8 +254,8 @@ Manténgalo entre $ 1,500 y $ 2,000 en 12 a 20 SKU: filtros, frenos, enfriamient
 - [Clasificación y gestión de proveedores de autopartes después de la auditoría: estrategia AVL](https://pepveri.com/es/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/): clasifique y administre proveedores después de la auditoría.
 - [Auditoría de capacidad de fábrica de autopartes: ¿Puede su proveedor entregar su volumen?](https://pepveri.com/es/resources/sourcing-considerations/supplier-verification-factory-audit/factory-capacity-audit-auto-parts/): verifique que puedan entregar su volumen.
 - [Auditoría virtual de fábrica de autopartes: qué verificar sin visitar China](https://pepveri.com/es/resources/sourcing-considerations/supplier-verification-factory-audit/virtual-factory-audit-auto-parts/): verifique al proveedor sin volar.
-- [Ruedas forjadas versus ruedas fundidas: diferencias y abastecimiento en China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/forged-vs-cast-wheels-sourcing-china/): evalúe la construcción de las ruedas.
-- [Piezas de automóvil de fibra de carbono versus fibra de vidrio: diferencias visuales y de calidad](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-vs-fiberglass-auto-parts-differences/): distinga el carbono de la fibra de vidrio.
+- [Ruedas forjadas frente a ruedas fundidas: diferencias y abastecimiento en China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/forged-vs-cast-wheels-sourcing-china/): evalúe la construcción de las ruedas.
+- [Piezas de automóvil de fibra de carbono frente a fibra de vidrio: diferencias visuales y de calidad](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-vs-fiberglass-auto-parts-differences/): distinga el carbono de la fibra de vidrio.
 - [Piezas de automóvil de fibra de carbono: preimpregnado, laminado húmedo y carbón seco](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-auto-parts-prepreg-wet-layup-dry-carbon/): en qué se diferencian los tres procesos de carbono.
 - [Piezas de automóvil mecanizadas CNC: abastecimiento en China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/cnc-machined-auto-parts-sourcing-china/): cómo obtener piezas mecanizadas personalizadas.
 - [Abastecimiento de repuestos para automóviles en China: niveles de calidad y errores](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/): encuentre el nivel en los listados de la plataforma.
@@ -268,7 +271,7 @@ Manténgalo entre $ 1,500 y $ 2,000 en 12 a 20 SKU: filtros, frenos, enfriamient
 - [Diferencias entre fábrica, comerciante, distribuidor y mayorista](https://pepveri.com/es/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/): qué tipo de proveedor se adapta a su pedido.
 - [Datos y tendencias de exportación de autopartes de China 2026](https://pepveri.com/es/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-export-data-trends/): los números decodificados.
 - [Riesgos comunes de abastecimiento y cómo ayuda un agente](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/): evite estafas y envíos incorrectos.
-- [OEM versus mercado de repuestos versus repuestos de automóviles usados](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/oem-aftermarket-used-auto-parts/): tres categorías de abastecimiento.
+- [OEM frente a mercado de repuestos frente a repuestos de automóviles usados](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/oem-aftermarket-used-auto-parts/): tres categorías de abastecimiento.
 - [MOQ, plazos de entrega y precios de autopartes](https://pepveri.com/es/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/): volumen y precio.
 - [Cómo importar autopartes de China](https://pepveri.com/es/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/): el proceso completo.
 - [Certificaciones de autopartes: IATF 16949, DOT, E-Mark](https://pepveri.com/es/resources/sourcing-considerations/supplier-verification-factory-audit/auto-parts-compliance-certifications/) — certificados por mercado.

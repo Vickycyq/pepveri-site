@@ -1,6 +1,6 @@
 ---
 title: "Clústeres industriales de autopartes en China: dónde compran de verdad los importadores"
-description: "Mapa de los clústeres industriales de autopartes de China. Compare Guangzhou, Ningbo, Taizhou y Chongqing por producto, MOQ y precio. Compre con criterio."
+description: "Mapa de los clústeres industriales de autopartes en China. Compare Guangzhou, Ningbo, Taizhou y Chongqing por producto, MOQ y precio."
 lead: "Mapa de los clústeres industriales de autopartes de China. Compare Guangzhou, Ningbo, Taizhou y Chongqing por producto, MOQ y precio. Compre con criterio."
 layout: "article"
 category: "auto-parts-sourcing-basics"
@@ -15,7 +15,7 @@ faqs:
   - q: "¿Cuál es la mejor ciudad para comprar autopartes en China?"
     a: "Depende de lo que compre. Para SKU mezclados y pedidos pequeños, Guangzhou es difícil de superar. Para moldes a medida y piezas de precisión, vaya a Ningbo o Yuyao. Para fibra de carbono y piezas de altas prestaciones, pruebe Foshan. Para motores y piezas de motocicleta, Taizhou. Para piezas con especificación OEM de pickups chinas, Chongqing."
   - q: "¿Puede un comprador pequeño abastecerse directamente de fábrica?"
-    a: "A veces. La mayoría de las fábricas piden entre 500 y 2.000 piezas por SKU. Si necesita de 50 a 300, recurra a un puesto de mercado o a una comercializadora dentro del clúster: agrupan varios pedidos pequeños en una sola corrida de producción. A medida que crezca su volumen, pase a comprar directo a la fábrica."
+    a: "A veces. La mayoría de las fábricas piden entre 500 y 2.000 piezas por SKU. Si necesita de 50 a 300, recurra a un puesto de mercado o a una comercializadora dentro del clúster. Agrupan varios pedidos pequeños en una sola corrida de producción. A medida que crezca su volumen, pase a comprar directo a la fábrica."
   - q: "¿Cómo sé si un proveedor es una fábrica real?"
     a: "Pida un video en vivo del taller, no un clip grabado. Pregunte qué máquinas fabricaron su pieza. Solicite la licencia de actividad y verifique que el nombre coincida con la cuenta bancaria. Pida una foto de un lote reciente con fecha visible. Una fábrica real responde esto en minutos. Una comercializadora, normalmente no."
   - q: "¿Los precios son más bajos en clústeres del interior como Chongqing?"
@@ -26,7 +26,10 @@ faqs:
     a: "Pida IATF 16949 o ISO 9001 para los sistemas de calidad. Para el mercado estadounidense, verifique DOT y SAE en iluminación y piezas de seguridad. Para Europa, pida E-Mark y REACH. Solicite siempre el informe de ensayo, no solo un logo impreso en la caja."
   - q: "¿Puedo visitar varios clústeres en un solo viaje?"
     a: "Sí, pero no intente cubrirlos todos. Guangzhou, Foshan y Dongguan están muy cerca y se pueden ver en tres días. Ningbo, Yuyao y Taizhou funcionan como un segundo viaje. Deje un día entre clúster y clúster para revisar muestras y reunirse con proveedores."
+
 ---
+
+
 
 Los clústeres industriales de autopartes de China le dan al comprador una cosa por encima de todas: velocidad. Aterriza en Guangzhou y en un solo día puede tener un disco de freno en la mano, comparar tres capós de fibra de carbono y conocer al dueño de una fábrica de brazos de suspensión. Intente lo mismo en California o en Stuttgart: tardará semanas. Esta guía traza los clústeres que importan. Le muestra qué ciudad fabrica cada pieza, cómo son los mercados sobre el terreno y cómo abastecerse sin desperdiciar un viaje. Léala antes de reservar el vuelo.
 
@@ -198,7 +201,7 @@ Escriba cuatro cosas antes de contactar a nadie:
 
 Envíe ese paquete a proveedores de un solo clúster. Si lo envía a diez ciudades, se ahogará en cotizaciones. También perderá la capacidad de comparar peras con peras.
 
-Suponga que necesita 800 bombas de agua para una Nissan Navara. Su primera parada no es "toda China". Es un clúster conocido por componentes de refrigeración. Pregunta a cinco proveedores de allí. En un día aprende la banda de precio real.
+Suponga que necesita 800 bombas de agua para una Nissan Navara. Su primera parada no es “toda China”. Es un clúster conocido por componentes de refrigeración. Pregunta a cinco proveedores de allí. En un día aprende la banda de precio real.
 
 ### Paso 2: audite a los proveedores con criterio
 
@@ -241,7 +244,7 @@ China fabrica tanto piezas premium como copias baratas. A veces salen de la mism
 
 - Un disco de freno a la mitad del precio de mercado usa hierro de menor grado
 - Un capó de carbono a un tercio del precio es laminado húmedo, no prepreg
-- Un faro "DOT" sin informe de ensayo es una impresión sobre un lente
+- Un faro “DOT” sin informe de ensayo es una impresión sobre un lente
 
 Explicamos la diferencia en detalle en [nuestra guía de calidad de autopartes chinas](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/) y en [nuestra explicación de certificaciones](https://pepveri.com/es/resources/sourcing-considerations/supplier-verification-factory-audit/auto-parts-compliance-certifications/).
 
@@ -353,7 +356,7 @@ Sí, pero no intente cubrirlos todos. Guangzhou, Foshan y Dongguan están muy ce
 - [Compra de autopartes de fibra de carbono](https://pepveri.com/es/resources/sourcing-considerations/product-development-customization/carbon-fiber-auto-parts-product-development-workflow/) — laminado húmedo frente a prepreg y cómo verificarlo.
 - [Componentes y piezas para vehículo eléctrico desde China](https://pepveri.com/es/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/) — las categorías de mayor crecimiento y sus normas.
 - [Piezas OEM frente a posventa](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-oem-vin-genuine-aftermarket-parts-difference/) — qué ruta encaja con su modelo de negocio.
-- [Wenzhou y Rui'an: el clúster de posventa integral de Zhejiang](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) — frenos, filtros y sensores de la capital china de la autoparte.
+- [Wenzhou y Rui’an: el clúster de posventa integral de Zhejiang](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) — frenos, filtros y sensores de la capital china de la autoparte.
 - [Clústeres de autopartes de Guangdong: Guangzhou, Foshan y Shenzhen](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangdong-auto-parts-hubs/) — componentes EV, electrónica y modificación.
 - [Mercados mayoristas de autopartes de Guangzhou: ruta de 3 días](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangzhou-wholesale-auto-parts-markets/) — distrito por distrito, con plan día a día.
 - [Viaje de utillaje a Ningbo y Yuyao](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/ningbo-yuyao-mold-sourcing/) — la ruta de moldes de tres días.

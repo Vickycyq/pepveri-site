@@ -1,5 +1,5 @@
 ---
 title: "about"
-description: "Pepveri is a China-based auto parts sourcing partner for importers, wholesalers and repair chains: supplier audit, OE and fitment validation, QC, mixed consolidation and export documents from one accountable team."
+description: "Pepveri is a China auto parts sourcing company and exporter: supplier audit, OE checks, QC, consolidation and export documents."
 layout: "about"
 ---

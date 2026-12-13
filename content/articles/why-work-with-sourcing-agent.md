@@ -1,7 +1,7 @@
 ---
-title: "Why Work with a China Auto Parts Sourcing Agent for Aftermarket & EV Parts"
-description: "A China auto parts sourcing agent is a local team, not a markup. See the real fee ladder, the nine jobs an agent does, why EV certification raises the stakes, and when to go direct."
-lead: "A China auto parts sourcing agent is a local team, not a markup. See the real fee ladder, the nine jobs an agent does, why EV certification raises the stakes, and when to go direct."
+title: "Auto Parts Sourcing Agent in China: When to Use One"
+description: "An auto parts sourcing agent in China is a local team, not a markup: real fee ladder, nine jobs, EV certification risk and when to go direct."
+lead: "An auto parts sourcing agent in China is a local team, not a markup: real fee ladder, nine jobs, EV certification risk and when to go direct."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "China Auto Parts Sourcing Basics"

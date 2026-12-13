@@ -1,6 +1,6 @@
 ---
 title: "Desarrollo y personalización de autopartes en China: flujo de trabajo completo"
-description: "Guía para compradores sobre el desarrollo de autopartes a medida en China. Siete etapas desde el concepto hasta la producción: DFM, muestras, herramientas, lotes piloto, PPAP y cómo proteger su diseño."
+description: "Desarrollo y personalización de autopartes en China: siete etapas del concepto a la producción, con DFM, muestras, moldes, lotes piloto, PPAP y protección del diseño."
 lead: "Guía para compradores sobre el desarrollo de autopartes a medida en China. Siete etapas desde el concepto hasta la producción: DFM, muestras, herramientas, lotes piloto, PPAP y cómo proteger su diseño."
 layout: "article"
 category: "sourcing-considerations"
@@ -11,30 +11,33 @@ date: "2026-12-12"
 draft: false
 faqs:
   - q: "¿Cuál es el flujo de trabajo para desarrollar una pieza de automóvil personalizada en China?"
-    a: "\"Siete puertas: validación de conceptos, diseño y DFM, selección de fábrica, creación de prototipos, herramientas, prueba piloto y producción en masa. Las duraciones son indicativas, a menudo de cuatro a doce meses para una pieza moderadamente compleja. Cada puerta debe producir evidencia antes de comprometer dinero con la siguiente\"."
+    a: "Siete puertas: validación de conceptos, diseño y DFM, selección de fábrica, creación de prototipos, herramientas, ejecución piloto y producción en masa. La duración es indicativa, a menudo de cuatro a doce meses para una parte moderadamente compleja. Cada puerta debe presentar pruebas antes de comprometer dinero en la siguiente."
   - q: "¿Qué es DFM y por qué es importante antes de utilizar herramientas?"
-    a: "\"El diseño para fabricación es una revisión de su CAD por parte de la fábrica antes de cortar el molde. Señala paredes delgadas, socavaciones, tolerancias estrictas y esquinas afiladas. Un cambio en la etapa de dibujo puede costar cincuenta dólares; el mismo cambio después de cortar acero puede costar miles de semanas\"."
+    a: "El diseño para fabricación es una revisión de su CAD por parte de la fábrica antes de cortar el molde. Señala paredes delgadas, socavaciones, tolerancias estrictas y esquinas afiladas. Un cambio en la etapa de dibujo puede costar cincuenta dólares; el mismo cambio después de cortar acero puede costar miles y semanas."
   - q: "¿Cuál es la diferencia entre un prototipo y una ejecución piloto?"
-    a: "\"Un prototipo demuestra una cuestión como la forma o el ajuste, a menudo con impresión 3D o CNC. Una ejecución piloto utiliza el molde final, el material, los operadores y la línea para demostrar la producción repetible. Un prototipo impreso no puede demostrar cómo se comportará una pieza moldeada por inyección\"."
+    a: "Un prototipo demuestra una cuestión como la forma o el ajuste, a menudo mediante impresión 3D o CNC. Una ejecución piloto utiliza el molde, el material, los operadores y la línea finales para demostrar una producción repetible. Un prototipo impreso no puede demostrar cómo se comportará una pieza moldeada por inyección."
   - q: "¿Cuáles son las muestras A, B, C y D en el desarrollo de autopartes?"
-    a: "\"Las muestras A verifican la función y el ajuste. Las muestras B validan el diseño en un banco o banco de pruebas. Las muestras C provienen de herramientas con intención de producción. Las muestras D se fabrican a velocidad de producción y admiten PPAP. ​​La secuencia pasa de la prueba de diseño a la prueba de proceso\"."
+    a: "Una muestra comprueba la función y el ajuste. Las muestras B validan el diseño en un banco o banco de pruebas. Las muestras C provienen de herramientas con intención de producción. Las muestras D se fabrican a un ritmo de producción y son compatibles con PPAP. La secuencia pasa de la prueba de diseño a la prueba de proceso."
   - q: "¿Qué son T0 y T1 en el desarrollo de moldes?"
-    a: "\"T0 es la primera prueba de una nueva herramienta. T1 es la primera muestra corregida después de los cambios. Es posible que se necesiten varias pruebas antes de que se acepte una pieza. La unidad final aprobada se convierte en la muestra de oro utilizada para juzgar la producción posterior\"."
+    a: "T0 es la primera prueba de una nueva herramienta. T1 es la primera muestra corregida después de los cambios. Es posible que sean necesarias varias pruebas antes de aceptar una pieza. La unidad final aprobada se convierte en la muestra de oro que se utiliza para juzgar la producción posterior."
   - q: "¿Necesito PPAP para repuestos de automóviles?"
-    a: "\"Para un programa de OE o de seguridad, sí. Para muchas piezas de posventa, una inspección del primer artículo más un plan de control puede ser suficiente. Pregunte qué requieren su mercado y su cliente en lugar de pagar por documentos que nadie lee\"."
+    a: "Para un OE o programa de seguridad, sí. Para muchas piezas de repuesto, una inspección del primer artículo más un plan de control puede ser suficiente. Pregunte qué requieren su mercado y sus clientes en lugar de pagar por documentos que nadie lee."
   - q: "¿Cómo protejo mi diseño y herramientas en China?"
-    a: "\"Firme un acuerdo de confidencialidad antes de compartir CAD, divulgue en etapas e indique por escrito quién es el propietario de los dibujos, CAD, moldes y mejoras. Marque la herramienta, registre su ubicación y el número de cavidades, y solicite aprobación por escrito antes de moverla o copiarla\"."
+    a: "Firme un acuerdo de confidencialidad antes de compartir CAD, divulgue por etapas e indique por escrito quién es el propietario de los dibujos, CAD, moldes y mejoras. Marque la herramienta, registre su ubicación y el número de cavidades y solicite aprobación por escrito antes de moverla o copiarla."
   - q: "¿Cuánto cuesta el desarrollo de autopartes personalizadas?"
-    a: "\"Los costos varían ampliamente. Los prototipos simples pueden costar alrededor de cincuenta dólares; las herramientas varían desde unos pocos miles hasta decenas de miles dependiendo del tamaño, la complejidad y las cavidades. Una cotización de molde baja a menudo significa acero más barato y una vida útil más corta. Trate las cifras como rangos de planificación\"."
+    a: "Los costos varían ampliamente. Los prototipos sencillos pueden costar unos cincuenta dólares; Las herramientas varían desde unos pocos miles hasta decenas de miles dependiendo del tamaño, la complejidad y las cavidades. Una cotización de molde baja a menudo significa acero más barato y una vida útil más corta. Trate las cifras como rangos de planificación."
   - q: "¿Qué debo controlar después de que comience la producción?"
-    a: "\"Congele el dibujo aprobado y la lista de materiales con números de revisión. Exija notificación y aprobación antes de cualquier cambio de material, componente, subcontratista, fábrica, herramienta, proceso o embalaje. Realice un seguimiento de los defectos, devoluciones, desechos y acciones correctivas con respecto a la aprobación original\"."
+    a: "Congele el dibujo aprobado y la lista de materiales con números de revisión. Requerir notificación y aprobación antes de cualquier cambio de material, componente, subcontratista, fábrica, herramienta, proceso o embalaje. Realice un seguimiento de defectos, devoluciones, desechos y acciones correctivas con respecto a la aprobación original."
+
 ---
+
+
 
 Una marca de tuning envió un boceto a una fábrica china y obtuvo un presupuesto de molde bajo en un día. Nadie revisó el diseño para la fabricación. La herramienta fue cortada con una esquina interna afilada que el proceso no pudo llenar. La solución significó acero nuevo, un mes perdido y un lanzamiento tardío del producto. El desarrollo de productos de autopartes recompensa al comprador que dedica tiempo temprano y castiga al que se apresura a adquirir las herramientas. Esta guía presenta el flujo de trabajo completo en siete puertas. Cada uno produce la evidencia que necesita antes de gastar dinero en el siguiente.
 
 ## Las Siete Etapas, Siete Puertas
 
-Treat auto parts product development as a chain of decisions, not a to-do list. Cada puerta tiene un resultado y una respuesta de ir o no. Saltarse una puerta rara vez ahorra tiempo; it moves the problem into a more expensive stage.
+Trate el desarrollo de productos de autopartes como una cadena de decisiones, no como una lista de tareas. Cada puerta tiene un resultado y una respuesta de sí o no. Saltarse una puerta rara vez ahorra tiempo: solo traslada el problema a una etapa más costosa.
 
 | Puerta | Lo que sucede | Salida típica | Decisión |
 |---|---|---|---|
@@ -163,7 +166,7 @@ Los costos varían según el tamaño, la complejidad y el volumen. Trátelos com
 | Molde complejo | $12,000–$50,000+ | Cavidades, correderas, calidad de acero. |
 | Ejecución piloto | varía | Cantidad, pruebas, configuración. |
 
-Una cotización de molde muy baja a menudo significa acero más barato y una vida útil más corta. Un requisito de prueba no declarado se convierte en una laguna de inspección después del lanzamiento. Presupuesta el desarrollo, no sólo el precio por pieza.
+Una cotización de molde muy baja a menudo significa acero más barato y una vida útil más corta. Un requisito de prueba no declarado se convierte en una laguna de inspección después del lanzamiento. Presupuesta el desarrollo, no solo el precio por pieza.
 
 ## Cambiar control después del lanzamiento
 

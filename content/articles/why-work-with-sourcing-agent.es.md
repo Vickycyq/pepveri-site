@@ -1,7 +1,7 @@
 ---
-title: "¿Por qué trabajar con un agente de abastecimiento de autopartes de China para el mercado de repuestos y piezas para vehículos eléctricos?"
-description: "Un agente de abastecimiento de autopartes de China es un equipo local, no un margen de beneficio. Vea la escala de tarifas real, los nueve trabajos que realiza un agente, por qué la certificación de vehículos eléctricos aumenta los riesgos y cuándo ir directamente."
-lead: "Un agente de abastecimiento de autopartes de China es un equipo local, no un margen de beneficio. Vea la escala de tarifas real, los nueve trabajos que realiza un agente, por qué la certificación de vehículos eléctricos aumenta los riesgos y cuándo ir directamente."
+title: "Por qué trabajar con un agente de abastecimiento de autopartes de China"
+description: "Un agente de abastecimiento de autopartes de China es un equipo local, no un margen oculto. Vea tarifas reales, las nueve tareas del agente y cuándo acudir directamente a la fábrica."
+lead: "Un agente de abastecimiento de autopartes de China es un equipo local, no un margen oculto. Vea tarifas reales y las nueve tareas que asume el agente."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Conceptos básicos del abastecimiento de piezas de automóviles en China"
@@ -11,28 +11,31 @@ date: "2026-12-11"
 draft: false
 faqs:
   - q: "¿Por qué utilizar un agente de abastecimiento de autopartes en China?"
-    a: "\"Un buen agente es su equipo local. Verifican fábricas, comparan cotizaciones, administran muestras, inspeccionan productos y consolidan envíos: trabajo que es difícil de hacer desde el extranjero. Para los compradores del mercado de repuestos que hacen malabarismos con muchos SKU y para cualquiera que compre piezas de vehículos eléctricos con certificación compleja, los errores evitados generalmente cuestan más que la tarifa\"."
+    a: "Un buen agente es tu equipo local. Verifican fábricas, comparan cotizaciones, administran muestras, inspeccionan productos y consolidan envíos, trabajo que es difícil de realizar desde el extranjero. Para los compradores del mercado de repuestos que hacen malabarismos con muchos SKU y para cualquiera que compre piezas de vehículos eléctricos con certificación compleja, los errores evitados suelen costar más que la tarifa."
   - q: "¿Cuánto cobra un agente de abastecimiento de China por las piezas de automóvil?"
-    a: "\"La mayoría cobra entre el 3% y el 10% del valor FOB del pedido. Las tarifas caen a medida que crecen los pedidos: aproximadamente entre el 8% y el 10% por debajo de $5000, entre el 5% y el 8% entre $5000 y $50000 y entre el 3% y el 5% por encima de $50000. Las tarifas fijas del proyecto de $500 a $3000 son comunes para pedidos pequeños. Solicite una cotización detallada que muestre el costo de fábrica y la comisión por separado\"."
+    a: "La mayoría cobra entre el 3% y el 10% del valor FOB del pedido. Las tasas caen a medida que crecen los pedidos: aproximadamente entre un 8% y un 10% por debajo de 5.000 dólares, un 5-8% entre 5.000 y 50.000 dólares y un 3-5% por encima de 50.000 dólares. Las tarifas fijas de proyecto de $500 a $3000 son comunes para pedidos pequeños. Solicite una cotización detallada que muestre el costo de fábrica y la comisión por separado."
   - q: "¿Es lo mismo un agente de abastecimiento que una empresa comercial?"
-    a: "\"No. Un agente cobra una tarifa de servicio y usted contrata directamente con la fábrica: la factura, el título y el recurso de calidad permanecen claros. Una empresa comercial compra los productos y los revende con un margen, por lo que la fábrica a menudo está oculta. Ambos tienen un lugar, pero son legalmente diferentes\"."
+    a: "No. Un agente cobra una tarifa de servicio y usted contrata directamente con la fábrica: la factura, el título y el recurso de calidad permanecen claros. Una empresa comercial compra los productos y los revende con un margen de beneficio, por lo que la fábrica suele estar oculta. Ambos tienen cabida, pero son jurídicamente diferentes."
   - q: "¿Qué es un contragolpe oculto y cómo puedo evitarlo?"
-    a: "\"Algunos agentes cotizan un servicio \"gratuito\" o de 1 a 2 % y toman de 10 a 15 % de las fábricas, recuperándolo inflando el precio unitario. Solicite la cotización original de la fábrica y una línea de comisión separada. Según la Ley revisada contra la competencia desleal de China, que entrará en vigor en octubre de 2025, las comisiones no reveladas pueden contarse como soborno comercial\"."
+    a: "Algunos agentes cotizan un servicio “gratuito” o del 1 al 2 % y toman del 10 al 15 % de las fábricas, recuperándolo inflando el precio unitario. Solicite la cotización original de la fábrica y una línea de comisión separada. Según la Ley revisada contra la competencia desleal de China, que entrará en vigor en octubre de 2025, las comisiones no reveladas pueden considerarse soborno comercial."
   - q: "¿Por qué es más difícil conseguir piezas para vehículos eléctricos que piezas de repuesto?"
-    a: "Certificación. Una batería de litio necesita UN38.3 para el transporte y IEC 62133 o UL 2054 para la seguridad del producto; son documentos diferentes. El modelo de celda en el certificado debe coincidir con su pedido carácter por carácter; \"LP504060\" y \"LP504060A\" son celdas diferentes. Un agente que conoce estos controles evita que un envío se atasque en la aduana."
+    a: "Proceso de dar un título. Una batería de litio necesita UN38.3 para el transporte y IEC 62133 o UL 2054 para la seguridad del producto; son documentos diferentes. El modelo de celda que figura en el certificado debe coincidir con su pedido carácter por carácter; “LP504060” y “LP504060A” son celdas diferentes. Un agente que conoce estos controles evita que un envío se atasque en la aduana."
   - q: "¿UN38.3 significa que una batería es segura de usar?"
-    a: "\"No. UN38.3 es un documento de transporte que cubre ocho pruebas de estrés para el envío. No certifica la seguridad del producto. Para eso necesita IEC 62133, UL 1642 para celdas o UL 2054 para paquetes. Un proveedor que ofrezca solo UN38.3 cuando su mercado necesita certificación de seguridad es un problema\"."
+    a: "El número UN38.3 es un documento de transporte que cubre ocho pruebas de resistencia para el envío. No certifica la seguridad del producto. Para eso necesita IEC 62133, UL 1642 para celdas o UL 2054 para paquetes. Un proveedor que ofrece solo UN38.3 cuando su mercado necesita una certificación de seguridad es un problema."
   - q: "¿Puedo abastecerme sin un agente?"
-    a: "\"Sí, si tiene conocimientos del idioma local, experiencia en control de calidad y tiempo para auditar a los proveedores. Para un solo pedido de plataforma de bajo valor, es posible que un agente no se pague solo. Para un primer pedido, múltiples SKU o componentes de vehículos eléctricos, un error evitado generalmente cubre años de tarifas\"."
+    a: "Sí, si tiene conocimientos del idioma local, experiencia en control de calidad y tiempo para auditar a los proveedores. Para un único pedido de plataforma de bajo valor, es posible que un agente no pague por sí mismo. Para un primer pedido, múltiples SKU o componentes de vehículos eléctricos, un error evitado generalmente cubre años de tarifas."
   - q: "¿Cuándo debo dejar de utilizar un agente y crear mi propia empresa?"
-    a: "\"Muchos compradores revisan esto cuando las compras anuales se estabilizan por encima de aproximadamente $300.000. En ese momento, un equipo interno puede justificar su costo fijo. Hasta entonces, un agente transparente le brinda cobertura local sin personal\"."
+    a: "Muchos compradores revisan esto cuando las compras anuales se estabilizan por encima de aproximadamente $300,000. En ese punto, un equipo interno puede justificar su coste fijo. Hasta entonces, un agente transparente le brinda cobertura local sin personal."
+
 ---
+
+
 
 Trabajar con un agente de abastecimiento de repuestos para automóviles en China no se trata de pagarle a alguien para que encuentre una fábrica que usted mismo podría encontrar: un buen agente de abastecimiento hace mucho más. Se trata de tener un equipo local que verifique, inspeccione y consolide mientras usted se mantiene enfocado en la demanda y los clientes. Para los compradores del mercado de repuestos que manejan docenas de SKU y para cualquiera que adquiera componentes para vehículos eléctricos con certificación en capas, la tarifa a menudo se amortiza sola con un error evitado. Esta guía establece lo que realmente hace un agente, qué compra a cambio de una tarifa, por qué las piezas eléctricas elevan el listón y cuándo tiene más sentido ir directamente.
 
 ## Un agente es un equipo local, no un intermediario
 
-El término agente de abastecimiento lleva equipaje. Muchos compradores escuchan "intermediario" y asumen un costo adicional sin valor adicional. Un buen agente está más cerca de un empleado local: uno que habla el idioma, conoce los conglomerados industriales y puede estar en una fábrica cuando usted no puede hacerlo.
+El término agente de abastecimiento lleva equipaje. Muchos compradores escuchan “intermediario” y asumen un costo adicional sin valor adicional. Un buen agente está más cerca de un empleado local: uno que habla el idioma, conoce los conglomerados industriales y puede estar en una fábrica cuando usted no puede hacerlo.
 
 La distinción que importa es quién posee el contrato. Un agente de abastecimiento le cobra una tarifa de servicio y usted firma el contrato de compra directamente con la fábrica. La factura, el título de propiedad de la mercancía y el camino hacia una reclamación de calidad quedan claros. Una empresa comercial compra en la fábrica y le revende con un margen de beneficio. La fábrica está oculta y su recurso pasa por el comerciante.
 
@@ -42,7 +45,7 @@ La distinción que importa es quién posee el contrato. Un agente de abastecimie
 | Agente de abastecimiento | La fábrica; agente pagado por usted | Sí | Precio de fábrica más una tarifa divulgada | Primeros pedidos, SKU mixtos, piezas para vehículos eléctricos |
 | Compañía comercial | la empresa comercial | A menudo no | Un precio combinado con un margen | Pequeñas cestas mixtas, compradores que desean un solo contacto. |
 
-Un agente honesto le dirá qué papel desempeña en cada pedido. Si un "agente de abastecimiento" no nombra la fábrica ni muestra la cotización original, está tratando con un comerciante que utiliza un título más amigable.
+Un agente honesto le dirá qué papel desempeña en cada pedido. Si un “agente de abastecimiento” no nombra la fábrica ni muestra la cotización original, está tratando con un comerciante que utiliza un título más amigable.
 
 ## La tarifa es una partida individual: esto es lo que compra
 
@@ -61,9 +64,9 @@ La mayoría de los agentes cobran entre el 3% y el 10% del valor FOB del pedido.
 
 Los honorarios fijos del proyecto de entre 500 y 3000 dólares son comunes para pedidos pequeños o únicos, y los anticipos mensuales de 500 a 3000 dólares se adaptan a los compradores con un volumen constante. El modelo porcentual alinea los incentivos: si el agente negocia un precio unitario más bajo, su gasto disminuye y el agente se queda con una tarifa justa por un número menor.
 
-La trampa se encuentra en el extremo inferior. Un agente de abastecimiento que ofrece un servicio "gratuito" o entre 1% y 2% generalmente cobra entre un 10% y un 15% de las fábricas y luego lo recupera inflando su precio unitario. Nunca ves la cita original. Un agente transparente muestra tres columnas (costo de fábrica, comisión y costos de transferencia, como inspección y flete) y promete no marcar los servicios de terceros.
+La trampa se encuentra en el extremo inferior. Un agente de abastecimiento que ofrece un servicio “gratuito” o entre 1% y 2% generalmente cobra entre un 10% y un 15% de las fábricas y luego lo recupera inflando su precio unitario. Nunca ve la cotización original. Un agente transparente muestra tres columnas (costo de fábrica, comisión y costos de transferencia, como inspección y flete) y promete no marcar los servicios de terceros.
 
-Un comprador comparó una vez dos ofertas para el mismo disco de freno. El agente "sin cargo" cotizó $18,50 cada uno. El agente transparente mostró un precio de fábrica de 14,20 dólares más una comisión del 6%, quedando cerca de 15,05 dólares. El servicio gratuito costaba $3,45 más por unidad. En un pedido de 2.000 piezas, eso equivalía a casi 7.000 dólares, unas diez veces la comisión. El precio sin desglose no es un ahorro.
+Un comprador comparó una vez dos ofertas para el mismo disco de freno. El agente “sin cargo” cotizó $18,50 cada uno. El agente transparente mostró un precio de fábrica de 14,20 dólares más una comisión del 6%, quedando cerca de 15,05 dólares. El servicio gratuito costaba $3,45 más por unidad. En un pedido de 2.000 piezas, eso equivalía a casi 7.000 dólares, unas diez veces la comisión. El precio sin desglose no es un ahorro.
 
 ## Las nueve cosas que realmente hace un buen agente
 
@@ -95,7 +98,7 @@ El papeleo tiene capas. Un resumen UN38.3 válido enumera el fabricante, el mode
 
 ### Une el modelo de celda carácter por carácter
 
-El truco más común es adjuntar un certificado válido para el modelo A a un envío del modelo B. Los nombres de las celdas difieren en un solo carácter: "LP504060" y "LP504060A" no son la misma celda. Un agente que sabe comparar la orden de compra con el certificado línea por línea detecta esto antes de sellar el contenedor.
+El truco más común es adjuntar un certificado válido para el modelo A a un envío del modelo B. Los nombres de las celdas difieren en un solo carácter: “LP504060” y “LP504060A” no son la misma celda. Un agente que sabe comparar la orden de compra con el certificado línea por línea detecta esto antes de sellar el contenedor.
 
 Los componentes de los vehículos eléctricos llevan otra capa. Un proveedor puede reclamar el estatus IATF 16949 o Tier-1, pero el certificado puede pertenecer a una entidad jurídica diferente. Verifique el certificado IATF de siete dígitos y el código del sitio USI, luego haga coincidir el titular con el vendedor en su factura proforma. Pregunta por PPAP y trazabilidad de lotes. Nuestra [guía de verificación de pedidos al por mayor](https://pepveri.com/es/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) cubre esos documentos en detalle.
 
@@ -120,7 +123,7 @@ Un agente de abastecimiento también puede ser el problema. Dígalo en voz alta 
 - **Escasa responsabilidad.** Algunos agentes operan con poco capital. Un error costoso puede no ser recuperable.
 - **Brecha de contrato.** Si su acuerdo es solo con el agente, puede perder el recurso directo contra el fabricante.
 
-La ley china ahora aborda parte de esto. La Ley Anticompetición Desleal revisada, que entró en vigor el 15 de octubre de 2025, exige que las comisiones se divulguen y registren. Los reembolsos de fábrica no revelados pueden considerarse soborno comercial, con sanciones graves. A partir del 1 de octubre de 2025, las normas fiscales también pusieron fin a la práctica de utilizar documentos de exportación de terceros; Los informes con el nombre real ahora requieren que el exportador y el fabricante estén correctamente identificados. Ambos cambios favorecen a los agentes transparentes y hacen que el antiguo modelo de "servicio gratuito, margen oculto" sea más riesgoso para todos los involucrados.
+La ley china ahora aborda parte de esto. La Ley Anticompetición Desleal revisada, que entró en vigor el 15 de octubre de 2025, exige que las comisiones se divulguen y registren. Los reembolsos de fábrica no revelados pueden considerarse soborno comercial, con sanciones graves. A partir del 1 de octubre de 2025, las normas fiscales también pusieron fin a la práctica de utilizar documentos de exportación de terceros; Los informes con el nombre real ahora requieren que el exportador y el fabricante estén correctamente identificados. Ambos cambios favorecen a los agentes transparentes y hacen que el antiguo modelo de “servicio gratuito, margen oculto” sea más riesgoso para todos los involucrados.
 
 Elija un agente que ponga tres cosas por escrito: la tasa de comisión y su base, un desglose de costos detallado y una cláusula de no devolución. Para obtener un panorama de riesgos más amplio, consulte nuestra [guía de riesgos de abastecimiento](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/).
 
@@ -128,7 +131,7 @@ Elija un agente que ponga tres cosas por escrito: la tasa de comisión y su base
 
 Antes de firmar cualquier cosa, haga estas cinco preguntas y preste atención a la rapidez y la forma específica en que se responden.
 
-1. **¿Me mostrarás la cotización original de la fábrica junto con tus honorarios?** Un verdadero socio puede hacerlo. Un revendedor dice que el precio es "confidencial" o proporciona un número incluido.
+1. **¿Me mostrarás la cotización original de la fábrica junto con tus honorarios?** Un verdadero socio puede hacerlo. Un revendedor dice que el precio es “confidencial” o proporciona un número incluido.
 2. **¿Quién firma el contrato de compra: yo o su empresa?** Si firma directamente con la fábrica, sus derechos de calidad y garantía permanecen con el productor. Si el agente se inserta como vendedor, has comprado una capa que no puedes ver.
 3. **¿Puedo visitar o realizar una videollamada a la fábrica antes de que comience la producción?** La desgana aquí generalmente significa que la planta no es suya para mostrarla.
 4. **¿Cómo se facturan la inspección, el flete y las pruebas?** Estos deben realizarse al costo o al costo más una tarifa de manipulación indicada. Citarlos dentro del precio unitario oculta el margen.
@@ -175,7 +178,7 @@ No. Un agente cobra una tarifa de servicio y usted contrata directamente con la 
 <details>
 <summary>Respuesta</summary>
 
-Algunos agentes cotizan un servicio "gratuito" o del 1 al 2 % y toman del 10 al 15 % de las fábricas, recuperándolo inflando el precio unitario. Solicite la cotización original de la fábrica y una línea de comisión separada. Según la Ley revisada contra la competencia desleal de China, que entrará en vigor en octubre de 2025, las comisiones no reveladas pueden considerarse soborno comercial.
+Algunos agentes cotizan un servicio “gratuito” o del 1 al 2 % y toman del 10 al 15 % de las fábricas, recuperándolo inflando el precio unitario. Solicite la cotización original de la fábrica y una línea de comisión separada. Según la Ley revisada contra la competencia desleal de China, que entrará en vigor en octubre de 2025, las comisiones no reveladas pueden considerarse soborno comercial.
 </details>
 
 **5. ¿Por qué es más difícil conseguir piezas para vehículos eléctricos que piezas de repuesto?**
@@ -183,7 +186,7 @@ Algunos agentes cotizan un servicio "gratuito" o del 1 al 2 % y toman del 10 al 
 <details>
 <summary>Respuesta</summary>
 
-Proceso de dar un título. Una batería de litio necesita UN38.3 para el transporte y IEC 62133 o UL 2054 para la seguridad del producto; son documentos diferentes. El modelo de celda que figura en el certificado debe coincidir con su pedido carácter por carácter; "LP504060" y "LP504060A" son celdas diferentes. Un agente que conoce estos controles evita que un envío se atasque en la aduana.
+Proceso de dar un título. Una batería de litio necesita UN38.3 para el transporte y IEC 62133 o UL 2054 para la seguridad del producto; son documentos diferentes. El modelo de celda que figura en el certificado debe coincidir con su pedido carácter por carácter; “LP504060” y “LP504060A” son celdas diferentes. Un agente que conoce estos controles evita que un envío se atasque en la aduana.
 </details>
 
 **6. ¿UN38.3 significa que una batería es segura de usar?**
@@ -191,7 +194,7 @@ Proceso de dar un título. Una batería de litio necesita UN38.3 para el transpo
 <details>
 <summary>Respuesta</summary>
 
-El número UN38.3 es un documento de transporte que cubre ocho pruebas de resistencia para el envío. No certifica la seguridad del producto. Para eso necesita IEC 62133, UL 1642 para celdas o UL 2054 para paquetes. Un proveedor que ofrece sólo UN38.3 cuando su mercado necesita una certificación de seguridad es un problema.
+El número UN38.3 es un documento de transporte que cubre ocho pruebas de resistencia para el envío. No certifica la seguridad del producto. Para eso necesita IEC 62133, UL 1642 para celdas o UL 2054 para paquetes. Un proveedor que ofrece solo UN38.3 cuando su mercado necesita una certificación de seguridad es un problema.
 </details>
 
 **7. ¿Puedo abastecerme sin un agente?**
@@ -223,8 +226,8 @@ Muchos compradores revisan esto cuando las compras anuales se estabilizan por en
 - [Clasificación y gestión de proveedores de autopartes después de la auditoría: estrategia AVL](https://pepveri.com/es/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/): clasifique y administre proveedores después de la auditoría.
 - [Auditoría de capacidad de fábrica de autopartes: ¿Puede su proveedor entregar su volumen?](https://pepveri.com/es/resources/sourcing-considerations/supplier-verification-factory-audit/factory-capacity-audit-auto-parts/): verifique que puedan entregar su volumen.
 - [Auditoría virtual de fábrica de autopartes: qué verificar sin visitar China](https://pepveri.com/es/resources/sourcing-considerations/supplier-verification-factory-audit/virtual-factory-audit-auto-parts/): verifique al proveedor sin volar.
-- [Ruedas forjadas versus ruedas fundidas: diferencias y abastecimiento en China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/forged-vs-cast-wheels-sourcing-china/): evalúe la construcción de las ruedas.
-- [Piezas de automóvil de fibra de carbono versus fibra de vidrio: diferencias visuales y de calidad](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-vs-fiberglass-auto-parts-differences/): distinga el carbono de la fibra de vidrio.
+- [Ruedas forjadas frente a ruedas fundidas: diferencias y abastecimiento en China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/forged-vs-cast-wheels-sourcing-china/): evalúe la construcción de las ruedas.
+- [Piezas de automóvil de fibra de carbono frente a fibra de vidrio: diferencias visuales y de calidad](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-vs-fiberglass-auto-parts-differences/): distinga el carbono de la fibra de vidrio.
 - [Piezas de automóvil de fibra de carbono: preimpregnado, laminado húmedo y carbón seco](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-auto-parts-prepreg-wet-layup-dry-carbon/): en qué se diferencian los tres procesos de carbono.
 - [Piezas de automóvil mecanizadas CNC: abastecimiento en China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/cnc-machined-auto-parts-sourcing-china/): cómo obtener piezas mecanizadas personalizadas.
 - [Abastecimiento de repuestos para automóviles en China: niveles de calidad y errores](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/): indique el grado antes de comprar.
@@ -243,7 +246,7 @@ Muchos compradores revisan esto cuando las compras anuales se estabilizan por en
 - [Conceptos básicos de abastecimiento de piezas de vehículos eléctricos para automóviles](https://pepveri.com/es/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/) — Explicación de los componentes de vehículos eléctricos.
 - [MOQ, plazos de entrega y precios de autopartes](https://pepveri.com/es/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/): volumen y precio.
 - [Cómo importar autopartes de China](https://pepveri.com/es/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/): el proceso completo.
-- [OEM versus mercado de repuestos versus repuestos de automóviles usados](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/oem-aftermarket-used-auto-parts/): tres categorías de abastecimiento.
+- [OEM frente a mercado de repuestos frente a repuestos de automóviles usados](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/oem-aftermarket-used-auto-parts/): tres categorías de abastecimiento.
 - [Guía de cumplimiento de autopartes: IATF 16949, ECE, CCC y reglas de importación](https://pepveri.com/es/resources/sourcing-considerations/supplier-verification-factory-audit/auto-parts-compliance-certifications/): el documento verifica que un agente ejecuta antes del pago.
 
 ## Trabaje con Pepveri como su socio de abastecimiento

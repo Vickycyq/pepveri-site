@@ -11,24 +11,27 @@ date: "2026-12-11"
 draft: false
 faqs:
   - q: "¿Qué es una lista de proveedores aprobados?"
-    a: "\"Es un registro calificado de proveedores a los que usted ha calificado para comprar. Una buena lista de proveedores aprobados no es una lista plana. Clasifica a cada proveedor por desempeño y establece límites de pedidos, fechas de revisión y las condiciones para permanecer en la lista. Convierte una auditoría única en un control continuo\"."
+    a: "Es un registro calificado de proveedores a los que está calificado para comprar. Una buena lista de proveedores aprobados no es una lista plana. Clasifica a cada proveedor por desempeño y establece límites de pedidos, fechas de revisión y condiciones para permanecer en la lista. Convierte una auditoría única en un control continuo."
   - q: "¿Cuándo se debe agregar un proveedor a una lista de proveedores aprobados?"
-    a: "\"Después de que se aprueben los documentos, una muestra pagada, un lote de prueba y una verificación de capacidad. Una auditoría por sí sola no es suficiente. Registre el alcance para el que están aprobados, porque un proveedor calificado para soportes puede no estar calificado para piezas de seguridad\"."
+    a: "Después de que se aprueben los documentos, una muestra pagada, un lote de prueba y una verificación de capacidad. Una auditoría por sí sola no es suficiente. Registre el alcance para el que están aprobados, porque un proveedor calificado para soportes puede no estar calificado para piezas de seguridad."
   - q: "¿Qué debería medir un cuadro de mando de proveedores de autopartes?"
-    a: "\"Calidad, entrega, costo, capacidad de respuesta, cumplimiento y capacidad. Calidad generalmente significa PPM o tasa de retorno; entrega significa puntualidad en su totalidad. Asigne un peso a cada categoría, extraiga números de registros reales y califique según el mismo cronograma todos los meses\"."
+    a: "Calidad, entrega, costo, capacidad de respuesta, cumplimiento y capacidad. Calidad generalmente significa PPM o tasa de retorno; entrega significa puntualidad y en su totalidad. Asigne un peso a cada categoría, extraiga números de registros reales y califique según el mismo cronograma todos los meses."
   - q: "¿Qué umbrales de KPI deberían establecer los importadores?"
-    a: "\"Trate las cifras como guías, no como reglas. Muchos compradores observan el PPM, la entrega a tiempo por encima de un nivel establecido y una puntuación compuesta que activa la revisión cuando cae. Establezca sus propios números a partir de su categoría e historial, y escriba los puntos desencadenantes en el acuerdo con el proveedor\"."
+    a: "Trate las figuras como guías, no como reglas. Muchos compradores ven el PPM, la entrega a tiempo por encima de un nivel establecido y una puntuación compuesta que activa la revisión cuando baja. Establezca sus propios números de su categoría e historial, y escriba los puntos de activación en el acuerdo con el proveedor."
   - q: "¿Con qué frecuencia debo revisar el desempeño de los proveedores?"
-    a: "\"Recopile datos mensualmente y realice una revisión formal trimestralmente. Vuelva a realizar una auditoría anualmente, o antes después de un defecto grave. Un proveedor que sólo tiene noticias suyas cuando algo falla no mejorará por sí solo\"."
+    a: "Recopile datos mensualmente y realice una revisión formal trimestralmente. Vuelva a realizar la auditoría anualmente o antes después de un defecto grave. Un proveedor que solo tiene noticias suyas cuando algo falla no mejorará por sí solo."
   - q: "¿Qué es un informe CAPA u 8D?"
-    a: "\"Acción correctiva y preventiva. Después de un defecto, el proveedor documenta el problema, la causa raíz, la contención, la solución permanente, el propietario y la fecha. El ciclo se cierra sólo cuando se verifica que la solución funcionó en lotes posteriores. Un informe por sí solo no lo cierra\"."
+    a: "Acciones correctivas y preventivas. Después de un defecto, el proveedor documenta el problema, la causa raíz, la contención, la solución permanente, el propietario y la fecha. El ciclo se cierra solo cuando verifica que la solución funcionó en lotes posteriores. Un informe por sí solo no lo cierra."
   - q: "¿Por qué necesito una segunda fuente para la misma pieza?"
-    a: "\"Todos los proveedores tienen un mal trimestre. Un respaldo designado lo protege de una planta que se llena con un cliente más grande, pierde a un operador clave o tiene una falla en las herramientas. Mantenga el respaldo activo con pedidos pequeños para que su línea y su dibujo se mantengan actualizados\"."
+    a: "Todo proveedor tiene un mal trimestre. Un respaldo con nombre lo protege de una planta que se llena con un cliente más grande, pierde un operador clave o tiene una falla en las herramientas. Mantenga la copia de seguridad caliente con pedidos pequeños para que su línea y su dibujo se mantengan actualizados."
   - q: "¿Qué debería desencadenar una rebaja de proveedor?"
-    a: "\"Fallos repetidos después de una advertencia documentada, un defecto que llega a su cliente, un certificado que caduca o un cambio de subcontratista no aprobado. Ofrezca una ventana de mejora clara. Mueva los nuevos pedidos a un grado superior mientras se corrigen\"."
+    a: "Fallos repetidos después de una advertencia documentada, un defecto que llega a su cliente, un certificado que caduca o un cambio de subcontratista no aprobado. Dar una ventana de mejora clara. Mueva los nuevos pedidos a un grado superior mientras se corrigen."
   - q: "¿Cómo elimino a un proveedor de la lista sin interrumpir el suministro?"
-    a: "\"Primero califique la alternativa, luego cambie el volumen en pasos en lugar de hacerlo todo a la vez. Mantenga activo al proveedor saliente hasta que el reemplazo pase su primer lote. Documente el motivo. Una salida limpia protege tanto su suministro como su influencia con los proveedores restantes\"."
+    a: "Primero califique la alternativa y luego cambie el volumen en pasos en lugar de hacerlo todo a la vez. Mantenga activo al proveedor saliente hasta que el reemplazo pase su primer lote. Documente el motivo. Una salida limpia protege tanto su oferta como su influencia con los proveedores restantes."
+
 ---
+
+
 
 Un importador alemán auditó una fábrica de piezas de suspensión. Las muestras pasaron, el certificado era real y los dos primeros contenedores estaban limpios. Añadió al proveedor a su lista y dejó de prestarle atención. Tres meses después, llegó un lote de brazos de control con un compuesto de casquillo diferente. La planta había cambiado de subcontratista sin avisarle. Nadie tenía una calificación actualizada para el proveedor, por lo que nadie notó la variación hasta que un cliente se quejó. Una lista de proveedores aprobados es el sistema que detecta esto. Convierte una auditoría exitosa en un control continuo.
 
@@ -59,7 +62,7 @@ Escriba el alcance en cada línea. Un proveedor aprobado para rotores de freno n
 
 - **Familia de piezas**: lo que están aprobados para hacer.
 - **Site**: qué planta cubre la aprobación.
-- **Grade** — su posición actual.
+- **Calificación**: su situación actual.
 - **Siguiente revisión**: la fecha en que vence la calificación.
 - **Propietario** — quién es responsable de la decisión.
 
@@ -116,7 +119,7 @@ Cuando un proveedor fracasa, la respuesta suele ser una cadena de correo electr�
 
 1. **Describe el defecto.** Pieza, lote, cantidad, fotografías y el requisito exacto en el que falló.
 2. **Conténgalo.** Pregunte qué hizo el proveedor para evitar que las piezas defectuosas salieran de su planta.
-3. **Encuentre la causa raíz.** No es "error del operador". Pregunte qué proceso permitió que el error se convirtiera en defecto.
+3. **Encuentre la causa raíz.** No es “error del operador”. Pregunte qué proceso permitió que el error se convirtiera en defecto.
 4. **Aplicar una solución permanente.** Un cambio de proceso o de herramientas, no solo una nota de reentrenamiento.
 5. **Asigne un propietario y una fecha.** Un nombre y una fecha límite, no un departamento.
 6. **Verifique el resultado.** Inspeccione los dos lotes siguientes según el mismo requisito.
@@ -134,7 +137,7 @@ Un cuadro de mando que nadie lee está encima. Dale ritmo al sistema.
 - **Quarterly**: realice una revisión con el proveedor. Muestra la tendencia, no una mala semana. Acuerde un elemento de mejora y un propietario.
 - **Anualmente**: vuelva a auditar el sitio. Consulta el proceso que cambió, no solo el que pasó el año pasado.
 
-Enviar con antelación la agenda de revisión trimestral. Solicite al proveedor que traiga sus propios datos. Cuando ambas partes leen los mismos números, la reunión se convierte en una sesión de trabajo. Cuando sólo tú tienes datos, se convierte en una negociación.
+Enviar con antelación la agenda de revisión trimestral. Solicite al proveedor que traiga sus propios datos. Cuando ambas partes leen los mismos números, la reunión se convierte en una sesión de trabajo. Cuando solo tú tienes datos, se convierte en una negociación.
 
 Mantenga los registros. Un archivo que muestra las puntuaciones de doce meses resulta útil a la hora de decidir quién recibirá el siguiente programa. También es útil cuando un cliente le pregunta cómo controla su cadena de suministro.
 
@@ -150,7 +153,7 @@ Un importador estadounidense de componentes de ruedas mantuvo una segunda planta
 
 ## Cuándo degradar o eliminar a un proveedor
 
-Las calificaciones sólo importan si cambian el comportamiento. Bajar a un proveedor cuando la evidencia es clara: errores repetidos después de una advertencia, un defecto que llegó a su cliente, un certificado que caducó o un cambio de subcontratista que nunca aprobó.
+Las calificaciones solo importan si cambian el comportamiento. Bajar a un proveedor cuando la evidencia es clara: errores repetidos después de una advertencia, un defecto que llegó a su cliente, un certificado que caducó o un cambio de subcontratista que nunca aprobó.
 
 Dar una ventana de mejora definida. Lo común es entre treinta y noventa días, según el defecto. Poner por escrito los criterios de recuperación. Traslade nuevos programas a un proveedor de grado A mientras se ejecuta la corrección.
 
@@ -201,7 +204,7 @@ Trate las figuras como guías, no como reglas. Muchos compradores ven el PPM, la
 <details>
 <summary>Respuesta</summary>
 
-Recopile datos mensualmente y realice una revisión formal trimestralmente. Vuelva a realizar la auditoría anualmente o antes después de un defecto grave. Un proveedor que sólo tiene noticias suyas cuando algo falla no mejorará por sí solo.
+Recopile datos mensualmente y realice una revisión formal trimestralmente. Vuelva a realizar la auditoría anualmente o antes después de un defecto grave. Un proveedor que solo tiene noticias suyas cuando algo falla no mejorará por sí solo.
 
 </details>
 
@@ -260,4 +263,4 @@ Primero califique la alternativa y luego cambie el volumen en pasos en lugar de 
 
 ## Trabaje con un socio de gestión de proveedores
 
-Una lista de proveedores aprobados sólo funciona mientras los números que la respaldan se mantienen actualizados. Pepveri recopila datos de rendimiento, ejecuta la revisión trimestral, verifica los cierres de CAPA y mantiene lista una copia de seguridad calificada para sus piezas críticas. Si quieres gestionar los proveedores de autopartes después de la auditoría en lugar de redescubrir el mismo problema cada trimestre, habla con nosotros.
+Una lista de proveedores aprobados solo funciona mientras los números que la respaldan se mantienen actualizados. Pepveri recopila datos de rendimiento, ejecuta la revisión trimestral, verifica los cierres de CAPA y mantiene lista una copia de seguridad calificada para sus piezas críticas. Si quieres gestionar los proveedores de autopartes después de la auditoría en lugar de redescubrir el mismo problema cada trimestre, habla con nosotros.

@@ -1,6 +1,6 @@
 ---
 title: "¿Qué es un número de pieza OE y cómo usarlo al comprar repuestos en China?"
-description: "Aprenda qué es un número de pieza OE, cómo leer los formatos de cada marca, encontrar el número correcto, gestionar sustituciones y referencias cruzadas, y redactar una solicitud de cotización en China que obtenga la pieza adecuada."
+description: "Aprenda a buscar piezas por número OE en China: formatos por marca, sustituciones, referencias cruzadas y una solicitud de cotización que obtenga la pieza correcta."
 lead: "Aprenda qué es un número de pieza OE, cómo leer los formatos de cada marca, encontrar el número correcto, gestionar sustituciones y referencias cruzadas, y redactar una solicitud de cotización en China que obtenga la pieza adecuada."
 layout: "article"
 category: "auto-parts-sourcing-basics"
@@ -30,7 +30,7 @@ faqs:
     a: "No. Una foto confirma lo que se ve en esa muestra. No acredita origen, lote o identidad del proveedor. Para piezas de seguridad, conserve la factura, las fotografías de las etiquetas y los registros de lotes con su pedido."
 ---
 
----
+
 
 Un comprador envía a una fábrica china una fotografía de una bomba de agua y solicita un presupuesto. La fábrica responde con tres precios, porque para ese motor caben tres bombas diferentes. No pasó nada malo con la fábrica. El comprador nunca envió un número de pieza OE.
 
@@ -86,7 +86,7 @@ ISO 3779 define la estructura VIN. Los primeros tres caracteres muestran el fabr
 
 Un taller manejó un sedán 2019 con dos opciones de motor. El propietario ordenó por nombre de modelo. Existieron dos configuraciones de frenos para ese año. El taller decodificó el VIN, abrió el EPC y encontró la pinza correcta en cuatro minutos. La suposición descartada había costado una semana.
 
-Para conocer una decisión más amplia entre canales, consulte [OEM versus mercado de repuestos versus repuestos de automóviles usados](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/oem-aftermarket-used-auto-parts/).
+Para conocer una decisión más amplia entre canales, consulte [OEM frente a mercado de repuestos frente a repuestos de automóviles usados](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/oem-aftermarket-used-auto-parts/).
 
 ## Utilice siempre el número completo: sufijos y trampas de formato
 
@@ -133,7 +133,7 @@ Un único juego de pastillas de freno puede llevar cinco referencias. Cada uno t
 | Número de marca del mercado de accesorios | Marca independiente | una pieza de repuesto | Media a alta, por catálogo |
 | Código interno de fábrica | cualquier fabrica | El número de modelo propio de la fábrica. | Medio, hasta que lo revisen |
 
-Trate el número OES con cuidado. Un proveedor de nivel 1 puede fabricar una pieza para la línea de montaje y otra pieza diferente para el mercado de repuestos. Ambos llevan la misma marca. Sólo uno coincide con el dibujo original. Solicite la referencia cruzada y la solicitud.
+Trate el número OES con cuidado. Un proveedor de nivel 1 puede fabricar una pieza para la línea de montaje y otra pieza diferente para el mercado de repuestos. Ambos llevan la misma marca. Solo uno coincide con el dibujo original. Solicite la referencia cruzada y la solicitud.
 
 Un taller alemán eligió una vez una caja de proveedor porque la marca coincidía con la pieza del coche. El soporte de la pinza se diferenciaba en 3 mm. No se sentaría. La marca tenía razón. El número estaba equivocado.
 
@@ -151,7 +151,7 @@ Incluya esto en cada línea:
 - **Grado**: genuino, OES o posventa
 - **Documentos requeridos**: certificado de material, informe de prueba, fotografía de la pieza real
 
-Aquí hay una línea utilizable: "OE 8K0407271AJ, Audi A4 B8 2.0 TDI, brazo de control delantero izquierdo, 200 piezas, con casquillo instalado, grado OES, enviar dibujo y foto de muestra".
+Aquí hay una línea utilizable: “OE 8K0407271AJ, Audi A4 B8 2.0 TDI, brazo de control delantero izquierdo, 200 piezas, con casquillo instalado, grado OES, enviar dibujo y foto de muestra”.
 
 Esa frase le da a la fábrica todo lo que necesita. También le indica quién está leyendo con atención. Un proveedor serio responde con un número y una pregunta. Un comerciante envía una lista de precios.
 
@@ -161,7 +161,7 @@ Puede leer más sobre [verificar un proveedor antes de un pedido al por mayor](h
 
 Utilice tres fuentes y haga que estén de acuerdo. Comience con el catálogo oficial. Agregue una base de datos de terceros para realizar comprobaciones cruzadas. Termine con una foto de la pieza real y su marcado.
 
-Una foto sólo prueba lo que se ve en esa muestra. No prueba el origen, el lote ni la identidad del vendedor. Mantenga la factura y la foto de la etiqueta juntas. Para piezas de seguridad, agregue el registro de lote.
+Una foto solo prueba lo que se ve en esa muestra. No prueba el origen, el lote ni la identidad del vendedor. Mantenga la factura y la foto de la etiqueta juntas. Para piezas de seguridad, agregue el registro de lote.
 
 Esté atento a estas señales:
 
@@ -276,14 +276,14 @@ No. Una foto confirma lo que se ve en esa muestra. No acredita origen, lote o id
 - [Clasificación y gestión de proveedores de autopartes después de la auditoría: estrategia AVL](https://pepveri.com/es/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/): clasifique y administre proveedores después de la auditoría.
 - [Auditoría de capacidad de fábrica de autopartes: ¿Puede su proveedor entregar su volumen?](https://pepveri.com/es/resources/sourcing-considerations/supplier-verification-factory-audit/factory-capacity-audit-auto-parts/): verifique que puedan entregar su volumen.
 - [Auditoría virtual de fábrica de autopartes: qué verificar sin visitar China](https://pepveri.com/es/resources/sourcing-considerations/supplier-verification-factory-audit/virtual-factory-audit-auto-parts/): ingrese el número correcto en la solicitud de auditoría.
-- [Ruedas forjadas versus ruedas fundidas: diferencias y abastecimiento en China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/forged-vs-cast-wheels-sourcing-china/): evalúe la construcción de las ruedas.
-- [Piezas de automóvil de fibra de carbono versus fibra de vidrio: diferencias visuales y de calidad](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-vs-fiberglass-auto-parts-differences/): distinga el carbono de la fibra de vidrio.
+- [Ruedas forjadas frente a ruedas fundidas: diferencias y abastecimiento en China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/forged-vs-cast-wheels-sourcing-china/): evalúe la construcción de las ruedas.
+- [Piezas de automóvil de fibra de carbono frente a fibra de vidrio: diferencias visuales y de calidad](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-vs-fiberglass-auto-parts-differences/): distinga el carbono de la fibra de vidrio.
 - [Piezas de automóvil de fibra de carbono: preimpregnado, laminado húmedo y carbón seco](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-auto-parts-prepreg-wet-layup-dry-carbon/): en qué se diferencian los tres procesos de carbono.
 - [Piezas de automóvil mecanizadas CNC: abastecimiento en China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/cnc-machined-auto-parts-sourcing-china/): cómo obtener piezas mecanizadas personalizadas.
 - [Abastecimiento de repuestos para automóviles en China: niveles de calidad y errores](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/): califique la pieza después de encontrar el número.
 
 - [Explicación de piezas OE, OEM, VIN, originales y no originales](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-oem-vin-genuine-aftermarket-parts-difference/): las etiquetas detrás del número.
-- [OEM versus mercado de repuestos versus repuestos de automóviles usados](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/oem-aftermarket-used-auto-parts/): qué calidad obtener.
+- [OEM frente a mercado de repuestos frente a repuestos de automóviles usados](https://pepveri.com/es/resources/auto-parts-sourcing-basics/industrial-clusters-markets/oem-aftermarket-used-auto-parts/): qué calidad obtener.
 - [Cómo encontrar proveedores confiables de autopartes en China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/find-reliable-auto-parts-suppliers/): conceptos básicos de descubrimiento e investigación.
 - [Verificar proveedores antes de realizar pedidos al por mayor](https://pepveri.com/es/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) — PPAP, Cpk e hitos de pago.
 - [Diferencias entre fábrica, comerciante, distribuidor y mayorista](https://pepveri.com/es/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/): tipos de proveedores comparados.

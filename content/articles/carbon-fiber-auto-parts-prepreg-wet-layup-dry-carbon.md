@@ -1,7 +1,7 @@
 ---
-title: "Carbon Fiber Auto Parts: Prepreg, Wet Layup, Dry Carbon – What Buyers Need to Know"
-description: "Understand prepreg, wet layup and dry carbon fiber auto parts. Compare weight, strength and cost, learn which process fits each part, and spot what a supplier is really selling."
-lead: "Understand prepreg, wet layup and dry carbon fiber auto parts. Compare weight, strength and cost, learn which process fits each part, and spot what a supplier is really selling."
+title: "Prepreg vs Wet Layup Carbon Fiber: Dry Carbon Explained"
+description: "Prepreg vs wet layup carbon fiber and dry carbon compared: weight, strength, cost and how to spot what a supplier is really selling."
+lead: "Prepreg vs wet layup carbon fiber and dry carbon compared: weight, strength, cost and how to spot what a supplier is really selling."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "China Auto Parts Sourcing Basics"

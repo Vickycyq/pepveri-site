@@ -11,28 +11,31 @@ date: "2026-12-11"
 draft: false
 faqs:
   - q: "¿Es 1688 realmente más barato que Alibaba en piezas de automóviles?"
-    a: "\"A menudo, entre un 20% y un 50%. Una pieza de automóvil cotizada a 12 dólares en Alibaba puede mostrar entre 7 y 8 dólares en 1688. La brecha existe porque 1688 es el mercado interno: sin margen de beneficio de exportación, sin equipo de ventas en inglés, sin tarifas de garantía comercial. Pero una vez que agrega un agente, una inspección y un flete de exportación, el costo de destino converge. Compare con los mismos Incoterms\"."
+    a: "A menudo, entre un 20% y un 50%. Una pieza de automóvil que cotiza a 12 dólares en Alibaba puede mostrar entre 7 y 8 dólares en 1688. La brecha existe porque 1688 es el mercado interno: sin margen de beneficio de exportación, sin equipo de ventas inglés, sin tarifas de garantía comercial. Pero una vez que se agrega un agente, una inspección y un flete de exportación, el costo desembarcado converge. Compare con los mismos Incoterms."
   - q: "¿Puede un comprador extranjero comprar directamente en 1688?"
-    a: "\"No es fácil. La interfaz es china, el pago se realiza en RMB y los vendedores realizan envíos sólo dentro de China continental. Los compradores extranjeros utilizan WorldFirst KJB (1688 World Pay), un servicio de compras transfronterizas que cobra entre un 5% y un 10%, o un agente de abastecimiento. También se necesita un transportista con un almacén en China para exportar\"."
+    a: "No fácilmente. La interfaz es china, el pago se realiza en RMB y los vendedores realizan envíos únicamente dentro de China continental. Los compradores extranjeros utilizan WorldFirst KJB (1688 World Pay), un servicio de compras transfronterizas que cobra entre un 5% y un 10%, o un agente de abastecimiento. También necesita un transportista con un almacén en China para exportar."
   - q: "¿Qué cubre realmente Alibaba Trade Assurance?"
-    a: "\"Cubre envíos tardíos y no conformidades de calidad en pedidos realizados y pagados a través de la plataforma con proveedores cubiertos. Los compradores empresariales suelen tener un plazo de reclamación de 60 días después de la entrega. Para ganar una reclamación, debe documentar las especificaciones y la evidencia de inspección por adelantado. Es protección, no una garantía de calidad\"."
+    a: "Cubre envíos tardíos y no conformidades de calidad en pedidos realizados y pagados a través de la plataforma con proveedores cubiertos. Los compradores empresariales suelen tener un plazo de reclamación de 60 días después de la entrega. Para ganar un reclamo, debe documentar las especificaciones y la evidencia de inspección por adelantado. Es protección, no garantía de calidad."
   - q: "¿Valen la pena las ferias comerciales para conseguir repuestos para automóviles?"
-    a: "\"Para piezas complejas o personalizadas, sí. Automechanika Shanghai 2025 atrajo a 7.465 expositores y 253.691 visitantes profesionales de 190 países. Las reuniones cara a cara generan confianza más rápido que el correo electrónico. Pero si su presupuesto es inferior a 300.000 CNY o su equipo no puede quedarse cuatro días, comience con una feria regional o un viaje de compras organizado\"."
+    a: "Para piezas complejas o personalizadas, sí. Automechanika Shanghai 2025 atrajo a 7.465 expositores y 253.691 visitantes profesionales de 190 países. Las reuniones cara a cara generan confianza más rápido que el correo electrónico. Pero si su presupuesto es inferior a 300 000 CNY o su equipo no puede quedarse cuatro días, comience con una feria regional o un viaje de compras organizado."
   - q: "¿Qué canal se adapta a un primer pedido pequeño?"
-    a: "\"Los proveedores de Alibaba RTS aceptan de 1 a 50 unidades con envío en 7 a 15 días. En 1688, el envío directo de una pieza le permite realizar muestras sin MOQ. Los mercados locales venden piezas individuales del stock. Las grandes fábricas normalmente comienzan con 500 unidades, por lo que no son la primera parada adecuada para un pequeño comprador\"."
+    a: "Los proveedores de Alibaba RTS aceptan de 1 a 50 unidades con envío en 7 a 15 días. En 1688, el envío directo de una pieza te permite realizar muestras sin MOQ. Los mercados locales venden piezas individuales en stock. Las grandes fábricas suelen empezar con 500 unidades, por lo que no son la primera parada adecuada para un pequeño comprador."
   - q: "¿Cuál es la diferencia de costo real entre estos canales?"
-    a: "\"El precio unitario es solo una línea. Presupuesto alrededor de $120 por proveedor para muestras, 5% a 8% de comisión de agente en 1688, más inspección y flete de exportación. Una pieza FOB de $10 puede aterrizar en totales muy diferentes dependiendo de la ruta. Modelo de costo de aterrizaje, no precio franco fábrica\"."
+    a: "El precio unitario es solo una línea. Presupuesto alrededor de $120 por proveedor para muestras, entre 5% y 8% de comisión de agente sobre 1688, más inspección y flete de exportación. Una pieza FOB de $10 puede obtener totales muy diferentes según la ruta. Modelo de costo en destino, no precio franco fábrica."
   - q: "¿Puedo utilizar más de un canal al mismo tiempo?"
-    a: "\"Sí, y los compradores más experimentados lo hacen. Ejecute el primer pedido o dos en Alibaba para protegerse, luego mueva los pedidos repetidos a 1688 una vez que la especificación esté bloqueada. Utilice las cotizaciones de Alibaba como referencia de precios. Compre embalajes y accesorios en 1688 desde el principio, ya que son de bajo riesgo\"."
+    a: "Sí, y la mayoría de los compradores experimentados lo hacen. Ejecute el primer pedido o dos en Alibaba para obtener protección, luego mueva los pedidos repetidos a 1688 una vez que la especificación esté bloqueada. Utilice las cotizaciones de Alibaba como referencia de precios. Compra embalajes y accesorios en 1688 desde el principio, ya que son de bajo riesgo."
   - q: "¿Cómo verifico a un proveedor 1688 cuando no hay garantía comercial?"
-    a: "\"Utilice la herramienta de comparación 2025: verifique el número de OE, la tasa de disputas y la etiqueta de auditoría. Los listados marcados con un informe de auditoría de fábrica tienen tasas de disputas mucho más bajas. Verifique la licencia comercial, pague una inspección previa al envío independiente y mantenga el pago vinculado a especificaciones documentadas. Un agente puede realizar estas comprobaciones localmente\"."
+    a: "Utilice la herramienta de comparación de 2025: verifique el número de OE, la tasa de disputas y la etiqueta de auditoría. Los listados marcados con un informe de auditoría de fábrica tienen tasas de disputas mucho más bajas. Verifique la licencia comercial, pague una inspección previa al envío independiente y mantenga el pago vinculado a especificaciones documentadas. Un agente puede ejecutar estas comprobaciones localmente."
+
 ---
+
+
 
 Los canales de abastecimiento de autopartes de China se dividen en cuatro tipos principales y no son intercambiables. Alibaba vende protección y comodidad. 1688 vende el precio de fábrica nacional. Las ferias comerciales venden confianza que se puede sentir en un apretón de manos. Los mercados locales venden velocidad y stock que puedes conservar hoy. Elija el incorrecto y pagará de más, esperará demasiado o terminará con una pieza que nunca encajará. Esta guía compara los cuatro canales de abastecimiento en cuanto a precio, MOQ, protección del comprador y costos ocultos que la mayoría de los artículos ignoran. También muestra cómo los compradores experimentados combinan estos canales en lugar de elegir solo uno.
 
 ## Cuatro canales, cuatro estructuras de costos
 
-La mayoría de los compradores tratan estos canales de abastecimiento como un menú. Preguntan cuál es "mejor". Ésa es la pregunta equivocada. Cada canal cuesta una cosa diferente.
+La mayoría de los compradores tratan estos canales de abastecimiento como un menú. Preguntan cuál es “mejor”. Ésa es la pregunta equivocada. Cada canal cuesta una cosa diferente.
 
 - **Alibaba** incluye el servicio de exportación en el precio. Las ventas en inglés, los pagos en dólares, la documentación y la garantía comercial cuestan dinero. El proveedor agrega ese costo a su precio unitario.
 - **1688** elimina esos servicios. Obtiene el precio nacional y reconstruye cada servicio usted mismo.
@@ -58,9 +61,9 @@ La compensación es el precio. La misma parte a menudo enumera entre un 20% y un
 
 Trade Assurance cubre envíos tardíos y no conformidades de calidad en los pedidos realizados y pagados a través de la plataforma con proveedores cubiertos. Los compradores empresariales suelen tener un plazo de reclamación de 60 días después de la entrega. Esa es la verdadera protección. También es estrecho.
 
-Para ganar un reclamo, necesita especificaciones documentadas y evidencia de inspección. Un comprador que escribió "pastillas de freno de alta calidad" en el contrato no tenía nada en qué apoyarse cuando las pastillas llegaron delgadas. Otro comprador adjuntó una especificación del material, un informe de muestra y fotografías de una inspección previa al envío. Recuperó su dinero. La diferencia fue el papeleo, no la suerte.
+Para ganar un reclamo, necesita especificaciones documentadas y evidencia de inspección. Un comprador que escribió “pastillas de freno de alta calidad” en el contrato no tenía nada en qué apoyarse cuando las pastillas llegaron delgadas. Otro comprador adjuntó una especificación del material, un informe de muestra y fotografías de una inspección previa al envío. Recuperó su dinero. La diferencia fue el papeleo, no la suerte.
 
-Una insignia no es prueba de calidad. "Proveedor Gold" es una membresía paga. "Proveedor verificado" significa que un tercero verificó algunos detalles de la empresa. Ninguno prueba tu parte. Nuestra [guía de investigación de proveedores](https://pepveri.com/es/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/find-reliable-auto-parts-suppliers/) cubre los controles que realmente importan.
+Una insignia no es prueba de calidad. “Proveedor Gold” es una membresía paga. “Proveedor verificado” significa que un tercero verificó algunos detalles de la empresa. Ninguno prueba tu parte. Nuestra [guía de investigación de proveedores](https://pepveri.com/es/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/find-reliable-auto-parts-suppliers/) cubre los controles que realmente importan.
 
 Alibaba también resuelve el problema de los pedidos pequeños a través de proveedores RTS (listos para enviar). Las MOQ pueden ser tan bajas como de 1 a 50 unidades, con envío en 7 a 15 días. Ésta es la forma más rápida de probar una pieza sin comprometerse con una ejecución de producción.
 
@@ -76,7 +79,7 @@ La brecha proviene de lo que falta. Sin equipo de ventas en inglés. No hay lice
 
 Esto es importante porque los compradores de repuestos no buscan por nombre de producto. Buscan por número OE. Al escribir un código OE, como el número de pastilla de freno Bosch, se obtienen listados coincidentes de un grupo examinado. Un solo clic abre una comparación en vivo del precio unitario, MOQ, condiciones de pago y tasa de disputas recientes.
 
-Los datos son útiles. En toda la plataforma, la tasa promedio de disputas es de alrededor del 2,9%. Los proveedores que llevan una etiqueta de auditoría de fábrica muestran tasas de disputas aproximadamente un 67% más bajas. Un listado con una puntuación de envío en 72 horas superior a 90 rara vez desaparece en "pedido aceptado, no enviado". Un comprador utilizó estos tres campos para eliminar cinco proveedores de su lista antes de enviar un solo mensaje. Para eso están los datos.
+Los datos son útiles. En toda la plataforma, la tasa promedio de disputas es de alrededor del 2,9%. Los proveedores que llevan una etiqueta de auditoría de fábrica muestran tasas de disputas aproximadamente un 67% más bajas. Un listado con una puntuación de envío en 72 horas superior a 90 rara vez desaparece en “pedido aceptado, no enviado”. Un comprador utilizó estos tres campos para eliminar cinco proveedores de su lista antes de enviar un solo mensaje. Para eso están los datos.
 
 ### Las tres barreras: idioma, pago, exportación
 
@@ -94,7 +97,7 @@ Para conocer la documentación de este paso, consulte nuestra [guía de importac
 
 Una feria comercial es el más lento y costoso de los canales de abastecimiento. También es la forma más rápida de saber quién fabrica realmente qué. Un catálogo le indica que existe un proveedor. Veinte minutos en un stand te dicen si conocen su producto.
 
-Automechanika Shanghai es la feria de autopartes más grande de Asia. La edición de 2025 atrajo a 7.465 expositores de 44 países y 253.691 visitantes profesionales de 190 países, un aumento del 14%. La superficie construida superó los 380.000 metros cuadrados. Sólo la sección de nuevas energías y conectividad inteligente cubrió casi 40.000 metros cuadrados con 651 expositores. La feria de 2026 se llevará a cabo del 2 al 5 de diciembre en el Centro Nacional de Convenciones y Exposiciones de Shanghai y se esperan alrededor de 7.600 expositores.
+Automechanika Shanghai es la feria de autopartes más grande de Asia. La edición de 2025 atrajo a 7.465 expositores de 44 países y 253.691 visitantes profesionales de 190 países, un aumento del 14%. La superficie construida superó los 380.000 metros cuadrados. Solo la sección de nuevas energías y conectividad inteligente cubrió casi 40.000 metros cuadrados con 651 expositores. La feria de 2026 se llevará a cabo del 2 al 5 de diciembre en el Centro Nacional de Convenciones y Exposiciones de Shanghai y se esperan alrededor de 7.600 expositores.
 
 ### Automechanika Shanghai y la Feria de Cantón en cifras
 
@@ -115,7 +118,7 @@ Un mercado local es el canal de abastecimiento más antiguo y sigue siendo el m�
 Los mercados ganan en tres ocasiones.
 
 - **Reemplazos urgentes.** Un cliente necesita una pieza esta semana, no dentro de 30 días.
-- **Piezas usadas y desmanteladas.** Los modelos de lujo y descatalogados a menudo sólo existen en el mercado de segunda mano.
+- **Piezas usadas y desmanteladas.** Los modelos de lujo y descatalogados a menudo solo existen en el mercado de segunda mano.
 - **Pequeños pedidos mixtos.** Una o diez piezas es normal aquí. Nadie pregunta sobre una tirada de producción.
 
 Los mercados pierden consistencia y papel. Es posible que un puesto no emita el certificado que su agente de aduanas desea. Los datos de compatibilidad suelen ser una afirmación verbal. Los precios varían entre visitas. Y es posible que el mercado mismo se haya reubicado: varios mercados de repuestos chinos famosos han cerrado o se han mudado en los últimos años. Confirma la dirección la semana que viajas, no el mes que planeas.
@@ -133,14 +136,14 @@ Utilice esta tabla como filtro, no como clasificación. La columna de la derecha
 | Ferias comerciales | Basado en cotización, sin descuento | Negociado en el acto | Ninguno, confianza construida en persona. | Mixtos, intérpretes comunes. | Seguimiento de proveedores | Piezas complejas, nuevas relaciones con proveedores |
 | Mercados locales | Mediano, basado en acciones | 1 pieza y más | Ninguno | Chino | Tú | Piezas urgentes, piezas usadas, pequeños lotes mixtos. |
 
-Saltan dos patrones. Alibaba y 1688 son las mismas fábricas con envoltorios diferentes. Las ferias comerciales y los mercados locales venden algo que Internet no puede vender: pruebas físicas. Un comprador que entiende eso deja de discutir sobre qué canal es "más barato" y comienza a relacionar los canales con las tareas.
+Saltan dos patrones. Alibaba y 1688 son las mismas fábricas con envoltorios diferentes. Las ferias comerciales y los mercados locales venden algo que Internet no puede vender: pruebas físicas. Un comprador que entiende eso deja de discutir sobre qué canal es “más barato” y comienza a relacionar los canales con las tareas.
 
 ## Los costos ocultos que cambian la respuesta
 
 El precio unitario es el número que todos cotizan y nadie hace un presupuesto. Otras cuatro líneas deciden el coste real.
 
 - **Samples.** Permita alrededor de $120 por proveedor, más flete. Tres proveedores significan tres muestras. Saltarse este paso es la forma en que un lote defectuoso llega a un contenedor.
-- **Agente o servicio de compras.** En 1688, espere una comisión del 5% al ​​8% por negociación, pago y control de calidad. Un servicio de compras transfronterizo puede cobrar entre un 5% y un 10% sólo por pagar en su nombre.
+- **Agente o servicio de compras.** En 1688, espere una comisión del 5% al ​​8% por negociación, pago y control de calidad. Un servicio de compras transfronterizo puede cobrar entre un 5% y un 10% solo por pagar en su nombre.
 - **Inspection.** Un cheque previo al envío cuesta unos cientos de dólares. Capta el intercambio de material que las muestras nunca revelan.
 - **Flete de consolidación y exportación.** 1688 vendedores realizan envíos a nivel nacional. Alguien debe recolectar, empaquetar y exportar. Los transportistas cobran por cada paso y los envíos no coordinados cuestan más.
 
@@ -250,8 +253,8 @@ Utilice la herramienta de comparación de 2025: verifique el número de OE, la t
 - [Clasificación y gestión de proveedores de autopartes después de la auditoría: estrategia AVL](https://pepveri.com/es/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/): clasifique y administre proveedores después de la auditoría.
 - [Auditoría de capacidad de fábrica de autopartes: ¿Puede su proveedor entregar su volumen?](https://pepveri.com/es/resources/sourcing-considerations/supplier-verification-factory-audit/factory-capacity-audit-auto-parts/): verifique que puedan entregar su volumen.
 - [Auditoría virtual de fábrica de autopartes: qué verificar sin visitar China](https://pepveri.com/es/resources/sourcing-considerations/supplier-verification-factory-audit/virtual-factory-audit-auto-parts/): verifique al proveedor sin volar.
-- [Ruedas forjadas versus ruedas fundidas: diferencias y abastecimiento de China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/forged-vs-cast-wheels-sourcing-china/): compare los canales de abastecimiento de ruedas.
-- [Piezas de automóvil de fibra de carbono versus fibra de vidrio: diferencias visuales y de calidad](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-vs-fiberglass-auto-parts-differences/): distinga el carbono de la fibra de vidrio.
+- [Ruedas forjadas frente a ruedas fundidas: diferencias y abastecimiento de China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/forged-vs-cast-wheels-sourcing-china/): compare los canales de abastecimiento de ruedas.
+- [Piezas de automóvil de fibra de carbono frente a fibra de vidrio: diferencias visuales y de calidad](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-vs-fiberglass-auto-parts-differences/): distinga el carbono de la fibra de vidrio.
 - [Piezas de automóvil de fibra de carbono: preimpregnado, laminado húmedo y carbón seco](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-auto-parts-prepreg-wet-layup-dry-carbon/): en qué se diferencian los tres procesos de carbono.
 - [Piezas de automóvil mecanizadas CNC: abastecimiento en China](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/cnc-machined-auto-parts-sourcing-china/): cómo obtener piezas mecanizadas personalizadas.
 - [Abastecimiento de repuestos para automóviles en China: niveles de calidad y errores](https://pepveri.com/es/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/): dónde se vende cada nivel.

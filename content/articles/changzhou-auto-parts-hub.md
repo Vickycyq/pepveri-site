@@ -1,7 +1,7 @@
 ---
-title: "Jiangsu Auto Parts Hub: Changzhou for Body Panels and Crash Parts"
-description: "Why Changzhou builds body panels, trims and crash replacement parts. Real OEM data, fitment rules and MOQ ranges for buyers sourcing car body parts in China."
-lead: "Why Changzhou builds body panels, trims and crash replacement parts. Real OEM data, fitment rules and MOQ ranges for buyers sourcing car body parts in China."
+title: "Changzhou Auto Parts Suppliers: Body Panels & Crash Parts"
+description: "Changzhou auto parts suppliers for body panels, trims and crash parts: real OEM data, fitment rules and MOQ ranges for buyers."
+lead: "Changzhou auto parts suppliers for body panels, trims and crash parts: real OEM data, fitment rules and MOQ ranges for buyers."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "China Auto Parts Sourcing Basics"

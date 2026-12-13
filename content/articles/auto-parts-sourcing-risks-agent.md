@@ -1,7 +1,7 @@
 ---
-title: "Common Risks Sourcing Auto Parts from Chinese Markets & How a Sourcing Agent Helps"
-description: "The real risks of sourcing auto parts from China — fake suppliers, bait-and-switch quality, payment fraud and counterfeit parts — and how a sourcing agent reduces each one."
-lead: "The real risks of sourcing auto parts from China — fake suppliers, bait-and-switch quality, payment fraud and counterfeit parts — and how a sourcing agent reduces each one."
+title: "Risks Sourcing Auto Parts from China: An Agent's Help"
+description: "Risks of sourcing auto parts from China: fake suppliers, bait-and-switch quality, payment fraud and counterfeits, and how an agent reduces each one."
+lead: "Risks of sourcing auto parts from China: fake suppliers, bait-and-switch quality, payment fraud and counterfeits, and how an agent reduces each one."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "China Auto Parts Sourcing Basics"

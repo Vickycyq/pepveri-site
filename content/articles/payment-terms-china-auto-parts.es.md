@@ -1,6 +1,6 @@
 ---
-title: "Condiciones de pago para pedidos de autopartes de China: T/T, L/C, depósito en garantía y riesgos comerciales"
-description: "¿T/T, L/C o depósito en garantía para pedidos de autopartes de China? Compare costos, velocidad y protección del comprador, y aprenda cómo evitar el fraude de pagos y BEC."
+title: "Condiciones de pago de proveedores chinos de autopartes"
+description: "Condiciones de pago de proveedores chinos: T/T, L/C y depósito en garantía comparados por coste, velocidad y protección, con medidas contra el fraude de pagos."
 lead: "¿T/T, L/C o depósito en garantía para pedidos de autopartes de China? Compare costos, velocidad y protección del comprador, y aprenda cómo evitar el fraude de pagos y BEC."
 layout: "article"
 category: "sourcing-considerations"
@@ -11,24 +11,27 @@ date: "2026-12-11"
 draft: false
 faqs:
   - q: "¿Cuáles son las condiciones de pago estándar para los pedidos de autopartes de China?"
-    a: "\"Un depósito del 30% y el 70% antes del envío es el valor predeterminado común. Una variante más segura es 30/40/30: depósito, pago después de la inspección y luego el saldo final antes del envío. Nunca pague el 100% por adelantado en un primer pedido\"."
+    a: "Un depósito del 30% con un 70% antes del envío es el valor predeterminado común. Una variante más segura es 30/40/30: depósito, pago después de la inspección y luego el saldo final antes del envío. Nunca pague el 100% por adelantado en un primer pedido."
   - q: "¿Es seguro T/T para pagarle a un proveedor chino?"
-    a: "\"La T/T en sí es confiable; la estructura es el riesgo. Una transferencia no se puede recuperar fácilmente. Protéjase con pagos por etapas, un hito de inspección y detalles bancarios verificados en lugar de depender únicamente del método\"."
+    a: "T/T en sí es confiable; la estructura es el riesgo. Un cable no se puede recuperar fácilmente. Protéjase con pagos por etapas, un hito de inspección y datos bancarios verificados en lugar de depender únicamente del método."
   - q: "¿Cuándo debo utilizar una carta de crédito?"
-    a: "\"Para pedidos grandes, normalmente superiores a 50.000 dólares, o cuando aún no se confía en el proveedor. Una carta de crédito cuesta aproximadamente entre un 0,5% y un 3% más las comisiones bancarias. Paga según documentos conformes, no según buena calidad\"."
+    a: "Para pedidos grandes, normalmente superiores a $50 000, o cuando aún no confías en el proveedor. Una carta de crédito cuesta aproximadamente entre un 0,5% y un 3% más las comisiones bancarias. Paga por documentos conformes, no por buena calidad."
   - q: "¿Qué es Trade Assurance y qué no cubre?"
-    a: "\"Es el servicio de depósito en garantía de Alibaba. Cubre calidad por debajo de las especificaciones acordadas, envíos tardíos y fraude de pago en pedidos de plataforma. No cubre calidad subjetiva, retrasos aduaneros o pagos fuera de plataforma, y ​​las reclamaciones deben presentarse en un plazo de unos 30 días\"."
+    a: "Es el servicio de depósito en garantía de Alibaba. Cubre calidad por debajo de las especificaciones acordadas, envíos tardíos y fraude de pago en pedidos de plataforma. No cubre calidad subjetiva, retrasos aduaneros ni pagos fuera de plataforma, y ​​las reclamaciones deben presentarse en un plazo aproximado de 30 días."
   - q: "¿Por qué mi transferencia bancaria llegó tarde?"
-    a: "\"Las transferencias SWIFT pueden pasar a través de bancos intermediarios, cada uno de los cuales deduce una tarifa, a menudo entre 15 y 50 dólares. Pregunte si la transferencia es OUR, BEN o SHA, porque eso decide quién absorbe esas deducciones\"."
+    a: "Las transferencias SWIFT pueden pasar a través de bancos intermediarios, cada uno de los cuales deduce una tarifa, a menudo entre 15 y 50 dólares. Pregunte si la transferencia es NUESTRA, BEN o SHA, porque eso decide quién absorbe esas deducciones."
   - q: "¿Qué debo hacer si un proveedor envía por correo electrónico nuevos datos bancarios?"
-    a: "\"Trátelo como un fraude hasta que se verifique. Llame al proveedor a un número de teléfono que ya tenga en el contrato o en una factura anterior. Nunca use un número en el correo electrónico y nunca apruebe un cambio solo por correo electrónico\"."
-  - q: "¿Debo pagar con Western Union o con criptomonedas?"
-    a: "\"No. Estos no ofrecen protección al comprador y son comunes en casos de fraude. En un caso de 2025 se perdieron 78.000 dólares debido a un pago de Western Union por motocicletas que nunca llegaron. Las criptomonedas tampoco son una ruta de solución legal en China\"."
-  - q: "¿Quién debería pagar las comisiones bancarias por un T/T?"
-    a: "\"Por lo general, el comprador paga los gastos de su propio banco y el beneficiario paga los suyos. Ese acuerdo se llama SHA y es el incumplimiento común. Aclare esto en el contrato para que el proveedor no reclame un pago atrasado\"."
-  - q: "¿Cómo hago para que el plazo de pago sea ejecutable?"
-    a: "\"Escriba la estructura exacta en la factura proforma: depósito, hito para cada saldo, nombre del beneficiario que coincida con la licencia comercial y el número PI en la nota de transferencia. Vincule el pago final a una inspección o una copia del conocimiento de embarque\"."
+    a: "Trátelo como fraude hasta que se verifique. Llame al proveedor a un número de teléfono que ya tenga en el contrato o en una factura anterior. Nunca utilice un número en el correo electrónico y nunca apruebe un cambio únicamente en el correo electrónico."
+  - q: "¿Debo pagar con Western Union o criptomoneda?"
+    a: "No. Estos no ofrecen protección al comprador y son comunes en casos de fraude. En un caso de 2025 se perdieron 78.000 dólares debido a un pago de Western Union por motocicletas que nunca llegaron. Las criptomonedas tampoco son una vía de solución legal en China."
+  - q: "¿Quién debe pagar las comisiones bancarias en un T/T?"
+    a: "Normalmente el comprador paga los gastos de su propio banco y el beneficiario paga los suyos. Ese acuerdo se llama SHA y es el valor predeterminado común. Clarificarlo en el contrato para que el proveedor no reclame un pago atrasado."
+  - q: "¿Cómo hago exigible el plazo de pago?"
+    a: "Escriba la estructura exacta en la factura proforma: depósito, hito para cada saldo, nombre del beneficiario que coincida con la licencia comercial y el número PI en la nota de transferencia. Vincule el pago final a una inspección o una copia del conocimiento de embarque."
+
 ---
+
+
 
 Un comprador recibió un correo electrónico a mitad de un pedido de autopartes. Provenía de la dirección de su proveedor, en el mismo hilo, con la misma firma. El mensaje decía que la fábrica había cambiado de banco y le pedían que pagara el saldo a una cuenta nueva. Giró 34.000 dólares. El día de la entrega, el verdadero proveedor preguntó dónde estaba el dinero.
 
@@ -61,7 +64,7 @@ La mayoría de los pedidos de autopartes de China utilizan uno de cuatro método
 | Cable T/T | $ 20 a 50 más diferencial de divisas | 1 a 3 días | Ninguno incorporado | La mayoría de los pedidos pequeños y medianos |
 | L/C a la vista | 0,5 a 3 % más tarifas de entre 500 y 1 500 dólares | 5 a 10 días | Fuerte si los documentos son correctos | Pedidos superiores a unos 50.000 dólares |
 | Depósito en garantía o garantía comercial | 2-3%, generalmente pagado por el vendedor | Instantáneo para configurar | Reglas de la plataforma, ventana de reclamo corta | Primeros pedidos y muestras. |
-| colección D/P | Comisiones bancarias más riesgo de carga | Varía | Moderado, los bienes pueden quedar varados | Sólo relaciones establecidas |
+| colección D/P | Comisiones bancarias más riesgo de carga | Varía | Moderado, los bienes pueden quedar varados | Solo relaciones establecidas |
 
 La protección del pago no es lo mismo que la calidad del producto. Una carta de crédito paga cuando los documentos coinciden. Un servicio de depósito en garantía sigue las reglas de la plataforma. Ninguno de los dos prueba que la pieza se ajuste a su automóvil. Nuestra [guía de verificación de pedidos al por mayor](https://pepveri.com/es/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) cubre los controles que protegen la calidad.
 
@@ -111,7 +114,7 @@ El costo es real. Los bancos suelen cobrar entre el 0,5% y el 3% del valor del p
 
 ### Por qué una carta de crédito aún puede fallarle
 
-Una carta de crédito verifica documentos, no mercancías. El proveedor puede presentar la documentación perfecta por una pieza defectuosa. Peor aún, una pequeña discrepancia puede detener un pago legítimo. Un exportador realizó envíos desde Shanghai mientras que la carta de crédito requería el "puerto de Shanghai". El banco rechazó los documentos. Los productos llegaron, pero el pago se detuvo.
+Una carta de crédito verifica documentos, no mercancías. El proveedor puede presentar la documentación perfecta por una pieza defectuosa. Peor aún, una pequeña discrepancia puede detener un pago legítimo. Un exportador realizó envíos desde Shanghai mientras que la carta de crédito requería el “puerto de Shanghai”. El banco rechazó los documentos. Los productos llegaron, pero el pago se detuvo.
 
 Antes de abrir una carta de crédito, haga que un especialista en documentos revise el texto. Indique los documentos exactos, la última fecha de envío y la descripción de la mercancía. Si el proveedor no puede hacer coincidir esos campos, el banco no protegerá a ninguna de las partes.
 
@@ -140,7 +143,7 @@ La escala es difícil de ignorar. El Centro de Denuncias de Delitos en Internet 
 - Una cuenta se ve comprometida mediante phishing o un dominio similar.
 - El atacante lee el hilo y descubre quién aprueba los pagos.
 - Una regla de reenvío oculta las respuestas del proveedor real.
-- Llega un mensaje al hilo real con "datos bancarios actualizados".
+- Llega un mensaje al hilo real con “datos bancarios actualizados”.
 - La transferencia va a una cuenta controlada por el estafador.
 
 Una empresa comercial japonesa perdió 78.000 dólares en 2025 después de que un proveedor ofreciera motocicletas muy por debajo del mercado y solicitara Western Union. En otro caso, un equipo de finanzas transfirió 340.000 dólares a una nueva cuenta que aparecía en un hilo de facturas auténticas. Los mensajes escritos por IA y las voces clonadas ahora hacen que estas solicitudes sean más difíciles de detectar.
@@ -181,7 +184,7 @@ Haga coincidir el método con el tamaño del pedido y la etapa de la relación. 
 | Nuevo proveedor, documentos poco claros | Depósito en garantía o pausa | No te conectes con la incertidumbre |
 | Cualquier cuenta bancaria modificada | Espera y vuelve a llamar | Verificar antes de cualquier pago |
 
-Para el típico pedido mixto de autopartes, el equilibrio práctico es un T/T bien estructurado con derecho de inspección. Los métodos baratos necesitan una estructura sólida. Los métodos costosos compran protección que sólo funciona si la documentación es correcta.
+Para el típico pedido mixto de autopartes, el equilibrio práctico es un T/T bien estructurado con derecho de inspección. Los métodos baratos necesitan una estructura sólida. Los métodos costosos compran protección que solo funciona si la documentación es correcta.
 
 ## Preguntas frecuentes
 

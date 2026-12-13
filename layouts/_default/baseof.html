@@ -97,7 +97,21 @@
     {{ $site := dict "@type" "WebSite" "@id" (printf "%s#website" (site.BaseURL | strings.TrimSuffix "/"))
         "name" site.Title "url" site.BaseURL "publisher" (dict "@id" (printf "%s#organization" (site.BaseURL | strings.TrimSuffix "/")))
         "inLanguage" .Language.Lang }}
-    <script type="application/ld+json">{{ (dict "@context" "https://schema.org" "@graph" (slice $org $site $web)) | jsonify | safeJS }}</script>
+    {{ $graph := slice $org $site $web }}
+    {{/* Topic hubs carry their own intro + FAQ; give them matching structured data. */}}
+    {{ if and (eq .Params.layout "hub") .Params.faqs }}
+      {{ $faqs := slice }}
+      {{ range .Params.faqs }}
+        {{ $faqs = $faqs | append (dict "@type" "Question" "name" .q "acceptedAnswer" (dict "@type" "Answer" "text" .a)) }}
+      {{ end }}
+      {{ $graph = $graph | append (dict "@type" "FAQPage" "@id" (printf "%s#faq" (strings.TrimSuffix "/" .Permalink)) "mainEntity" $faqs) }}
+      {{ $graph = $graph | append (dict "@type" "BreadcrumbList" "@id" (printf "%s#breadcrumb" (strings.TrimSuffix "/" .Permalink))
+          "itemListElement" (slice
+            (dict "@type" "ListItem" "position" 1 "name" (T "nav.home") "item" (absURL "/"))
+            (dict "@type" "ListItem" "position" 2 "name" (T "nav.resources") "item" (absLangURL "resources/"))
+            (dict "@type" "ListItem" "position" 3 "name" .Title "item" .Permalink))) }}
+    {{ end }}
+    <script type="application/ld+json">{{ (dict "@context" "https://schema.org" "@graph" $graph) | jsonify | safeJS }}</script>
   {{ else if .IsHome }}
     {{ $org := dict "@type" "Organization" "@id" (printf "%s#organization" (site.BaseURL | strings.TrimSuffix "/"))
         "name" site.Params.brand "url" site.BaseURL
