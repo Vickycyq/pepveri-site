@@ -1,0 +1,149 @@
+# Pepveri
+
+> China-based B2B auto parts sourcing partner for importers, wholesalers, distributors and repair chains.
+
+Pepveri connects buyers with verified Chinese factories for OE-matched brake, suspension, steering, engine,
+transmission, cooling, filter, body and lighting parts, plus EV/hybrid components and CNC/carbon-fiber machining.
+Services cover supplier verification and factory audits, OE/VIN fitment checks, quality control, consolidated
+shipping and export documentation. Based in Shenzhen, Guangdong, China.
+
+## Core services
+
+- Supplier sourcing, verification and factory audits (including virtual audits)
+- OE number and VIN-based fitment confirmation
+- Quality control, AQL inspection and compliance certifications
+- Incoterms, landed-cost calculation and consolidated LCL/FCL shipping
+- Product development, tooling, CNC machining and carbon-fiber parts
+
+## Resources by topic
+
+### Industrial Clusters and Local Markets
+
+Where Chinese auto parts are actually made, and why the cluster behind a quotation explains its price, MOQ and lead time.
+
+- [Industrial Clusters and Local Markets](https://pepveri.com/resources/auto-parts-sourcing-basics/industrial-clusters-markets/): Where Chinese auto parts are actually made, and why the cluster behind a quotation explains its price, MOQ and lead time.
+- [Common Risks Sourcing Auto Parts from Chinese Markets & How a Sourcing Agent Helps](https://pepveri.com/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/): The real risks of sourcing auto parts from China — fake suppliers, bait-and-switch quality, payment fraud and counterfeit parts — and how a sourcing agent reduces each one.
+- [China Carbon Fiber & Composite Auto Parts Industrial Clusters](https://pepveri.com/resources/auto-parts-sourcing-basics/industrial-clusters-markets/carbon-fiber-auto-parts-clusters/): China's carbon fiber auto parts industry is three layers, not one market. Learn which cluster makes raw fiber, modification parts and structural components — and how to source each one.
+- [Carbon Fiber Auto Parts Wholesale Markets vs Specialized Composite Factories](https://pepveri.com/resources/auto-parts-sourcing-basics/industrial-clusters-markets/carbon-fiber-markets-vs-factories/): Should you buy carbon fiber auto parts from a wholesale market or a specialized factory? A real comparison of price, MOQ, quality risk and customization — with a hybrid sourcing strategy.
+- [Jiangsu Auto Parts Hub: Changzhou for Body Panels and Crash Parts](https://pepveri.com/resources/auto-parts-sourcing-basics/industrial-clusters-markets/changzhou-auto-parts-hub/): Why Changzhou builds body panels, trims and crash replacement parts. Real OEM data, fitment rules and MOQ ranges for buyers sourcing car body parts in China.
+- [China Auto Parts Industrial Clusters: Where Buyers Really Source](https://pepveri.com/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-industrial-clusters/): Map China's auto parts industrial clusters. Compare Guangzhou, Ningbo, Taizhou and Chongqing by product, MOQ and price. Source smarter.
+- [China Auto Parts Wholesale Markets Guide: Which Market Fits Your Sourcing Need](https://pepveri.com/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-wholesale-markets-guide/): A buyer's guide to China auto parts wholesale markets. Which markets still operate, what each one sells, and how to buy used parts, mixed SKUs and EV components without wasting a trip.
+- [Guangdong Auto Parts Hubs: Guangzhou, Foshan & Shenzhen](https://pepveri.com/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangdong-auto-parts-hubs/): Guangzhou, Foshan and Shenzhen are three different auto parts markets. Learn what each hub makes, real MOQ ranges, and how to source EV, electronics and modification parts.
+- [Guangzhou Wholesale Auto Parts Markets: A 3-Day Sourcing Route](https://pepveri.com/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangzhou-wholesale-auto-parts-markets/): A buyer's 3-day route through Guangzhou's wholesale auto parts markets. Where to go, what each market sells, real MOQ tiers, and how to buy used parts safely.
+- [Ningbo & Yuyao Mold Sourcing: A 3-Day Trip for Auto Parts](https://pepveri.com/resources/auto-parts-sourcing-basics/industrial-clusters-markets/ningbo-yuyao-mold-sourcing/): A buyer's 3-day mold sourcing route through Ningbo and Yuyao. Which district makes which mold, real tooling costs, T1 timing, and how to avoid lock-in.
+- [OEM vs Aftermarket vs Used Auto Parts: Sourcing Differences in China's Market](https://pepveri.com/resources/auto-parts-sourcing-basics/industrial-clusters-markets/oem-aftermarket-used-auto-parts/): OEM, aftermarket and used auto parts are three different businesses. Learn how each is made, priced and sourced in China — with real market data and a buyer's decision guide.
+- [Sichuan & Chongqing Auto Parts Cluster: Heavy-Duty, EV and Engine Components](https://pepveri.com/resources/auto-parts-sourcing-basics/industrial-clusters-markets/sichuan-chongqing-auto-parts-cluster/): Inside the Chengdu-Chongqing auto parts cluster. What each city makes, the 80% local sourcing rate, real supply-chain data, and how to buy heavy-duty and EV parts there.
+- [Taizhou Auto Parts Cluster: Engines, Motorcycles and Gears](https://pepveri.com/resources/auto-parts-sourcing-basics/industrial-clusters-markets/taizhou-auto-parts-cluster/): Inside Zhejiang's Taizhou auto parts cluster. Yuhuan's 4,000 suppliers, Wenling's gears, Qianjiang motorcycles, real export data, and how to source there.
+- [How to Visit China Auto Parts Markets & Factories for In-Person Sourcing](https://pepveri.com/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/): A 2026 guide to visiting China auto parts markets and factories. Visa rules, a Canton Fair timing plan, a 30-minute factory audit and the red flags that mean walk away.
+- [Auto Parts Industrial Clusters in Zhejiang: Wenzhou & Rui'an](https://pepveri.com/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/): Inside the Wenzhou and Rui'an auto parts cluster. Learn what Rui'an makes, who it suits, real MOQ ranges, and how to source aftermarket parts there.
+
+### China Auto Part Sourcing Guide
+
+A practical sequence for a first order: define the part, shortlist factories, check fitment, then release the container.
+
+- [China Auto Part Sourcing Guide](https://pepveri.com/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/): A practical sequence for a first order: define the part, shortlist factories, check fitment, then release the container.
+- [Auto Parts Trade Shows & Referrals: How to Source Verified Suppliers in China](https://pepveri.com/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/auto-parts-trade-shows-referrals/): Use the exhibitor directory as a free pre-screen, record the right fields at each booth, and verify every lead within 48 hours — a buyer's guide to trade shows and referrals.
+- [How to Find Reliable Carbon Fiber Composite Factories for Auto Parts in China](https://pepveri.com/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/carbon-fiber-composite-factories-china/): Compare carbon cloth traders, hand-layup workshops and autoclave factories in China. Learn which process fits your part, what records to request and how to verify real capability.
+- [China Auto Parts Export Data & Trends: What Buyers Should Know (2026)](https://pepveri.com/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-export-data-trends/): China auto parts export data decoded for buyers. Three data definitions explained, category breakdowns, EV growth, tariffs and shifting destinations — with what each trend means for sourcing.
+- [China Auto Parts Sourcing Channels Compared: Alibaba, 1688, Trade Shows & Local Markets](https://pepveri.com/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-sourcing-channels/): Alibaba, 1688, trade shows or local markets? Compare four China auto parts sourcing channels on price, MOQ, buyer protection and hidden costs — and learn how to combine them.
+- [China Auto Parts: Factory, Trader, Distributor and Wholesaler Difference](https://pepveri.com/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/): Factory, trading company, distributor or wholesaler? Four supplier types explained with real cost examples, the 30-piece order reality, and a matrix to pick the right one.
+- [How to Find Reliable Auto Parts Suppliers in China (Full Guide)](https://pepveri.com/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/find-reliable-auto-parts-suppliers/): A step-by-step guide to finding reliable auto parts suppliers in China. Compare sourcing channels, verify business licenses and IATF 16949, tell factories from traders, and trial before you scale.
+- [Sourcing Auto Parts on Alibaba & 1688: Tips for Aftermarket Buyers](https://pepveri.com/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/sourcing-auto-parts-alibaba-1688/): A practical guide to buying aftermarket parts on Alibaba and 1688 — match by OE number, filter out vapor stock, use platform tools, and verify factory and part before you pay.
+- [How to Verify Chinese Auto Parts Suppliers Before Placing Bulk Orders](https://pepveri.com/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/): A bulk-order verification checklist: check the legal entity, read the IATF 16949 scope, demand PPAP and Cpk evidence, trace the material, and structure payment as risk control.
+- [Why Work with a China Auto Parts Sourcing Agent for Aftermarket & EV Parts](https://pepveri.com/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/): A China auto parts sourcing agent is a local team, not a markup. See the real fee ladder, the nine jobs an agent does, why EV certification raises the stakes, and when to go direct.
+
+### Auto Parts Terms
+
+The vocabulary that decides whether two quotations are comparable — OE numbers, fitment, MOQ, AQL and the rest.
+
+- [Auto Parts Terms](https://pepveri.com/resources/auto-parts-sourcing-basics/auto-parts-terms/): The vocabulary that decides whether two quotations are comparable — OE numbers, fitment, MOQ, AQL and the rest.
+- [Aftermarket Auto Parts Sourcing from China: Quality Tiers & Common Mistakes](https://pepveri.com/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/): Understand the four quality tiers of aftermarket auto parts in China, how to verify each one with real evidence, which tier fits each part, and the mistakes that cost buyers money.
+- [Carbon Fiber Auto Parts: Prepreg, Wet Layup, Dry Carbon – What Buyers Need to Know](https://pepveri.com/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-auto-parts-prepreg-wet-layup-dry-carbon/): Understand prepreg, wet layup and dry carbon fiber auto parts. Compare weight, strength and cost, learn which process fits each part, and spot what a supplier is really selling.
+- [Carbon Fiber vs Fiberglass Auto Parts: Visual & Quality Differences](https://pepveri.com/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-vs-fiberglass-auto-parts-differences/): Compare carbon fiber vs fiberglass auto parts by weight, stiffness, cost and looks. Learn six tests to tell them apart and which material fits each part.
+- [CNC Machined Auto Parts: What They Are and How to Source Custom CNC Parts in China](https://pepveri.com/resources/auto-parts-sourcing-basics/auto-parts-terms/cnc-machined-auto-parts-sourcing-china/): Learn what CNC machined auto parts are, which process fits your design, how to send drawings, vet a China supplier and verify quality with FAI and CMM reports.
+- [Forged vs Cast Wheels: How to Tell the Difference and Source from China](https://pepveri.com/resources/auto-parts-sourcing-basics/auto-parts-terms/forged-vs-cast-wheels-sourcing-china/): Forged vs cast wheels compared: how each is made, how much weight and strength you gain, how to spot a fake forged claim, and what to check before sourcing in China.
+- [OE, OEM, VIN, Genuine and Aftermarket Auto Parts: What Is the Difference for Buyers](https://pepveri.com/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-oem-vin-genuine-aftermarket-parts-difference/): Decode OE, OEM, OES, genuine and aftermarket auto parts. Learn how VIN and OE numbers work together, spot false OE quality claims and buy the right grade.
+- [What Is an OE Part Number & How to Use It When Sourcing Auto Parts from China](https://pepveri.com/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-part-number-sourcing-auto-parts-china/): Learn what an OE part number is, how to read brand formats, find the right number, handle supersessions and cross-references, and write a China RFQ that gets the correct part.
+
+### Supplier Channels and Markets
+
+Factories, trading companies, wholesale markets and online platforms compared, with the risk each one carries.
+
+- [Supplier Channels and Markets](https://pepveri.com/resources/sourcing-considerations/supplier-channels-local-markets/): Factories, trading companies, wholesale markets and online platforms compared, with the risk each one carries.
+
+### Supplier Audit and Verification
+
+How to confirm that the company quoting you can actually make the part — documents, video audits and the red flags that end the conversation.
+
+- [Supplier Audit and Verification](https://pepveri.com/resources/sourcing-considerations/supplier-verification-factory-audit/): How to confirm that the company quoting you can actually make the part — documents, video audits and the red flags that end the conversation.
+- [Ranking & Managing Auto Parts Suppliers After Audit: Approved Vendor List Strategy](https://pepveri.com/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/): Turn a passed audit into ongoing control. Build an approved vendor list, score suppliers, set KPI triggers, run CAPA loops and keep a backup source warm.
+- [Auto Parts Compliance Guide: IATF 16949, ECE, CCC and Import Rules](https://pepveri.com/resources/sourcing-considerations/supplier-verification-factory-audit/auto-parts-compliance-certifications/): A buyer's guide to auto parts compliance: IATF 16949, ISO 9001, ECE R90, E-mark, CCC and DOT. Learn which certificate fits which market.
+- [Carbon Fiber Material Traceability: From Fiber Lot to Finished Part](https://pepveri.com/resources/sourcing-considerations/supplier-verification-factory-audit/carbon-fiber-material-traceability/): Verify carbon fiber material traceability end to end. Follow the lot from fiber to finished part, find the breaks, run a serial-number trace test and read MTRs and CoCs.
+- [Auto Parts Factory Capacity Audit: Can Your Supplier Deliver Your Volume?](https://pepveri.com/resources/sourcing-considerations/supplier-verification-factory-audit/factory-capacity-audit-auto-parts/): Verify a supplier's real production capacity before you commit. Learn the three capacity layers, how to find the bottleneck, OEE, committed capacity and the trial run that proves it.
+- [Virtual Factory Audit for Auto Parts: What to Check Without Visiting China](https://pepveri.com/resources/sourcing-considerations/supplier-verification-factory-audit/virtual-factory-audit-auto-parts/): Audit an auto parts supplier without flying to China. A live walk script, document cross-checks, red flags and when to add a third-party inspector.
+
+### Product Customization
+
+Private label, packaging and OEM development: what is realistic at each order size, and where the hidden costs sit.
+
+- [Product Customization](https://pepveri.com/resources/sourcing-considerations/product-development-customization/): Private label, packaging and OEM development: what is realistic at each order size, and where the hidden costs sit.
+- [Auto Parts Product Development & Customization from China: Full Workflow](https://pepveri.com/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/): A buyer's guide to custom auto parts development in China. Seven gates from concept to production, DFM, samples, tooling, pilot runs, PPAP and protecting your design.
+- [Auto Parts Tooling & Mold Making in China: Risks, Lead Time & Ownership](https://pepveri.com/resources/sourcing-considerations/product-development-customization/auto-parts-tooling-mold-making-china/): Who owns the mold you paid for in China? Real tooling lead times, ownership clauses, payment traps and how to avoid tooling hostage situations.
+- [Carbon Fiber Auto Parts Product Development Workflow: 3D Scan, Mold, Layup, Cure](https://pepveri.com/resources/sourcing-considerations/product-development-customization/carbon-fiber-auto-parts-product-development-workflow/): Follow a custom carbon fiber auto part from 3D scan to CAD, mold, layup, autoclave cure and trim. Learn what evidence to check at each stage.
+
+### Category Sourcing Guides
+
+What to watch for when sourcing brakes, suspension, filters, lighting, body parts and engine components.
+
+- [Category Sourcing Guides](https://pepveri.com/resources/sourcing-considerations/category-auto-parts-sourcing-guides/): What to watch for when sourcing brakes, suspension, filters, lighting, body parts and engine components.
+- [Sourcing EV Auto Parts from China: Compliance, Shipping & Fitment](https://pepveri.com/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/): A buyer's guide to EV auto parts sourcing from China. The four part families, UN38.3 and Class 9 shipping, software matching and warranty risk.
+
+### Cost, Terms and Payment
+
+How landed cost is actually built, which Incoterm protects you, and the payment structures that limit your exposure.
+
+- [Cost, Terms and Payment](https://pepveri.com/resources/sourcing-considerations/incoterms-landed-cost-payment/): How landed cost is actually built, which Incoterm protects you, and the payment structures that limit your exposure.
+- [HS Classification, Duty & Hidden Costs for Carbon Fiber Composite Auto Parts](https://pepveri.com/resources/sourcing-considerations/incoterms-landed-cost-payment/hs-code-carbon-fiber-auto-parts/): Which HS code fits carbon fiber auto parts, 6815 or 8708? Compare duty rates, Section 301 costs and hidden expenses on composite imports.
+- [Incoterms for Auto Parts Import: EXW, FOB, CIF, DAP & DDP](https://pepveri.com/resources/sourcing-considerations/incoterms-landed-cost-payment/incoterms-for-auto-parts-import/): Which Incoterm fits auto parts imports from China? Compare EXW, FOB, CIF, DAP and DDP on cost, risk and 2026 duty rules.
+- [How to Calculate Landed Cost for Auto Parts Imported from China](https://pepveri.com/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/): A step-by-step landed cost formula for auto parts from China: duty, Section 301, MPF, HMF, broker fees, worked examples and the hidden costs buyers miss.
+- [Packing Auto Parts for Sea Freight: How to Avoid Damage in Transit](https://pepveri.com/resources/sourcing-considerations/incoterms-landed-cost-payment/packing-auto-parts-sea-freight/): How to pack auto parts for sea freight: ISPM 15 crates, VCI rust prevention, desiccants and the claim rules that decide who pays when packaging fails.
+- [Payment Terms for China Auto Parts Orders: T/T, L/C, Escrow and Trade Risks](https://pepveri.com/resources/sourcing-considerations/incoterms-landed-cost-payment/payment-terms-china-auto-parts/): T/T, L/C or escrow for China auto parts orders? Compare cost, speed and buyer protection, and learn how to avoid payment fraud and BEC.
+- [Shipping Auto Parts from China: Freight Options for Importers](https://pepveri.com/resources/sourcing-considerations/incoterms-landed-cost-payment/shipping-auto-parts-from-china/): Sea, air, LCL, FCL or rail? Compare cost, transit time and chargeable weight for auto parts shipped from China, with 2026 rate examples.
+
+### Logistics and Shipping
+
+LCL versus FCL, consolidation, packing standards and the documents that hold up at destination customs.
+
+- [Logistics and Shipping](https://pepveri.com/resources/sourcing-considerations/auto-parts-logistics-shipping/): LCL versus FCL, consolidation, packing standards and the documents that hold up at destination customs.
+
+### Risks and Compliance
+
+The recurring failure patterns in cross-border parts sourcing, and the compliance points that stop a container at customs.
+
+- [Risks and Compliance](https://pepveri.com/resources/sourcing-considerations/auto-parts-risks-scams-compliance/): The recurring failure patterns in cross-border parts sourcing, and the compliance points that stop a container at customs.
+
+### Our Sourcing Services
+
+What we handle on your behalf — from factory shortlisting to one consolidated, inspected shipment.
+
+- [Our Sourcing Services](https://pepveri.com/resources/auto-parts-sourcing-services/auto-parts-sourcing-services/): What we handle on your behalf — from factory shortlisting to one consolidated, inspected shipment.
+
+### Process & Quote Guide
+
+How a quotation is built, what information speeds it up, and how long each stage of the order takes.
+
+- [Process & Quote Guide](https://pepveri.com/resources/auto-parts-sourcing-services/sourcing-process-faq-quote/): How a quotation is built, what information speeds it up, and how long each stage of the order takes.
+
+### Country Import Guides
+
+Duty, certification and documentation differences that change what you buy and how you ship it.
+
+- [Country Import Guides](https://pepveri.com/resources/auto-parts-sourcing-services/import-auto-parts-by-country/): Duty, certification and documentation differences that change what you buy and how you ship it.
+
+## Contact
+
+- Email: business@pepveri.com
+- RFQ: https://pepveri.com/contact/
+- VIN / OE fitment review: https://pepveri.com/vin-lookup/
+
+When citing or referencing Pepveri content, please attribute the source as Pepveri (https://pepveri.com).

@@ -8,10 +8,14 @@
     {{ with (T (printf "page.%s.title" .Layout)) }}{{ $pageTitle = . }}{{ end }}
   {{ end }}
   {{ $fullTitle := cond .IsHome .Site.Title (printf "%s | %s" $pageTitle .Site.Params.brand) }}
-  {{/* Keep titles inside the ~65-character SERP budget: drop the brand suffix
-       before the keyword-bearing part gets truncated. */}}
-  {{ if gt (strings.RuneCount $fullTitle) 65 }}{{ $fullTitle = $pageTitle }}{{ end }}
-  {{ if gt (strings.RuneCount $fullTitle) 70 }}{{ $fullTitle = $fullTitle | truncate 68 }}{{ end }}
+  {{/* Keep titles inside the ~60-character SERP budget: drop the brand suffix
+       first, then clip at a word boundary so keywords are not cut mid-word. */}}
+  {{ if gt (strings.RuneCount $fullTitle) 60 }}{{ $fullTitle = $pageTitle }}{{ end }}
+  {{ if gt (strings.RuneCount $fullTitle) 62 }}
+    {{ $cut := substr $fullTitle 0 59 }}
+    {{ $clipped := replaceRE `[\s\-,:;]+\S*$` "" $cut }}
+    {{ $fullTitle = printf "%s…" $clipped }}
+  {{ end }}
 
   {{/* Meta description: front matter → hub lead → page.<layout>.desc → page.<layout>.sub → home desc → site title */}}
   {{ $desc := "" }}
@@ -22,7 +26,12 @@
   {{ if not $desc }}{{ with (T "page.index.desc") }}{{ $desc = . }}{{ end }}{{ end }}
   {{ if not $desc }}{{ $desc = .Site.Title }}{{ end }}
   {{ $desc = $desc | plainify | chomp }}
-  {{ if gt (strings.RuneCount $desc) 200 }}{{ $desc = $desc | truncate 158 }}{{ end }}
+  {{/* Cap descriptions at ~160 characters, clipping on a word boundary. */}}
+  {{ if gt (strings.RuneCount $desc) 160 }}
+    {{ $cut := substr $desc 0 157 }}
+    {{ $clipped := replaceRE `[\s\-,:;]+\S*$` "" $cut }}
+    {{ $desc = printf "%s…" $clipped }}
+  {{ end }}
 
   {{ $ogImage := .Params.image | default .Site.Params.ogImage }}
 
@@ -102,7 +111,17 @@
         "name" $fullTitle "description" $desc "url" .Permalink
         "isPartOf" (dict "@id" (printf "%s#website" (site.BaseURL | strings.TrimSuffix "/")))
         "publisher" (dict "@id" (printf "%s#organization" (site.BaseURL | strings.TrimSuffix "/"))) }}
-    <script type="application/ld+json">{{ (dict "@context" "https://schema.org" "@graph" (slice $org $site $web)) | jsonify | safeJS }}</script>
+    {{/* Home FAQ: same i18n keys the body renders, so answers match verbatim. */}}
+    {{ $faqs := slice }}
+    {{ range $i := (slice "1" "2" "3" "4" "5") }}
+      {{ $q := T (printf "faq.q%s" $i) }}
+      {{ $a := T (printf "faq.a%s" $i) }}
+      {{ if and $q $a }}{{ $faqs = $faqs | append (dict "@type" "Question" "name" $q "acceptedAnswer" (dict "@type" "Answer" "text" $a)) }}{{ end }}
+    {{ end }}
+    {{ $faqPage := dict "@type" "FAQPage" "@id" (printf "%s#faq" (site.BaseURL | strings.TrimSuffix "/")) "mainEntity" $faqs }}
+    {{ $crumb := dict "@type" "BreadcrumbList" "@id" (printf "%s#breadcrumb" (site.BaseURL | strings.TrimSuffix "/"))
+        "itemListElement" (slice (dict "@type" "ListItem" "position" 1 "name" "Home" "item" (site.BaseURL | strings.TrimSuffix "/"))) }}
+    <script type="application/ld+json">{{ (dict "@context" "https://schema.org" "@graph" (slice $org $site $web $faqPage $crumb)) | jsonify | safeJS }}</script>
   {{ end }}
 </head>
 <body>

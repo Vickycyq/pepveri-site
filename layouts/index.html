@@ -109,6 +109,26 @@
     {{ partial "svc-rows.html" . }}
   </section>
 
+{{/* ---------- TOPIC GUIDES (thematic internal links) ---------- */}}
+{{ $guides := where site.RegularPages "Section" "hubs" }}
+{{ $guides = sort $guides "Weight" }}
+<section class="section section--alt" id="guides">
+  <div class="container">
+    {{ partial "section-head.html" (dict "eyebrow" "nav.resources" "title" "page.resources.title" "sub" "page.resources.sub") }}
+    <div class="cat-grid">
+      {{ range first 8 $guides }}
+      <article class="cat-card reveal">
+        <div class="cat-body">
+          <h3><a href="{{ .Permalink }}">{{ .Title }}</a></h3>
+          <p>{{ with .Params.lead }}{{ . | plainify }}{{ else }}{{ .Description }}{{ end }}</p>
+          <a class="cat-link" href="{{ .Permalink }}">{{ T "hub.guide" }} <span class="ar">→</span></a>
+        </div>
+      </article>
+      {{ end }}
+    </div>
+  </div>
+</section>
+
 {{/* ---------- PROCESS ---------- */}}
 <section class="section section--deep">
   <div class="container">

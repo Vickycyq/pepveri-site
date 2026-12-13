@@ -1,0 +1,11 @@
+/llms.txt
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+
+/llms-full.txt
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+
+/.well-known/llms.txt
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
