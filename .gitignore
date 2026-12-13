@@ -5,6 +5,9 @@
 .hugo_build.lock
 /resources/_gen/
 
+# Cloudflare wrangler cache
+.wrangler/
+
 # WorkBuddy internal markers
 .wbapp_*.genie
 .workbuddy/
