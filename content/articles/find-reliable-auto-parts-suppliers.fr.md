@@ -1,7 +1,7 @@
 ---
-title: "Comment trouver des fournisseurs de pièces automobiles fiables en Chine (Guide complet)"
-description: "Un guide étape par étape pour trouver des fournisseurs de pièces automobiles fiables en Chine. Comparez les canaux d'approvisionnement, vérifiez les licences commerciales et l'IATF 16949, informez les usines des commerçants et testez avant de vous développer."
-lead: "Un guide étape par étape pour trouver des fournisseurs de pièces automobiles fiables en Chine. Comparez les canaux d'approvisionnement, vérifiez les licences commerciales et l'IATF 16949, informez les usines des commerçants et testez avant de vous développer."
+title: "Fournisseurs fiables pièces auto chine"
+description: "Comment trouver des fournisseurs fiables de pièces automobiles en Chine : plateformes, vérification juridique, échantillons et commandes d'essai."
+lead: "Comment trouver des fournisseurs fiables de pièces automobiles en Chine : plateformes, vérification juridique, échantillons et commandes d'essai."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Bases de l’approvisionnement en pièces automobiles en Chine"
@@ -10,22 +10,22 @@ weight: 10
 date: "2026-12-11"
 draft: false
 faqs:
-  - q: "Comment trouver des fournisseurs de pièces automobiles fiables en Chine ?"
-    a: "Commencez par une spécification claire des pièces, puis recherchez les canaux vérifiés : Alibaba, Made-in-China, Global Sources et salons professionnels. Créez une liste restreinte de trois à cinq. Vérifiez ensuite chacun indépendamment. Trouver un nom est une découverte ; confirmer qu'il est réel est une vérification."
-  - q: "« Alibaba Gold Supplier est-il suffisant pour faire confiance à un fournisseur ?"
-    a: "Non. Gold Supplier est un abonnement payant, pas une garantie de qualité. Le badge coûte environ 3 000 à 6 000 dollars par an. Vérifiez le statut du fournisseur vérifié, les limites de l'assurance commerciale et l'historique des transactions, puis vérifiez la licence commerciale de manière indépendante."
-  - q: "Comment puis-je vérifier une licence commerciale chinoise ?"
-    a: "Demandez la licence et son code de crédit social unifié à 18 chiffres. Saisissez-le dans le système national d'information et de publicité sur le crédit aux entreprises (gsxt.gov.cn / NECIPS). Confirmez le nom, la date d'enregistrement, le statut et que le champ d'activité inclut la fabrication, pas seulement le commerce."
-  - q: "Comment vérifier un certificat IATF 16949 ?"
-    a: "Utilisez le portail client de l'IATF. Recherchez par numéro de certificat ou par code de site USI, et non par le numéro interne de l'organisme de certification. Vérifiez le statut : délivré est valide, suspendu ou retiré pose un problème. Les nouveaux certificats peuvent mettre de deux à quatre semaines à apparaître, donc une lacune récente n'est pas toujours une fraude."
-  - q: "Comment puis-je distinguer une usine d'une société commerciale ?"
-    a: "Posez une question spécifique sur le processus, par exemple quel tonnage de presse ils utilisent pour une pièce. Une usine répond avec un chiffre; un commerçant se détourne. Vérifiez l'adresse de la licence - une zone industrielle suggère une usine, un bureau commercial suggère un commerçant. Une vidéo en direct de la ligne règle le problème."
-  - q: "Quel salon professionnel est le meilleur pour l'approvisionnement en pièces automobiles ?"
-    a: "« Automechanika Shanghai est la plus grande d'Asie : 2025 a attiré plus de 7 000 exposants sur 383 000 mètres carrés. La Foire de Canton a lieu deux fois par an. La CIAPE compte de solides fournisseurs d'équipement d'origine et la Ruian Auto Parts Expo donne un accès direct aux fabricants de Wenzhou."
-  - q: "Combien de fournisseurs dois-je contacter avant de choisir ?"
+  - q: "Comment trouver des fournisseurs de pièces automobiles fiables en Chine ?"
+    a: "Commencez par une spécification claire des pièces, puis recherchez les canaux vérifiés : Alibaba, Made-in-China, Global Sources et salons professionnels. Créez une liste restreinte de trois à cinq. Vérifiez ensuite chacun indépendamment. Trouver un nom est une découverte ; confirmer qu’il est réel est une vérification."
+  - q: "Alibaba Gold Supplier est-il suffisant pour faire confiance à un fournisseur ?"
+    a: "Non. Gold Supplier est un abonnement payant, pas une garantie de qualité. Le badge coûte environ 3 000 à 6 000 dollars par an. Vérifiez le statut du fournisseur vérifié, les limites de l’assurance commerciale et l’historique des transactions, puis vérifiez la licence commerciale de manière indépendante."
+  - q: "Comment puis-je vérifier une licence commerciale chinoise ?"
+    a: "Demandez la licence et son code de crédit social unifié à 18 chiffres. Saisissez-le dans le système national d’information et de publicité sur le crédit aux entreprises (gsxt.gov.cn / NECIPS). Confirmez le nom, la date d’enregistrement, le statut et que le champ d’activité inclut la fabrication, pas seulement le commerce."
+  - q: "Comment vérifier un certificat IATF 16949 ?"
+    a: "Utilisez le portail client de l’IATF. Recherchez par numéro de certificat ou par code de site USI, et non par le numéro interne de l’organisme de certification. Vérifiez le statut : délivré est valide, suspendu ou retiré pose un problème. Les nouveaux certificats peuvent mettre de deux à quatre semaines à apparaître, donc une lacune récente n’est pas toujours une fraude."
+  - q: "Comment puis-je distinguer une usine d’une société commerciale ?"
+    a: "Posez une question spécifique sur le processus, par exemple quel tonnage de presse ils utilisent pour une pièce. Une usine répond avec un chiffre ; un commerçant se détourne. Vérifiez l’adresse de la licence - une zone industrielle suggère une usine, un bureau commercial suggère un commerçant. Une vidéo en direct de la ligne règle le problème."
+  - q: "Quel salon professionnel est le meilleur pour l’approvisionnement en pièces automobiles ?"
+    a: "Automechanika Shanghai est la plus grande d’Asie : 2025 a attiré plus de 7 000 exposants sur 383 000 mètres carrés. La Foire de Canton a lieu deux fois par an. La CIAPE compte de solides fournisseurs d’équipement d’origine et la Ruian Auto Parts Expo donne un accès direct aux fabricants de Wenzhou."
+  - q: "Combien de fournisseurs dois-je contacter avant de choisir ?"
     a: "Sélectionnez trois à cinq fournisseurs et comparez les capacités, la conformité, la communication et les prix. Attribuer un fournisseur sans comparaison vous prive de votre influence. Le devis le moins cher est souvent bon marché pour une bonne raison."
-  - q: "Dois-je faire appel à un agent de sourcing pour trouver des fournisseurs ?"
-    a: "Un agent disposant d'un réseau local peut fournir une liste restreinte vérifiée en quelques jours plutôt qu'en quelques semaines et facture généralement une commission de 2 à 10 %. Pour une première commande ou une petite équipe, les erreurs évitées coûtent souvent plus que les frais. Vous pouvez également utiliser les étapes ici pour le faire vous-même."
+  - q: "Dois-je faire appel à un agent de sourcing pour trouver des fournisseurs ?"
+    a: "Un agent disposant d’un réseau local peut fournir une liste restreinte vérifiée en quelques jours plutôt qu’en quelques semaines et facture généralement une commission de 2 à 10 %. Pour une première commande ou une petite équipe, les erreurs évitées coûtent souvent plus que les frais. Vous pouvez également utiliser les étapes ici pour le faire vous-même."
 ---
 
 ---
@@ -78,12 +78,12 @@ Les annuaires sectoriels et les références fiables font souvent apparaître de
 
 Utilisez ce tableau pour décider par où commencer.
 
-| Plateforme | Surveillance | Guter Schutz | Abdos Melhor | Description générale |
+| Plateforme | Vérification | Meilleure protection | Idéal pour | Limite principale |
 |---|---|---|---|---|
-| Alibaba.com | Fornecedor de ouro, fornecedor verificado | Kommerzielle Garantie auf unbezahlte Fahrräder | Ampla Gama, PME | Handelsliste et auch Stoffe |
-| Accès à China.com | Bitte beachten Sie, dass die Auditorien der Terceiros nicht zugänglich sind | Examens des documents et des auditeurs | Maschinen, Grossindustrielle | Base de fornecedores mineure |
-| Fontes Globeais | Verifizierter Hersteller, Auditorien nicht lokal | Vérifiez le système de standart | Électroniques, Compradors Sofisticados | Weniger Gründe, plus comme genug |
-| 1688.com | Etwas plate-forme domestique | Nichts für international Käufer | Preise direkt aus dem Stoff | Chinesische Sprache, genau ein Agent |
+| Alibaba.com | Fournisseur Or, Fournisseur vérifié | Trade Assurance sur les commandes couvertes | Large gamme, PME | Répertorie aussi des commerçants |
+| Made-in-China.com | Fournisseur évalué, audits tiers | Contrôle des documents et des audits | Machines, pièces industrielles | Base de fournisseurs plus réduite |
+| Global Sources | Fabricant vérifié, audits sur site | Contrôles locaux systématiques | Électronique, acheteurs haut de gamme | Moins de fournisseurs, prix plus élevés |
+| 1688.com | Plateforme intérieure uniquement | Aucune pour les acheteurs internationaux | Prix direct usine | Langue chinoise, agent nécessaire |
 
 Un badge Gold Supplier est un abonnement payant. Cela coûte environ 3 000 à 6 000 dollars par an et ne garantit pas l'honnêteté. Regardez plus profondément avant d’agir.
 
@@ -125,22 +125,22 @@ Pour les pièces automobiles, l’IATF 16949 est la norme de qualité qui compte
 
 Recherchez par le numéro de certificat IATF – généralement six ou sept chiffres, et non par le numéro interne de l'organisme de certification – ou par le code du site USI. L'USI identifie un site physique et constitue la méthode la plus précise. Vérifiez l'état. Délivré signifie valide. Suspendu, retiré ou expiré est un problème.
 
-Un détail sauve les arguments. Les nouveaux certificats peuvent mettre de deux à quatre semaines à apparaître dans la base de données. Une lacune récente n’est pas toujours une fraude ; demandez l'organisme de certification et la date d'émission. Les sites d'assistance et les fonctions à distance ont leurs propres codes USI, alors vérifiez le site qui fera réellement votre part. Notre [guide de certification](https://pepveri.com/fr/resources/sourcing-considerations/supplier-verification-factory-audit/auto-parts-compliance-certifications/) explique quelle norme s'applique sur chaque marché.
+Un détail sauve les arguments. Les nouveaux certificats peuvent mettre de deux à quatre semaines à apparaître dans la base de données. Une lacune récente n’est pas toujours une fraude ; demandez l'organisme de certification et la date d'émission. Les sites d'assistance et les fonctions à distance ont leurs propres codes USI, alors vérifiez le site qui fera réellement votre part. Notre [guide de certification](https://pepveri.com/fr/resources/sourcing-considerations/supplier-verification-factory-audit/auto-parts-compliance-certifications/) explique quelle norme s'applique sur chaque marché.
 
-## Usine ou société commerciale ?
+## Usine ou société commerciale ?
 
 Une société commerciale n’est pas automatiquement mauvaise. Un bon peut regrouper les commandes et gérer de petites quantités. Le problème n'est pas de savoir lequel vous possédez.
 
 ### La question technique qui y répond
 
-Posez une question que seul un producteur connaît. "Quel tonnage de presse utilisez-vous pour le collage des plaquettes de frein ?" « Quel est le cycle de durcissement de ce caoutchouc ? » Un directeur d'usine répond avec un numéro. Un commerçant dit « nous pouvons personnaliser » ou promet de vérifier.
+Posez une question que seul un producteur connaît. « Quel tonnage de presse utilisez-vous pour le collage des plaquettes de frein ? » « Quel est le cycle de durcissement de ce caoutchouc ? » Un directeur d'usine répond avec un numéro. Un commerçant dit « nous pouvons personnaliser » ou promet de vérifier.
 
 Vérifiez par recoupement avec trois autres signaux :
 
 | Sinal | Tissu | Entreprise-Werbung |
 |---|---|---|
 | Fin de la licence | Zone industrielle | Kommerzieller Schreibschreiber |
-| Produitwahl | Peças estreitas e relacionadas | Les autres catégories ne sont pas pertinentes |
+| Gamme de produits | Pièces voisines et liées | Catégories sans rapport entre elles |
 | Zugang zum Bureau | Vidéo à vivo, Maschinen benannt | Banque de photos, primes sur le mur |
 | Questions de processus | Spécialités Zahlen | Réponses vagas |
 
@@ -177,68 +177,68 @@ Un signal peut avoir une explication. Deux ensemble devraient vous ralentir. Tro
 
 ## Foire aux questions
 
-**1. Comment trouver des fournisseurs de pièces automobiles fiables en Chine ?**
+**1. Comment trouver des fournisseurs de pièces automobiles fiables en Chine ?**
 
 <details>
 <summary>Réponse</summary>
 
-Commencez par une spécification claire de la pièce, puis recherchez les canaux vérifiés : Alibaba, Made-in-China, Global Sources et salons professionnels. Construisez une liste restreinte de trois à cinq. Vérifiez ensuite chacun indépendamment. Trouver un nom est une découverte ; confirmer que c'est réel est une vérification.
+Commencez par une spécification claire des pièces, puis recherchez les canaux vérifiés : Alibaba, Made-in-China, Global Sources et salons professionnels. Créez une liste restreinte de trois à cinq. Vérifiez ensuite chacun indépendamment. Trouver un nom est une découverte ; confirmer qu’il est réel est une vérification.
 </details>
 
-**2. « Alibaba Gold Supplier est-il suffisant pour faire confiance à un fournisseur ?**
+**2. Alibaba Gold Supplier est-il suffisant pour faire confiance à un fournisseur ?**
 
 <details>
 <summary>Réponse</summary>
 
-Non. Gold Supplier est un abonnement payant et non une garantie de qualité. Le badge coûte environ 3 000 à 6 000 dollars par an. Vérifiez le statut du fournisseur vérifié, les limites de l'assurance commerciale et l'historique des transactions, puis vérifiez la licence commerciale de manière indépendante.
+Non. Gold Supplier est un abonnement payant, pas une garantie de qualité. Le badge coûte environ 3 000 à 6 000 dollars par an. Vérifiez le statut du fournisseur vérifié, les limites de l’assurance commerciale et l’historique des transactions, puis vérifiez la licence commerciale de manière indépendante.
 </details>
 
-**3. Comment puis-je vérifier une licence commerciale chinoise ?**
+**3. Comment puis-je vérifier une licence commerciale chinoise ?**
 
 <details>
 <summary>Réponse</summary>
 
-Demandez la licence et son code unifié du crédit social à 18 chiffres. Saisissez-le sur le système national d'information et de publicité sur le crédit aux entreprises (gsxt.gov.cn / NECIPS). Confirmez le nom, la date d'enregistrement, le statut et que le champ d'activité inclut la fabrication, pas seulement le commerce.
+Demandez la licence et son code de crédit social unifié à 18 chiffres. Saisissez-le dans le système national d’information et de publicité sur le crédit aux entreprises (gsxt.gov.cn / NECIPS). Confirmez le nom, la date d’enregistrement, le statut et que le champ d’activité inclut la fabrication, pas seulement le commerce.
 </details>
 
-**4. Comment vérifier un certificat IATF 16949 ?**
+**4. Comment vérifier un certificat IATF 16949 ?**
 
 <details>
 <summary>Réponse</summary>
 
-Utilisez le portail client de l'IATF. Recherchez par le numéro de certificat ou le code du site USI – et non par le numéro interne de l'organisme de certification. Vérifiez le statut : Émis est valide, Suspendu ou Retiré pose un problème. L'apparition des nouveaux certificats peut prendre de deux à quatre semaines. Une lacune récente n'est donc pas toujours une fraude.
+Utilisez le portail client de l’IATF. Recherchez par numéro de certificat ou par code de site USI, et non par le numéro interne de l’organisme de certification. Vérifiez le statut : délivré est valide, suspendu ou retiré pose un problème. Les nouveaux certificats peuvent mettre de deux à quatre semaines à apparaître, donc une lacune récente n’est pas toujours une fraude.
 </details>
 
-**5. Comment puis-je distinguer une usine d'une société commerciale ?**
+**5. Comment puis-je distinguer une usine d’une société commerciale ?**
 
 <details>
 <summary>Réponse</summary>
 
-Posez une question spécifique sur le processus, telle que le tonnage de presse utilisé pour une pièce. Une usine répond avec un numéro ; un commerçant dévie. Vérifiez l'adresse de la licence : une zone industrielle suggère une usine, un bureau commercial suggère un commerçant. Une vidéo en direct de la ligne règle le problème.
+Posez une question spécifique sur le processus, par exemple quel tonnage de presse ils utilisent pour une pièce. Une usine répond avec un chiffre ; un commerçant se détourne. Vérifiez l’adresse de la licence - une zone industrielle suggère une usine, un bureau commercial suggère un commerçant. Une vidéo en direct de la ligne règle le problème.
 </details>
 
-**6. Quel salon professionnel est le meilleur pour l'approvisionnement en pièces automobiles ?**
+**6. Quel salon professionnel est le meilleur pour l’approvisionnement en pièces automobiles ?**
 
 <details>
 <summary>Réponse</summary>
 
-Automechanika Shanghai est le plus grand salon d'Asie : l'édition 2025 a attiré plus de 7 000 exposants sur 383 000 mètres carrés. La Foire de Canton a lieu deux fois par an. Le CIAPE dispose de solides fournisseurs d'équipement d'origine et le Ruian Auto Parts Expo donne un accès direct aux fabricants de Wenzhou.
+Automechanika Shanghai est la plus grande d’Asie : 2025 a attiré plus de 7 000 exposants sur 383 000 mètres carrés. La Foire de Canton a lieu deux fois par an. La CIAPE compte de solides fournisseurs d’équipement d’origine et la Ruian Auto Parts Expo donne un accès direct aux fabricants de Wenzhou.
 </details>
 
-**7. Combien de fournisseurs dois-je contacter avant de choisir ?**
+**7. Combien de fournisseurs dois-je contacter avant de choisir ?**
 
 <details>
 <summary>Réponse</summary>
 
-Présélectionnez-en trois à cinq et comparez la capacité, la conformité, la communication et le prix. L'attribution à un fournisseur sans comparaison supprime votre influence. Le devis le moins cher est souvent bon marché pour une raison.
+Sélectionnez trois à cinq fournisseurs et comparez les capacités, la conformité, la communication et les prix. Attribuer un fournisseur sans comparaison vous prive de votre influence. Le devis le moins cher est souvent bon marché pour une bonne raison.
 </details>
 
-**8. Dois-je faire appel à un agent de sourcing pour trouver des fournisseurs ?**
+**8. Dois-je faire appel à un agent de sourcing pour trouver des fournisseurs ?**
 
 <details>
 <summary>Réponse</summary>
 
-Un agent disposant d'un réseau local peut fournir une liste restreinte vérifiée en quelques jours plutôt qu'en semaines et facture généralement une commission de 2 à 10 %. Pour une première commande ou une petite équipe, les erreurs évitées coûtent souvent plus cher que les honoraires. Vous pouvez également utiliser les étapes ici pour le faire vous-même.
+Un agent disposant d’un réseau local peut fournir une liste restreinte vérifiée en quelques jours plutôt qu’en quelques semaines et facture généralement une commission de 2 à 10 %. Pour une première commande ou une petite équipe, les erreurs évitées coûtent souvent plus que les frais. Vous pouvez également utiliser les étapes ici pour le faire vous-même.
 </details>
 
 ## Ressources connexes

@@ -1,7 +1,7 @@
 ---
-title: "Traçabilité des matériaux en fibre de carbone : du lot de fibres à la pièce finie"
-description: "Vérifiez la traçabilité des matériaux en fibre de carbone de bout en bout. Suivez le lot depuis la fibre jusqu'à la pièce finie, recherchez les ruptures, effectuez un test de trace du numéro de série et lisez les MTR et les CoC."
-lead: "Vérifiez la traçabilité des matériaux en fibre de carbone de bout en bout. Suivez le lot depuis la fibre jusqu'à la pièce finie, recherchez les ruptures, effectuez un test de trace du numéro de série et lisez les MTR et les CoC."
+title: "Traçabilité fibre de carbone pièces auto"
+description: "Traçabilité de la fibre de carbone, du lot de fibres à la pièce finie : identifiants, certificats CoC et COA, et ce que chaque document prouve."
+lead: "Traçabilité de la fibre de carbone, du lot de fibres à la pièce finie : identifiants, certificats CoC et COA, et ce que chaque document prouve."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Considérations relatives à l'approvisionnement"
@@ -10,24 +10,24 @@ weight: 30
 date: "2026-12-11"
 draft: false
 faqs:
-  - q: "Qu'est-ce que la traçabilité des matériaux en fibre de carbone ?"
-    a: "C'est la capacité de reconstruire la façon dont une pièce finie a été fabriquée. Un enregistrement traçable relie la pièce à son lot de fibres, son lot de résine, sa stratification, son cycle de durcissement et le résultat de l'inspection. Sans cette chaîne, un certificat ne prouve pas grand-chose sur la pièce spécifique que vous avez en main."
-  - q: "Que devrait vous indiquer un numéro de lot de fibre de carbone ?"
-    a: "Un numéro de lot devrait ouvrir l'historique complet de ce lot. Il devrait révéler la bobine de fibre et le lot de résine, la date de fabrication du matériau, sa durée de conservation et son historique de congélation, les pièces qui l'ont utilisé, ainsi que les enregistrements de durcissement et d'inspection liés à ces pièces."
-  - q: "Qu'est-ce que la vie hors-vie et pourquoi est-ce important ?"
-    a: "La durée de vie est le temps que le préimprégné peut passer hors du congélateur avant de devoir être utilisé ou jeté. Un rouleau resté trop longtemps sur un banc ne durcira pas selon les spécifications. La traçabilité doit montrer le congélateur de chaque rouleau et l'enregistrement du temps de sortie, pas seulement sa date d'arrivée."
-  - q: "Quelle est la différence entre un MTR et un CoC ?"
-    a: "Un rapport de test de matériau répertorie les propriétés mesurées telles que la qualité des fibres, la résistance à la traction et le module par rapport aux méthodes de test nommées. Un certificat de conformité indique que le matériau répond à une spécification. Le MTR montre les données de test ; le CoC est une déclaration de conformité."
-  - q: "Comment réaliser un test de traçabilité sur un fournisseur ?"
-    a: "Choisissez un numéro de série sur une pièce finie et demandez au fournisseur d'extraire son enregistrement complet dans un délai d'une journée. La réponse doit indiquer le lot de matériaux, le moule, le cycle de durcissement et le résultat de l'inspection pour cette unité. Une réponse lente ou générique signifie que les enregistrements ne sont pas actifs."
-  - q: "Où s'arrête habituellement la traçabilité de la fibre de carbone ?"
-    a: "Il se brise lorsqu'un rouleau est divisé sans conserver le lot parent, lorsqu'un kit découpé est réétiqueté, lorsque les restes de matériaux retournent au stockage sans être identifiés, ou lorsqu'une étape comme le durcissement ou la peinture est envoyée dans un autre atelier. Chaque transfert doit préserver l'identité d'origine."
-  - q: "Ai-je besoin d'une traçabilité complète pour chaque pièce automobile en carbone ?"
-    a: "Non. Une pièce décorative a besoin de moins de profondeur qu'une pièce structurelle ou de sécurité. Les programmes automobiles, aérospatiaux et médicaux exigent les enregistrements les plus approfondis. Pour les pièces cosmétiques, l'identité des matériaux, les contrôles de processus clés et l'acceptation finale suffisent généralement. Adaptez la profondeur au risque."
-  - q: "Quelles normes couvrent la traçabilité des matières ?"
-    a: "La clause 8.5.2 de l'ISO 9001 couvre l'identification et la traçabilité en production. Les programmes automobiles ajoutent l'IATF 16949, et le travail dans l'aérospatiale ajoute souvent les attentes AS9100D et NADCAP. La norme importe moins que de savoir si le fournisseur peut présenter un dossier complet pour votre pièce."
-  - q: "Une société de négoce peut-elle assurer une réelle traçabilité ?"
-    a: "Rarement. La traçabilité réside dans l'usine qui coupe, couche et durcit la pièce. Un commerçant peut transmettre des certificats, mais il ne peut pas reconstituer un cycle de durcissement ni identifier quel rouleau est entré dans un stratifié. Achetez auprès de l'usine qui possède les enregistrements."
+  - q: "Qu’est-ce que la traçabilité des matériaux en fibre de carbone ?"
+    a: "C’est la capacité de reconstruire la façon dont une pièce finie a été fabriquée. Un enregistrement traçable relie la pièce à son lot de fibres, son lot de résine, sa stratification, son cycle de durcissement et le résultat de l’inspection. Sans cette chaîne, un certificat ne prouve pas grand-chose sur la pièce spécifique que vous avez en main."
+  - q: "Que devrait vous indiquer un numéro de lot de fibre de carbone ?"
+    a: "Un numéro de lot devrait ouvrir l’historique complet de ce lot. Il devrait révéler la bobine de fibre et le lot de résine, la date de fabrication du matériau, sa durée de conservation et son historique de congélation, les pièces qui l’ont utilisé, ainsi que les enregistrements de durcissement et d’inspection liés à ces pièces."
+  - q: "Qu’est-ce que la vie hors-vie et pourquoi est-ce important ?"
+    a: "La durée de vie est le temps que le préimprégné peut passer hors du congélateur avant de devoir être utilisé ou jeté. Un rouleau resté trop longtemps sur un banc ne durcira pas selon les spécifications. La traçabilité doit montrer le congélateur de chaque rouleau et l’enregistrement du temps de sortie, pas seulement sa date d’arrivée."
+  - q: "Quelle est la différence entre un MTR et un CoC ?"
+    a: "Un rapport de test de matériau répertorie les propriétés mesurées telles que la qualité des fibres, la résistance à la traction et le module par rapport aux méthodes de test nommées. Un certificat de conformité indique que le matériau répond à une spécification. Le MTR montre les données de test ; le CoC est une déclaration de conformité."
+  - q: "Comment réaliser un test de traçabilité sur un fournisseur ?"
+    a: "Choisissez un numéro de série sur une pièce finie et demandez au fournisseur d’extraire son enregistrement complet dans un délai d’une journée. La réponse doit indiquer le lot de matériaux, le moule, le cycle de durcissement et le résultat de l’inspection pour cette unité. Une réponse lente ou générique signifie que les enregistrements ne sont pas actifs."
+  - q: "Où s’arrête habituellement la traçabilité de la fibre de carbone ?"
+    a: "Il se brise lorsqu’un rouleau est divisé sans conserver le lot parent, lorsqu’un kit découpé est réétiqueté, lorsque les restes de matériaux retournent au stockage sans être identifiés, ou lorsqu’une étape comme le durcissement ou la peinture est envoyée dans un autre atelier. Chaque transfert doit préserver l’identité d’origine."
+  - q: "Ai-je besoin d’une traçabilité complète pour chaque pièce automobile en carbone ?"
+    a: "Non. Une pièce décorative a besoin de moins de profondeur qu’une pièce structurelle ou de sécurité. Les programmes automobiles, aérospatiaux et médicaux exigent les enregistrements les plus approfondis. Pour les pièces cosmétiques, l’identité des matériaux, les contrôles de processus clés et l’acceptation finale suffisent généralement. Adaptez la profondeur au risque."
+  - q: "Quelles normes couvrent la traçabilité des matières ?"
+    a: "La clause 8.5.2 de l’ISO 9001 couvre l’identification et la traçabilité en production. Les programmes automobiles ajoutent l’IATF 16949, et le travail dans l’aérospatiale ajoute souvent les attentes AS9100D et NADCAP. La norme importe moins que de savoir si le fournisseur peut présenter un dossier complet pour votre pièce."
+  - q: "Une société de négoce peut-elle assurer une réelle traçabilité ?"
+    a: "Rarement. La traçabilité réside dans l’usine qui coupe, couche et durcit la pièce. Un commerçant peut transmettre des certificats, mais il ne peut pas reconstituer un cycle de durcissement ni identifier quel rouleau est entré dans un stratifié. Achetez auprès de l’usine qui possède les enregistrements."
 ---
 
 Une marque a rappelé un lot de coques de rétroviseurs en carbone après la formation de cloques sur la couche transparente. Le fournisseur ne pouvait pas dire quel rouleau de préimprégné était constitué des mauvais morceaux. Sans ce lien, la marque ne pourrait pas dire si le problème concernait 200 pièces ou 20 000. Une enquête de plusieurs semaines s'est terminée par une supposition. La traçabilité des matériaux en fibre de carbone existe pour éviter cette supposition. C'est la chaîne qui relie une pièce finie à la fibre, à la résine, au processus et à l'inspection qui l'ont réalisée. Ce guide vous montre comment fonctionne la chaîne, où elle se casse et comment la tester avant de lui faire confiance.
@@ -46,14 +46,14 @@ La profondeur doit correspondre au risque. Une pièce de garniture intérieure d
 
 Considérez la traçabilité comme une généalogie. Chaque étape doit transmettre son identité à la suivante. Cassez un maillon et la chaîne cesse d'être utile.
 
-| Enlaçar | Identifiant pour capturer | Das ist es, was Sie wissen müssen |
-|---|---|---|
-| 1. Fasern et Harz | Hersteller, grau, Carrete ou Lot de Resina | Llegó o matériel approuvé. |
-| 2. Rollo vorimprägniert | Viele interne Daten, Herstellungsdaten, nützliches Leben. | Das Material wird mit Daten versehen und kontrolliert. |
-| 3. Kit de corte | ID do kit vinculado à lista de pais | Les capas vinieron de ce rollo. |
-| 4. Bandeja | Ordem de trabalho, ángulos das capas, operador, tempo de espera | Zur Verwendung oder Genehmigung des Cronograms. |
-| 5. Exécution du cura | ID de lote, courbe de cycle, ferramenta, vide | La partie est partie du cycle attrapé. |
-| 6. Peça terminée | Numéro de série, Prüfregister | Dies geschieht nur durch Ihre eigenen Controllen. |
+| Maillon | Identifiant à relever | Ce qu'il doit prouver |
+| 1. Lot de fibres | Numéro de lot, fournisseur, date de production | La fibre utilisée correspond au lot certifié |
+| 1. Fibre et résine | Producteur, nuance, bobine ou lot de résine | Le matériau approuvé est bien arrivé |
+| 2. Rouleau de préimprégné | Lot interne, date de fabrication, durée de vie | Le matériau était dans les délais et contrôlé |
+| 3. Découpe | Feuille de coupe, programme, opérateur | L'orientation des plis correspond au plan |
+| 4. Stratification | Ordre de fabrication, angles des plis, opérateur, temps hors congélation | Le calendrier approuvé a été respecté |
+| 5. Cuisson | Courbe température/pression, numéro de four, cycle | Le cycle de cuisson prescrit a été suivi |
+| 6. Pièce finie | Numéro de série, registre de contrôle | Cette unité a passé ses propres contrôles |
 
 Un fournisseur capable de vous guider dans ces six domaines exécute un processus contrôlé. Un fournisseur qui n’a à la fin qu’une boîte de certificats monte une histoire après coup.
 
@@ -101,19 +101,19 @@ La question utile n'est pas « avez-vous des numéros de série ? » La plupa
 
 Exécutez ceci comme un test en direct. Choisissez un numéro de série à partir d'une pièce finie et demandez au fournisseur d'extraire son enregistrement dans la journée. Cet exercice simple en dit plus sur la traçabilité des matériaux en fibre de carbone que n'importe quel questionnaire d'audit. Une usine avec des disques live le fera. Une usine dont les enregistrements se trouvent dans une brochure enverra un certificat générique ou demandera une semaine.
 
-Un acheteur européen a essayé cette méthode auprès de deux fournisseurs de carbone. L’un d’eux a livré le lot, la courbe de durcissement et les données d’inspection par unité en quatre heures. L'autre a répondu que la pièce provenait "d'un lot standard". Le premier a reçu le programme. Le second l'a perdu sans négociation de prix.
+Un acheteur européen a essayé cette méthode auprès de deux fournisseurs de carbone. L’un d’eux a livré le lot, la courbe de durcissement et les données d’inspection par unité en quatre heures. L'autre a répondu que la pièce provenait « d'un lot standard ». Le premier a reçu le programme. Le second l'a perdu sans négociation de prix.
 
 ## Lisez les certificats pour ce qu'ils disent
 
 Les fournisseurs envoient des documents avec des noms confiants. Apprenez la différence, car chacun répond à une question différente et aucun d’entre eux ne prouve à lui seul toute la chaîne. Un acheteur qui comprend la traçabilité des matériaux en fibre de carbone lit ces documents comme des morceaux d'un seul enregistrement, et non comme une réponse complète.
 
-| Documentation | que contém | Das ist kein Experiment |
+| Document | Ce qu'il contient | Ce qu'il ne prouve pas |
 |---|---|---|
 | MTR – Rapport de vérification du matériel | Mögliche Eigenschaften : Grad, Widerstand, Modul, Tg, Testmethoden | C'est pour votre vie ce qui se passe |
-| CoC : Certificat de conformité | Il s'agit d'une description spécifique du matériau. | Wertvolle Medikamente or Identitätsnachweis für Sie |
-| COA – Certificat d'analyse | Testeurs spéciaux pour une meilleure menage | Die Geschichte der Heilung und Manipulation von Peça. |
-| Registre de cura | Température, pression et vide pour une cuisson | Que j'ai colocalisé ou matériel adéquat |
-| Informieren Sie sich über die Inspektion | Abmessungen et Abmessungen eines Stücks oder einer Menge. | Eine vollständige Genealogie des Prozesses. |
+| CoC — Certificat de conformité | Déclaration selon laquelle la matière répond à une spécification donnée | Valeurs mesurées ou identité de lot par elle-même |
+| COA — Certificat d'analyse | Résultats d'essais liés à un lot précis | Historique de cuisson et de manipulation de la pièce |
+| Fiche technique matière | Propriétés nominales et domaine d'emploi | Lot réellement utilisé en production |
+| Rapport de contrôle | Cotes et défauts pour une pièce ou un lot | Généalogie complète du procédé |
 
 Chaque document couvre une tranche. La traçabilité est l'acte de joindre les tranches. Une pile de certificats sans numéro de lot partagé n’est pas une chaîne.
 
@@ -131,101 +131,101 @@ La traçabilité des matériaux en fibre de carbone échoue lors des transferts.
 - La peinture ou le collage ont lieu dans un troisième magasin sans pièce d'identité partagée.
 - l'inspection est enregistrée sous forme de moyenne de lot et non par unité.
 
-Chaque transfert nécessite une règle. Si le matériel quitte l'usine, le document doit voyager avec lui et revenir avec la pièce. Un fournisseur qui dit "notre partenaire s'occupe de cette étape" vient de vous indiquer où s'arrête votre chaîne. Pour les programmes automobiles, l'IATF 16949 définit les attentes du système. L'aéronautique ajoute le contrôle de processus au niveau AS9100D et NADCAP. La clause 8.5.2 de la norme ISO 9001 couvre l'identification et la traçabilité en production. La norme importe moins que la capacité du fournisseur à démontrer un véritable historique.
+Chaque transfert nécessite une règle. Si le matériel quitte l'usine, le document doit voyager avec lui et revenir avec la pièce. Un fournisseur qui dit « notre partenaire s'occupe de cette étape » vient de vous indiquer où s'arrête votre chaîne. Pour les programmes automobiles, l'IATF 16949 définit les attentes du système. L'aéronautique ajoute le contrôle de processus au niveau AS9100D et NADCAP. La clause 8.5.2 de la norme ISO 9001 couvre l'identification et la traçabilité en production. La norme importe moins que la capacité du fournisseur à démontrer un véritable historique.
 
 ## Faites correspondre la profondeur à la pièce
 
 Toutes les parties n'ont pas besoin du même package d'enregistrement. Trop de spécifications gaspille de l’argent. Sous-spécifier vous expose.
 
-| Type de pêche | Profondeur de traçabilité | Razão typique |
+| Type de pièce | Profondeur de traçabilité | Raison typique |
 |---|---|---|
 | Revestimiento Interior, Cubierta Cosmética | Identifier le matériau, contrôler la main et le faire fonctionner. | Aparência e o juste dominam |
-| Painéis de carroceria, peças aerodinâmicas | Materialmenge, Entsorgung, Kuriermenge, Inspektion | Garantie et Gewährleistung. |
-| Structure sous-tendue, configuration générale | Vollständige Genealogie, Inspektion durch den Staat, Testsieg | Sécurité et sécurité sans camp |
-| Komponente für Luft- und Raumfahrt oder Medizin | Vollständige Genealogie, kontrollierte Überprüfung, verlängerte Aufbewahrung. | Sécurité réglementaire et sécurité |
+| Panneaux de carrosserie, pièces aérodynamiques | Lot de matière, stratification, lot de cuisson, contrôle | Cohérence et périmètre de garantie |
+| Support structurel, pièce de suspension | Généalogie complète, contrôle par unité, lien avec les essais | Sécurité et traçabilité sur le terrain |
+| Composant aéronautique ou médical | Généalogie complète, révisions contrôlées, longue conservation | Conformité réglementaire et sécurité aérienne |
 
 Écrivez la profondeur requise dans le bon de commande. Dites quels identifiants vous attendez et à quelle vitesse vous les attendez. Un fournisseur qui connaît les exigences dès le départ intégrera les enregistrements dans le travail. Celui qui l’apprend après expédition improvisera. Le [guide de la liste des fournisseurs approuvés](https://pepveri.com/fr/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/) montre comment maintenir cette exigence en vigueur après l'approbation.
 
 ## Foire aux questions
 
-**1. Qu'est-ce que la traçabilité des matériaux en fibre de carbone ?**
+**1. Qu’est-ce que la traçabilité des matériaux en fibre de carbone ?**
 
 <details>
 <summary>Réponse</summary>
 
-C'est la capacité de reconstruire comment une pièce finie a été fabriquée. Un enregistrement traçable relie la pièce à son lot de fibres, à son lot de résine, à sa superposition, à son cycle de durcissement et au résultat de l'inspection. Sans cette chaîne, un certificat ne prouve pas grand-chose sur la pièce spécifique que vous avez en main.
+C’est la capacité de reconstruire la façon dont une pièce finie a été fabriquée. Un enregistrement traçable relie la pièce à son lot de fibres, son lot de résine, sa stratification, son cycle de durcissement et le résultat de l’inspection. Sans cette chaîne, un certificat ne prouve pas grand-chose sur la pièce spécifique que vous avez en main.
 
 </details>
 
-**2. Que devrait vous indiquer un numéro de lot de fibre de carbone ?**
+**2. Que devrait vous indiquer un numéro de lot de fibre de carbone ?**
 
 <details>
 <summary>Réponse</summary>
 
-Un numéro de lot devrait ouvrir l'historique complet de ce lot. Il doit révéler la bobine de fibre et le lot de résine, la date de fabrication du matériau, sa durée de conservation et son historique de congélation, les pièces qui l'ont utilisé, ainsi que les dossiers de durcissement et d'inspection liés à ces pièces.
+Un numéro de lot devrait ouvrir l’historique complet de ce lot. Il devrait révéler la bobine de fibre et le lot de résine, la date de fabrication du matériau, sa durée de conservation et son historique de congélation, les pièces qui l’ont utilisé, ainsi que les enregistrements de durcissement et d’inspection liés à ces pièces.
 
 </details>
 
-**3. Qu'est-ce que la vie hors-vie et pourquoi est-ce important ?**
+**3. Qu’est-ce que la vie hors-vie et pourquoi est-ce important ?**
 
 <details>
 <summary>Réponse</summary>
 
-La durée de vie est le temps que le préimprégné peut passer hors du congélateur avant de devoir être utilisé ou jeté. Un rouleau resté trop longtemps sur un banc ne durcira pas selon les spécifications. La traçabilité doit montrer le congélateur et le temps de sortie de chaque rouleau, et pas seulement sa date d'arrivée.
+La durée de vie est le temps que le préimprégné peut passer hors du congélateur avant de devoir être utilisé ou jeté. Un rouleau resté trop longtemps sur un banc ne durcira pas selon les spécifications. La traçabilité doit montrer le congélateur de chaque rouleau et l’enregistrement du temps de sortie, pas seulement sa date d’arrivée.
 
 </details>
 
-**4. Quelle est la différence entre un MTR et un CoC ?**
+**4. Quelle est la différence entre un MTR et un CoC ?**
 
 <details>
 <summary>Réponse</summary>
 
-Un rapport de test de matériau répertorie les propriétés mesurées telles que la qualité des fibres, la résistance à la traction et le module par rapport aux méthodes de test nommées. Un certificat de conformité indique que le matériau répond à une spécification. Le MTR affiche les données de test ; le CoC est une déclaration de conformité.
+Un rapport de test de matériau répertorie les propriétés mesurées telles que la qualité des fibres, la résistance à la traction et le module par rapport aux méthodes de test nommées. Un certificat de conformité indique que le matériau répond à une spécification. Le MTR montre les données de test ; le CoC est une déclaration de conformité.
 
 </details>
 
-**5. Comment réaliser un test de traçabilité sur un fournisseur ?**
+**5. Comment réaliser un test de traçabilité sur un fournisseur ?**
 
 <details>
 <summary>Réponse</summary>
 
-Choisissez un numéro de série sur une pièce finie et demandez au fournisseur d’extraire son dossier complet dans la journée. La réponse doit indiquer le lot de matériaux, le moule, le cycle de durcissement et le résultat de l'inspection pour cette unité. Une réponse lente ou générique signifie que les enregistrements ne sont pas en ligne.
+Choisissez un numéro de série sur une pièce finie et demandez au fournisseur d’extraire son enregistrement complet dans un délai d’une journée. La réponse doit indiquer le lot de matériaux, le moule, le cycle de durcissement et le résultat de l’inspection pour cette unité. Une réponse lente ou générique signifie que les enregistrements ne sont pas actifs.
 
 </details>
 
-**6. Où s'arrête habituellement la traçabilité de la fibre de carbone ?**
+**6. Où s’arrête habituellement la traçabilité de la fibre de carbone ?**
 
 <details>
 <summary>Réponse</summary>
 
-Il se brise lorsqu'un rouleau est divisé sans conserver le lot parent, lorsqu'un kit découpé est réétiqueté, lorsque les restes de matériaux retournent au stockage sans être identifiés ou lorsqu'une étape comme le durcissement ou la peinture est envoyée dans un autre atelier. Chaque transfert doit conserver l'identité d'origine.
+Il se brise lorsqu’un rouleau est divisé sans conserver le lot parent, lorsqu’un kit découpé est réétiqueté, lorsque les restes de matériaux retournent au stockage sans être identifiés, ou lorsqu’une étape comme le durcissement ou la peinture est envoyée dans un autre atelier. Chaque transfert doit préserver l’identité d’origine.
 
 </details>
 
-**7. Ai-je besoin d'une traçabilité complète pour chaque pièce automobile en carbone ?**
+**7. Ai-je besoin d’une traçabilité complète pour chaque pièce automobile en carbone ?**
 
 <details>
 <summary>Réponse</summary>
 
-Non. Une pièce de garniture décorative a besoin de moins de profondeur qu’une pièce structurelle ou de sécurité. Les programmes automobiles, aérospatiaux et médicaux exigent les dossiers les plus approfondis. Pour les pièces cosmétiques, l’identité des matériaux, les contrôles clés des processus et l’acceptation finale suffisent généralement. Adaptez la profondeur au risque.
+Non. Une pièce décorative a besoin de moins de profondeur qu’une pièce structurelle ou de sécurité. Les programmes automobiles, aérospatiaux et médicaux exigent les enregistrements les plus approfondis. Pour les pièces cosmétiques, l’identité des matériaux, les contrôles de processus clés et l’acceptation finale suffisent généralement. Adaptez la profondeur au risque.
 
 </details>
 
-**8. Quelles normes couvrent la traçabilité des matières ?**
+**8. Quelles normes couvrent la traçabilité des matières ?**
 
 <details>
 <summary>Réponse</summary>
 
-La clause 8.5.2 de la norme ISO 9001 couvre l'identification et la traçabilité en production. Les programmes automobiles ajoutent l'IATF 16949, et le travail dans l'aérospatiale ajoute souvent les attentes AS9100D et NADCAP. La norme importe moins que de savoir si le fournisseur peut présenter un dossier complet pour votre part.
+La clause 8.5.2 de l’ISO 9001 couvre l’identification et la traçabilité en production. Les programmes automobiles ajoutent l’IATF 16949, et le travail dans l’aérospatiale ajoute souvent les attentes AS9100D et NADCAP. La norme importe moins que de savoir si le fournisseur peut présenter un dossier complet pour votre pièce.
 
 </details>
 
-**9. Une société de négoce peut-elle assurer une réelle traçabilité ?**
+**9. Une société de négoce peut-elle assurer une réelle traçabilité ?**
 
 <details>
 <summary>Réponse</summary>
 
-Rarement. La traçabilité réside dans l'usine qui coupe, dépose et durcit la pièce. Un commerçant peut transmettre des certificats, mais il ne peut pas reconstituer un cycle de durcissement ni identifier le rouleau entré dans un stratifié. Achetez auprès de l'usine qui possède les disques.
+Rarement. La traçabilité réside dans l’usine qui coupe, couche et durcit la pièce. Un commerçant peut transmettre des certificats, mais il ne peut pas reconstituer un cycle de durcissement ni identifier quel rouleau est entré dans un stratifié. Achetez auprès de l’usine qui possède les enregistrements.
 
 </details>
 

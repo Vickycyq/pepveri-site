@@ -1,7 +1,7 @@
 ---
-title: "Salons commerciaux et références de pièces automobiles : comment trouver des fournisseurs vérifiés en Chine"
-description: "Utilisez l'annuaire des exposants comme pré-sélection gratuite, enregistrez les champs appropriés sur chaque stand et vérifiez chaque prospect dans les 48 heures : un guide de l'acheteur pour les salons professionnels et les références."
-lead: "Utilisez l'annuaire des exposants comme pré-sélection gratuite, enregistrez les champs appropriés sur chaque stand et vérifiez chaque prospect dans les 48 heures : un guide de l'acheteur pour les salons professionnels et les références."
+title: "Salons pièces automobiles Chine fournisseurs"
+description: "Trouver des fournisseurs vérifiés dans les salons de pièces automobiles en Chine : préparer son annuaire, poser les bonnes questions et classer les contacts."
+lead: "Trouver des fournisseurs vérifiés dans les salons de pièces automobiles en Chine : préparer son annuaire, poser les bonnes questions et classer les contacts."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Bases de l’approvisionnement en pièces automobiles en Chine"
@@ -10,21 +10,21 @@ weight: 70
 date: "2026-12-11"
 draft: false
 faqs:
-  - q: "« Les salons professionnels en valent-ils encore la peine pour s'approvisionner en pièces automobiles ?"
+  - q: "Les salons professionnels en valent-ils encore la peine pour s’approvisionner en pièces automobiles ?"
     a: "Oui, pour créer rapidement une liste restreinte vérifiée. Automechanika Shanghai 2025 a attiré 7 465 exposants de 44 pays sur 383 000 mètres carrés. Vous pouvez inspecter des échantillons physiques, juger de la profondeur technique et rencontrer plusieurs fournisseurs en un seul endroit. Optez pour une liste restreinte, pas seulement un passeport."
-  - q: "Puis-je utiliser un annuaire de salons professionnels sans y assister ?"
-    a: "Oui. Les listes d'exposants sont publiques. Téléchargez l'annuaire, filtrez par catégorie et par pays, puis envoyez un e-mail aux entreprises sélectionnées avec la même question technique que vous poseriez sur une plateforme. Demandez à quels salons ils participent et leur numéro de stand. Vous pouvez vérifier la réponse par rapport à l'annuaire officiel - une réponse vague est un signal."
-  - q: "« Que dois-je enregistrer sur chaque stand ?"
-    a: "Capturez six champs : la photo du produit, la carte de visite de la personne avec qui vous allez réellement traiter, le prix lié à une quantité, le MOQ, le délai de livraison et votre impression - usine ou commerçant, rapide ou lente. Après quarante stands, tout se ressemble. Un tableau partagé permet de maintenir une comparaison honnête."
-  - q: "Comment vérifier un fournisseur rencontré lors d'un salon ?"
-    a: "Dans les 24 à 48 heures, obtenez le nom légal chinois exact et l'USCC à 18 chiffres, vérifiez sur gsxt.gov.cn le statut actif et l'étendue de la fabrication, examinez les dossiers judiciaires et les débiteurs malhonnêtes, et confirmez que le bénéficiaire sur la facture pro forma correspond à l'entité agréée. Ne transférez jamais de dépôt sur un compte personnel."
-  - q: "Un grand stand signifie-t-il qu'un fournisseur est une véritable usine ?"
-    a: "Non. Un stand montre que l'exposant a payé pour l'espace et expédié les marchandises, ce qui constitue un filtre utile à faible coût, et non une preuve de propriété. Demandez où se trouve l'usine, demandez une vidéo d'atelier en direct et des connaissements récents. Un véritable fabricant accueille favorablement une visite d'usine après le salon ; un intermédiaire commercial étale."
-  - q: "Les référencements sont-ils fiables pour trouver des fournisseurs ?"
-    a: "Ce sont souvent les meilleurs prospects. Une recommandation de quelqu'un qui a déjà passé trois commandes auprès d'un fournisseur vaut mieux qu'un badge de plateforme. Mais posez une question spécifique - une catégorie de pièce, un MOQ et un marché de destination - et non \"connaissez-vous un bon fournisseur\". Et vérifiez la référence via la même liste de contrôle."
-  - q: "« Puis-je trouver le fournisseur d'un concurrent ?"
-    a: "Aux États-Unis, les registres d'importation sont publics. Des services tels que ImportGenius, Panjiva et ImportYeti montrent quelle usine à l'étranger fournit une marque. Le Royaume-Uni et l'UE ne publient pas les mêmes données au niveau des expéditions. Utilisez-les pour établir une liste restreinte, puis vérifiez indépendamment."
-  - q: "Dois-je passer une commande sur le salon ?"
+  - q: "Puis-je utiliser un annuaire de salons professionnels sans y assister ?"
+    a: "Oui. Les listes d’exposants sont publiques. Téléchargez l’annuaire, filtrez par catégorie et par pays, puis envoyez un e-mail aux entreprises sélectionnées avec la même question technique que vous poseriez sur une plateforme. Demandez à quels salons ils participent et leur numéro de stand. Vous pouvez vérifier la réponse par rapport à l’annuaire officiel - une réponse vague est un signal."
+  - q: "Que dois-je enregistrer sur chaque stand ?"
+    a: "Capturez six champs : la photo du produit, la carte de visite de la personne avec qui vous allez réellement traiter, le prix lié à une quantité, le MOQ, le délai de livraison et votre impression - usine ou commerçant, rapide ou lente. Après quarante stands, tout se ressemble. Un tableau partagé permet de maintenir une comparaison honnête."
+  - q: "Comment vérifier un fournisseur rencontré lors d’un salon ?"
+    a: "Dans les 24 à 48 heures, obtenez le nom légal chinois exact et l’USCC à 18 chiffres, vérifiez sur gsxt.gov.cn le statut actif et l’étendue de la fabrication, examinez les dossiers judiciaires et les débiteurs malhonnêtes, et confirmez que le bénéficiaire sur la facture pro forma correspond à l’entité agréée. Ne transférez jamais de dépôt sur un compte personnel."
+  - q: "Un grand stand signifie-t-il qu’un fournisseur est une véritable usine ?"
+    a: "Non. Un stand montre que l’exposant a payé pour l’espace et expédié les marchandises, ce qui constitue un filtre utile à faible coût, et non une preuve de propriété. Demandez où se trouve l’usine, demandez une vidéo d’atelier en direct et des connaissements récents. Un véritable fabricant accueille favorablement une visite d’usine après le salon ; un intermédiaire commercial étale."
+  - q: "Les référencements sont-ils fiables pour trouver des fournisseurs ?"
+    a: "Ce sont souvent les meilleurs prospects. Une recommandation de quelqu’un qui a déjà passé trois commandes auprès d’un fournisseur vaut mieux qu’un badge de plateforme. Mais posez une question spécifique - une catégorie de pièce, un MOQ et un marché de destination - et non »connaissez-vous un bon fournisseur« . Et vérifiez la référence via la même liste de contrôle."
+  - q: "Puis-je trouver le fournisseur d’un concurrent ?"
+    a: "Aux États-Unis, les registres d’importation sont publics. Des services tels que ImportGenius, Panjiva et ImportYeti montrent quelle usine à l’étranger fournit une marque. Le Royaume-Uni et l’UE ne publient pas les mêmes données au niveau des expéditions. Utilisez-les pour établir une liste restreinte, puis vérifiez indépendamment."
+  - q: "Dois-je passer une commande sur le salon ?"
     a: "Habituellement non. Collectez des devis et des échantillons, obtenez des réponses écrites à vos questions, puis comparez avant de vous engager. Un fournisseur qui tarde à répondre avant la commande accélère rarement après. Expédiez les échantillons chez vous par coursier et évaluez-les par rapport à vos spécifications avant une commande pilote."
 ---
 
@@ -40,7 +40,7 @@ Cette distinction est importante dans le domaine des pièces automobiles. Un ser
 
 Voici un fait que la plupart des acheteurs oublient. L'annuaire des exposants est public. Vous pouvez le télécharger avant de voler ou l'utiliser sans voler du tout.
 
-Chaque exposant a payé l'espace, expédié ses produits à travers le pays et engagé son personnel pendant quatre jours sur un stand. Un fabricant de pièces l’a dit clairement : louer un site Web pendant un an est facile ; réserver un stand, transporter des biens physiques et rester là pendant quatre jours est un niveau d'engagement différent. Ce n'est pas une preuve d'usine, mais c'est un premier filtre bon marché.
+Chaque exposant a payé l'espace, expédié ses produits à travers le pays et engagé son personnel pendant quatre jours sur un stand. Un fabricant de pièces l’a dit clairement : louer un site Web pendant un an est facile ; réserver un stand, transporter des biens physiques et rester là pendant quatre jours est un niveau d'engagement différent. Ce n'est pas une preuve d'usine, mais c'est un premier filtre bon marché.
 
 Utilisez-le de cette façon.
 
@@ -72,14 +72,14 @@ Préparez un petit dossier de sourcing avant le voyage. Incluez les références
 
 Après quarante stands, tout se ressemble. Écrivez sur la carte de visite au moment où vous la prenez : le numéro du stand et votre impression. Ensuite, placez chaque fournisseur dans un tableau avec les mêmes colonnes.
 
-| Feld zum Aufzeichnen | Weil es wichtig ist |
+| Champ à consigner | Pourquoi c'est utile |
 |---|---|
 | Photo du produit | Unterscheidet später ähnlich aussehende Teile |
-| Carte des contacts Contacts | Sie brauchen die Person, die die Bestellung abwickelt, nicht den Standbegrüßer |
-| Preis an eine Menge gebunden | Un prix n'est pas disponible, il n'y a pas de prix |
-| Mindestbestellmenge | Entscheidet, ob der Lieferant zu Ihrer ersten Bestellung passt |
-| Temps prévisionnel | Revela se eles mantêm estoque ou fazem schluchzen encomenda |
-| Votre commande | Fabrik oder Handel, schnell oder schnell, warten Sie, bevor Sie es besuchen oder nicht |
+| Carte du contact désigné | Il faut la personne qui traitera la commande, pas l'hôtesse du stand |
+| Prix lié à une quantité | Un prix sans quantité n'est pas un devis |
+| MOQ | Détermine si le fournisseur convient à votre première commande |
+| Délai de livraison | Révèle s’ils ont du stock ou produisent sur commande |
+| Votre impression | Usine ou commerçant, réactif ou lent, à revoir ou non |
 
 Visez trois candidats crédibles par partie. Envoyez à chacun un exemple de demande et une demande de devis formelle. Regardez qui répond en premier. Un fournisseur qui est lent avant la commande devient rarement rapide après. Le meilleur candidat est souvent celui qui envoie un devis réel et détaillé avant que quiconque ne le poursuive.
 
@@ -96,7 +96,7 @@ Exécutez ces quatre vérifications dans l’ordre.
 3. **Écran les dossiers des tribunaux et des débiteurs malhonnêtes.** Une licence propre ne dit rien sur les capitaux propres gelés, les poursuites commerciales en cours ou une place sur la liste des défaillants du jugement du tribunal. Un fournisseur en difficulté financière peut accepter un acompte et ne pas livrer.
 4. **Faites correspondre le bénéficiaire à l'entité agréée.** Le nom du bénéficiaire sur la facture pro forma doit correspondre à celui de l'entreprise vérifiée. N’envoyez jamais de dépôt à une société écran indépendante ou à un compte bancaire personnel.
 
-Un acheteur a reçu un jour un catalogue soigné, un vendeur parlant couramment l'anglais et un grand stand. Les quatre contrôles ont duré un après-midi. Le nom légal chinois figurant sur la facture appartenait à une société différente de celle figurant sur la licence. Il s'est éloigné. Le stand avait l'air convaincant ; les documents ne l'ont pas fait.
+Un acheteur a reçu un jour un catalogue soigné, un vendeur parlant couramment l'anglais et un grand stand. Les quatre contrôles ont duré un après-midi. Le nom légal chinois figurant sur la facture appartenait à une société différente de celle figurant sur la licence. Il s'est éloigné. Le stand avait l'air convaincant ; les documents ne l'ont pas fait.
 
 ### Pourquoi un grand stand n'est pas une usine
 
@@ -112,7 +112,7 @@ Une référence d’une personne ayant passé trois commandes auprès du même f
 
 ### Posez une question spécifique
 
-Les références échouent lorsque la question est paresseuse. « Connaissez-vous un bon fournisseur ? produit le silence, car personne ne veut recommander la mauvaise personne. Donnez au réseau quelque chose de étroit avec lequel travailler.
+Les références échouent lorsque la question est paresseuse. « Connaissez-vous un bon fournisseur ? » produit le silence, car personne ne veut recommander la mauvaise personne. Donnez au réseau quelque chose de étroit avec lequel travailler.
 
 Une meilleure question nomme la catégorie, la contrainte et le marché : « Qui fabrique des plaquettes de frein à un MOQ inférieur à 500 et les expédie vers un entrepôt américain ? » Quelqu'un peut répondre à cela. Les forums industriels, les groupes d’importateurs, les associations professionnelles et les communautés d’acheteurs privés échangent ce type d’informations chaque semaine. Les personnes qui répondent le mieux sont souvent d’autres acheteurs et non des vendeurs.
 
@@ -151,68 +151,68 @@ Les salons professionnels et les références vous offrent de meilleurs points d
 
 ## Foire aux questions
 
-**1. « Les salons professionnels en valent-ils encore la peine pour s'approvisionner en pièces automobiles ?**
+**1. Les salons professionnels en valent-ils encore la peine pour s’approvisionner en pièces automobiles ?**
 
 <details>
 <summary>Réponse</summary>
 
-Oui, pour créer rapidement une liste restreinte vérifiée. Automechanika Shanghai 2025 a attiré 7 465 exposants de 44 pays sur 383 000 mètres carrés. Vous pouvez inspecter des échantillons physiques, juger de la profondeur technique et rencontrer plusieurs fournisseurs en un seul endroit. Partez avec une liste restreinte, pas seulement un passeport.
+Oui, pour créer rapidement une liste restreinte vérifiée. Automechanika Shanghai 2025 a attiré 7 465 exposants de 44 pays sur 383 000 mètres carrés. Vous pouvez inspecter des échantillons physiques, juger de la profondeur technique et rencontrer plusieurs fournisseurs en un seul endroit. Optez pour une liste restreinte, pas seulement un passeport.
 </details>
 
-**2. Puis-je utiliser un annuaire de salons professionnels sans y assister ?**
+**2. Puis-je utiliser un annuaire de salons professionnels sans y assister ?**
 
 <details>
 <summary>Réponse</summary>
 
-Oui. Les listes des exposants sont publiques. Téléchargez l'annuaire, filtrez par catégorie et par pays, puis envoyez un e-mail aux entreprises correspondantes avec la même question technique que vous poseriez sur une plateforme. Demandez à quels salons ils participent et leur numéro de stand. Vous pouvez vérifier la réponse dans l’annuaire officiel : une réponse vague est un signal.
+Oui. Les listes d’exposants sont publiques. Téléchargez l’annuaire, filtrez par catégorie et par pays, puis envoyez un e-mail aux entreprises sélectionnées avec la même question technique que vous poseriez sur une plateforme. Demandez à quels salons ils participent et leur numéro de stand. Vous pouvez vérifier la réponse par rapport à l’annuaire officiel - une réponse vague est un signal.
 </details>
 
-**3. « Que dois-je enregistrer sur chaque stand ?**
+**3. Que dois-je enregistrer sur chaque stand ?**
 
 <details>
 <summary>Réponse</summary>
 
-Capturez six champs : la photo du produit, la carte de visite de la personne avec laquelle vous traiterez réellement, le prix lié à une quantité, le MOQ, le délai de livraison et votre impression – usine ou commerçant, rapide ou lente. Après quarante stands, tout se ressemble. Une table partagée maintient la comparaison honnête.
+Capturez six champs : la photo du produit, la carte de visite de la personne avec qui vous allez réellement traiter, le prix lié à une quantité, le MOQ, le délai de livraison et votre impression - usine ou commerçant, rapide ou lente. Après quarante stands, tout se ressemble. Un tableau partagé permet de maintenir une comparaison honnête.
 </details>
 
-**4. Comment vérifier un fournisseur rencontré lors d'un salon ?**
+**4. Comment vérifier un fournisseur rencontré lors d’un salon ?**
 
 <details>
 <summary>Réponse</summary>
 
-Dans les 24 à 48 heures, obtenez le nom légal chinois exact et l'USCC à 18 chiffres, vérifiez-le sur gsxt.gov.cn pour connaître le statut actif et l'étendue de la fabrication, examinez les dossiers judiciaires et les débiteurs malhonnêtes, et confirmez que le bénéficiaire sur la facture pro forma correspond à l'entité agréée. Ne virez jamais un dépôt sur un compte personnel.
+Dans les 24 à 48 heures, obtenez le nom légal chinois exact et l’USCC à 18 chiffres, vérifiez sur gsxt.gov.cn le statut actif et l’étendue de la fabrication, examinez les dossiers judiciaires et les débiteurs malhonnêtes, et confirmez que le bénéficiaire sur la facture pro forma correspond à l’entité agréée. Ne transférez jamais de dépôt sur un compte personnel.
 </details>
 
-**5. Un grand stand signifie-t-il qu'un fournisseur est une véritable usine ?**
+**5. Un grand stand signifie-t-il qu’un fournisseur est une véritable usine ?**
 
 <details>
 <summary>Réponse</summary>
 
-Non. Un stand montre que l'exposant a payé pour l'espace et expédié les marchandises, ce qui constitue un filtre utile à faible coût et non une preuve de propriété. Demandez où se trouve l'usine, demandez une vidéo d'atelier en direct et des connaissements récents. Un véritable fabricant accueille favorablement une visite d’usine après le salon ; un intermédiaire commercial s'arrête.
+Non. Un stand montre que l’exposant a payé pour l’espace et expédié les marchandises, ce qui constitue un filtre utile à faible coût, et non une preuve de propriété. Demandez où se trouve l’usine, demandez une vidéo d’atelier en direct et des connaissements récents. Un véritable fabricant accueille favorablement une visite d’usine après le salon ; un intermédiaire commercial étale.
 </details>
 
-**6. Les référencements sont-ils fiables pour trouver des fournisseurs ?**
+**6. Les référencements sont-ils fiables pour trouver des fournisseurs ?**
 
 <details>
 <summary>Réponse</summary>
 
-Ce sont souvent les meilleures pistes. Une recommandation d’une personne ayant déjà passé trois commandes auprès d’un fournisseur vaut mieux qu’un badge de plateforme. Mais posez une question spécifique – une catégorie de pièce, un MOQ et un marché de destination – et non « connaissez-vous un bon fournisseur ». Et vérifiez la référence via la même liste de contrôle.
+Ce sont souvent les meilleurs prospects. Une recommandation de quelqu’un qui a déjà passé trois commandes auprès d’un fournisseur vaut mieux qu’un badge de plateforme. Mais posez une question spécifique - une catégorie de pièce, un MOQ et un marché de destination - et non »connaissez-vous un bon fournisseur« . Et vérifiez la référence via la même liste de contrôle.
 </details>
 
-**7. « Puis-je trouver le fournisseur d'un concurrent ?**
+**7. Puis-je trouver le fournisseur d’un concurrent ?**
 
 <details>
 <summary>Réponse</summary>
 
-Aux États-Unis, les registres d'importation sont publics. Des services tels que ImportGenius, Panjiva et ImportYeti montrent quelle usine étrangère fournit une marque. Le Royaume-Uni et l’UE ne publient pas les mêmes données au niveau des expéditions. Utilisez-le pour créer une liste restreinte, puis vérifiez de manière indépendante.
+Aux États-Unis, les registres d’importation sont publics. Des services tels que ImportGenius, Panjiva et ImportYeti montrent quelle usine à l’étranger fournit une marque. Le Royaume-Uni et l’UE ne publient pas les mêmes données au niveau des expéditions. Utilisez-les pour établir une liste restreinte, puis vérifiez indépendamment.
 </details>
 
-**8. Dois-je passer une commande sur le salon ?**
+**8. Dois-je passer une commande sur le salon ?**
 
 <details>
 <summary>Réponse</summary>
 
-Généralement non. Recueillez des devis et des échantillons, obtenez des réponses écrites à vos questions, puis comparez avant de vous engager. Un fournisseur qui tarde à répondre avant la commande accélère rarement après. Expédiez les échantillons chez vous par coursier et évaluez-les par rapport à vos spécifications avant une commande pilote.
+Habituellement non. Collectez des devis et des échantillons, obtenez des réponses écrites à vos questions, puis comparez avant de vous engager. Un fournisseur qui tarde à répondre avant la commande accélère rarement après. Expédiez les échantillons chez vous par coursier et évaluez-les par rapport à vos spécifications avant une commande pilote.
 </details>
 
 ## Ressources connexes

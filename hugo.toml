@@ -66,7 +66,10 @@ summaryLength = 30
   languageName = "Français"
   languageCode = "fr-FR"
   weight = 5
-  title = "Pepveri Pièces Auto | Fournisseur B2B de pièces détachées chinoises"
+  title = "Pepveri | Fournisseur de pièces automobiles chine"
+
+[languages.fr.params]
+  description = "Pièces automobiles en gros depuis la Chine freins, moteur, carrosserie et pièces EV, sourcées et contrôlées pour les importateurs."
 
 [languages.it]
   languageName = "Italiano"

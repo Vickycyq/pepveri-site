@@ -1,7 +1,7 @@
 ---
-title: "Comment vérifier les fournisseurs chinois de pièces automobiles avant de passer des commandes groupées"
-description: "Une liste de contrôle de vérification des commandes groupées : vérifiez l'entité juridique, lisez le champ d'application de l'IATF 16949, exigez des preuves PPAP et Cpk, tracez le matériel et structurez le paiement en tant que contrôle des risques."
-lead: "Une liste de contrôle de vérification des commandes groupées : vérifiez l'entité juridique, lisez le champ d'application de l'IATF 16949, exigez des preuves PPAP et Cpk, tracez le matériel et structurez le paiement en tant que contrôle des risques."
+title: "Vérifier fournisseurs chinois pièces auto"
+description: "Vérifier un fournisseur chinois de pièces automobiles avant une commande groupée : entité juridique, certificats, échantillon et étapes de paiement."
+lead: "Vérifier un fournisseur chinois de pièces automobiles avant une commande groupée : entité juridique, certificats, échantillon et étapes de paiement."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Bases de l’approvisionnement en pièces automobiles en Chine"
@@ -10,22 +10,22 @@ weight: 50
 date: "2026-12-11"
 draft: false
 faqs:
-  - q: "Quelle est la vérification la plus importante avant une commande groupée ?"
-    a: "Vérifiez l'entité juridique et le site de fabrication, puis lisez le certificat de qualité pour connaître la portée et l'expiration. Un certificat qui couvre l'usinage mais pas votre famille de pièces ne vaut rien. Vérifiez l'USCC sur gsxt.gov.cn, confirmez que le bénéficiaire correspond à la société agréée et inspectez le site avant de verser un dépôt important."
-  - q: "Comment vérifier un certificat IATF 16949 ?"
-    a: "Vérifiez trois choses : l'organisme émetteur figure sur la liste reconnue par l'IATF, le champ d'application couvre votre famille de pièces et l'adresse du site correspond à l'usine faisant l'objet d'un audit de surveillance en cours. L'IATF 16949 certifie un site de fabrication, pas un siège social - deux usines dans la même ville ne peuvent pas partager un même certificat. Le certificat est valable trois ans avec une surveillance annuelle."
-  - q: "Qu'est-ce que le PPAP et pourquoi est-il important pour les commandes groupées ?"
-    a: "PPAP est le processus d'approbation des pièces de production. Au niveau 3, demandez la capacité du processus de l'élément 11 avec un Cpk égal ou supérieur à 1,67 de la production, l'élément 8 de l'analyse du système de mesure, l'élément 9 une disposition en neuf pièces et l'élément 17 du matériau du lot réel. Les données de capacité provenant d'un essai ne sont pas acceptables."
-  - q: "Comment dois-je structurer le paiement d'une commande importante ?"
-    a: "Utilisez des étapes. Une structure courante est un dépôt de 30 %, 60 % après une inspection avant expédition réussie et 10 % après réception et acceptation. De nombreux acheteurs acceptent 30/70 sur les petites commandes, mais les 10 % supplémentaires modifient l'incitation du fournisseur. Ne payez jamais 100 % d'avance sur un compte personnel."
-  - q: "Dans quelle mesure la fraude auprès des fournisseurs est-elle courante et puis-je récupérer l'argent ?"
+  - q: "Quelle est la vérification la plus importante avant une commande groupée ?"
+    a: "Vérifiez l’entité juridique et le site de fabrication, puis lisez le certificat de qualité pour connaître la portée et l’expiration. Un certificat qui couvre l’usinage mais pas votre famille de pièces ne vaut rien. Vérifiez l’USCC sur gsxt.gov.cn, confirmez que le bénéficiaire correspond à la société agréée et inspectez le site avant de verser un dépôt important."
+  - q: "Comment vérifier un certificat IATF 16949 ?"
+    a: "Vérifiez trois choses : l’organisme émetteur figure sur la liste reconnue par l’IATF, le champ d’application couvre votre famille de pièces et l’adresse du site correspond à l’usine faisant l’objet d’un audit de surveillance en cours. L’IATF 16949 certifie un site de fabrication, pas un siège social - deux usines dans la même ville ne peuvent pas partager un même certificat. Le certificat est valable trois ans avec une surveillance annuelle."
+  - q: "Qu’est-ce que le PPAP et pourquoi est-il important pour les commandes groupées ?"
+    a: "PPAP est le processus d’approbation des pièces de production. Au niveau 3, demandez la capacité du processus de l’élément 11 avec un Cpk égal ou supérieur à 1,67 de la production, l’élément 8 de l’analyse du système de mesure, l’élément 9 une disposition en neuf pièces et l’élément 17 du matériau du lot réel. Les données de capacité provenant d’un essai ne sont pas acceptables."
+  - q: "Comment dois-je structurer le paiement d’une commande importante ?"
+    a: "Utilisez des étapes. Une structure courante est un dépôt de 30 %, 60 % après une inspection avant expédition réussie et 10 % après réception et acceptation. De nombreux acheteurs acceptent 30/70 sur les petites commandes, mais les 10 % supplémentaires modifient l’incitation du fournisseur. Ne payez jamais 100 % d’avance sur un compte personnel."
+  - q: "Dans quelle mesure la fraude auprès des fournisseurs est-elle courante et puis-je récupérer l’argent ?"
     a: "Les données du secteur pour 2025 évaluent les pertes mondiales dues à la fraude des fournisseurs à 47 milliards de dollars, avec 73 % des cas liés à une vérification faible et à un recouvrement inférieur à 15 %. La prévention est la seule stratégie réaliste. Utilisez un mode de paiement avec un chemin de réclamation, conservez les messages et les spécifications par écrit et vérifiez les changements bancaires par téléphone en utilisant un numéro connu."
-  - q: "Qu'est-ce qu'une arnaque au compte bancaire BEC ?"
-    a: "Business Email Compromise. L'e-mail d'un fournisseur est compromis et un message arrivant le jour du paiement redirige le dépôt vers un nouveau compte. Les pertes liées à cette arnaque ont dépassé 3 milliards de dollars dans le monde en 2025. Confirmez tout changement bancaire par téléphone ou par vidéo en utilisant un numéro que vous aviez déjà, jamais dans l'e-mail."
-  - q: "Ai-je besoin d'une inspection par un tiers pour les pièces automobiles ?"
-    a: "Oui. Pour une première commande groupée, utilisez l'inspection avant expédition AQL 2,5 lorsque la production est terminée à 80 % à 100 %. Un inspecteur qualifié coûte environ 300 $ à 420 $ par jour-homme et livre un rapport photo en un à deux jours. Associez-le à un échantillon signé comme norme de référence."
-  - q: "« Un certificat peut-il être falsifié ?"
-    a: "Le document peut être copié, mais le système ne peut pas être maintenu. IATF 16949 exige des audits de surveillance annuels et 12 mois d'enregistrements de performance. Vérifiez le numéro de certificat auprès de l'organisme émetteur et confirmez la portée et le site. Un fournisseur qui refuse la vérification ou montre une portée qui exclut votre pièce est un problème."
+  - q: "Qu’est-ce qu’une arnaque au compte bancaire BEC ?"
+    a: "Business Email Compromise. L’e-mail d’un fournisseur est compromis et un message arrivant le jour du paiement redirige le dépôt vers un nouveau compte. Les pertes liées à cette arnaque ont dépassé 3 milliards de dollars dans le monde en 2025. Confirmez tout changement bancaire par téléphone ou par vidéo en utilisant un numéro que vous aviez déjà, jamais dans l’e-mail."
+  - q: "Ai-je besoin d’une inspection par un tiers pour les pièces automobiles ?"
+    a: "Oui. Pour une première commande groupée, utilisez l’inspection avant expédition AQL 2,5 lorsque la production est terminée à 80 % à 100 %. Un inspecteur qualifié coûte environ 300 $ à 420 $ par jour-homme et livre un rapport photo en un à deux jours. Associez-le à un échantillon signé comme norme de référence."
+  - q: "Un certificat peut-il être falsifié ?"
+    a: "Le document peut être copié, mais le système ne peut pas être maintenu. IATF 16949 exige des audits de surveillance annuels et 12 mois d’enregistrements de performance. Vérifiez le numéro de certificat auprès de l’organisme émetteur et confirmez la portée et le site. Un fournisseur qui refuse la vérification ou montre une portée qui exclut votre pièce est un problème."
 ---
 
 Vérifier les fournisseurs chinois de pièces automobiles avant une commande groupée est une tâche différente de la vérification d’un fournisseur pour un échantillon. Un exemple de commande peut absorber une erreur. Une commande groupée ne le peut pas. Ce guide couvre la diligence raisonnable plus approfondie qu'exige un achat important : l'entité juridique, l'usine réelle, le certificat de qualité lu correctement, les preuves de processus telles que PPAP et Cpk, la traçabilité des matériaux et une structure de paiement qui maintient l'effet de levier entre vos mains jusqu'à ce que les marchandises atterrissent.
@@ -64,11 +64,11 @@ Un acheteur a reçu un jour un devis 44 % inférieur au prix du marché, avec un
 
 Pour les pièces automobiles, l'IATF 16949 est le système qualité de base. La plupart des acheteurs vérifient uniquement si un certificat existe. Cela ne suffit pas. Lisez-le pour trois choses.
 
-| Surprüfen | O que procurer | Sinal de Falha |
+| Contrôle | Ce qu'il faut vérifier | Signal d'échec |
 |---|---|---|
-| Corpo-Émetteur | Auf der List steht ein von der IATF bestätigter Zertifizierungsorganismus | Corpo desconhecido oder nicht aufgeführt |
-| Escopo | Cobre ta famille de pièces et de processus | Lorsque vous lirez ce Zeit dans Anspruch nehmen, erhalten Sie genaue Informationen |
-| Endereço do site | Entspricht dem von Ihnen gekauften Material | Endereço da sede ou outra cidade |
+| Organisme émetteur | Figure sur la liste des organismes reconnus par l'IATF | Organisme inconnu ou absent de la liste |
+| Périmètre | Couvre votre famille de pièces et votre procédé | Le périmètre mentionne seulement l'usinage alors qu'il vous faut de la fonderie |
+| Adresse du site | Correspond à l'usine chez qui vous achetez | Adresse du siège ou d'une autre ville |
 | Wachsamkeit | Auditoria, jährliche Registrierung | Sem vigilância após o primeiro ano |
 
 IATF 16949 certifie un site de fabrication et non un groupe d'entreprises. Deux usines dans la même ville ne peuvent pas partager un même certificat. Le certificat dure trois ans avec des audits de surveillance annuels et nécessite douze mois de dossiers de performance. Une usine légitime peut produire sur demande le numéro de certificat, la ligne de portée, la date d'expiration et la dernière date de surveillance.
@@ -117,8 +117,8 @@ Lorsque vous vérifiez un fournisseur avant une commande groupée, les condition
 | Garantie commerciale Alibaba | 70 à 90 % | Primeiros pedidos e novos fornecedores |
 | Services bancaires pour un partenaire vertigineux vérifié | 30 à 50 % | Fornecedores estabelecidos, termos escalonados |
 | XTransfer ou Einzahlung | 50 à 70 % | Pedidos de médio porte com fábricas controladas |
-| Western Union pour un contact personnel | Weniger et 10 % | Nulle |
-| Kryptowährung | Weniger et 5 % | Nulle |
+| Western Union vers un compte personnel | Moins de 10 % | Jamais |
+| Crypto-monnaie | Moins de 5 % | Jamais |
 
 Trade Assurance protège le paiement mais pas les spécifications. Si le fournisseur expédie des marchandises de catégorie B, vous avez toujours besoin de photos, de vidéos et d'un rapport d'inspection pour obtenir gain de cause. Chaque fournisseur a également une limite de couverture, et sortir de la plateforme supprime généralement la protection.
 
@@ -149,68 +149,68 @@ La vérification a aussi un côté positif. Un fournisseur qui répond aux quest
 
 ## Foire aux questions
 
-**1. Quelle est la vérification la plus importante avant une commande groupée ?**
+**1. Quelle est la vérification la plus importante avant une commande groupée ?**
 
 <details>
 <summary>Réponse</summary>
 
-Vérifiez l'entité juridique et le site de fabrication, puis lisez le certificat de qualité pour connaître la portée et l'expiration. Un certificat qui couvre l'usinage mais pas votre famille de pièces ne vaut rien. Vérifiez l'USCC sur gsxt.gov.cn, confirmez que le bénéficiaire correspond à la société agréée et inspectez le site avant de verser un dépôt important.
+Vérifiez l’entité juridique et le site de fabrication, puis lisez le certificat de qualité pour connaître la portée et l’expiration. Un certificat qui couvre l’usinage mais pas votre famille de pièces ne vaut rien. Vérifiez l’USCC sur gsxt.gov.cn, confirmez que le bénéficiaire correspond à la société agréée et inspectez le site avant de verser un dépôt important.
 </details>
 
-**2. Comment vérifier un certificat IATF 16949 ?**
+**2. Comment vérifier un certificat IATF 16949 ?**
 
 <details>
 <summary>Réponse</summary>
 
-Vérifiez trois choses : l'organisme émetteur figure sur la liste reconnue par l'IATF, le périmètre couvre votre famille de pièces et l'adresse du site correspond à l'usine faisant l'objet d'un audit de surveillance en cours. L'IATF 16949 certifie un site de fabrication, pas un siège social : deux usines dans la même ville ne peuvent pas partager un même certificat. Le certificat est valable trois ans avec surveillance annuelle.
+Vérifiez trois choses : l’organisme émetteur figure sur la liste reconnue par l’IATF, le champ d’application couvre votre famille de pièces et l’adresse du site correspond à l’usine faisant l’objet d’un audit de surveillance en cours. L’IATF 16949 certifie un site de fabrication, pas un siège social - deux usines dans la même ville ne peuvent pas partager un même certificat. Le certificat est valable trois ans avec une surveillance annuelle.
 </details>
 
-**3. Qu'est-ce que le PPAP et pourquoi est-il important pour les commandes groupées ?**
+**3. Qu’est-ce que le PPAP et pourquoi est-il important pour les commandes groupées ?**
 
 <details>
 <summary>Réponse</summary>
 
-PPAP est le processus d'approbation des pièces de production. Au niveau 3, demandez la capacité du processus de l'élément 11 avec un Cpk égal ou supérieur à 1,67 de la production, l'élément 8 de l'analyse du système de mesure, l'élément 9 une disposition en neuf pièces et l'élément 17 du matériau du lot réel. Les données de capacité issues d’un essai ne sont pas acceptables.
+PPAP est le processus d’approbation des pièces de production. Au niveau 3, demandez la capacité du processus de l’élément 11 avec un Cpk égal ou supérieur à 1,67 de la production, l’élément 8 de l’analyse du système de mesure, l’élément 9 une disposition en neuf pièces et l’élément 17 du matériau du lot réel. Les données de capacité provenant d’un essai ne sont pas acceptables.
 </details>
 
-**4. Comment dois-je structurer le paiement d'une commande importante ?**
+**4. Comment dois-je structurer le paiement d’une commande importante ?**
 
 <details>
 <summary>Réponse</summary>
 
-Utilisez des jalons. Une structure commune est un dépôt de 30 %, 60 % après une inspection avant expédition réussie et 10 % après réception et acceptation. De nombreux acheteurs acceptent 30/70 sur les petites commandes, mais les 10 % supplémentaires modifient l'incitation du fournisseur. Ne payez jamais 100 % d’avance sur un compte personnel.
+Utilisez des étapes. Une structure courante est un dépôt de 30 %, 60 % après une inspection avant expédition réussie et 10 % après réception et acceptation. De nombreux acheteurs acceptent 30/70 sur les petites commandes, mais les 10 % supplémentaires modifient l’incitation du fournisseur. Ne payez jamais 100 % d’avance sur un compte personnel.
 </details>
 
-**5. Dans quelle mesure la fraude auprès des fournisseurs est-elle courante et puis-je récupérer l'argent ?**
+**5. Dans quelle mesure la fraude auprès des fournisseurs est-elle courante et puis-je récupérer l’argent ?**
 
 <details>
 <summary>Réponse</summary>
 
-Les données du secteur pour 2025 évaluent les pertes mondiales liées à la fraude des fournisseurs à 47 milliards de dollars, avec 73 % des cas liés à une vérification faible et à un recouvrement inférieur à 15 %. La prévention est la seule stratégie réaliste. Utilisez un mode de paiement avec un chemin de réclamation, conservez les messages et les spécifications par écrit et vérifiez les modifications bancaires par téléphone à l'aide d'un numéro connu.
+Les données du secteur pour 2025 évaluent les pertes mondiales dues à la fraude des fournisseurs à 47 milliards de dollars, avec 73 % des cas liés à une vérification faible et à un recouvrement inférieur à 15 %. La prévention est la seule stratégie réaliste. Utilisez un mode de paiement avec un chemin de réclamation, conservez les messages et les spécifications par écrit et vérifiez les changements bancaires par téléphone en utilisant un numéro connu.
 </details>
 
-**6. Qu'est-ce qu'une arnaque au compte bancaire BEC ?**
+**6. Qu’est-ce qu’une arnaque au compte bancaire BEC ?**
 
 <details>
 <summary>Réponse</summary>
 
-Compromis de messagerie professionnelle. L'e-mail d'un fournisseur est compromis et un message arrivant le jour du paiement redirige le dépôt vers un nouveau compte. Les pertes liées à cette arnaque ont dépassé les 3 milliards de dollars dans le monde en 2025. Confirmez tout changement bancaire par téléphone ou par vidéo en utilisant un numéro que vous aviez déjà, jamais dans l'e-mail.
+Business Email Compromise. L’e-mail d’un fournisseur est compromis et un message arrivant le jour du paiement redirige le dépôt vers un nouveau compte. Les pertes liées à cette arnaque ont dépassé 3 milliards de dollars dans le monde en 2025. Confirmez tout changement bancaire par téléphone ou par vidéo en utilisant un numéro que vous aviez déjà, jamais dans l’e-mail.
 </details>
 
-**7. Ai-je besoin d'une inspection par un tiers pour les pièces automobiles ?**
+**7. Ai-je besoin d’une inspection par un tiers pour les pièces automobiles ?**
 
 <details>
 <summary>Réponse</summary>
 
-Oui. Pour une première commande groupée, utilisez l’inspection avant expédition AQL 2,5 lorsque la production est terminée à 80 % à 100 %. Un inspecteur qualifié coûte environ 300 à 420 dollars par jour-homme et livre un reportage photo en un à deux jours. Associez-le à un échantillon signé comme étalon de référence.
+Oui. Pour une première commande groupée, utilisez l’inspection avant expédition AQL 2,5 lorsque la production est terminée à 80 % à 100 %. Un inspecteur qualifié coûte environ 300 $ à 420 $ par jour-homme et livre un rapport photo en un à deux jours. Associez-le à un échantillon signé comme norme de référence.
 </details>
 
-**8. « Un certificat peut-il être falsifié ?**
+**8. Un certificat peut-il être falsifié ?**
 
 <details>
 <summary>Réponse</summary>
 
-Le document peut être copié, mais le système ne peut pas être maintenu. L'IATF 16949 exige des audits de surveillance annuels et 12 mois d'enregistrements de performances. Vérifiez le numéro du certificat auprès de l'organisme émetteur et confirmez la portée et le site. Un fournisseur qui refuse la vérification ou affiche un périmètre qui exclut votre pièce est un problème.
+Le document peut être copié, mais le système ne peut pas être maintenu. IATF 16949 exige des audits de surveillance annuels et 12 mois d’enregistrements de performance. Vérifiez le numéro de certificat auprès de l’organisme émetteur et confirmez la portée et le site. Un fournisseur qui refuse la vérification ou montre une portée qui exclut votre pièce est un problème.
 </details>
 
 ## Ressources connexes

@@ -1,7 +1,7 @@
 ---
-title: "Ningbo & Yuyao Mold Sourcing : un voyage de 3 jours pour les pièces automobiles"
-description: "Itinéraire d'approvisionnement en moisissures de 3 jours pour un acheteur à travers Ningbo et Yuyao. Quel district fabrique quel moule, les coûts réels d'outillage, le calendrier T1 et comment éviter le blocage."
-lead: "Itinéraire d'approvisionnement en moisissures de 3 jours pour un acheteur à travers Ningbo et Yuyao. Quel district fabrique quel moule, les coûts réels d'outillage, le calendrier T1 et comment éviter le blocage."
+title: "Moules pièces auto Ningbo Yuyao"
+description: "Approvisionnement en moules pour pièces automobiles à Ningbo et Yuyao : itinéraire de trois jours, ateliers et points de contrôle de l'outillage."
+lead: "Approvisionnement en moules pour pièces automobiles à Ningbo et Yuyao : itinéraire de trois jours, ateliers et points de contrôle de l'outillage."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Bases de l’approvisionnement en pièces automobiles en Chine"
@@ -10,21 +10,21 @@ weight: 80
 date: "2026-12-11"
 draft: false
 faqs:
-  - q: "Pourquoi Ningbo est-elle appelée la capitale chinoise du moule ?"
-    a: "La production de moules et de fixations de Ningbo représente environ 21 % et 20 % du marché national chinois. Chaque district est spécialisé : Ninghai dans les grands moules en plastique, Beilun dans le moulage sous pression, Yuyao dans les moules en plastique de précision, Cixi dans les moules pour appareils électroménagers et Yinzhou dans les moules pour pièces automobiles."
-  - q: "Combien coûte un moule d’injection à Yuyao ?"
-    a: "Un simple outil à cavité unique coûte entre 800 et 2 000 USD avec un échantillon T1 en deux semaines environ. Un outil à deux cavités de complexité moyenne avec actions latérales coûte entre 2 500 et 6 000 USD. L'outillage complexe à canaux chauds coûte entre 8 000 et 18 000 USD."
-  - q: "Pour quoi Yuyao est-il connu à part les moules ?"
+  - q: "Pourquoi Ningbo est-elle appelée la capitale chinoise du moule ?"
+    a: "La production de moules et de fixations de Ningbo représente environ 21 % et 20 % du marché national chinois. Chaque district est spécialisé : Ninghai dans les grands moules en plastique, Beilun dans le moulage sous pression, Yuyao dans les moules en plastique de précision, Cixi dans les moules pour appareils électroménagers et Yinzhou dans les moules pour pièces automobiles."
+  - q: "Combien coûte un moule d’injection à Yuyao ?"
+    a: "Un simple outil à cavité unique coûte entre 800 et 2 000 USD avec un échantillon T1 en deux semaines environ. Un outil à deux cavités de complexité moyenne avec actions latérales coûte entre 2 500 et 6 000 USD. L’outillage complexe à canaux chauds coûte entre 8 000 et 18 000 USD."
+  - q: "Pour quoi Yuyao est-il connu à part les moules ?"
     a: "Yuyao est la capitale chinoise du plastique. Le commerce annuel des matières plastiques dépasse 60 milliards CNY, avec plus de 6 000 fabricants. Dans un rayon de 20 kilomètres, vous pouvez acheter de la résine, de la couleur composée, découper un moule, lancer une production, appliquer un traitement de surface et assembler une pièce."
-  - q: "Combien de temps prend un échantillon T1 à Ningbo ?"
+  - q: "Combien de temps prend un échantillon T1 à Ningbo ?"
     a: "Un outil simple délivre le T1 en deux semaines environ. Un outil avec des actions secondaires prend trois à quatre semaines. Un outil complexe à canaux chauds prend cinq à six semaines. Ajoutez du temps pour les révisions T2 et T3 avant la production en série."
-  - q: "Quel district de Ningbo dois-je visiter pour les moules de pièces automobiles ?"
+  - q: "Quel district de Ningbo dois-je visiter pour les moules de pièces automobiles ?"
     a: "Yinzhou est spécialisé dans les moules de pièces automobiles et Beilun dans les moules de moulage sous pression pour les plateaux de batterie et les pièces structurelles. Yuyao est idéal pour les garnitures intérieures et extérieures en plastique de précision. Ninghai gère de grands moules en plastique tels que des pare-chocs et des panneaux de porte."
-  - q: "Comment puis-je éviter le blocage par la moisissure avec un fournisseur chinois ?"
-    a: "Inscrivez la propriété du moule à votre nom dans le contrat, enregistrez le numéro du moule et exigez une clause de transfert d'outil. Inspectez l’outil avant le paiement final. De nombreux acheteurs ignorent cette étape et ne peuvent plus tard déplacer la production sans payer à nouveau."
-  - q: "Puis-je fabriquer un moule pour moins de 5 000 unités ?"
-    a: "Oui. Les faibles coûts d'outillage de Yuyao rendent souvent les petites séries viables là où Shenzhen ou l'Europe ne le peuvent pas. Un outil à 1 500 USD réparti sur 3 000 unités n'ajoute que 0,50 USD par pièce. Demandez un outil simple sans actions secondaires inutiles."
-  - q: "Comment puis-je me rendre à Yuyao depuis Shanghai ?"
+  - q: "Comment puis-je éviter le blocage par la moisissure avec un fournisseur chinois ?"
+    a: "Inscrivez la propriété du moule à votre nom dans le contrat, enregistrez le numéro du moule et exigez une clause de transfert d’outil. Inspectez l’outil avant le paiement final. De nombreux acheteurs ignorent cette étape et ne peuvent plus tard déplacer la production sans payer à nouveau."
+  - q: "Puis-je fabriquer un moule pour moins de 5 000 unités ?"
+    a: "Oui. Les faibles coûts d’outillage de Yuyao rendent souvent les petites séries viables là où Shenzhen ou l’Europe ne le peuvent pas. Un outil à 1 500 USD réparti sur 3 000 unités n’ajoute que 0,50 USD par pièce. Demandez un outil simple sans actions secondaires inutiles."
+  - q: "Comment puis-je me rendre à Yuyao depuis Shanghai ?"
     a: "Yuyao se trouve à environ 40 minutes du centre-ville de Ningbo et du port de Ningbo-Zhoushan. Le train à grande vitesse le relie à Shanghai et Hangzhou. La plupart des acheteurs se rendent à Ningbo ou à Shanghai, puis réservent une voiture pour les visites du quartier."
 ---
 
@@ -82,7 +82,7 @@ Cela est important car cela supprime les transferts. Chaque transfert ajoute des
 
 ### Coûts réels d’outillage et timing T1
 
-Les acheteurs posent une question plus que toute autre : combien coûte l'outil ? Voici les gammes typiques de Yuyao.
+Les acheteurs posent une question plus que toute autre : combien coûte l'outil ? Voici les gammes typiques de Yuyao.
 
 | Type d'outil | Gamme de prix | Échantillon T1 | Idéal pour |
 |---|---|---|---|
@@ -139,7 +139,7 @@ Un bon voyage moule se gagne en préparation. Apportez ces éléments à chaque 
 Posez les cinq mêmes questions dans chaque magasin afin de pouvoir comparer les réponses.
 
 - Quelle nuance d'acier utilisez-vous pour le noyau et la cavité ?
-- Qui effectue le traitement thermique et puis-je voir le certificat ?
+- Qui effectue le traitement thermique et puis-je voir le certificat ?
 - Combien de cavités recommandez-vous et pourquoi ?
 - Quel est le temps de cycle pour une seule prise ?
 - Où se trouvera mon moule après la commande et à qui appartient-il ?
@@ -222,7 +222,7 @@ Pour les contrôles de qualité, consultez [notre guide de qualité des pièces 
 
 ## Foire aux questions
 
-**1. Pourquoi Ningbo est-elle appelée la capitale chinoise du moule ?**
+**1. Pourquoi Ningbo est-elle appelée la capitale chinoise du moule ?**
 
 <details>
 <summary>Réponse</summary>
@@ -230,15 +230,15 @@ Pour les contrôles de qualité, consultez [notre guide de qualité des pièces 
 La production de moules et de fixations de Ningbo représente environ 21 % et 20 % du marché national chinois. Chaque district est spécialisé : Ninghai dans les grands moules en plastique, Beilun dans le moulage sous pression, Yuyao dans les moules en plastique de précision, Cixi dans les moules pour appareils électroménagers et Yinzhou dans les moules pour pièces automobiles.
 </details>
 
-**2. Combien coûte un moule d’injection à Yuyao ?**
+**2. Combien coûte un moule d’injection à Yuyao ?**
 
 <details>
 <summary>Réponse</summary>
 
-Un simple outil à cavité unique coûte entre 800 et 2 000 USD avec un échantillon T1 en deux semaines environ. Un outil à deux cavités de complexité moyenne avec actions latérales coûte entre 2 500 et 6 000 USD. L'outillage complexe à canaux chauds coûte entre 8 000 et 18 000 USD.
+Un simple outil à cavité unique coûte entre 800 et 2 000 USD avec un échantillon T1 en deux semaines environ. Un outil à deux cavités de complexité moyenne avec actions latérales coûte entre 2 500 et 6 000 USD. L’outillage complexe à canaux chauds coûte entre 8 000 et 18 000 USD.
 </details>
 
-**3. Pour quoi Yuyao est-il connu à part les moules ?**
+**3. Pour quoi Yuyao est-il connu à part les moules ?**
 
 <details>
 <summary>Réponse</summary>
@@ -246,7 +246,7 @@ Un simple outil à cavité unique coûte entre 800 et 2 000 USD avec un échanti
 Yuyao est la capitale chinoise du plastique. Le commerce annuel des matières plastiques dépasse 60 milliards CNY, avec plus de 6 000 fabricants. Dans un rayon de 20 kilomètres, vous pouvez acheter de la résine, de la couleur composée, découper un moule, lancer une production, appliquer un traitement de surface et assembler une pièce.
 </details>
 
-**4. Combien de temps prend un échantillon T1 à Ningbo ?**
+**4. Combien de temps prend un échantillon T1 à Ningbo ?**
 
 <details>
 <summary>Réponse</summary>
@@ -254,7 +254,7 @@ Yuyao est la capitale chinoise du plastique. Le commerce annuel des matières pl
 Un outil simple délivre le T1 en deux semaines environ. Un outil avec des actions secondaires prend trois à quatre semaines. Un outil complexe à canaux chauds prend cinq à six semaines. Ajoutez du temps pour les révisions T2 et T3 avant la production en série.
 </details>
 
-**5. Quel district de Ningbo dois-je visiter pour les moules de pièces automobiles ?**
+**5. Quel district de Ningbo dois-je visiter pour les moules de pièces automobiles ?**
 
 <details>
 <summary>Réponse</summary>
@@ -262,23 +262,23 @@ Un outil simple délivre le T1 en deux semaines environ. Un outil avec des actio
 Yinzhou est spécialisé dans les moules de pièces automobiles et Beilun dans les moules de moulage sous pression pour les plateaux de batterie et les pièces structurelles. Yuyao est idéal pour les garnitures intérieures et extérieures en plastique de précision. Ninghai gère de grands moules en plastique tels que des pare-chocs et des panneaux de porte.
 </details>
 
-**6. Comment puis-je éviter le blocage par la moisissure avec un fournisseur chinois ?**
+**6. Comment puis-je éviter le blocage par la moisissure avec un fournisseur chinois ?**
 
 <details>
 <summary>Réponse</summary>
 
-Inscrivez la propriété du moule à votre nom dans le contrat, enregistrez le numéro du moule et exigez une clause de transfert d'outil. Inspectez l’outil avant le paiement final. De nombreux acheteurs ignorent cette étape et ne peuvent plus tard déplacer la production sans payer à nouveau.
+Inscrivez la propriété du moule à votre nom dans le contrat, enregistrez le numéro du moule et exigez une clause de transfert d’outil. Inspectez l’outil avant le paiement final. De nombreux acheteurs ignorent cette étape et ne peuvent plus tard déplacer la production sans payer à nouveau.
 </details>
 
-**7. Puis-je fabriquer un moule pour moins de 5 000 unités ?**
+**7. Puis-je fabriquer un moule pour moins de 5 000 unités ?**
 
 <details>
 <summary>Réponse</summary>
 
-Oui. Les faibles coûts d'outillage de Yuyao rendent souvent les petites séries viables là où Shenzhen ou l'Europe ne le peuvent pas. Un outil à 1 500 USD réparti sur 3 000 unités n'ajoute que 0,50 USD par pièce. Demandez un outil simple sans actions secondaires inutiles.
+Oui. Les faibles coûts d’outillage de Yuyao rendent souvent les petites séries viables là où Shenzhen ou l’Europe ne le peuvent pas. Un outil à 1 500 USD réparti sur 3 000 unités n’ajoute que 0,50 USD par pièce. Demandez un outil simple sans actions secondaires inutiles.
 </details>
 
-**8. Comment puis-je me rendre à Yuyao depuis Shanghai ?**
+**8. Comment puis-je me rendre à Yuyao depuis Shanghai ?**
 
 <details>
 <summary>Réponse</summary>

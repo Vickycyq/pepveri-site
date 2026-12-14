@@ -1,7 +1,7 @@
 ---
-title: "Qu'est-ce qu'un numéro de pièce OE et comment l'utiliser lors de l'approvisionnement en pièces automobiles en provenance de Chine"
-description: "Découvrez ce qu'est un numéro de pièce d'origine, comment lire les formats de marque, trouver le bon numéro, gérer les remplacements et les références croisées et rédiger une demande de devis pour la Chine qui obtient la bonne pièce."
-lead: "Découvrez ce qu'est un numéro de pièce d'origine, comment lire les formats de marque, trouver le bon numéro, gérer les remplacements et les références croisées et rédiger une demande de devis pour la Chine qui obtient la bonne pièce."
+title: "Trouver pièce par numéro OE"
+description: "Trouver une pièce par numéro OE en Chine : lire les formats constructeur, vérifier les remplacements et confirmer l'application avant commande."
+lead: "Trouver une pièce par numéro OE en Chine : lire les formats constructeur, vérifier les remplacements et confirmer l'application avant commande."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Bases de l’approvisionnement en pièces automobiles en Chine"
@@ -10,24 +10,24 @@ weight: 20
 date: "2026-12-11"
 draft: false
 faqs:
-  - q: "Qu'est-ce qu'un numéro de pièce OE ?"
-    a: "Il s'agit de la référence du constructeur automobile pour un composant spécifique. Considérez-le comme le numéro d'identification de la pièce. Il indique exactement au fournisseur de quel article vous parlez, sans vous fier à un nom de produit qui change d'un vendeur à l'autre."
-  - q: "Un numéro OE est-il identique à un numéro OEM ?"
-    a: "Dans le commerce quotidien, les vendeurs utilisent les deux comme référence du constructeur automobile. Strictement, OE signifie équipement d'origine et OEM signifie l'entreprise qui a fabriqué la pièce. Le numéro sur le catalogue du constructeur automobile est le numéro OE. Le code d'un fournisseur est un numéro différent."
-  - q: "Comment trouver le numéro OE de ma voiture ?"
-    a: "Décodez le VIN dans un catalogue constructeur ou EPC, lisez le numéro gravé sur l'ancienne pièce ou demandez à un revendeur. Utilisez la chaîne complète, y compris les lettres de suffixe. Vérifiez ensuite la référence actuelle avant de commander."
-  - q: "Puis-je utiliser un numéro OE pour trouver une alternative moins chère ?"
-    a: "Oui. Recherchez le numéro exact dans un catalogue de pièces de rechange pour trouver des références croisées. Vérifiez ensuite les dimensions, les connecteurs, les valeurs nominales et les notes de montage. Une description similaire à elle seule ne prouve pas l'interchangeabilité."
-  - q: "Qu'est-ce qu'un numéro OE remplacé ?"
-    a: "Il s'agit d'une ancienne référence remplacée par une plus récente après que le fabricant a révisé la pièce. Le remplacement ne fonctionne souvent que dans un seul sens. Recherchez les deux numéros et confirmez que la nouvelle pièce convient à votre véhicule avant d'acheter."
-  - q: "Pourquoi mon numéro de pièce comporte-t-il des lettres à la fin ?"
+  - q: "Qu’est-ce qu’un numéro de pièce OE ?"
+    a: "Il s’agit de la référence du constructeur automobile pour un composant spécifique. Considérez-le comme le numéro d’identification de la pièce. Il indique exactement au fournisseur de quel article vous parlez, sans vous fier à un nom de produit qui change d’un vendeur à l’autre."
+  - q: "Un numéro OE est-il identique à un numéro OEM ?"
+    a: "Dans le commerce quotidien, les vendeurs utilisent les deux comme référence du constructeur automobile. Strictement, OE signifie équipement d’origine et OEM signifie l’entreprise qui a fabriqué la pièce. Le numéro sur le catalogue du constructeur automobile est le numéro OE. Le code d’un fournisseur est un numéro différent."
+  - q: "Comment trouver le numéro OE de ma voiture ?"
+    a: "Décodez le VIN dans un catalogue constructeur ou EPC, lisez le numéro gravé sur l’ancienne pièce ou demandez à un revendeur. Utilisez la chaîne complète, y compris les lettres de suffixe. Vérifiez ensuite la référence actuelle avant de commander."
+  - q: "Puis-je utiliser un numéro OE pour trouver une alternative moins chère ?"
+    a: "Oui. Recherchez le numéro exact dans un catalogue de pièces de rechange pour trouver des références croisées. Vérifiez ensuite les dimensions, les connecteurs, les valeurs nominales et les notes de montage. Une description similaire à elle seule ne prouve pas l’interchangeabilité."
+  - q: "Qu’est-ce qu’un numéro OE remplacé ?"
+    a: "Il s’agit d’une ancienne référence remplacée par une plus récente après que le fabricant a révisé la pièce. Le remplacement ne fonctionne souvent que dans un seul sens. Recherchez les deux numéros et confirmez que la nouvelle pièce convient à votre véhicule avant d’acheter."
+  - q: "Pourquoi mon numéro de pièce comporte-t-il des lettres à la fin ?"
     a: "Les suffixes marquent généralement une révision ou une version. Les numéros VW et Audi tels que 8K0407271AJ se terminent par AJ. Supprimez le suffixe et vous pourrez commander une version plus ancienne ou différente de la pièce."
-  - q: "Quelle est la différence entre un VIN et un numéro OE ?"
+  - q: "Quelle est la différence entre un VIN et un numéro OE ?"
     a: "Un VIN identifie un véhicule. Un numéro OE identifie une pièce. Utilisez le VIN pour affiner le catalogue, puis prenez le numéro OE pour cette construction. Utilisez les deux ensemble pour une correspondance fiable."
-  - q: "Est-ce que toutes les voitures du même modèle et de la même année utilisent le même numéro de pièce ?"
-    a: "Non. Le moteur, le marché, la version et la date de production changent tous la référence. Une révision en milieu d'année ou une construction conforme aux spécifications Gulf peut utiliser une pièce différente. C'est pourquoi un catalogue spécifique au VIN est important."
-  - q: "Une photo du numéro de pièce prouve-t-elle que la pièce est authentique ?"
-    a: "Non. Une photo confirme ce qui est visible sur cet échantillon. Elle ne prouve pas l'origine, le lot ou l'identité du fournisseur. Pour les pièces de sécurité, conservez la facture, les photos de l'étiquette et les enregistrements de lots avec votre commande."
+  - q: "Est-ce que toutes les voitures du même modèle et de la même année utilisent le même numéro de pièce ?"
+    a: "Non. Le moteur, le marché, la version et la date de production changent tous la référence. Une révision en milieu d’année ou une construction conforme aux spécifications Gulf peut utiliser une pièce différente. C’est pourquoi un catalogue spécifique au VIN est important."
+  - q: "Une photo du numéro de pièce prouve-t-elle que la pièce est authentique ?"
+    a: "Non. Une photo confirme ce qui est visible sur cet échantillon. Elle ne prouve pas l’origine, le lot ou l’identité du fournisseur. Pour les pièces de sécurité, conservez la facture, les photos de l’étiquette et les enregistrements de lots avec votre commande."
 ---
 
 ---
@@ -58,12 +58,12 @@ Chaque créateur utilise son propre format. Il n’existe pas de norme mondiale.
 
 | Fabricant | Format typique | Aperçu | Côme ler |
 |---|---|---|---|
-| Toyota/Lexus | 5 Ziffern + 5 Zeichen | 90919-01253 | Le premier nom de bloc ou l'art de Peça |
-| VW/Audi/Skoda | 3 + 3 + 3 + lettres de suffixe | 06H905611C | Ein Teil des Zwischenblocks und der Hauptgruppe (1 moteur, 3 Getriebekästen, 6 Freiläufer) |
-| BMW/Mini | 11Ziffern | 31206795959 | Die ersten beiden Ziffern des Gruppenleiters (31 jours, 34 libres) |
-| Mercedes-Benz | A+10 Ziffern | A2043200389 | 204 pièces pour la série pro, 320 pièces pour le groupe de fonctions |
+| Toyota / Lexus | 5 chiffres + 5 caractères | 90919-01253 | Le premier bloc désigne le type de pièce |
+| VW / Audi / Skoda | 3 + 3 + 3 + lettres de suffixe | 06H905611C | Le début du bloc central est le groupe principal (1 moteur, 3 boîte, 6 freins) |
+| BMW / Mini | 11 chiffres | 31206795959 | Les deux premiers chiffres sont le groupe principal (31 essieu avant, 34 freins) |
+| Mercedes-Benz | A + 10 chiffres | A2043200389 | 204 désigne la série, 320 le groupe fonctionnel |
 | Gué | Mistura de letras e digitos | F01R00A039 | Le format varie selon la famille et les petits |
-| Directeur général | Hauptsächlich 6 à 8 Ziffern | 12621258 | Plus d'informations à trouver ici |
+| GM | Généralement 6 à 8 chiffres | 12621258 | Référence numérique courte |
 
 ### Les codes fournisseur s'exécutent sur un système différent
 
@@ -125,13 +125,13 @@ Demandez au vendeur quelle référence OE se trouve derrière chaque numéro sur
 
 Un seul jeu de plaquettes de frein peut porter cinq références. Chacun a un propriétaire différent et un poids différent dans votre décision.
 
-| Type de numéro | quien lo émet | Das ist es, was Sie wissen | Confiança para o juste |
+| Type de numéro | Qui le délivre | Ce qu'il indique | Fiabilité pour l'ajustement |
 |---|---|---|---|
-| Numéro de la pièce d'origine | Hersteller von Fahrzeugen | Peça publicada para ce veículo | Plus encore, un catalogue-VIN |
-| Numéro de substitution | Hersteller von Fahrzeugen | Vorherige ou letzte Révision | Alt, plus unidirectionnel |
-| Numéro OES/Niveau 1 | Original vom Anbieter | Sein Code für mon Teil. | Hoch für die entsprechende App |
-| Markennummer des Zubehörmarktes | Marque unique | une peça de repuesto | Nouveaux médias, selon le catalogue |
-| Code interne de l'usine | qualquer fabrica | Die Anzahl der werwendeten Stoffmodelle. | Médio, je surveille es |
+| Numéro OE | Constructeur automobile | Pièce telle que livrée pour ce véhicule | La plus élevée, depuis un catalogue VIN |
+| Numéro remplacé | Constructeur automobile | Révision antérieure ou plus récente | Élevée, mais à sens unique |
+| Numéro OES / niveau 1 | Fournisseur d'origine | Son code pour la même pièce | Élevée pour l'application correspondante |
+| Numéro de marque après-vente | Marque indépendante | Pièce de remplacement | Moyenne à élevée, selon le catalogue |
+| Code interne de l’usine | N’importe quelle usine | Numéro de modèle propre à l’usine | Moyen, jusqu’à vérification |
 
 Traitez le numéro OES avec soin. Un fournisseur de niveau 1 peut fabriquer une pièce pour la chaîne de montage et une pièce différente pour le marché secondaire. Les deux portent la même marque. Un seul correspond au dessin original. Demandez la référence croisée et la candidature.
 
@@ -151,7 +151,7 @@ Incluez ceci dans chaque ligne :
 - **Grade** : authentique, OES ou marché secondaire
 - **Documents requis** : certificat matière, rapport d'essai, photo de la pièce réelle
 
-Voici une ligne utilisable : "OE 8K0407271AJ, Audi A4 B8 2.0 TDI, bras de commande avant gauche, 200 pièces, avec douille montée, qualité OES, envoyer un dessin et un exemple de photo."
+Voici une ligne utilisable : « OE 8K0407271AJ, Audi A4 B8 2.0 TDI, bras de commande avant gauche, 200 pièces, avec douille montée, qualité OES, envoyer un dessin et un exemple de photo. »
 
 Cette phrase donne à l’usine tout ce dont elle a besoin. Il vous indique également qui lit attentivement. Un fournisseur sérieux répond par un numéro et une question. Un commerçant envoie une liste de prix.
 
@@ -191,76 +191,76 @@ Ne remplissez pas la page de variantes. Un numéro clair, appuyé par un tableau
 
 ## FAQ
 
-**1. Qu'est-ce qu'un numéro de pièce OE ?**
+**1. Qu’est-ce qu’un numéro de pièce OE ?**
 
 <details>
 <summary>Réponse</summary>
 
-Il s'agit de la référence du constructeur automobile pour un composant spécifique. Considérez-le comme le numéro d'identité de la pièce. Il indique exactement au fournisseur de quel article vous parlez, sans s'appuyer sur un nom de produit qui change d'un vendeur à l'autre.
+Il s’agit de la référence du constructeur automobile pour un composant spécifique. Considérez-le comme le numéro d’identification de la pièce. Il indique exactement au fournisseur de quel article vous parlez, sans vous fier à un nom de produit qui change d’un vendeur à l’autre.
 </details>
 
-**2. Un numéro OE est-il identique à un numéro OEM ?**
+**2. Un numéro OE est-il identique à un numéro OEM ?**
 
 <details>
 <summary>Réponse</summary>
 
-Dans le commerce quotidien, les vendeurs utilisent les deux comme référence du constructeur automobile. Strictement, OE désigne l’équipement d’origine et OEM désigne l’entreprise qui a fabriqué la pièce. Le numéro figurant sur le catalogue du constructeur automobile est le numéro OE. Le propre code d'un fournisseur est un numéro différent.
+Dans le commerce quotidien, les vendeurs utilisent les deux comme référence du constructeur automobile. Strictement, OE signifie équipement d’origine et OEM signifie l’entreprise qui a fabriqué la pièce. Le numéro sur le catalogue du constructeur automobile est le numéro OE. Le code d’un fournisseur est un numéro différent.
 </details>
 
-**3. Comment trouver le numéro OE de ma voiture ?**
+**3. Comment trouver le numéro OE de ma voiture ?**
 
 <details>
 <summary>Réponse</summary>
 
-Décodez le VIN dans un catalogue de fabricant ou un EPC, lisez le numéro gravé sur l'ancienne pièce ou demandez à un revendeur. Utilisez la chaîne complète, y compris les lettres de suffixe. Vérifiez ensuite la référence actuelle avant de commander.
+Décodez le VIN dans un catalogue constructeur ou EPC, lisez le numéro gravé sur l’ancienne pièce ou demandez à un revendeur. Utilisez la chaîne complète, y compris les lettres de suffixe. Vérifiez ensuite la référence actuelle avant de commander.
 </details>
 
-**4. Puis-je utiliser un numéro OE pour trouver une alternative moins chère ?**
+**4. Puis-je utiliser un numéro OE pour trouver une alternative moins chère ?**
 
 <details>
 <summary>Réponse</summary>
 
-Oui. Recherchez le numéro exact dans un catalogue de pièces de rechange pour trouver des références croisées. Vérifiez ensuite les dimensions, les connecteurs, les valeurs nominales et les notes de montage. Une description similaire ne prouve pas à elle seule l’interchangeabilité.
+Oui. Recherchez le numéro exact dans un catalogue de pièces de rechange pour trouver des références croisées. Vérifiez ensuite les dimensions, les connecteurs, les valeurs nominales et les notes de montage. Une description similaire à elle seule ne prouve pas l’interchangeabilité.
 </details>
 
-**5. Qu'est-ce qu'un numéro OE remplacé ?**
+**5. Qu’est-ce qu’un numéro OE remplacé ?**
 
 <details>
 <summary>Réponse</summary>
 
-Il s'agit d'une ancienne référence remplacée par une plus récente après révision de la pièce par le constructeur. Le remplacement fonctionne souvent dans un seul sens. Recherchez les deux numéros et confirmez que la nouvelle pièce convient à votre véhicule avant d'acheter.
+Il s’agit d’une ancienne référence remplacée par une plus récente après que le fabricant a révisé la pièce. Le remplacement ne fonctionne souvent que dans un seul sens. Recherchez les deux numéros et confirmez que la nouvelle pièce convient à votre véhicule avant d’acheter.
 </details>
 
-**6. Pourquoi mon numéro de pièce comporte-t-il des lettres à la fin ?**
+**6. Pourquoi mon numéro de pièce comporte-t-il des lettres à la fin ?**
 
 <details>
 <summary>Réponse</summary>
 
-Les lettres suffixes marquent généralement une révision ou une version. Les numéros VW et Audi tels que 8K0407271AJ se terminent par AJ. Supprimez le suffixe et vous pourrez commander une version plus ancienne ou différente de la pièce.
+Les suffixes marquent généralement une révision ou une version. Les numéros VW et Audi tels que 8K0407271AJ se terminent par AJ. Supprimez le suffixe et vous pourrez commander une version plus ancienne ou différente de la pièce.
 </details>
 
-**7. Quelle est la différence entre un VIN et un numéro OE ?**
+**7. Quelle est la différence entre un VIN et un numéro OE ?**
 
 <details>
 <summary>Réponse</summary>
 
-Un VIN identifie un véhicule. Un numéro OE identifie une pièce. Utilisez le VIN pour affiner le catalogue, puis prenez le numéro OE pour cette version. Utilisez les deux ensemble pour une correspondance fiable.
+Un VIN identifie un véhicule. Un numéro OE identifie une pièce. Utilisez le VIN pour affiner le catalogue, puis prenez le numéro OE pour cette construction. Utilisez les deux ensemble pour une correspondance fiable.
 </details>
 
-**8. Est-ce que toutes les voitures du même modèle et de la même année utilisent le même numéro de pièce ?**
+**8. Est-ce que toutes les voitures du même modèle et de la même année utilisent le même numéro de pièce ?**
 
 <details>
 <summary>Réponse</summary>
 
-Non. Le moteur, le marché, la finition et la date de production changent tous la référence. Une révision en milieu d'année ou une construction conforme aux spécifications Gulf peut utiliser une pièce différente. C'est pourquoi un catalogue spécifique au VIN est important.
+Non. Le moteur, le marché, la version et la date de production changent tous la référence. Une révision en milieu d’année ou une construction conforme aux spécifications Gulf peut utiliser une pièce différente. C’est pourquoi un catalogue spécifique au VIN est important.
 </details>
 
-**9. Une photo du numéro de pièce prouve-t-elle que la pièce est authentique ?**
+**9. Une photo du numéro de pièce prouve-t-elle que la pièce est authentique ?**
 
 <details>
 <summary>Réponse</summary>
 
-Non. Une photo confirme ce qui est visible sur cet échantillon. Elle ne prouve pas l'origine, le lot ou l'identité du fournisseur. Pour les pièces de sécurité, conservez la facture, les photos d’étiquette et les enregistrements de lots avec votre commande.
+Non. Une photo confirme ce qui est visible sur cet échantillon. Elle ne prouve pas l’origine, le lot ou l’identité du fournisseur. Pour les pièces de sécurité, conservez la facture, les photos de l’étiquette et les enregistrements de lots avec votre commande.
 </details>
 
 ## Ressources connexes

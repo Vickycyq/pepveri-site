@@ -1,7 +1,7 @@
 ---
-title: "Marchés de gros de pièces automobiles de Guangzhou : un parcours d'approvisionnement de 3 jours"
-description: "Itinéraire de 3 jours pour un acheteur à travers les marchés de gros de pièces automobiles de Guangzhou. Où aller, ce que vend chaque marché, les véritables niveaux de MOQ et comment acheter des pièces d'occasion en toute sécurité."
-lead: "Itinéraire de 3 jours pour un acheteur à travers les marchés de gros de pièces automobiles de Guangzhou. Où aller, ce que vend chaque marché, les véritables niveaux de MOQ et comment acheter des pièces d'occasion en toute sécurité."
+title: "Marché de gros pièces auto Guangzhou"
+description: "Marchés de gros de pièces auto à Guangzhou : itinéraire de trois jours, quartiers à connaître et méthode pour comparer les fournisseurs."
+lead: "Marchés de gros de pièces auto à Guangzhou : itinéraire de trois jours, quartiers à connaître et méthode pour comparer les fournisseurs."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Bases de l’approvisionnement en pièces automobiles en Chine"
@@ -10,22 +10,22 @@ weight: 30
 date: "2026-12-11"
 draft: false
 faqs:
-  - q: "Le marché des pièces automobiles de Chen Tian est-il toujours ouvert ?"
-    a: "Non. Le marché original de Chen Tian à Baiyun a fermé ses portes lors du réaménagement urbain. La plupart des commerçants se sont déplacés vers le nouveau marché de Chen Tian à Huadu, tandis que d'autres se sont rendus à Zhiyou à Jianggao et Beicun. Confirmez l'adresse exacte avant de voyager."
-  - q: "Quel marché de Guangzhou est le meilleur pour les pièces automobiles d’occasion ?"
+  - q: "Le marché des pièces automobiles de Chen Tian est-il toujours ouvert ?"
+    a: "Non. Le marché original de Chen Tian à Baiyun a fermé ses portes lors du réaménagement urbain. La plupart des commerçants se sont déplacés vers le nouveau marché de Chen Tian à Huadu, tandis que d’autres se sont rendus à Zhiyou à Jianggao et Beicun. Confirmez l’adresse exacte avant de voyager."
+  - q: "Quel marché de Guangzhou est le meilleur pour les pièces automobiles d’occasion ?"
     a: "Le nouveau marché Chen Tian à Huadu est la principale plaque tournante des pièces démontées et usagées. Il a hérité de la plupart des anciens commerçants de Chen Tian. Attendez-vous à des pièces européennes et japonaises et demandez à inspecter l’état et la garantie avant d’acheter."
-  - q: "Que dois-je apporter sur un marché de pièces automobiles à Guangzhou ?"
-    a: "Apportez votre passeport, le VIN ou le numéro de châssis du véhicule et des photos claires de la pièce. Un VIN permet aux vendeurs de faire correspondre la version exacte. Les photos empêchent que la mauvaise partie soit citée. Apportez de l'argent liquide et un téléphone avec WeChat ou WhatsApp."
-  - q: "Comment puis-je obtenir un bon prix sur les marchés de pièces automobiles de Guangzhou ?"
-    a: "Comparez au moins trois stands avant d'acheter. Demandez comment le prix change à 50, 100 et 500 pièces. Les niveaux de MOQ font varier le prix plus que le marchandage. Repartez avec des contacts, pas seulement des marchandises, car la deuxième commande est celle où se trouve la marge."
-  - q: "Puis-je acheter des pièces automobiles en petites quantités à Guangzhou ?"
+  - q: "Que dois-je apporter sur un marché de pièces automobiles à Guangzhou ?"
+    a: "Apportez votre passeport, le VIN ou le numéro de châssis du véhicule et des photos claires de la pièce. Un VIN permet aux vendeurs de faire correspondre la version exacte. Les photos empêchent que la mauvaise partie soit citée. Apportez de l’argent liquide et un téléphone avec WeChat ou WhatsApp."
+  - q: "Comment puis-je obtenir un bon prix sur les marchés de pièces automobiles de Guangzhou ?"
+    a: "Comparez au moins trois stands avant d’acheter. Demandez comment le prix change à 50, 100 et 500 pièces. Les niveaux de MOQ font varier le prix plus que le marchandage. Repartez avec des contacts, pas seulement des marchandises, car la deuxième commande est celle où se trouve la marge."
+  - q: "Puis-je acheter des pièces automobiles en petites quantités à Guangzhou ?"
     a: "Oui. Les étals du marché acceptent souvent des pièces uniques ou de petits lots car ils détiennent des stocks. Les commandes personnalisées ou directes en usine commencent généralement entre 500 et 1 000 pièces. Les petits acheteurs devraient d’abord rester sur les étals du marché."
-  - q: "Quelle est la meilleure période pour visiter les marchés de pièces automobiles de Guangzhou ?"
-    a: "De nombreuses foires se déroulent parallèlement à la Foire de Canton au printemps et en automne. C’est à ce moment-là que se trouve en ville la plus large gamme de fournisseurs. Réservez vos réunions à l'avance et prévoyez du temps supplémentaire, car les hôtels et la circulation sont très fréquentés."
-  - q: "Les pièces d'occasion de Guangzhou sont-elles fiables ?"
-    a: "La condition varie. Renseignez-vous sur la source, le kilométrage et la garantie. Vérifiez les fissures, la corrosion et l'usure avant de payer. Les pièces d'occasion coûtent souvent 30 à 50 % des pièces neuves, ce qui convient aux véhicules plus anciens hors garantie."
-  - q: "Comment expédier les pièces achetées à Guangzhou ?"
-    a: "Utilisez un transitaire pour consolider vos transactions sur tous les marchés. Demandez à chaque stand d'emballer selon les spécifications de votre étiquette et de marquer chaque carton. Une seule liste de colisage et un conteneur réduisent les coûts de transport."
+  - q: "Quelle est la meilleure période pour visiter les marchés de pièces automobiles de Guangzhou ?"
+    a: "De nombreuses foires se déroulent parallèlement à la Foire de Canton au printemps et en automne. C’est à ce moment-là que se trouve en ville la plus large gamme de fournisseurs. Réservez vos réunions à l’avance et prévoyez du temps supplémentaire, car les hôtels et la circulation sont très fréquentés."
+  - q: "Les pièces d’occasion de Guangzhou sont-elles fiables ?"
+    a: "La condition varie. Renseignez-vous sur la source, le kilométrage et la garantie. Vérifiez les fissures, la corrosion et l’usure avant de payer. Les pièces d’occasion coûtent souvent 30 à 50 % des pièces neuves, ce qui convient aux véhicules plus anciens hors garantie."
+  - q: "Comment expédier les pièces achetées à Guangzhou ?"
+    a: "Utilisez un transitaire pour consolider vos transactions sur tous les marchés. Demandez à chaque stand d’emballer selon les spécifications de votre étiquette et de marquer chaque carton. Une seule liste de colisage et un conteneur réduisent les coûts de transport."
 ---
 
 Les marchés de pièces automobiles de Guangzhou constituent le moyen le plus rapide de trouver des milliers de références de pièces en un seul voyage. C’est aussi l’endroit le plus facile pour perdre trois jours. La ville compte plus d'une douzaine de districts de vente en gros, chacun ayant une spécialité différente. Certains vendent des pièces neuves. Certains vendent des pièces démontées de voitures de luxe. Certains se concentrent sur les micro-voitures ou les composants de véhicules électriques. Ce guide vous propose un itinéraire qui fonctionne. Le premier jour couvre les nouvelles pièces à Baiyun. La deuxième journée couvre les pièces d'occasion à Huadu. Le troisième jour transforme les contacts sur les stands en véritables relations avec les fournisseurs.
@@ -60,7 +60,7 @@ Le centre de commerce de pièces automobiles d'Anhua est situé au n° 999 Cao Z
 
 En avril 2025, le site a accueilli la Foire internationale de printemps des pièces automobiles de Guangzhou. Plus de 500 exposants ont présenté leurs produits. Les organisateurs attendaient 5 000 acheteurs. La foire s'est déroulée parallèlement à la Foire de Canton, avec des navettes vers le site de Pazhou.
 
-Parcourez d'abord les étages. N'achetez rien. Notez les numéros de stand qui correspondent à votre catégorie. Revenez ensuite en arrière et comparez les prix sur trois stands. Posez cette question en chinois : 最低多少, ou « quel est le prix le plus bas ? Photographiez l'enseigne du stand avec l'étiquette de prix dans le cadre. Vous oublierez les chiffres avant le déjeuner.
+Parcourez d'abord les étages. N'achetez rien. Notez les numéros de stand qui correspondent à votre catégorie. Revenez ensuite en arrière et comparez les prix sur trois stands. Posez cette question en chinois : 最低多少, ou « quel est le prix le plus bas ?» Photographiez l'enseigne du stand avec l'étiquette de prix dans le cadre. Vous oublierez les chiffres avant le déjeuner.
 
 - Idéal pour : pièces de micro-voiture, pièces de voiture importées, pièces de camion, éclairage, accessoires
 - MOQ : souvent 50 à 300 pièces par SKU
@@ -146,11 +146,11 @@ Utilisez ce tableau pour planifier vos journées. C'est une carte, pas un classe
 
 Ne visitez pas tous les marchés. Choisissez-en deux ou trois qui correspondent à votre liste.
 
-- Besoin de pièces de luxe d'occasion ? Nouveau Chen Tian à Huadu.
-- Besoin de 300 références mixtes pour une chaîne de réparation ? Anhua à Baiyun.
-- Besoin de luminaires et d'ampoules ? Route de Yongfu.
+- Besoin de pièces de luxe d'occasion ? Nouveau Chen Tian à Huadu.
+- Besoin de 300 références mixtes pour une chaîne de réparation ? Anhua à Baiyun.
+- Besoin de luminaires et d'ampoules ? Route de Yongfu.
 - Besoin de pièces pour VE ? Shiling.
-- Besoin d'un audit d'usine ? Zhiyou ou un rendez-vous réservé à Pazhou.
+- Besoin d'un audit d'usine ? Zhiyou ou un rendez-vous réservé à Pazhou.
 
 ## Le parcours de 3 jours en un coup d'oeil
 
@@ -173,7 +173,7 @@ Vous n’avez pas besoin de parler couramment le chinois. Vous avez besoin de qu
 
 - **最低多少** — « Quel est le prix le plus bas ? » Utilisez-le après avoir vu deux autres stands.
 - **最小起订量** — « Quelle est la commande minimum ? » Demandez-le avant le prix unitaire.
-- **50/100/500 多少钱** — "Combien à 50, 100, 500 ?" Les niveaux de volume font évoluer les prix plus que le marchandage.
+- **50/100/500 多少钱** — « Combien à 50, 100, 500 ? » Les niveaux de volume font évoluer les prix plus que le marchandage.
 - **能发样品吗** — « Pouvez-vous envoyer un échantillon ? » Un vrai fournisseur le peut.
 
 Dites les chiffres à voix haute et affichez-les sur votre téléphone. Les vendeurs inscriront les prix sur une calculatrice. Prenez une photo de cet écran.
@@ -208,15 +208,15 @@ Un importateur a utilisé trois transitaires pour trois marchés. Sa facture de 
 
 ## Foire aux questions
 
-**1. Le marché des pièces automobiles de Chen Tian est-il toujours ouvert ?**
+**1. Le marché des pièces automobiles de Chen Tian est-il toujours ouvert ?**
 
 <details>
 <summary>Réponse</summary>
 
-Non. Le marché original de Chen Tian à Baiyun a fermé ses portes lors du réaménagement urbain. La plupart des commerçants se sont déplacés vers le nouveau marché de Chen Tian à Huadu, tandis que d'autres se sont rendus à Zhiyou à Jianggao et Beicun. Confirmez l'adresse exacte avant de voyager.
+Non. Le marché original de Chen Tian à Baiyun a fermé ses portes lors du réaménagement urbain. La plupart des commerçants se sont déplacés vers le nouveau marché de Chen Tian à Huadu, tandis que d’autres se sont rendus à Zhiyou à Jianggao et Beicun. Confirmez l’adresse exacte avant de voyager.
 </details>
 
-**2. Quel marché de Guangzhou est le meilleur pour les pièces automobiles d’occasion ?**
+**2. Quel marché de Guangzhou est le meilleur pour les pièces automobiles d’occasion ?**
 
 <details>
 <summary>Réponse</summary>
@@ -224,23 +224,23 @@ Non. Le marché original de Chen Tian à Baiyun a fermé ses portes lors du réa
 Le nouveau marché Chen Tian à Huadu est la principale plaque tournante des pièces démontées et usagées. Il a hérité de la plupart des anciens commerçants de Chen Tian. Attendez-vous à des pièces européennes et japonaises et demandez à inspecter l’état et la garantie avant d’acheter.
 </details>
 
-**3. Que dois-je apporter sur un marché de pièces automobiles à Guangzhou ?**
+**3. Que dois-je apporter sur un marché de pièces automobiles à Guangzhou ?**
 
 <details>
 <summary>Réponse</summary>
 
-Apportez votre passeport, le VIN ou le numéro de châssis du véhicule et des photos claires de la pièce. Un VIN permet aux vendeurs de faire correspondre la version exacte. Les photos empêchent que la mauvaise partie soit citée. Apportez de l'argent liquide et un téléphone avec WeChat ou WhatsApp.
+Apportez votre passeport, le VIN ou le numéro de châssis du véhicule et des photos claires de la pièce. Un VIN permet aux vendeurs de faire correspondre la version exacte. Les photos empêchent que la mauvaise partie soit citée. Apportez de l’argent liquide et un téléphone avec WeChat ou WhatsApp.
 </details>
 
-**4. Comment puis-je obtenir un bon prix sur les marchés de pièces automobiles de Guangzhou ?**
+**4. Comment puis-je obtenir un bon prix sur les marchés de pièces automobiles de Guangzhou ?**
 
 <details>
 <summary>Réponse</summary>
 
-Comparez au moins trois stands avant d'acheter. Demandez comment le prix change à 50, 100 et 500 pièces. Les niveaux de MOQ font varier le prix plus que le marchandage. Repartez avec des contacts, pas seulement des marchandises, car la deuxième commande est celle où se trouve la marge.
+Comparez au moins trois stands avant d’acheter. Demandez comment le prix change à 50, 100 et 500 pièces. Les niveaux de MOQ font varier le prix plus que le marchandage. Repartez avec des contacts, pas seulement des marchandises, car la deuxième commande est celle où se trouve la marge.
 </details>
 
-**5. Puis-je acheter des pièces automobiles en petites quantités à Guangzhou ?**
+**5. Puis-je acheter des pièces automobiles en petites quantités à Guangzhou ?**
 
 <details>
 <summary>Réponse</summary>
@@ -248,28 +248,28 @@ Comparez au moins trois stands avant d'acheter. Demandez comment le prix change 
 Oui. Les étals du marché acceptent souvent des pièces uniques ou de petits lots car ils détiennent des stocks. Les commandes personnalisées ou directes en usine commencent généralement entre 500 et 1 000 pièces. Les petits acheteurs devraient d’abord rester sur les étals du marché.
 </details>
 
-**6. Quelle est la meilleure période pour visiter les marchés de pièces automobiles de Guangzhou ?**
+**6. Quelle est la meilleure période pour visiter les marchés de pièces automobiles de Guangzhou ?**
 
 <details>
 <summary>Réponse</summary>
 
-De nombreuses foires se déroulent parallèlement à la Foire de Canton au printemps et en automne. C’est à ce moment-là que se trouve en ville la plus large gamme de fournisseurs. Réservez vos réunions à l'avance et prévoyez du temps supplémentaire, car les hôtels et la circulation sont très fréquentés.
+De nombreuses foires se déroulent parallèlement à la Foire de Canton au printemps et en automne. C’est à ce moment-là que se trouve en ville la plus large gamme de fournisseurs. Réservez vos réunions à l’avance et prévoyez du temps supplémentaire, car les hôtels et la circulation sont très fréquentés.
 </details>
 
-**7. Les pièces d'occasion de Guangzhou sont-elles fiables ?**
+**7. Les pièces d’occasion de Guangzhou sont-elles fiables ?**
 
 <details>
 <summary>Réponse</summary>
 
-La condition varie. Renseignez-vous sur la source, le kilométrage et la garantie. Vérifiez les fissures, la corrosion et l'usure avant de payer. Les pièces d'occasion coûtent souvent 30 à 50 % des pièces neuves, ce qui convient aux véhicules plus anciens hors garantie.
+La condition varie. Renseignez-vous sur la source, le kilométrage et la garantie. Vérifiez les fissures, la corrosion et l’usure avant de payer. Les pièces d’occasion coûtent souvent 30 à 50 % des pièces neuves, ce qui convient aux véhicules plus anciens hors garantie.
 </details>
 
-**8. Comment expédier les pièces achetées à Guangzhou ?**
+**8. Comment expédier les pièces achetées à Guangzhou ?**
 
 <details>
 <summary>Réponse</summary>
 
-Utilisez un transitaire pour consolider vos transactions sur tous les marchés. Demandez à chaque stand d'emballer selon les spécifications de votre étiquette et de marquer chaque carton. Une seule liste de colisage et un conteneur réduisent les coûts de transport.
+Utilisez un transitaire pour consolider vos transactions sur tous les marchés. Demandez à chaque stand d’emballer selon les spécifications de votre étiquette et de marquer chaque carton. Une seule liste de colisage et un conteneur réduisent les coûts de transport.
 </details>
 
 ## Ressources connexes

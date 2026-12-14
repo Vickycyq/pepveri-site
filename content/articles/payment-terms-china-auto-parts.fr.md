@@ -1,7 +1,7 @@
 ---
-title: "Conditions de paiement pour les commandes de pièces automobiles en Chine : T/T, L/C, Escrow et risques commerciaux"
-description: "T/T, L/C ou séquestre pour les commandes de pièces automobiles en Chine ? Comparez les coûts, la rapidité et la protection des acheteurs, et découvrez comment éviter la fraude aux paiements et le BEC."
-lead: "T/T, L/C ou séquestre pour les commandes de pièces automobiles en Chine ? Comparez les coûts, la rapidité et la protection des acheteurs, et découvrez comment éviter la fraude aux paiements et le BEC."
+title: "Conditions de paiement fournisseurs chine"
+description: "Conditions de paiement des fournisseurs chinois de pièces auto : T/T, L/C, séquestre et Trade Assurance comparés sur coût et protection."
+lead: "Conditions de paiement des fournisseurs chinois de pièces auto : T/T, L/C, séquestre et Trade Assurance comparés sur coût et protection."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Considérations relatives à l'approvisionnement"
@@ -10,24 +10,24 @@ weight: 30
 date: "2026-12-11"
 draft: false
 faqs:
-  - q: "Quelles sont les conditions de paiement standard pour les commandes de pièces automobiles en Chine ?"
-    a: "Un acompte de 30 % avec 70 % avant expédition est la norme par défaut. Une variante plus sûre est le 30/40/30 : acompte, paiement après inspection, puis le solde final avant expédition. Ne payez jamais 100 % d'avance sur une première commande."
-  - q: "Le T/T est-il sûr pour payer un fournisseur chinois ?"
-    a: "Le T/T en lui-même est fiable ; la structure représente le risque. Un virement ne peut pas être rappelé facilement. Protégez-vous avec des paiements échelonnés, une étape d'inspection et des coordonnées bancaires vérifiées plutôt que de vous fier uniquement à la méthode."
-  - q: "« Quand dois-je utiliser une lettre de crédit ?"
+  - q: "Quelles sont les conditions de paiement standard pour les commandes de pièces automobiles en Chine ?"
+    a: "Un acompte de 30 % avec 70 % avant expédition est la norme par défaut. Une variante plus sûre est le 30/40/30 : acompte, paiement après inspection, puis le solde final avant expédition. Ne payez jamais 100 % d’avance sur une première commande."
+  - q: "Le T/T est-il sûr pour payer un fournisseur chinois ?"
+    a: "Le T/T en lui-même est fiable ; la structure représente le risque. Un virement ne peut pas être rappelé facilement. Protégez-vous avec des paiements échelonnés, une étape d’inspection et des coordonnées bancaires vérifiées plutôt que de vous fier uniquement à la méthode."
+  - q: "Quand dois-je utiliser une lettre de crédit ?"
     a: "Pour les grosses commandes, généralement supérieures à 50 000 $, ou lorsque vous ne faites pas encore confiance au fournisseur. Une L/C coûte environ 0,5 à 3 % plus les frais bancaires. Elle paie sur des documents conformes, pas sur une bonne qualité."
-  - q: "Qu'est-ce que l'assurance commerciale et qu'est-ce qu'elle ne couvre pas ?"
-    a: "Il s'agit du service de dépôt fiduciaire d'Alibaba. Il couvre la qualité inférieure aux spécifications convenues, les retards d'expédition et la fraude au paiement sur les commandes de la plateforme. Il ne couvre pas la qualité subjective, les retards douaniers ou les paiements hors plateforme, et les réclamations doivent être déposées dans un délai d'environ 30 jours."
-  - q: "Pourquoi mon virement bancaire est-il arrivé en retard ?"
+  - q: "Qu’est-ce que l’assurance commerciale et qu’est-ce qu’elle ne couvre pas ?"
+    a: "Il s’agit du service de dépôt fiduciaire d’Alibaba. Il couvre la qualité inférieure aux spécifications convenues, les retards d’expédition et la fraude au paiement sur les commandes de la plateforme. Il ne couvre pas la qualité subjective, les retards douaniers ou les paiements hors plateforme, et les réclamations doivent être déposées dans un délai d’environ 30 jours."
+  - q: "Pourquoi mon virement bancaire est-il arrivé en retard ?"
     a: "Les virements SWIFT peuvent passer par des banques intermédiaires qui déduisent chacune des frais, souvent entre 15 et 50 dollars. Demandez si le transfert est NOTRE, BEN ou SHA, car cela décide qui absorbe ces déductions."
-  - q: "Que dois-je faire si un fournisseur envoie par e-mail de nouvelles coordonnées bancaires ?"
-    a: "Traitez cela comme une fraude jusqu'à ce qu'il soit vérifié. Appelez le fournisseur avec un numéro de téléphone que vous possédez déjà dans le contrat ou dans une facture antérieure. N'utilisez jamais un numéro dans l'e-mail et n'approuvez jamais une modification uniquement par e-mail."
-  - q: "Dois-je payer par Western Union ou par cryptomonnaie ?"
-    a: "Non. Ceux-ci n'offrent aucune protection à l'acheteur et sont courants dans les cas de fraude. Un cas de 2025 a perdu 78 000 $ à cause d'un paiement Western Union pour des motos qui ne sont jamais arrivées. La crypto n'est pas non plus une voie de règlement légale en Chine."
-  - q: "Qui doit payer les frais bancaires sur un T/T ?"
-    a: "Habituellement, l'acheteur paie ses propres frais bancaires et le bénéficiaire paie les siens. Cet accord s'appelle SHA et constitue la norme par défaut. Clarifiez-le dans le contrat afin que le fournisseur ne réclame pas un paiement insuffisant."
-  - q: "Comment rendre le délai de paiement exécutoire ?"
-    a: "Écrivez la structure exacte dans la facture pro forma : dépôt, étape pour chaque solde, nom du bénéficiaire correspondant à la licence commerciale et numéro PI dans la note de transfert. Liez le paiement final à une inspection ou à une copie du connaissement."
+  - q: "Que dois-je faire si un fournisseur envoie par e-mail de nouvelles coordonnées bancaires ?"
+    a: "Traitez cela comme une fraude jusqu’à ce qu’il soit vérifié. Appelez le fournisseur avec un numéro de téléphone que vous possédez déjà dans le contrat ou dans une facture antérieure. N’utilisez jamais un numéro dans l’e-mail et n’approuvez jamais une modification uniquement par e-mail."
+  - q: "Dois-je payer par Western Union ou par cryptomonnaie ?"
+    a: "Non. Ceux-ci n’offrent aucune protection à l’acheteur et sont courants dans les cas de fraude. Un cas de 2025 a perdu 78 000 $ à cause d’un paiement Western Union pour des motos qui ne sont jamais arrivées. La crypto n’est pas non plus une voie de règlement légale en Chine."
+  - q: "Qui doit payer les frais bancaires sur un T/T ?"
+    a: "Habituellement, l’acheteur paie ses propres frais bancaires et le bénéficiaire paie les siens. Cet accord s’appelle SHA et constitue la norme par défaut. Clarifiez-le dans le contrat afin que le fournisseur ne réclame pas un paiement insuffisant."
+  - q: "Comment rendre le délai de paiement exécutoire ?"
+    a: "Écrivez la structure exacte dans la facture pro forma : dépôt, étape pour chaque solde, nom du bénéficiaire correspondant à la licence commerciale et numéro PI dans la note de transfert. Liez le paiement final à une inspection ou à une copie du connaissement."
 ---
 
 Un acheteur a reçu un e-mail au milieu d'une commande de pièces automobiles. Il provenait de l'adresse de son fournisseur, dans le même fil, avec la même signature. Le message indiquait que l'usine avait changé de banque et lui avait demandé de verser le solde sur un nouveau compte. Il a viré 34 000 $. Le jour de la livraison, le véritable fournisseur a demandé où se trouvait l'argent.
@@ -36,7 +36,7 @@ Choisir parmi les conditions de paiement pour les commandes de pièces automobil
 
 ## Les conditions de paiement sont une décision de levier
 
-Chaque délai de paiement répond à la même question : si les marchandises sont en retard, erronées ou jamais expédiées, que pouvez-vous encore retenir ? Une bonne réponse vous laisse avec quelque chose que le fournisseur veut. Un mauvais cède tout avant que le risque n’apparaisse.
+Chaque délai de paiement répond à la même question : si les marchandises sont en retard, erronées ou jamais expédiées, que pouvez-vous encore retenir ? Une bonne réponse vous laisse avec quelque chose que le fournisseur veut. Un mauvais cède tout avant que le risque n’apparaisse.
 
 Trois idées traversent ce guide.
 
@@ -56,12 +56,12 @@ C'est pourquoi la structure compte plus que l'étiquette. Un fil soigneusement o
 
 La plupart des commandes de pièces automobiles en Chine utilisent l’une des quatre méthodes suivantes. Comparez-les sur ce qui vous intéresse réellement.
 
-| Méthode | Custo para o comprador | Vitesse | Protection pour le Käufer | Fonctionnalité meilleure pour |
+| Moyen | Coût pour l'acheteur | Rapidité | Protection acheteur | Idéal pour |
 |---|---|---|---|---|
-| Cap T/T | 20 $ à 50 autres divisions | 1 à 3 Durée | Ninguno gegründet | Plus comme deux petits enfants et jeunes |
-| L/C à la vue | 0,5 à 3 % plus Tarif entre 500 et 1 500 dollars | 5 à 10 jours | Forte se os documentos estiverem corretos | Le prix est de 50 000 dollars |
-| Caution auf Garantie ou kommerzielle Garantie | 2-3%, intégré au weniger als der Verkäufer | Sofort zur Configuration | Regras da plataforma, Janela de Recuperação Curta | Erste Schritte et Vorführungen. |
-| École D/P | Banküberweisungen mit hohem Frachtrisiko | Varie | Moderado, die Bienes können auch Varados sein | Dies sind etablierte Beziehungen |
+| Virement T/T | 20 à 50 $ plus l’écart de change | 1 à 3 jours | Aucune protection intégrée | La plupart des petites et moyennes commandes |
+| Lettre de crédit à vue | 0,5 à 3 % plus 500 à 1 500 $ de frais | 5 à 10 jours | Forte si les documents sont conformes | Commandes au-dessus d’environ 50 000 $ |
+| Séquestre ou Trade Assurance | 2 à 3 %, généralement payés par le vendeur | Mise en place immédiate | Règles de la plateforme, court délai de réclamation | Premières commandes et échantillons |
+| Encaissement D/P | Frais bancaires plus risque marchandise | Variable | Modérée, la marchandise peut être bloquée | Relations établies uniquement |
 
 La protection des paiements n’est pas la même chose que la qualité du produit. Une lettre de crédit paie lorsque les documents correspondent. Un service de dépôt fiduciaire suit les règles de la plateforme. Ni l’un ni l’autre ne prouve que la pièce conviendra à votre voiture. Notre [guide de vérification des commandes en gros](https://pepveri.com/fr/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) couvre les contrôles qui protègent la qualité.
 
@@ -91,13 +91,13 @@ La structure standard dans le commerce chinois est un dépôt de 30 % et 70 % av
 
 Cette structure vous pose toujours un problème. Si les 70 % sont dus avant que vous ayez inspecté quoi que ce soit, vous payez sur promesse. La structure 30/40/30 corrige le problème.
 
-| Structure | Anzahlung | pago médio | finales Paiement | Apalancamento du compradore |
+| Structure | Acompte | Paiement intermédiaire | Paiement final | Levier de l’acheteur |
 |---|---|---|---|---|
-| 100 % par adelantado | 100 % | Ninguno | Ninguno | Ninguno |
-| 50/50 | 50 % | Ninguno | 50 % Antes do envio | très bas |
-| Padrão 30/70 | 30 % | Ninguno | 70 % de l'avant de l'envoi | Modéré |
-| 30/70 contre B/L | 30 % | Ninguno | 70 % sur la Einschiffungskopie | Melhor |
-| Inspecté 30/40/30 | 30 % | 40 % laut Inspection | 30 % de réduction de frais | Alt |
+| 100 % à l’avance | 100 % | Aucun | Aucun | Aucun |
+| 50/50 | 50 % | Aucun | 50 % avant expédition | Très faible |
+| 30/70 standard | 30 % | Aucun | 70 % avant expédition | Modéré |
+| 30/70 contre B/L | 30 % | Aucun | 70 % sur copie du connaissement | Meilleur choix |
+| 30/40/30 après inspection | 30 % | 40 % après inspection | 30 % avant expédition | Élevé |
 
 Demandez le droit d’inspecter avant le paiement intermédiaire. Un contrôle tiers de 50 à 80 % de la production coûte quelques centaines de dollars et permet de détecter une substitution matérielle avant que le reste ne soit effectué. Notre [article sur les outils](https://pepveri.com/fr/resources/sourcing-considerations/product-development-customization/auto-parts-tooling-mold-making-china/) applique la même logique par étapes aux paiements de moule.
 
@@ -119,7 +119,7 @@ Avant d'ouvrir une lettre de crédit, demandez à un spécialiste des documents 
 
 Les services Escrow retiennent votre argent et le libèrent lorsque vous confirmez la livraison ou acceptez les marchandises. Alibaba Trade Assurance est le sourcing le plus connu en Chine. Elle a traité plus de 37 millions de commandes.
 
-L’acheteur ne paie généralement rien de plus ; le fournisseur paie une commission d'environ 2 à 3 %, souvent plafonnée par commande. Cela rend le séquestre attractif pour un premier achat. Cela explique aussi pourquoi certaines grandes usines n’aiment pas cela : leur trésorerie est retardée.
+L’acheteur ne paie généralement rien de plus ; le fournisseur paie une commission d'environ 2 à 3 %, souvent plafonnée par commande. Cela rend le séquestre attractif pour un premier achat. Cela explique aussi pourquoi certaines grandes usines n’aiment pas cela : leur trésorerie est retardée.
 
 ### Ce que le séquestre ne couvre pas
 
@@ -172,14 +172,14 @@ Un fournisseur qui vous demande de payer une filiale de Hong Kong alors que la l
 
 Adaptez la méthode à la taille de la commande et au stade de la relation. Il n’existe pas de meilleur choix permanent.
 
-| Situation | Méthode Empfohlene | Razão |
+| Situation | Méthode recommandée | Raison |
 |---|---|---|
-| Le prix est de 5 000 dollars américains. | Anzahlung der Garantie oder des Tarifs | Direitos de disputa, petite exposition |
-| Primeiro pedido, entre 5 000 et 20 000 dollars | Fideicomiso 30/40/30 T/T | Schutz gegen Baixas-Tarife |
-| Répétition pedido, tamanho médio | Kontracopie 30/70 T/T B/L | Barato et viavel avec confiance. |
+| Échantillons sous 5 000 USD | Séquestre ou carte | Droit de réclamation, faible exposition |
+| Première commande, 5 000 à 20 000 $ US | Séquestre ou 30/40/30 par virement | Protection avec des frais réduits |
+| Commande répétée, taille moyenne | 30/70 par virement contre copie du connaissement | Économique et viable avec confiance |
 | Plus de 50 000 dollars américains achetés | L/C à la vue | Une discipline bancaire justifica als Kommission |
-| Neuer Prüfer, Dokumente konnten klargestellt werden | Anzahlung mit Garantie ou Pause | Es darf keine Verbindung hergestellt werden |
-| Qu'importe avec la carte bancaire modifiée | Espérer et passer à chamar | Überprüfen Sie meurt avant la Zahlung |
+| Nouveau fournisseur, documents peu clairs | Séquestre, ou pause | Ne versez pas dans l'incertitude |
+| Tout changement de compte bancaire | Suspendre et rappeler | Vérifier avant tout paiement |
 
 Pour une commande mixte typique de pièces automobiles, un T/T bien structuré avec un droit d'inspection constitue l'équilibre pratique. Les méthodes bon marché nécessitent une structure solide. Les méthodes coûteuses offrent une protection qui ne fonctionne que si les documents sont corrects.
 
@@ -188,63 +188,63 @@ Pour une commande mixte typique de pièces automobiles, un T/T bien structuré a
 <details>
 <summary><strong>1. Quelles sont les conditions de paiement standard pour les commandes de pièces automobiles en Chine ?</strong></summary>
 
-Un dépôt de 30 % avec 70 % avant expédition est la valeur par défaut courante. Une variante plus sûre est le 30/40/30 : dépôt, paiement après inspection, puis solde final avant expédition. Ne payez jamais 100 % d’avance lors d’une première commande.
+Un acompte de 30 % avec 70 % avant expédition est la norme par défaut. Une variante plus sûre est le 30/40/30 : acompte, paiement après inspection, puis le solde final avant expédition. Ne payez jamais 100 % d’avance sur une première commande.
 
 </details>
 
 <details>
 <summary><strong>2. Le T/T est-il sûr pour payer un fournisseur chinois ?</strong></summary>
 
-T/T lui-même est fiable ; la structure est le risque. Un fil ne peut pas être rappelé facilement. Protégez-vous avec des paiements échelonnés, une étape d'inspection et des coordonnées bancaires vérifiées plutôt que de vous fier uniquement à la méthode.
+Le T/T en lui-même est fiable ; la structure représente le risque. Un virement ne peut pas être rappelé facilement. Protégez-vous avec des paiements échelonnés, une étape d’inspection et des coordonnées bancaires vérifiées plutôt que de vous fier uniquement à la méthode.
 
 </details>
 
 <details>
-<summary><strong>3. Quand dois-je utiliser une lettre de crédit ?</strong></summary>
+<summary><strong>3. Quand dois-je utiliser une lettre de crédit ?</strong></summary>
 
-Pour les commandes importantes, généralement supérieures à 50 000 $, ou lorsque vous ne faites pas encore confiance au fournisseur. Une L/C coûte environ 0,5 % à 3 % plus les frais bancaires. Cela paie contre des documents conformes, pas contre une bonne qualité.
+Pour les grosses commandes, généralement supérieures à 50 000 $, ou lorsque vous ne faites pas encore confiance au fournisseur. Une L/C coûte environ 0,5 à 3 % plus les frais bancaires. Elle paie sur des documents conformes, pas sur une bonne qualité.
 
 </details>
 
 <details>
-<summary><strong>4. Qu'est-ce que l'assurance commerciale et qu'est-ce qu'elle ne couvre pas ?</strong></summary>
+<summary><strong>4. Qu’est-ce que l’assurance commerciale et qu’est-ce qu’elle ne couvre pas ?</strong></summary>
 
-Il s'agit du service de dépôt fiduciaire d'Alibaba. Elle couvre une qualité inférieure aux spécifications convenues, les retards d'expédition et la fraude au paiement sur les commandes de la plateforme. Elle ne couvre pas la qualité subjective, les retards douaniers ou les paiements hors plateforme, et les réclamations doivent être déposées dans un délai d'environ 30 jours.
+Il s’agit du service de dépôt fiduciaire d’Alibaba. Il couvre la qualité inférieure aux spécifications convenues, les retards d’expédition et la fraude au paiement sur les commandes de la plateforme. Il ne couvre pas la qualité subjective, les retards douaniers ou les paiements hors plateforme, et les réclamations doivent être déposées dans un délai d’environ 30 jours.
 
 </details>
 
 <details>
 <summary><strong>5. Pourquoi mon virement bancaire est-il arrivé en retard ?</strong></summary>
 
-Les virements SWIFT peuvent transiter par des banques intermédiaires qui déduisent chacune des frais, souvent de 15 à 50 dollars. Demandez si le transfert est NOTRE, BEN ou SHA, car cela décide qui absorbe ces déductions.
+Les virements SWIFT peuvent passer par des banques intermédiaires qui déduisent chacune des frais, souvent entre 15 et 50 dollars. Demandez si le transfert est NOTRE, BEN ou SHA, car cela décide qui absorbe ces déductions.
 
 </details>
 
 <details>
 <summary><strong>6. Que dois-je faire si un fournisseur envoie par e-mail de nouvelles coordonnées bancaires ?</strong></summary>
 
-Traitez-le comme une fraude jusqu'à ce qu'il soit vérifié. Appelez le fournisseur sur un numéro de téléphone que vous possédez déjà dans le contrat ou sur une facture antérieure. N'utilisez jamais de numéro dans l'e-mail et n'approuvez jamais une modification uniquement par e-mail.
+Traitez cela comme une fraude jusqu’à ce qu’il soit vérifié. Appelez le fournisseur avec un numéro de téléphone que vous possédez déjà dans le contrat ou dans une facture antérieure. N’utilisez jamais un numéro dans l’e-mail et n’approuvez jamais une modification uniquement par e-mail.
 
 </details>
 
 <details>
-<summary><strong>7. Dois-je payer par Western Union ou par crypto-monnaie ?</strong></summary>
+<summary><strong>7. Dois-je payer par Western Union ou par cryptomonnaie ?</strong></summary>
 
-Non. Ceux-ci n’offrent aucune protection à l’acheteur et sont courants dans les cas de fraude. Une affaire datant de 2025 a perdu 78 000 $ suite à un paiement par Western Union pour des motos qui ne sont jamais arrivées. La cryptographie n’est pas non plus une voie de règlement légale en Chine.
+Non. Ceux-ci n’offrent aucune protection à l’acheteur et sont courants dans les cas de fraude. Un cas de 2025 a perdu 78 000 $ à cause d’un paiement Western Union pour des motos qui ne sont jamais arrivées. La crypto n’est pas non plus une voie de règlement légale en Chine.
 
 </details>
 
 <details>
 <summary><strong>8. Qui doit payer les frais bancaires sur un T/T ?</strong></summary>
 
-Généralement, l'acheteur paie ses propres frais bancaires et le bénéficiaire paie les siens. Cet arrangement s'appelle SHA et constitue la valeur par défaut courante. Clarifiez-le dans le contrat afin que le fournisseur ne réclame pas un paiement insuffisant.
+Habituellement, l’acheteur paie ses propres frais bancaires et le bénéficiaire paie les siens. Cet accord s’appelle SHA et constitue la norme par défaut. Clarifiez-le dans le contrat afin que le fournisseur ne réclame pas un paiement insuffisant.
 
 </details>
 
 <details>
-<summary><strong>9. Comment rendre exécutoire le délai de paiement ?</strong></summary>
+<summary><strong>9. Comment rendre le délai de paiement exécutoire ?</strong></summary>
 
-Écrivez la structure exacte sur la facture pro forma : dépôt, étape pour chaque solde, nom du bénéficiaire correspondant à la licence commerciale et numéro PI dans la note de transfert. Liez le paiement final à une inspection ou à une copie du connaissement.
+Écrivez la structure exacte dans la facture pro forma : dépôt, étape pour chaque solde, nom du bénéficiaire correspondant à la licence commerciale et numéro PI dans la note de transfert. Liez le paiement final à une inspection ou à une copie du connaissement.
 
 </details>
 

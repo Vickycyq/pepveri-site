@@ -1,7 +1,7 @@
 ---
-title: "Comment calculer le coût au débarquement des pièces automobiles importées de Chine"
-description: "Une formule de coût au débarquement étape par étape pour les pièces automobiles en provenance de Chine : droits de douane, section 301, MPF, HMF, frais de courtier, exemples concrets et coûts cachés manqués par les acheteurs."
-lead: "Une formule de coût au débarquement étape par étape pour les pièces automobiles en provenance de Chine : droits de douane, section 301, MPF, HMF, frais de courtier, exemples concrets et coûts cachés manqués par les acheteurs."
+title: "Calculer coût rendu pièces automobiles"
+description: "Comment calculer le coût rendu des pièces automobiles importées de Chine : fret, droits, courtier et frais cachés, avec un exemple chiffré."
+lead: "Comment calculer le coût rendu des pièces automobiles importées de Chine : fret, droits, courtier et frais cachés, avec un exemple chiffré."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Considérations relatives à l'approvisionnement"
@@ -10,24 +10,24 @@ weight: 20
 date: "2026-12-11"
 draft: false
 faqs:
-  - q: "Quel est le coût au débarquement de l'importation de pièces automobiles ?"
-    a: "Il s'agit du coût total d'une pièce au moment où elle arrive dans votre entrepôt : prix du produit, fret, assurance, droits de douane, tarifs, frais de douane, frais de courtier et livraison locale. La facture du fournisseur n'est que la première ligne."
-  - q: "Comment puis-je calculer le coût au débarquement par unité ?"
-    a: "Ajoutez chaque ligne de coût pour l'expédition, puis divisez par le nombre d'unités. Conservez les frais fixes tels que les frais de courtier et le MPF sur des lignes distinctes afin que vous puissiez voir comment ils changent en fonction de la taille de la commande."
-  - q: "Les droits sont-ils calculés sur la valeur FOB ou CAF ?"
-    a: "Aux États-Unis, les droits de douane sont basés sur la valeur transactionnelle, généralement la valeur FOB au port étranger ; le fret et l'assurance sont exclus. L'UE et la plupart des pays d'évaluation de l'OMC utilisent une base CIF, de sorte que la valeur imposable inclut le fret et l'assurance."
-  - q: "Que sont MPF et HMF ?"
-    a: "MPF correspond aux frais de traitement des marchandises, 0,3464 % de la valeur saisie dans les limites d'un minimum et d'un maximum légaux. HMF est les frais d'entretien du port, 0,125 %, appliqués uniquement aux expéditions maritimes. Les deux sont des frais fédéraux américains."
-  - q: "Comment l'article 301 affecte-t-il le coût au débarquement des pièces automobiles ?"
-    a: "De nombreuses pièces automobiles d'origine chinoise sont soumises à des droits supplémentaires en vertu de l'article 301 en plus du taux HTS normal. Le taux dépend de la classification du produit. Confirmez toujours le chiffre actuel de votre code à 10 chiffres avant de fixer le prix."
-  - q: "Quels sont les coûts cachés que les importateurs oublient ?"
+  - q: "Quel est le coût au débarquement de l’importation de pièces automobiles ?"
+    a: "Il s’agit du coût total d’une pièce au moment où elle arrive dans votre entrepôt : prix du produit, fret, assurance, droits de douane, tarifs, frais de douane, frais de courtier et livraison locale. La facture du fournisseur n’est que la première ligne."
+  - q: "Comment puis-je calculer le coût au débarquement par unité ?"
+    a: "Ajoutez chaque ligne de coût pour l’expédition, puis divisez par le nombre d’unités. Conservez les frais fixes tels que les frais de courtier et le MPF sur des lignes distinctes afin que vous puissiez voir comment ils changent en fonction de la taille de la commande."
+  - q: "Les droits sont-ils calculés sur la valeur FOB ou CAF ?"
+    a: "Aux États-Unis, les droits de douane sont basés sur la valeur transactionnelle, généralement la valeur FOB au port étranger ; le fret et l’assurance sont exclus. L’UE et la plupart des pays d’évaluation de l’OMC utilisent une base CIF, de sorte que la valeur imposable inclut le fret et l’assurance."
+  - q: "Que sont MPF et HMF ?"
+    a: "MPF correspond aux frais de traitement des marchandises, 0,3464 % de la valeur saisie dans les limites d’un minimum et d’un maximum légaux. HMF est les frais d’entretien du port, 0,125 %, appliqués uniquement aux expéditions maritimes. Les deux sont des frais fédéraux américains."
+  - q: "Comment l’article 301 affecte-t-il le coût au débarquement des pièces automobiles ?"
+    a: "De nombreuses pièces automobiles d’origine chinoise sont soumises à des droits supplémentaires en vertu de l’article 301 en plus du taux HTS normal. Le taux dépend de la classification du produit. Confirmez toujours le chiffre actuel de votre code à 10 chiffres avant de fixer le prix."
+  - q: "Quels sont les coûts cachés que les importateurs oublient ?"
     a: "Écarts de conversion de devises, frais de virement, examens douaniers, surestaries et détentions, tests de produits, suppléments de haute saison, livraison dans des régions éloignées et droits payés sur les marchandises retournées qui ne peuvent pas être récupérées."
-  - q: "Pourquoi mon coût au débarquement par unité diminue-t-il lorsque je commande davantage ?"
-    a: "Les coûts fixes tels que les frais de courtier, la caution et le MPF minimum sont répartis sur un plus grand nombre d'unités. Le transport s'améliore également avec le volume. C'est pourquoi une petite commande d'essai peut sembler coûteuse par pièce."
-  - q: "Ai-je besoin d'un courtier en douane pour calculer cela ?"
-    a: "Pour un envoi avec des tarifs cumulés ou une valeur supérieure au seuil d'entrée informel, un courtier agréé vaut la peine. Il peut également confirmer votre code HTS et le tarif en vigueur."
-  - q: "Quelle est l'erreur de coût au débarquement la plus courante ?"
-    a: "Utiliser le prix facturé par le fournisseur comme coût des marchandises. Fixer le prix d'une pièce avant d'ajouter les droits de douane, les frais et la livraison peut transformer une marge saine en perte sans aucun avertissement dans vos données de vente."
+  - q: "Pourquoi mon coût au débarquement par unité diminue-t-il lorsque je commande davantage ?"
+    a: "Les coûts fixes tels que les frais de courtier, la caution et le MPF minimum sont répartis sur un plus grand nombre d’unités. Le transport s’améliore également avec le volume. C’est pourquoi une petite commande d’essai peut sembler coûteuse par pièce."
+  - q: "Ai-je besoin d’un courtier en douane pour calculer cela ?"
+    a: "Pour un envoi avec des tarifs cumulés ou une valeur supérieure au seuil d’entrée informel, un courtier agréé vaut la peine. Il peut également confirmer votre code HTS et le tarif en vigueur."
+  - q: "Quelle est l’erreur de coût au débarquement la plus courante ?"
+    a: "Utiliser le prix facturé par le fournisseur comme coût des marchandises. Fixer le prix d’une pièce avant d’ajouter les droits de douane, les frais et la livraison peut transformer une marge saine en perte sans aucun avertissement dans vos données de vente."
 ---
 
 Un distributeur a vendu une plaquette de frein à 5,00 $ provenant d'une usine de Shanghai et a fixé sa marge de vente au détail autour de ce chiffre. Six mois plus tard, il a découvert que la pièce était en réalité à 7,45 $. Les droits de douane, les droits de douane chinois, les frais et le transport par camion avaient augmenté de 49 %. Chaque vente avait été plus petite qu’il n’y paraissait. Il avait construit un modèle de tarification sur la facture et ignoré tout ce qui suivait.
@@ -60,17 +60,17 @@ La formule de travail est une somme. Notez-le une fois et utilisez-le pour chaqu
 
 **Coût au débarquement = coût du produit + fret + assurance + droits + tarifs spéciaux + frais fédéraux + frais portuaires + caution + frais de courtier + livraison locale**
 
-| Composant | Quien Elo Cobra | Type de base | quando aterriza |
+| Poste | Qui facture | Base typique | Quand il s'applique |
 |---|---|---|---|
 | Produits spécialisés | Anbieter | Valeur de fato | Avant votre expédition |
-| Frota International | Transportiste o Transportiste | Pour porteurs, CBM ou kg | Keine Reservierung oder Freiheit |
-| Sécurité du chargement | Ségulateur | 0,3–0,5 % des Wertes | Je te dis |
+| Fret international | Transporteur ou transitaire | Par conteneur, CBM ou kg | À la réservation ou à la mainlevée |
+| Assurance | Assureur ou courtier | Pourcentage de la valeur | À la souscription |
 | Base de Deber | Autoroute Aduanera | Tasa HTS × Tapferkeit imponível | À l'entrée |
 | Abschnitt 301 | Autoroute Aduanera | Tasa × Tapferkeit imponível | À l'entrée |
 | MPF et HMF | Autoroute Aduanera | Pourcentage de valeur agrégé | À l'entrée |
-| Porto et manipulation | Terminal et Agent | Fijo por envio | À legada |
-| Bom e Corredor | coureur ou fiador | Von hier aus oder jährlich | À l'entrée |
-| Entrega local | Transporteurs | Par envoi | Selon l'autorisation |
+| Port et manutention | Terminal et agent | Forfait par envoi | À l'arrivée |
+| Caution et courtier | Courtier ou garant | Par déclaration ou annuel | À l'entrée |
+| Livraison locale | Transporteur routier | Par envoi | Après dédouanement |
 
 ### Frais gouvernementaux par rapport aux prix du marché
 
@@ -150,15 +150,15 @@ Les chiffres clarifient la méthode. Voici un exemple publié avec des chiffres 
 | Ligne de commande | Nombre | De l'unité |
 |---|---|---|
 | Produit, FOB | 10 000,00 dollars américains | 5,00 dollars américains |
-| Fletas und Recargas Marítimas LCL | 2.400,00 dollars américains | 1,20 dollar américain |
-| Gebühr von 3,4 % | 340,00 dollars américains | 0,17 dollar américain |
+| Fret LCL maritime et surcharges | 2 400,00 USD | 1,20 USD |
+| Droit de 3,4 % | 340,00 USD | 0,17 USD |
 | Résumé 301 de 7,5 % | 750,00 dollars américains | 0,38 Dollar américain |
 | MPF de 0,3464 % | 34,64 Dollar américain | 0,02 Dollar américain |
 | HMF à 0,125 % | 12,50 dollars américains | 0,01 dollar américain |
 | Sécurité du chargement | 120,00 dollars américains | 0,06 dollar américain |
-| Liquidation, ISF et Teilnahme ainsi que Bonus | 550,00 dollars américains | 0,27 Dollar américain |
+| Dédouanement, ISF et part de caution | 550,00 USD | 0,27 USD |
 | Transports et commerces | 700,00 dollars américains | 0,35 dollar américain |
-| **Anpassung an kein Ziel** | **14 907,14 $** | **7,45$** |
+| **Coût rendu** | **14 907,14 USD** | **7,45 USD** |
 
 Une pièce qui ressemblait à un achat de 5,00 $ atterrit à 7,45 $, soit environ 49 % au-dessus de la facture. Fixez-le à 5,00 $ et vous abandonnez tout l'écart. Notez que le fret représente 16 % du total et que les droits de douane plus le tarif chinois représentent 7 % supplémentaires. Ni l’un ni l’autre n’est visible dans le devis du fournisseur.
 
@@ -174,15 +174,15 @@ Pour les marchandises nécessitant une manutention de marchandises dangereuses, 
 
 La formule couvre les lignes standards. Plusieurs autres coûts apparaissent plus tard et sont faciles à omettre.
 
-| Custo occulto | Rango Tipico | Quand le überrascht bist |
+| Coût caché | Plage typique | Quand il vous surprend |
 |---|---|---|
 | Conversation de moeda | 1-3 % de valeur par tonne | Quant à la page en RMB |
 | Paiement bancaire ou carte de crédit | 25 à 50 dollars américains, ou 1 à 3 % | Al pagar |
-| Prüfung et zusätzliche Ausrüstung. | Étiquette pro de 100 à 300 dollars américains | Quand un envoi est terminé |
+| Examen douanier et stockage | 100 à 300 $ US par jour | Lorsqu’un envoi est retenu |
 | Tests de produits et certification. | 500 à 5 000 dollars américains SKU pro | Pour l'importation |
-| Laden Sie es vorübergehend auf | 20-40 % par cima de cozedura | pour un an |
-| Entrega dans les zones éloignées | Étiquette pro de 200 à 800 dollars américains | Quand votre almacén n'est pas à l'intérieur |
-| Imposto sobre as devoluções | Totalement pago, pas reembolsado | Lorsque nous vous proposons Kunden Produkte abgeben |
+| Surcharge de haute saison | 20 à 40 % au-dessus du devis | D'août à octobre |
+| Livraison en zone éloignée | 200 à 800 $ US par envoi | Lorsque votre entrepôt est à l’intérieur des terres |
+| Droits sur les retours | Entièrement payés, non remboursés | Lorsque les clients renvoient la marchandise |
 
 Un conteneur retenu à Long Beach pour un problème de documentation coûtait à un importateur 275 dollars par jour pendant quatre jours. Cela représentait 1 100 $ sur une expédition de 6 000 $, une somme qu'il n'avait jamais modélisée. Une retenue de trois jours sur une autre commande ajoutait 3 $ par unité.
 
@@ -195,65 +195,65 @@ Créez des colonnes pour le SKU du fournisseur, le prix unitaire, la quantité, 
 ## Foire aux questions
 
 <details>
-<summary><strong>1. Quel est le coût au débarquement de l'importation de pièces automobiles ?</strong></summary>
+<summary><strong>1. Quel est le coût au débarquement de l’importation de pièces automobiles ?</strong></summary>
 
-Il s'agit du coût total d'une pièce au moment où elle atteint votre entrepôt : prix du produit, fret, assurance, droits de douane, tarifs, frais de douane, frais de courtier et livraison locale. La facture fournisseur n’est que la première ligne.
-
-</details>
-
-<details>
-<summary><strong>2. Comment calculer le coût au débarquement par unité ?</strong></summary>
-
-Additionnez chaque ligne de coût de l’expédition, puis divisez par le nombre d’unités. Conservez les frais fixes tels que les frais de courtage et le MPF sur des lignes distinctes afin que vous puissiez voir comment ils évoluent en fonction de la taille de la commande.
+Il s’agit du coût total d’une pièce au moment où elle arrive dans votre entrepôt : prix du produit, fret, assurance, droits de douane, tarifs, frais de douane, frais de courtier et livraison locale. La facture du fournisseur n’est que la première ligne.
 
 </details>
 
 <details>
-<summary><strong>3. Les droits sont-ils calculés sur la valeur FOB ou CIF ?</strong></summary>
+<summary><strong>2. Comment puis-je calculer le coût au débarquement par unité ?</strong></summary>
 
-Aux États-Unis, les droits sont basés sur la valeur transactionnelle, généralement la valeur FOB au port étranger ; le fret et l'assurance sont exclus. L'UE et la plupart des pays d'évaluation de l'OMC utilisent une base CIF, de sorte que la valeur imposable comprend le fret et l'assurance.
+Ajoutez chaque ligne de coût pour l’expédition, puis divisez par le nombre d’unités. Conservez les frais fixes tels que les frais de courtier et le MPF sur des lignes distinctes afin que vous puissiez voir comment ils changent en fonction de la taille de la commande.
+
+</details>
+
+<details>
+<summary><strong>3. Les droits sont-ils calculés sur la valeur FOB ou CAF ?</strong></summary>
+
+Aux États-Unis, les droits de douane sont basés sur la valeur transactionnelle, généralement la valeur FOB au port étranger ; le fret et l’assurance sont exclus. L’UE et la plupart des pays d’évaluation de l’OMC utilisent une base CIF, de sorte que la valeur imposable inclut le fret et l’assurance.
 
 </details>
 
 <details>
 <summary><strong>4. Que sont MPF et HMF ?</strong></summary>
 
-MPF correspond aux frais de traitement des marchandises, 0,3464 % de la valeur saisie dans les limites d'un minimum et d'un maximum légaux. HMF correspond aux frais d'entretien du port, de 0,125 %, appliqués uniquement aux expéditions maritimes. Les deux sont des frais fédéraux américains.
+MPF correspond aux frais de traitement des marchandises, 0,3464 % de la valeur saisie dans les limites d’un minimum et d’un maximum légaux. HMF est les frais d’entretien du port, 0,125 %, appliqués uniquement aux expéditions maritimes. Les deux sont des frais fédéraux américains.
 
 </details>
 
 <details>
-<summary><strong>5. Comment l'article 301 affecte-t-il le coût au débarquement des pièces automobiles ?</strong></summary>
+<summary><strong>5. Comment l’article 301 affecte-t-il le coût au débarquement des pièces automobiles ?</strong></summary>
 
-De nombreuses pièces automobiles d'origine chinoise sont soumises à des droits supplémentaires en vertu de l'article 301 en plus du taux HTS normal. Le tarif dépend de la classification du produit. Confirmez toujours le chiffre actuel de votre code à 10 chiffres avant de fixer votre prix.
+De nombreuses pièces automobiles d’origine chinoise sont soumises à des droits supplémentaires en vertu de l’article 301 en plus du taux HTS normal. Le taux dépend de la classification du produit. Confirmez toujours le chiffre actuel de votre code à 10 chiffres avant de fixer le prix.
 
 </details>
 
 <details>
-<summary><strong>6. Quels coûts cachés les importateurs oublient-ils ?</strong></summary>
+<summary><strong>6. Quels sont les coûts cachés que les importateurs oublient ?</strong></summary>
 
-Écarts de conversion de devises, frais de virement, examens douaniers, surestaries et retenues, tests de produits, suppléments de haute saison, livraison dans des régions éloignées et droits payés sur les marchandises retournées qui ne peuvent pas être récupérées.
+Écarts de conversion de devises, frais de virement, examens douaniers, surestaries et détentions, tests de produits, suppléments de haute saison, livraison dans des régions éloignées et droits payés sur les marchandises retournées qui ne peuvent pas être récupérées.
 
 </details>
 
 <details>
 <summary><strong>7. Pourquoi mon coût au débarquement par unité diminue-t-il lorsque je commande davantage ?</strong></summary>
 
-Les coûts fixes tels que les frais de courtage, les obligations et le minimum MPF sont répartis sur un plus grand nombre d'unités. Le fret s'améliore également avec le volume. C'est pourquoi une petite commande à l'essai peut sembler coûteuse à la pièce.
+Les coûts fixes tels que les frais de courtier, la caution et le MPF minimum sont répartis sur un plus grand nombre d’unités. Le transport s’améliore également avec le volume. C’est pourquoi une petite commande d’essai peut sembler coûteuse par pièce.
 
 </details>
 
 <details>
-<summary><strong>8. Ai-je besoin d’un courtier en douane pour calculer cela ?</strong></summary>
+<summary><strong>8. Ai-je besoin d’un courtier en douane pour calculer cela ?</strong></summary>
 
-Pour une expédition avec des tarifs cumulés ou une valeur supérieure au seuil d’entrée informel, un courtier agréé vaut les frais. Ils peuvent également confirmer votre code HTS et le tarif en vigueur.
+Pour un envoi avec des tarifs cumulés ou une valeur supérieure au seuil d’entrée informel, un courtier agréé vaut la peine. Il peut également confirmer votre code HTS et le tarif en vigueur.
 
 </details>
 
 <details>
 <summary><strong>9. Quelle est l’erreur de coût au débarquement la plus courante ?</strong></summary>
 
-Utiliser le prix facturé par le fournisseur comme coût des marchandises. Fixer le prix d'une pièce avant d'ajouter les droits de douane, les frais et la livraison peut transformer une marge saine en perte sans aucun avertissement dans vos données de vente.
+Utiliser le prix facturé par le fournisseur comme coût des marchandises. Fixer le prix d’une pièce avant d’ajouter les droits de douane, les frais et la livraison peut transformer une marge saine en perte sans aucun avertissement dans vos données de vente.
 
 </details>
 

@@ -1,7 +1,7 @@
 ---
-title: "Approvisionnement en pièces automobiles pour véhicules électriques en provenance de Chine : conformité, expédition et montage"
-description: "Un guide de l'acheteur pour l'approvisionnement en pièces automobiles pour véhicules électriques en provenance de Chine. Les quatre familles de pièces, l'expédition UN38.3 et classe 9, la correspondance des logiciels et le risque de garantie."
-lead: "Un guide de l'acheteur pour l'approvisionnement en pièces automobiles pour véhicules électriques en provenance de Chine. Les quatre familles de pièces, l'expédition UN38.3 et classe 9, la correspondance des logiciels et le risque de garantie."
+title: "Approvisionnement pièces véhicules électriques chine"
+description: "Approvisionnement en pièces de véhicules électriques depuis la Chine : batteries, onduleurs et capteurs, avec conformité, fret et compatibilité."
+lead: "Approvisionnement en pièces de véhicules électriques depuis la Chine : batteries, onduleurs et capteurs, avec conformité, fret et compatibilité."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Considérations relatives à l'approvisionnement"
@@ -10,24 +10,24 @@ weight: 10
 date: "2026-12-11"
 draft: false
 faqs:
-  - q: "Puis-je importer des batteries pour véhicules électriques de Chine ?"
-    a: "Oui, mais ils sont expédiés comme marchandises dangereuses de classe 9. Vous avez besoin d'un rapport d'essai complet UN 38.3, d'une déclaration de marchandises dangereuses correcte, d'un emballage conforme et d'un transitaire certifié pour les assemblages au lithium. Ne réservez jamais une batterie comme cargaison ordinaire."
-  - q: "Pourquoi un atelier ne peut-il pas simplement remplacer une cellule défectueuse dans une batterie de VE chinois ?"
-    a: "La plupart des packs modernes utilisent une construction cellule à pack avec des adhésifs structurels difficiles à enlever sans endommager les cellules voisines. Même après une réparation physique, vous avez besoin du logiciel OEM pour rééquilibrer le pack et effacer les codes d'erreur BMS, sinon la voiture reste immobilisée."
-  - q: "Quelles sont les trois parties électriques d'un véhicule électrique ?"
-    a: "Il s'agit de la batterie, du moteur de traction et de l'unité de commande électrique, qui comprend l'onduleur. Dans de nombreux véhicules électriques chinois, un défaut dans l'un de ces éléments signifie que l'ensemble est remplacé plutôt que réparé. Cela détermine à la fois le coût et l'itinéraire d'approvisionnement."
-  - q: "Qu'est-ce que l'ONU 38.3 et qui doit le fournir ?"
-    a: "Il s'agit d'un ensemble de huit tests de transport pour les piles et batteries au lithium, numérotés de T1 à T8. Demandez au fabricant de piles le rapport complet, et non un résumé du vendeur. Les douanes peuvent saisir un envoi qui arrive sans ce rapport."
-  - q: "« Les pièces détachées pour véhicules électriques en provenance de Chine sont-elles accompagnées d'une garantie ?"
-    a: "Ne présumez pas cela. Les véhicules destinés à l'exportation parallèle ne bénéficient souvent pas de la garantie officielle sur le marché de destination. Obtenez les conditions écrites du vendeur concernant votre VIN et votre pays. De nombreux importateurs fixent le prix d'une réserve de garantie ou achètent une couverture de tiers."
-  - q: "Puis-je m'approvisionner en moteurs et onduleurs pour véhicules électriques directement auprès de fournisseurs de niveau 1 ?"
-    a: "Souvent oui, pour des assemblages fonctionnellement équivalents. Confirmez par écrit le numéro de pièce, le chemin d'initialisation du logiciel, la limite de garantie et la conformité avec le marché de destination avant de commander. Vous ne pouvez généralement pas acheter une unité de marque automobile, mais vous pouvez acheter l'assemblage du fabricant."
-  - q: "Qu'est-ce qu'un OBC et que dois-je vérifier avant d'en acheter un ?"
-    a: "Le chargeur intégré convertit l'entrée CA en CC pour la batterie. Vérifiez la tension d'entrée, la puissance nominale, le type de connecteur et la compatibilité du protocole avec votre véhicule. Pour l'Europe et les États-Unis, confirmez les certificats CEM et de conformité de votre marché."
-  - q: "Comment puis-je vérifier un fournisseur chinois de pièces détachées pour véhicules électriques ?"
-    a: "« Cartographiez qui fabrique réellement la pièce, confirmez que l'IATF 16949 couvre le site de fabrication et vérifiez l'accès au diagnostic et à la mise en service. Pour les assemblages de batteries, travaillez avec un partenaire de service chinois agréé qui peut émettre des factures traçables et des documents d'exportation."
-  - q: "« Les pièces de rechange pour véhicules électriques en provenance de Chine sont-elles moins chères que les pièces d'origine ?"
-    a: "Habituellement, mais le prix unitaire ne représente qu'un bloc du coût au débarquement. Ajoutez le fret des marchandises dangereuses, les tests de conformité, une réserve de garantie et une éventuelle refonte pour la correspondance des logiciels. Modélisez tout cela avant de comparer un devis avec un prix OEM."
+  - q: "Puis-je importer des batteries pour véhicules électriques de Chine ?"
+    a: "Oui, mais ils sont expédiés comme marchandises dangereuses de classe 9. Vous avez besoin d’un rapport d’essai complet UN 38.3, d’une déclaration de marchandises dangereuses correcte, d’un emballage conforme et d’un transitaire certifié pour les assemblages au lithium. Ne réservez jamais une batterie comme cargaison ordinaire."
+  - q: "Pourquoi un atelier ne peut-il pas simplement remplacer une cellule défectueuse dans une batterie de VE chinois ?"
+    a: "La plupart des packs modernes utilisent une construction cellule à pack avec des adhésifs structurels difficiles à enlever sans endommager les cellules voisines. Même après une réparation physique, vous avez besoin du logiciel OEM pour rééquilibrer le pack et effacer les codes d’erreur BMS, sinon la voiture reste immobilisée."
+  - q: "Quelles sont les trois parties électriques d’un véhicule électrique ?"
+    a: "Il s’agit de la batterie, du moteur de traction et de l’unité de commande électrique, qui comprend l’onduleur. Dans de nombreux véhicules électriques chinois, un défaut dans l’un de ces éléments signifie que l’ensemble est remplacé plutôt que réparé. Cela détermine à la fois le coût et l’itinéraire d’approvisionnement."
+  - q: "Qu’est-ce que l’ONU 38.3 et qui doit le fournir ?"
+    a: "Il s’agit d’un ensemble de huit tests de transport pour les piles et batteries au lithium, numérotés de T1 à T8. Demandez au fabricant de piles le rapport complet, et non un résumé du vendeur. Les douanes peuvent saisir un envoi qui arrive sans ce rapport."
+  - q: "Les pièces détachées pour véhicules électriques en provenance de Chine sont-elles accompagnées d’une garantie ?"
+    a: "Ne présumez pas cela. Les véhicules destinés à l’exportation parallèle ne bénéficient souvent pas de la garantie officielle sur le marché de destination. Obtenez les conditions écrites du vendeur concernant votre VIN et votre pays. De nombreux importateurs fixent le prix d’une réserve de garantie ou achètent une couverture de tiers."
+  - q: "Puis-je m’approvisionner en moteurs et onduleurs pour véhicules électriques directement auprès de fournisseurs de niveau 1 ?"
+    a: "Souvent oui, pour des assemblages fonctionnellement équivalents. Confirmez par écrit le numéro de pièce, le chemin d’initialisation du logiciel, la limite de garantie et la conformité avec le marché de destination avant de commander. Vous ne pouvez généralement pas acheter une unité de marque automobile, mais vous pouvez acheter l’assemblage du fabricant."
+  - q: "Qu’est-ce qu’un OBC et que dois-je vérifier avant d’en acheter un ?"
+    a: "Le chargeur intégré convertit l’entrée CA en CC pour la batterie. Vérifiez la tension d’entrée, la puissance nominale, le type de connecteur et la compatibilité du protocole avec votre véhicule. Pour l’Europe et les États-Unis, confirmez les certificats CEM et de conformité de votre marché."
+  - q: "Comment puis-je vérifier un fournisseur chinois de pièces détachées pour véhicules électriques ?"
+    a: "Cartographiez qui fabrique réellement la pièce, confirmez que l’IATF 16949 couvre le site de fabrication et vérifiez l’accès au diagnostic et à la mise en service. Pour les assemblages de batteries, travaillez avec un partenaire de service chinois agréé qui peut émettre des factures traçables et des documents d’exportation."
+  - q: "Les pièces de rechange pour véhicules électriques en provenance de Chine sont-elles moins chères que les pièces d’origine ?"
+    a: "Habituellement, mais le prix unitaire ne représente qu’un bloc du coût au débarquement. Ajoutez le fret des marchandises dangereuses, les tests de conformité, une réserve de garantie et une éventuelle refonte pour la correspondance des logiciels. Modélisez tout cela avant de comparer un devis avec un prix OEM."
 ---
 
 Un atelier a reçu un module de batterie de remplacement d'un vendeur chinois. La boîte avait l'air correcte. Le prix était la moitié du prix proposé par le concessionnaire. Il n'a jamais été dédouané, car le vendeur a envoyé un résumé du test d'une page au lieu du rapport complet UN 38.3. La cargaison est restée au port tandis que la voiture est restée sur l'ascenseur.
@@ -60,10 +60,10 @@ Toutes les pièces d’un véhicule électrique ne sont pas des batteries. Dans 
 
 | L'histoire de la famille | Exemples | Envoi et achat | Sensibilité au client |
 |---|---|---|---|
-| Énergie et batterie | Pakete, Module, Zellen, BMS | Marchés périgosas de classe 9, ONU 38.3 complet | muito alto |
-| Système de chargement | Wallboxen, CC-Schnellladegeräte, Cabos | Certification de conformité, certification EMV | Moyen et Alt |
-| Actionnement électrique et électrique. | Motoren, Wechselrichter, OBC, Kontrolleinheiten. | Transportieren Sie regelmäßig mit konformer Technik. | Médio |
-| Elektrischer Strom et Carroceria. | Capteurs, caméras, écrans, LED, lumières. | Bitte beachten Sie, Dass Dies Nicht der Fall ist | Baixo |
+| Énergie et batterie | Blocs, modules, cellules, BMS | Marchandises dangereuses classe 9, UN 38.3 complet | Très élevé |
+| Systèmes de recharge | Bornes murales, chargeurs rapides CC, câbles | Certificats de conformité, essais CEM | Moyen à élevé |
+| Entrainment électrique et électronique de puissance | Moteurs, onduleurs, chargeurs embarqués, calculateurs | Fret ordinaire avec conformité technique | Moyen |
+| Électricité générale et carrosserie | Capteurs, caméras, écrans, LED, panneaux | Similaire aux pièces classiques | Faible |
 
 Un importateur du Golfe a passé une première commande autour de filtres et de suspensions pour les modèles Haval et MG, puis s'est tourné vers les pièces électriques à marge plus élevée après la création de l'atelier. Cette séquence est délibérée. Renseignez-vous sur une famille avant de transporter des stocks dangereux.
 
@@ -79,14 +79,14 @@ Le plus grand changement de mentalité pour un acheteur de pièces traditionnel 
 
 Cette position vient de l’architecture. Les conceptions Cell-to-Pack collent les cellules dans la structure avec un adhésif. Ouvrir un pack risque d'endommager les cellules voisines. Même une réparation physique réussie laisse le système de gestion de la batterie avec des codes d'erreur que seul le logiciel d'usine peut effacer.
 
-| partie caída | Arrêt typique des commerçants | Rotation pratique B2B | Classe de chargement | Bande de custos ca |
+| Pièce défectueuse | Position typique du fabricant | Circuit B2B pratique | Catégorie de fret | Fourchette de coût approximative |
 |---|---|---|---|---|
-| Pacote de hochspannungm | Ersetzen Sie alles durch Pacote | Autorisierter Kundendienst ou autorisiertes Zentrum | Aula 9 | 8 000 à 15 000 dollars américains |
-| Submodulo BMS | Ersetzen Sie alles durch Pacote | Wiederaufbereitungsmodul mit Autorisierung, Fahrgestellnummer documenté | Varie | Baixo à médio |
-| Moteur de Tração | Ersetzen Sie die motorische Verbindung | Direkt zum Hersteller von Stufe 1 | Padrão | 3 000 à 6 000 dollars américains |
-| Wechselrichter | Remplacer l'unité | Direkt zum Hersteller von Stufe 1 | Padrão | 1 500 à 3 000 dollars américains |
-| Carregador à Bordo | Ersetzen Sie die Verbindung | Stufe 1 ou avec licence | Padrão | 1 000 à 2 000 dollars américains |
-| Contact de haut niveau | Sobald the Gerät isoliert ist, ist eine Reparatur möglich | Appareil électrique du bâtiment 2 | Padrão | 100 à 300 dollars américains |
+| Bloc haute tension | Remplacer tout le bloc | Partenaire agréé ou centre autorisé | Classe 9 | 8 000 à 15 000 USD |
+| Sous-module BMS | Remplacer tout le bloc | Module reconditionné autorisé, VIN documenté | Variable | Faible à moyen |
+| Moteur de traction | Remplacer l'ensemble moteur | Directement chez le fabricant de niveau 1 | Standard | 3 000 à 6 000 USD |
+| Onduleur | Remplacer l'unité | Directement chez le fabricant de niveau 1 | Standard | 1 500 à 3 000 USD |
+| Chargeur embarqué | Remplacer l’ensemble | Partenaire de niveau 1 ou agréé | Standard | 1 000 à 2 000 $ US |
+| Contacteur haute tension | Réparation isolée parfois autorisée | Distributeur d'électronique de niveau 2 | Standard | 100 à 300 USD |
 
 ### Pourquoi un défaut de module devient un assemblage complet
 
@@ -134,9 +134,9 @@ Il n’existe pas de bon canal unique pour chaque composant EV. La bonne voie d�
 
 | Itinéraire | Le meilleur pour | Fortaleza | Limitaire |
 |---|---|---|---|
-| Direkt zum Hersteller von Stufe 1 | Moteurs, Wechselrichter, OBC | Lieferung bis zur Fertigungsebene, vor der Treppe | Kompromisse bei der Lautstärke, als Marke des Automobils |
+| Directement chez le fabricant de niveau 1 | Moteurs, onduleurs, chargeurs embarqués | Traçabilité constructeur, prix à l'échelle | Engagements de volume, pas de marque automobile |
 | Autorisierter Sozialdienst en Chine | Paquet de batteries, OEM inclus | Rechtsvergleich, gesetzliche Bestimmungen, Exportdokumente. | Il s'agit d'un événement récent, un film documentaire n'est pas complètement terminé |
-| Composants verticaux du stufe 2 | Contateurs, Relés, Kleingeräte, Elektrogeräte. | Baixo custo, rápido para peças pequenas | Sem Garantia de nível de ensamblaje |
+| Distributeur de composants de niveau 2 | Contacteurs, relais, petits composants | Coût faible, rapide pour petites pièces | Aucune garantie au niveau ensemble |
 
 Vous ne pouvez généralement pas acheter un moteur de marque automobile. Vous pouvez souvent acheter l'assemblage auprès de l'entreprise qui le fabrique, une fois que vous avez confirmé par écrit le numéro de pièce, le chemin d'accès au logiciel et les limites de la garantie. La distinction est importante à la fois pour la légalité et pour le soutien.
 
@@ -170,7 +170,7 @@ Le côté atelier compte aussi. En Europe, les travaux structurels sur les batte
 Trois questions bouclent la boucle.
 
 - La garantie du vendeur indique-t-elle votre marché et votre VIN ?
-- Existe-t-il un atelier qualifié dans votre pays pour cette réparation ?
+- Existe-t-il un atelier qualifié dans votre pays pour cette réparation ?
 - Que se passe-t-il si le module nécessite une initialisation que le vendeur ne peut pas fournir ?
 
 ## Liste de contrôle des pièces automobiles EV d'un acheteur
@@ -194,63 +194,63 @@ Une plus grande marge est disponible dans les pièces EV que dans de nombreuses 
 <details>
 <summary><strong>1. Puis-je importer des batteries pour véhicules électriques de Chine ?</strong></summary>
 
-Oui, mais ils sont expédiés comme marchandises dangereuses de classe 9. Vous avez besoin d'un rapport d'essai complet UN 38.3, d'une déclaration de marchandises dangereuses correcte, d'un emballage conforme et d'un transitaire certifié pour les assemblages au lithium. Ne réservez jamais une batterie comme une cargaison ordinaire.
+Oui, mais ils sont expédiés comme marchandises dangereuses de classe 9. Vous avez besoin d’un rapport d’essai complet UN 38.3, d’une déclaration de marchandises dangereuses correcte, d’un emballage conforme et d’un transitaire certifié pour les assemblages au lithium. Ne réservez jamais une batterie comme cargaison ordinaire.
 
 </details>
 
 <details>
 <summary><strong>2. Pourquoi un atelier ne peut-il pas simplement remplacer une cellule défectueuse dans une batterie de VE chinois ?</strong></summary>
 
-La plupart des packs modernes utilisent une construction cellule-à-pack avec des adhésifs structurels difficiles à enlever sans endommager les cellules voisines. Même après une réparation physique, vous avez besoin du logiciel OEM pour rééquilibrer le pack et effacer les codes d'erreur BMS, sinon la voiture reste immobilisée.
+La plupart des packs modernes utilisent une construction cellule à pack avec des adhésifs structurels difficiles à enlever sans endommager les cellules voisines. Même après une réparation physique, vous avez besoin du logiciel OEM pour rééquilibrer le pack et effacer les codes d’erreur BMS, sinon la voiture reste immobilisée.
 
 </details>
 
 <details>
-<summary><strong>3. Quelles sont les trois parties électriques d'un véhicule électrique ?</strong></summary>
+<summary><strong>3. Quelles sont les trois parties électriques d’un véhicule électrique ?</strong></summary>
 
-Il s'agit de la batterie, du moteur de traction et de l'unité de commande électrique, qui comprend l'onduleur. Dans de nombreux véhicules électriques chinois, un défaut dans l’un d’entre eux signifie que l’ensemble est remplacé plutôt que réparé. Cela détermine à la fois le coût et le mode d’approvisionnement.
-
-</details>
-
-<details>
-<summary><strong>4. Qu'est-ce que l'ONU 38.3 et qui doit le fournir ?</strong></summary>
-
-Il s'agit d'un ensemble de huit tests de transport pour les piles et batteries au lithium, numérotés de T1 à T8. Demandez au fabricant de cellules le rapport complet, pas un résumé du vendeur. Les douanes peuvent saisir un envoi qui arrive sans celui-ci.
+Il s’agit de la batterie, du moteur de traction et de l’unité de commande électrique, qui comprend l’onduleur. Dans de nombreux véhicules électriques chinois, un défaut dans l’un de ces éléments signifie que l’ensemble est remplacé plutôt que réparé. Cela détermine à la fois le coût et l’itinéraire d’approvisionnement.
 
 </details>
 
 <details>
-<summary><strong>5. Les pièces détachées pour véhicules électriques en provenance de Chine sont-elles accompagnées d'une garantie ?</strong></summary>
+<summary><strong>4. Qu’est-ce que l’ONU 38.3 et qui doit le fournir ?</strong></summary>
 
-Ne le supposez pas. Les véhicules destinés à l’exportation parallèle ne bénéficient souvent pas de la garantie officielle sur le marché de destination. Obtenez les conditions écrites du vendeur pour votre VIN et votre pays. De nombreux importateurs fixent une réserve de garantie ou achètent une couverture de tiers.
-
-</details>
-
-<details>
-<summary><strong>6. Puis-je me procurer des moteurs et des onduleurs pour véhicules électriques directement auprès de fournisseurs de niveau 1 ?</strong></summary>
-
-Souvent oui, pour des assemblages fonctionnellement équivalents. Confirmez par écrit le numéro de pièce, le chemin d'initialisation du logiciel, la limite de garantie et la conformité avec le marché de destination avant de commander. Vous ne pouvez généralement pas acheter une unité de marque automobile, mais vous pouvez acheter l'assemblage du fabricant.
+Il s’agit d’un ensemble de huit tests de transport pour les piles et batteries au lithium, numérotés de T1 à T8. Demandez au fabricant de piles le rapport complet, et non un résumé du vendeur. Les douanes peuvent saisir un envoi qui arrive sans ce rapport.
 
 </details>
 
 <details>
-<summary><strong>7. Qu'est-ce qu'un OBC et que dois-je vérifier avant d'en acheter un ?</strong></summary>
+<summary><strong>5. Les pièces détachées pour véhicules électriques en provenance de Chine sont-elles accompagnées d’une garantie ?</strong></summary>
 
-Le chargeur intégré convertit l'entrée AC en DC pour la batterie. Vérifiez la tension d'entrée, la puissance nominale, le type de connecteur et la compatibilité du protocole avec votre véhicule. Pour l'Europe et les États-Unis, confirmez les certificats CEM et de conformité de votre marché.
+Ne présumez pas cela. Les véhicules destinés à l’exportation parallèle ne bénéficient souvent pas de la garantie officielle sur le marché de destination. Obtenez les conditions écrites du vendeur concernant votre VIN et votre pays. De nombreux importateurs fixent le prix d’une réserve de garantie ou achètent une couverture de tiers.
+
+</details>
+
+<details>
+<summary><strong>6. Puis-je m’approvisionner en moteurs et onduleurs pour véhicules électriques directement auprès de fournisseurs de niveau 1 ?</strong></summary>
+
+Souvent oui, pour des assemblages fonctionnellement équivalents. Confirmez par écrit le numéro de pièce, le chemin d’initialisation du logiciel, la limite de garantie et la conformité avec le marché de destination avant de commander. Vous ne pouvez généralement pas acheter une unité de marque automobile, mais vous pouvez acheter l’assemblage du fabricant.
+
+</details>
+
+<details>
+<summary><strong>7. Qu’est-ce qu’un OBC et que dois-je vérifier avant d’en acheter un ?</strong></summary>
+
+Le chargeur intégré convertit l’entrée CA en CC pour la batterie. Vérifiez la tension d’entrée, la puissance nominale, le type de connecteur et la compatibilité du protocole avec votre véhicule. Pour l’Europe et les États-Unis, confirmez les certificats CEM et de conformité de votre marché.
 
 </details>
 
 <details>
 <summary><strong>8. Comment puis-je vérifier un fournisseur chinois de pièces détachées pour véhicules électriques ?</strong></summary>
 
-Identifiez qui fabrique réellement la pièce, confirmez que l'IATF 16949 couvre le site de fabrication et vérifiez l'accès au diagnostic et à la mise en service. Pour les assemblages de batteries, travaillez avec un partenaire de service chinois agréé qui peut émettre des factures traçables et des documents d'exportation.
+Cartographiez qui fabrique réellement la pièce, confirmez que l’IATF 16949 couvre le site de fabrication et vérifiez l’accès au diagnostic et à la mise en service. Pour les assemblages de batteries, travaillez avec un partenaire de service chinois agréé qui peut émettre des factures traçables et des documents d’exportation.
 
 </details>
 
 <details>
-<summary><strong>9. Les pièces de rechange pour véhicules électriques en provenance de Chine sont-elles moins chères que les pièces d’origine ?</strong></summary>
+<summary><strong>9. Les pièces de rechange pour véhicules électriques en provenance de Chine sont-elles moins chères que les pièces d’origine ?</strong></summary>
 
-Habituellement, mais le prix unitaire ne représente qu’un bloc du coût au débarquement. Ajoutez le transport de marchandises dangereuses, des tests de conformité, une réserve de garantie et une éventuelle refonte pour la correspondance des logiciels. Modélisez tout cela avant de comparer un devis avec un prix OEM.
+Habituellement, mais le prix unitaire ne représente qu’un bloc du coût au débarquement. Ajoutez le fret des marchandises dangereuses, les tests de conformité, une réserve de garantie et une éventuelle refonte pour la correspondance des logiciels. Modélisez tout cela avant de comparer un devis avec un prix OEM.
 
 </details>
 

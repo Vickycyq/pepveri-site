@@ -1,7 +1,7 @@
 ---
-title: "Classement et gestion des fournisseurs de pièces automobiles après audit : stratégie de liste de fournisseurs approuvés"
-description: "Transformez un audit réussi en contrôle continu. Créez une liste de fournisseurs approuvés, notez les fournisseurs, définissez des déclencheurs KPI, exécutez des boucles CAPA et gardez une source de sauvegarde au chaud."
-lead: "Transformez un audit réussi en contrôle continu. Créez une liste de fournisseurs approuvés, notez les fournisseurs, définissez des déclencheurs KPI, exécutez des boucles CAPA et gardez une source de sauvegarde au chaud."
+title: "Liste de fournisseurs approuvés pièces auto"
+description: "Transformez un audit en liste de fournisseurs approuvés : classes A à D, critères de notation et revues périodiques pour vos achats de pièces auto."
+lead: "Transformez un audit en liste de fournisseurs approuvés : classes A à D, critères de notation et revues périodiques pour vos achats de pièces auto."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Considérations relatives à l'approvisionnement"
@@ -10,24 +10,24 @@ weight: 10
 date: "2026-12-11"
 draft: false
 faqs:
-  - q: "Qu'est-ce qu'une liste de fournisseurs approuvés ?"
-    a: "Il s'agit d'un enregistrement noté des fournisseurs auprès desquels vous êtes qualifié pour acheter. Une bonne liste de fournisseurs approuvés n'est pas une liste plate. Elle classe chaque fournisseur en fonction de ses performances et fixe les limites de commande, les dates d'examen et les conditions pour rester sur la liste. Elle transforme un audit ponctuel en un contrôle continu."
-  - q: "Quand un fournisseur doit-il être ajouté à une liste de fournisseurs approuvés ?"
-    a: "Une fois les documents, un échantillon payé, un lot d'essai et un contrôle de capacité, tout est réussi. Un audit seul ne suffit pas. Enregistrez la portée pour laquelle ils sont approuvés, car un fournisseur qualifié pour les supports peut ne pas être qualifié pour les pièces de sécurité."
-  - q: "Que doit mesurer une carte de pointage d'un fournisseur de pièces automobiles ?"
-    a: "Qualité, livraison, coût, réactivité, conformité et capacité. Qualité signifie généralement PPM ou taux de retour ; livraison signifie respect des délais. Donnez un poids à chaque catégorie, extrayez des chiffres à partir d'enregistrements réels et notez selon le même calendrier chaque mois."
-  - q: "Quels seuils de KPI les importateurs doivent-ils fixer ?"
-    a: "Traitez les chiffres comme des guides, pas comme des règles. De nombreux acheteurs surveillent le PPM, la livraison à temps au-dessus d'un niveau défini et un score composite qui déclenche un examen lorsqu'il baisse. Définissez vos propres chiffres à partir de votre catégorie et de votre historique, et inscrivez les points de déclenchement dans l'accord du fournisseur."
-  - q: "À quelle fréquence dois-je évaluer les performances des fournisseurs ?"
-    a: "Collectez des données mensuellement et effectuez un examen formel tous les trimestres. Ré-auditez chaque année, ou plus tôt après un défaut grave. Un fournisseur qui n'a de vos nouvelles que lorsque quelque chose tombe en panne ne s'améliorera pas de lui-même."
-  - q: "Qu'est-ce qu'un rapport CAPA ou 8D ?"
+  - q: "Qu’est-ce qu’une liste de fournisseurs approuvés ?"
+    a: "Il s’agit d’un enregistrement noté des fournisseurs auprès desquels vous êtes qualifié pour acheter. Une bonne liste de fournisseurs approuvés n’est pas une liste plate. Elle classe chaque fournisseur en fonction de ses performances et fixe les limites de commande, les dates d’examen et les conditions pour rester sur la liste. Elle transforme un audit ponctuel en un contrôle continu."
+  - q: "Quand un fournisseur doit-il être ajouté à une liste de fournisseurs approuvés ?"
+    a: "Une fois les documents, un échantillon payé, un lot d’essai et un contrôle de capacité, tout est réussi. Un audit seul ne suffit pas. Enregistrez la portée pour laquelle ils sont approuvés, car un fournisseur qualifié pour les supports peut ne pas être qualifié pour les pièces de sécurité."
+  - q: "Que doit mesurer une carte de pointage d’un fournisseur de pièces automobiles ?"
+    a: "Qualité, livraison, coût, réactivité, conformité et capacité. Qualité signifie généralement PPM ou taux de retour ; livraison signifie respect des délais. Donnez un poids à chaque catégorie, extrayez des chiffres à partir d’enregistrements réels et notez selon le même calendrier chaque mois."
+  - q: "Quels seuils de KPI les importateurs doivent-ils fixer ?"
+    a: "Traitez les chiffres comme des guides, pas comme des règles. De nombreux acheteurs surveillent le PPM, la livraison à temps au-dessus d’un niveau défini et un score composite qui déclenche un examen lorsqu’il baisse. Définissez vos propres chiffres à partir de votre catégorie et de votre historique, et inscrivez les points de déclenchement dans l’accord du fournisseur."
+  - q: "À quelle fréquence dois-je évaluer les performances des fournisseurs ?"
+    a: "Collectez des données mensuellement et effectuez un examen formel tous les trimestres. Ré-auditez chaque année, ou plus tôt après un défaut grave. Un fournisseur qui n’a de vos nouvelles que lorsque quelque chose tombe en panne ne s’améliorera pas de lui-même."
+  - q: "Qu’est-ce qu’un rapport CAPA ou 8D ?"
     a: "Action corrective et préventive. Après un défaut, le fournisseur documente le problème, la cause première, le confinement, le correctif permanent, le propriétaire et la date. La boucle ne se ferme que lorsque vous vérifiez que le correctif a fonctionné sur les lots ultérieurs. Un rapport seul ne la ferme pas."
-  - q: "Pourquoi ai-je besoin d'une deuxième source pour la même pièce ?"
-    a: "Chaque fournisseur connaît un mauvais trimestre. Une sauvegarde nommée vous protège d'une usine qui se remplit avec un client plus important, perd un opérateur clé ou connaît une panne d'outillage. Gardez la sauvegarde au chaud avec les petites commandes afin que leur ligne et votre dessin restent à jour."
-  - q: "Qu'est-ce qui devrait déclencher un déclassement d'un fournisseur ?"
-    a: "Échecs répétés après un avertissement documenté, un défaut qui parvient à votre client, un certificat qui expire ou un changement de sous-traitant non approuvé. Donnez une fenêtre d'amélioration claire. Déplacez les nouvelles commandes vers un niveau supérieur pendant qu'elles corrigent."
-  - q: "Comment radier un fournisseur sans perturber l'approvisionnement ?"
-    a: "Qualifiez d'abord l'alternative, puis modifiez le volume par étapes plutôt que d'un seul coup. Maintenez le fournisseur sortant en activité jusqu'à ce que le remplacement passe votre premier lot. Documentez la raison. Une sortie propre protège à la fois votre approvisionnement et votre influence auprès des fournisseurs restants."
+  - q: "Pourquoi ai-je besoin d’une deuxième source pour la même pièce ?"
+    a: "Chaque fournisseur connaît un mauvais trimestre. Une sauvegarde nommée vous protège d’une usine qui se remplit avec un client plus important, perd un opérateur clé ou connaît une panne d’outillage. Gardez la sauvegarde au chaud avec les petites commandes afin que leur ligne et votre dessin restent à jour."
+  - q: "Qu’est-ce qui devrait déclencher un déclassement d’un fournisseur ?"
+    a: "Échecs répétés après un avertissement documenté, un défaut qui parvient à votre client, un certificat qui expire ou un changement de sous-traitant non approuvé. Donnez une fenêtre d’amélioration claire. Déplacez les nouvelles commandes vers un niveau supérieur pendant qu’elles corrigent."
+  - q: "Comment radier un fournisseur sans perturber l’approvisionnement ?"
+    a: "Qualifiez d’abord l’alternative, puis modifiez le volume par étapes plutôt que d’un seul coup. Maintenez le fournisseur sortant en activité jusqu’à ce que le remplacement passe votre premier lot. Documentez la raison. Une sortie propre protège à la fois votre approvisionnement et votre influence auprès des fournisseurs restants."
 ---
 
 Un importateur allemand a audité une usine de pièces de suspension. Les échantillons ont été acceptés, le certificat était réel et les deux premiers conteneurs étaient propres. Il a ajouté le fournisseur à sa liste et a cessé d'y prêter attention. Trois mois plus tard, un lot d'armes de contrôle est arrivé avec un composé de bague différent. L'usine avait changé de sous-traitant sans le prévenir. Personne n'avait de note actuelle pour le fournisseur, donc personne n'a remarqué la dérive jusqu'à ce qu'un client se plaigne. Une liste de fournisseurs approuvés est le système qui détecte ce problème. Cela transforme un audit réussi en un contrôle continu.
@@ -44,16 +44,16 @@ La solution n’est pas de tout réauditer chaque semaine. La solution consiste 
 
 Les acheteurs qui gèrent un AVL sérieux prennent des décisions plus rapidement. Ils savent quel fournisseur mérite le prochain programme. Ils savent qui fait l’objet d’une correction et ne devraient pas recevoir d’ordre précipité. Et lorsqu'un client vous demande comment vous contrôlez la qualité, vous pouvez afficher un enregistrement au lieu d'une histoire.
 
-## Qu'est-ce qu'une liste de fournisseurs approuvés ?
+## Qu'est-ce qu'une liste de fournisseurs approuvés ?
 
 Une liste plate de noms n’est pas une AVL. C'est un carnet d'adresses. Un véritable AVL note chaque fournisseur et attache des conséquences à cette note.
 
 | Classement | Rester | Permission de commande | Réviser |
 |---|---|---|---|
-| A – Approuvé | Rendimento estável et totalement qualifié | Vollständiger Band, programme vorrangige. | Reauditoria-Jahrbuch |
-| B-Bedingt | Eingeordnet mit einem Element des besseren Names | Normalerweise gibt es keine neuen Programme. | Traitement de 90 jours |
-| C – Lit Liberté | Corriger un problème de saisie | Une seule minute n'est pas automatique | Mensuellement jusqu'au cierre |
-| D-Entkalkt | Vous êtes libre de votre volonté | Il n'y a qu'un seul nouveau véhicule à utiliser pour | Recalificar dede o passo um |
+| A — Approuvé | Totalement qualifié, performance stable | Volume complet, programmes prioritaires | Réaudit annuel |
+| B — Sous conditions | Qualifié avec un point d'amélioration désigné | Commandes courantes, aucun nouveau programme | Révision à 90 jours |
+| C — En probation | Correction d'un problème grave | Petites commandes seulement, sans libération automatique | Mensuel jusqu'à résolution |
+| D — Disqualifié | Audit échoué ou retrait volontaire | Aucun nouvel ordre d'achat | Requalification depuis la première étape |
 
 Écrivez la portée dans chaque ligne. Un fournisseur approuvé pour les disques de frein n'est pas automatiquement approuvé pour les plaquettes de frein, et une usine qualifiée pour les pièces de rechange peut ne pas être qualifiée pour un programme OE. Enregistrez la famille de pièces, le site, la date d'approbation et la personne qui a signé.
 
@@ -69,14 +69,14 @@ Un acheteur polonais conservait à cet effet une feuille de calcul comportant qu
 
 Le tableau de bord est le moteur de la liste. Il convertit les opinions en chiffres que vous pouvez comparer entre fournisseurs et au fil des mois.
 
-| Catégories | Peso typique | Médida | Fonte |
+| Catégorie | Poids typique | Mesure | Source |
 |---|---|---|---|
-| Qualité | 30 % | PPM, Rückfalltaxa, Defizitflucht | Inspection, Reklamationen. |
-| Entrega | 25 % | Insgesamt Pontualidade, Variation des Einstiegstempos | Commandes d'achat, recettes |
-| Coût | 15 % | Stabilität der Preise, Zahlungsbedingungen, Lagerverwahrung. | Cotações, fatos |
-| Sensibilité | 10 % | Cotização-Tempo, Reaktionstempo, Problemmanöver | Registre des correspondances |
-| Cumprimement | 10 % | Estado do certificado, trazabilidade, requisitos de auditia | Documentationen, Auditorien. |
-| Kapazität | 10 % | Application, vorbehalten für Ihr Programm | Auditorium de capacité, Cronograma |
+| Qualité | 30 % | PPM, taux de retour, défauts non détectés | Contrôle à la réception, réclamations |
+| Livraison | 25 % | Livraison complète et à l'heure, variation des délais | Bons de commande, reçus |
+| Coût | 15 % | Stabilité des prix, conditions de paiement, coût de l'outillage | Devis, factures |
+| Réactivité | 10 % | Délai de devis, délai de réponse, traitement des incidents | Journal des échanges |
+| Conformité | 10 % | Statut des certificats, traçabilité, constats d'audit | Documents, audits |
+| Capacité | 10 % | Taux d'utilisation, réserve pour votre programme | Audit de capacité, planning |
 
 Les poids sont un point de départ, pas une loi. Si vous importez des pièces de sécurité, améliorez la qualité et la conformité. Si vous gérez un programme saisonnier, augmentez la livraison. Gardez les mêmes poids toute l’année pour que la tendance ait un sens.
 
@@ -116,7 +116,7 @@ Lorsqu'un fournisseur fait faillite, la réponse est souvent une chaîne d'e-mai
 
 1. **Décrivez le défaut.** Pièce, lot, quantité, photos et exigence exacte pour laquelle il a échoué.
 2. **Contenez-le.** Demandez ce que le fournisseur a fait pour empêcher les pièces défectueuses de quitter leur usine.
-3. **Trouvez la cause première.** Pas une "erreur de l'opérateur". Demandez quel processus a permis à l'erreur de devenir un défaut.
+3. **Trouvez la cause première.** Pas une « erreur de l'opérateur ». Demandez quel processus a permis à l'erreur de devenir un défaut.
 4. **Appliquer un correctif permanent.** Un changement de processus ou d'outillage, pas une simple note de recyclage.
 5. **Attribuez un propriétaire et une date.** Un nom et une date limite, pas un service.
 6. **Vérifiez le résultat.** Inspectez les deux lots suivants par rapport à la même exigence.
@@ -124,7 +124,7 @@ Lorsqu'un fournisseur fait faillite, la réponse est souvent une chaîne d'e-mai
 
 Le format 8D suit la même logique en huit étapes. Sa valeur n'est pas la forme. Sa valeur réside dans la discipline consistant à prouver que le correctif a fonctionné. Un fournisseur qui envoie un rapport mais ne peut pas montrer les données de vérification n'a rien clôturé.
 
-Un importateur de pièces de freins a reçu un 8D poli après un lot bruyant. La cause profonde a été imputée à un nouvel opérateur. Deux lots plus tard, le même défaut est apparu. Il a modifié l'exigence pour inclure un changement de réglage de la machine avec un contrôle enregistré. Le défaut s'est arrêté. Le premier rapport était papier ; le deuxième correctif était réel.
+Un importateur de pièces de freins a reçu un 8D poli après un lot bruyant. La cause profonde a été imputée à un nouvel opérateur. Deux lots plus tard, le même défaut est apparu. Il a modifié l'exigence pour inclure un changement de réglage de la machine avec un contrôle enregistré. Le défaut s'est arrêté. Le premier rapport était papier ; le deuxième correctif était réel.
 
 ## Cadence de révision : données mensuelles, réunions trimestrielles, réaudit annuel
 
@@ -160,84 +160,84 @@ Un acheteur néerlandais a radié une usine après deux défauts évités et un 
 
 ## Foire aux questions
 
-**1. Qu'est-ce qu'une liste de fournisseurs approuvés ?**
+**1. Qu’est-ce qu’une liste de fournisseurs approuvés ?**
 
 <details>
 <summary>Réponse</summary>
 
-Il s'agit d'un enregistrement noté des fournisseurs auprès desquels vous êtes qualifié pour acheter. Une bonne liste de fournisseurs approuvés n’est pas une liste plate. Il classe chaque fournisseur par performance et fixe les limites de commande, les dates d'examen et les conditions de maintien sur la liste. Cela transforme un audit ponctuel en un contrôle continu.
+Il s’agit d’un enregistrement noté des fournisseurs auprès desquels vous êtes qualifié pour acheter. Une bonne liste de fournisseurs approuvés n’est pas une liste plate. Elle classe chaque fournisseur en fonction de ses performances et fixe les limites de commande, les dates d’examen et les conditions pour rester sur la liste. Elle transforme un audit ponctuel en un contrôle continu.
 
 </details>
 
-**2. Quand un fournisseur doit-il être ajouté à une liste de fournisseurs approuvés ?**
+**2. Quand un fournisseur doit-il être ajouté à une liste de fournisseurs approuvés ?**
 
 <details>
 <summary>Réponse</summary>
 
-Après que les documents, un échantillon payé, un lot d'essai et un contrôle de capacité soient tous réussis. Un audit seul ne suffit pas. Enregistrez la portée pour laquelle ils sont approuvés, car un fournisseur qualifié pour les supports peut ne pas être qualifié pour les pièces de sécurité.
+Une fois les documents, un échantillon payé, un lot d’essai et un contrôle de capacité, tout est réussi. Un audit seul ne suffit pas. Enregistrez la portée pour laquelle ils sont approuvés, car un fournisseur qualifié pour les supports peut ne pas être qualifié pour les pièces de sécurité.
 
 </details>
 
-**3. Que doit mesurer une carte de pointage d'un fournisseur de pièces automobiles ?**
+**3. Que doit mesurer une carte de pointage d’un fournisseur de pièces automobiles ?**
 
 <details>
 <summary>Réponse</summary>
 
-Qualité, livraison, coût, réactivité, conformité et capacité. La qualité signifie généralement PPM ou taux de retour ; la livraison signifie à temps et dans son intégralité. Donnez un poids à chaque catégorie, extrayez des chiffres à partir de records réels et marquez selon le même calendrier chaque mois.
+Qualité, livraison, coût, réactivité, conformité et capacité. Qualité signifie généralement PPM ou taux de retour ; livraison signifie respect des délais. Donnez un poids à chaque catégorie, extrayez des chiffres à partir d’enregistrements réels et notez selon le même calendrier chaque mois.
 
 </details>
 
-**4. Quels seuils de KPI les importateurs doivent-ils fixer ?**
+**4. Quels seuils de KPI les importateurs doivent-ils fixer ?**
 
 <details>
 <summary>Réponse</summary>
 
-Considérez les chiffres comme des guides et non comme des règles. De nombreux acheteurs surveillent le PPM, la livraison à temps au-dessus d'un niveau défini et un score composite qui déclenche un examen lorsqu'il baisse. Définissez vos propres numéros à partir de votre catégorie et de votre historique, et inscrivez les points déclencheurs dans l'accord fournisseur.
+Traitez les chiffres comme des guides, pas comme des règles. De nombreux acheteurs surveillent le PPM, la livraison à temps au-dessus d’un niveau défini et un score composite qui déclenche un examen lorsqu’il baisse. Définissez vos propres chiffres à partir de votre catégorie et de votre historique, et inscrivez les points de déclenchement dans l’accord du fournisseur.
 
 </details>
 
-**5. À quelle fréquence dois-je évaluer les performances des fournisseurs ?**
+**5. À quelle fréquence dois-je évaluer les performances des fournisseurs ?**
 
 <details>
 <summary>Réponse</summary>
 
-Collectez des données mensuellement et effectuez un examen formel tous les trimestres. Ré-auditer chaque année, ou plus tôt après un défaut grave. Un fournisseur qui n’a de vos nouvelles que lorsque quelque chose tombe en panne ne s’améliorera pas tout seul.
+Collectez des données mensuellement et effectuez un examen formel tous les trimestres. Ré-auditez chaque année, ou plus tôt après un défaut grave. Un fournisseur qui n’a de vos nouvelles que lorsque quelque chose tombe en panne ne s’améliorera pas de lui-même.
 
 </details>
 
-**6. Qu'est-ce qu'un rapport CAPA ou 8D ?**
+**6. Qu’est-ce qu’un rapport CAPA ou 8D ?**
 
 <details>
 <summary>Réponse</summary>
 
-Action corrective et préventive. Après un défaut, le fournisseur documente le problème, la cause profonde, le confinement, la solution permanente, le propriétaire et la date. La boucle se ferme uniquement lorsque vous vérifiez que le correctif a fonctionné sur les lots ultérieurs. Un rapport à lui seul ne suffit pas à le clôturer.
+Action corrective et préventive. Après un défaut, le fournisseur documente le problème, la cause première, le confinement, le correctif permanent, le propriétaire et la date. La boucle ne se ferme que lorsque vous vérifiez que le correctif a fonctionné sur les lots ultérieurs. Un rapport seul ne la ferme pas.
 
 </details>
 
-**7. Pourquoi ai-je besoin d'une deuxième source pour la même pièce ?**
+**7. Pourquoi ai-je besoin d’une deuxième source pour la même pièce ?**
 
 <details>
 <summary>Réponse</summary>
 
-Chaque fournisseur connaît un mauvais trimestre. Une sauvegarde nommée vous protège contre une usine qui se remplit avec un client plus important, perd un opérateur clé ou connaît une panne d'outillage. Gardez la sauvegarde au chaud avec les petites commandes afin que leur ligne et votre dessin restent à jour.
+Chaque fournisseur connaît un mauvais trimestre. Une sauvegarde nommée vous protège d’une usine qui se remplit avec un client plus important, perd un opérateur clé ou connaît une panne d’outillage. Gardez la sauvegarde au chaud avec les petites commandes afin que leur ligne et votre dessin restent à jour.
 
 </details>
 
-**8. Qu'est-ce qui devrait déclencher un déclassement d'un fournisseur ?**
+**8. Qu’est-ce qui devrait déclencher un déclassement d’un fournisseur ?**
 
 <details>
 <summary>Réponse</summary>
 
-Des échecs répétés après un avertissement documenté, un défaut qui parvient à votre client, un certificat qui expire ou un changement de sous-traitant non approuvé. Donnez une fenêtre d’amélioration claire. Déplacez les nouvelles commandes vers un niveau supérieur pendant qu'elles se corrigent.
+Échecs répétés après un avertissement documenté, un défaut qui parvient à votre client, un certificat qui expire ou un changement de sous-traitant non approuvé. Donnez une fenêtre d’amélioration claire. Déplacez les nouvelles commandes vers un niveau supérieur pendant qu’elles corrigent.
 
 </details>
 
-**9. Comment radier un fournisseur sans perturber l'approvisionnement ?**
+**9. Comment radier un fournisseur sans perturber l’approvisionnement ?**
 
 <details>
 <summary>Réponse</summary>
 
-Qualifiez d’abord l’alternative, puis modifiez le volume par étapes plutôt que d’un seul coup. Gardez le fournisseur sortant en ligne jusqu'à ce que le remplacement passe votre premier lot. Documentez la raison. Une sortie propre protège à la fois votre approvisionnement et votre effet de levier auprès des fournisseurs restants.
+Qualifiez d’abord l’alternative, puis modifiez le volume par étapes plutôt que d’un seul coup. Maintenez le fournisseur sortant en activité jusqu’à ce que le remplacement passe votre premier lot. Documentez la raison. Une sortie propre protège à la fois votre approvisionnement et votre influence auprès des fournisseurs restants.
 
 </details>
 

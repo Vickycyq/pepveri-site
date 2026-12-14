@@ -1,7 +1,7 @@
 ---
-title: "Pièces automobiles en fibre de carbone et en fibre de verre : différences visuelles et de qualité"
-description: "Comparez les pièces automobiles en fibre de carbone et en fibre de verre en fonction du poids, de la rigidité, du coût et de l'apparence. Apprenez six tests pour les distinguer et quel matériau convient à chaque pièce."
-lead: "Comparez les pièces automobiles en fibre de carbone et en fibre de verre en fonction du poids, de la rigidité, du coût et de l'apparence. Apprenez six tests pour les distinguer et quel matériau convient à chaque pièce."
+title: "Fibre de carbone vs fibre de verre auto"
+description: "Fibre de carbone et fibre de verre pour pièces automobiles : poids, rigidité, aspect et prix comparés, avec conseils pour choisir selon l'usage."
+lead: "Fibre de carbone et fibre de verre pour pièces automobiles : poids, rigidité, aspect et prix comparés, avec conseils pour choisir selon l'usage."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Bases de l’approvisionnement en pièces automobiles en Chine"
@@ -10,24 +10,24 @@ weight: 40
 date: "2026-12-11"
 draft: false
 faqs:
-  - q: "Quelle est la différence entre les pièces automobiles en fibre de carbone et en fibre de verre ?"
-    a: "Les deux sont des plastiques renforcés de fibres, mais la fibre change tout. La fibre de carbone est plus légère, beaucoup plus rigide et conductrice. La fibre de verre est plus lourde, plus flexible et isolante électriquement. La fibre de verre coûte beaucoup moins cher et est plus facile à réparer. Ni l'une ni l'autre n'est simplement meilleure ; le bon choix dépend de la pièce et du travail."
-  - q: "La fibre de verre est-elle la même chose que le FRP ?"
+  - q: "Quelle est la différence entre les pièces automobiles en fibre de carbone et en fibre de verre ?"
+    a: "Les deux sont des plastiques renforcés de fibres, mais la fibre change tout. La fibre de carbone est plus légère, beaucoup plus rigide et conductrice. La fibre de verre est plus lourde, plus flexible et isolante électriquement. La fibre de verre coûte beaucoup moins cher et est plus facile à réparer. Ni l’une ni l’autre n’est simplement meilleure ; le bon choix dépend de la pièce et du travail."
+  - q: "La fibre de verre est-elle la même chose que le FRP ?"
     a: "FRP signifie plastique renforcé de fibres et couvre à la fois les fibres de carbone et de verre. Dans le commerce chinois, les vendeurs utilisent généralement FRP pour désigner spécifiquement les pièces en fibre de verre. Demandez de quelle fibre ils parlent avant de comparer les devis, car les deux ne sont pas interchangeables."
-  - q: "Comment puis-je distinguer la fibre de carbone de la fibre de verre en regardant ?"
+  - q: "Comment puis-je distinguer la fibre de carbone de la fibre de verre en regardant ?"
     a: "La fibre de carbone a un motif tissé sombre qui est unique sur chaque pièce, et un bord cassé montre de fines fibres noires. La fibre de verre est généralement blanche ou translucide sous la finition, souvent peinte, et un bord cassé montre des brins de verre lâches blancs ou jaunâtres."
-  - q: "La fibre de carbone conduit-elle l'électricité alors que la fibre de verre ne le fait pas ?"
-    a: "Oui. La fibre de carbone conduit le courant ; la fibre de verre est un isolant. Un multimètre en surface montrera une continuité sur le carbone et aucune sur la fibre de verre. Ceci est important à proximité des capteurs, des antennes et des supports en aluminium, où le carbone peut également provoquer une corrosion galvanique."
-  - q: "« La fibre de carbone est-elle plus résistante que la fibre de verre ?"
+  - q: "La fibre de carbone conduit-elle l’électricité alors que la fibre de verre ne le fait pas ?"
+    a: "Oui. La fibre de carbone conduit le courant ; la fibre de verre est un isolant. Un multimètre en surface montrera une continuité sur le carbone et aucune sur la fibre de verre. Ceci est important à proximité des capteurs, des antennes et des supports en aluminium, où le carbone peut également provoquer une corrosion galvanique."
+  - q: "La fibre de carbone est-elle plus résistante que la fibre de verre ?"
     a: "Il est beaucoup plus rigide et plus léger pour la même épaisseur, ce que remarquent réellement la plupart des acheteurs. La fibre de verre peut égaler ou battre le carbone en termes de résistance à la traction brute dans certaines qualités, et elle se plie avant de se briser au lieu de se briser soudainement. La solidité dépend de la propriété dont vous parlez."
-  - q: "Que sont les SMC et BMC, et sont-ils en fibre de verre ?"
-    a: "Oui. Le composé de moulage en feuille et le composé de moulage en vrac sont des composites de fibre de verre fabriqués par moulage par compression. Ils n'ont pas de tissage visible et sont courants dans les panneaux de carrosserie et les couvercles de batterie de production. Les acheteurs les confondent souvent avec du plastique ou du faux carbone car la surface semble uniforme."
-  - q: "« Un fournisseur peut-il faire passer la fibre de verre pour de la fibre de carbone ?"
-    a: "Cela arrive. Les astuces courantes consistent à peindre la fibre de verre avec un motif en carbone, à appliquer un film d'aspect carbone ou à poser une fine peau de carbone sur la fibre de verre. Vérifiez le bord cassé, testez la conductivité, pesez la pièce et demandez les spécifications du matériau et une photo en coupe transversale avant de payer."
-  - q: "Qu'est-ce qui coûte le moins cher à réparer, la fibre de carbone ou la fibre de verre ?"
-    a: "Fibre de verre. N'importe quel atelier de carrosserie peut poncer, remplir et repeindre un panneau en fibre de verre fissuré. Le carbone peut être réparé, mais restaurer un tissage exposé sous une couche transparente est difficile, les remplacements sont donc courants. Pour les lèvres basses et les séparateurs qui subissent des coups, la fibre de verre coûte souvent moins cher pendant la durée de vie de la voiture."
-  - q: "Quel matériau choisir pour une pièce automobile ?"
-    a: "Utilisez du carbone pour le tissage visible, l'utilisation sur piste et les pièces où le poids et la rigidité comptent. Utilisez la fibre de verre pour les panneaux peints de la couleur de la carrosserie, les pièces basses qui se cognent et les constructions budgétaires. À proximité des capteurs ou des pièces électriques, la fibre de verre évite les problèmes de conductivité. Faites correspondre le matériau à la pièce au lieu de payer pour des performances que vous n'utiliserez pas."
+  - q: "Que sont les SMC et BMC, et sont-ils en fibre de verre ?"
+    a: "Oui. Le composé de moulage en feuille et le composé de moulage en vrac sont des composites de fibre de verre fabriqués par moulage par compression. Ils n’ont pas de tissage visible et sont courants dans les panneaux de carrosserie et les couvercles de batterie de production. Les acheteurs les confondent souvent avec du plastique ou du faux carbone car la surface semble uniforme."
+  - q: "Un fournisseur peut-il faire passer la fibre de verre pour de la fibre de carbone ?"
+    a: "Cela arrive. Les astuces courantes consistent à peindre la fibre de verre avec un motif en carbone, à appliquer un film d’aspect carbone ou à poser une fine peau de carbone sur la fibre de verre. Vérifiez le bord cassé, testez la conductivité, pesez la pièce et demandez les spécifications du matériau et une photo en coupe transversale avant de payer."
+  - q: "Qu’est-ce qui coûte le moins cher à réparer, la fibre de carbone ou la fibre de verre ?"
+    a: "Fibre de verre. N’importe quel atelier de carrosserie peut poncer, remplir et repeindre un panneau en fibre de verre fissuré. Le carbone peut être réparé, mais restaurer un tissage exposé sous une couche transparente est difficile, les remplacements sont donc courants. Pour les lèvres basses et les séparateurs qui subissent des coups, la fibre de verre coûte souvent moins cher pendant la durée de vie de la voiture."
+  - q: "Quel matériau choisir pour une pièce automobile ?"
+    a: "Utilisez du carbone pour le tissage visible, l’utilisation sur piste et les pièces où le poids et la rigidité comptent. Utilisez la fibre de verre pour les panneaux peints de la couleur de la carrosserie, les pièces basses qui se cognent et les constructions budgétaires. À proximité des capteurs ou des pièces électriques, la fibre de verre évite les problèmes de conductivité. Faites correspondre le matériau à la pièce au lieu de payer pour des performances que vous n’utiliserez pas."
 ---
 
 Un acheteur a commandé un capot en « fibre de carbone ». Il est arrivé en apprêt, lourd, avec un bruit sourd lorsqu'il l'a tapoté. Un magasin avait peint de la fibre de verre et l'avait appelé carbone. Il l'a détecté avec un test de pression et un multimètre avant de payer le solde. Choisir entre des pièces automobiles en fibre de carbone et en fibre de verre n'est pas une question de goût. Les deux se comportent, se regardent et échouent de différentes manières. Ce guide vous donne les chiffres, six tests que vous pouvez effectuer vous-même et une règle claire indiquant quel matériau convient à chaque pièce.
@@ -50,14 +50,14 @@ Un importateur l’a appris à ses dépens. Il a demandé à cinq usines des « 
 
 Oubliez le marketing. Quelques propriétés physiques décident de l’essentiel du débat.
 
-| Eigentum | Carbonefaser | Glasfaser (Glasfaser E) | Weil es wichtig ist |
+| Propriété | Fibre de carbone | Fibre de verre (E-glass) | Pourquoi c'est utile |
 |---|---|---|---|
 | Faserdichte | pari etwa 1,5–1,7 g/cm³ | pari etwa 2,3–2,7 g/cm³ | La Kohlensäure sera comprise entre 30 et 40 % plus en fonction du volume moyen |
-| Module de formation | 3–4 × Laserfaser | Base | Le Kohlenstoff sera bien plus puissant que l'aérodynamisme |
-| Électricité | conducteur | île | Le Kohlenstoff peut détecter les capteurs et la corrosion galvanique |
+| Module d'élasticité | 3 à 4 fois la fibre de verre | Référence | Le carbone plie bien moins sous charge aérodynamique |
+| Conductivité électrique | Conductrice | Isolante | Le carbone peut perturber les capteurs et provoquer une corrosion galvanique |
 | Mode de chose | Crujido repentino | se dobla e luego se agrieta | Une fibre de verre avisée ; o Carbono non |
-| Forums terminaux du moule | tejido visível, couverture transparente | Gelcoat, Präzisionslackierung | O Carbono Suele est o Acabado; La vidéo suele está pintado. |
-| Prix ​​indicatif | Alt | Ungefähr 1/3 à 1/10 Kohlenstoff | Bevor Sie mit der Aufbewahrung der Faser und der Kuriermethode fortfahren. |
+| Forums terminaux du moule | tejido visível, couverture transparente | Gelcoat, Präzisionslackierung | O Carbono Suele est o Acabado ; La vidéo suele está pintado. |
+| Prix indicatif | Élevé | Environ 1/3 à 1/10 du carbone | Le prix suit le coût de la fibre et le mode de cuisson |
 
 Traitez-les comme des plages et non comme des spécifications. Le contenu en résine et la superposition font bouger les chiffres. Pour une comparaison pratique des processus de qualité carbone, lisez [préimprégné vs dépôt humide vs carbone sec](https://pepveri.com/fr/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-auto-parts-prepreg-wet-layup-dry-carbon/).
 
@@ -75,7 +75,7 @@ La fibre de carbone présente un motif sergé foncé. Chaque pièce est un peu d
 
 La pause dit la vérité le plus rapidement. Snap un bord caché ou une chute. Le carbone présente des fibres noires fines et pointues. La fibre de verre présente des brins lâches blancs ou jaunâtres. La règle empirique d'un acheteur chinois le dit bien : le carbone se brise proprement, la fibre de verre s'effiloche.
 
-> Un atelier tuning a reçu deux coques de rétroviseurs "carbone". L’un d’eux avait un tissage imprimé qui se répétait tous les quelques centimètres. La répétition l'a révélé. Un vrai tissage ne carrelage jamais comme ça.
+> Un atelier tuning a reçu deux coques de rétroviseurs « carbone ». L’un d’eux avait un tissage imprimé qui se répétait tous les quelques centimètres. La répétition l'a révélé. Un vrai tissage ne carrelage jamais comme ça.
 
 ### Tapez-le, pesez-le, testez-le
 
@@ -120,18 +120,18 @@ Le carbone contre l'aluminium est pire. Sous l’humidité, les deux métaux for
 
 La fibre de verre est électriquement neutre et transparente aux RF. Pour une baie électrique ou une zone de capteurs, c'est la valeur par défaut la plus sûre. Un jour, un acheteur à Dubaï a construit un couvercle de batterie en carbone autour d'un module sans fil. Le signal est tombé. Une version en fibre de verre l'a réparé sans nouvel outillage.
 
-## Quel matériau convient à quelle pièce ? Une matrice de décision
+## Quel matériau convient à quelle pièce ? Une matrice de décision
 
 Arrêtez de demander ce qui est le meilleur. Demandez ce qui convient à cette partie.
 
-| Aperçu de la situation | Élégir | Razão |
+| Pièce ou situation | Choix | Raison |
 |---|---|---|
-| Tejido Visível, Showcar | Carbone | Das Ende ist da. |
-| Carro de seguimento, peso important | Carbone | Die Sofrimento e a Baixa Masse und Ihre Früchte |
+| Tissage visible, voiture d'exposition | Carbone | La finition est l'objet même de la pièce |
+| Voiture de piste, le poids compte | Carbone | Rigidité et faible masse payent |
 | Labio delantero, diviseur, faldão latéral | Laserfaser | Receba golpes, é barato de reparatur |
-| Painel pintado da cor da carrocería | Laserfaser | Pintarás sobre qualquer tejido de tous les modes. |
+| Panneau peint couleur carrosserie | Fibre de verre | De toute façon, vous peindrez par-dessus le tissage |
 | Contrôle des capteurs ou des antennes | Laserfaser | Sans conductivité, sans interférences |
-| Motorfach pour l'aluminium | Faser aus Glas ou Hybrid | Vermeiden Sie galvanische Corrosion |
+| Compartiment moteur près de l'aluminium | Fibre de verre ou hybride | Évite la corrosion galvanique |
 | Justierter Druck, geringe Lautstärke | Laserfaser | Grand espace de stockage pour matériaux et ustensiles. |
 
 La règle est simple. Payez pour le carbone où le poids, la rigidité ou le tissage exposé méritent leur prix. Partout ailleurs, la fibre de verre fait l’affaire. Un acheteur du marché secondaire comparant les qualités reconnaîtra la logique de notre [guide des niveaux de qualité](https://pepveri.com/fr/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/).
@@ -144,7 +144,7 @@ La fibre de verre gagne en réparation. N'importe quel atelier de carrosserie pe
 
 Le carbone peut être réparé, mais un tissage exposé sous une couche transparente est difficile à cacher. La plupart des propriétaires remplacent le panneau. Une lèvre en carbone fissurée coûte souvent plus cher à réparer qu'à échanger.
 
-Le vieillissement fonctionne également différemment. La fibre de verre est peinte, donc les UV frappent la peinture et non la fibre. Repeindre quand il s'estompe. Le carbone dépend de sa couche transparente. Un manteau bon marché jaunit en quelques étés ; un résistant aux UV dure beaucoup plus longtemps. Renseignez-vous sur les spécifications du revêtement transparent, pas seulement sur la qualité des fibres.
+Le vieillissement fonctionne également différemment. La fibre de verre est peinte, donc les UV frappent la peinture et non la fibre. Repeindre quand il s'estompe. Le carbone dépend de sa couche transparente. Un manteau bon marché jaunit en quelques étés ; un résistant aux UV dure beaucoup plus longtemps. Renseignez-vous sur les spécifications du revêtement transparent, pas seulement sur la qualité des fibres.
 
 Ajoutez ensuite les coûts cachés :
 
@@ -160,96 +160,96 @@ Un importateur allemand a comparé un capot en fibre de verre et un capot en car
 
 Les étiquettes sont bon marché. Obtenez la réponse par écrit.
 
-- Quelle fibre, exactement ? Verre E ou verre S. Carbone T300, T700 ou T800.
-- Quel système de résine ? Polyester, vinylester ou époxy.
+- Quelle fibre, exactement ? Verre E ou verre S. Carbone T300, T700 ou T800.
+- Quel système de résine ? Polyester, vinylester ou époxy.
 - Le processus est-il un drapage manuel, une infusion sous vide, un préimprégné ou un moulage par compression ?
 - Pouvez-vous envoyer une photo en coupe d'une pièce finie ?
 - Pouvez-vous envoyer une courte vidéo du test de tapotement sur le lot réel ?
-- Quelles sont les spécifications du vernis ou du gelcoat ?
+- Quelles sont les spécifications du vernis ou du gelcoat ?
 - À qui appartient le moule et où se trouve-t-il entre les commandes ?
 
 Un fournisseur qui répond par des spécifications vaut plus que celui qui répond par des adjectifs. Si le cours du carbone se situe à proximité du prix de la fibre de verre, quelque chose ne va pas. Demandez ce qui a changé avant de virer de l’argent. Notre [guide de vérification des commandes en gros](https://pepveri.com/fr/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) couvre le côté document en détail.
 
 ## FAQ
 
-**1. Quelle est la différence entre les pièces automobiles en fibre de carbone et en fibre de verre ?**
+**1. Quelle est la différence entre les pièces automobiles en fibre de carbone et en fibre de verre ?**
 
 <details>
 <summary>Réponse</summary>
 
-Les deux sont des plastiques renforcés de fibres, mais la fibre change tout. La fibre de carbone est plus légère, beaucoup plus rigide et conductrice. La fibre de verre est plus lourde, plus flexible et électriquement isolante. La fibre de verre coûte beaucoup moins cher et est plus facile à réparer. Ni l’un ni l’autre n’est simplement meilleur ; le bon choix dépend de la pièce et du travail.
+Les deux sont des plastiques renforcés de fibres, mais la fibre change tout. La fibre de carbone est plus légère, beaucoup plus rigide et conductrice. La fibre de verre est plus lourde, plus flexible et isolante électriquement. La fibre de verre coûte beaucoup moins cher et est plus facile à réparer. Ni l’une ni l’autre n’est simplement meilleure ; le bon choix dépend de la pièce et du travail.
 
 </details>
 
-**2. La fibre de verre est-elle la même chose que le FRP ?**
+**2. La fibre de verre est-elle la même chose que le FRP ?**
 
 <details>
 <summary>Réponse</summary>
 
-FRP signifie plastique renforcé de fibres et couvre à la fois les fibres de carbone et de verre. Dans le commerce chinois, les vendeurs utilisent généralement le FRP pour désigner spécifiquement les pièces en fibre de verre. Demandez de quelle fibre ils parlent avant de comparer les devis, car les deux ne sont pas interchangeables.
+FRP signifie plastique renforcé de fibres et couvre à la fois les fibres de carbone et de verre. Dans le commerce chinois, les vendeurs utilisent généralement FRP pour désigner spécifiquement les pièces en fibre de verre. Demandez de quelle fibre ils parlent avant de comparer les devis, car les deux ne sont pas interchangeables.
 
 </details>
 
-**3. Comment puis-je distinguer la fibre de carbone de la fibre de verre en regardant ?**
+**3. Comment puis-je distinguer la fibre de carbone de la fibre de verre en regardant ?**
 
 <details>
 <summary>Réponse</summary>
 
-La fibre de carbone présente un motif tissé sombre qui est unique sur chaque pièce, et un bord cassé montre de fines fibres noires. La fibre de verre est généralement blanche ou translucide sous la finition, souvent peinte, et un bord cassé montre des brins de verre blancs ou jaunâtres.
+La fibre de carbone a un motif tissé sombre qui est unique sur chaque pièce, et un bord cassé montre de fines fibres noires. La fibre de verre est généralement blanche ou translucide sous la finition, souvent peinte, et un bord cassé montre des brins de verre lâches blancs ou jaunâtres.
 
 </details>
 
-**4. La fibre de carbone conduit-elle l'électricité alors que la fibre de verre ne le fait pas ?**
+**4. La fibre de carbone conduit-elle l’électricité alors que la fibre de verre ne le fait pas ?**
 
 <details>
 <summary>Réponse</summary>
 
-Oui. La fibre de carbone conduit le courant ; la fibre de verre est un isolant. Un multimètre en surface montrera une continuité sur le carbone et aucune sur la fibre de verre. Cela est important à proximité des capteurs, des antennes et des supports en aluminium, où le carbone peut également provoquer une corrosion galvanique.
+Oui. La fibre de carbone conduit le courant ; la fibre de verre est un isolant. Un multimètre en surface montrera une continuité sur le carbone et aucune sur la fibre de verre. Ceci est important à proximité des capteurs, des antennes et des supports en aluminium, où le carbone peut également provoquer une corrosion galvanique.
 
 </details>
 
-**5. « La fibre de carbone est-elle plus résistante que la fibre de verre ?**
+**5. La fibre de carbone est-elle plus résistante que la fibre de verre ?**
 
 <details>
 <summary>Réponse</summary>
 
-Il est beaucoup plus rigide et plus léger pour la même épaisseur, ce que remarquent réellement la plupart des acheteurs. La fibre de verre peut égaler ou battre le carbone en termes de résistance à la traction brute dans certaines qualités, et elle se plie avant de se briser au lieu de se briser soudainement. Plus fort dépend de la propriété dont vous parlez.
+Il est beaucoup plus rigide et plus léger pour la même épaisseur, ce que remarquent réellement la plupart des acheteurs. La fibre de verre peut égaler ou battre le carbone en termes de résistance à la traction brute dans certaines qualités, et elle se plie avant de se briser au lieu de se briser soudainement. La solidité dépend de la propriété dont vous parlez.
 
 </details>
 
-**6. Que sont les SMC et BMC, et sont-ils en fibre de verre ?**
+**6. Que sont les SMC et BMC, et sont-ils en fibre de verre ?**
 
 <details>
 <summary>Réponse</summary>
 
-Oui. Le composé de moulage en feuille et le composé de moulage en vrac sont des composites de fibre de verre fabriqués par moulage par compression. Ils n'ont pas de tissage visible et sont courants dans les panneaux de carrosserie et les couvercles de batterie de production. Les acheteurs les confondent souvent avec du plastique ou du faux carbone car la surface semble uniforme.
+Oui. Le composé de moulage en feuille et le composé de moulage en vrac sont des composites de fibre de verre fabriqués par moulage par compression. Ils n’ont pas de tissage visible et sont courants dans les panneaux de carrosserie et les couvercles de batterie de production. Les acheteurs les confondent souvent avec du plastique ou du faux carbone car la surface semble uniforme.
 
 </details>
 
-**7. « Un fournisseur peut-il faire passer la fibre de verre pour de la fibre de carbone ?**
+**7. Un fournisseur peut-il faire passer la fibre de verre pour de la fibre de carbone ?**
 
 <details>
 <summary>Réponse</summary>
 
-Cela arrive. Les astuces courantes consistent à peindre la fibre de verre avec un motif en carbone, à appliquer un film d'aspect carbone ou à poser une fine peau de carbone sur la fibre de verre. Vérifiez le bord cassé, testez la conductivité, pesez la pièce et demandez les spécifications du matériau et une photo en coupe avant de payer.
+Cela arrive. Les astuces courantes consistent à peindre la fibre de verre avec un motif en carbone, à appliquer un film d’aspect carbone ou à poser une fine peau de carbone sur la fibre de verre. Vérifiez le bord cassé, testez la conductivité, pesez la pièce et demandez les spécifications du matériau et une photo en coupe transversale avant de payer.
 
 </details>
 
-**8. Qu'est-ce qui coûte le moins cher à réparer, la fibre de carbone ou la fibre de verre ?**
+**8. Qu’est-ce qui coûte le moins cher à réparer, la fibre de carbone ou la fibre de verre ?**
 
 <details>
 <summary>Réponse</summary>
 
-Fibre de verre. N'importe quel atelier de carrosserie peut poncer, remplir et repeindre un panneau en fibre de verre fissuré. Le carbone peut être réparé, mais restaurer un tissage exposé sous une couche transparente est difficile, les remplacements sont donc courants. Pour les lèvres basses et les séparateurs qui subissent des coups, la fibre de verre coûte souvent moins cher pendant toute la durée de vie de la voiture.
+Fibre de verre. N’importe quel atelier de carrosserie peut poncer, remplir et repeindre un panneau en fibre de verre fissuré. Le carbone peut être réparé, mais restaurer un tissage exposé sous une couche transparente est difficile, les remplacements sont donc courants. Pour les lèvres basses et les séparateurs qui subissent des coups, la fibre de verre coûte souvent moins cher pendant la durée de vie de la voiture.
 
 </details>
 
-**9. Quel matériau choisir pour une pièce automobile ?**
+**9. Quel matériau choisir pour une pièce automobile ?**
 
 <details>
 <summary>Réponse</summary>
 
-Utilisez du carbone pour le tissage visible, pour une utilisation sur piste et pour les pièces où le poids et la rigidité comptent. Utilisez de la fibre de verre pour les panneaux peints de la couleur de la carrosserie, les pièces basses qui sont heurtées et les constructions budgétaires. A proximité de capteurs ou de pièces électriques, la fibre de verre évite les problèmes de conductivité. Faites correspondre le matériau à la pièce au lieu de payer pour des performances que vous n'utiliserez pas.
+Utilisez du carbone pour le tissage visible, l’utilisation sur piste et les pièces où le poids et la rigidité comptent. Utilisez la fibre de verre pour les panneaux peints de la couleur de la carrosserie, les pièces basses qui se cognent et les constructions budgétaires. À proximité des capteurs ou des pièces électriques, la fibre de verre évite les problèmes de conductivité. Faites correspondre le matériau à la pièce au lieu de payer pour des performances que vous n’utiliserez pas.
 
 </details>
 

@@ -1,7 +1,7 @@
 ---
-title: "Roues forgées ou coulées : comment faire la différence et la source en provenance de Chine"
-description: "Comparaison des roues forgées et moulées : comment chacune est fabriquée, combien de poids et de résistance vous gagnez, comment repérer une fausse réclamation contrefaite et que vérifier avant de vous approvisionner en Chine."
-lead: "Comparaison des roues forgées et moulées : comment chacune est fabriquée, combien de poids et de résistance vous gagnez, comment repérer une fausse réclamation contrefaite et que vérifier avant de vous approvisionner en Chine."
+title: "Jantes forgées ou coulées Chine"
+description: "Jantes forgées ou coulées : procédés, poids, résistance et prix. Comment sourcer le bon type de jante en Chine selon l'usage du véhicule."
+lead: "Jantes forgées ou coulées : procédés, poids, résistance et prix. Comment sourcer le bon type de jante en Chine selon l'usage du véhicule."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Bases de l’approvisionnement en pièces automobiles en Chine"
@@ -10,24 +10,24 @@ weight: 60
 date: "2026-12-11"
 draft: false
 faqs:
-  - q: "Quelle est la différence entre les roues forgées et coulées ?"
-    a: "Les roues coulées commencent par de l'aluminium fondu versé dans un moule. Les roues forgées commencent par une billette d'aluminium solide pressée sous une force très élevée puis usinée. Le forgeage aligne le grain métallique et élimine la porosité, de sorte qu'une roue forgée peut être plus légère et plus solide pour la même taille. Le moulage est moins cher et convient à la plupart des conduites quotidiennes."
-  - q: "« Les roues fluoformées sont-elles forgées ou coulées ?"
-    a: "Les roues fluoformées sont un hybride. Elles commencent par un moulage à basse pression, puis le canon est filé et pressé sous la chaleur et des rouleaux pour l'étirer et le renforcer. La face reste moulée; le canon acquiert un grain semblable à celui d'un forgé. Elles pèsent moins et coûtent moins cher que les roues entièrement forgées, mais elles ne sont pas entièrement forgées."
-  - q: "Comment puis-je savoir si une roue est réellement forgée ?"
-    a: "Utilisez plusieurs indices ensemble. Un flan forgé n'a pas d'ouverture de rayon avant l'usinage, alors demandez des photos du flan et de la presse. Recherchez des surfaces entièrement usinées CNC, un marquage FORGÉ et un poids conforme aux roues forgées connues. Un prix bien inférieur à celui du marché est un avertissement. Aucun test à domicile ne le prouve."
-  - q: "Les roues forgées valent-elles l'argent supplémentaire ?"
-    a: "Cela dépend de l'utilisation. Pour les journées sur piste, les performances ou les conducteurs qui souhaitent le poids non suspendu le plus faible, l'économie de poids et la résistance valent la peine d'être payées. Pour les déplacements quotidiens, une bonne roue coulée ou fluoformée fait le travail pour beaucoup moins cher. Payez pour le bénéfice que vous ressentirez réellement."
-  - q: "Dans quelle mesure les roues forgées sont-elles plus légères que les roues coulées ?"
-    a: "Une roue forgée est souvent 15 à 30 pour cent plus légère qu'une roue coulée de même taille et de même capacité de charge. Le chiffre exact dépend de la conception, de l'alliage et de la quantité de matériau laissée par le fabricant. Comparez toujours les roues de même capacité de charge, car une roue plus légère avec une capacité de charge inférieure n'est pas une victoire équitable."
-  - q: "Pourquoi certains vendeurs appellent-ils les roues fluoformées forgées ?"
-    a: "Parce que le forgé se vend plus cher. Certaines annonces utilisent des termes comme barillet forgé, forgé rotatif ou forgé par coulée pour une roue coulée avec un barillet renforcé. Le processus est réel, mais il ne s'agit pas d'une roue entièrement forgée. Demandez comment la face et le barillet sont chacun fabriqués et demandez la photo vierge avant d'accepter la réclamation."
-  - q: "De quelle capacité de charge ai-je besoin pour les roues de rechange ?"
-    a: "La valeur nominale de la roue doit dépasser la charge sur cet essieu, et elle doit correspondre ou battre la roue d'origine de votre véhicule. Vérifiez la valeur nominale estampée sur le cylindre intérieur et comparez-la avec les spécifications d'origine. Une roue légère avec une valeur inférieure à la charge par essieu est dangereuse, quelle que soit la méthode de construction."
-  - q: "« Que dois-je vérifier avant de commander des roues en Chine ?"
-    a: "Confirmez l'alliage et l'état, le dessin exact avec ET et PCD, la charge nominale et la norme de test. Demandez des preuves de processus, un code de lot et un rapport d'équilibrage dynamique. Pour une réclamation contrefaite, demandez des photos de la billette, de la presse et de l'ébauche. Testez un échantillon payant avant de libérer un conteneur."
-  - q: "Est-ce que les roues forgées se plient ou se fissurent ?"
-    a: "Les roues forgées résistent mieux à la flexion que les roues coulées et se fissurent généralement plutôt que de se déformer lors d'un impact violent. Les roues coulées sont plus susceptibles de se plier en cas de choc violent. Aucune des deux ne survit indemne à un gros nid-de-poule. Vérifiez la capacité de charge et inspectez n'importe quelle roue après un impact grave, quelle que soit la méthode qui l'a provoqué."
+  - q: "Quelle est la différence entre les roues forgées et coulées ?"
+    a: "Les roues coulées commencent par de l’aluminium fondu versé dans un moule. Les roues forgées commencent par une billette d’aluminium solide pressée sous une force très élevée puis usinée. Le forgeage aligne le grain métallique et élimine la porosité, de sorte qu’une roue forgée peut être plus légère et plus solide pour la même taille. Le moulage est moins cher et convient à la plupart des conduites quotidiennes."
+  - q: "Les roues fluoformées sont-elles forgées ou coulées ?"
+    a: "Les roues fluoformées sont un hybride. Elles commencent par un moulage à basse pression, puis le canon est filé et pressé sous la chaleur et des rouleaux pour l’étirer et le renforcer. La face reste moulée ; le canon acquiert un grain semblable à celui d’un forgé. Elles pèsent moins et coûtent moins cher que les roues entièrement forgées, mais elles ne sont pas entièrement forgées."
+  - q: "Comment puis-je savoir si une roue est réellement forgée ?"
+    a: "Utilisez plusieurs indices ensemble. Un flan forgé n’a pas d’ouverture de rayon avant l’usinage, alors demandez des photos du flan et de la presse. Recherchez des surfaces entièrement usinées CNC, un marquage FORGÉ et un poids conforme aux roues forgées connues. Un prix bien inférieur à celui du marché est un avertissement. Aucun test à domicile ne le prouve."
+  - q: "Les roues forgées valent-elles l’argent supplémentaire ?"
+    a: "Cela dépend de l’utilisation. Pour les journées sur piste, les performances ou les conducteurs qui souhaitent le poids non suspendu le plus faible, l’économie de poids et la résistance valent la peine d’être payées. Pour les déplacements quotidiens, une bonne roue coulée ou fluoformée fait le travail pour beaucoup moins cher. Payez pour le bénéfice que vous ressentirez réellement."
+  - q: "Dans quelle mesure les roues forgées sont-elles plus légères que les roues coulées ?"
+    a: "Une roue forgée est souvent 15 à 30 pour cent plus légère qu’une roue coulée de même taille et de même capacité de charge. Le chiffre exact dépend de la conception, de l’alliage et de la quantité de matériau laissée par le fabricant. Comparez toujours les roues de même capacité de charge, car une roue plus légère avec une capacité de charge inférieure n’est pas une victoire équitable."
+  - q: "Pourquoi certains vendeurs appellent-ils les roues fluoformées forgées ?"
+    a: "Parce que le forgé se vend plus cher. Certaines annonces utilisent des termes comme barillet forgé, forgé rotatif ou forgé par coulée pour une roue coulée avec un barillet renforcé. Le processus est réel, mais il ne s’agit pas d’une roue entièrement forgée. Demandez comment la face et le barillet sont chacun fabriqués et demandez la photo vierge avant d’accepter la réclamation."
+  - q: "De quelle capacité de charge ai-je besoin pour les roues de rechange ?"
+    a: "La valeur nominale de la roue doit dépasser la charge sur cet essieu, et elle doit correspondre ou battre la roue d’origine de votre véhicule. Vérifiez la valeur nominale estampée sur le cylindre intérieur et comparez-la avec les spécifications d’origine. Une roue légère avec une valeur inférieure à la charge par essieu est dangereuse, quelle que soit la méthode de construction."
+  - q: "Que dois-je vérifier avant de commander des roues en Chine ?"
+    a: "Confirmez l’alliage et l’état, le dessin exact avec ET et PCD, la charge nominale et la norme de test. Demandez des preuves de processus, un code de lot et un rapport d’équilibrage dynamique. Pour une réclamation contrefaite, demandez des photos de la billette, de la presse et de l’ébauche. Testez un échantillon payant avant de libérer un conteneur."
+  - q: "Est-ce que les roues forgées se plient ou se fissurent ?"
+    a: "Les roues forgées résistent mieux à la flexion que les roues coulées et se fissurent généralement plutôt que de se déformer lors d’un impact violent. Les roues coulées sont plus susceptibles de se plier en cas de choc violent. Aucune des deux ne survit indemne à un gros nid-de-poule. Vérifiez la capacité de charge et inspectez n’importe quelle roue après un impact grave, quelle que soit la méthode qui l’a provoqué."
 ---
 
 Un acheteur a trouvé en ligne une roue de 18 pouces étiquetée « forgée » à un prix qui semblait impossible. Le vendeur a envoyé des rendus, pas des photos. Lorsqu'il demanda à voir l'ébauche de forge, les réponses s'arrêtèrent. Il avait failli payer une roue fluoformée avec une fausse étiquette. Les roues forgées ou coulées ne sont pas un débat de goût. Il s’agit de savoir comment le métal a été fabriqué, ce qu’il peut contenir et si le vendeur dit la vérité. Ce guide vous donne la démarche, les chiffres, une méthode de vérification et une règle d'achat pour chaque utilisation.
@@ -44,7 +44,7 @@ Le métal coulé étant moins uniforme, les fabricants laissent un surplus de ma
 
 ### Roues fluoformées
 
-Une roue fluoformée commence par une coulée à basse pression avec un corps épais et court. Une machine fait ensuite tourner la roue tandis que des rouleaux pressent et étirent le canon jusqu'à sa largeur finale. La chaleur et la pression alignent le grain dans le fût. Le visage reste moulé ; le canon se comporte plutôt comme une pièce forgée.
+Une roue fluoformée commence par une coulée à basse pression avec un corps épais et court. Une machine fait ensuite tourner la roue tandis que des rouleaux pressent et étirent le canon jusqu'à sa largeur finale. La chaleur et la pression alignent le grain dans le fût. Le visage reste moulé ; le canon se comporte plutôt comme une pièce forgée.
 
 Les acheteurs rencontrent cette roue sous de nombreux noms : forgé par flux, forgé par rotation, forgé par filage, forgé hybride. Tous décrivent la même famille. Il s'agit d'une véritable amélioration par rapport au moulage ordinaire et ce n'est pas une roue entièrement forgée.
 
@@ -58,19 +58,19 @@ Une estimation de l'industrie estime que la répartition est d'environ 90 pour c
 
 Le processus se reflète dans le poids, la résistance et le prix. Traitez les chiffres comme des plages. Le design et l'alliage les déplacent.
 
-| Eigentum | Elenco | formé par flujo | Gefalscht |
+| Propriété | Coulé | Flow-formed | Forgé |
 |---|---|---|---|
 | Matériel de parti | Fond de teint en aluminium | Fondation de basse pression | Fête Palanquila 6061-T6 |
-| Structure du grão | Aléatoire, Algo de Porosidade | à Barrica verfeinert | denso, uniforme |
-| Peso x Sim | Base | Ungefähr zwischen 8 et 15 % Maismenge | Un menu zwischen 15 % et 30 % Mais |
-| Comportement d'impact | Plus de chances à Erfolg | sous uns | Widerstehen Sie der Beugung, Sie könnten agredir |
-| Freiheit des Designs | limité par le moho | modéré | Mogliche Höhen et Tiefen |
-| Custode relative | $ | $$ | $$$ |
-| Achat typique | Journal du dirigeant, remplacement OE | Entusiasta com ein pressuposto | pista, rendudimento, personnalisé |
+| Structure du grain | Aléatoire, avec porosité | Affinée au tambour | Dense, uniforme |
+| Poids par rapport à la fonte | Référence | Environ 8 à 15 % plus léger | Souvent 15 à 30 % plus léger |
+| Comportement au choc | Plus susceptible de se voiler | Entre les deux | Résiste à la flexion, peut se fissurer |
+| Liberté de conception | limitée par le moule | modérée | élevée, creux profond possible |
+| Coût relatif | $ | $$ | $$$ |
+| Acheteur typique | Usage quotidien, remplacement OE | Passionné à budget limité | Piste, performance, sur mesure |
 
 Le poids est le chiffre recherché par la plupart des acheteurs. Les roues plus légères réduisent la masse non suspendue et l'inertie de rotation. La suspension réagit plus rapidement et la voiture a plus envie de tourner et de ralentir. Mais le poids n’est qu’une partie de la réponse. Une roue doit également supporter la charge par essieu et survivre à un choc contre un trottoir. Comparez les poids uniquement avec la même capacité de charge, sinon la comparaison ne veut rien dire.
 
-Un distributeur du Texas a testé deux roues de 18 pouces du même design. La version moulée pesait 11,2 kg ; celui fluoformé 9,6 kg. Sur la route, le propriétaire a remarqué des virages plus brusques. A l’échelle, l’économie a été réelle mais modeste. Il a vendu la version moulée à un acheteur de flotte qui n'a jamais remarqué la différence.
+Un distributeur du Texas a testé deux roues de 18 pouces du même design. La version moulée pesait 11,2 kg ; celui fluoformé 9,6 kg. Sur la route, le propriétaire a remarqué des virages plus brusques. A l’échelle, l’économie a été réelle mais modeste. Il a vendu la version moulée à un acheteur de flotte qui n'a jamais remarqué la différence.
 
 ## Comment distinguer une roue forgée d'une roue coulée
 
@@ -87,7 +87,7 @@ Les deux derniers indices ont le plus de poids pour un acheteur qui ne peut pas 
 
 ## Le faux piège forgé et comment le vérifier
 
-"Le mot forgé a de la valeur et tous les vendeurs ne l'utilisent pas avec précision." Cette phrase d'un spécialiste des roues résume le risque. L’écart entre le brut coulé et le forgé crée une forte tentation de brouiller les termes. Lorsque les acheteurs comparent en ligne des roues forgées et coulées, la liste raconte rarement toute l'histoire.
+« Le mot forgé a de la valeur et tous les vendeurs ne l'utilisent pas avec précision. » Cette phrase d'un spécialiste des roues résume le risque. L’écart entre le brut coulé et le forgé crée une forte tentation de brouiller les termes. Lorsque les acheteurs comparent en ligne des roues forgées et coulées, la liste raconte rarement toute l'histoire.
 
 Une liste de contrôle de vérification doit provenir de quatre directions à la fois :
 
@@ -118,12 +118,12 @@ Un importateur à Dubaï a commandé 400 roues avec le design correct mais avec 
 
 Arrêtez de vous demander quelle roue est la meilleure. Demandez quelle roue convient au travail. La réponse honnête aux roues forgées ou coulées dépend de la façon dont vous utilisez la voiture et de ce que vous êtes prêt à payer.
 
-| Acheter ou utiliser | Élégir | Por que |
+| Acheteur ou usage | Choix | Pourquoi |
 |---|---|---|
-| Flota, desplazamentos, substitutionição de OE | Elenco | Custo mais baso, resistentência adequada |
-| Entusiasta, bel et bien sur la piste | formé par flujo | Melhor peso à un prix modéré. |
+| Flotte, trajets domicile-travail, remplacement OE | Coulé | Coût le plus bas, résistance suffisante |
+| Passionné, quelques jours de piste par an | Flow-formed | Meilleur poids à prix modéré |
 | Pista, Ausführungskonstruktion, et personnalisé | Gefalscht | Plus d'argent, libre Gestaltungsfreiheit |
-| Le Käufer, der Sie mit der Frequenz pintará oder mudará ruas ruas. | Elenco | Barato pour remplacer |
+| Acheteur qui repeint ou change souvent de jantes | Coulé | Peu coûteux à remplacer |
 | Veículos pesados ​​​​​​ou carreteras com muitos baches. | Fundido ou forjado com alta capacité de laga | Prioriser la création de pesos |
 
 Écrivez la méthode de construction dans le bon de commande. Si la commande indique faux, le fournisseur ne peut pas tranquillement expédier les produits fluoformés. Si la commande indique cast, ne payez pas de fausse prime. Une spécification claire supprime l'argument plus tard. La même logique s'applique lors de la comparaison des [niveaux de qualité du marché secondaire](https://pepveri.com/fr/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/).
@@ -151,84 +151,84 @@ Pour une vue plus large des lieux de fabrication des roues et des pièces associ
 
 ## FAQ
 
-**1. Quelle est la différence entre les roues forgées et coulées ?**
+**1. Quelle est la différence entre les roues forgées et coulées ?**
 
 <details>
 <summary>Réponse</summary>
 
-Les roues coulées commencent lorsque de l'aluminium fondu est versé dans un moule. Les roues forgées commencent par une billette d'aluminium solide pressée sous une force très élevée puis usinée. Le forgeage aligne le grain du métal et supprime la porosité, de sorte qu'une roue forgée peut être plus légère et plus solide pour la même taille. Le moulage est moins cher et convient à la plupart des conduites quotidiennes.
+Les roues coulées commencent par de l’aluminium fondu versé dans un moule. Les roues forgées commencent par une billette d’aluminium solide pressée sous une force très élevée puis usinée. Le forgeage aligne le grain métallique et élimine la porosité, de sorte qu’une roue forgée peut être plus légère et plus solide pour la même taille. Le moulage est moins cher et convient à la plupart des conduites quotidiennes.
 
 </details>
 
-**2. « Les roues fluoformées sont-elles forgées ou coulées ?**
+**2. Les roues fluoformées sont-elles forgées ou coulées ?**
 
 <details>
 <summary>Réponse</summary>
 
-Les roues fluoformées sont un hybride. Ils commencent par un moulage à basse pression, puis le canon est filé et pressé sous la chaleur et des rouleaux pour l'étirer et le renforcer. Le visage reste moulé ; le canon gagne un grain forgé. Elles pèsent moins et coûtent moins cher que les roues entièrement forgées, mais elles ne sont pas entièrement forgées.
+Les roues fluoformées sont un hybride. Elles commencent par un moulage à basse pression, puis le canon est filé et pressé sous la chaleur et des rouleaux pour l’étirer et le renforcer. La face reste moulée ; le canon acquiert un grain semblable à celui d’un forgé. Elles pèsent moins et coûtent moins cher que les roues entièrement forgées, mais elles ne sont pas entièrement forgées.
 
 </details>
 
-**3. Comment puis-je savoir si une roue est réellement forgée ?**
+**3. Comment puis-je savoir si une roue est réellement forgée ?**
 
 <details>
 <summary>Réponse</summary>
 
-Utilisez plusieurs indices ensemble. Un flan forgé n'a pas d'ouvertures de rayons avant usinage, demandez donc des photos du flan et de la presse. Recherchez des surfaces entièrement usinées CNC, un marquage FORGÉ et un poids conforme aux roues forgées connues. Un prix bien inférieur au marché est un avertissement. Aucun test à domicile ne le prouve.
+Utilisez plusieurs indices ensemble. Un flan forgé n’a pas d’ouverture de rayon avant l’usinage, alors demandez des photos du flan et de la presse. Recherchez des surfaces entièrement usinées CNC, un marquage FORGÉ et un poids conforme aux roues forgées connues. Un prix bien inférieur à celui du marché est un avertissement. Aucun test à domicile ne le prouve.
 
 </details>
 
-**4. Les roues forgées valent-elles l'argent supplémentaire ?**
+**4. Les roues forgées valent-elles l’argent supplémentaire ?**
 
 <details>
 <summary>Réponse</summary>
 
-Cela dépend de l'utilisation. Pour les journées sur piste, les performances accrues ou les pilotes qui souhaitent le poids non suspendu le plus faible, l'économie de poids et la résistance valent la peine d'être payées. Pour les déplacements quotidiens, une bonne roue coulée ou moulée fait l'affaire pour beaucoup moins cher. Payez pour le bénéfice que vous ressentirez réellement.
+Cela dépend de l’utilisation. Pour les journées sur piste, les performances ou les conducteurs qui souhaitent le poids non suspendu le plus faible, l’économie de poids et la résistance valent la peine d’être payées. Pour les déplacements quotidiens, une bonne roue coulée ou fluoformée fait le travail pour beaucoup moins cher. Payez pour le bénéfice que vous ressentirez réellement.
 
 </details>
 
-**5. Dans quelle mesure les roues forgées sont-elles plus légères que les roues coulées ?**
+**5. Dans quelle mesure les roues forgées sont-elles plus légères que les roues coulées ?**
 
 <details>
 <summary>Réponse</summary>
 
-Une roue forgée est souvent 15 à 30 % plus légère qu'une roue coulée de même taille et de même capacité de charge. Le chiffre exact dépend de la conception, de l’alliage et de la quantité de matériau laissée par le fabricant. Comparez toujours les roues de même indice de charge, car une roue plus légère avec un indice de charge inférieur n'est pas une victoire équitable.
+Une roue forgée est souvent 15 à 30 pour cent plus légère qu’une roue coulée de même taille et de même capacité de charge. Le chiffre exact dépend de la conception, de l’alliage et de la quantité de matériau laissée par le fabricant. Comparez toujours les roues de même capacité de charge, car une roue plus légère avec une capacité de charge inférieure n’est pas une victoire équitable.
 
 </details>
 
-**6. Pourquoi certains vendeurs appellent-ils les roues fluoformées forgées ?**
+**6. Pourquoi certains vendeurs appellent-ils les roues fluoformées forgées ?**
 
 <details>
 <summary>Réponse</summary>
 
-Parce que le forgé se vend plus cher. Certaines listes utilisent des termes comme barillet forgé, forgé rotatif ou forgé par coulée pour une roue coulée avec un barillet renforcé. Le processus est réel, mais il ne s’agit pas d’une roue entièrement forgée. Demandez comment le visage et le canon sont chacun fabriqués et demandez la photo vierge avant d'accepter la réclamation.
+Parce que le forgé se vend plus cher. Certaines annonces utilisent des termes comme barillet forgé, forgé rotatif ou forgé par coulée pour une roue coulée avec un barillet renforcé. Le processus est réel, mais il ne s’agit pas d’une roue entièrement forgée. Demandez comment la face et le barillet sont chacun fabriqués et demandez la photo vierge avant d’accepter la réclamation.
 
 </details>
 
-**7. De quelle capacité de charge ai-je besoin pour les roues de rechange ?**
+**7. De quelle capacité de charge ai-je besoin pour les roues de rechange ?**
 
 <details>
 <summary>Réponse</summary>
 
-La capacité nominale de la roue doit dépasser la charge sur cet essieu et elle doit correspondre ou battre la roue d'origine de votre véhicule. Vérifiez la valeur estampillée sur le canon intérieur et comparez-la avec les spécifications OE. Une roue légère dont la charge nominale est inférieure à votre charge par essieu est dangereuse, quelle que soit la méthode de construction.
+La valeur nominale de la roue doit dépasser la charge sur cet essieu, et elle doit correspondre ou battre la roue d’origine de votre véhicule. Vérifiez la valeur nominale estampée sur le cylindre intérieur et comparez-la avec les spécifications d’origine. Une roue légère avec une valeur inférieure à la charge par essieu est dangereuse, quelle que soit la méthode de construction.
 
 </details>
 
-**8. « Que dois-je vérifier avant de commander des roues en Chine ?**
+**8. Que dois-je vérifier avant de commander des roues en Chine ?**
 
 <details>
 <summary>Réponse</summary>
 
-Confirmez l'alliage et l'état, le dessin exact avec ET et PCD, la charge nominale et la norme de test. Demandez des preuves de processus, un code de lot et un rapport de balance dynamique. Pour une fausse réclamation, demandez des photos de la billette, de la presse et du flan. Testez un échantillon payant avant de libérer un conteneur.
+Confirmez l’alliage et l’état, le dessin exact avec ET et PCD, la charge nominale et la norme de test. Demandez des preuves de processus, un code de lot et un rapport d’équilibrage dynamique. Pour une réclamation contrefaite, demandez des photos de la billette, de la presse et de l’ébauche. Testez un échantillon payant avant de libérer un conteneur.
 
 </details>
 
-**9. Est-ce que les roues forgées se plient ou se fissurent ?**
+**9. Est-ce que les roues forgées se plient ou se fissurent ?**
 
 <details>
 <summary>Réponse</summary>
 
-Les roues forgées résistent mieux à la flexion que les roues coulées et se fissurent généralement plutôt que de se déformer lors d'un impact violent. Les roues coulées sont plus susceptibles de se plier sous un coup dur. Ni l’un ni l’autre ne survit à un gros nid-de-poule intact. Vérifiez la capacité de charge et inspectez toute roue après un impact grave, quelle que soit la méthode qui l'a provoqué.
+Les roues forgées résistent mieux à la flexion que les roues coulées et se fissurent généralement plutôt que de se déformer lors d’un impact violent. Les roues coulées sont plus susceptibles de se plier en cas de choc violent. Aucune des deux ne survit indemne à un gros nid-de-poule. Vérifiez la capacité de charge et inspectez n’importe quelle roue après un impact grave, quelle que soit la méthode qui l’a provoqué.
 
 </details>
 

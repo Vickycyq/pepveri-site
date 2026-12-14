@@ -1,7 +1,7 @@
 ---
-title: "Risques courants liés à l'approvisionnement en pièces automobiles sur les marchés chinois et comment un agent d'approvisionnement peut vous aider"
-description: "Les risques réels liés à l’approvisionnement en pièces automobiles en Chine – faux fournisseurs, qualité d’appât et de changement, fraude aux paiements et pièces contrefaites – et comment un agent d’approvisionnement réduit chacun d’entre eux."
-lead: "Les risques réels liés à l’approvisionnement en pièces automobiles en Chine – faux fournisseurs, qualité d’appât et de changement, fraude aux paiements et pièces contrefaites – et comment un agent d’approvisionnement réduit chacun d’entre eux."
+title: "Risques d'approvisionnement pièces auto chine"
+description: "Les risques de l'approvisionnement en pièces auto en Chine et comment un agent local vérifie fournisseurs, échantillons et documents avant expédition."
+lead: "Les risques de l'approvisionnement en pièces auto en Chine et comment un agent local vérifie fournisseurs, échantillons et documents avant expédition."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Bases de l’approvisionnement en pièces automobiles en Chine"
@@ -10,21 +10,21 @@ weight: 140
 date: "2026-12-11"
 draft: false
 faqs:
-  - q: "Quels sont les plus grands risques liés à l’approvisionnement en pièces automobiles en Chine ?"
+  - q: "Quels sont les plus grands risques liés à l’approvisionnement en pièces automobiles en Chine ?"
     a: "Les principaux risques sont les faux fournisseurs, la qualité des appâts et les changements, la fraude aux paiements, les mauvais ajustements et les pièces contrefaites ou non certifiées. Les données du secteur suggèrent que 3 à 5 % des fournisseurs répertoriés sont frauduleux, et ce chiffre atteint 8 à 12 % parmi les fournisseurs enregistrés depuis moins de deux ans."
-  - q: "Comment savoir si un fournisseur de pièces automobiles est légitime ?"
-    a: "Vérifiez la licence commerciale sur gsxt.gov.cn, vérifiez le certificat IATF 16949 auprès de l'organisme émetteur et demandez une visite de l'usine en direct. Un agent de sourcing peut effectuer ces vérifications localement avant que vous envoyiez un acompte."
-  - q: "Combien facture un agent d’approvisionnement en Chine ?"
-    a: "La plupart des agents facturent une commission de 5 à 10 % sur la valeur de la commande, les taux tombant à 3 à 5 % sur les commandes répétées importantes. Les frais de projet fixes s'élèvent entre 300 et 2 500 $. L'inspection est généralement facturée séparément entre 150 et 400 $ par visite."
-  - q: "Un agent de sourcing prévient-il les escroqueries ?"
+  - q: "Comment savoir si un fournisseur de pièces automobiles est légitime ?"
+    a: "Vérifiez la licence commerciale sur gsxt.gov.cn, vérifiez le certificat IATF 16949 auprès de l’organisme émetteur et demandez une visite de l’usine en direct. Un agent de sourcing peut effectuer ces vérifications localement avant que vous envoyiez un acompte."
+  - q: "Combien facture un agent d’approvisionnement en Chine ?"
+    a: "La plupart des agents facturent une commission de 5 à 10 % sur la valeur de la commande, les taux tombant à 3 à 5 % sur les commandes répétées importantes. Les frais de projet fixes s’élèvent entre 300 et 2 500 $. L’inspection est généralement facturée séparément entre 150 et 400 $ par visite."
+  - q: "Un agent de sourcing prévient-il les escroqueries ?"
     a: "Un bon agent réduit les risques en vérifiant les fournisseurs, en vérifiant les coordonnées bancaires et en inspectant les marchandises avant expédition. Mais les agents supportent leurs propres risques. Évitez toute personne offrant une « commission de 0 % », qui est généralement récupérée via des majorations de prix cachées ou des pots-de-vin des fournisseurs."
-  - q: "Qu’est-ce que le bait-and-switch en matière d’approvisionnement ?"
-    a: "Le fournisseur envoie des échantillons parfaits, puis remplace des matériaux moins chers dans la production en vrac. Empêchez-le grâce à un échantillon standard signé, une inspection en ligne à 50 % et 75 % de la production et un contrôle avant expédition par rapport à l'échantillon d'origine."
-  - q: "Est-il plus sûr de payer via Alibaba Trade Assurance ?"
-    a: "Trade Assurance conserve les fonds jusqu'à la livraison et couvre les litiges de non-expédition et de qualité sur les commandes couvertes. Il ne s’agit pas d’une protection complète contre la fraude. Pour les commandes directes d'usine, faites appel à un agent vérifié, payez l'entité juridique nommée dans le contrat et confirmez les modifications bancaires par téléphone."
-  - q: "Qu'est-ce qu'un agent double-immersion ?"
-    a: "Un agent qui vous facture des frais de service et prend secrètement une commission de 5 à 15 % de l'usine. Cela augmente votre prix unitaire et corrompt la sélection des fournisseurs. Exigez une clause écrite de non-retour et le droit de consulter les factures originales de l’usine."
-  - q: "Puis-je m'approvisionner en toute sécurité sans agent ?"
+  - q: "Qu’est-ce qu’une substitution de qualité en matière d’approvisionnement ?"
+    a: "Le fournisseur envoie des échantillons parfaits, puis remplace des matériaux moins chers dans la production en vrac. Empêchez-le grâce à un échantillon standard signé, une inspection en ligne à 50 % et 75 % de la production et un contrôle avant expédition par rapport à l’échantillon d’origine."
+  - q: "Est-il plus sûr de payer via Alibaba Trade Assurance ?"
+    a: "Trade Assurance conserve les fonds jusqu’à la livraison et couvre les litiges de non-expédition et de qualité sur les commandes couvertes. Il ne s’agit pas d’une protection complète contre la fraude. Pour les commandes directes d’usine, faites appel à un agent vérifié, payez l’entité juridique nommée dans le contrat et confirmez les modifications bancaires par téléphone."
+  - q: "Qu’est-ce qu’un agent double-immersion ?"
+    a: "Un agent qui vous facture des frais de service et prend secrètement une commission de 5 à 15 % de l’usine. Cela augmente votre prix unitaire et corrompt la sélection des fournisseurs. Exigez une clause écrite de non-retour et le droit de consulter les factures originales de l’usine."
+  - q: "Puis-je m’approvisionner en toute sécurité sans agent ?"
     a: "Oui, si vous avez des compétences en chinois, une expérience en assurance qualité et du temps pour auditer les fournisseurs. La plupart des primo-accédants et des acheteurs de taille moyenne font appel à un agent, car éviter une mauvaise expédition peut coûter plus que des années de frais."
 ---
 
@@ -83,10 +83,10 @@ Un importateur américain a commandé 1 000 unités d’un composant à 8 dolla
 
 ### Inspection à 50% et 75%
 
-Vous arrêtez le bait-and-switch pendant la production, pas au port.
+Vous stoppez la substitution de qualité pendant la production, pas au port.
 
 - Signez un **exemple de norme** avec une date. Indiquer que l'échantillon approuvé définit la qualité du vrac.
-- Spécifiez les matériaux par écrit, jusqu'au grade. "Plastique" n'est pas une spécification. "PC+ABS, grade X" l'est.
+- Spécifiez les matériaux par écrit, jusqu'au grade. « Plastique » n'est pas une spécification. « PC+ABS, grade X » l'est.
 - Effectuez des **inspections en ligne à 50 % et 75 %** de la production. Tirez des unités aléatoires de la ligne, pas d'une pile finie.
 - Effectuez une **inspection avant expédition** avec un niveau AQL 2.5. Budget 300 à 500 $. Cela évite des pertes plusieurs fois plus importantes.
 
@@ -165,7 +165,7 @@ C’est le chapitre que la plupart des sites Web d’agents ignorent. Sa place e
 
 Personne ne travaille gratuitement. Un agent annonçant une commission de 0 % est payé ailleurs. Les itinéraires courants consistent en une majoration de 10 à 25 % sur le devis d'usine, des frais de transport cachés ou un écart de change. Le titre semble bon marché. La facture raconte une autre histoire.
 
-Un acheteur a choisi un agent parce que les frais étaient nuls. Son prix unitaire était 18 % supérieur au prix du marché qu'il avait obtenu auprès d'un autre fournisseur. L'agent "libre" lui a coûté plus que 5% d'honoraires.
+Un acheteur a choisi un agent parce que les frais étaient nuls. Son prix unitaire était 18 % supérieur au prix du marché qu'il avait obtenu auprès d'un autre fournisseur. L'agent « libre » lui a coûté plus que 5% d'honoraires.
 
 ### Double-dipping et annotations cachées
 
@@ -198,7 +198,7 @@ Les importateurs expérimentés ayant de longues relations avec l'usine abandonn
 
 ## Foire aux questions
 
-**1. Quels sont les plus grands risques liés à l’approvisionnement en pièces automobiles en Chine ?**
+**1. Quels sont les plus grands risques liés à l’approvisionnement en pièces automobiles en Chine ?**
 
 <details>
 <summary>Réponse</summary>
@@ -206,55 +206,55 @@ Les importateurs expérimentés ayant de longues relations avec l'usine abandonn
 Les principaux risques sont les faux fournisseurs, la qualité des appâts et les changements, la fraude aux paiements, les mauvais ajustements et les pièces contrefaites ou non certifiées. Les données du secteur suggèrent que 3 à 5 % des fournisseurs répertoriés sont frauduleux, et ce chiffre atteint 8 à 12 % parmi les fournisseurs enregistrés depuis moins de deux ans.
 </details>
 
-**2. Comment savoir si un fournisseur de pièces automobiles est légitime ?**
+**2. Comment savoir si un fournisseur de pièces automobiles est légitime ?**
 
 <details>
 <summary>Réponse</summary>
 
-Vérifiez la licence commerciale sur gsxt.gov.cn, vérifiez le certificat IATF 16949 auprès de l'organisme émetteur et demandez une visite de l'usine en direct. Un agent de sourcing peut effectuer ces vérifications localement avant que vous envoyiez un acompte.
+Vérifiez la licence commerciale sur gsxt.gov.cn, vérifiez le certificat IATF 16949 auprès de l’organisme émetteur et demandez une visite de l’usine en direct. Un agent de sourcing peut effectuer ces vérifications localement avant que vous envoyiez un acompte.
 </details>
 
-**3. Combien facture un agent d’approvisionnement en Chine ?**
+**3. Combien facture un agent d’approvisionnement en Chine ?**
 
 <details>
 <summary>Réponse</summary>
 
-La plupart des agents facturent une commission de 5 à 10 % sur la valeur de la commande, les taux tombant à 3 à 5 % sur les commandes répétées importantes. Les frais de projet fixes s'élèvent entre 300 et 2 500 $. L'inspection est généralement facturée séparément entre 150 et 400 $ par visite.
+La plupart des agents facturent une commission de 5 à 10 % sur la valeur de la commande, les taux tombant à 3 à 5 % sur les commandes répétées importantes. Les frais de projet fixes s’élèvent entre 300 et 2 500 $. L’inspection est généralement facturée séparément entre 150 et 400 $ par visite.
 </details>
 
-**4. Un agent de sourcing prévient-il les escroqueries ?**
+**4. Un agent de sourcing prévient-il les escroqueries ?**
 
 <details>
 <summary>Réponse</summary>
 
-Un bon agent réduit les risques en vérifiant les fournisseurs, en vérifiant les coordonnées bancaires et en inspectant les marchandises avant expédition. Mais les agents supportent leurs propres risques. Évitez toute personne offrant une « commission de 0 % », qui est généralement récupérée via des majorations de prix cachées ou des pots-de-vin des fournisseurs.
+Un bon agent réduit les risques en vérifiant les fournisseurs, en vérifiant les coordonnées bancaires et en inspectant les marchandises avant expédition. Mais les agents supportent leurs propres risques. Évitez toute personne offrant une « commission de 0 % », qui est généralement récupérée via des majorations de prix cachées ou des pots-de-vin des fournisseurs.
 </details>
 
-**5. Qu’est-ce que le bait-and-switch en matière d’approvisionnement ?**
+**5. Qu’est-ce qu’une substitution de qualité en matière d’approvisionnement ?**
 
 <details>
 <summary>Réponse</summary>
 
-Le fournisseur envoie des échantillons parfaits, puis remplace des matériaux moins chers dans la production en vrac. Empêchez-le grâce à un échantillon standard signé, une inspection en ligne à 50 % et 75 % de la production et un contrôle avant expédition par rapport à l'échantillon d'origine.
+Le fournisseur envoie des échantillons parfaits, puis remplace des matériaux moins chers dans la production en vrac. Empêchez-le grâce à un échantillon standard signé, une inspection en ligne à 50 % et 75 % de la production et un contrôle avant expédition par rapport à l’échantillon d’origine.
 </details>
 
-**6. Est-il plus sûr de payer via Alibaba Trade Assurance ?**
+**6. Est-il plus sûr de payer via Alibaba Trade Assurance ?**
 
 <details>
 <summary>Réponse</summary>
 
-Trade Assurance conserve les fonds jusqu'à la livraison et couvre les litiges de non-expédition et de qualité sur les commandes couvertes. Il ne s’agit pas d’une protection complète contre la fraude. Pour les commandes directes d'usine, faites appel à un agent vérifié, payez l'entité juridique nommée dans le contrat et confirmez les modifications bancaires par téléphone.
+Trade Assurance conserve les fonds jusqu’à la livraison et couvre les litiges de non-expédition et de qualité sur les commandes couvertes. Il ne s’agit pas d’une protection complète contre la fraude. Pour les commandes directes d’usine, faites appel à un agent vérifié, payez l’entité juridique nommée dans le contrat et confirmez les modifications bancaires par téléphone.
 </details>
 
-**7. Qu'est-ce qu'un agent double-immersion ?**
+**7. Qu’est-ce qu’un agent double-immersion ?**
 
 <details>
 <summary>Réponse</summary>
 
-Un agent qui vous facture des frais de service et prend secrètement une commission de 5 à 15 % de l'usine. Cela augmente votre prix unitaire et corrompt la sélection des fournisseurs. Exigez une clause écrite de non-retour et le droit de consulter les factures originales de l’usine.
+Un agent qui vous facture des frais de service et prend secrètement une commission de 5 à 15 % de l’usine. Cela augmente votre prix unitaire et corrompt la sélection des fournisseurs. Exigez une clause écrite de non-retour et le droit de consulter les factures originales de l’usine.
 </details>
 
-**8. Puis-je m'approvisionner en toute sécurité sans agent ?**
+**8. Puis-je m’approvisionner en toute sécurité sans agent ?**
 
 <details>
 <summary>Réponse</summary>

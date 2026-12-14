@@ -1,7 +1,7 @@
 ---
-title: "Pièces automobiles en Chine : différence entre l'usine, le commerçant, le distributeur et le grossiste"
-description: "Usine, société commerciale, distributeur ou grossiste ? Quatre types de fournisseurs expliqués avec des exemples de coûts réels, la réalité des commandes de 30 pièces et une matrice pour choisir le bon."
-lead: "Usine, société commerciale, distributeur ou grossiste ? Quatre types de fournisseurs expliqués avec des exemples de coûts réels, la réalité des commandes de 30 pièces et une matrice pour choisir le bon."
+title: "Usine ou distributeur pièces auto chine"
+description: "Usine, société commerciale, grossiste ou agent : différences de prix, MOQ et contrôle pour vos achats de pièces automobiles en Chine."
+lead: "Usine, société commerciale, grossiste ou agent : différences de prix, MOQ et contrôle pour vos achats de pièces automobiles en Chine."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Bases de l’approvisionnement en pièces automobiles en Chine"
@@ -10,22 +10,22 @@ weight: 40
 date: "2026-12-11"
 draft: false
 faqs:
-  - q: "Quelle est la différence entre une usine, un commerçant et un grossiste ?"
-    a: "Une usine fabrique la pièce dans sa propre usine. Une société commerciale achète auprès de plusieurs usines et revend dans le cadre d'un seul contrat. Un grossiste possédant des stocks possède des stocks et expédie à partir de ses stocks. Un agent d'approvisionnement travaille pour l'acheteur et facture des frais. Chacun résout un problème différent."
-  - q: "Une société commerciale est-elle toujours plus chère qu'une usine ?"
-    a: "Sur le prix unitaire, généralement oui - un commerçant ajoute environ 5 à 30 %. Mais l'itinéraire usine nécessite du volume et plus de travail. Sur une commande petite ou mixte, le commerçant peut être globalement moins cher car vous ne pouvez pas obtenir le prix usine pour cette quantité."
-  - q: "Pourquoi la plupart des fournisseurs d'Alibaba se qualifient-ils de fabricants ?"
-    a: "Parce que \"l'usine\" attire les acheteurs. Beaucoup sont des sociétés commerciales avec de bonnes relations avec l'usine. Ce n'est pas automatiquement mauvais. Le problème est une fausse déclaration : payer un prix d'usine attendu à un intermédiaire, ou ne jamais savoir qui contrôle la qualité."
-  - q: "Comment puis-je distinguer une vraie usine d'une société commerciale ?"
-    a: "Vérifiez la licence commerciale. La fabrication dans le cadre de l'entreprise suggère une usine ; les ventes et l'import-export suggèrent un commerçant. Posez une question technique que seul un producteur connaît, comme le tonnage de la machine. Une vidéo en direct de la chaîne de production en est la preuve la plus solide."
-  - q: "Qu'est-ce qu'un grossiste en stock ?"
-    a: "Une entreprise qui achète des pièces finies en volume et les vend à partir de ses stocks. Elle offre une disponibilité immédiate, de petites quantités et des pièces de marque authentiques. Le prix unitaire est plus élevé - souvent environ 20 % au-dessus du coût d'importation - et il n'y a aucune personnalisation."
-  - q: "Quand dois-je faire appel à un agent d'approvisionnement au lieu d'acheter directement ?"
+  - q: "Quelle est la différence entre une usine, un commerçant et un grossiste ?"
+    a: "Une usine fabrique la pièce dans sa propre usine. Une société commerciale achète auprès de plusieurs usines et revend dans le cadre d’un seul contrat. Un grossiste possédant des stocks possède des stocks et expédie à partir de ses stocks. Un agent d’approvisionnement travaille pour l’acheteur et facture des frais. Chacun résout un problème différent."
+  - q: "Une société commerciale est-elle toujours plus chère qu’une usine ?"
+    a: "Sur le prix unitaire, généralement oui - un commerçant ajoute environ 5 à 30 %. Mais l’itinéraire usine nécessite du volume et plus de travail. Sur une commande petite ou mixte, le commerçant peut être globalement moins cher car vous ne pouvez pas obtenir le prix usine pour cette quantité."
+  - q: "Pourquoi la plupart des fournisseurs d’Alibaba se qualifient-ils de fabricants ?"
+    a: "Parce que »l’usine«  attire les acheteurs. Beaucoup sont des sociétés commerciales avec de bonnes relations avec l’usine. Ce n’est pas automatiquement mauvais. Le problème est une fausse déclaration : payer un prix d’usine attendu à un intermédiaire, ou ne jamais savoir qui contrôle la qualité."
+  - q: "Comment puis-je distinguer une vraie usine d’une société commerciale ?"
+    a: "Vérifiez la licence commerciale. La fabrication dans le cadre de l’entreprise suggère une usine ; les ventes et l’import-export suggèrent un commerçant. Posez une question technique que seul un producteur connaît, comme le tonnage de la machine. Une vidéo en direct de la chaîne de production en est la preuve la plus solide."
+  - q: "Qu’est-ce qu’un grossiste en stock ?"
+    a: "Une entreprise qui achète des pièces finies en volume et les vend à partir de ses stocks. Elle offre une disponibilité immédiate, de petites quantités et des pièces de marque authentiques. Le prix unitaire est plus élevé - souvent environ 20 % au-dessus du coût d’importation - et il n’y a aucune personnalisation."
+  - q: "Quand dois-je faire appel à un agent d’approvisionnement au lieu d’acheter directement ?"
     a: "Lorsque vous manquez de présence locale, de langue ou de capacité de contrôle qualité. Un agent trouve des fournisseurs, les vérifie, inspecte les marchandises et consolide les expéditions moyennant une commission, souvent de 2 à 10 %. Pour une première commande ou une petite équipe, une erreur évitée peut dépasser les frais."
-  - q: "La majoration d'un intermédiaire coûte-t-elle vraiment plus cher qu'il n'y paraît ?"
-    a: "Oui, lorsque des droits s'appliquent. Les droits sont facturés sur la valeur de la facture. Sur une ligne de droits de douane de 25 %, une marge commerciale de 15 % équivaut à environ 18,75 % de coût supplémentaire au débarquement. Modélisez toujours le coût au débarquement, pas seulement le prix départ usine."
-  - q: "Puis-je commencer par une société commerciale et passer à l'usine plus tard ?"
-    a: "Oui, et de nombreux acheteurs le font. Faites appel à un commerçant pour tester plusieurs SKU en petites quantités. Lorsqu'un numéro de pièce prouve qu'il se vend en volume, contactez directement l'usine. Vous disposez alors des données et de l'influence nécessaires pour justifier une relation directe."
+  - q: "La majoration d’un intermédiaire coûte-t-elle vraiment plus cher qu’il n’y paraît ?"
+    a: "Oui, lorsque des droits s’appliquent. Les droits sont facturés sur la valeur de la facture. Sur une ligne de droits de douane de 25 %, une marge commerciale de 15 % équivaut à environ 18,75 % de coût supplémentaire au débarquement. Modélisez toujours le coût au débarquement, pas seulement le prix départ usine."
+  - q: "Puis-je commencer par une société commerciale et passer à l’usine plus tard ?"
+    a: "Oui, et de nombreux acheteurs le font. Faites appel à un commerçant pour tester plusieurs SKU en petites quantités. Lorsqu’un numéro de pièce prouve qu’il se vend en volume, contactez directement l’usine. Vous disposez alors des données et de l’influence nécessaires pour justifier une relation directe."
 ---
 
 ---
@@ -38,12 +38,12 @@ La plupart des guides traitent des usines et des sociétés commerciales. Le mar
 
 ### Une définition de chaque rôle
 
-| Type | O que c'est faz | Força | Limite |
+| Type | Ce qu'il fait | Atout | Limite |
 |---|---|---|---|
-| Fabricant | Fabrica peças em sua popria fábrica | Moins cher unitaire en volume, contrôle technique, marque propre | Höchste Mindestbestellmenge (Mindestbestellmenge) pour l'automne, celui qui meurt de l'automne est |
-| Entreprise-Werbung | Kaufen Sie verschiedene Stoffe und kaufen Sie sie in einem einzigen Vertrag | Grosse vente, flexibles MOQ, une meilleure livraison et des documents détaillés | Un prix pour la production, sans le contrôle de la production |
-| Atacadiste d'estoque | Mantém estoque e vende à partir de estoque | Sofort verfügbar, kleine Mengen, Markenartikel | Prix ​​unitaire plus haut, limité à l'estoque |
-| Agent de fornecimento | Trouver, vérifier et consolider pour le vendeur | Fonction pour vous, prix transparent pour l'efficacité | Une Qualidade do Serviço Varia ; certains sont des commerçants disfarçados |
+| Fabricant | Fabrique les pièces dans sa propre usine | Prix unitaire le plus bas en volume, contrôle technique, marque propre | MOQ élevé par pièce, gamme étroite |
+| Société commerciale | Achète chez plusieurs usines, vend sur un seul contrat | Large gamme, MOQ souple, un seul envoi et un seul jeu de documents | Marge sur le prix d'usine, aucun contrôle de production |
+| Grossiste avec stock | Détient un stock et vend à partir de celui-ci | Disponibilité immédiate, petites quantités, pièces de marque | Prix unitaire plus élevé, limité au stock |
+| Agent de sourcing | Cherche, vérifie et regroupe pour l'acheteur | Travaille pour vous, prix transparent si honnête | Qualité de service variable ; certains sont des commerçants déguisés |
 
 Rien de tout cela n’est mauvais. Le problème, c'est la fausse déclaration. Un commerçant qui prétend être une usine, ou un agent qui cache une marge, vous amène à de fausses attentes. Une bonne société commerciale peut être le meilleur choix pour un petit acheteur. Une mauvaise usine peut gaspiller un conteneur.
 
@@ -63,7 +63,7 @@ C'est pourquoi la couche intermédiaire existe. Une société commerciale regrou
 
 Imaginez ceci. Un petit distributeur au Chili souhaitait 40 alternateurs, 25 pompes à eau et 30 capteurs pour trois modèles de voitures différents. Aucune usine ne fabrique les trois. Une société commerciale ayant les bonnes relations les a mis dans un seul conteneur, avec une seule facture et un seul jeu de documents. Le distributeur payait plus par pièce. Il a quand même terminé la commande en une semaine. Passer directement à l’usine aurait signifié trois pays, trois minimums et trois expéditions.
 
-La question honnête n’est pas « est-ce une société commerciale ? C'est « cet intermédiaire me donne-t-il plus de valeur que la marge ne me coûte ? »
+La question honnête n’est pas « est-ce une société commerciale ? » C'est « cet intermédiaire me donne-t-il plus de valeur que la marge ne me coûte ? »
 
 ### Quand une société commerciale est la bonne réponse
 
@@ -86,11 +86,11 @@ Les sociétés commerciales ajoutent généralement 5 à 30 % au prix d'usine, a
 
 Suivez une unité à travers trois chemins. Supposons un prix d'usine de 10 $ FOB, un minimum de 3 000 pièces, des droits de 25 % et 0,50 $ par unité pour le transport et la manutention.
 
-| Caminho | Prix ​​unitaire | Obligation | Frette | Custo-Finale | Doença |
+| Circuit | Prix unitaire | Droits | Fret | Coût rendu | Condition |
 |---|---|---|---|---|---|
-| Direkt aus dem Stoff | 10,00 dollars américains | 2,50 dollars américains | 0,50 dollar américain | 13,00 dollars américains | Quantité totale de 3 000 pièces |
+| Direct usine | 10,00 USD | 2,50 USD | 0,50 USD | 13,00 USD | Nécessite 3 000 pièces |
 | Gewerbeimmobilie (Marge de 15 %) | 11,50 dollars américains | 2,88 Dollar américain | 0,50 dollar américain | 14,88 Dollar américain | Mentalité |
-| Atacadista dos EUA (Marge de 25 %) | 16,25 Dollar américain | inclusif | inclusif | 16,25 Dollar américain | Do estoque, não espere |
+| Grossiste américain (marge 25 %) | 16,25 USD | inclus | inclus | 16,25 USD | Depuis le stock, sans attendre |
 
 Gains directs de 1,88 $ contre le commerçant et de 3,25 $ contre le grossiste – mais seulement au-dessus du minimum d'usine. Sur une première commande de 300 pièces, l'usine ne vendra pas à 10$, voire pas du tout. Les deux autres chemins sont les seuls à être expédiés.
 
@@ -106,7 +106,7 @@ Les acheteurs utilisent « distributeur » et « grossiste » comme s’ils sign
 
 Un grossiste en stocks achète des produits finis et les vend à partir de ses stocks. Il ne dispose généralement pas d’un territoire exclusif ni d’un accord de marque formel. Sa valeur est la disponibilité : vous commandez aujourd'hui et les marchandises partent demain. Un distributeur a souvent une relation autorisée avec une marque ou une région. Il peut également détenir des stocks, mais il assure également la relation commerciale : gestion des garanties, remises et clientèle définie.
 
-Pour un acheteur étranger, la différence pratique est minime. Les deux vendent les actions existantes avec une marge. Les deux proposent de petites quantités et aucune personnalisation. Ce qui compte plus que l'étiquette, c'est de savoir si l'entreprise est propriétaire des produits qu'elle vend et peut les expédier maintenant. Posez deux questions : « Est-ce en stock ? et "Qui est le vendeur légal sur la facture ?" Les réponses vous disent ce que vous devez savoir.
+Pour un acheteur étranger, la différence pratique est minime. Les deux vendent les actions existantes avec une marge. Les deux proposent de petites quantités et aucune personnalisation. Ce qui compte plus que l'étiquette, c'est de savoir si l'entreprise est propriétaire des produits qu'elle vend et peut les expédier maintenant. Posez deux questions : « Est-ce en stock ? » et « Qui est le vendeur légal sur la facture ? » Les réponses vous disent ce que vous devez savoir.
 
 En Chine, cette couche est énorme. Fin 2024, plus de 180 000 entreprises étaient impliquées dans la distribution de pièces détachées. La plupart fonctionnent avec de faibles marges et un chiffre d’affaires rapide. Un propriétaire de magasin compare les prix sur un téléphone, de sorte que l’ancien modèle d’asymétrie de l’information s’estompe. Pour un acheteur étranger, cela signifie un meilleur service de la part des survivants et plus de risques de la part des plus faibles.
 
@@ -114,19 +114,19 @@ En Chine, cette couche est énorme. Fin 2024, plus de 180 000 entreprises étai
 
 Utilisez cette matrice comme premier filtre.
 
-| Votre situation | Melhor ajuste | Por que |
+| Votre situation | Meilleur choix | Pourquoi |
 |---|---|---|
-| Viele Zahlen von Hunden, plus comme zehn Jahre alt | Geschäfts- ou Geschäftshaus | Es absorbiert die Mindestbestellmenge des Stoffes zwischen unseren Kunden |
-| Tous les Zahlen von Hunderttausenden ou Tausenden von Hunderttausenden | Fabricant | Le volume justifie le prix direct |
-| Votre marque et emballage propre | Hersteller ou Händler im Handelsregister eingetragen | Sie erhalten genaue Informationen über die genaue Kontrolle |
-| Pièces originales pour une marque de véhicule | Atacadiste d'estoque | Da die Materialien nicht im Originalzustand aufbewahrt werden, dürfen sie nicht verkauft werden |
-| Pedido misto petit, präzise et schnell | Atacadista ou kommerzielles Unternehmen | Estoque et Konsolidierung übertrafen die Vorlaufzeit der Produktion |
-| Sem örtliche Ausrüstung, sem fähig zur Controlle der Qualität | Agent de fornecimento | Nous allons vérifier, vérifier et consolider votre entreprise |
-| Ferramentas personnalisés ou un nouveau design | Fabricant | Une entreprise contrôle Formen et P&D |
+| Nombreuses références, quelques dizaines chacune | Société commerciale ou grossiste | Ils absorbent le MOQ d'usine sur plusieurs acheteurs |
+| Peu de références, des centaines ou milliers chacune | Fabricant | Le volume justifie le prix direct |
+| Votre marque et votre emballage | Fabricant, ou commercial avec historique de marque propre | Vous devez garder la maîtrise de la spécification |
+| Pièces d'origine d'une marque automobile | Grossiste avec stock | Les usines après-vente ne vendent pas de pièces d'origine |
+| Petite commande mixte, besoin rapide | Grossiste ou société commerciale | Le stock et la consolidation battent le délai de production |
+| Pas d’équipe locale, pas de capacité de contrôle qualité | Agent d’approvisionnement | Il vérifie, inspecte et consolide pour vous |
+| Outillage sur mesure ou nouveau design | Fabricant | Seule l'usine maîtrise les moules et la R&D |
 
 Un acheteur qui fait correspondre la commande au type gagne du temps. Celui qui insiste pour obtenir une usine pour une commande mixte de 30 pièces passe des semaines à se faire rejeter. Notre [MOQ et guide des délais](https://pepveri.com/fr/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/) donne les plages de quantités derrière ces décisions.
 
-## Usine ou commerçant ? Comment le dire
+## Usine ou commerçant ? Comment le dire
 
 Si vous décidez que vous avez besoin d’une usine, vérifiez que vous en avez une.
 
@@ -135,7 +135,7 @@ Si vous décidez que vous avez besoin d’une usine, vérifiez que vous en avez 
 Trois chèques le règlent dans la plupart des cas :
 
 - **Licence commerciale.** Chaque entreprise chinoise en possède une avec un code de crédit social unifié à 18 chiffres. La fabrication dans le cadre de l'entreprise suggère une usine. Ventes, vente en gros et import-export suggèrent un commerçant. Vérifiez-le sur le système national de crédit.
-- **Une question technique.** Demandez quel tonnage de presse ils utilisent ou quelle tolérance ils ont sur une dimension. Une usine répond avec un numéro. Un commerçant dit "nous pouvons personnaliser".
+- **Une question technique.** Demandez quel tonnage de presse ils utilisent ou quelle tolérance ils ont sur une dimension. Une usine répond avec un numéro. Un commerçant dit « nous pouvons personnaliser ».
 - **Une vidéo en direct.** Demandez une visite inédite de l'étage : machines, magasin de moules, laboratoire de contrôle qualité. Une vraie usine peut le faire le jour même. Un commerçant propose des brochures.
 
 Vérifiez que l'adresse du certificat correspond à l'adresse de la licence. Un certificat IATF 16949 au nom d'une société sœur constitue un avertissement. Notre [guide de recherche de fournisseurs](https://pepveri.com/fr/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/find-reliable-auto-parts-suppliers/) étend ces contrôles en une routine complète.
@@ -160,51 +160,51 @@ La Chine comptait plus de 180 000 entreprises de distribution de pièces automob
 
 Le système des concessionnaires agréés détient toujours environ 55 % de la valeur du marché secondaire et prend environ 80 % des bénéfices. Les magasins indépendants gèrent le reste du volume avec des marges plus minces. Les prévisions du secteur suggèrent que le nombre de distributeurs de pièces détachées pourrait tomber en dessous de 100 000 d’ici 2030.
 
-Qu’est-ce que cela signifie pour un acheteur étranger ? Deux choses. Premièrement, les bons intermédiaires s’améliorent – ​​ils doivent l’être. Deuxièmement, les plus faibles disparaissent, parfois à mi-chemin. Vérifiez le partenaire que vous choisissez et conservez une deuxième source. Le [guide des marchés de gros](https://pepveri.com/fr/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-wholesale-markets-guide/) montre comment fonctionne la couche physique sur le terrain.
+Qu’est-ce que cela signifie pour un acheteur étranger ? Deux choses. Premièrement, les bons intermédiaires s’améliorent – ​​ils doivent l’être. Deuxièmement, les plus faibles disparaissent, parfois à mi-chemin. Vérifiez le partenaire que vous choisissez et conservez une deuxième source. Le [guide des marchés de gros](https://pepveri.com/fr/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-wholesale-markets-guide/) montre comment fonctionne la couche physique sur le terrain.
 
 ## Foire aux questions
 
-**1. Quelle est la différence entre une usine, un commerçant et un grossiste ?**
+**1. Quelle est la différence entre une usine, un commerçant et un grossiste ?**
 
 <details>
 <summary>Réponse</summary>
 
-Une usine fabrique la pièce dans sa propre usine. Une société commerciale achète auprès de plusieurs usines et revend dans le cadre d’un seul contrat. Un grossiste en stock possède des stocks et expédie à partir des stocks. Un agent de sourcing travaille pour l'acheteur et facture des frais. Chacun résout un problème différent.
+Une usine fabrique la pièce dans sa propre usine. Une société commerciale achète auprès de plusieurs usines et revend dans le cadre d’un seul contrat. Un grossiste possédant des stocks possède des stocks et expédie à partir de ses stocks. Un agent d’approvisionnement travaille pour l’acheteur et facture des frais. Chacun résout un problème différent.
 </details>
 
-**2. Une société commerciale est-elle toujours plus chère qu'une usine ?**
+**2. Une société commerciale est-elle toujours plus chère qu’une usine ?**
 
 <details>
 <summary>Réponse</summary>
 
-Sur le prix unitaire, généralement oui : un commerçant ajoute environ 5 à 30 %. Mais la voie de l’usine nécessite du volume et davantage de travail. Sur une commande petite ou mixte, le commerçant peut être globalement moins cher car vous ne pouvez pas obtenir le prix d'usine pour cette quantité.
+Sur le prix unitaire, généralement oui - un commerçant ajoute environ 5 à 30 %. Mais l’itinéraire usine nécessite du volume et plus de travail. Sur une commande petite ou mixte, le commerçant peut être globalement moins cher car vous ne pouvez pas obtenir le prix usine pour cette quantité.
 </details>
 
-**3. Pourquoi la plupart des fournisseurs d'Alibaba se qualifient-ils de fabricants ?**
+**3. Pourquoi la plupart des fournisseurs d’Alibaba se qualifient-ils de fabricants ?**
 
 <details>
 <summary>Réponse</summary>
 
-Parce que « l’usine » attire les acheteurs. Beaucoup sont des sociétés commerciales ayant de bonnes relations avec les usines. Ce n’est pas automatiquement mauvais. Le problème réside dans les fausses déclarations : payer un prix d'usine à un intermédiaire ou ne jamais savoir qui contrôle la qualité.
+Parce que »l’usine«  attire les acheteurs. Beaucoup sont des sociétés commerciales avec de bonnes relations avec l’usine. Ce n’est pas automatiquement mauvais. Le problème est une fausse déclaration : payer un prix d’usine attendu à un intermédiaire, ou ne jamais savoir qui contrôle la qualité.
 </details>
 
-**4. Comment puis-je distinguer une vraie usine d'une société commerciale ?**
+**4. Comment puis-je distinguer une vraie usine d’une société commerciale ?**
 
 <details>
 <summary>Réponse</summary>
 
-Vérifiez la licence commerciale. La fabrication dans le cadre de l’entreprise suggère une usine ; les ventes et l'import-export suggèrent un commerçant. Posez une question technique que seul un producteur connaît, comme le tonnage de la machine. Une vidéo en direct de la chaîne de production en est la preuve la plus solide.
+Vérifiez la licence commerciale. La fabrication dans le cadre de l’entreprise suggère une usine ; les ventes et l’import-export suggèrent un commerçant. Posez une question technique que seul un producteur connaît, comme le tonnage de la machine. Une vidéo en direct de la chaîne de production en est la preuve la plus solide.
 </details>
 
-**5. Qu'est-ce qu'un grossiste en stock ?**
+**5. Qu’est-ce qu’un grossiste en stock ?**
 
 <details>
 <summary>Réponse</summary>
 
-Une entreprise qui achète des pièces finies en volume et les vend à partir de ses stocks. Il offre une disponibilité immédiate, de petites quantités et des pièces de marque authentiques. Le prix unitaire est plus élevé – souvent environ 20 % au-dessus du coût d’importation – et il n’y a aucune personnalisation.
+Une entreprise qui achète des pièces finies en volume et les vend à partir de ses stocks. Elle offre une disponibilité immédiate, de petites quantités et des pièces de marque authentiques. Le prix unitaire est plus élevé - souvent environ 20 % au-dessus du coût d’importation - et il n’y a aucune personnalisation.
 </details>
 
-**6. Quand dois-je faire appel à un agent d'approvisionnement au lieu d'acheter directement ?**
+**6. Quand dois-je faire appel à un agent d’approvisionnement au lieu d’acheter directement ?**
 
 <details>
 <summary>Réponse</summary>
@@ -212,20 +212,20 @@ Une entreprise qui achète des pièces finies en volume et les vend à partir de
 Lorsque vous manquez de présence locale, de langue ou de capacité de contrôle qualité. Un agent trouve des fournisseurs, les vérifie, inspecte les marchandises et consolide les expéditions moyennant une commission, souvent de 2 à 10 %. Pour une première commande ou une petite équipe, une erreur évitée peut dépasser les frais.
 </details>
 
-**7. La majoration d'un intermédiaire coûte-t-elle vraiment plus cher qu'il n'y paraît ?**
+**7. La majoration d’un intermédiaire coûte-t-elle vraiment plus cher qu’il n’y paraît ?**
 
 <details>
 <summary>Réponse</summary>
 
-Oui, lorsque des droits s'appliquent. Les droits sont facturés sur la valeur de la facture. Sur une ligne tarifaire de 25 %, une marge commerciale de 15 % équivaut à un coût au débarquement supplémentaire d'environ 18,75 %. Modélisez toujours le coût au débarquement, et pas seulement le prix départ usine.
+Oui, lorsque des droits s’appliquent. Les droits sont facturés sur la valeur de la facture. Sur une ligne de droits de douane de 25 %, une marge commerciale de 15 % équivaut à environ 18,75 % de coût supplémentaire au débarquement. Modélisez toujours le coût au débarquement, pas seulement le prix départ usine.
 </details>
 
-**8. Puis-je commencer par une société commerciale et passer à l'usine plus tard ?**
+**8. Puis-je commencer par une société commerciale et passer à l’usine plus tard ?**
 
 <details>
 <summary>Réponse</summary>
 
-Oui, et de nombreux acheteurs le font. Faites appel à un commerçant pour tester plusieurs SKU en petites quantités. Lorsqu'un numéro de pièce prouve qu'il se vend en volume, contactez directement l'usine. Vous disposez alors des données et des leviers nécessaires pour justifier une relation directe.
+Oui, et de nombreux acheteurs le font. Faites appel à un commerçant pour tester plusieurs SKU en petites quantités. Lorsqu’un numéro de pièce prouve qu’il se vend en volume, contactez directement l’usine. Vous disposez alors des données et de l’influence nécessaires pour justifier une relation directe.
 </details>
 
 ## Ressources connexes

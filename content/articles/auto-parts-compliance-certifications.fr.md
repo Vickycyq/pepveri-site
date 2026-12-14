@@ -1,7 +1,7 @@
 ---
-title: "Guide de conformité des pièces automobiles : IATF 16949, ECE, CCC et règles d'importation"
-description: "Un guide de l'acheteur sur la conformité des pièces automobiles : IATF 16949, ISO 9001, ECE R90, E-mark, CCC et DOT. Découvrez quel certificat correspond à quel marché."
-lead: "Un guide de l'acheteur sur la conformité des pièces automobiles : IATF 16949, ISO 9001, ECE R90, E-mark, CCC et DOT. Découvrez quel certificat correspond à quel marché."
+title: "Certifications pièces automobiles IATF ECE"
+description: "Certifications des pièces automobiles : ISO 9001, IATF 16949, ECE R90, marque E, CCC et FMVSS. Ce que chaque document prouve vraiment."
+lead: "Certifications des pièces automobiles : ISO 9001, IATF 16949, ECE R90, marque E, CCC et FMVSS. Ce que chaque document prouve vraiment."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Considérations relatives à l'approvisionnement"
@@ -10,23 +10,23 @@ weight: 20
 date: "2026-12-12"
 draft: false
 faqs:
-  - q: "Quelle est la différence entre l'IATF 16949 et l'ISO 9001 ?"
-    a: "ISO 9001 est une norme générale de gestion de la qualité pour toute industrie. L'IATF 16949 s'appuie sur elle avec des exigences spécifiques à l'automobile. Aucune des deux ne certifie un produit ; les deux décrivent comment une usine gère la qualité."
-  - q: "La norme IATF 16949 est-elle obligatoire pour les pièces automobiles de rechange ?"
-    a: "Pas généralement. C'est effectivement exigé pour les fournisseurs de niveau 1 des constructeurs automobiles. Pour les pièces de rechange pures, c'est volontaire, bien que certains acheteurs l'exigent. Les contrats clients et les manuels des fournisseurs décident."
-  - q: "Un certificat IATF 16949 signifie-t-il que les pièces sont bonnes ?"
-    a: "Non. Cela signifie que l'usine applique un système de qualité automobile documenté. Vous avez toujours besoin de preuves au niveau du produit telles que ECE R90 pour les plaquettes de frein, un rapport dimensionnel ou PPAP pour une pièce spécifique."
-  - q: "Comment vérifier un certificat IATF 16949 ?"
-    a: "Utilisez le contrôle de validité du certificat IATF, confirmez que l'organisme émetteur est sous contrat avec l'IATF et vérifiez que le champ d'application couvre le site de fabrication réel. Un certificat délivré au siège social ne couvre pas l'usine d'une autre ville."
-  - q: "Qu'est-ce que l'ECE R90 et quelles pièces en ont besoin ?"
-    a: "ECE R90 est une réglementation de l'ONU pour les pièces de rechange à friction de frein vendues en Europe. Les tests comparent les performances avec la pièce d'origine, y compris les performances à froid, la sensibilité à la vitesse, l'évanouissement et la récupération, la compressibilité et la résistance au cisaillement."
-  - q: "Quelle est la différence entre ECE R90 et E-mark ?"
-    a: "Le R90 s'applique aux pièces de friction des freins. Une marque E en vertu d'un règlement de l'ONU s'applique à d'autres catégories telles que l'éclairage. Le numéro du règlement est important ; une marque pour une catégorie n'est pas transférée à une autre."
-  - q: "Qu'est-ce qui a changé avec la certification CCC en 2026 ?"
-    a: "L'annonce SAMR 57 a fait passer sept catégories de pièces automobiles de l'auto-déclaration à la certification par un tiers. Les candidatures ont été ouvertes le 1er juillet 2026, la conversion est due avant le 31 décembre 2026 et le certificat et la marque deviennent obligatoires le 1er janvier 2027."
-  - q: "« Les pièces automobiles doivent-elles être approuvées par le DOT aux États-Unis ?"
-    a: "Les États-Unis utilisent généralement l'autocertification du fabricant selon la FMVSS plutôt qu'un système d'homologation de type. Une pièce portant une marque E n'est pas automatiquement conforme aux États-Unis. Demandez à quelle norme le fournisseur est certifié."
-  - q: "Quelles certifications dois-je demander lors d'une première commande après-vente ?"
+  - q: "Quelle est la différence entre l’IATF 16949 et l’ISO 9001 ?"
+    a: "ISO 9001 est une norme générale de gestion de la qualité pour toute industrie. L’IATF 16949 s’appuie sur elle avec des exigences spécifiques à l’automobile. Aucune des deux ne certifie un produit ; les deux décrivent comment une usine gère la qualité."
+  - q: "La norme IATF 16949 est-elle obligatoire pour les pièces automobiles de rechange ?"
+    a: "Pas généralement. C’est effectivement exigé pour les fournisseurs de niveau 1 des constructeurs automobiles. Pour les pièces de rechange pures, c’est volontaire, bien que certains acheteurs l’exigent. Les contrats clients et les manuels des fournisseurs décident."
+  - q: "Un certificat IATF 16949 signifie-t-il que les pièces sont bonnes ?"
+    a: "Non. Cela signifie que l’usine applique un système de qualité automobile documenté. Vous avez toujours besoin de preuves au niveau du produit telles que ECE R90 pour les plaquettes de frein, un rapport dimensionnel ou PPAP pour une pièce spécifique."
+  - q: "Comment vérifier un certificat IATF 16949 ?"
+    a: "Utilisez le contrôle de validité du certificat IATF, confirmez que l’organisme émetteur est sous contrat avec l’IATF et vérifiez que le champ d’application couvre le site de fabrication réel. Un certificat délivré au siège social ne couvre pas l’usine d’une autre ville."
+  - q: "Qu’est-ce que l’ECE R90 et quelles pièces en ont besoin ?"
+    a: "ECE R90 est une réglementation de l’ONU pour les pièces de rechange à friction de frein vendues en Europe. Les tests comparent les performances avec la pièce d’origine, y compris les performances à froid, la sensibilité à la vitesse, l’évanouissement et la récupération, la compressibilité et la résistance au cisaillement."
+  - q: "Quelle est la différence entre ECE R90 et E-mark ?"
+    a: "Le R90 s’applique aux pièces de friction des freins. Une marque E en vertu d’un règlement de l’ONU s’applique à d’autres catégories telles que l’éclairage. Le numéro du règlement est important ; une marque pour une catégorie n’est pas transférée à une autre."
+  - q: "Qu’est-ce qui a changé avec la certification CCC en 2026 ?"
+    a: "L’annonce SAMR 57 a fait passer sept catégories de pièces automobiles de l’auto-déclaration à la certification par un tiers. Les candidatures ont été ouvertes le 1er juillet 2026, la conversion est due avant le 31 décembre 2026 et le certificat et la marque deviennent obligatoires le 1er janvier 2027."
+  - q: "Les pièces automobiles doivent-elles être approuvées par le DOT aux États-Unis ?"
+    a: "Les États-Unis utilisent généralement l’autocertification du fabricant selon la FMVSS plutôt qu’un système d’homologation de type. Une pièce portant une marque E n’est pas automatiquement conforme aux États-Unis. Demandez à quelle norme le fournisseur est certifié."
+  - q: "Quelles certifications dois-je demander lors d’une première commande après-vente ?"
     a: "Commencez par les règles du marché pour la pièce spécifique. Demandez la norme IATF 16949 ou ISO 9001 comme signal système, le certificat de produit correspondant à la destination et un exemple de rapport de test. Vérifiez chaque document avant le paiement."
 ---
 
@@ -48,7 +48,7 @@ Les deux sont indépendants. Une usine bénéficiant d’une certification syst�
 
 Les fournisseurs répertorient chaque certificat sur une page, dans une seule police, avec un mur de logos. Rien sur cette page ne vous indique quel document couvre quoi. Un acheteur qui demande « êtes-vous certifié » obtient un oui, et le oui est vrai mais inutile.
 
-Posez plutôt deux questions distinctes. Quel système qualité couvre ce site de fabrication ? Et quelle approbation de produit couvre ce numéro de pièce pour mon marché ? Les réponses proviennent de différents documents et de différentes instances.
+Posez plutôt deux questions distinctes. Quel système qualité couvre ce site de fabrication ? Et quelle approbation de produit couvre ce numéro de pièce pour mon marché ? Les réponses proviennent de différents documents et de différentes instances.
 
 ## Certificats de système qualité : ISO 9001 et IATF 16949
 
@@ -56,12 +56,12 @@ ISO 9001 est la norme générale de gestion de la qualité. N’importe quelle i
 
 | | Norme ISO 9001 | IATF16949 |
 |---|---|---|
-| Alcance | Qualquer industrie | Wartungs- und Produktionskosten für Kraftfahrzeuge. |
-| Grundvoraussetzung | Ninguno | La norme ISO 9001 doit être respectée. |
-| Étude historique de l'entwicklung | Nicht erforderlich | 12 mois après la qualification, ou une carte de conformité pour le moment |
-| Tournée par l'Auditorium | 3 ans d'attente | 3 ans plus d'entretien |
-| Expédition pour | Qu'importe un organisme accrédité | Einige Zertifizierungsorganismen wurden von der IATF abgelehnt |
-| Kubiertas | Système de Verwaltungs | Le système fournit des services plus spécialisés pour l'industrie automobile |
+| Périmètre | Tout secteur | Production automobile et pièces de service |
+| Prérequis | Aucun | ISO 9001 doit être en place |
+| Historique qualité | Non requis | 12 mois de données qualité, ou lettre de conformité si l'usine est plus récente |
+| Cycle d'audit | 3 ans plus audits de surveillance | 3 ans plus surveillance annuelle |
+| Délivré par | Tout organisme accrédité | Uniquement les organismes mandatés par l'IATF |
+| Couvre | Système de management | Système plus exigences propres à l'automobile |
 
 ### La règle des 12 mois qui fait trébucher les nouvelles usines
 
@@ -77,7 +77,7 @@ Un certificat PDF est facile à modifier, et c'est l'étape de tout guide de con
 
 1. **Recherchez le contrôle de validité du certificat IATF** sur le site Web de l'IATF. La base de données fait autorité, pas le PDF.
 2. **Confirmez que l'organisme de certification** apparaît sur la liste des sous-traitants de l'IATF. Un certificat d'un organisme non répertorié est une décoration.
-3. **Lisez le périmètre.** Il doit nommer le site de fabrication réel et le périmètre du produit. "Bureau de vente" ou "siège social" dans le champ d'application est un signal d'alarme lorsque les marchandises proviennent d'une usine située dans une autre ville.
+3. **Lisez le périmètre.** Il doit nommer le site de fabrication réel et le périmètre du produit. « Bureau de vente » ou « siège social » dans le champ d'application est un signal d'alarme lorsque les marchandises proviennent d'une usine située dans une autre ville.
 4. **Vérifiez les dates d'expiration et de surveillance.** Un certificat suspendu pour un audit manqué semble toujours valide sur le PDF.
 
 ### Le piège spécifique au site
@@ -96,10 +96,10 @@ L'approbation des produits est spécifique au marché, et c'est là que se produ
 
 | Marché | Structure | Pièces typiques cubiertas | Naturaleza |
 |---|---|---|---|
-| Union européenne | Vorschriften ECE von ONU, Marke E | Freiluftreibung (R90), Beleuchtung (R112, R148), Spiegel, Kristalle | Homologation des types par un technicien |
-| États-Unis | FMVSS, certification automatique | Beleuchtung, Freilicht, Neumatik, Vidéos, Asiatique. | Der zertifizierte Hersteller wurde von der Agentur abgeholt |
-| Porzellan | CCC | Sicherheitskristalle, Sicherheitsringe, Beleuchtung, Spiegel, Reposacabezas, Tacógrafos, Refletiva-Sinalisierung | Certification Terceros, base de données sur le catalogue |
-| Golfo, Russie, Brésil | OSG, CAO, INMETRO | Autres catégories de véhicules | Homologation Régionale |
+| Union européenne | Règlements ECE de l'ONU, marque E | Friction de frein (R90), éclairage (R112, R148), rétroviseurs, vitrage | Homologation par un service technique |
+| États-Unis | FMVSS, autocertification | Éclairage, freins, pneumatiques, vitrage, sièges | Le constructeur certifie, l'agence contrôle |
+| Chine | CCC | Vitrage de sécurité, ceintures, éclairage, rétroviseurs, appuis-tête, tachygraphes, marquage réfléchissant | Certification par un tiers, catalogue |
+| Golfe, Russie, Brésil | GSO, EAC, INMETRO | Grandes catégories de véhicules | Homologation régionale |
 
 ### La règle qui décide de tout
 
@@ -115,12 +115,12 @@ Ces deux-là sont utilisés comme synonymes. Ce n’est pas le cas.
 
 **Une marque E** est un marquage selon la réglementation de l'ONU qui s'applique à un composant. L'éclairage est le cas le plus courant, aux côtés des miroirs, des vitres et des ceintures de sécurité. La marque porte le numéro de réglementation et le pays qui a accordé l'approbation.
 
-| | CEPE R90 | Marca E (außerhalb der Vorschriften) |
+| | ECE R90 | Marque E (autres réglementations) |
 |---|---|---|
-| Bitte bewerben Sie sich a | Pastilhas et Forros de Freeo | Beleuchtung, Spiegel, Vidéos, Cinturões et bien plus encore. |
-| Rota de oorgamiento | Testez les services techniques de Peça OE. | Homologation par un Teil einer nationalen Behörde |
-| Classement | Le numéro générique doit être attribué au produit jusqu'à l'emballage. | Il y a un numéro dans un quartier, qui est régulièrement à l'ordre du jour. |
-| ¿Transferível zu anderen Teilen? | Nicht mit genehmigten Varianten verbunden | Non, lié au type homologué |
+| S'applique à | Plaquettes et garnitures de frein | Éclairage, rétroviseurs, vitrage, ceintures et plus |
+| Voie d'octroi | Essais par un service technique par rapport à la pièce OE | Homologation par une autorité nationale |
+| Marquage | Numéro d'homologation sur la pièce ou l'emballage | E et un numéro dans un cercle, avec le règlement |
+| Transposable à d'autres pièces ? | Non, lié aux variantes homologuées | Non, lié au type homologué |
 
 ### Le certificat qui est réel mais ne couvre pas votre part
 
@@ -159,15 +159,15 @@ Cela vous transfère le travail. Une lampe vendue comme conforme doit porter le 
 
 ### Trois hypothèses qui échouent
 
-- **"Il porte une marque E, il est donc conforme à la loi américaine."** Ce n'est pas le cas. Norme différente, test différent, marquage différent.
-- **"L'usine a déclaré qu'elle était approuvée par le DOT."** Il n'y a aucun certificat d'approbation à détenir. Il existe une autocertification et un marquage. Demandez le rapport de test derrière.
-- **"Amazon ou une place de marché a accepté l'annonce, elle est donc conforme."** Les annonces ne constituent pas des approbations.
+- **« Il porte une marque E, il est donc conforme à la loi américaine. »** Ce n'est pas le cas. Norme différente, test différent, marquage différent.
+- **« L'usine a déclaré qu'elle était approuvée par le DOT. »** Il n'y a aucun certificat d'approbation à détenir. Il existe une autocertification et un marquage. Demandez le rapport de test derrière.
+- **« Amazon ou une place de marché a accepté l'annonce, elle est donc conforme. »** Les annonces ne constituent pas des approbations.
 
 Pour une commande à destination des États-Unis, posez une question directe : à quelle norme FMVSS cette pièce prétend-elle répondre et qui a signé le rapport de test. Un fournisseur qui ne peut pas répondre n’a pas effectué le travail et la responsabilité incombe à l’importateur officiel. Notre note sur les [différences entre les pièces d'origine, d'origine et de rechange](https://pepveri.com/fr/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-oem-vin-genuine-aftermarket-parts-difference/) est utile ici, car la « qualité OEM » est une expression marketing et non un statut de conformité.
 
 ## La certification n'est pas une approbation : PPAP, audit et montage par une seconde partie
 
-Même une pièce entièrement certifiée peut tomber en panne sur la ligne. La certification est le ticket d’entrée ; l’approbation de la fourniture est une porte distincte.
+Même une pièce entièrement certifiée peut tomber en panne sur la ligne. La certification est le ticket d’entrée ; l’approbation de la fourniture est une porte distincte.
 
 **PPAP** est le processus d'approbation des pièces de production utilisé tout au long de la chaîne d'approvisionnement automobile. Le fournisseur soumet un ensemble : résultats dimensionnels, tests de matériaux et de performances, flux de processus, plan de contrôle, analyse des modes de défaillance, études du système de mesure et un échantillon d'un cycle de production. Le client signe un mandat de soumission de pièces. C'est ce mandat, et non le certificat, qui vous permet de libérer du volume.
 
@@ -185,19 +185,19 @@ Parcourez les colonnes. La colonne de droite est la seule qui termine une discus
 
 | Parte et marché | Demande d'avocat | Ce document est écrit par votre test |
 |---|---|---|
-| Pastilhas de freio, UE | CEPE R90 | L'analyse des produits génétiques, ainsi que les variantes de votre chien, sont liées à l'emballage prévu à cet effet. |
-| Beleuchtung, UE | Marke E Baixo R112 ou R148 | Genehmigung durch die Nummer der Regulierungsbehörde und des Landes |
-| Beleuchtung oder Sicherheitsglas, Chine | CCC | Certifié dans le catalogue CCC, fin 2027. |
-| Beleuchtung ou Neumatik, EE. UU. | Certification automatique FMVSS | Veuillez vous informer si vous êtes au Marke DOT ou AS Benötigen |
-| Qu'importe quelle part, qu'importe quel marché | ISO 9001 ou IATF 16949 | Eingetragen sur la base des dates de l'IATF, pour l'organisation locale, sind |
-| Pieza nueva, quel que soit le marché. | PPAP ou premier Hersteller | Bestellen Sie a Firmenpräsentation mit weiteren Informationen. |
-| j'ai demandé à Wiederholen | Prozessauditorien | Letztes Jahr VDA 6.3 ou Auditoriumsbeziehung |
+| Plaquettes de frein, UE | ECE R90 | Numéro d'homologation citant vos variantes de pièce, imprimé sur la boîte |
+| Éclairage, UE | Marque E selon R112 ou R148 | Homologation avec numéro de règlement et pays d'octroi |
+| Éclairage ou vitrage de sécurité, Chine | CCC | Certificat au catalogue CCC, valable à partir de 2027 |
+| Éclairage ou pneumatiques, US | Autocertification FMVSS | Rapport d'essai avec marquage DOT ou AS requis |
+| Toute pièce, tout marché | ISO 9001 ou IATF 16949 | Inscription dans la base IATF mentionnant le site de production |
+| Pièce neuve, tout marché | PPAP ou première pièce | Dossier de soumission signé avec rapport dimensionnel |
+| Commande répétée | Audit de procédé | Dernier rapport VDA 6.3 ou audit de second rang |
 
 ### Cinq questions qui mettent fin à la plupart des arguments de conformité
 
 1. Quelle réglementation couvre ce numéro de pièce sur mon marché ?
 2. Quel est le numéro d'homologation et le document nomme-t-il cette variante ?
-3. Quel site de fabrication le certificat système couvre-t-il et est-ce le site qui expédie ma commande ?
+3. Quel site de fabrication le certificat système couvre-t-il et est-ce le site qui expédie ma commande ?
 4. Qui a signé le rapport de test et puis-je voir la version complète plutôt qu'une page de résumé ?
 5. Quels numéros de lot relient mon envoi au lot testé ?
 
@@ -210,65 +210,65 @@ Conservez un dossier de conformité par pièce : certificat, approbation, rappo
 ## Foire aux questions
 
 <details>
-<summary><strong>1. Quelle est la différence entre IATF 16949 et ISO 9001 ?</strong></summary>
+<summary><strong>1. Quelle est la différence entre l’IATF 16949 et l’ISO 9001 ?</strong></summary>
 
-ISO 9001 est une norme générale de gestion de la qualité pour toute industrie. L'IATF 16949 s'appuie sur des exigences spécifiques à l'automobile. Ni l’un ni l’autre ne certifie un produit ; les deux décrivent comment une usine gère la qualité.
+ISO 9001 est une norme générale de gestion de la qualité pour toute industrie. L’IATF 16949 s’appuie sur elle avec des exigences spécifiques à l’automobile. Aucune des deux ne certifie un produit ; les deux décrivent comment une usine gère la qualité.
 
 </details>
 
 <details>
 <summary><strong>2. La norme IATF 16949 est-elle obligatoire pour les pièces automobiles de rechange ?</strong></summary>
 
-Pas habituellement. Il est effectivement requis pour les fournisseurs de niveau 1 des constructeurs automobiles. Pour les pièces de rechange pures, c'est volontaire, bien que certains acheteurs l'exigent. Les contrats clients et les manuels des fournisseurs décident.
+Pas généralement. C’est effectivement exigé pour les fournisseurs de niveau 1 des constructeurs automobiles. Pour les pièces de rechange pures, c’est volontaire, bien que certains acheteurs l’exigent. Les contrats clients et les manuels des fournisseurs décident.
 
 </details>
 
 <details>
 <summary><strong>3. Un certificat IATF 16949 signifie-t-il que les pièces sont bonnes ?</strong></summary>
 
-Non, cela signifie que l’usine applique un système de qualité automobile documenté. Vous avez toujours besoin de preuves au niveau du produit telles que ECE R90 pour les plaquettes de frein, d'un rapport dimensionnel ou d'un PPAP pour une pièce spécifique.
+Non. Cela signifie que l’usine applique un système de qualité automobile documenté. Vous avez toujours besoin de preuves au niveau du produit telles que ECE R90 pour les plaquettes de frein, un rapport dimensionnel ou PPAP pour une pièce spécifique.
 
 </details>
 
 <details>
-<summary><strong>4. Comment vérifier un certificat IATF 16949 ?</strong></summary>
+<summary><strong>4. Comment vérifier un certificat IATF 16949 ?</strong></summary>
 
-Utilisez le contrôle de validité du certificat IATF, confirmez que l'organisme émetteur est sous contrat avec l'IATF et vérifiez que le champ d'application couvre le site de fabrication réel. Un certificat délivré au siège social ne couvre pas l'usine d'une autre ville.
-
-</details>
-
-<details>
-<summary><strong>5. Qu'est-ce que la norme ECE R90 et quelles pièces en ont besoin ?</strong></summary>
-
-ECE R90 est une réglementation UN pour les pièces de rechange de friction de frein vendues en Europe. Les tests comparent les performances avec la pièce d'origine, y compris les performances à froid, la sensibilité à la vitesse, la décoloration et la récupération, la compressibilité et la résistance au cisaillement.
+Utilisez le contrôle de validité du certificat IATF, confirmez que l’organisme émetteur est sous contrat avec l’IATF et vérifiez que le champ d’application couvre le site de fabrication réel. Un certificat délivré au siège social ne couvre pas l’usine d’une autre ville.
 
 </details>
 
 <details>
-<summary><strong>6. Quelle est la différence entre ECE R90 et E-mark ?</strong></summary>
+<summary><strong>5. Qu’est-ce que l’ECE R90 et quelles pièces en ont besoin ?</strong></summary>
 
-R90 s'applique aux pièces de friction de frein. Une marque E en vertu d'un règlement de l'ONU s'applique à d'autres catégories telles que l'éclairage. Le numéro du règlement est important ; une note pour une catégorie ne se transfère pas à une autre.
+ECE R90 est une réglementation de l’ONU pour les pièces de rechange à friction de frein vendues en Europe. Les tests comparent les performances avec la pièce d’origine, y compris les performances à froid, la sensibilité à la vitesse, l’évanouissement et la récupération, la compressibilité et la résistance au cisaillement.
 
 </details>
 
 <details>
-<summary><strong>7. Qu'est-ce qui a changé avec la certification CCC en 2026 ?</strong></summary>
+<summary><strong>6. Quelle est la différence entre ECE R90 et E-mark ?</strong></summary>
 
-L'annonce SAMR 57 a fait passer sept catégories de pièces automobiles de l'auto-déclaration à la certification par un tiers. Les candidatures ont été ouvertes le 1er juillet 2026, la conversion doit être effectuée avant le 31 décembre 2026 et le certificat et la marque deviennent obligatoires le 1er janvier 2027.
+Le R90 s’applique aux pièces de friction des freins. Une marque E en vertu d’un règlement de l’ONU s’applique à d’autres catégories telles que l’éclairage. Le numéro du règlement est important ; une marque pour une catégorie n’est pas transférée à une autre.
+
+</details>
+
+<details>
+<summary><strong>7. Qu’est-ce qui a changé avec la certification CCC en 2026 ?</strong></summary>
+
+L’annonce SAMR 57 a fait passer sept catégories de pièces automobiles de l’auto-déclaration à la certification par un tiers. Les candidatures ont été ouvertes le 1er juillet 2026, la conversion est due avant le 31 décembre 2026 et le certificat et la marque deviennent obligatoires le 1er janvier 2027.
 
 </details>
 
 <details>
 <summary><strong>8. Les pièces automobiles doivent-elles être approuvées par le DOT aux États-Unis ?</strong></summary>
 
-Les États-Unis utilisent généralement l'autocertification du fabricant par rapport à la FMVSS plutôt qu'un système d'approbation de type. Une pièce portant une marque E n'est pas automatiquement conforme aux États-Unis. Demandez à quelle norme le fournisseur est certifié.
+Les États-Unis utilisent généralement l’autocertification du fabricant selon la FMVSS plutôt qu’un système d’homologation de type. Une pièce portant une marque E n’est pas automatiquement conforme aux États-Unis. Demandez à quelle norme le fournisseur est certifié.
 
 </details>
 
 <details>
-<summary><strong>9. Quelles certifications dois-je demander lors d'une première commande après-vente ?</strong></summary>
+<summary><strong>9. Quelles certifications dois-je demander lors d’une première commande après-vente ?</strong></summary>
 
-Commencez par les règles du marché pour la pièce spécifique. Demandez IATF 16949 ou ISO 9001 comme signal système, le certificat de produit correspondant à la destination et un exemple de rapport de test. Vérifiez chaque document avant le paiement.
+Commencez par les règles du marché pour la pièce spécifique. Demandez la norme IATF 16949 ou ISO 9001 comme signal système, le certificat de produit correspondant à la destination et un exemple de rapport de test. Vérifiez chaque document avant le paiement.
 
 </details>
 

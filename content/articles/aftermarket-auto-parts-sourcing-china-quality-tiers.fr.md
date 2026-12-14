@@ -1,7 +1,7 @@
 ---
-title: "Approvisionnement en pièces détachées automobiles en provenance de Chine : niveaux de qualité et erreurs courantes"
-description: "Comprenez les quatre niveaux de qualité des pièces automobiles de rechange en Chine, comment vérifier chacun avec des preuves réelles, quel niveau correspond à chaque pièce et les erreurs qui coûtent de l'argent aux acheteurs."
-lead: "Comprenez les quatre niveaux de qualité des pièces automobiles de rechange en Chine, comment vérifier chacun avec des preuves réelles, quel niveau correspond à chaque pièce et les erreurs qui coûtent de l'argent aux acheteurs."
+title: "Niveaux de qualité des pièces de rechange chine"
+description: "Les quatre niveaux de qualité des pièces de rechange en Chine : équivalent OE, après-vente premium, standard et copie. Preuves à demander et risques."
+lead: "Les quatre niveaux de qualité des pièces de rechange en Chine : équivalent OE, après-vente premium, standard et copie. Preuves à demander et risques."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Bases de l’approvisionnement en pièces automobiles en Chine"
@@ -10,23 +10,23 @@ weight: 30
 date: "2026-12-11"
 draft: false
 faqs:
-  - q: "Quels sont les niveaux de qualité des pièces automobiles de rechange ?"
-    a: "La plupart des marchés sont classés en quatre niveaux : équivalents OEM ou OES, marché secondaire haut de gamme, standard ou économique et copies en marque blanche. Ils peuvent sembler identiques dans un catalogue. Ils diffèrent par les matériaux, les tests, la traçabilité et le prix. Demandez quel niveau couvre un devis avant de comparer les chiffres."
-  - q: "Le marché secondaire est-il la même que la qualité OEM ?"
-    a: "Non. Le marché secondaire est un canal, pas un niveau. Il comprend d'anciens fournisseurs de niveau 1 et de petits ateliers sans certification. Certaines pièces de rechange correspondent ou battent l'original. D'autres échouent prématurément. C'est le niveau et le fournisseur qui décident, pas le mot marché secondaire."
-  - q: "Que signifie l'équivalent OEM ?"
-    a: "Il s'agit d'une pièce fabriquée selon les spécifications d'origine, souvent par le même fournisseur, mais vendue sans la marque du constructeur automobile. Elle coûte généralement 30 à 60 % de moins que la pièce du concessionnaire. Vérifiez le numéro de référence et les données de test plutôt que de vous fier à l'étiquette."
-  - q: "Quelle certification les plaquettes de frein du marché secondaire devraient-elles avoir ?"
-    a: "En Europe et sur de nombreux marchés du CCG, la norme ECE R90 s'applique aux garnitures de frein de remplacement. Le marquage doit se trouver sur la plaque d'appui, pas seulement sur la boîte. Demandez le coefficient de frottement et un rapport de test intégré. Un certificat sur le mur ne constitue pas une preuve pour une pièce spécifique."
-  - q: "Comment puis-je vérifier la qualité des pièces de rechange en Chine ?"
-    a: "Demandez le site de production, la qualité du matériau, le plan d'inspection et les enregistrements de lots. Pour les freins, demandez le R90 et un rapport dynamométrique. Pour les bras de commande, demandez le composé de bague et la dureté. Testez ensuite un échantillon payant avant d'approuver la production."
-  - q: "Pourquoi deux fournisseurs proposent-ils des prix très différents pour la même pièce ?"
-    a: "Ils proposent souvent différents niveaux. Un prix peut couvrir une pièce d'un fournisseur d'origine avec des tests et une garantie. Un autre peut être une copie sans marque sans rapport de test. Comparez le matériau, la portée de l'inspection, l'emballage, la garantie et le délai de livraison sur la même spécification."
-  - q: "« Les pièces automobiles en marque blanche sont-elles sûres ?"
-    a: "Ils peuvent convenir pour les garnitures ou les éléments intérieurs non critiques. Évitez-les pour les freins, la direction, les airbags et les pièces de gestion du moteur. Sans fabricant nommé et sans dossiers de lots, il n'y a personne pour être tenu responsable en cas de panne d'une pièce."
-  - q: "Quel niveau de rechange convient à une flotte ou à un atelier ?"
-    a: "La plupart des ateliers utilisent des pièces de rechange haut de gamme pour les articles d'usure et des équivalents OEM pour la sécurité et l'électronique. Les pièces économiques conviennent aux véhicules à faible kilométrage ou à courte durée de vie. Établissez une règle de niveau par catégorie de pièces et écrivez-la dans vos bons de commande."
-  - q: "Un certificat IATF 16949 prouve-t-il qu'une pièce de rechange est bonne ?"
+  - q: "Quels sont les niveaux de qualité des pièces automobiles de rechange ?"
+    a: "La plupart des marchés sont classés en quatre niveaux : équivalents OEM ou OES, marché secondaire haut de gamme, standard ou économique et copies en marque blanche. Ils peuvent sembler identiques dans un catalogue. Ils diffèrent par les matériaux, les tests, la traçabilité et le prix. Demandez quel niveau couvre un devis avant de comparer les chiffres."
+  - q: "Le marché secondaire est-il la même que la qualité OEM ?"
+    a: "Non. Le marché secondaire est un canal, pas un niveau. Il comprend d’anciens fournisseurs de niveau 1 et de petits ateliers sans certification. Certaines pièces de rechange correspondent ou battent l’original. D’autres échouent prématurément. C’est le niveau et le fournisseur qui décident, pas le mot marché secondaire."
+  - q: "Que signifie l’équivalent OEM ?"
+    a: "Il s’agit d’une pièce fabriquée selon les spécifications d’origine, souvent par le même fournisseur, mais vendue sans la marque du constructeur automobile. Elle coûte généralement 30 à 60 % de moins que la pièce du concessionnaire. Vérifiez le numéro de référence et les données de test plutôt que de vous fier à l’étiquette."
+  - q: "Quelle certification les plaquettes de frein du marché secondaire devraient-elles avoir ?"
+    a: "En Europe et sur de nombreux marchés du CCG, la norme ECE R90 s’applique aux garnitures de frein de remplacement. Le marquage doit se trouver sur la plaque d’appui, pas seulement sur la boîte. Demandez le coefficient de frottement et un rapport de test intégré. Un certificat sur le mur ne constitue pas une preuve pour une pièce spécifique."
+  - q: "Comment puis-je vérifier la qualité des pièces de rechange en Chine ?"
+    a: "Demandez le site de production, la qualité du matériau, le plan d’inspection et les enregistrements de lots. Pour les freins, demandez le R90 et un rapport dynamométrique. Pour les bras de commande, demandez le composé de bague et la dureté. Testez ensuite un échantillon payant avant d’approuver la production."
+  - q: "Pourquoi deux fournisseurs proposent-ils des prix très différents pour la même pièce ?"
+    a: "Ils proposent souvent différents niveaux. Un prix peut couvrir une pièce d’un fournisseur d’origine avec des tests et une garantie. Un autre peut être une copie sans marque sans rapport de test. Comparez le matériau, la portée de l’inspection, l’emballage, la garantie et le délai de livraison sur la même spécification."
+  - q: "Les pièces automobiles en marque blanche sont-elles sûres ?"
+    a: "Ils peuvent convenir pour les garnitures ou les éléments intérieurs non critiques. Évitez-les pour les freins, la direction, les airbags et les pièces de gestion du moteur. Sans fabricant nommé et sans dossiers de lots, il n’y a personne pour être tenu responsable en cas de panne d’une pièce."
+  - q: "Quel niveau de rechange convient à une flotte ou à un atelier ?"
+    a: "La plupart des ateliers utilisent des pièces de rechange haut de gamme pour les articles d’usure et des équivalents OEM pour la sécurité et l’électronique. Les pièces économiques conviennent aux véhicules à faible kilométrage ou à courte durée de vie. Établissez une règle de niveau par catégorie de pièces et écrivez-la dans vos bons de commande."
+  - q: "Un certificat IATF 16949 prouve-t-il qu’une pièce de rechange est bonne ?"
     a: "Non. Il certifie un système de gestion de la qualité sur un site et un périmètre définis. Vérifiez que le site est celui qui fabrique votre pièce et que le périmètre le couvre. Demandez ensuite les rapports de tests et les enregistrements de lots spécifiques à votre commande."
 ---
 
@@ -54,12 +54,12 @@ Une économie de 0,50 $ sur un rotor semble minime. Pour 10 000 unités, c'est d
 
 Utilisez ce tableau pour établir un devis avant de juger son prix. L'indice utilise la partie concessionnaire comme 100.
 
-| Niveau | o que é | Index des prix | Tente solliciter | Le meilleur pour | Régisseur Riesgo |
+| Niveau | Définition | Indice de prix | Preuve à demander | Idéal pour | Risque principal |
 |---|---|---|---|---|---|
-| 1. Trouver un OEM/OES | Hergestellt von OE-Verkäufer gemäß den Originalspézifikationen, Markenrecht. | 45-70 | Code de vérification, éclairage public, IATF 16949, votre site Web | Pièces de sécurité électronique. | Der Täter könnte nur wenige andere Möglichkeiten bieten |
-| 2. Marché de repuestos premium | Marken unabhängig davon, ob sie den OE-Spezifikationen entsprechen or übertroffen werden | 25-50 | Markenhinweise, Testbericht, Garantie. | Suspensão, bombas, peças de desgaste. | Qualité idéale pour tous les produits |
-| 3. Padrão/Wirtschaft | Construisez un prix d'excellence en matière de formation avec une tolérance globale | 15-35 | Grundlegende Abmessungen und Materialspézifikationen. | Carros Elegantes e de Baixa Quilometragem | Vida corta, prefeito tasa de fallas |
-| 4. Étiquette blanche/copie | Bescheinigung sur le marché, gebrochen ou neu | 8-25 | Im Großen und Ganzen nichts | Es gibt keine Kritiker von Kosmetika | Sans tracassibilité, exposition sûre |
+| 1. Équivalent OEM / OES | Fabricant OE produisant selon la spécification d'origine, sous sa propre marque | 45–70 | Code fournisseur, plan, IATF 16949 sur le site | Pièces de sécurité, électronique | Le fournisseur peut produire une gamme après-vente différente |
+| 2. Aftermarket premium | Marque indépendante respectant ou dépassant la spécification OE | 25–50 | Données constructeur, rapport d'essai, garantie | Suspension, pompes, pièces d'usure | Qualité inégale d'une gamme à l'autre |
+| 3. Standard / économique | Conçu pour un prix cible, tolérances élargies | 15–35 | Cotes de base, spécification matière | Garnitures, véhicules peu kilométrés | Durée de vie courte, taux de panne plus élevé |
+| 4. Marque blanche / copie | Sans marque, certification faible ou absente | 8–25 | Généralement aucune | Uniquement des éléments esthétiques non critiques | Aucune traçabilité, exposition en cas d'incident |
 
 ### Niveau 1 — équivalent OEM/OES
 
@@ -104,14 +104,14 @@ Pour des contrôles plus approfondis sur le fournisseur à l'origine de la récl
 
 Ne définissez jamais un seul niveau pour l’ensemble du catalogue. Définissez une règle par famille de pièces.
 
-| L'histoire de la famille | niveau sensuel | Razão |
+| Famille de pièces | Niveau sensible | Raison |
 |---|---|---|
-| Frenos, Richtung, Airbags. | Objet 1 | Le client du fracasso supera avec le crescimento de l'horreur |
-| Capteurs de moteur, de spule et de modules. | Objet 1 | Problème de fonctionnement et de prise en charge de l'utilisation ou de l'automobile |
-| Braços de controle, bombas de agua, arrancadores. | Objet 2 | Weniger Markenzeichen ou Originalausrüstung |
-| Filtres, Limpiaparabrisas, Bombillas. | Objets 2 ou 3 | Artigos de courte durée, pouco em jogo |
-| Molduras Innenräume, Carcaças de Espelho | Objets 3 ou 4 | Ein Blick ist das Wichtigste, was Sie tun müssen |
-| Wiederaufbereitete Teile | Un spécialiste choisi | Die Qualität wird zentral beurteilt, da vorläufig über das Ergebnis entschieden wird |
+| Freins, direction, airbags | Niveau 1 | Le coût d’une défaillance dépasse largement l’économie |
+| Capteurs moteur, bobines, modules | Niveau 1 | Dérive et problèmes de connecteurs qui immobilisent le véhicule |
+| Bras de suspension, pompes à eau, démarreurs | Niveau 2 | Les bonnes marques égalent ou dépassent l’OE |
+| Filtres, essuie-glaces, ampoules | Niveau 2 ou 3 | Pièces à courte durée de vie, faible enjeu |
+| Garnitures intérieures, caches de rétroviseur | Niveau 3 ou 4 | L'apparence compte plus que l'ingénierie |
+| Ensembles reconditionnés | Spécialiste vérifié | La qualité du noyau et les essais déterminent le résultat |
 
 Écrivez la règle dans votre bon de commande. Un fournisseur qui doit proposer un niveau 1 pour les freins ne peut pas tranquillement envoyer un niveau 3. Une matrice comme celle-ci est le moyen le plus rapide de rendre prévisible l'approvisionnement en pièces automobiles de rechange en provenance de Chine. Vous décidez du niveau avant les devis du fournisseur. Le fournisseur est alors en concurrence sur les prix dans la qualité que vous avez choisie, et non sur le peu qu'il peut investir dans la pièce.
 
@@ -134,11 +134,11 @@ Ces erreurs apparaissent encore et encore. Chacun est évitable.
 1. **À la recherche du prix le plus bas.** Une cotation 30 % inférieure au marché signifie généralement un matériau inférieur, des tests sautés ou un commerçant se faisant passer pour une usine. Demandez d'où viennent les économies.
 2. **Traiter un certificat comme preuve de la pièce.** IATF 16949 couvre un site et un périmètre. Il n'approuve pas une seule plaquette de frein. Vérifiez le site et le produit.
 3. **Utilisation abusive de la norme ECE R90.** La règle s'applique à des pièces de freinage de remplacement spécifiques sur des marchés spécifiques. Confirmez le composant exact avant de l’exiger ou de l’accepter.
-4. **Commande par nom de pièce.** Deux "bras de commande avant" peuvent différer selon la génération, le moteur et l'essieu. Envoyez le numéro OE, le marché et les photos.
+4. **Commande par nom de pièce.** Deux « bras de commande avant » peuvent différer selon la génération, le moteur et l'essieu. Envoyez le numéro OE, le marché et les photos.
 5. **Sauter les échantillons.** Un envoi en vrac qui ne convient pas ne peut pas être retourné de manière économique. Installez d'abord un échantillon sur la vraie voiture.
 6. **Ignorer l'emballage.** Des cartons fragiles et des codes-barres erronés provoquent des dommages et un rejet au détail. Convenez des spécifications du carton et des étiquettes avant la production.
 7. **Oublier le coût au débarquement.** Le fret, les droits de douane, les frais portuaires et le transport intérieur ajoutent 15 à 25 % au prix FOB. Construisez le coût total avant de comparer les devis.
-8. **Accepter "identique à l'échantillon" par écrit uniquement.** Dérives de production. La cinquième course d'une usine peut différer de la première. Exiger des enregistrements de lots et une inspection finale.
+8. **Accepter « identique à l'échantillon » par écrit uniquement.** Dérives de production. La cinquième course d'une usine peut différer de la première. Exiger des enregistrements de lots et une inspection finale.
 
 Un atelier indépendant du Midwest exploitait une Camry 2020 avec un alternateur défectueux, des plaquettes usées et un compresseur bruyant. Le concessionnaire voulait 485 $ pour l'alternateur. Une unité de rechange Denso coûte 265 $. Une unité remise à neuf approuvée coûte 175 $ avec une garantie de 24 mois. Le propriétaire du magasin a choisi l'unité de remplacement. Il n’a pas choisi la boîte la moins chère du rayon. Il a choisi un fournisseur connu avec un historique de tests.
 
@@ -146,7 +146,7 @@ Un atelier indépendant du Midwest exploitait une Camry 2020 avec un alternateur
 
 Un appel d'offres précis fait se révéler des vendeurs vagues. Copiez cette structure.
 
-- **Pièce et niveau :** "Jeu de plaquettes de frein avant, niveau équivalent OEM, ECE R90 requis"
+- **Pièce et niveau :** « Jeu de plaquettes de frein avant, niveau équivalent OEM, ECE R90 requis »
 - **Données du véhicule :** marque, modèle, année, code moteur, marché, date de production
 - **Référence :** numéro OE complet et toute référence croisée
 - **Position :** avant ou arrière, gauche ou droite, configuration des essieux
@@ -154,80 +154,80 @@ Un appel d'offres précis fait se révéler des vendeurs vagues. Copiez cette st
 - **Preuve :** qualité du matériau, rapport de test, enregistrements de lots, exemple de photo
 - **Conditions commerciales :** Incoterms, packaging, étiquette, garantie, délai
 
-Une usine répond avec des chiffres et une question. Un commerçant répond avec une liste de prix et "nous pouvons faire n'importe quelle qualité". Cette réponse est utile. Il vous indique à qui vous avez affaire.
+Une usine répond avec des chiffres et une question. Un commerçant répond avec une liste de prix et « nous pouvons faire n'importe quelle qualité ». Cette réponse est utile. Il vous indique à qui vous avez affaire.
 
 ## FAQ
 
-**1. Quels sont les niveaux de qualité des pièces automobiles de rechange ?**
+**1. Quels sont les niveaux de qualité des pièces automobiles de rechange ?**
 
 <details>
 <summary>Réponse</summary>
 
-La majeure partie du marché est divisée en quatre niveaux : équivalent OEM ou OES, marché secondaire haut de gamme, standard ou économique et copies en marque blanche. Ils peuvent paraître identiques dans un catalogue. Ils diffèrent par les matériaux, les tests, la traçabilité et le prix. Demandez quel niveau couvre un devis avant de comparer les chiffres.
+La plupart des marchés sont classés en quatre niveaux : équivalents OEM ou OES, marché secondaire haut de gamme, standard ou économique et copies en marque blanche. Ils peuvent sembler identiques dans un catalogue. Ils diffèrent par les matériaux, les tests, la traçabilité et le prix. Demandez quel niveau couvre un devis avant de comparer les chiffres.
 </details>
 
-**2. Le marché secondaire est-il la même que la qualité OEM ?**
+**2. Le marché secondaire est-il la même que la qualité OEM ?**
 
 <details>
 <summary>Réponse</summary>
 
-Non. Le marché secondaire est un canal, pas une qualité. Il comprend d'anciens fournisseurs de niveau 1 et de petits ateliers sans certification. Certaines pièces de rechange correspondent ou battent l'original. D’autres échouent tôt. C'est le niveau et le fournisseur qui décident, pas le mot aftermarket.
+Non. Le marché secondaire est un canal, pas un niveau. Il comprend d’anciens fournisseurs de niveau 1 et de petits ateliers sans certification. Certaines pièces de rechange correspondent ou battent l’original. D’autres échouent prématurément. C’est le niveau et le fournisseur qui décident, pas le mot marché secondaire.
 </details>
 
-**3. Que signifie l'équivalent OEM ?**
+**3. Que signifie l’équivalent OEM ?**
 
 <details>
 <summary>Réponse</summary>
 
-Il s'agit d'une pièce fabriquée selon les spécifications d'origine, souvent par le même fournisseur, mais vendue sans la marque du constructeur automobile. Cela coûte généralement 30 à 60 % de moins que la pièce du concessionnaire. Vérifiez le numéro de référence et les données de test plutôt que de vous fier à l'étiquette.
+Il s’agit d’une pièce fabriquée selon les spécifications d’origine, souvent par le même fournisseur, mais vendue sans la marque du constructeur automobile. Elle coûte généralement 30 à 60 % de moins que la pièce du concessionnaire. Vérifiez le numéro de référence et les données de test plutôt que de vous fier à l’étiquette.
 </details>
 
-**4. Quelle certification les plaquettes de frein du marché secondaire devraient-elles avoir ?**
+**4. Quelle certification les plaquettes de frein du marché secondaire devraient-elles avoir ?**
 
 <details>
 <summary>Réponse</summary>
 
-En Europe et sur de nombreux marchés du CCG, la norme ECE R90 s'applique aux garnitures de frein de remplacement. Le marquage doit figurer sur la plaque de support, et pas seulement sur la boîte. Demandez le coefficient de frottement et un rapport d'essai lité. Un certificat affiché au mur ne constitue pas une preuve pour une pièce spécifique.
+En Europe et sur de nombreux marchés du CCG, la norme ECE R90 s’applique aux garnitures de frein de remplacement. Le marquage doit se trouver sur la plaque d’appui, pas seulement sur la boîte. Demandez le coefficient de frottement et un rapport de test intégré. Un certificat sur le mur ne constitue pas une preuve pour une pièce spécifique.
 </details>
 
-**5. Comment puis-je vérifier la qualité des pièces de rechange en Chine ?**
+**5. Comment puis-je vérifier la qualité des pièces de rechange en Chine ?**
 
 <details>
 <summary>Réponse</summary>
 
-Demandez le site de production, la qualité du matériau, le plan d'inspection et les enregistrements de lots. Pour les freins, demander du R90 et un rapport dynamométrique. Pour les bras de commande, demandez le composé de bague et la dureté. Testez ensuite un échantillon payant avant d’approuver la production.
+Demandez le site de production, la qualité du matériau, le plan d’inspection et les enregistrements de lots. Pour les freins, demandez le R90 et un rapport dynamométrique. Pour les bras de commande, demandez le composé de bague et la dureté. Testez ensuite un échantillon payant avant d’approuver la production.
 </details>
 
-**6. Pourquoi deux fournisseurs proposent-ils des prix très différents pour la même pièce ?**
+**6. Pourquoi deux fournisseurs proposent-ils des prix très différents pour la même pièce ?**
 
 <details>
 <summary>Réponse</summary>
 
-Ils citent souvent différents niveaux. Un prix peut couvrir une pièce du fournisseur OE avec des tests et une garantie. Une autre peut être une copie sans marque, sans rapport de test. Comparez le matériau, la portée de l'inspection, l'emballage, la garantie et le délai de livraison sur la même spécification.
+Ils proposent souvent différents niveaux. Un prix peut couvrir une pièce d’un fournisseur d’origine avec des tests et une garantie. Un autre peut être une copie sans marque sans rapport de test. Comparez le matériau, la portée de l’inspection, l’emballage, la garantie et le délai de livraison sur la même spécification.
 </details>
 
-**7. « Les pièces automobiles en marque blanche sont-elles sûres ?**
+**7. Les pièces automobiles en marque blanche sont-elles sûres ?**
 
 <details>
 <summary>Réponse</summary>
 
-Ils peuvent convenir aux garnitures ou aux éléments intérieurs non critiques. Évitez-les pour les freins, la direction, les airbags et les pièces de gestion moteur. Sans fabricant nommé et sans enregistrements de lots, personne ne peut être tenu responsable en cas de défaillance d'une pièce.
+Ils peuvent convenir pour les garnitures ou les éléments intérieurs non critiques. Évitez-les pour les freins, la direction, les airbags et les pièces de gestion du moteur. Sans fabricant nommé et sans dossiers de lots, il n’y a personne pour être tenu responsable en cas de panne d’une pièce.
 </details>
 
-**8. Quel niveau de rechange convient à une flotte ou à un atelier ?**
+**8. Quel niveau de rechange convient à une flotte ou à un atelier ?**
 
 <details>
 <summary>Réponse</summary>
 
-La plupart des ateliers utilisent des pièces de rechange haut de gamme pour les articles d'usure et des équivalents OEM pour la sécurité et l'électronique. Les pièces économiques conviennent aux véhicules à faible kilométrage ou à courte durée de vie. Créez une règle de niveau par catégorie de pièce et écrivez-la dans vos bons de commande.
+La plupart des ateliers utilisent des pièces de rechange haut de gamme pour les articles d’usure et des équivalents OEM pour la sécurité et l’électronique. Les pièces économiques conviennent aux véhicules à faible kilométrage ou à courte durée de vie. Établissez une règle de niveau par catégorie de pièces et écrivez-la dans vos bons de commande.
 </details>
 
-**9. Un certificat IATF 16949 prouve-t-il qu'une pièce de rechange est bonne ?**
+**9. Un certificat IATF 16949 prouve-t-il qu’une pièce de rechange est bonne ?**
 
 <details>
 <summary>Réponse</summary>
 
-Non. Il certifie un système de gestion de la qualité sur un site et une portée définis. Vérifiez que le site est bien celui qui réalise votre pièce et que le périmètre la couvre. Demandez ensuite les rapports de tests et les enregistrements de lots spécifiques à votre commande.
+Non. Il certifie un système de gestion de la qualité sur un site et un périmètre définis. Vérifiez que le site est celui qui fabrique votre pièce et que le périmètre le couvre. Demandez ensuite les rapports de tests et les enregistrements de lots spécifiques à votre commande.
 </details>
 
 ## Ressources connexes

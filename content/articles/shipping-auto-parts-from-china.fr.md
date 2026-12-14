@@ -1,7 +1,7 @@
 ---
-title: "Expédition de pièces automobiles depuis la Chine : options de fret pour les importateurs"
-description: "Maritime, aérien, LCL, FCL ou ferroviaire ? Comparez le coût, le temps de transit et le poids facturable des pièces automobiles expédiées de Chine, avec des exemples de tarifs de 2026."
-lead: "Maritime, aérien, LCL, FCL ou ferroviaire ? Comparez le coût, le temps de transit et le poids facturable des pièces automobiles expédiées de Chine, avec des exemples de tarifs de 2026."
+title: "Expédier pièces automobiles depuis la Chine"
+description: "Expédier des pièces automobiles depuis la Chine : fret maritime LCL et FCL, aérien, express et ferroviaire comparés sur coût et délai."
+lead: "Expédier des pièces automobiles depuis la Chine : fret maritime LCL et FCL, aérien, express et ferroviaire comparés sur coût et délai."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Considérations relatives à l'approvisionnement"
@@ -10,29 +10,29 @@ weight: 50
 date: "2026-12-12"
 draft: false
 faqs:
-  - q: "Quel est le moyen le moins cher d'expédier des pièces automobiles depuis la Chine ?"
-    a: "« Pour les commandes de plus d'un mètre cube qui ne sont pas urgentes, le fret maritime LCL est généralement le moins cher, soit environ 35 à 180 dollars par CBM, selon l'itinéraire et la saison. Un conteneur complet devient moins cher par unité au-dessus d'environ 12 à 15 CBM. L'avion coûte beaucoup plus cher par kilo mais arrive en quelques jours."
-  - q: "Combien de temps prend le fret maritime en provenance de Chine pour les pièces automobiles ?"
+  - q: "Quel est le moyen le moins cher d’expédier des pièces automobiles depuis la Chine ?"
+    a: "Pour les commandes de plus d’un mètre cube qui ne sont pas urgentes, le fret maritime LCL est généralement le moins cher, soit environ 35 à 180 dollars par CBM, selon l’itinéraire et la saison. Un conteneur complet devient moins cher par unité au-dessus d’environ 12 à 15 CBM. L’avion coûte beaucoup plus cher par kilo mais arrive en quelques jours."
+  - q: "Combien de temps prend le fret maritime en provenance de Chine pour les pièces automobiles ?"
     a: "Port à port, environ 18 à 25 jours pour la côte ouest des États-Unis et 30 à 40 jours pour la côte est. Le porte à porte ajoute environ cinq à dix jours pour le dédouanement et la livraison locale. La haute saison et la congestion portuaire peuvent ajouter davantage."
-  - q: "Quand dois-je utiliser le fret aérien pour les pièces automobiles ?"
-    a: "Lorsque l'envoi est petit, urgent ou d'une valeur élevée par kilo. Environ 80 kg de capteurs peuvent voler pour quelques centaines de dollars en une semaine environ. Si une rupture de stock arrête une ligne de réparation, le fret est moins cher que les ventes perdues."
-  - q: "Qu'est-ce que le poids facturable et pourquoi est-ce important ?"
-    a: "Les transporteurs facturent le poids réel et le poids volumétrique le plus élevé. L'air utilise environ 1 CBM équivaut à 167 kg; la mer utilise 1 CBM équivaut à 1 000 kg. Les pièces automobiles denses telles que les plaquettes de frein sont facturées en fonction du poids réel, donc l'emballage et la densité déterminent le prix."
-  - q: "LCL ou FCL, comment décider ?"
-    a: "Utilisez du LCL en dessous d'environ 12 à 15 CBM et ne payez que pour l'espace que vous utilisez. Au-dessus, un conteneur plein est généralement moins cher à l'unité et évite les délais de consolidation. Le FCL réduit également la manutention, ce qui est important pour les pièces composites fragiles."
-  - q: "Dois-je expédier du DDP ou gérer les douanes moi-même ?"
-    a: "DDP donne un prix unique et transfère le dédouanement au vendeur ou au transitaire, mais confirme qui est l'importateur officiel et que les droits sont fixés aux taux en vigueur. Sous FOB ou CIF, vous contrôlez le courtier mais gérez l'entrée."
-  - q: "Comment puis-je expédier des batteries au lithium ou des airbags dans le cadre d'une commande de pièces automobiles ?"
+  - q: "Quand dois-je utiliser le fret aérien pour les pièces automobiles ?"
+    a: "Lorsque l’envoi est petit, urgent ou d’une valeur élevée par kilo. Environ 80 kg de capteurs peuvent voler pour quelques centaines de dollars en une semaine environ. Si une rupture de stock arrête une ligne de réparation, le fret est moins cher que les ventes perdues."
+  - q: "Qu’est-ce que le poids facturable et pourquoi est-ce important ?"
+    a: "Les transporteurs facturent le poids réel et le poids volumétrique le plus élevé. L’air utilise environ 1 CBM équivaut à 167 kg ; la mer utilise 1 CBM équivaut à 1 000 kg. Les pièces automobiles denses telles que les plaquettes de frein sont facturées en fonction du poids réel, donc l’emballage et la densité déterminent le prix."
+  - q: "LCL ou FCL, comment décider ?"
+    a: "Utilisez du LCL en dessous d’environ 12 à 15 CBM et ne payez que pour l’espace que vous utilisez. Au-dessus, un conteneur plein est généralement moins cher à l’unité et évite les délais de consolidation. Le FCL réduit également la manutention, ce qui est important pour les pièces composites fragiles."
+  - q: "Dois-je expédier du DDP ou gérer les douanes moi-même ?"
+    a: "DDP donne un prix unique et transfère le dédouanement au vendeur ou au transitaire, mais confirme qui est l’importateur officiel et que les droits sont fixés aux taux en vigueur. Sous FOB ou CIF, vous contrôlez le courtier mais gérez l’entrée."
+  - q: "Comment puis-je expédier des batteries au lithium ou des airbags dans le cadre d’une commande de pièces automobiles ?"
     a: "Ce sont des marchandises dangereuses. Elles nécessitent une documentation UN 38.3 pour les piles au lithium, des déclarations correctes et un transitaire certifié pour cette classe. Ne les mélangez jamais dans un conteneur standard sans en informer le transporteur."
-  - q: "Pourquoi mon conteneur a-t-il été retenu au port ?"
-    a: "Les causes courantes sont une mauvaise classification HS, des documents manquants, un examen aléatoire ou des frais impayés. Le stockage et la détention peuvent coûter entre 100 et 300 dollars par jour. Des documents précis avant le départ coûtent moins cher que de les régler à l'arrivée."
-  - q: "Comment comparer équitablement deux devis de fret ?"
-    a: "Demandez si chaque devis comprend les frais d'origine, les frais de destination, les suppléments, l'assurance et la livraison. Comparez le chiffre tout compris avec un horodatage, car les tarifs évoluent en fonction de la saison et des prix du carburant."
+  - q: "Pourquoi mon conteneur a-t-il été retenu au port ?"
+    a: "Les causes courantes sont une mauvaise classification HS, des documents manquants, un examen aléatoire ou des frais impayés. Le stockage et la détention peuvent coûter entre 100 et 300 dollars par jour. Des documents précis avant le départ coûtent moins cher que de les régler à l’arrivée."
+  - q: "Comment comparer équitablement deux devis de fret ?"
+    a: "Demandez si chaque devis comprend les frais d’origine, les frais de destination, les suppléments, l’assurance et la livraison. Comparez le chiffre tout compris avec un horodatage, car les tarifs évoluent en fonction de la saison et des prix du carburant."
 ---
 
 Un acheteur à Houston a commandé 1,2 CBM de plaquettes de frein et de filtres. Son transitaire a proposé 70 $ pour le trajet en mer. L'avion aurait coûté 2 800 $. Il a pris la mer, le navire a roulé deux fois et la cargaison a atterri au cours de la sixième semaine. À ce moment-là, son plus gros compte de flotte avait acheté à quelqu'un d'autre. Sa prochaine commande a été aérienne et lui a coûté 2 300 $ de plus que l'option maritime, ce qui était encore moins cher que le compte qu'il avait perdu.
 
-C’est la véritable forme d’expédition de pièces automobiles en provenance de Chine. La question n’est jamais « quel est le tarif le moins cher ». Il s'agit de "ce que me coûte un jour de retard, et quel mode correspond à cet ordre". Les tarifs indiqués dans ce guide sont des fourchettes de planification collectées fin 2026. Considérez-les comme un point de départ pour une conversation avec un transitaire, et non comme un prix à indiquer.
+C’est la véritable forme d’expédition de pièces automobiles en provenance de Chine. La question n’est jamais « quel est le tarif le moins cher ». Il s'agit de « ce que me coûte un jour de retard, et quel mode correspond à cet ordre ». Les tarifs indiqués dans ce guide sont des fourchettes de planification collectées fin 2026. Considérez-les comme un point de départ pour une conversation avec un transitaire, et non comme un prix à indiquer.
 
 ## Le devis de transport ne correspond pas aux frais d’expédition
 
@@ -50,11 +50,11 @@ Les pièces automobiles sont denses et gaspillent donc rarement de l’espace a�
 
 Il existe cinq options réalistes pour un importateur commercial. Chacun a une gamme où il gagne.
 
-| mode | Tarif typique | Transito porta a porta | Melhor ajuste |
+| Mode | Tarif typique | Transit porte à porte | Idéal pour |
 |---|---|---|---|
-| Messagerie urgente (DHL, FedEx, UPS) | 15-20$ le kg | 3 bis 7 Durée | Höchstens für dringende Personen, weniger als 30 kg. |
-| Transport aérien | 5$ pour 10 pour kg | 5 à 10 jours | 30–300 kg, höchste Leistung auf jeden Automne |
-| LCL de mars | 35-180 $ par Kubikmeter | 30–45 heures | 1 à 12 Kubikmètre |
+| Messagerie express (DHL, FedEx, UPS) | 15 à 20 USD le kg | 3 à 7 jours | Échantillons, pièce urgente isolée, moins de 30 kg |
+| Fret aérien | 5 à 10 USD le kg | 5 à 10 jours | 30 à 300 kg, forte valeur au kilo |
+| LCL maritime | 35 à 180 USD par CBM | 30 à 45 jours | 1 à 12 CBM |
 | Marco FCL | 1 500 à 5 500 dollars américains pour 20 dollars | 25 à 40 messer | Plus de 12 à 15 CBM |
 | Ferrocarril Chine-Europe | Prix ​​pour les entreprises ou CBM | 15–25 heures | Alors Europa, Reiseziele im Inneren |
 
@@ -74,12 +74,12 @@ Le prix du fret ne dépend pas uniquement de la distance. Le prix est calculé s
 
 Le fret maritime utilise une tonne payante, écrite W/M. Un mètre cube compte pour 1 000 kg. Le fret aérien utilise un diviseur volumétrique, généralement 1 CBM équivaut à 167 kg.
 
-| Teil | Volumener une palette | Peso véritable | Côme à Fatura do Mar | Como a fatura do ar |
+| Pièce | Volume d'une palette | Poids réel | Facturation maritime | Facturation aérienne |
 |---|---|---|---|---|
-| Pastilhas de freio, em caixa | 1 U-Bahn-Kubik | 700 quilogrammes | 1,0 W/M (Volume) | 700 kg (Réais) |
-| Fonds Eisenfundamente | 1 U-Bahn-Kubik | 2.400 Quilogrammes | 2,4 W/m (Peso) | 2.400 Quilogrammes |
-| Carbonfaser-Kappe | 1 U-Bahn-Kubik | 90 quilogrammes | 1,0 W/M (Volume) | 167 kg (Volume) |
-| Eingebettete Heizkorper | 1 U-Bahn-Kubik | 320 Quilos | 1,0 W/M (Volume) | 320 Quilos |
+| Plaquettes de frein, en boîte | 1 m³ | 700 kg | 1,0 W/M (volume) | 700 kg (réel) |
+| Supports en fonte | 1 m³ | 2 400 kg | 2,4 t/m³ (poids) | 2 400 kg |
+| Capot en fibre de carbone | 1 m³ | 90 kg | 1,0 W/M (volume) | 167 kg (volume) |
+| Radiateurs en caisse | 1 m³ | 320 kg | 1,0 W/M (volume) | 320 kg |
 
 Lisez le tableau deux fois. Un conteneur de pièces moulées en fer est facturé 2,4 fois le tarif volume. Un conteneur de panneaux en fibre de carbone est facturé à l'espace, même s'il ne pèse presque rien. Même navire, même itinéraire, économie complètement différente.
 
@@ -111,13 +111,13 @@ L’air n’aide pas pour les marchandises dangereuses qui manquent de paperasse
 
 En dessous d'un certain volume, vous partagez un conteneur. Au-dessus, vous en louez un. Pour l'expédition de pièces automobiles en provenance de Chine, le crossover se situe entre 12 et 15 CBM sur la plupart des voies américaines, et il évolue avec le tarif au comptant.
 
-| | LCL | Tortas FCL 20 | Tortas FCL 40 |
+| | LCL | FCL 20 pieds | FCL 40 pieds |
 |---|---|---|---|
-| Volumes ausgenutztes | Zahlung par CBM | Alrededor de 28 cbm | Zwischen 58 et 68 Kubikmètres |
-| Base des données | 35-180 $ par Kubikmeter | 1 500 à 5 500 dollars américains par pièce | Plus haut, meilleur de CBM |
-| Manéjo | Geladen et gelöscht dans un CFS | Selado porta a porta | Selado porta a porta |
-| Riesgo de Danos | Lade eine nouvelle Mischung | Plus bas | Plus bas |
-| Riesgo de rétrocession | Espera à nos cocargadores | Navegue de acordo com o previsto | Navegue de acordo com o previsto |
+| Volume utile | Paiement au m³ | Environ 28 m³ | Environ 58 à 68 m³ |
+| Base de calcul | 35 à 180 USD par CBM | 1 500 à 5 500 USD par conteneur | Plus élevé, meilleur au CBM |
+| Manutention | Chargement et déchargement en CFS | Scellé de porte à porte | Scellé de porte à porte |
+| Risque de dommage | Plus élevé, cargaison mélangée | Plus faible | Plus faible |
+| Risque de retard | Attend les cochargeurs | Part à l’horaire prévu | Part à l’horaire prévu |
 
 Une première commande de 9 CBM devrait passer par LCL. Vous payez neuf mètres cubes et gardez l'argent liquide. Le même acheteur à 16 CBM est généralement mieux loti avec un 20 pieds, car le coût unitaire baisse et le conteneur n'est pas ouvert deux fois.
 
@@ -171,34 +171,34 @@ Budgétisez-les avant de comparer les devis, sinon la comparaison n’a aucun se
 
 | Coût | Rango Tipico | Notifier |
 |---|---|---|
-| THC original, documentation, exportation. | Étiquette pro de 200 à 500 dollars américains | Um ein Menü zu voir, das einen „flete“-Tarif hat |
-| THC pour le voyageur et le tarif pour le terminal | 300 à 800 dollars américains par étiquette pro | Fataturado à legada |
-| Eintritt et Agent der Aduanas | 100 à 250 dollars américains par eintritt | viel plus |
-| Stade et détention | Étiquette pro de 100 à 300 dollars américains | Começa après do tempo livre. |
-| Sécurité du chargement | 0,2–0,5 % valeur | Prix ​​pour CIF supérieur à 10 % |
+| THC origine, documents, dédouanement export | 200 à 500 USD par envoi | Souvent dissimulé dans un tarif « fret » |
+| THC destination et frais de terminal | 300 à 800 USD par envoi | Facturé à l'arrivée |
+| Déclaration en douane et courtier | 100 à 250 $ US par déclaration | Plus la caution |
+| Surestaries et détention | 100 à 300 $ US par jour | Commencent après le délai de franchise |
+| Assurance cargo | 0,2 à 0,5 % de la valeur | Calculée sur CIF plus 10 % |
 | Recarga por mercadorias périgosas | 300 à 800 dollars américains par étiquette pro | Litio, Airbags, Aerossóis |
-| Laden Sie es vorübergehend auf | 20 à 40 % par couche de base | pour un an |
+| Surcharge de haute saison | 20 à 40 % au-dessus de la base | D'août à octobre |
 | De l'autre côté de l'intérieur | 200 à 800 dollars américains | Livre Mais allá da zona de acarreo |
 
 Un importateur a expédié une LCL de 6 CBM de pièces de suspension sur un devis tout compris de 310 $. La facture s'élevait à 1 180 $. Rien n'était frauduleux : le devis excluait la prise en charge à destination et les frais de châssis, et le conteneur a attendu quatre jours pour obtenir un créneau. Exigez une répartition par écrit, avec les quatre blocs séparés.
 
 ### L'assurance n'est pas facultative sur les pièces automobiles
 
-Les réclamations pour marchandises endommagées sont difficiles à obtenir lorsque l’emballage est jugé insuffisant. Les assureurs excluent un mauvais emballage ; les transporteurs plafonnent la responsabilité par colis. Payez les 0,3 %, documentez l'emballage et photographiez le chargement avant la fermeture des portes.
+Les réclamations pour marchandises endommagées sont difficiles à obtenir lorsque l’emballage est jugé insuffisant. Les assureurs excluent un mauvais emballage ; les transporteurs plafonnent la responsabilité par colis. Payez les 0,3 %, documentez l'emballage et photographiez le chargement avant la fermeture des portes.
 
 ## Choisir un mode : tableau de décision d'un acheteur
 
 Utilisez le profil de commande, pas la grille tarifaire. La sélection du mode est la première décision en matière d’expédition de pièces automobiles depuis la Chine, et la seule difficile à annuler. C'est la table que nous organisons avec les clients avant de réserver.
 
-| Profil de la commande | Volume et peso | Densité de valeur | Urgence | mode |
+| Profil de commande | Volume et poids | Densité de valeur | Urgence | Mode |
 |---|---|---|---|---|
-| Zusammen mit der Demonstration eines neuen Arbeitgebers | 0,05 Kubikmètre, 12 kg | Alt | 1 Woche | Exprimer |
-| 20 SKU pour Schnelle Bewegung, Wiederaufbau | 0,8 cbm, 320 kg | Médio | 3 semestre | Transport aérien |
-| Primeiro pedido, peças mixtas. | 6 à 10 Kubikmètre | Médio | 6 semestre | LCL |
-| Ständiger Kauf, häufig erforderlich | 18-26 Kubikmètre | Baixo | 5 semestre | Tortas FCL 20 |
-| Vertriebspartner Europa, Innenbereich | 10 à 15 Kubikmètre | Médio | 4 semestre | Ferrocarril mais caminhão |
-| Module de batterie haute puissance. | DG-Classe 9 | Alt | Varie | Vous avez la Zertifizierung DG erhalten |
-| Painéis de carrocería de grande tamanho | 15+ CBM, Baixo Peso | Baixo | 6 semestre | FCL, erneuert, sans chargement |
+| Lot d'échantillons d'un nouveau fournisseur | 0,05 CBM, 12 kg | Élevé | 1 semaine | Express |
+| 20 SKU à rotation rapide, réapprovisionnement | 0,8 m³, 320 kg | Moyen | 3 semaines | Fret aérien |
+| Première commande, pièces mélangées | 6 à 10 CBM | Moyen | 6 semaines | LCL |
+| Achat saisonnier, fournisseur récurrent | 18 à 26 m³ | Faible | 5 semaines | FCL 20 pieds |
+| Distributeur européen, intérieur des terres | 10 à 15 m³ | Moyen | 4 semaines | Rail puis camion |
+| Modules de batterie, toute taille | Marchandise dangereuse classe 9 | Élevé | Variable | Fret aérien ou maritime certifié DG |
+| Panneaux de carrosserie surdimensionnés | Plus de 15 m³, faible poids | Faible | 6 semaines | FCL, calés, sans co-chargement |
 
 Trois règles sont sous la table. Ne consolidez jamais la première exécution d’un nouveau fournisseur. Ne précipitez jamais une pièce que vous n’avez pas inspectée, car la rapidité ne répare pas une mauvaise pièce. Ne laissez jamais un transitaire choisir le mode sans voir votre couverture de stock.
 
@@ -215,63 +215,63 @@ Si vous achetez dans plusieurs usines, quelqu'un doit collecter, vérifier et ch
 <details>
 <summary><strong>1. Quel est le moyen le moins cher d’expédier des pièces automobiles depuis la Chine ?</strong></summary>
 
-Pour les commandes de plus d'un mètre cube qui ne sont pas urgentes, le fret maritime LCL est généralement le moins cher, entre 35 et 180 dollars par CBM, selon l'itinéraire et la saison. Un conteneur plein devient moins cher par unité au-dessus d'environ 12 à 15 CBM. L'avion coûte beaucoup plus cher au kilo mais arrive en quelques jours.
+Pour les commandes de plus d’un mètre cube qui ne sont pas urgentes, le fret maritime LCL est généralement le moins cher, soit environ 35 à 180 dollars par CBM, selon l’itinéraire et la saison. Un conteneur complet devient moins cher par unité au-dessus d’environ 12 à 15 CBM. L’avion coûte beaucoup plus cher par kilo mais arrive en quelques jours.
 
 </details>
 
 <details>
 <summary><strong>2. Combien de temps prend le fret maritime en provenance de Chine pour les pièces automobiles ?</strong></summary>
 
-De port à port, environ 18 à 25 jours pour la côte ouest des États-Unis et 30 à 40 jours pour la côte est. Le porte à porte ajoute environ cinq à dix jours pour le dédouanement et la livraison locale. La haute saison et la congestion portuaire peuvent ajouter davantage.
+Port à port, environ 18 à 25 jours pour la côte ouest des États-Unis et 30 à 40 jours pour la côte est. Le porte à porte ajoute environ cinq à dix jours pour le dédouanement et la livraison locale. La haute saison et la congestion portuaire peuvent ajouter davantage.
 
 </details>
 
 <details>
 <summary><strong>3. Quand dois-je utiliser le fret aérien pour les pièces automobiles ?</strong></summary>
 
-Lorsque l'envoi est petit, urgent ou d'une valeur élevée par kilo. Environ 80 kg de capteurs peuvent voler pour quelques centaines de dollars en une semaine environ. Si une rupture de stock arrête une ligne de réparation, le fret est moins cher que les ventes perdues.
+Lorsque l’envoi est petit, urgent ou d’une valeur élevée par kilo. Environ 80 kg de capteurs peuvent voler pour quelques centaines de dollars en une semaine environ. Si une rupture de stock arrête une ligne de réparation, le fret est moins cher que les ventes perdues.
 
 </details>
 
 <details>
-<summary><strong>4. Qu'est-ce que le poids facturable et pourquoi est-ce important ?</strong></summary>
+<summary><strong>4. Qu’est-ce que le poids facturable et pourquoi est-ce important ?</strong></summary>
 
-Les transporteurs facturent le poids réel et le poids volumétrique, qui sont plus élevés. L'air utilise environ 1 CBM équivaut à 167 kg ; la mer utilise 1 CBM équivaut à 1 000 kg. Les pièces automobiles denses telles que les plaquettes de frein sont facturées en fonction du poids réel, donc l'emballage et la densité déterminent le prix.
+Les transporteurs facturent le poids réel et le poids volumétrique le plus élevé. L’air utilise environ 1 CBM équivaut à 167 kg ; la mer utilise 1 CBM équivaut à 1 000 kg. Les pièces automobiles denses telles que les plaquettes de frein sont facturées en fonction du poids réel, donc l’emballage et la densité déterminent le prix.
 
 </details>
 
 <details>
-<summary><strong>5. LCL ou FCL, comment décider ?</strong></summary>
+<summary><strong>5. LCL ou FCL, comment décider ?</strong></summary>
 
-Utilisez LCL en dessous d'environ 12 à 15 CBM et ne payez que pour l'espace que vous utilisez. Au-delà, un conteneur plein est généralement moins cher à l’unité et évite les délais de consolidation. FCL réduit également les manipulations, ce qui est important pour les pièces composites fragiles.
+Utilisez du LCL en dessous d’environ 12 à 15 CBM et ne payez que pour l’espace que vous utilisez. Au-dessus, un conteneur plein est généralement moins cher à l’unité et évite les délais de consolidation. Le FCL réduit également la manutention, ce qui est important pour les pièces composites fragiles.
 
 </details>
 
 <details>
 <summary><strong>6. Dois-je expédier du DDP ou gérer les douanes moi-même ?</strong></summary>
 
-DDP donne un prix unique et transmet le dédouanement au vendeur ou au transitaire, mais confirme qui est l'importateur officiel et que les droits sont fixés aux taux en vigueur. Sous FOB ou CIF, vous contrôlez le courtier mais gérez l'entrée.
+DDP donne un prix unique et transfère le dédouanement au vendeur ou au transitaire, mais confirme qui est l’importateur officiel et que les droits sont fixés aux taux en vigueur. Sous FOB ou CIF, vous contrôlez le courtier mais gérez l’entrée.
 
 </details>
 
 <details>
-<summary><strong>7. Comment expédier des batteries au lithium ou des airbags dans une commande de pièces automobiles ?</strong></summary>
+<summary><strong>7. Comment puis-je expédier des batteries au lithium ou des airbags dans le cadre d’une commande de pièces automobiles ?</strong></summary>
 
-Ce sont des marchandises dangereuses. Ils ont besoin d'une documentation UN 38.3 pour les piles au lithium, de déclarations correctes et d'un transitaire certifié pour cette classe. Ne les mélangez jamais dans un récipient standard sans en informer le transporteur.
-
-</details>
-
-<details>
-<summary><strong>8. Pourquoi mon conteneur a-t-il été retenu au port ?</strong></summary>
-
-Les causes courantes sont une mauvaise classification HS, des documents manquants, un examen aléatoire ou des frais impayés. Le stockage et la détention peuvent coûter entre 100 et 300 dollars par jour. Il est moins coûteux de remplir des documents précis avant le départ que de les régler à l'arrivée.
+Ce sont des marchandises dangereuses. Elles nécessitent une documentation UN 38.3 pour les piles au lithium, des déclarations correctes et un transitaire certifié pour cette classe. Ne les mélangez jamais dans un conteneur standard sans en informer le transporteur.
 
 </details>
 
 <details>
-<summary><strong>9. Comment comparer équitablement deux devis de transport ?</strong></summary>
+<summary><strong>8. Pourquoi mon conteneur a-t-il été retenu au port ?</strong></summary>
 
-Demandez si chaque devis comprend les frais d'origine, les frais de destination, les suppléments, l'assurance et la livraison. Comparez le chiffre tout compris avec un horodatage, car les tarifs évoluent en fonction de la saison et des prix du carburant.
+Les causes courantes sont une mauvaise classification HS, des documents manquants, un examen aléatoire ou des frais impayés. Le stockage et la détention peuvent coûter entre 100 et 300 dollars par jour. Des documents précis avant le départ coûtent moins cher que de les régler à l’arrivée.
+
+</details>
+
+<details>
+<summary><strong>9. Comment comparer équitablement deux devis de fret ?</strong></summary>
+
+Demandez si chaque devis comprend les frais d’origine, les frais de destination, les suppléments, l’assurance et la livraison. Comparez le chiffre tout compris avec un horodatage, car les tarifs évoluent en fonction de la saison et des prix du carburant.
 
 </details>
 

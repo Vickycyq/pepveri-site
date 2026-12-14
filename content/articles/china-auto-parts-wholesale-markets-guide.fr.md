@@ -1,7 +1,7 @@
 ---
-title: "Guide des marchés de gros de pièces automobiles en Chine : quel marché correspond à vos besoins d'approvisionnement"
-description: "Un guide de l'acheteur sur les marchés de gros de pièces automobiles en Chine. Quels marchés fonctionnent encore, ce que chacun vend et comment acheter des pièces d'occasion, des SKU mixtes et des composants de véhicules électriques sans perdre un voyage."
-lead: "Un guide de l'acheteur sur les marchés de gros de pièces automobiles en Chine. Quels marchés fonctionnent encore, ce que chacun vend et comment acheter des pièces d'occasion, des SKU mixtes et des composants de véhicules électriques sans perdre un voyage."
+title: "Marchés de gros pièces automobiles Chine"
+description: "Guide des marchés de gros de pièces automobiles en Chine : quel marché choisir selon vos pièces, comment négocier et quels pièges éviter."
+lead: "Guide des marchés de gros de pièces automobiles en Chine : quel marché choisir selon vos pièces, comment négocier et quels pièges éviter."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Bases de l’approvisionnement en pièces automobiles en Chine"
@@ -10,21 +10,21 @@ weight: 40
 date: "2026-12-11"
 draft: false
 faqs:
-  - q: "Les marchés chinois des pièces automobiles sont-ils toujours ouverts ?"
-    a: "Beaucoup le sont, mais plusieurs célèbres ont fermé leurs portes. Chen Tian à Guangzhou a fermé ses portes en 2019 et le marché de Tianjin Bohai a été libéré en 2025. Confirmez toujours l'adresse actuelle avant de voyager."
-  - q: "Quel est le plus grand marché de pièces automobiles en Chine ?"
+  - q: "Les marchés chinois des pièces automobiles sont-ils toujours ouverts ?"
+    a: "Beaucoup le sont, mais plusieurs célèbres ont fermé leurs portes. Chen Tian à Guangzhou a fermé ses portes en 2019 et le marché de Tianjin Bohai a été libéré en 2025. Confirmez toujours l’adresse actuelle avant de voyager."
+  - q: "Quel est le plus grand marché de pièces automobiles en Chine ?"
     a: "Le marché est réparti sur plusieurs hubs plutôt que sur un seul site. Guangzhou, Pékin, Shanghai et Hangzhou possèdent chacun des marchés importants. Le delta du fleuve Yangtze et le delta de la rivière des Perles assurent ensemble plus de 60 % des échanges commerciaux."
-  - q: "Qu’est-ce qu’un marché de pièces détachées ?"
-    a: "Elle vend des pièces d'occasion provenant de véhicules mis au rebut ou accidentés. Les prix varient de 30 à 50 % pour les pièces neuves. Le nouveau Chen Tian de Guangzhou et Wufangtianya de Pékin sont connus pour cela, notamment pour les marques de luxe."
-  - q: "Puis-je acheter de petites quantités sur ces marchés ?"
+  - q: "Qu’est-ce qu’un marché de pièces détachées ?"
+    a: "Elle vend des pièces d’occasion provenant de véhicules mis au rebut ou accidentés. Les prix varient de 30 à 50 % pour les pièces neuves. Le nouveau Chen Tian de Guangzhou et Wufangtianya de Pékin sont connus pour cela, notamment pour les marques de luxe."
+  - q: "Puis-je acheter de petites quantités sur ces marchés ?"
     a: "Oui. Les stands acceptent souvent une pièce ou de petits lots car ils détiennent des stocks. Demandez comment le prix change à 50, 100 et 500 pièces. Les niveaux de volume font évoluer le prix plus que le marchandage."
-  - q: "Comment puis-je m'assurer qu'une pièce convient à mon véhicule ?"
-    a: "Apportez le VIN et des photos claires de l'ancienne pièce. Faites correspondre le numéro OE lorsque vous l'avez. Demandez la référence croisée par écrit. Essayez un échantillon avant une commande groupée."
-  - q: "Les marchés des pièces automobiles sont-ils bons pour les pièces détachées pour véhicules électriques ?"
+  - q: "Comment puis-je m’assurer qu’une pièce convient à mon véhicule ?"
+    a: "Apportez le VIN et des photos claires de l’ancienne pièce. Faites correspondre le numéro OE lorsque vous l’avez. Demandez la référence croisée par écrit. Essayez un échantillon avant une commande groupée."
+  - q: "Les marchés des pièces automobiles sont-ils bons pour les pièces détachées pour véhicules électriques ?"
     a: "Moins que pour les pièces essence. Les composants des véhicules électriques nécessitent une sécurité haute tension, des diagnostics et une autorisation qui manquent souvent aux petits stands. Procurez-vous plutôt des pièces de véhicules électriques auprès de grappes industrielles."
-  - q: "Pourquoi certains marchés ferment-ils ?"
-    a: "La valeur du terrain en est la principale raison. Un marché de pièces détachées peut payer moins de 50 CNY par mètre carré de taxe, tandis qu'un immeuble de bureaux paie environ 150 CNY. Les chaînes, les plateformes en ligne et l'adoption des véhicules électriques ajoutent de la pression."
-  - q: "Comment expédier des pièces achetées sur plusieurs marchés ?"
+  - q: "Pourquoi certains marchés ferment-ils ?"
+    a: "La valeur du terrain en est la principale raison. Un marché de pièces détachées peut payer moins de 50 CNY par mètre carré de taxe, tandis qu’un immeuble de bureaux paie environ 150 CNY. Les chaînes, les plateformes en ligne et l’adoption des véhicules électriques ajoutent de la pression."
+  - q: "Comment expédier des pièces achetées sur plusieurs marchés ?"
     a: "Utilisez un transitaire pour consolider. Marquez chaque carton, demandez un emballage de qualité export et comparez le fret maritime avec les options ferroviaires. Une seule liste de colisage réduit les coûts et les erreurs."
 ---
 
@@ -136,7 +136,7 @@ C'est la règle que nous appliquons dans notre [processus de vérification des f
 
 N'achetez jamais dès le premier devis. Les prix varient de 20 à 40 % à l’intérieur d’un même bâtiment du marché des pièces automobiles.
 
-Posez la même question sur trois stands : « Quel est le prix de 50, 100 et 500 pièces ? Écrivez les réponses. L'écart entre les niveaux vous indique qui détient le stock réel et qui ne fait que le relayer.
+Posez la même question sur trois stands : « Quel est le prix de 50, 100 et 500 pièces ? » Écrivez les réponses. L'écart entre les niveaux vous indique qui détient le stock réel et qui ne fait que le relayer.
 
 Un acheteur nous a dit un jour qu'il avait économisé 18 % sur les plaquettes de frein simplement en demandant le niveau de 100 pièces au lieu du niveau de 50 pièces. Il n'a pas marchandé du tout. Il a changé la question de la quantité.
 
@@ -204,15 +204,15 @@ Notre [Aperçu des clusters industriels de pièces automobiles en Chine](https:/
 
 ## Foire aux questions
 
-**1. Les marchés chinois des pièces automobiles sont-ils toujours ouverts ?**
+**1. Les marchés chinois des pièces automobiles sont-ils toujours ouverts ?**
 
 <details>
 <summary>Réponse</summary>
 
-Beaucoup le sont, mais plusieurs célèbres ont fermé leurs portes. Chen Tian à Guangzhou a fermé ses portes en 2019 et le marché de Tianjin Bohai a été libéré en 2025. Confirmez toujours l'adresse actuelle avant de voyager.
+Beaucoup le sont, mais plusieurs célèbres ont fermé leurs portes. Chen Tian à Guangzhou a fermé ses portes en 2019 et le marché de Tianjin Bohai a été libéré en 2025. Confirmez toujours l’adresse actuelle avant de voyager.
 </details>
 
-**2. Quel est le plus grand marché de pièces automobiles en Chine ?**
+**2. Quel est le plus grand marché de pièces automobiles en Chine ?**
 
 <details>
 <summary>Réponse</summary>
@@ -220,15 +220,15 @@ Beaucoup le sont, mais plusieurs célèbres ont fermé leurs portes. Chen Tian �
 Le marché est réparti sur plusieurs hubs plutôt que sur un seul site. Guangzhou, Pékin, Shanghai et Hangzhou possèdent chacun des marchés importants. Le delta du fleuve Yangtze et le delta de la rivière des Perles assurent ensemble plus de 60 % des échanges commerciaux.
 </details>
 
-**3. Qu’est-ce qu’un marché de pièces détachées ?**
+**3. Qu’est-ce qu’un marché de pièces détachées ?**
 
 <details>
 <summary>Réponse</summary>
 
-Elle vend des pièces d'occasion provenant de véhicules mis au rebut ou accidentés. Les prix varient de 30 à 50 % pour les pièces neuves. Le nouveau Chen Tian de Guangzhou et Wufangtianya de Pékin sont connus pour cela, notamment pour les marques de luxe.
+Elle vend des pièces d’occasion provenant de véhicules mis au rebut ou accidentés. Les prix varient de 30 à 50 % pour les pièces neuves. Le nouveau Chen Tian de Guangzhou et Wufangtianya de Pékin sont connus pour cela, notamment pour les marques de luxe.
 </details>
 
-**4. Puis-je acheter de petites quantités sur ces marchés ?**
+**4. Puis-je acheter de petites quantités sur ces marchés ?**
 
 <details>
 <summary>Réponse</summary>
@@ -236,15 +236,15 @@ Elle vend des pièces d'occasion provenant de véhicules mis au rebut ou acciden
 Oui. Les stands acceptent souvent une pièce ou de petits lots car ils détiennent des stocks. Demandez comment le prix change à 50, 100 et 500 pièces. Les niveaux de volume font évoluer le prix plus que le marchandage.
 </details>
 
-**5. Comment puis-je m'assurer qu'une pièce convient à mon véhicule ?**
+**5. Comment puis-je m’assurer qu’une pièce convient à mon véhicule ?**
 
 <details>
 <summary>Réponse</summary>
 
-Apportez le VIN et des photos claires de l'ancienne pièce. Faites correspondre le numéro OE lorsque vous l'avez. Demandez la référence croisée par écrit. Essayez un échantillon avant une commande groupée.
+Apportez le VIN et des photos claires de l’ancienne pièce. Faites correspondre le numéro OE lorsque vous l’avez. Demandez la référence croisée par écrit. Essayez un échantillon avant une commande groupée.
 </details>
 
-**6. Les marchés des pièces automobiles sont-ils bons pour les pièces détachées pour véhicules électriques ?**
+**6. Les marchés des pièces automobiles sont-ils bons pour les pièces détachées pour véhicules électriques ?**
 
 <details>
 <summary>Réponse</summary>
@@ -252,15 +252,15 @@ Apportez le VIN et des photos claires de l'ancienne pièce. Faites correspondre 
 Moins que pour les pièces essence. Les composants des véhicules électriques nécessitent une sécurité haute tension, des diagnostics et une autorisation qui manquent souvent aux petits stands. Procurez-vous plutôt des pièces de véhicules électriques auprès de grappes industrielles.
 </details>
 
-**7. Pourquoi certains marchés ferment-ils ?**
+**7. Pourquoi certains marchés ferment-ils ?**
 
 <details>
 <summary>Réponse</summary>
 
-La valeur du terrain en est la principale raison. Un marché de pièces détachées peut payer moins de 50 CNY par mètre carré de taxe, tandis qu'un immeuble de bureaux paie environ 150 CNY. Les chaînes, les plateformes en ligne et l'adoption des véhicules électriques ajoutent de la pression.
+La valeur du terrain en est la principale raison. Un marché de pièces détachées peut payer moins de 50 CNY par mètre carré de taxe, tandis qu’un immeuble de bureaux paie environ 150 CNY. Les chaînes, les plateformes en ligne et l’adoption des véhicules électriques ajoutent de la pression.
 </details>
 
-**8. Comment expédier des pièces achetées sur plusieurs marchés ?**
+**8. Comment expédier des pièces achetées sur plusieurs marchés ?**
 
 <details>
 <summary>Réponse</summary>

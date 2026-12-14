@@ -1,7 +1,7 @@
 ---
-title: "Approvisionnement en pièces automobiles sur Alibaba et 1688 : conseils pour les acheteurs du marché secondaire"
-description: "Un guide pratique pour acheter des pièces de rechange sur Alibaba et 1688 : recherchez par numéro OE, filtrez le stock de vapeur, utilisez les outils de la plate-forme et vérifiez l'usine et la pièce avant de payer."
-lead: "Un guide pratique pour acheter des pièces de rechange sur Alibaba et 1688 : recherchez par numéro OE, filtrez le stock de vapeur, utilisez les outils de la plate-forme et vérifiez l'usine et la pièce avant de payer."
+title: "Approvisionnement pièces auto Alibaba 1688"
+description: "Approvisionnement en pièces auto sur Alibaba et 1688 : rechercher par numéro OE, vérifier les usines et éviter les erreurs de spécification."
+lead: "Approvisionnement en pièces auto sur Alibaba et 1688 : rechercher par numéro OE, vérifier les usines et éviter les erreurs de spécification."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Bases de l’approvisionnement en pièces automobiles en Chine"
@@ -10,22 +10,22 @@ weight: 30
 date: "2026-12-11"
 draft: false
 faqs:
-  - q: "Dois-je m'approvisionner en pièces de rechange sur Alibaba ou 1688 ?"
-    a: "Utilisez les deux. Alibaba est plus facile pour une première commande : anglais, Trade Assurance et fournisseurs prêts à l'exportation. Il comporte également un prix plus élevé et de nombreux commerçants sans stock réel. 1688 est plus proche des prix d'usine, mais il est uniquement chinois et nécessite un agent ou un service d'achat. De nombreux acheteurs se comparent à Alibaba, puis achètent des SKU répétés sur 1688."
-  - q: "Comment puis-je m'assurer qu'une pièce convient au véhicule ?"
-    a: "Commencez par le numéro OE, pas une photo. Ajoutez le VIN, les années modèles et la variante du marché. Confirmez les spécifications structurelles par écrit : taille du filetage, diamètre du joint et pression de dérivation pour un filtre ; nombre de dents et convention de longueur pour une courroie. Demandez au fournisseur de confirmer le montage par rapport à un catalogue indépendant avant l'échantillonnage."
-  - q: "Qu'est-ce que le « stock de vapeur » sur Alibaba ?"
-    a: "Des annonces qui semblent abondantes mais qui s'appuient sur peu d'inventaire réel. Pour un SUV chinois, des centaines d'annonces existaient, mais seuls trois ou quatre exportateurs détenaient des connaissances vérifiées sur les stocks et l'équipement de l'entrepôt. Le test est une vidéo d'entrepôt en direct avec vos SKU spécifiques et un horodatage actuel. Les commerçants ne peuvent pas le produire ; les actionnaires le peuvent."
-  - q: "Comment utiliser l'outil de comparaison de prix de 1688 ?"
-    a: "Recherchez le numéro OE ou une combinaison marque plus pièce. Ouvrez le panneau de comparaison pour voir le prix unitaire, le MOQ, les conditions de paiement et le taux de litige récent pour chaque fournisseur. Le taux de litige moyen de la plateforme est d'environ 2,9 %. Les fournisseurs disposant d'un badge d'audit sur site coûtent beaucoup plus bas. Ne choisissez pas le prix unitaire le plus bas si le MOQ et le taux de litige sont pires."
-  - q: "Quels 1688 badges signifient réellement quelque chose ?"
-    a: "La vérification sur site signifie qu'un tiers a vérifié l'usine. Le directeur d'usine en ligne signifie une réponse vidéo rapide - ces usines répondent dans les cinq minutes environ 91 % du temps. L'approvisionnement transfrontalier signifie que les qualifications d'exportation ont été examinées. Anxinbuy propose des remboursements et des pénalités pour les contrefaçons. Les badges réduisent le bruit ; ils ne remplacent pas l'inspection."
-  - q: "« Ai-je besoin d'une inspection avant expédition ?"
-    a: "Oui, surtout lors d'une première commande. Exigez des photos ou des vidéos de votre pièce de référence, mesurées par rapport à vos spécifications, avant le paiement final. Pour l'électronique automobile, l'omission d'un contrôle en usine est liée à un taux de litige d'environ 23 %, bien supérieur à la moyenne de la plateforme. Un agent d'approvisionnement peut effectuer l'audit et l'inspection localement."
-  - q: "Quelles certifications un fournisseur de pièces de rechange doit-il posséder ?"
-    a: "Pour la qualité automobile, la norme IATF 16949 est plus importante que la norme ISO 9001 générique. Pour l'UE, vérifiez la marque E et REACH ; pour les États-Unis, DOT ou SAE pour les pièces de sécurité. Vérifiez toujours le numéro du certificat, sa portée et le lot qu'il couvre. Les produits sans numéro de marque E sont confrontés à un taux de retenue douanière élevé en Europe."
-  - q: "À quoi devrait ressembler une première commande à l'essai ?"
-    a: "Gardez-le entre 1 500 et 2 000 dollars pour 12 à 20 références : filtres, freinage, refroidissement et une pièce de collision. Expédiez par avion pour comprimer la boucle de rétroaction. Vérifiez la compatibilité, le matériel et l'emballage à l'arrivée. Un petit pilote mesuré vous apprend plus qu'une grosse commande optimiste."
+  - q: "Dois-je m’approvisionner en pièces de rechange sur Alibaba ou 1688 ?"
+    a: "Utilisez les deux. Alibaba est plus facile pour une première commande : anglais, Trade Assurance et fournisseurs prêts à l’exportation. Il comporte également un prix plus élevé et de nombreux commerçants sans stock réel. 1688 est plus proche des prix d’usine, mais il est uniquement chinois et nécessite un agent ou un service d’achat. De nombreux acheteurs se comparent à Alibaba, puis achètent des SKU répétés sur 1688."
+  - q: "Comment puis-je m’assurer qu’une pièce convient au véhicule ?"
+    a: "Commencez par le numéro OE, pas une photo. Ajoutez le VIN, les années modèles et la variante du marché. Confirmez les spécifications structurelles par écrit : taille du filetage, diamètre du joint et pression de dérivation pour un filtre ; nombre de dents et convention de longueur pour une courroie. Demandez au fournisseur de confirmer le montage par rapport à un catalogue indépendant avant l’échantillonnage."
+  - q: "Qu’est-ce que le stock de vapeur sur Alibaba ?"
+    a: "Des annonces qui semblent abondantes mais qui s’appuient sur peu d’inventaire réel. Pour un SUV chinois, des centaines d’annonces existaient, mais seuls trois ou quatre exportateurs détenaient des connaissances vérifiées sur les stocks et l’équipement de l’entrepôt. Le test est une vidéo d’entrepôt en direct avec vos SKU spécifiques et un horodatage actuel. Les commerçants ne peuvent pas le produire ; les actionnaires le peuvent."
+  - q: "Comment utiliser l’outil de comparaison de prix de 1688 ?"
+    a: "Recherchez le numéro OE ou une combinaison marque plus pièce. Ouvrez le panneau de comparaison pour voir le prix unitaire, le MOQ, les conditions de paiement et le taux de litige récent pour chaque fournisseur. Le taux de litige moyen de la plateforme est d’environ 2,9 %. Les fournisseurs disposant d’un badge d’audit sur site coûtent beaucoup plus bas. Ne choisissez pas le prix unitaire le plus bas si le MOQ et le taux de litige sont pires."
+  - q: "Quels 1688 badges signifient réellement quelque chose ?"
+    a: "La vérification sur site signifie qu’un tiers a vérifié l’usine. Le directeur d’usine en ligne signifie une réponse vidéo rapide - ces usines répondent dans les cinq minutes environ 91 % du temps. L’approvisionnement transfrontalier signifie que les qualifications d’exportation ont été examinées. Anxinbuy propose des remboursements et des pénalités pour les contrefaçons. Les badges réduisent le bruit ; ils ne remplacent pas l’inspection."
+  - q: "Ai-je besoin d’une inspection avant expédition ?"
+    a: "Oui, surtout lors d’une première commande. Exigez des photos ou des vidéos de votre pièce de référence, mesurées par rapport à vos spécifications, avant le paiement final. Pour l’électronique automobile, l’omission d’un contrôle en usine est liée à un taux de litige d’environ 23 %, bien supérieur à la moyenne de la plateforme. Un agent d’approvisionnement peut effectuer l’audit et l’inspection localement."
+  - q: "Quelles certifications un fournisseur de pièces de rechange doit-il posséder ?"
+    a: "Pour la qualité automobile, la norme IATF 16949 est plus importante que la norme ISO 9001 générique. Pour l’UE, vérifiez la marque E et REACH ; pour les États-Unis, DOT ou SAE pour les pièces de sécurité. Vérifiez toujours le numéro du certificat, sa portée et le lot qu’il couvre. Les produits sans numéro de marque E sont confrontés à un taux de retenue douanière élevé en Europe."
+  - q: "À quoi devrait ressembler une première commande à l’essai ?"
+    a: "Gardez-le entre 1 500 et 2 000 dollars pour 12 à 20 références : filtres, freinage, refroidissement et une pièce de collision. Expédiez par avion pour comprimer la boucle de rétroaction. Vérifiez la compatibilité, le matériel et l’emballage à l’arrivée. Un petit pilote mesuré vous apprend plus qu’une grosse commande optimiste."
 ---
 
 L'approvisionnement en pièces automobiles sur Alibaba et 1688 récompense les acheteurs qui se préparent. Les plateformes comptent des milliers de fournisseurs, mais le même numéro OE peut conduire à trois pièces différentes, et une seule peut convenir à votre véhicule. Les acheteurs du marché secondaire sont confrontés à un problème spécifique : une photo n’est pas une spécification. Ce guide vous donne la méthode de travail : faites correspondre le numéro OE, lisez les signaux de la plate-forme, vérifiez l'usine et la pièce avant le paiement, et commencez par une commande pilote dimensionnée pour apprendre, pas pour jouer.
@@ -47,13 +47,13 @@ Demandez ensuite au fournisseur de confirmer le montage par rapport à un catalo
 
 Pour chaque catégorie, certains chiffres comptent plus que le prix. Apprenez la petite liste pour votre part.
 
-| Catégories des enfants | Bestätigen Sie den Text | C'est pour vous croire |
+| Catégorie de pièce | À confirmer par écrit | Ce qui tourne mal sans cela |
 |---|---|---|
-| Filtre à huile/ar | Tamanho da rosca, Diametro da junta, hauteur, pression de contournement | Assurez-vous que le filtre est en place ou que le flux est intégré. |
-| Cinto | Komprimierung, Schaden, Zahnansteckung, Profil | Schließen Sie den Zahn falsch an, entfernen Sie ihn ou entfernen Sie ihn |
-| Pastilhas de freio | Zusamensetzung der Reibung, der Hitze, des Sensors | Ruído, schnellstmöglich los oder ein Licht der Werbung, das jetzt auf dich wartet |
+| Filtre à huile / à air | Filetage, diamètre du joint, hauteur, pression de dérivation | Montable physiquement, mais filtration défaillante ou débit réduit |
+| Courroie | Convention de longueur, largeur, nombre de dents, profil | Engrenage incorrect, glissement ou usure rapide |
+| Plaquettes de frein | Composé de friction, épaisseur, câblage du capteur | Bruit, usure rapide ou voyant qui ne s'éteint pas |
 | Capteur | Anschlussformat, Signaltyp, Temperatureinstellung | Le plugue se encaixa, as a ECU lê e valor errado |
-| Braço de suspension | Lado, composto de bucha, diametro da junta esférica | Sie haben es noch nicht getan oder müssen es abgeben |
+| Bras de suspension | Côté, composé de bague, diamètre de rotule | Ne se monte pas ou s'use prématurément |
 
 Un acheteur a déjà acheté 400 filtres en faisant correspondre uniquement la photo. Le fil convenait. Ce n'est pas le cas de la pression de dérivation. Le moteur fonctionnait bien en ville et mourait de faim à haut régime. La spécification figurait depuis le début dans la fiche technique du fournisseur – personne ne l’a demandée.
 
@@ -107,13 +107,13 @@ Imaginez trois devis pour le même numéro OE. Le fournisseur A facture un peu p
 
 1688 appose des étiquettes vérifiées aux fournisseurs. Apprenez lesquels ont du poids.
 
-| Sélecteur/Filtre | C'est tellement bedeutsam | C'est bien ainsi |
+| Badge / filtre | Ce que cela signifie | Pourquoi c’est utile |
 |---|---|---|
-| Démarrage avec un objet | Das Materialprofil sollte nur zu 80 % vollständig sein | Filtra-Écouter de Shell-Vazias |
-| Vérification dans aucun local | Un troisième examen des plans et de la restauration | Die meisten Streitigkeiten wurden noch vor Kurzem überprüft |
+| Trouver une usine | Le profil usine doit être rempli à au moins 80 % | Écarte les annonces coquilles vides |
+| Vérification sur site | Un tiers a contrôlé l'usine et les équipements | Les fournisseurs vérifiés ont beaucoup moins de litiges |
 | Fabrikdirektor en ligne | Répondez à la vidéo en direct, insérée en quelques minutes | Réponses claires et une véritable réponse pour vous |
 | Fornecimento transfronteiriço | Überarbeitete Exportqualificationen | Réduisez les risques liés à la conformité avec l'exportation |
-| Anxinbuy | Reembolsos und Strafen, wenn Mercadorias nicht den Beschreibungen entsprechen | Fügen Sie einen Reklamationsweg zu Qualitätsproblemen hinzu |
+| Anxinbuy | Remboursements et pénalités si la marchandise ne correspond pas | Ajoute une voie de réclamation en cas de problème qualité |
 
 Les badges réduisent le bruit. Ils ne remplacent pas un prélèvement et un contrôle, notamment sur les pièces de sécurité.
 
@@ -161,10 +161,10 @@ Utilisez ce tableau pour décider à quelle place appartient chaque étape. Il s
 
 | Tarefa | Alibaba | 1688 |
 |---|---|---|
-| Idiome et paiement | Anglais, cartes et transferts, assurance commerciale | Chinesisch, RMB, Kaufservice ou agent agréé |
-| Es handelt sich um einen Fornecedor | Schauen et überprüfen Sie es mit dem Video | Recherchez le numéro OE, utilisez une comparaison |
-| Sinais déconfiance | Années d'adhésion, capacité OEM, vidéo de l'armement | Überprüfung nicht vor Ort, Online-Verwaltung, grenzüberschreitende Prüfung |
-| Protection pour le Käufer | Kommerzielle Garantie auf unbezahlte Fahrräder | Plattform- und Vergütungsverhältnis, Cobertura mais fraca |
+| Langue et paiement | Anglais, cartes et virement, Trade Assurance | Chinois, RMB, service d’achat ou agent nécessaire |
+| Trouver un fournisseur | Recherche, puis vérification du stock par vidéo | Recherche par numéro OE, outil de comparaison |
+| Signaux de confiance | Ancienneté, capacité OEM, vidéo de l'entrepôt | Vérification sur site, dirigeant en ligne, fourniture transfrontalière |
+| Protection acheteur | Trade Assurance sur les commandes couvertes | Rapport et indemnisation de la plateforme, couverture plus faible |
 | Prix ​​typique | Inclus erstklassiger Exportdienstleistungen | Prix ​​​​de l'usine nationale les plus bas |
 | Meilleure utilisation | Erste Schritte, personalisierte Spezifikationen, internationale Unterstützung | Références pour les prix, les références les plus vendues, les articles et les emballages |
 
@@ -174,68 +174,68 @@ Aucune des étapes de cet article n’est compliquée. Tous sont spécifiques. C
 
 ## Foire aux questions
 
-**1. Dois-je m'approvisionner en pièces de rechange sur Alibaba ou 1688 ?**
+**1. Dois-je m’approvisionner en pièces de rechange sur Alibaba ou 1688 ?**
 
 <details>
 <summary>Réponse</summary>
 
-Utilisez les deux. Alibaba est plus simple pour une première commande : anglais, Trade Assurance et fournisseurs prêts à exporter. Il comporte également une prime de prix et de nombreux commerçants sans stock réel. 1688 est plus proche des prix d'usine, mais il est uniquement chinois et nécessite un agent ou un service d'achat. De nombreux acheteurs se comparent à Alibaba, puis achètent des SKU répétés sur 1 688.
+Utilisez les deux. Alibaba est plus facile pour une première commande : anglais, Trade Assurance et fournisseurs prêts à l’exportation. Il comporte également un prix plus élevé et de nombreux commerçants sans stock réel. 1688 est plus proche des prix d’usine, mais il est uniquement chinois et nécessite un agent ou un service d’achat. De nombreux acheteurs se comparent à Alibaba, puis achètent des SKU répétés sur 1688.
 </details>
 
-**2. Comment puis-je m'assurer qu'une pièce convient au véhicule ?**
+**2. Comment puis-je m’assurer qu’une pièce convient au véhicule ?**
 
 <details>
 <summary>Réponse</summary>
 
-Commencez par le numéro OE, pas une photo. Ajoutez le VIN, les années modèles et la variante du marché. Confirmer par écrit les spécifications structurelles : taille du filetage, diamètre du joint et pression de dérivation pour un filtre ; nombre de dents et convention de longueur pour une courroie. Demandez au fournisseur de confirmer l'installation par rapport à un catalogue indépendant avant de procéder à l'échantillonnage.
+Commencez par le numéro OE, pas une photo. Ajoutez le VIN, les années modèles et la variante du marché. Confirmez les spécifications structurelles par écrit : taille du filetage, diamètre du joint et pression de dérivation pour un filtre ; nombre de dents et convention de longueur pour une courroie. Demandez au fournisseur de confirmer le montage par rapport à un catalogue indépendant avant l’échantillonnage.
 </details>
 
-**3. Qu'est-ce que le « stock de vapeur » sur Alibaba ?**
+**3. Qu’est-ce que le stock de vapeur sur Alibaba ?**
 
 <details>
 <summary>Réponse</summary>
 
-Des annonces qui semblent abondantes mais qui s'appuient sur peu d'inventaire réel. Pour un SUV chinois, il existait des centaines de référencements, mais seuls trois ou quatre exportateurs détenaient des stocks d'entrepôt vérifiés et des connaissances en matière d'équipement. Le test est une vidéo d'entrepôt en direct avec vos SKU spécifiques et un horodatage actuel. Les commerçants ne peuvent pas le produire ; les actionnaires le peuvent.
+Des annonces qui semblent abondantes mais qui s’appuient sur peu d’inventaire réel. Pour un SUV chinois, des centaines d’annonces existaient, mais seuls trois ou quatre exportateurs détenaient des connaissances vérifiées sur les stocks et l’équipement de l’entrepôt. Le test est une vidéo d’entrepôt en direct avec vos SKU spécifiques et un horodatage actuel. Les commerçants ne peuvent pas le produire ; les actionnaires le peuvent.
 </details>
 
-**4. Comment utiliser l'outil de comparaison de prix de 1688 ?**
+**4. Comment utiliser l’outil de comparaison de prix de 1688 ?**
 
 <details>
 <summary>Réponse</summary>
 
-Recherchez le numéro OE ou une combinaison marque plus pièce. Ouvrez le panneau de comparaison pour voir le prix unitaire, le MOQ, les conditions de paiement et le taux de litige récent pour chaque fournisseur. Le taux de litige moyen de la plateforme est d’environ 2,9 %. Les fournisseurs disposant d’un badge d’audit sur site obtiennent des scores bien inférieurs. Ne choisissez pas le prix unitaire le plus bas si le MOQ et le taux de litige sont pires.
+Recherchez le numéro OE ou une combinaison marque plus pièce. Ouvrez le panneau de comparaison pour voir le prix unitaire, le MOQ, les conditions de paiement et le taux de litige récent pour chaque fournisseur. Le taux de litige moyen de la plateforme est d’environ 2,9 %. Les fournisseurs disposant d’un badge d’audit sur site coûtent beaucoup plus bas. Ne choisissez pas le prix unitaire le plus bas si le MOQ et le taux de litige sont pires.
 </details>
 
-**5. Quels 1688 badges signifient réellement quelque chose ?**
+**5. Quels 1688 badges signifient réellement quelque chose ?**
 
 <details>
 <summary>Réponse</summary>
 
-La vérification sur place signifie qu'un tiers a vérifié l'usine. Le directeur d'usine en ligne signifie une réponse vidéo rapide : ces usines répondent dans les cinq minutes environ 91 % du temps. L’approvisionnement transfrontalier signifie que les qualifications à l’exportation ont été revues. Anxinbuy propose des remboursements et des pénalités pour les contrefaçons. Les badges réduisent le bruit ; ils ne remplacent pas l’inspection.
+La vérification sur site signifie qu’un tiers a vérifié l’usine. Le directeur d’usine en ligne signifie une réponse vidéo rapide - ces usines répondent dans les cinq minutes environ 91 % du temps. L’approvisionnement transfrontalier signifie que les qualifications d’exportation ont été examinées. Anxinbuy propose des remboursements et des pénalités pour les contrefaçons. Les badges réduisent le bruit ; ils ne remplacent pas l’inspection.
 </details>
 
-**6. « Ai-je besoin d'une inspection avant expédition ?**
+**6. Ai-je besoin d’une inspection avant expédition ?**
 
 <details>
 <summary>Réponse</summary>
 
-Oui, surtout lors d'une première commande. Exigez des photos ou une vidéo de votre pièce de référence, mesurée par rapport à vos spécifications, avant le paiement final. Pour l’électronique automobile, l’omission d’un contrôle d’usine est liée à un taux de litige autour de 23 %, bien au-dessus de la moyenne de la plateforme. Un agent d'approvisionnement peut exécuter l'audit et l'inspection localement.
+Oui, surtout lors d’une première commande. Exigez des photos ou des vidéos de votre pièce de référence, mesurées par rapport à vos spécifications, avant le paiement final. Pour l’électronique automobile, l’omission d’un contrôle en usine est liée à un taux de litige d’environ 23 %, bien supérieur à la moyenne de la plateforme. Un agent d’approvisionnement peut effectuer l’audit et l’inspection localement.
 </details>
 
-**7. Quelles certifications un fournisseur de pièces de rechange doit-il posséder ?**
+**7. Quelles certifications un fournisseur de pièces de rechange doit-il posséder ?**
 
 <details>
 <summary>Réponse</summary>
 
-Pour la qualité automobile, la norme IATF 16949 est plus importante que la norme ISO 9001 générique. Pour l'UE, vérifiez la marque E et REACH ; pour les États-Unis, DOT ou SAE sur les pièces de sécurité. Vérifiez toujours le numéro du certificat, sa portée et le lot qu'il couvre. Les produits sans numéro de marque E sont confrontés à un taux de retenue en douane élevé en Europe.
+Pour la qualité automobile, la norme IATF 16949 est plus importante que la norme ISO 9001 générique. Pour l’UE, vérifiez la marque E et REACH ; pour les États-Unis, DOT ou SAE pour les pièces de sécurité. Vérifiez toujours le numéro du certificat, sa portée et le lot qu’il couvre. Les produits sans numéro de marque E sont confrontés à un taux de retenue douanière élevé en Europe.
 </details>
 
-**8. À quoi devrait ressembler une première commande à l'essai ?**
+**8. À quoi devrait ressembler une première commande à l’essai ?**
 
 <details>
 <summary>Réponse</summary>
 
-Gardez-le entre 1 500 et 2 000 $ sur 12 à 20 SKU : filtres, freinage, refroidissement et une pièce de collision. Expédier par avion pour compresser la boucle de rétroaction. Vérifiez la compatibilité, le matériel et l'emballage à l'arrivée. Un petit pilote mesuré vous apprend plus qu’un gros ordre optimiste.
+Gardez-le entre 1 500 et 2 000 dollars pour 12 à 20 références : filtres, freinage, refroidissement et une pièce de collision. Expédiez par avion pour comprimer la boucle de rétroaction. Vérifiez la compatibilité, le matériel et l’emballage à l’arrivée. Un petit pilote mesuré vous apprend plus qu’une grosse commande optimiste.
 </details>
 
 ## Ressources connexes

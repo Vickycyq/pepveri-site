@@ -1,7 +1,7 @@
 ---
-title: "Classification SH, droits de douane et coûts cachés pour les pièces automobiles composites en fibre de carbone"
-description: "Quel code HS correspond aux pièces automobiles en fibre de carbone, 6815 ou 8708 ? Comparez les taux de droits de douane, les coûts de l'article 301 et les dépenses cachées sur les importations composites."
-lead: "Quel code HS correspond aux pièces automobiles en fibre de carbone, 6815 ou 8708 ? Comparez les taux de droits de douane, les coûts de l'article 301 et les dépenses cachées sur les importations composites."
+title: "Code HS pièces auto fibre de carbone"
+description: "Quel code HS pour les pièces automobiles en fibre de carbone, 6815 ou 8708 ? Droits de douane, documentation et coûts cachés à anticiper."
+lead: "Quel code HS pour les pièces automobiles en fibre de carbone, 6815 ou 8708 ? Droits de douane, documentation et coûts cachés à anticiper."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Considérations relatives à l'approvisionnement"
@@ -10,23 +10,23 @@ weight: 40
 date: "2026-12-11"
 draft: false
 faqs:
-  - q: "Quel code SH est utilisé pour les pièces automobiles en fibre de carbone ?"
-    a: "Deux positions s'appliquent généralement. Les articles en fibre de carbone destinés à un usage non électrique relèvent des numéros 6815.11 à 6815.13. Les pièces spécialement conçues pour les véhicules automobiles peuvent relever du numéro 8708. Le bon code dépend de la fonction et de la construction de la pièce, pas seulement de son matériau."
-  - q: "« La fibre de carbone est-elle en franchise de droits aux États-Unis ?"
-    a: "« Le taux NPF sous le numéro 6815.11 est gratuit et celui du numéro 8708 est de 2,5 %. Mais les marchandises originaires de Chine peuvent être assujetties à des droits supplémentaires au titre de l'article 301, et une surtaxe de 10 % ou 12,5 % s'applique à de nombreuses origines depuis juillet 2026. Vérifiez le chiffre actuel avant de fixer votre prix."
-  - q: "Dois-je classer un becquet en fibre de carbone sous 6815 ou 8708 ?"
-    a: "Cela dépend si la pièce est spécialement conçue pour une gamme de véhicules spécifique. Un élément de carrosserie spécifique à un modèle appartient souvent au 8708 ; un article générique en carbone peut rester au 6815. En cas de doute, demandez une décision contraignante."
-  - q: "Quelle est l'assiette fiscale pour les pièces en fibre de carbone dans l'UE ?"
-    a: "L'UE utilise la valeur CIF, qui comprend les marchandises, le fret et l'assurance. Les pièces HS 8708 sont en moyenne assujetties à des droits de douane d'environ 2,7 % et une TVA à l'importation de 17 à 27 % est facturée sur la valeur dédouanée. La TVA est généralement récupérable pour les entreprises enregistrées."
-  - q: "Pourquoi les douanes ont-elles rejeté ma classification en fibre de carbone ?"
-    a: "Les raisons courantes incluent l'absence de détails sur le matériau, la description d'une pièce de véhicule dédiée comme un article générique en carbone, ou l'omission de la teneur en carbone et du module spécifique. Les éléments de déclaration tels que la composition et l'utilisation doivent soutenir le code."
-  - q: "L'article 301 s'applique-t-il aux pièces en fibre de carbone en provenance de Chine ?"
-    a: "C'est possible. Les marchandises d'origine chinoise relevant des numéros 6815 et 8708 peuvent faire l'objet d'un droit supplémentaire en vertu de l'article 301. Le taux exact dépend de la sous-position et des avis en vigueur, alors vérifiez auprès d'un courtier plutôt que de supposer que le code du matériau l'évite."
-  - q: "Quels documents soutiennent une classification des pièces composites ?"
-    a: "Une facture commerciale avec le matériau et l'utilisation, une liste de colisage, le connaissement, un certificat d'origine, des certificats de matériaux nommant la fibre et la résine et, le cas échéant, le dessin ou le rapport d'écart approuvé."
-  - q: "Puis-je recourir à une décision contraignante pour réduire les risques ?"
-    a: "Oui. Une décision contraignante en matière d'informations tarifaires vous donne une position douanière écrite pour un produit défini. Cela prend du temps, mais cela coûte moins cher qu'un reclassement répété et une pénalité à chaque expédition."
-  - q: "Comment puis-je éviter des coûts surprises sur une commande de fibre de carbone ?"
+  - q: "Quel code SH est utilisé pour les pièces automobiles en fibre de carbone ?"
+    a: "Deux positions s’appliquent généralement. Les articles en fibre de carbone destinés à un usage non électrique relèvent des numéros 6815.11 à 6815.13. Les pièces spécialement conçues pour les véhicules automobiles peuvent relever du numéro 8708. Le bon code dépend de la fonction et de la construction de la pièce, pas seulement de son matériau."
+  - q: "La fibre de carbone est-elle en franchise de droits aux États-Unis ?"
+    a: "Le taux NPF sous le numéro 6815.11 est gratuit et celui du numéro 8708 est de 2,5 %. Mais les marchandises originaires de Chine peuvent être assujetties à des droits supplémentaires au titre de l’article 301, et une surtaxe de 10 % ou 12,5 % s’applique à de nombreuses origines depuis juillet 2026. Vérifiez le chiffre actuel avant de fixer votre prix."
+  - q: "Dois-je classer un becquet en fibre de carbone sous 6815 ou 8708 ?"
+    a: "Cela dépend si la pièce est spécialement conçue pour une gamme de véhicules spécifique. Un élément de carrosserie spécifique à un modèle appartient souvent au 8708 ; un article générique en carbone peut rester au 6815. En cas de doute, demandez une décision contraignante."
+  - q: "Quelle est l’assiette fiscale pour les pièces en fibre de carbone dans l’UE ?"
+    a: "L’UE utilise la valeur CIF, qui comprend les marchandises, le fret et l’assurance. Les pièces HS 8708 sont en moyenne assujetties à des droits de douane d’environ 2,7 % et une TVA à l’importation de 17 à 27 % est facturée sur la valeur dédouanée. La TVA est généralement récupérable pour les entreprises enregistrées."
+  - q: "Pourquoi les douanes ont-elles rejeté ma classification en fibre de carbone ?"
+    a: "Les raisons courantes incluent l’absence de détails sur le matériau, la description d’une pièce de véhicule dédiée comme un article générique en carbone, ou l’omission de la teneur en carbone et du module spécifique. Les éléments de déclaration tels que la composition et l’utilisation doivent soutenir le code."
+  - q: "L’article 301 s’applique-t-il aux pièces en fibre de carbone en provenance de Chine ?"
+    a: "C’est possible. Les marchandises d’origine chinoise relevant des numéros 6815 et 8708 peuvent faire l’objet d’un droit supplémentaire en vertu de l’article 301. Le taux exact dépend de la sous-position et des avis en vigueur, alors vérifiez auprès d’un courtier plutôt que de supposer que le code du matériau l’évite."
+  - q: "Quels documents soutiennent une classification des pièces composites ?"
+    a: "Une facture commerciale avec le matériau et l’utilisation, une liste de colisage, le connaissement, un certificat d’origine, des certificats de matériaux nommant la fibre et la résine et, le cas échéant, le dessin ou le rapport d’écart approuvé."
+  - q: "Puis-je recourir à une décision contraignante pour réduire les risques ?"
+    a: "Oui. Une décision contraignante en matière d’informations tarifaires vous donne une position douanière écrite pour un produit défini. Cela prend du temps, mais cela coûte moins cher qu’un reclassement répété et une pénalité à chaque expédition."
+  - q: "Comment puis-je éviter des coûts surprises sur une commande de fibre de carbone ?"
     a: "Classez avant de proposer un devis, modélisez tous les droits superposés, confirmez la base de droits pour votre marché et ajoutez une ligne de contingence. Notre guide des coûts au débarquement montre comment créer la feuille complète."
 ---
 
@@ -55,9 +55,9 @@ Le tarif douanier harmonisé des États-Unis sépare les matériaux en fibre de 
 
 | Titre | Cobertura | Typ NMF de EE.UU. | Articles typiques de carbone |
 |---|---|---|---|
-| 6815.11 | Fibre de carbone | Gratuitement | Fibra crua, estopa |
-| 6815.12 | Tecidos de fibres de carbone. | Gratuitement | Tela tejida, tela vorimprägniert |
-| 6815.13 | Outras-Faserhersteller aus Carbon. | Gratuitement | Peças moldadas, vigas esttruturais. |
+| 6815.11 | Fibres de carbone | Libre | Fibre brute, fil continu |
+| 6815.12 | Tissus de fibres de carbone | Libre | Toile tissée, tissu pré-imprégné |
+| 6815.13 | Autres articles en fibres de carbone | Libre | Pièces moulées, poutres structurelles |
 | 8708 | Pièces et accessoires pour véhicules motorisés. | 2,5 % | Pára-choques, Painéis de Carroceria, besondere Komponenten |
 
 La position 6815 comprend explicitement les fibres de carbone et les articles en fibres de carbone destinés à un usage non électrique. Les bases de données douanières répertorient les pare-chocs moulés en fibre de carbone, les cadres de vélos et les écrans thermiques parmi les marchandises qui y ont été déclarées. Cela en fait une ligne attractive pour un importateur composite.
@@ -76,16 +76,16 @@ Examinez la décision dans l’ordre. Commencez par l’état objectif des march
 
 - La partie a-t-elle son propre titre ailleurs ? Vérifiez d'abord les exclusions.
 - Est-il spécialement conçu ou utilisé principalement pour un véhicule automobile ?
-- De quoi est-il fait et comment est-il construit ?
+- De quoi est-il fait et comment est-il construit ?
 - Vos preuves soutiennent-elles le titre que vous souhaitez déclarer ?
 
 | Attention | Pontos Abs. 6815 | Ponts pour 8708 |
 |---|---|---|
-| Absicht des Designs | Leistung der Lampe aus Carbono generischem. | Projet pour un modèle avec nom |
-| Documentation | Apenas uma hora de dados do materials | Plan de montage et mise en route du véhicule. |
+| Intention de conception | Profilé ou feuille de carbone générique | Outillé pour un modèle précis |
+| Documentation | Uniquement la fiche technique matière | Plan d'ajustement et application véhicule |
 | Forme | Rollo, Tela, Tubo, Viga. | Parachoques, Painel ou Spoiler |
-| Comprador | Hersteller ou Händler | Éléments spécifiques du Fahrzeugs ou des Alt-Tunings |
-| Description des ventes | Vente de matériel et de tamanho. | Verkauf durch Marke, Modell und Jahr. |
+| Acheteur | Fabricant ou distributeur | Propriétaire du véhicule ou atelier de tuning |
+| Description de vente | Vendu par matière et dimension | Vendu par marque, modèle et année |
 
 Aucune rangée ne décide de l’affaire. Le poids de la preuve oui. Une pièce comportant quatre rangées à droite est une pièce de véhicule solide. Une pièce avec quatre à gauche est un article en carbone.
 
@@ -93,7 +93,7 @@ Un spoiler conçu et fabriqué pour un modèle sportif a une fonction claire. C'
 
 ### Les arguments en faveur d’une décision contraignante
 
-Si une partie peut raisonnablement être classée sous deux rubriques, demandez aux douanes une décision contraignante. Aux États-Unis, il s’agit d’une décision contraignante ; dans l’UE, il s’agit d’informations tarifaires contraignantes. Vous décrivez le produit en détail et recevez une position écrite.
+Si une partie peut raisonnablement être classée sous deux rubriques, demandez aux douanes une décision contraignante. Aux États-Unis, il s’agit d’une décision contraignante ; dans l’UE, il s’agit d’informations tarifaires contraignantes. Vous décrivez le produit en détail et recevez une position écrite.
 
 Un importateur européen de diffuseurs de carbone a eu recours à une décision tarifaire contraignante après la contestation de deux expéditions. La décision a mis des semaines à être obtenue. Cela a mis fin aux retenues répétées et a permis à l'équipe commerciale d'évaluer en toute confiance. Le coût de l’application était bien inférieur au temps de stockage et de courtage qu’elle remplaçait.
 
@@ -103,12 +103,12 @@ Cet article donne un cadre, pas une conclusion juridique. Seul un courtier ou un
 
 Le tarif de base n'est que la première ligne. Depuis 2025, des mesures supplémentaires ont fortement modifié le total. Ces chiffres sont des références de planification et non des devis. Les tarifs évoluent par préavis et votre code à dix chiffres contrôle le résultat. Le code HS pour les pièces automobiles en fibre de carbone détermine laquelle de ces lignes s'applique, alors définissez la classification avant de modéliser le coût.
 
-| Cargar | Base | Figure de plan | Bitte bewerben Sie sich a |
+| Taxe | Base | Chiffre de planification | S'applique à |
 |---|---|---|---|
-| Droit NMF, 6815 | Valeur agrégée | Gratuitement | Artigos de fibre de carbone, EE. UU. |
-| Derecho NMF, 8708 | Valeur agrégée | 2,5 % | Peças de veículos motorizados, EE. UU. |
+| Droit NPF, 6815 | Valeur déclarée | Libre | Articles en fibre de carbone, États-Unis |
+| Droit NPF, 8708 | Valeur déclarée | 2,5 % | Pièces de véhicules automobiles, États-Unis |
 | Recharger le travail de Forzoso | Valeur agrégée | 10 % ou 12,5 % | Plus de printemps à partir de juillet 2026 |
-| Abschnitt 301 de Chine | Valeur agrégée | Zweite Sekunde oder Untertitel wechseln | Produits Ursprüngliche Chinasische |
+| Section 301 Chine | Valeur déclarée | Selon la sous-position | Marchandises d'origine chinoise |
 | Impôt de l'UE, 8708 | Tapferkeit cif | Alrededor fait 2,7% promedio | Informations sur l'UE |
 | IVA d'importation de l'UE | CIF bitte direct | 17-27 % par mois | Informations sur l'UE |
 
@@ -131,7 +131,7 @@ Les frais de douane sont visibles. Les coûts spécifiques aux composites ne le 
 - **Stockage et examens.** Un conteneur retenu peut coûter entre 100 et 300 $ par jour en détention et en stockage.
 - **Reprise du montage.** Une pièce en carbone qui ne correspond pas au véhicule crée un retour. Les droits payés à l'importation ne sont pas récupérés.
 
-Un capot en fibre de carbone est arrivé avec le bon code mais pas de déclaration en résine. L'importateur a passé deux jours à rechercher les données. Le conteneur était stationné au terminal. Le devoir était juste ; les documents ne l'étaient pas.
+Un capot en fibre de carbone est arrivé avec le bon code mais pas de déclaration en résine. L'importateur a passé deux jours à rechercher les données. Le conteneur était stationné au terminal. Le devoir était juste ; les documents ne l'étaient pas.
 
 ### Pourquoi les dossiers composites sont plus souvent remis en question
 
@@ -186,63 +186,63 @@ Ajoutez maintenant les autres lignes. Le fret, l'assurance, le MPF, le HMF, les 
 <details>
 <summary><strong>1. Quel code SH est utilisé pour les pièces automobiles en fibre de carbone ?</strong></summary>
 
-Deux titres s'appliquent généralement. Les articles en fibre de carbone destinés à un usage non électrique relèvent des numéros 6815.11 à 6815.13. Les pièces spécialement conçues pour les véhicules automobiles peuvent relever du numéro 8708. Le bon code dépend de la fonction et de la construction de la pièce, et pas seulement de son matériau.
+Deux positions s’appliquent généralement. Les articles en fibre de carbone destinés à un usage non électrique relèvent des numéros 6815.11 à 6815.13. Les pièces spécialement conçues pour les véhicules automobiles peuvent relever du numéro 8708. Le bon code dépend de la fonction et de la construction de la pièce, pas seulement de son matériau.
 
 </details>
 
 <details>
 <summary><strong>2. La fibre de carbone est-elle en franchise de droits aux États-Unis ?</strong></summary>
 
-Le taux NPF pour le numéro 6815.11 est gratuit et celui pour le numéro 8708 est de 2,5 %. Mais les produits originaires de Chine peuvent être soumis à des droits supplémentaires au titre de l'article 301, et une surtaxe de 10 % ou 12,5 % s'applique à de nombreuses origines depuis juillet 2026. Vérifiez le chiffre actuel avant d'établir le prix.
+Le taux NPF sous le numéro 6815.11 est gratuit et celui du numéro 8708 est de 2,5 %. Mais les marchandises originaires de Chine peuvent être assujetties à des droits supplémentaires au titre de l’article 301, et une surtaxe de 10 % ou 12,5 % s’applique à de nombreuses origines depuis juillet 2026. Vérifiez le chiffre actuel avant de fixer votre prix.
 
 </details>
 
 <details>
-<summary><strong>3. Dois-je classer un becquet en fibre de carbone sous 6815 ou 8708 ?</strong></summary>
+<summary><strong>3. Dois-je classer un becquet en fibre de carbone sous 6815 ou 8708 ?</strong></summary>
 
-Cela dépend si la pièce est spécialement conçue pour une gamme de véhicules spécifique. Un composant de carrosserie spécifique au modèle appartient souvent au 8708 ; un article générique en carbone peut rester en 6815. En cas de doute, demandez une décision contraignante.
-
-</details>
-
-<details>
-<summary><strong>4. Quelle est l’assiette fiscale pour les pièces en fibre de carbone dans l’UE ?</strong></summary>
-
-L'UE utilise la valeur CIF, qui comprend les marchandises, le fret et l'assurance. Les pièces HS 8708 sont en moyenne assujetties à des droits de douane d'environ 2,7 % et une TVA à l'importation de 17 à 27 % est facturée sur la valeur dédouanée. La TVA est généralement récupérable pour les entreprises enregistrées.
+Cela dépend si la pièce est spécialement conçue pour une gamme de véhicules spécifique. Un élément de carrosserie spécifique à un modèle appartient souvent au 8708 ; un article générique en carbone peut rester au 6815. En cas de doute, demandez une décision contraignante.
 
 </details>
 
 <details>
-<summary><strong>5. Pourquoi les douanes ont-elles rejeté ma classification en fibre de carbone ?</strong></summary>
+<summary><strong>4. Quelle est l’assiette fiscale pour les pièces en fibre de carbone dans l’UE ?</strong></summary>
 
-Les raisons courantes incluent l'absence de détails sur le matériau, la description d'une pièce de véhicule dédiée comme un article générique en carbone ou l'omission de la teneur en carbone et du module spécifique. Les éléments de déclaration tels que la composition et l'utilisation doivent prendre en charge le code.
-
-</details>
-
-<details>
-<summary><strong>6. L'article 301 s'applique-t-il aux pièces en fibre de carbone en provenance de Chine ?</strong></summary>
-
-Ça peut. Les marchandises d'origine chinoise relevant des numéros 6815 et 8708 peuvent faire l'objet d'un droit supplémentaire en vertu de l'article 301. Le taux exact dépend du sous-titre et des avis en vigueur, alors vérifiez auprès d'un courtier plutôt que de supposer que le code du matériau l'évite.
+L’UE utilise la valeur CIF, qui comprend les marchandises, le fret et l’assurance. Les pièces HS 8708 sont en moyenne assujetties à des droits de douane d’environ 2,7 % et une TVA à l’importation de 17 à 27 % est facturée sur la valeur dédouanée. La TVA est généralement récupérable pour les entreprises enregistrées.
 
 </details>
 
 <details>
-<summary><strong>7. Quels documents prennent en charge une classification des pièces composites ?</strong></summary>
+<summary><strong>5. Pourquoi les douanes ont-elles rejeté ma classification en fibre de carbone ?</strong></summary>
 
-Une facture commerciale avec le matériel et l'utilisation, une liste de colisage, le connaissement, un certificat d'origine, des certificats de matériaux nommant la fibre et la résine et, le cas échéant, le dessin ou le rapport d'écart approuvé.
-
-</details>
-
-<details>
-<summary><strong>8. Puis-je utiliser une décision contraignante pour réduire les risques ?</strong></summary>
-
-Oui. Une décision contraignante en matière de renseignements tarifaires vous donne une position douanière écrite pour un produit défini. Cela prend du temps, mais cela revient moins cher qu’un reclassement répété et une pénalité à chaque expédition.
+Les raisons courantes incluent l’absence de détails sur le matériau, la description d’une pièce de véhicule dédiée comme un article générique en carbone, ou l’omission de la teneur en carbone et du module spécifique. Les éléments de déclaration tels que la composition et l’utilisation doivent soutenir le code.
 
 </details>
 
 <details>
-<summary><strong>9. Comment puis-je éviter des coûts surprises sur une commande de fibre de carbone ?</strong></summary>
+<summary><strong>6. L’article 301 s’applique-t-il aux pièces en fibre de carbone en provenance de Chine ?</strong></summary>
 
-Classez avant de proposer un devis, modélisez tous les droits superposés, confirmez la base des droits pour votre marché et ajoutez une ligne de contingence. Notre guide des coûts au débarquement montre comment créer la feuille complète.
+C’est possible. Les marchandises d’origine chinoise relevant des numéros 6815 et 8708 peuvent faire l’objet d’un droit supplémentaire en vertu de l’article 301. Le taux exact dépend de la sous-position et des avis en vigueur, alors vérifiez auprès d’un courtier plutôt que de supposer que le code du matériau l’évite.
+
+</details>
+
+<details>
+<summary><strong>7. Quels documents soutiennent une classification des pièces composites ?</strong></summary>
+
+Une facture commerciale avec le matériau et l’utilisation, une liste de colisage, le connaissement, un certificat d’origine, des certificats de matériaux nommant la fibre et la résine et, le cas échéant, le dessin ou le rapport d’écart approuvé.
+
+</details>
+
+<details>
+<summary><strong>8. Puis-je recourir à une décision contraignante pour réduire les risques ?</strong></summary>
+
+Oui. Une décision contraignante en matière d’informations tarifaires vous donne une position douanière écrite pour un produit défini. Cela prend du temps, mais cela coûte moins cher qu’un reclassement répété et une pénalité à chaque expédition.
+
+</details>
+
+<details>
+<summary><strong>9. Comment puis-je éviter des coûts surprises sur une commande de fibre de carbone ?</strong></summary>
+
+Classez avant de proposer un devis, modélisez tous les droits superposés, confirmez la base de droits pour votre marché et ajoutez une ligne de contingence. Notre guide des coûts au débarquement montre comment créer la feuille complète.
 
 </details>
 

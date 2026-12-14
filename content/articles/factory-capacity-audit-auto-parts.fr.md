@@ -1,7 +1,7 @@
 ---
-title: "Audit de capacité d’une usine de pièces automobiles : votre fournisseur peut-il livrer votre volume ?"
-description: "Vérifiez la capacité de production réelle d'un fournisseur avant de vous engager. Découvrez les trois couches de capacité, comment trouver le goulot d'étranglement, le TRS, la capacité engagée et l'essai qui le prouve."
-lead: "Vérifiez la capacité de production réelle d'un fournisseur avant de vous engager. Découvrez les trois couches de capacité, comment trouver le goulot d'étranglement, le TRS, la capacité engagée et l'essai qui le prouve."
+title: "Audit de capacité usine pièces auto"
+description: "Audit de capacité d'une usine de pièces automobiles : distinguer rendement théorique, pratique et effectif validé avant d'engager un volume."
+lead: "Audit de capacité d'une usine de pièces automobiles : distinguer rendement théorique, pratique et effectif validé avant d'engager un volume."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Considérations relatives à l'approvisionnement"
@@ -10,23 +10,23 @@ weight: 40
 date: "2026-12-11"
 draft: false
 faqs:
-  - q: "Qu'est-ce qu'un audit de capacité d'usine ?"
-    a: "Il s'agit de vérifier si un fournisseur peut réellement produire et livrer votre volume à temps. Un audit de capacité va au-delà du numéro de brochure. Il teste l'étape de goulot d'étranglement, le temps de cycle réel, les heures de travail, le TRG, les rebuts et la quantité de capacité déjà engagée auprès d'autres clients."
-  - q: "« Quelle est la différence entre la capacité théorique et la capacité effective ?"
-    a: "La capacité théorique suppose que la ligne fonctionne sans arrêt, sans configuration, sans panne et sans rebut. La capacité effective soustrait les changements, la maintenance, les temps d'arrêt et les pièces rejetées. Le numéro effectif de bonnes pièces est celui qui affecte votre date de livraison."
-  - q: "Comment trouver le goulot d'étranglement dans une usine ?"
-    a: "Parcourez le processus et découvrez où les travaux en cours s'accumulent. Une usine peut avoir dix lignes d'assemblage rapides et un petit four de durcissement. Le four définit le rendement réel. Calculez la capacité de chaque station et utilisez le chiffre le plus bas, pas la somme de toutes les machines."
-  - q: "Qu'est-ce que l'OEE et pourquoi est-il important pour la capacité ?"
-    a: "OEE signifie Global Equipment Effectiveness. Il multiplie la disponibilité, les performances et la qualité. Il convertit la vitesse nominale d'une machine en bonnes pièces qu'une ligne produit réellement. Une usine qui revendique sa pleine capacité mais qui fonctionne à 60 % de son OEE ne peut pas fournir le numéro de brochure."
-  - q: "Qu'est-ce que la capacité engagée ?"
-    a: "C'est la part de production déjà promise à d'autres clients. Une usine avec 100 000 unités de capacité mensuelle et 95 000 engagées n'en a que 5 000 pour vous. Demandez à voir le calendrier ou le carnet de production. La capacité totale ne signifie pas grand-chose sans capacité disponible."
-  - q: "Comment une commande d'essai peut-elle vérifier la capacité ?"
+  - q: "Qu’est-ce qu’un audit de capacité d’usine ?"
+    a: "Il s’agit de vérifier si un fournisseur peut réellement produire et livrer votre volume à temps. Un audit de capacité va au-delà du numéro de brochure. Il teste l’étape de goulot d’étranglement, le temps de cycle réel, les heures de travail, le TRG, les rebuts et la quantité de capacité déjà engagée auprès d’autres clients."
+  - q: "Quelle est la différence entre la capacité théorique et la capacité effective ?"
+    a: "La capacité théorique suppose que la ligne fonctionne sans arrêt, sans configuration, sans panne et sans rebut. La capacité effective soustrait les changements, la maintenance, les temps d’arrêt et les pièces rejetées. Le numéro effectif de bonnes pièces est celui qui affecte votre date de livraison."
+  - q: "Comment trouver le goulot d’étranglement dans une usine ?"
+    a: "Parcourez le processus et découvrez où les travaux en cours s’accumulent. Une usine peut avoir dix lignes d’assemblage rapides et un petit four de durcissement. Le four définit le rendement réel. Calculez la capacité de chaque station et utilisez le chiffre le plus bas, pas la somme de toutes les machines."
+  - q: "Qu’est-ce que l’OEE et pourquoi est-il important pour la capacité ?"
+    a: "OEE signifie Global Equipment Effectiveness. Il multiplie la disponibilité, les performances et la qualité. Il convertit la vitesse nominale d’une machine en bonnes pièces qu’une ligne produit réellement. Une usine qui revendique sa pleine capacité mais qui fonctionne à 60 % de son OEE ne peut pas fournir le numéro de brochure."
+  - q: "Qu’est-ce que la capacité engagée ?"
+    a: "C’est la part de production déjà promise à d’autres clients. Une usine avec 100 000 unités de capacité mensuelle et 95 000 engagées n’en a que 5 000 pour vous. Demandez à voir le calendrier ou le carnet de production. La capacité totale ne signifie pas grand-chose sans capacité disponible."
+  - q: "Comment une commande d’essai peut-elle vérifier la capacité ?"
     a: "Un essai pilote rémunéré de 500 à 1 000 pièces révèle le temps de cycle réel, le taux de rebut et la disponibilité. Mesurez les bonnes pièces par rapport aux jours promis. Un fournisseur qui refuse un petit essai vous dit que la réclamation ne tiendra pas."
-  - q: "« Les factures d'électricité peuvent-elles prouver la capacité de l'usine ?"
-    a: "Ils constituent un indice utile. Une usine qui prétend produire 24 heures sur 24 mais affiche de faibles factures d'électricité fonctionne bien en deçà de ce qu'elle prétend. Combinez les registres des services publics avec les réceptions de matières premières, les journaux d'expédition et le calendrier en cours. Aucun document ne prouve à lui seul la capacité."
-  - q: "Quel taux d'utilisation dois-je rechercher chez un fournisseur ?"
-    a: "De nombreux acheteurs préfèrent environ 70 à 85 pour cent. Cela laisse de la place pour votre commande et pour une mauvaise journée. Un fournisseur proche de 100 pour cent n'a pas de marge, donc un petit retard ou une commande urgente de quelqu'un d'autre repoussera votre livraison. Considérez la fourchette comme un guide."
-  - q: "Quels signaux d'alarme indiquent qu'une revendication de capacité est fausse ?"
+  - q: "Les factures d’électricité peuvent-elles prouver la capacité de l’usine ?"
+    a: "Ils constituent un indice utile. Une usine qui prétend produire 24 heures sur 24 mais affiche de faibles factures d’électricité fonctionne bien en deçà de ce qu’elle prétend. Combinez les registres des services publics avec les réceptions de matières premières, les journaux d’expédition et le calendrier en cours. Aucun document ne prouve à lui seul la capacité."
+  - q: "Quel taux d’utilisation dois-je rechercher chez un fournisseur ?"
+    a: "De nombreux acheteurs préfèrent environ 70 à 85 pour cent. Cela laisse de la place pour votre commande et pour une mauvaise journée. Un fournisseur proche de 100 pour cent n’a pas de marge, donc un petit retard ou une commande urgente de quelqu’un d’autre repoussera votre livraison. Considérez la fourchette comme un guide."
+  - q: "Quels signaux d’alarme indiquent qu’une revendication de capacité est fausse ?"
     a: "Le même numéro pour chaque produit, un devis accepté sans vérifier le calendrier, pas de répartition des équipes ou du temps de cycle, des machines inutilisées sans explication, un refus de montrer le retard et une usine qui ne lancera pas de projet pilote. Deux devraient arrêter la commande."
 ---
 
@@ -46,11 +46,11 @@ C'est la première règle d'un audit de capacité d'usine. Refusez la réponse g
 
 Les fournisseurs mentent rarement exprès. Ils citent un chiffre théorique et laissent l'acheteur le considérer comme une promesse. Un audit de capacité d’usine consiste principalement à séparer ce qu’une ligne pourrait faire de ce qu’elle fera pour vous. Séparez trois couches et la confusion disparaît.
 
-| Kap | ce qui signifie | c'est ce que tu ignores |
+| Niveau | Ce que cela signifie | Ce que cela ignore |
 |---|---|---|
-| Théorique | Maximale Produktion bei idealer Geschwindigkeit, en jedem Fall | Puesta en marcha, averías, desguaces, wendet sich. |
-| Praktique | La production est effectuée selon des conditions normales | Sein Qualifikationsniveau ist gering |
-| Efetivo (gültig) | Les boas peças sont réellement produites après les pertes. | Nada : Il s'agit d'un véritable numéro. |
+| Théorique | Production maximale à vitesse idéale, sans arrêt | Montage, pannes, rebuts, équipes |
+| Pratique | Production soutenue en conditions normales | Votre niveau de qualité, lignes partagées |
+| Effectif (validé) | Bonnes pièces réellement produites après pertes | Rien — c'est le chiffre utile |
 
 Le nombre qui compte est la production efficace de bonnes pièces. Une presse conçue pour 40 courses par minute peut produire beaucoup moins de pièces acceptées une fois que vous comptez les changements de bobines, l'entretien des matrices et les retouches. Une brochure montre la première couche. Votre date de livraison dépend du troisième. Ne planifiez jamais un lancement autour d’un chiffre que le fournisseur ne peut pas expliquer ligne par ligne.
 
@@ -68,7 +68,7 @@ Parcourez le processus depuis la matière première jusqu'à l'emballage. Recher
 - Une usine de freinage peut former des plaquettes rapidement mais les durcir lentement.
 - Une ligne de capteur peut s’assembler rapidement et s’étalonner lentement.
 
-Calculez la capacité de chaque station et utilisez le chiffre le plus bas. Ajouter des machines ailleurs n’aide pas. Une équipe d'audit vietnamienne a découvert un jour une usine d'emboutissage qui produisait d'énormes volumes alors que sa plus grande presse était en panne depuis trois semaines. Personne n’en a parlé. Le goulot d’étranglement n’était pas la presse qu’ils montraient ; ce n'était pas la presse.
+Calculez la capacité de chaque station et utilisez le chiffre le plus bas. Ajouter des machines ailleurs n’aide pas. Une équipe d'audit vietnamienne a découvert un jour une usine d'emboutissage qui produisait d'énormes volumes alors que sa plus grande presse était en panne depuis trois semaines. Personne n’en a parlé. Le goulot d’étranglement n’était pas la presse qu’ils montraient ; ce n'était pas la presse.
 
 Demandez ce qui se passe lorsque le goulot d’étranglement cesse. Une usine sérieuse dispose d’un plan de maintenance, d’outillages de rechange et d’une idée approximative de la durée d’une réparation. Un faible découvre le problème lorsque votre commande est déjà en retard. Un audit de capacité n'est pas terminé tant que vous ne connaissez pas le mode de défaillance de l'étape la plus lente.
 
@@ -160,84 +160,84 @@ Un importateur européen a passé une première commande de 30 000 pièces aupr�
 
 ## Foire aux questions
 
-**1. Qu'est-ce qu'un audit de capacité d'usine ?**
+**1. Qu’est-ce qu’un audit de capacité d’usine ?**
 
 <details>
 <summary>Réponse</summary>
 
-Il s’agit de vérifier si un fournisseur peut réellement produire et livrer votre volume à temps. Un audit de capacité va au-delà du numéro de brochure. Il teste l'étape de goulot d'étranglement, le temps de cycle réel, les heures de travail, le TRG, les rebuts et la capacité déjà engagée auprès d'autres clients.
+Il s’agit de vérifier si un fournisseur peut réellement produire et livrer votre volume à temps. Un audit de capacité va au-delà du numéro de brochure. Il teste l’étape de goulot d’étranglement, le temps de cycle réel, les heures de travail, le TRG, les rebuts et la quantité de capacité déjà engagée auprès d’autres clients.
 
 </details>
 
-**2. « Quelle est la différence entre la capacité théorique et la capacité effective ?**
+**2. Quelle est la différence entre la capacité théorique et la capacité effective ?**
 
 <details>
 <summary>Réponse</summary>
 
-La capacité théorique suppose que la ligne fonctionne sans arrêt, sans réglage, sans panne et sans rebut. La capacité effective soustrait les changements, la maintenance, les temps d’arrêt et les pièces rejetées. Le numéro de bonne pièce effectif est celui qui affecte votre date de livraison.
+La capacité théorique suppose que la ligne fonctionne sans arrêt, sans configuration, sans panne et sans rebut. La capacité effective soustrait les changements, la maintenance, les temps d’arrêt et les pièces rejetées. Le numéro effectif de bonnes pièces est celui qui affecte votre date de livraison.
 
 </details>
 
-**3. Comment trouver le goulot d'étranglement dans une usine ?**
+**3. Comment trouver le goulot d’étranglement dans une usine ?**
 
 <details>
 <summary>Réponse</summary>
 
-Parcourez le processus et découvrez où les travaux en cours s'accumulent. Une usine peut disposer de dix chaînes d’assemblage rapides et d’un petit four de durcissement. Le four règle la puissance réelle. Calculez la capacité de chaque station et utilisez le chiffre le plus bas, et non la somme de toutes les machines.
+Parcourez le processus et découvrez où les travaux en cours s’accumulent. Une usine peut avoir dix lignes d’assemblage rapides et un petit four de durcissement. Le four définit le rendement réel. Calculez la capacité de chaque station et utilisez le chiffre le plus bas, pas la somme de toutes les machines.
 
 </details>
 
-**4. Qu'est-ce que l'OEE et pourquoi est-il important pour la capacité ?**
+**4. Qu’est-ce que l’OEE et pourquoi est-il important pour la capacité ?**
 
 <details>
 <summary>Réponse</summary>
 
-OEE signifie Efficacité Globale des Équipements. Il multiplie la disponibilité, la performance et la qualité. Il convertit la vitesse nominale d'une machine en bonnes pièces qu'une ligne produit réellement. Une usine qui revendique sa pleine capacité mais qui fonctionne à 60 pour cent de son OEE ne peut pas fournir le numéro de brochure.
+OEE signifie Global Equipment Effectiveness. Il multiplie la disponibilité, les performances et la qualité. Il convertit la vitesse nominale d’une machine en bonnes pièces qu’une ligne produit réellement. Une usine qui revendique sa pleine capacité mais qui fonctionne à 60 % de son OEE ne peut pas fournir le numéro de brochure.
 
 </details>
 
-**5. Qu'est-ce que la capacité engagée ?**
+**5. Qu’est-ce que la capacité engagée ?**
 
 <details>
 <summary>Réponse</summary>
 
-C'est la part de production déjà promise à d'autres clients. Une usine avec 100 000 unités de capacité mensuelle et 95 000 engagées n'en a que 5 000 pour vous. Demandez à voir le calendrier ou le carnet de production. La capacité totale ne signifie pas grand-chose sans capacité disponible.
+C’est la part de production déjà promise à d’autres clients. Une usine avec 100 000 unités de capacité mensuelle et 95 000 engagées n’en a que 5 000 pour vous. Demandez à voir le calendrier ou le carnet de production. La capacité totale ne signifie pas grand-chose sans capacité disponible.
 
 </details>
 
-**6. Comment une commande d'essai peut-elle vérifier la capacité ?**
+**6. Comment une commande d’essai peut-elle vérifier la capacité ?**
 
 <details>
 <summary>Réponse</summary>
 
-Un essai pilote payant de 500 à 1 000 pièces expose le temps de cycle réel, le taux de rebut et la disponibilité. Mesurez les bons morceaux par rapport aux jours promis. Un fournisseur qui refuse un petit essai vous dit que la réclamation ne tiendra pas.
+Un essai pilote rémunéré de 500 à 1 000 pièces révèle le temps de cycle réel, le taux de rebut et la disponibilité. Mesurez les bonnes pièces par rapport aux jours promis. Un fournisseur qui refuse un petit essai vous dit que la réclamation ne tiendra pas.
 
 </details>
 
-**7. « Les factures d'électricité peuvent-elles prouver la capacité de l'usine ?**
+**7. Les factures d’électricité peuvent-elles prouver la capacité de l’usine ?**
 
 <details>
 <summary>Réponse</summary>
 
-Ils constituent un indice utile. Une usine qui prétend produire 24 heures sur 24 mais affiche de faibles factures d'électricité fonctionne bien en deçà de ses prévisions. Combinez les enregistrements des services publics avec les réceptions de matières premières, les journaux d'expédition et le calendrier en direct. Aucun document ne prouve à lui seul la capacité.
+Ils constituent un indice utile. Une usine qui prétend produire 24 heures sur 24 mais affiche de faibles factures d’électricité fonctionne bien en deçà de ce qu’elle prétend. Combinez les registres des services publics avec les réceptions de matières premières, les journaux d’expédition et le calendrier en cours. Aucun document ne prouve à lui seul la capacité.
 
 </details>
 
-**8. Quel taux d'utilisation dois-je rechercher chez un fournisseur ?**
+**8. Quel taux d’utilisation dois-je rechercher chez un fournisseur ?**
 
 <details>
 <summary>Réponse</summary>
 
-De nombreux acheteurs préfèrent environ 70 à 85 pour cent. Cela laisse de la place pour votre commande et pour une mauvaise journée. Un fournisseur proche de 100 % n'a pas de réserve, donc un petit retard ou une commande urgente de quelqu'un d'autre repoussera votre livraison. Considérez la gamme comme un guide.
+De nombreux acheteurs préfèrent environ 70 à 85 pour cent. Cela laisse de la place pour votre commande et pour une mauvaise journée. Un fournisseur proche de 100 pour cent n’a pas de marge, donc un petit retard ou une commande urgente de quelqu’un d’autre repoussera votre livraison. Considérez la fourchette comme un guide.
 
 </details>
 
-**9. Quels signaux d'alarme indiquent qu'une revendication de capacité est fausse ?**
+**9. Quels signaux d’alarme indiquent qu’une revendication de capacité est fausse ?**
 
 <details>
 <summary>Réponse</summary>
 
-Le même numéro pour chaque produit, un devis accepté sans vérifier le calendrier, pas de répartition des équipes ni du temps de cycle, des machines inactives sans explication, un refus de montrer le retard et une usine qui ne lancera pas de pilote. Deux personnes devraient arrêter la commande.
+Le même numéro pour chaque produit, un devis accepté sans vérifier le calendrier, pas de répartition des équipes ou du temps de cycle, des machines inutilisées sans explication, un refus de montrer le retard et une usine qui ne lancera pas de projet pilote. Deux devraient arrêter la commande.
 
 </details>
 

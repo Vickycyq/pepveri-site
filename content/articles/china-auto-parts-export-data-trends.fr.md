@@ -1,7 +1,7 @@
 ---
-title: "Données et tendances des exportations de pièces automobiles en Chine : ce que les acheteurs doivent savoir (2026)"
-description: "Données sur les exportations de pièces automobiles chinoises décodées pour les acheteurs. Three data definitions explained, category breakdowns, EV growth, tariffs and shifting destinations — with what each trend means for sourcing."
-lead: "Données sur les exportations de pièces automobiles chinoises décodées pour les acheteurs. Three data definitions explained, category breakdowns, EV growth, tariffs and shifting destinations — with what each trend means for sourcing."
+title: "Exportations pièces automobiles Chine 2026"
+description: "Données d'exportation des pièces automobiles chinoises en 2026 : chiffres CAAM et douanes, catégories porteuses et signaux de demande par marché."
+lead: "Données d'exportation des pièces automobiles chinoises en 2026 : chiffres CAAM et douanes, catégories porteuses et signaux de demande par marché."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Bases de l’approvisionnement en pièces automobiles en Chine"
@@ -10,27 +10,27 @@ weight: 80
 date: "2026-12-11"
 draft: false
 faqs:
-  - q: "Combien la Chine a-t-elle exporté de pièces automobiles en 2025 ?"
-    a: "Cela dépend de la définition. Les exportations de pièces automobiles au sens large ont atteint environ 95,1 milliards de dollars, en hausse de 2,4% selon les données CAAM des douanes. Le chiffre plus restreint des \"pièces automobiles traditionnelles\" était de 95,7 milliards de dollars, en hausse de 2,6%. La catégorie HS 8708 s'est élevée à 59,1 milliards de dollars, en hausse de 4,07%. L'écart est une portée statistique, pas une erreur."
-  - q: "Pourquoi les chiffres des exportations chinoises de pièces automobiles diffèrent-ils autant ?"
-    a: "Parce que les sources utilisent des limites différentes. Une définition large inclut les pneus, le verre et les batteries. Une définition étroite ne compte que les pièces HS 8708. Aucune des deux n'est fausse, mais elles ne peuvent pas être additionnées. Vérifiez toujours quelle définition utilise un nombre avant de le comparer."
-  - q: "« Les exportations de pièces automobiles augmentent-elles ou ralentissent-elles ?"
-    a: "Les deux, selon la catégorie. Les pièces traditionnelles ont augmenté de 2 à 4 % en 2025, après une croissance à deux chiffres plus tôt. En 2026, le rythme est revenu à environ 8 % au cours des huit premiers mois. Les catégories lentes sont matures ; les plus rapides sont les nouvelles énergies et les composants intelligents."
-  - q: "« Quelles pièces automobiles la Chine exporte-t-elle le plus ?"
+  - q: "Combien la Chine a-t-elle exporté de pièces automobiles en 2025 ?"
+    a: "Cela dépend de la définition. Les exportations de pièces automobiles au sens large ont atteint environ 95,1 milliards de dollars, en hausse de 2,4% selon les données CAAM des douanes. Le chiffre plus restreint des »pièces automobiles traditionnelles«  était de 95,7 milliards de dollars, en hausse de 2,6%. La catégorie HS 8708 s’est élevée à 59,1 milliards de dollars, en hausse de 4,07%. L’écart est une portée statistique, pas une erreur."
+  - q: "Pourquoi les chiffres des exportations chinoises de pièces automobiles diffèrent-ils autant ?"
+    a: "Parce que les sources utilisent des limites différentes. Une définition large inclut les pneus, le verre et les batteries. Une définition étroite ne compte que les pièces HS 8708. Aucune des deux n’est fausse, mais elles ne peuvent pas être additionnées. Vérifiez toujours quelle définition utilise un nombre avant de le comparer."
+  - q: "Les exportations de pièces automobiles augmentent-elles ou ralentissent-elles ?"
+    a: "Les deux, selon la catégorie. Les pièces traditionnelles ont augmenté de 2 à 4 % en 2025, après une croissance à deux chiffres plus tôt. En 2026, le rythme est revenu à environ 8 % au cours des huit premiers mois. Les catégories lentes sont matures ; les plus rapides sont les nouvelles énergies et les composants intelligents."
+  - q: "Quelles pièces automobiles la Chine exporte-t-elle le plus ?"
     a: "Les pièces de carrosserie étaient en tête avec environ 10 milliards de dollars en 2025, suivies par les systèmes de freinage avec 8,1 milliards de dollars et les systèmes de roues avec 7 milliards de dollars. Les pneus constituaient une catégorie majeure avec 19,2 milliards de dollars. Les pièces clés représentaient 46,4 % des exportations de pièces traditionnelles."
   - q: "Comment les composants des véhicules électriques modifient-ils la composition des exportations chinoises ?"
-    a: "« Les pièces de véhicules à énergie nouvelle ont augmenté d'environ 58,6 % et les composants intelligents de 72,4 % en 2025, bien au-dessus des pièces traditionnelles. Les exportations de batteries lithium-ion ont atteint 76,7 milliards de dollars, avec des batteries de puissance à 47,6 milliards de dollars et une part de marché mondiale de près de 70 %."
-  - q: "Comment les droits de douane américains ont-ils affecté les exportations chinoises de pièces automobiles ?"
-    a: "Les États-Unis ont augmenté les droits de douane sur les pièces automobiles à environ 25 %, portant le taux effectif sur certaines catégories à 47,5 %. La part de la Chine dans les importations américaines de pièces automobiles est tombée d'environ 20 % à 7,4 %. Les exportations ne se sont pas effondrées ; elles se sont déplacées vers le Mexique, l'Asie du Sud-Est et le Moyen-Orient."
-  - q: "Quels pays achètent le plus de pièces automobiles chinoises ?"
-    a: "Les États-Unis sont restés le plus grand marché unique en 2025 avec environ 18 %, suivis du Mexique avec 7,6 % et du Japon avec 7,4 %. Le Mexique a dépassé le Japon et l'Allemagne alors que les fournisseurs chinois y ont construit des usines pour desservir l'Amérique du Nord."
+    a: "Les pièces de véhicules à énergie nouvelle ont augmenté d’environ 58,6 % et les composants intelligents de 72,4 % en 2025, bien au-dessus des pièces traditionnelles. Les exportations de batteries lithium-ion ont atteint 76,7 milliards de dollars, avec des batteries de puissance à 47,6 milliards de dollars et une part de marché mondiale de près de 70 %."
+  - q: "Comment les droits de douane américains ont-ils affecté les exportations chinoises de pièces automobiles ?"
+    a: "Les États-Unis ont augmenté les droits de douane sur les pièces automobiles à environ 25 %, portant le taux effectif sur certaines catégories à 47,5 %. La part de la Chine dans les importations américaines de pièces automobiles est tombée d’environ 20 % à 7,4 %. Les exportations ne se sont pas effondrées ; elles se sont déplacées vers le Mexique, l’Asie du Sud-Est et le Moyen-Orient."
+  - q: "Quels pays achètent le plus de pièces automobiles chinoises ?"
+    a: "Les États-Unis sont restés le plus grand marché unique en 2025 avec environ 18 %, suivis du Mexique avec 7,6 % et du Japon avec 7,4 %. Le Mexique a dépassé le Japon et l’Allemagne alors que les fournisseurs chinois y ont construit des usines pour desservir l’Amérique du Nord."
   - q: "Que signifient ces données pour un acheteur s’approvisionnant en Chine ?"
-    a: "Cela signifie que la base d'approvisionnement est stable mais changeante. Les pièces traditionnelles restent compétitives, tandis que les composants électriques et intelligents sont ceux où la capacité croît le plus rapidement. Vérifiez l'exposition tarifaire pour votre destination et vérifiez si un fournisseur exporte directement ou depuis une usine à l'étranger."
+    a: "Cela signifie que la base d’approvisionnement est stable mais changeante. Les pièces traditionnelles restent compétitives, tandis que les composants électriques et intelligents sont ceux où la capacité croît le plus rapidement. Vérifiez l’exposition tarifaire pour votre destination et vérifiez si un fournisseur exporte directement ou depuis une usine à l’étranger."
 ---
 
 ---
 
-China auto parts export data and trends tell a story that most headlines get wrong. Le total est important mais augmente à peine. Les catégories à l’intérieur se séparent. Certains sont plats, d’autres en plein essor. Tariffs have redrawn the map of where the goods go. Si vous étudiez les données sur les exportations chinoises de pièces automobiles, ces chiffres ne sont pas anodins. They tell you where prices are stable, where capability is improving, and where your shipment may face a wall. This guide reads the data the way a buyer needs to.
+Les données et tendances des exportations chinoises de pièces automobiles racontent une histoire que la plupart des gros titres manquent. Le total est impressionnant mais progresse à peine. Les catégories qui le composent se dispersent : certaines stagnent, d’autres explosent. Les droits de douane ont redessiné la carte des destinations. Si vous étudiez les chiffres des exportations chinoises de pièces automobiles, ces données ne sont pas anecdotiques. Elles montrent où les prix restent stables, où les capacités s’améliorent et où votre envoi peut se heurter à un mur. Ce guide lit les chiffres comme un acheteur en a besoin.
 
 ## Les chiffres et pourquoi trois sources ne sont pas d'accord
 
@@ -40,13 +40,13 @@ Commencez ici, car c’est là que la plupart des articles perdent leur crédibi
 
 Pour 2025, vous verrez trois chiffres différents pour les exportations chinoises de pièces automobiles :
 
-| Fonte | Date de sortie 2025 | Crescimento | O que conta |
+| Source | Chiffre 2025 | Croissance | Ce qui est compté |
 |---|---|---|---|
-| CAAM/alfândega (ampli) | 95,1 Milliards de Dollar américain | +2,4% | Produkte aus der Automobilindustrie, ausführliche Definition |
-| Les alfandegárias traditionnelles | 95,7 Milliards de Dollar américain | +2,6% | Autopeças tradicionais, escopo aduaneiro |
-| HS 8708 (estreito) | 59,1 Milliards de Dollar américain | +4,07 % | 15 Codes pour ces Ziffern : Sob 8708 |
+| CAAM / douanes (large) | 95,1 milliards USD | +2,4 % | Produits de pièces automobiles, définition large |
+| Douanes, pièces traditionnelles | 95,7 milliards USD | +2,6 % | Pièces automobiles traditionnelles, périmètre douanier |
+| SH 8708 (strict) | 59,1 milliards USD | +4,07 % | 15 codes à six chiffres sous 8708 |
 
-L'écart n'est pas une erreur. C'est une frontière. The broad definition includes tires, glass and batteries. Le champ d'application étroit du HS 8708 couvre un ensemble défini de pièces et d'accessoires de véhicules. Un organisme industriel évalue les pièces traditionnelles à 95,73 milliards de dollars. Une chambre de commerce utilisant le HS 8708 rapporte 59,05 milliards de dollars. Les deux sont corrects pour ce qu’ils mesurent.
+L'écart n'est pas une erreur. C'est une frontière. La définition large inclut les pneus, le verre et les batteries. Le champ d'application étroit du HS 8708 couvre un ensemble défini de pièces et d'accessoires de véhicules. Un organisme industriel évalue les pièces traditionnelles à 95,73 milliards de dollars. Une chambre de commerce utilisant le HS 8708 rapporte 59,05 milliards de dollars. Les deux sont corrects pour ce qu’ils mesurent.
 
 Imaginez ceci. Un acheteur lit que la Chine a exporté pour 95 milliards de dollars de pièces automobiles. Il dit à son équipe que le marché est énorme. Un autre article parle de 59 milliards de dollars. Son équipe pense que le premier chiffre a été gonflé. Ni l’un ni l’autre n’ont compris que les deux articles mesuraient des choses différentes. Connaître la définition fait partie de l’utilisation des données.
 
@@ -90,11 +90,11 @@ C’est dans la répartition par catégorie que les données sur les exportation
 
 | Catégories | Exportation 2025 | Compartilhar / anotar |
 |---|---|---|
-| Hauptmerkmale (Motoren, Freilauf, Fahrwerk) | 44,4 Milliards de Dollar américain | 46,4 % des Peças traditionnelles |
-| Zubehör et Zubehör | 30,7 Milliards de Dollar américain | 32,0 % des Peças traditionnelles |
+| Pièces clés (moteurs, freins, châssis) | 44,4 milliards USD | 46,4 % des pièces traditionnelles |
+| Accessoires et équipements | 30,7 milliards USD | 32,0 % des pièces traditionnelles |
 | Pneus | 19,2 Milliards de Dollar américain | +5,8 % |
 | Vidro Automobile | 1,46 Milliarden de Dollar américain | +0,6% |
-| Teile des Unternehmens (HS 870829) | 10,0 milliards de dollars américains | Hauptkategorie der Peça única |
+| Pièces de carrosserie (SH 870829) | 10,0 milliards USD | Première catégorie de pièces |
 | Systèmes de refroidissement (HS 870830) | 8,1 Milliards de Dollar américain | Deuxième majeur |
 | Système Rodas (HS 870870) | 7,0 milliards de dollars américains | Terceiro majeur |
 
@@ -162,43 +162,43 @@ La carte des exportations s’aligne sur les clusters industriels.
 | Province | Valor de exportação (Jahr 2025, plus comme un an) | Força |
 |---|---|---|
 | Shandong | 9,9 milliards de yuans | Pneus, Composants Pesados |
-| Zhejiang | 8,7 milliards de RMB | Peças de desgaste, moldes, eletrônicos |
+| Zhejiang | 8,7 milliards RMB | Pièces d'usure, moules, électronique |
 | Jiangsu | 6,33 Milliards RMB | Schmerzen im Auto, Präzisionsschäden |
 
 Ces trois éléments représentaient environ 49,5 % des exportations nationales de pièces détachées ce mois-là. À lui seul, le delta du fleuve Yangtze dépasse régulièrement les 40 %. C'est pourquoi la connaissance des clusters est importante. Si vous savez quelle province fait votre part, vous savez par où commencer vos recherches. Le [guide de Wenzhou et Rui'an](https://pepveri.com/fr/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) et le [guide des hubs du Guangdong](https://pepveri.com/fr/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangdong-auto-parts-hubs/) cartographient deux des plus grandes régions.
 
 ## Foire aux questions
 
-**1. Combien la Chine a-t-elle exporté de pièces automobiles en 2025 ?**
+**1. Combien la Chine a-t-elle exporté de pièces automobiles en 2025 ?**
 
 <details>
 <summary>Réponse</summary>
 
-Cela dépend de la définition. Les exportations de pièces automobiles au sens large ont atteint environ 95,1 milliards de dollars, en hausse de 2,4% selon les données CAAM des douanes. Le chiffre plus restreint des « pièces automobiles traditionnelles » était de 95,7 milliards de dollars, en hausse de 2,6 %. La catégorie HS 8708 s'est élevée à 59,1 milliards de dollars, en hausse de 4,07 %. L’écart est une portée statistique et non une erreur.
+Cela dépend de la définition. Les exportations de pièces automobiles au sens large ont atteint environ 95,1 milliards de dollars, en hausse de 2,4% selon les données CAAM des douanes. Le chiffre plus restreint des »pièces automobiles traditionnelles«  était de 95,7 milliards de dollars, en hausse de 2,6%. La catégorie HS 8708 s’est élevée à 59,1 milliards de dollars, en hausse de 4,07%. L’écart est une portée statistique, pas une erreur.
 </details>
 
-**2. Pourquoi les chiffres des exportations chinoises de pièces automobiles diffèrent-ils autant ?**
+**2. Pourquoi les chiffres des exportations chinoises de pièces automobiles diffèrent-ils autant ?**
 
 <details>
 <summary>Réponse</summary>
 
-Parce que les sources utilisent des limites différentes. Une définition large inclut les pneus, le verre et les batteries. Un modèle étroit ne compte que les pièces HS 8708. Ni l’un ni l’autre n’est faux, mais ils ne peuvent pas être additionnés. Vérifiez toujours quelle définition un nombre utilise avant de le comparer.
+Parce que les sources utilisent des limites différentes. Une définition large inclut les pneus, le verre et les batteries. Une définition étroite ne compte que les pièces HS 8708. Aucune des deux n’est fausse, mais elles ne peuvent pas être additionnées. Vérifiez toujours quelle définition utilise un nombre avant de le comparer.
 </details>
 
-**3. « Les exportations de pièces automobiles augmentent-elles ou ralentissent-elles ?**
+**3. Les exportations de pièces automobiles augmentent-elles ou ralentissent-elles ?**
 
 <details>
 <summary>Réponse</summary>
 
-Les deux, selon la catégorie. Les pièces traditionnelles ont augmenté de 2 à 4 % en 2025, après une croissance à deux chiffres plus tôt. En 2026, le rythme est revenu à environ 8 % au cours des huit premiers mois. Les catégories lentes sont matures ; les plus rapides sont les nouvelles énergies et les composants intelligents.
+Les deux, selon la catégorie. Les pièces traditionnelles ont augmenté de 2 à 4 % en 2025, après une croissance à deux chiffres plus tôt. En 2026, le rythme est revenu à environ 8 % au cours des huit premiers mois. Les catégories lentes sont matures ; les plus rapides sont les nouvelles énergies et les composants intelligents.
 </details>
 
-**4. « Quelles pièces automobiles la Chine exporte-t-elle le plus ?**
+**4. Quelles pièces automobiles la Chine exporte-t-elle le plus ?**
 
 <details>
 <summary>Réponse</summary>
 
-Les pièces de carrosserie ont représenté environ 10 milliards de dollars en 2025, suivies par les systèmes de freinage à 8,1 milliards de dollars et les systèmes de roues à 7 milliards de dollars. Les pneus constituaient une catégorie majeure avec 19,2 milliards de dollars. Les pièces clés représentaient 46,4 % des exportations de pièces traditionnelles.
+Les pièces de carrosserie étaient en tête avec environ 10 milliards de dollars en 2025, suivies par les systèmes de freinage avec 8,1 milliards de dollars et les systèmes de roues avec 7 milliards de dollars. Les pneus constituaient une catégorie majeure avec 19,2 milliards de dollars. Les pièces clés représentaient 46,4 % des exportations de pièces traditionnelles.
 </details>
 
 **5. Comment les composants des véhicules électriques modifient-ils la composition des exportations chinoises ?**
@@ -206,23 +206,23 @@ Les pièces de carrosserie ont représenté environ 10 milliards de dollars en 2
 <details>
 <summary>Réponse</summary>
 
-Les pièces de véhicules à énergie nouvelle ont augmenté d'environ 58,6 % et les composants intelligents de 72,4 % en 2025, bien au-dessus des pièces traditionnelles. Les exportations de batteries au lithium-ion ont atteint 76,7 milliards de dollars, avec des batteries de puissance à 47,6 milliards de dollars et près de 70 % de part de marché mondial.
+Les pièces de véhicules à énergie nouvelle ont augmenté d’environ 58,6 % et les composants intelligents de 72,4 % en 2025, bien au-dessus des pièces traditionnelles. Les exportations de batteries lithium-ion ont atteint 76,7 milliards de dollars, avec des batteries de puissance à 47,6 milliards de dollars et une part de marché mondiale de près de 70 %.
 </details>
 
-**6. Comment les droits de douane américains ont-ils affecté les exportations chinoises de pièces automobiles ?**
+**6. Comment les droits de douane américains ont-ils affecté les exportations chinoises de pièces automobiles ?**
 
 <details>
 <summary>Réponse</summary>
 
-Les États-Unis ont augmenté les droits de douane sur les pièces automobiles à environ 25 %, portant le taux effectif sur certaines catégories à 47,5 %. La part de la Chine dans les importations américaines de pièces automobiles a chuté d'environ 20 % à 7,4 %. Les exportations ne se sont pas effondrées ; ils se sont déplacés vers le Mexique, l’Asie du Sud-Est et le Moyen-Orient.
+Les États-Unis ont augmenté les droits de douane sur les pièces automobiles à environ 25 %, portant le taux effectif sur certaines catégories à 47,5 %. La part de la Chine dans les importations américaines de pièces automobiles est tombée d’environ 20 % à 7,4 %. Les exportations ne se sont pas effondrées ; elles se sont déplacées vers le Mexique, l’Asie du Sud-Est et le Moyen-Orient.
 </details>
 
-**7. Quels pays achètent le plus de pièces automobiles chinoises ?**
+**7. Quels pays achètent le plus de pièces automobiles chinoises ?**
 
 <details>
 <summary>Réponse</summary>
 
-Les États-Unis sont restés le plus grand marché unique en 2025, avec environ 18 %, suivis du Mexique avec 7,6 % et du Japon avec 7,4 %. Le Mexique a dépassé le Japon et l’Allemagne alors que les fournisseurs chinois y ont construit des usines pour desservir l’Amérique du Nord.
+Les États-Unis sont restés le plus grand marché unique en 2025 avec environ 18 %, suivis du Mexique avec 7,6 % et du Japon avec 7,4 %. Le Mexique a dépassé le Japon et l’Allemagne alors que les fournisseurs chinois y ont construit des usines pour desservir l’Amérique du Nord.
 </details>
 
 **8. Que signifient ces données pour un acheteur s’approvisionnant en Chine ?**
@@ -230,7 +230,7 @@ Les États-Unis sont restés le plus grand marché unique en 2025, avec environ 
 <details>
 <summary>Réponse</summary>
 
-Cela signifie que la base d’approvisionnement est stable mais changeante. Les pièces traditionnelles restent compétitives, tandis que les composants pour véhicules électriques et intelligents sont ceux où la capacité croît le plus rapidement. Vérifiez l'exposition tarifaire pour votre destination et vérifiez si un fournisseur exporte directement ou depuis une usine à l'étranger.
+Cela signifie que la base d’approvisionnement est stable mais changeante. Les pièces traditionnelles restent compétitives, tandis que les composants électriques et intelligents sont ceux où la capacité croît le plus rapidement. Vérifiez l’exposition tarifaire pour votre destination et vérifiez si un fournisseur exporte directement ou depuis une usine à l’étranger.
 </details>
 
 ## Ressources connexes

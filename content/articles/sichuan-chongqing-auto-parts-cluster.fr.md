@@ -1,7 +1,7 @@
 ---
-title: "Cluster de pièces automobiles du Sichuan et de Chongqing : composants de véhicules lourds, de véhicules électriques et de moteurs"
-description: "Au sein du cluster de pièces automobiles Chengdu-Chongqing. Ce que produit chaque ville, le taux d'approvisionnement local de 80 %, les données réelles de la chaîne d'approvisionnement et comment y acheter des pièces pour poids lourds et véhicules électriques."
-lead: "Au sein du cluster de pièces automobiles Chengdu-Chongqing. Ce que produit chaque ville, le taux d'approvisionnement local de 80 %, les données réelles de la chaîne d'approvisionnement et comment y acheter des pièces pour poids lourds et véhicules électriques."
+title: "Grappe pièces auto Sichuan Chongqing"
+description: "Grappe industrielle de pièces automobiles Chengdu-Chongqing : véhicules lourds, moteurs et composants EV, avec les forces de chaque ville."
+lead: "Grappe industrielle de pièces automobiles Chengdu-Chongqing : véhicules lourds, moteurs et composants EV, avec les forces de chaque ville."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Bases de l’approvisionnement en pièces automobiles en Chine"
@@ -10,22 +10,22 @@ weight: 110
 date: "2026-12-11"
 draft: false
 faqs:
-  - q: "Chongqing est-il un bon endroit pour s'approvisionner en pièces automobiles ?"
+  - q: "Chongqing est-il un bon endroit pour s’approvisionner en pièces automobiles ?"
     a: "Oui, si vous avez besoin de moteurs, de transmissions, de pièces robustes ou de composants pour véhicules électriques. Chongqing compte 19 constructeurs automobiles et plus de 1 200 fournisseurs de pièces détachées réglementés. Le cluster a enregistré 2,78 millions de véhicules en 2025."
-  - q: "En quoi le cluster automobile Chengdu-Chongqing est-il différent des pôles côtiers ?"
-    a: "Il est réparti sur deux provinces. Chongqing construit des véhicules et des moteurs. Le Sichuan fournit des batteries et des pièces spécialisées. L'approvisionnement régional dépasse 80 %, une seule chaîne d'approvisionnement couvre donc les deux côtés."
-  - q: "Où sont fabriquées les batteries de véhicules électriques dans ce cluster ?"
+  - q: "En quoi le cluster automobile Chengdu-Chongqing est-il différent des pôles côtiers ?"
+    a: "Il est réparti sur deux provinces. Chongqing construit des véhicules et des moteurs. Le Sichuan fournit des batteries et des pièces spécialisées. L’approvisionnement régional dépasse 80 %, une seule chaîne d’approvisionnement couvre donc les deux côtés."
+  - q: "Où sont fabriquées les batteries de véhicules électriques dans ce cluster ?"
     a: "Principalement à Yibin, Sichuan. L’usine CATL a atteint une capacité de 175,9 GWh en 2025. Une batterie sur dix fabriquée dans le monde provient de Yibin. Chengdu et Yibin accueillent également d’importants projets de batteries et de semi-conducteurs."
-  - q: "Pour quelles pièces automobiles le Sichuan est-il connu ?"
-    a: "Le Sichuan est fort en matière de batteries de puissance, d'arbres de moteur, de boîtiers de différentiel et de logiciels. Neijiang fabrique des arbres de moteur, Guang'an fabrique des boîtiers de différentiel et Mianyang travaille sur des solénoïdes de transmission."
-  - q: "Puis-je acheter des pièces pour camions lourds à Chongqing ?"
-    a: "Oui. Chongqing dispose d'une solide base de véhicules commerciaux. Qingling exporte dans 35 pays et travaille avec Isuzu sur des modèles EV vendus sur 28 marchés. La région est également une plaque tournante pour l’échange de batteries de camions électriques."
-  - q: "Comment expédier des pièces automobiles depuis la Chine intérieure ?"
-    a: "Utilisez le rail-sea express ou la ligne ferroviaire Chine-Europe. Un train rail-mer 2026 a transporté les véhicules électriques de Chongqing vers le port de Nansha 48 heures avant l'exportation. Le nouveau corridor commercial international terre-mer dessert l’Asie du Sud-Est."
-  - q: "Quel est le taux d’approvisionnement local à Chengdu-Chongqing ?"
-    a: "Plus de 80% sur toute la région. Chongqing à elle seule a un taux d'approvisionnement local supérieur à 45 %. Changan achète environ un tiers de ses pièces détachées au Sichuan, pour une valeur de plus de 20 milliards CNY par an."
-  - q: "Un petit acheteur devrait-il s’approvisionner au Sichuan ou à Chongqing ?"
-    a: "Commencez par un partenaire d’approvisionnement. La chaîne d'approvisionnement s'étend sur plusieurs villes et de nombreuses usines se concentrent sur le volume OEM. Un partenaire peut combiner des pièces provenant de plusieurs villes en une seule expédition."
+  - q: "Pour quelles pièces automobiles le Sichuan est-il connu ?"
+    a: "Le Sichuan est fort en matière de batteries de puissance, d’arbres de moteur, de boîtiers de différentiel et de logiciels. Neijiang fabrique des arbres de moteur, Guang’an fabrique des boîtiers de différentiel et Mianyang travaille sur des solénoïdes de transmission."
+  - q: "Puis-je acheter des pièces pour camions lourds à Chongqing ?"
+    a: "Oui. Chongqing dispose d’une solide base de véhicules commerciaux. Qingling exporte dans 35 pays et travaille avec Isuzu sur des modèles EV vendus sur 28 marchés. La région est également une plaque tournante pour l’échange de batteries de camions électriques."
+  - q: "Comment expédier des pièces automobiles depuis la Chine intérieure ?"
+    a: "Utilisez le rail-sea express ou la ligne ferroviaire Chine-Europe. Un train rail-mer 2026 a transporté les véhicules électriques de Chongqing vers le port de Nansha 48 heures avant l’exportation. Le nouveau corridor commercial international terre-mer dessert l’Asie du Sud-Est."
+  - q: "Quel est le taux d’approvisionnement local à Chengdu-Chongqing ?"
+    a: "Plus de 80% sur toute la région. Chongqing à elle seule a un taux d’approvisionnement local supérieur à 45 %. Changan achète environ un tiers de ses pièces détachées au Sichuan, pour une valeur de plus de 20 milliards CNY par an."
+  - q: "Un petit acheteur devrait-il s’approvisionner au Sichuan ou à Chongqing ?"
+    a: "Commencez par un partenaire d’approvisionnement. La chaîne d’approvisionnement s’étend sur plusieurs villes et de nombreuses usines se concentrent sur le volume OEM. Un partenaire peut combiner des pièces provenant de plusieurs villes en une seule expédition."
 ---
 
 L’approvisionnement en pièces automobiles au Sichuan et à Chongqing fonctionne différemment de partout ailleurs en Chine. Vous ne visitez pas une seule ville. Vous exploitez une chaîne d’approvisionnement qui s’étend sur deux provinces. Chongqing construit les véhicules et les moteurs. Le Sichuan fabrique les batteries et une gamme surprenante de pièces de précision. Ensemble, ils ont enregistré plus de 2,78 millions de véhicules en 2025 et une valeur groupée de plus de 800 milliards CNY. Si vous achetez des pièces, des moteurs ou des composants de véhicules lourds, c'est une région que vous ne pouvez pas ignorer. Ce guide vous montre comment il s'articule et comment l'acheter.
@@ -82,7 +82,7 @@ Ce modèle réduit les coûts et raccourcit la chaîne. Cela vous indique égale
 
 [Découvrez comment la chaîne d'approvisionnement nationale s'articule](https://pepveri.com/fr/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/).
 
-## Sichuan Auto Parts : batteries, logiciels et pièces de précision
+## Sichuan  : batteries, logiciels et pièces de précision
 
 La fabrication de pièces automobiles au Sichuan n’est pas une loi de soutien. Elle a sa propre identité industrielle et connaît une croissance rapide.
 
@@ -211,23 +211,23 @@ Les pièces automobiles du Sichuan et de Chongqing récompensent les acheteurs q
 
 ## Foire aux questions
 
-**1. Chongqing est-il un bon endroit pour s'approvisionner en pièces automobiles ?**
+**1. Chongqing est-il un bon endroit pour s’approvisionner en pièces automobiles ?**
 
 <details>
 <summary>Réponse</summary>
 
-Oui, si vous avez besoin de moteurs, de transmissions, de pièces robustes ou de composants pour véhicules électriques. Chongqing compte 19 constructeurs automobiles et plus de 1 200 fournisseurs de pièces détachées réglementés. Le cluster a enregistré 2,78 millions de véhicules en 2025.
+Oui, si vous avez besoin de moteurs, de transmissions, de pièces robustes ou de composants pour véhicules électriques. Chongqing compte 19 constructeurs automobiles et plus de 1 200 fournisseurs de pièces détachées réglementés. Le cluster a enregistré 2,78 millions de véhicules en 2025.
 </details>
 
-**2. En quoi le cluster automobile Chengdu-Chongqing est-il différent des pôles côtiers ?**
+**2. En quoi le cluster automobile Chengdu-Chongqing est-il différent des pôles côtiers ?**
 
 <details>
 <summary>Réponse</summary>
 
-Il est réparti sur deux provinces. Chongqing construit des véhicules et des moteurs. Le Sichuan fournit des batteries et des pièces spécialisées. L'approvisionnement régional dépasse 80 %, une seule chaîne d'approvisionnement couvre donc les deux côtés.
+Il est réparti sur deux provinces. Chongqing construit des véhicules et des moteurs. Le Sichuan fournit des batteries et des pièces spécialisées. L’approvisionnement régional dépasse 80 %, une seule chaîne d’approvisionnement couvre donc les deux côtés.
 </details>
 
-**3. Où sont fabriquées les batteries de véhicules électriques dans ce cluster ?**
+**3. Où sont fabriquées les batteries de véhicules électriques dans ce cluster ?**
 
 <details>
 <summary>Réponse</summary>
@@ -235,44 +235,44 @@ Il est réparti sur deux provinces. Chongqing construit des véhicules et des mo
 Principalement à Yibin, Sichuan. L’usine CATL a atteint une capacité de 175,9 GWh en 2025. Une batterie sur dix fabriquée dans le monde provient de Yibin. Chengdu et Yibin accueillent également d’importants projets de batteries et de semi-conducteurs.
 </details>
 
-**4. Pour quelles pièces automobiles le Sichuan est-il connu ?**
+**4. Pour quelles pièces automobiles le Sichuan est-il connu ?**
 
 <details>
 <summary>Réponse</summary>
 
-Le Sichuan est fort en matière de batteries de puissance, d'arbres de moteur, de boîtiers de différentiel et de logiciels. Neijiang fabrique des arbres de moteur, Guang'an fabrique des boîtiers de différentiel et Mianyang travaille sur des solénoïdes de transmission.
+Le Sichuan est fort en matière de batteries de puissance, d’arbres de moteur, de boîtiers de différentiel et de logiciels. Neijiang fabrique des arbres de moteur, Guang’an fabrique des boîtiers de différentiel et Mianyang travaille sur des solénoïdes de transmission.
 </details>
 
-**5. Puis-je acheter des pièces pour camions lourds à Chongqing ?**
+**5. Puis-je acheter des pièces pour camions lourds à Chongqing ?**
 
 <details>
 <summary>Réponse</summary>
 
-Oui. Chongqing dispose d'une solide base de véhicules commerciaux. Qingling exporte dans 35 pays et travaille avec Isuzu sur des modèles EV vendus sur 28 marchés. La région est également une plaque tournante pour l’échange de batteries de camions électriques.
+Oui. Chongqing dispose d’une solide base de véhicules commerciaux. Qingling exporte dans 35 pays et travaille avec Isuzu sur des modèles EV vendus sur 28 marchés. La région est également une plaque tournante pour l’échange de batteries de camions électriques.
 </details>
 
-**6. Comment expédier des pièces automobiles depuis la Chine intérieure ?**
+**6. Comment expédier des pièces automobiles depuis la Chine intérieure ?**
 
 <details>
 <summary>Réponse</summary>
 
-Utilisez le rail-sea express ou la ligne ferroviaire Chine-Europe. Un train rail-mer 2026 a transporté les véhicules électriques de Chongqing vers le port de Nansha 48 heures avant l'exportation. Le nouveau corridor commercial international terre-mer dessert l’Asie du Sud-Est.
+Utilisez le rail-sea express ou la ligne ferroviaire Chine-Europe. Un train rail-mer 2026 a transporté les véhicules électriques de Chongqing vers le port de Nansha 48 heures avant l’exportation. Le nouveau corridor commercial international terre-mer dessert l’Asie du Sud-Est.
 </details>
 
-**7. Quel est le taux d’approvisionnement local à Chengdu-Chongqing ?**
+**7. Quel est le taux d’approvisionnement local à Chengdu-Chongqing ?**
 
 <details>
 <summary>Réponse</summary>
 
-Plus de 80% sur toute la région. Chongqing à elle seule a un taux d'approvisionnement local supérieur à 45 %. Changan achète environ un tiers de ses pièces détachées au Sichuan, pour une valeur de plus de 20 milliards CNY par an.
+Plus de 80% sur toute la région. Chongqing à elle seule a un taux d’approvisionnement local supérieur à 45 %. Changan achète environ un tiers de ses pièces détachées au Sichuan, pour une valeur de plus de 20 milliards CNY par an.
 </details>
 
-**8. Un petit acheteur devrait-il s’approvisionner au Sichuan ou à Chongqing ?**
+**8. Un petit acheteur devrait-il s’approvisionner au Sichuan ou à Chongqing ?**
 
 <details>
 <summary>Réponse</summary>
 
-Commencez par un partenaire d’approvisionnement. La chaîne d'approvisionnement s'étend sur plusieurs villes et de nombreuses usines se concentrent sur le volume OEM. Un partenaire peut combiner des pièces provenant de plusieurs villes en une seule expédition.
+Commencez par un partenaire d’approvisionnement. La chaîne d’approvisionnement s’étend sur plusieurs villes et de nombreuses usines se concentrent sur le volume OEM. Un partenaire peut combiner des pièces provenant de plusieurs villes en une seule expédition.
 </details>
 
 ## Ressources connexes

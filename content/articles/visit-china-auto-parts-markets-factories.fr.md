@@ -1,7 +1,7 @@
 ---
-title: "Comment visiter les marchés et les usines de pièces automobiles en Chine pour un approvisionnement en personne"
-description: "Un guide 2026 pour visiter les marchés et les usines de pièces automobiles en Chine. Règles de visa, calendrier de la Foire de Canton, audit d'usine de 30 minutes et drapeaux rouges qui signifient s'éloigner."
-lead: "Un guide 2026 pour visiter les marchés et les usines de pièces automobiles en Chine. Règles de visa, calendrier de la Foire de Canton, audit d'usine de 30 minutes et drapeaux rouges qui signifient s'éloigner."
+title: "Visiter usines pièces automobiles Chine"
+description: "Visiter marchés et usines de pièces automobiles en Chine : préparer le voyage, vérifier les certificats et documenter chaque étape de la visite."
+lead: "Visiter marchés et usines de pièces automobiles en Chine : préparer le voyage, vérifier les certificats et documenter chaque étape de la visite."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Bases de l’approvisionnement en pièces automobiles en Chine"
@@ -10,22 +10,22 @@ weight: 130
 date: "2026-12-11"
 draft: false
 faqs:
-  - q: "Puis-je visiter la Chine pour m'approvisionner en pièces automobiles sans visa ?"
-    a: "Les citoyens de 57 pays peuvent bénéficier de la politique de transit sans visa de 240 heures. Vous devez voyager vers un pays ou une région tiers et entrer par l'un des 65 ports répartis dans 24 provinces. Les visites d'affaires sont autorisées, mais le travail, les études et le journalisme nécessitent toujours un visa."
-  - q: "Combien de temps dure le séjour sans visa de 240 heures ?"
-    a: "Dix jours. L'horloge démarre à minuit le lendemain de votre entrée, pas au moment de votre atterrissage. Réservez votre billet de correspondance vers un pays tiers dans cette fenêtre et confirmez les règles avant de voler."
-  - q: "Ai-je besoin d’une lettre d’invitation pour un visa d’affaires pour la Chine ?"
-    a: "Pour un visa M, oui. Vous pouvez en obtenir un via le système d'achat de la Foire de Canton ou auprès d'un partenaire commercial chinois. Appliquez-en quatre à huit semaines avant votre voyage. Un badge d'acheteur n'est pas un visa."
-  - q: "Quel est le meilleur moment pour visiter les pièces automobiles ?"
-    a: "La session d'automne de la Foire de Canton se déroule du 15 octobre au 4 novembre 2026. Les pièces automobiles et les véhicules sont en phase un, du 15 au 19 octobre. Les hôtels près de Pazhou se remplissent tôt, alors réservez à l'avance."
-  - q: "Comment savoir si un fournisseur est une véritable usine et non un commerçant ?"
-    a: "Vérifiez la portée de la licence commerciale pour la fabrication, vérifiez le certificat IATF 16949 sur le site Web de l'organisme émetteur et effectuez un test de traçabilité : choisissez une pièce finie et demandez-lui d'extraire son enregistrement de lot sur place."
-  - q: "Que dois-je vérifier lors d’une visite d’usine de 30 minutes ?"
-    a: "Cinq choses : faire correspondre l'adresse du certificat avec le site, vérifier les étiquettes d'étalonnage sur les outils de mesure, tracer une pièce finie jusqu'à son lot, examiner la zone de rejet et poser une question spécifique à un travailleur pour voir s'il utilise les instructions de travail."
-  - q: "Qu’est-ce que Cpk et pourquoi est-ce important ?"
+  - q: "Puis-je visiter la Chine pour m’approvisionner en pièces automobiles sans visa ?"
+    a: "Les citoyens de 57 pays peuvent bénéficier de la politique de transit sans visa de 240 heures. Vous devez voyager vers un pays ou une région tiers et entrer par l’un des 65 ports répartis dans 24 provinces. Les visites d’affaires sont autorisées, mais le travail, les études et le journalisme nécessitent toujours un visa."
+  - q: "Combien de temps dure le séjour sans visa de 240 heures ?"
+    a: "Dix jours. L’horloge démarre à minuit le lendemain de votre entrée, pas au moment de votre atterrissage. Réservez votre billet de correspondance vers un pays tiers dans cette fenêtre et confirmez les règles avant de voler."
+  - q: "Ai-je besoin d’une lettre d’invitation pour un visa d’affaires pour la Chine ?"
+    a: "Pour un visa M, oui. Vous pouvez en obtenir un via le système d’achat de la Foire de Canton ou auprès d’un partenaire commercial chinois. Appliquez-en quatre à huit semaines avant votre voyage. Un badge d’acheteur n’est pas un visa."
+  - q: "Quel est le meilleur moment pour visiter les pièces automobiles ?"
+    a: "La session d’automne de la Foire de Canton se déroule du 15 octobre au 4 novembre 2026. Les pièces automobiles et les véhicules sont en phase un, du 15 au 19 octobre. Les hôtels près de Pazhou se remplissent tôt, alors réservez à l’avance."
+  - q: "Comment savoir si un fournisseur est une véritable usine et non un commerçant ?"
+    a: "Vérifiez la portée de la licence commerciale pour la fabrication, vérifiez le certificat IATF 16949 sur le site Web de l’organisme émetteur et effectuez un test de traçabilité : choisissez une pièce finie et demandez-lui d’extraire son enregistrement de lot sur place."
+  - q: "Que dois-je vérifier lors d’une visite d’usine de 30 minutes ?"
+    a: "Cinq choses : faire correspondre l’adresse du certificat avec le site, vérifier les étiquettes d’étalonnage sur les outils de mesure, tracer une pièce finie jusqu’à son lot, examiner la zone de rejet et poser une question spécifique à un travailleur pour voir s’il utilise les instructions de travail."
+  - q: "Qu’est-ce que Cpk et pourquoi est-ce important ?"
     a: "Cpk mesure si un processus reste dans les limites de tolérance. Une valeur supérieure à 1,33 est une référence courante pour les pièces automobiles. Demandez le plan de contrôle et les cartes SPC, pas seulement une promesse verbale."
-  - q: "Puis-je m'approvisionner en personne si je commande de petites quantités ?"
-    a: "Oui, mais ajustez le plan. Les étals du marché conviennent aux petits lots mixtes. La plupart des usines veulent du volume. Pour les petites commandes, utilisez le marché pour trouver des pièces en stock, puis établissez une commande à l'essai avant de parler d'outillage."
+  - q: "Puis-je m’approvisionner en personne si je commande de petites quantités ?"
+    a: "Oui, mais ajustez le plan. Les étals du marché conviennent aux petits lots mixtes. La plupart des usines veulent du volume. Pour les petites commandes, utilisez le marché pour trouver des pièces en stock, puis établissez une commande à l’essai avant de parler d’outillage."
 ---
 
 Vous envisagez de visiter les marchés et les usines de pièces automobiles en Chine pour un approvisionnement en personne ? Cela change la donne. Vous arrêtez de faire confiance aux photos. Vous touchez la pièce, voyez la ligne et regardez le fournisseur dans les yeux. Mais un mauvais voyage d’approvisionnement en Chine fait perdre une semaine et beaucoup d’argent. Ce guide vous montre comment planifier l'intégralité de la visite, depuis l'obtention du visa sur votre passeport jusqu'à l'audit de 30 minutes en atelier.
@@ -59,7 +59,7 @@ Un acheteur a supposé que son enregistrement équitable était suffisant et s'e
 
 ## Construisez le voyage autour d’un objectif, pas d’une ville
 
-Une erreur courante lorsque vous visitez la Chine est de planifier par ville. "Je ferai Guangzhou, puis Shenzhen." C'est un itinéraire, pas un objectif. Les bons voyages de sourcing en personne commencent par une question : ai-je besoin d’ampleur ou de profondeur ?
+Une erreur courante lorsque vous visitez la Chine est de planifier par ville. « Je ferai Guangzhou, puis Shenzhen. » C'est un itinéraire, pas un objectif. Les bons voyages de sourcing en personne commencent par une question : ai-je besoin d’ampleur ou de profondeur ?
 
 ### Visite de marché vs visite d'usine : deux métiers différents
 
@@ -68,7 +68,7 @@ Les marchés et les usines résolvent différents problèmes. Les mélanger fait
 | | Visite du marché | Visite d'usine |
 |---|---|---|
 | Objectif principal | Voir la gamme, comparer les prix, trouver du stock | Vérifier le processus, la capacité et le système qualité |
-| Ce que tu regardes | Stands, échantillons, niveaux MOQ | Machines, étalonnage, enregistrements de lots |
+| Ce que vous regardez | Stands, échantillons, niveaux de MOQ | Machines, étalonnage, registres de lots |
 | Idéal pour | Petits lots mixtes, pièces d'occasion, essais rapides | Pièces sur mesure, pièces de sécurité, approvisionnement longue durée |
 | Sortie typique | 5 à 10 contacts fournisseurs, sac d'échantillons | Résultat d'audit, FAI, plan de contrôle |
 | Temps nécessaire | 1 à 2 jours par ville | Demi-journée à journée complète par usine |
@@ -99,7 +99,7 @@ Dans un stand de pièces démontées, le vendeur peut ne pas avoir le numéro su
 
 ### Demandez le prix par niveaux
 
-Ne prenez jamais la première citation. Les prix à l'intérieur d'un bâtiment peuvent varier de 20 à 40 %. Posez la même question sur trois stands : « Quel est le prix de 50, 100 et 500 pièces ? Écrivez les réponses.
+Ne prenez jamais la première citation. Les prix à l'intérieur d'un bâtiment peuvent varier de 20 à 40 %. Posez la même question sur trois stands : « Quel est le prix de 50, 100 et 500 pièces ? » Écrivez les réponses.
 
 Les niveaux vous en disent plus que le nombre. Un stand qui détient des stocks baissera le prix à mesure que le volume augmente. Un commerçant sans stock vous donnera un numéro fixe. La forme de la réponse vous indique à qui vous avez affaire.
 
@@ -135,7 +135,7 @@ Ajoutez le plan de contrôle et les cartes SPC. Un fournisseur qui tient des reg
 
 Certains signaux vous indiquent de vous arrêter lors d'une visite d'usine. On peut avoir une explication anodine. Deux ensemble signifient généralement que vous ne parlez pas à un fabricant.
 
-| Drapeau rouge | Ce que cela peut signifier | Que faire |
+| Signal d'alerte | Ce que cela peut signifier | Que faire |
 |---|---|---|
 | Prix 30% inférieur au marché, pas de répartition des coûts | Devis d’appât ou matériel de qualité inférieure | Demandez les spécifications du matériau par écrit |
 | Pas d'adresse d'usine, seulement un bureau commercial | Intermédiaire se faisant passer pour un créateur | Demandez une vidéo en direct de l'atelier |
@@ -175,55 +175,55 @@ Un acheteur a passé neuf jours à visiter des usines en Chine, a rempli un cahi
 
 ## Foire aux questions
 
-**1. Puis-je visiter la Chine pour m'approvisionner en pièces automobiles sans visa ?**
+**1. Puis-je visiter la Chine pour m’approvisionner en pièces automobiles sans visa ?**
 
 <details>
 <summary>Réponse</summary>
 
-Les citoyens de 57 pays peuvent bénéficier de la politique de transit sans visa de 240 heures. Vous devez voyager vers un pays ou une région tiers et entrer par l'un des 65 ports répartis dans 24 provinces. Les visites d'affaires sont autorisées, mais le travail, les études et le journalisme nécessitent toujours un visa.
+Les citoyens de 57 pays peuvent bénéficier de la politique de transit sans visa de 240 heures. Vous devez voyager vers un pays ou une région tiers et entrer par l’un des 65 ports répartis dans 24 provinces. Les visites d’affaires sont autorisées, mais le travail, les études et le journalisme nécessitent toujours un visa.
 </details>
 
-**2. Combien de temps dure le séjour sans visa de 240 heures ?**
+**2. Combien de temps dure le séjour sans visa de 240 heures ?**
 
 <details>
 <summary>Réponse</summary>
 
-Dix jours. L'horloge démarre à minuit le lendemain de votre entrée, pas au moment de votre atterrissage. Réservez votre billet de correspondance vers un pays tiers dans cette fenêtre et confirmez les règles avant de voler.
+Dix jours. L’horloge démarre à minuit le lendemain de votre entrée, pas au moment de votre atterrissage. Réservez votre billet de correspondance vers un pays tiers dans cette fenêtre et confirmez les règles avant de voler.
 </details>
 
-**3. Ai-je besoin d’une lettre d’invitation pour un visa d’affaires pour la Chine ?**
+**3. Ai-je besoin d’une lettre d’invitation pour un visa d’affaires pour la Chine ?**
 
 <details>
 <summary>Réponse</summary>
 
-Pour un visa M, oui. Vous pouvez en obtenir un via le système d'achat de la Foire de Canton ou auprès d'un partenaire commercial chinois. Appliquez-en quatre à huit semaines avant votre voyage. Un badge d'acheteur n'est pas un visa.
+Pour un visa M, oui. Vous pouvez en obtenir un via le système d’achat de la Foire de Canton ou auprès d’un partenaire commercial chinois. Appliquez-en quatre à huit semaines avant votre voyage. Un badge d’acheteur n’est pas un visa.
 </details>
 
-**4. Quel est le meilleur moment pour visiter les pièces automobiles ?**
+**4. Quel est le meilleur moment pour visiter les pièces automobiles ?**
 
 <details>
 <summary>Réponse</summary>
 
-La session d'automne de la Foire de Canton se déroule du 15 octobre au 4 novembre 2026. Les pièces automobiles et les véhicules sont en phase un, du 15 au 19 octobre. Les hôtels près de Pazhou se remplissent tôt, alors réservez à l'avance.
+La session d’automne de la Foire de Canton se déroule du 15 octobre au 4 novembre 2026. Les pièces automobiles et les véhicules sont en phase un, du 15 au 19 octobre. Les hôtels près de Pazhou se remplissent tôt, alors réservez à l’avance.
 </details>
 
-**5. Comment savoir si un fournisseur est une véritable usine et non un commerçant ?**
+**5. Comment savoir si un fournisseur est une véritable usine et non un commerçant ?**
 
 <details>
 <summary>Réponse</summary>
 
-Vérifiez la portée de la licence commerciale pour la fabrication, vérifiez le certificat IATF 16949 sur le site Web de l'organisme émetteur et effectuez un test de traçabilité : choisissez une pièce finie et demandez-lui d'extraire son enregistrement de lot sur place.
+Vérifiez la portée de la licence commerciale pour la fabrication, vérifiez le certificat IATF 16949 sur le site Web de l’organisme émetteur et effectuez un test de traçabilité : choisissez une pièce finie et demandez-lui d’extraire son enregistrement de lot sur place.
 </details>
 
-**6. Que dois-je vérifier lors d’une visite d’usine de 30 minutes ?**
+**6. Que dois-je vérifier lors d’une visite d’usine de 30 minutes ?**
 
 <details>
 <summary>Réponse</summary>
 
-Cinq choses : faire correspondre l'adresse du certificat avec le site, vérifier les étiquettes d'étalonnage sur les outils de mesure, tracer une pièce finie jusqu'à son lot, examiner la zone de rejet et poser une question spécifique à un travailleur pour voir s'il utilise les instructions de travail.
+Cinq choses : faire correspondre l’adresse du certificat avec le site, vérifier les étiquettes d’étalonnage sur les outils de mesure, tracer une pièce finie jusqu’à son lot, examiner la zone de rejet et poser une question spécifique à un travailleur pour voir s’il utilise les instructions de travail.
 </details>
 
-**7. Qu’est-ce que Cpk et pourquoi est-ce important ?**
+**7. Qu’est-ce que Cpk et pourquoi est-ce important ?**
 
 <details>
 <summary>Réponse</summary>
@@ -231,12 +231,12 @@ Cinq choses : faire correspondre l'adresse du certificat avec le site, vérifie
 Cpk mesure si un processus reste dans les limites de tolérance. Une valeur supérieure à 1,33 est une référence courante pour les pièces automobiles. Demandez le plan de contrôle et les cartes SPC, pas seulement une promesse verbale.
 </details>
 
-**8. Puis-je m'approvisionner en personne si je commande de petites quantités ?**
+**8. Puis-je m’approvisionner en personne si je commande de petites quantités ?**
 
 <details>
 <summary>Réponse</summary>
 
-Oui, mais ajustez le plan. Les étals du marché conviennent aux petits lots mixtes. La plupart des usines veulent du volume. Pour les petites commandes, utilisez le marché pour trouver des pièces en stock, puis établissez une commande à l'essai avant de parler d'outillage.
+Oui, mais ajustez le plan. Les étals du marché conviennent aux petits lots mixtes. La plupart des usines veulent du volume. Pour les petites commandes, utilisez le marché pour trouver des pièces en stock, puis établissez une commande à l’essai avant de parler d’outillage.
 </details>
 
 ## Ressources connexes

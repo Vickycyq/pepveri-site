@@ -1,5 +1,5 @@
 ---
-title: "Rechercher des pièces automobiles par VIN ou Numéro OE"
+title: "Recherche de pièces par VIN | Pepveri"
 layout: "vin-lookup"
-description: "Un examen manuel de l'installation pour les importateurs, les grossistes et les réseaux de réparation. Nous lisons les preuves que vous envoyez, montrons ce qui n'est pas encore clair et acceptons le "
+description: "Recherche de pièces par VIN et numéro OE : examen manuel de compatibilité pour importateurs et grossistes, avec devis et options d'usines vérifiées."
 ---

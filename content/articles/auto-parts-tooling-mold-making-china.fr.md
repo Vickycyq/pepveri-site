@@ -1,7 +1,7 @@
 ---
-title: "Fabrication d'outillage et de moules pour pièces automobiles en Chine : risques, délais de livraison et propriété"
-description: "À qui appartient le moule que vous avez payé en Chine ? Délais réels de livraison de l'outillage, clauses de propriété, pièges de paiement et comment éviter les situations d'otage de l'outillage."
-lead: "À qui appartient le moule que vous avez payé en Chine ? Délais réels de livraison de l'outillage, clauses de propriété, pièges de paiement et comment éviter les situations d'otage de l'outillage."
+title: "Fabrication de moules pièces auto chine"
+description: "Fabrication de moules pour pièces automobiles en Chine : coûts réels, délais, propriété de l'outillage et structure de paiement à négocier."
+lead: "Fabrication de moules pour pièces automobiles en Chine : coûts réels, délais, propriété de l'outillage et structure de paiement à négocier."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Considérations relatives à l'approvisionnement"
@@ -10,24 +10,24 @@ weight: 20
 date: "2026-12-11"
 draft: false
 faqs:
-  - q: "« À qui appartient un moule à injection fabriqué en Chine ?"
-    a: "L'acheteur, mais seulement si un contrat d'outillage signé par la société qui détient le moule désigne l'acheteur comme propriétaire et que le prix de l'outillage est payé. En vertu de l'article 783 du Code civil chinois, un fabricant de moules à qui l'on doit un paiement peut conserver le moule fini à moins que le contrat ne l'exclut. Mettez la clause en place avant le premier dépôt."
-  - q: "Combien de temps prend l'outillage pour pièces automobiles en Chine ?"
-    a: "Prévoyez 10 à 16 semaines de bout en bout. Cela représente environ une semaine pour les devis, une pour l'évaluation, 6 à 10 semaines pour construire l'outil, 1 à 2 semaines pour les échantillons et les révisions, et 1 à 6 semaines pour l'expédition. Les échantillons d'aluminium T1 peuvent arriver en 7 à 15 jours ; un moule en acier à empreinte unique prend 4 à 8 semaines ; un grand moule automobile 10 à 14 semaines. Ajoutez deux semaines si votre projet traverse le Nouvel An chinois."
-  - q: "Qu'est-ce qu'un échantillon T1 et en quoi est-il différent du T0 ?"
-    a: "T0 est le premier essai interne de l'usine, exécuté sans vous, souvent avec des marques d'évier et des flashs visibles. T1 est le premier échantillon pris dans la résine spécifiée et vous est envoyé avec un rapport dimensionnel. T2 est un essai de correction si T1 manque l'impression. Signez l'échantillon doré seulement après la réussite des dimensions et des fonctions T1 ou T2."
-  - q: "Qu'est-ce que l'outillage en otage et comment puis-je l'éviter ?"
-    a: "C'est lorsqu'un fournisseur refuse de libérer votre moule lors d'un litige sur le prix ou la qualité. Empêchez-le avec une clause de propriété explicite, une étiquette d'actif physique avec le nom de votre entreprise, un droit inconditionnel de retrait dans un nombre de jours défini et une clause de caution stipulant que l'usine détient l'outil uniquement pour vos commandes."
-  - q: "Dois-je payer 100 % d'avance pour l'outillage ?"
-    a: "Non. Payer intégralement supprime votre effet de levier pendant l'échantillonnage. Une structure courante est un dépôt de 50 % sur la commande d'outillage, 30 % sur les échantillons T1 approuvés et 20 % après l'échantillon de référence et une exécution pilote. Liez chaque paiement à un document objectif tel qu'un rapport CMM, et non à une promesse verbale."
-  - q: "Les outils gratuits sont-ils toujours une bonne affaire ?"
-    a: "Parfois, mais lisez les petits caractères. Dans un système amorti, l'usine conserve généralement la propriété légale et répartit le coût du moule sur un volume défini tel que 50 000 pièces. Si le prix à la pièce reste élevé après ce volume, ou si vous souhaitez déplacer le moule, vous avez peu de poids. Les moules gratuits sont également souvent construits en acier doux avec une durée de vie beaucoup plus courte."
-  - q: "Quelle qualité d'acier mon moule de pièces automobiles doit-il utiliser ?"
-    a: "\"Faites correspondre l'acier au volume et à la résine. P20 ou 718 convient à environ 100 000 à 300 000 coups; 718H ou NAK80 convient à 300 000 à 500 000; S136 ou H13 trempé convient à 500 000 à 1 000 000 ou plus. Demandez le certificat d'usine et une lecture de dureté, car la nuance indiquée sur le devis n'est pas une preuve de l'acier contenu dans le bloc."
-  - q: "Puis-je expédier mon moule vers une autre usine ?"
-    a: "Oui. Les moules sont déclarés sous la norme HS 8480.71 et les caisses en bois massif nécessitent un traitement NIMP 15. Envoyez les fichiers de conception, les certificats en acier, les documents sur les canaux chauds, le schéma de refroidissement, les pièces de rechange, le rapport dimensionnel final et les échantillons approuvés avec l'outil. Votre nouveau mouleur effectuera son propre premier essai par rapport à ces références."
-  - q: "Que dois-je vérifier avant le premier paiement d'outillage ?"
-    a: "Un accord d'outillage signé par l'entreprise qui détient réellement le moule, sa licence commerciale, la nuance d'acier et le nombre d'empreintes inscrits dans la commande, un DFM et une simulation de remplissage approuvés, ainsi qu'une plaque signalétique et un plan de numéro d'actif clairs. Si le fournisseur résiste à l'un de ces éléments, traitez-le comme un signal d'alarme."
+  - q: "À qui appartient un moule à injection fabriqué en Chine ?"
+    a: "L’acheteur, mais seulement si un contrat d’outillage signé par la société qui détient le moule désigne l’acheteur comme propriétaire et que le prix de l’outillage est payé. En vertu de l’article 783 du Code civil chinois, un fabricant de moules à qui l’on doit un paiement peut conserver le moule fini à moins que le contrat ne l’exclut. Mettez la clause en place avant le premier dépôt."
+  - q: "Combien de temps prend l’outillage pour pièces automobiles en Chine ?"
+    a: "Prévoyez 10 à 16 semaines de bout en bout. Cela représente environ une semaine pour les devis, une pour l’évaluation, 6 à 10 semaines pour construire l’outil, 1 à 2 semaines pour les échantillons et les révisions, et 1 à 6 semaines pour l’expédition. Les échantillons d’aluminium T1 peuvent arriver en 7 à 15 jours ; un moule en acier à empreinte unique prend 4 à 8 semaines ; un grand moule automobile 10 à 14 semaines. Ajoutez deux semaines si votre projet traverse le Nouvel An chinois."
+  - q: "Qu’est-ce qu’un échantillon T1 et en quoi est-il différent du T0 ?"
+    a: "T0 est le premier essai interne de l’usine, exécuté sans vous, souvent avec des marques d’évier et des flashs visibles. T1 est le premier échantillon pris dans la résine spécifiée et vous est envoyé avec un rapport dimensionnel. T2 est un essai de correction si T1 manque l’impression. Signez l’échantillon doré seulement après la réussite des dimensions et des fonctions T1 ou T2."
+  - q: "Qu’est-ce que l’outillage en otage et comment puis-je l’éviter ?"
+    a: "C’est lorsqu’un fournisseur refuse de libérer votre moule lors d’un litige sur le prix ou la qualité. Empêchez-le avec une clause de propriété explicite, une étiquette d’actif physique avec le nom de votre entreprise, un droit inconditionnel de retrait dans un nombre de jours défini et une clause de caution stipulant que l’usine détient l’outil uniquement pour vos commandes."
+  - q: "Dois-je payer 100 % d’avance pour l’outillage ?"
+    a: "Non. Payer intégralement supprime votre effet de levier pendant l’échantillonnage. Une structure courante est un dépôt de 50 % sur la commande d’outillage, 30 % sur les échantillons T1 approuvés et 20 % après l’échantillon de référence et une exécution pilote. Liez chaque paiement à un document objectif tel qu’un rapport CMM, et non à une promesse verbale."
+  - q: "Les outils gratuits sont-ils toujours une bonne affaire ?"
+    a: "Parfois, mais lisez les petits caractères. Dans un système amorti, l’usine conserve généralement la propriété légale et répartit le coût du moule sur un volume défini tel que 50 000 pièces. Si le prix à la pièce reste élevé après ce volume, ou si vous souhaitez déplacer le moule, vous avez peu de poids. Les moules gratuits sont également souvent construits en acier doux avec une durée de vie beaucoup plus courte."
+  - q: "Quelle qualité d’acier mon moule de pièces automobiles doit-il utiliser ?"
+    a: "»Faites correspondre l’acier au volume et à la résine. P20 ou 718 convient à environ 100 000 à 300 000 coups ; 718H ou NAK80 convient à 300 000 à 500 000 ; S136 ou H13 trempé convient à 500 000 à 1 000 000 ou plus. Demandez le certificat d’usine et une lecture de dureté, car la nuance indiquée sur le devis n’est pas une preuve de l’acier contenu dans le bloc.«"
+  - q: "Puis-je expédier mon moule vers une autre usine ?"
+    a: "Oui. Les moules sont déclarés sous la norme HS 8480.71 et les caisses en bois massif nécessitent un traitement NIMP 15. Envoyez les fichiers de conception, les certificats en acier, les documents sur les canaux chauds, le schéma de refroidissement, les pièces de rechange, le rapport dimensionnel final et les échantillons approuvés avec l’outil. Votre nouveau mouleur effectuera son propre premier essai par rapport à ces références."
+  - q: "Que dois-je vérifier avant le premier paiement d’outillage ?"
+    a: "Un accord d’outillage signé par l’entreprise qui détient réellement le moule, sa licence commerciale, la nuance d’acier et le nombre d’empreintes inscrits dans la commande, un DFM et une simulation de remplissage approuvés, ainsi qu’une plaque signalétique et un plan de numéro d’actif clairs. Si le fournisseur résiste à l’un de ces éléments, traitez-le comme un signal d’alarme."
 ---
 
 Un acheteur européen a payé 18 000 dollars pour un moule à injection. Les échantillons sont passés. Six mois plus tard, il a demandé à déplacer l'outil vers une deuxième usine. La première usine a refusé. Le moule, disaient-ils, leur appartenait. Il n’avait aucune clause à invoquer. L'outil se trouvait dans un atelier qu'il ne pouvait pas atteindre.
@@ -64,11 +64,11 @@ Ne virez jamais la totalité des frais d’outillage sur signature. Payer 100 %
 
 La norme du marché est une diffusion par étapes liée à des preuves matérielles.
 
-| Structure | quando pagas | Apalancamento du compradore | onde cabe |
-|---|---|---|---|
-| mangé le 30/50/20 | Dépôt/mostras T1/mostra dorada mais piloto | Alt | Ferramentas personnalisés, meistens in 2fällen |
-| à 40/30/30 | Pedido / Tests T1 / Endgültige Genehmigung | Médio | Gewöhnliche Kaufleute aus der Vergangenheit. |
-| 100 % par adelantado | Auf Bestellung | Ninguno | Vermeiden Sie personalisierte Trabalhos |
+| Structure | Moment du paiement | Levier pour l'acheteur | Cas d'usage |
+| 100 % à la commande | Dès le bon de commande | Aucun | À éviter pour du sur-mesure |
+| 50/50 | Commande / première pièce | Faible | Petits moules, acheteurs récurrents |
+| 40/30/30 par jalons | Commande / échantillons T1 / approbation finale | Moyen | Acheteurs récurrents avec historique |
+| 100 % d'avance | À la commande | Aucun | À éviter pour les travaux personnalisés |
 
 Attachez chaque étape à un document, pas à une promesse. Demandez un rapport de machine à mesurer tridimensionnelle au T1. Demandez un rapport de réception signé lors du paiement final. Un fournisseur qui s’en réjouit est habitué aux acheteurs sérieux.
 
@@ -97,14 +97,14 @@ Prévoyez 10 à 16 semaines de bout en bout.
 
 Le type d'outil modifie fortement le nombre.
 
-| Type de ferramenta | Exposition T1 | Kompletter Wanderweg | Utilisation typique |
+| Type d’outil | Échantillon T1 | Cycle complet d’outillage | Usage typique |
 |---|---|---|---|
-| Prototype en aluminium | 7 à 15 jours | 3 à 5 semestre | Regler zur Einstellung der Lautstärke |
-| Acero de uma só cávida | 4 à 8 semestre | 6 à 8 semestre | 10.000 à 100.000 Peças |
-| Vielfältig ou vertraut | 5 à 9 semestre | 8 à 10 semestre | Plus à 100 000 pièces |
-| Moule automobile grande | 10 à 14 heures | 10 à 14 heures | Parachoques, Tableros |
-| Troquel Progressivo Simples | 4 à 6 semestre | 4 à 6 semestre | Support, Clips |
-| Troquel de transfert | 8 au 12 semestre | 8 au 12 semestre | Painéis de carrocería |
+| Prototype en aluminium | 7 à 15 jours | 3 à 5 semaines | Contrôle d’ajustement, faible volume |
+| Acier mono-empreinte | 4 à 8 semaines | 6 à 8 semaines | 10 000 à 100 000 pièces |
+| Multi-empreintes ou famille | 5 à 9 semaines | 8 à 10 semaines | Plus de 100 000 pièces |
+| Grand moule automobile | 10 à 14 semaines | 10 à 14 semaines | Pare-chocs, tableaux de bord |
+| Matrice progressive simple | 4 à 6 semaines | 4 à 6 semaines | Supports, clips |
+| Matrice à transfert | 8 à 12 semaines | 8 à 12 semaines | Panneaux de carrosserie |
 
 Trois choses allongent le calendrier. Les surfaces de classe A nécessitent une finition manuelle répétée. Les aciers trempés coupent lentement et nécessitent un traitement thermique. Et votre propre rapidité d'approbation compte : une semaine perdue à attendre l'approbation d'un échantillon est une semaine que l'usine ne récupère pas.
 
@@ -127,7 +127,7 @@ Un acheteur a déjà signé un échantillon T1 parce qu’il « semblait correct
 
 Tous les correctifs ne coûtent pas le même prix. Les modifications sans danger pour l'acier retirent de la matière du moule, de sorte que la pièce gagne de la matière. Ceux-ci sont souvent gratuits. Les modifications apportées par l'ajout d'acier remettent de la matière dans le moule, de sorte que la pièce perd de la matière. Ceux-ci peuvent coûter entre 500 et 3 000 dollars selon les travaux.
 
-Demandez à quelle catégorie appartient un défaut avant d’approuver la réparation. Des critères cosmétiques écrits sont également utiles. "Aucune marque d'évier visible sur la face A" est une norme. La « bonne apparence » est un argument qui ne demande qu’à se concrétiser.
+Demandez à quelle catégorie appartient un défaut avant d’approuver la réparation. Des critères cosmétiques écrits sont également utiles. « Aucune marque d'évier visible sur la face A » est une norme. La « bonne apparence » est un argument qui ne demande qu’à se concrétiser.
 
 Si votre pièce doit correspondre à une référence d'origine, notre [guide des numéros de pièce OE](https://pepveri.com/fr/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-part-number-sourcing-auto-parts-china/) explique comment écrire cette référence dans la demande.
 
@@ -135,13 +135,13 @@ Si votre pièce doit correspondre à une référence d'origine, notre [guide des
 
 C'est dans la qualité de l'acier qu'un devis bas cache généralement ses économies. Faites correspondre l'acier à votre volume et à votre résine.
 
-| Grau d'Aço | Dureza | vie d'espérance | utilisation commune | Impacto no tempo de entera |
+| Nuance d'acier | Dureté | Durée de vie attendue | Usage courant | Impact sur le délai |
 |---|---|---|---|---|
-| Modèle précédent P20/718 | 28-32 CDH | 100.000 à 300.000 Disparos | Carcasas, Peças de Baixo-Volumen. | Base |
-| 718H/NAK80 | 30 à 40 HRC | 300.000 à 500.000 Disparos | Peças Cosméticas de Alto Brilho | un peu plus grand |
+| P20 / 718 pré-durci | 28–32 HRC | 100 000 à 300 000 cycles | Carrosseries, pièces en faible volume | Référence |
+| 718H / NAK80 | 30 à 40 HRC | 300 000 à 500 000 cycles | Pièces esthétiques brillantes | Un peu plus long |
 | H13/8407 | 46-52 CDH | 500 000–1 Mio.+ Disparos | Troqueles de production, rellenos de nagelon. | +15–20 % |
 | S136 Edelstahl | 48-52 CDH | 500 000–1 Mio.+ Disparos | Ätzende Harze, Medikamente. | +15–20 % |
-| S50C haut | Weniger et 25 HRC | Insgesamt 20.000 Exemplaire | Moldes promocionais «gratuitos» | Leben Sie schnell et kurz |
+| S50C doux | Moins de 25 HRC | Environ 20 000 tirs | Moules promotionnels « gratuits » | Rapide, courte durée de vie |
 
 ### Comment les fournisseurs dégradent l’acier sans mentir
 
@@ -231,63 +231,63 @@ Effectuez le travail sur l'outillage de pièces automobiles et la fabrication de
 <details>
 <summary><strong>1. À qui appartient un moule à injection fabriqué en Chine ?</strong></summary>
 
-L'acheteur, mais seulement si un contrat d'outillage signé par l'entreprise qui détient le moule désigne l'acheteur comme propriétaire et que le prix de l'outillage est payé. En vertu de l'article 783 du Code civil chinois, un fabricant de moules à qui l'on doit un paiement peut conserver le moule fini, à moins que le contrat ne l'exclut. Mettez la clause en place avant le premier dépôt.
+L’acheteur, mais seulement si un contrat d’outillage signé par la société qui détient le moule désigne l’acheteur comme propriétaire et que le prix de l’outillage est payé. En vertu de l’article 783 du Code civil chinois, un fabricant de moules à qui l’on doit un paiement peut conserver le moule fini à moins que le contrat ne l’exclut. Mettez la clause en place avant le premier dépôt.
 
 </details>
 
 <details>
-<summary><strong>2. Combien de temps prend l'outillage pour pièces automobiles en Chine ?</strong></summary>
+<summary><strong>2. Combien de temps prend l’outillage pour pièces automobiles en Chine ?</strong></summary>
 
-Prévoyez 10 à 16 semaines de bout en bout. Cela représente environ une semaine pour les devis, une pour l'évaluation, 6 à 10 semaines pour créer l'outil, 1 à 2 semaines pour les échantillons et les révisions et 1 à 6 semaines pour l'expédition. Les échantillons d’aluminium T1 peuvent arriver dans un délai de 7 à 15 jours ; un moule en acier à empreinte unique prend 4 à 8 semaines ; un grand moule automobile 10 à 14 semaines. Ajoutez deux semaines si votre projet traverse le Nouvel An chinois.
-
-</details>
-
-<details>
-<summary><strong>3. Qu'est-ce qu'un échantillon T1 et en quoi est-il différent de T0 ?</strong></summary>
-
-T0 est le premier essai interne de l'usine, exécuté sans vous, souvent avec des marques d'évier et des flashs visibles. T1 est le premier échantillon prélevé dans la résine spécifiée et vous est envoyé avec un rapport dimensionnel. T2 est une exécution de correction si T1 manque l'impression. Signez l'échantillon doré uniquement après la réussite des dimensions et des fonctions T1 ou T2.
+Prévoyez 10 à 16 semaines de bout en bout. Cela représente environ une semaine pour les devis, une pour l’évaluation, 6 à 10 semaines pour construire l’outil, 1 à 2 semaines pour les échantillons et les révisions, et 1 à 6 semaines pour l’expédition. Les échantillons d’aluminium T1 peuvent arriver en 7 à 15 jours ; un moule en acier à empreinte unique prend 4 à 8 semaines ; un grand moule automobile 10 à 14 semaines. Ajoutez deux semaines si votre projet traverse le Nouvel An chinois.
 
 </details>
 
 <details>
-<summary><strong>4. Qu'est-ce qu'un otage d'outillage et comment puis-je l'éviter ?</strong></summary>
+<summary><strong>3. Qu’est-ce qu’un échantillon T1 et en quoi est-il différent du T0 ?</strong></summary>
 
-C'est lorsqu'un fournisseur refuse de libérer votre moule lors d'un litige sur le prix ou la qualité. Empêchez-le avec une clause de propriété explicite, une étiquette d'actif physique avec le nom de votre entreprise, un droit de retrait inconditionnel dans un nombre de jours défini et une clause de caution stipulant que l'usine détient l'outil uniquement pour vos commandes.
+T0 est le premier essai interne de l’usine, exécuté sans vous, souvent avec des marques d’évier et des flashs visibles. T1 est le premier échantillon pris dans la résine spécifiée et vous est envoyé avec un rapport dimensionnel. T2 est un essai de correction si T1 manque l’impression. Signez l’échantillon doré seulement après la réussite des dimensions et des fonctions T1 ou T2.
 
 </details>
 
 <details>
-<summary><strong>5. Dois-je payer 100 % d'avance pour l'outillage ?</strong></summary>
+<summary><strong>4. Qu’est-ce que l’outillage en otage et comment puis-je l’éviter ?</strong></summary>
 
-Non. Le paiement intégral supprime votre effet de levier pendant l’échantillonnage. Une structure courante est un acompte de 50 % sur la commande d'outillage, 30 % sur les échantillons T1 approuvés et 20 % après l'échantillon d'or et une exécution pilote. Liez chaque paiement à un document objectif tel qu'un rapport CMM, et non à une promesse verbale.
+C’est lorsqu’un fournisseur refuse de libérer votre moule lors d’un litige sur le prix ou la qualité. Empêchez-le avec une clause de propriété explicite, une étiquette d’actif physique avec le nom de votre entreprise, un droit inconditionnel de retrait dans un nombre de jours défini et une clause de caution stipulant que l’usine détient l’outil uniquement pour vos commandes.
+
+</details>
+
+<details>
+<summary><strong>5. Dois-je payer 100 % d’avance pour l’outillage ?</strong></summary>
+
+Non. Payer intégralement supprime votre effet de levier pendant l’échantillonnage. Une structure courante est un dépôt de 50 % sur la commande d’outillage, 30 % sur les échantillons T1 approuvés et 20 % après l’échantillon de référence et une exécution pilote. Liez chaque paiement à un document objectif tel qu’un rapport CMM, et non à une promesse verbale.
 
 </details>
 
 <details>
 <summary><strong>6. Les outils gratuits sont-ils toujours une bonne affaire ?</strong></summary>
 
-Parfois, mais lisez les petits caractères. Dans un système amorti, l'usine conserve généralement la propriété légale et répartit les coûts du moule sur un volume défini, par exemple 50 000 pièces. Si le prix à la pièce reste élevé après ce volume, ou si vous souhaitez déplacer le moule, vous n'avez que peu de poids. Les moules gratuits sont également souvent construits en acier doux avec une durée de vie beaucoup plus courte.
+Parfois, mais lisez les petits caractères. Dans un système amorti, l’usine conserve généralement la propriété légale et répartit le coût du moule sur un volume défini tel que 50 000 pièces. Si le prix à la pièce reste élevé après ce volume, ou si vous souhaitez déplacer le moule, vous avez peu de poids. Les moules gratuits sont également souvent construits en acier doux avec une durée de vie beaucoup plus courte.
 
 </details>
 
 <details>
-<summary><strong>7. Quelle qualité d'acier mon moule de pièces automobiles doit-il utiliser ?</strong></summary>
+<summary><strong>7. Quelle qualité d’acier mon moule de pièces automobiles doit-il utiliser ?</strong></summary>
 
-Associez l'acier au volume et à la résine. Le P20 ou 718 convient à environ 100 000 à 300 000 tirs ; 718H ou NAK80 convient à 300 000 à 500 000 ; le S136 ou H13 durci convient à 500 000 à 1 000 000 ou plus. Demandez le certificat de l'usine et une lecture de dureté, car la nuance indiquée sur le devis ne constitue pas une preuve de l'acier contenu dans le bloc.
+»Faites correspondre l’acier au volume et à la résine. P20 ou 718 convient à environ 100 000 à 300 000 coups ; 718H ou NAK80 convient à 300 000 à 500 000 ; S136 ou H13 trempé convient à 500 000 à 1 000 000 ou plus. Demandez le certificat d’usine et une lecture de dureté, car la nuance indiquée sur le devis n’est pas une preuve de l’acier contenu dans le bloc.«
 
 </details>
 
 <details>
 <summary><strong>8. Puis-je expédier mon moule vers une autre usine ?</strong></summary>
 
-Oui. Les moules sont déclarés sous le numéro HS 8480.71 et les caisses en bois massif nécessitent un traitement conforme à la NIMP 15. Envoyez les fichiers de conception, les certificats d'acier, les documents sur les canaux chauds, le schéma de refroidissement, les pièces de rechange, le rapport dimensionnel final et les échantillons approuvés avec l'outil. Votre nouveau mouleur effectuera son propre premier essai par rapport à ces références.
+Oui. Les moules sont déclarés sous la norme HS 8480.71 et les caisses en bois massif nécessitent un traitement NIMP 15. Envoyez les fichiers de conception, les certificats en acier, les documents sur les canaux chauds, le schéma de refroidissement, les pièces de rechange, le rapport dimensionnel final et les échantillons approuvés avec l’outil. Votre nouveau mouleur effectuera son propre premier essai par rapport à ces références.
 
 </details>
 
 <details>
-<summary><strong>9. Que dois-je vérifier avant le premier paiement d'outillage ?</strong></summary>
+<summary><strong>9. Que dois-je vérifier avant le premier paiement d’outillage ?</strong></summary>
 
-Un accord d'outillage signé par l'entreprise qui détient réellement le moule, sa licence commerciale, la nuance d'acier et le nombre d'empreintes inscrits dans la commande, un DFM et une simulation de remplissage approuvés, ainsi qu'une plaque signalétique et un plan de numéro d'actif clairs. Si le fournisseur résiste à l’un de ces éléments, considérez cela comme un signal d’alarme.
+Un accord d’outillage signé par l’entreprise qui détient réellement le moule, sa licence commerciale, la nuance d’acier et le nombre d’empreintes inscrits dans la commande, un DFM et une simulation de remplissage approuvés, ainsi qu’une plaque signalétique et un plan de numéro d’actif clairs. Si le fournisseur résiste à l’un de ces éléments, traitez-le comme un signal d’alarme.
 
 </details>
 

@@ -1,7 +1,7 @@
 ---
-title: "Emballage de pièces automobiles pour le fret maritime : comment éviter les dommages pendant le transport"
-description: "Comment emballer les pièces automobiles pour le fret maritime : caisses NIMP 15, prévention de la rouille VCI, déshydratants et règles de réclamation qui décident qui paie en cas de défaut d'emballage."
-lead: "Comment emballer les pièces automobiles pour le fret maritime : caisses NIMP 15, prévention de la rouille VCI, déshydratants et règles de réclamation qui décident qui paie en cas de défaut d'emballage."
+title: "Emballage pièces auto transport maritime"
+description: "Emballage des pièces automobiles pour le fret maritime : caisses, mousses, palettes et protection contre la corrosion et les chocs."
+lead: "Emballage des pièces automobiles pour le fret maritime : caisses, mousses, palettes et protection contre la corrosion et les chocs."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Considérations relatives à l'approvisionnement"
@@ -10,24 +10,24 @@ weight: 60
 date: "2026-12-12"
 draft: false
 faqs:
-  - q: "Pourquoi les pièces automobiles nécessitent-elles un emballage spécial pour le fret maritime ?"
-    a: "Un conteneur subit 25 à 40 jours de variations de température, d'humidité supérieure à 70 %, de condensation et de vibrations constantes. Les emballages qui fonctionnent sur un camion échouent souvent en mer. Le carton ondulé peut perdre environ la moitié de sa résistance à la compression en cas d'humidité élevée."
-  - q: "Qu'est-ce que la NIMP 15 et en ai-je besoin ?"
-    a: "C'est la norme internationale pour les emballages en bois. Les caisses, palettes et fardages en bois massif doivent être traités thermiquement à 56°C pendant 30 minutes et porter le cachet IPPC. Le bois non conforme peut être rejeté ou fumigé à vos frais."
-  - q: "Comment empêcher les pièces automobiles de rouiller dans un conteneur ?"
-    a: "Utilisez trois couches ensemble : du papier ou un film VCI près de la surface métallique, une barrière contre l'humidité autour de la pièce et un dessicant à l'intérieur de l'enceinte. L'huile seule ne suffit pas lors d'un long voyage en mer, et les cerclages en acier peuvent introduire de la rouille."
-  - q: "Qu'est-ce que la pluie en conteneur et comment puis-je la prévenir ?"
-    a: "C'est de la condensation qui se forme lorsqu'un conteneur refroidit la nuit et que l'humidité de l'air s'égoutte sur la cargaison. Contrôlez-la avec un dessicant, un chargement à sec, des barrières contre l'humidité et des cartes indicatrices d'humidité. Un conteneur de 40 pieds a souvent besoin de 12 à 14 kg de dessicant au chlorure de calcium."
-  - q: "Puis-je demander une indemnisation en cas de dommage à l'emballage ?"
+  - q: "Pourquoi les pièces automobiles nécessitent-elles un emballage spécial pour le fret maritime ?"
+    a: "Un conteneur subit 25 à 40 jours de variations de température, d’humidité supérieure à 70 %, de condensation et de vibrations constantes. Les emballages qui fonctionnent sur un camion échouent souvent en mer. Le carton ondulé peut perdre environ la moitié de sa résistance à la compression en cas d’humidité élevée."
+  - q: "Qu’est-ce que la NIMP 15 et en ai-je besoin ?"
+    a: "C’est la norme internationale pour les emballages en bois. Les caisses, palettes et fardages en bois massif doivent être traités thermiquement à 56°C pendant 30 minutes et porter le cachet IPPC. Le bois non conforme peut être rejeté ou fumigé à vos frais."
+  - q: "Comment empêcher les pièces automobiles de rouiller dans un conteneur ?"
+    a: "Utilisez trois couches ensemble : du papier ou un film VCI près de la surface métallique, une barrière contre l’humidité autour de la pièce et un dessicant à l’intérieur de l’enceinte. L’huile seule ne suffit pas lors d’un long voyage en mer, et les cerclages en acier peuvent introduire de la rouille."
+  - q: "Qu’est-ce que la pluie en conteneur et comment puis-je la prévenir ?"
+    a: "C’est de la condensation qui se forme lorsqu’un conteneur refroidit la nuit et que l’humidité de l’air s’égoutte sur la cargaison. Contrôlez-la avec un dessicant, un chargement à sec, des barrières contre l’humidité et des cartes indicatrices d’humidité. Un conteneur de 40 pieds a souvent besoin de 12 à 14 kg de dessicant au chlorure de calcium."
+  - q: "Puis-je demander une indemnisation en cas de dommage à l’emballage ?"
     a: "Souvent seulement en partie. Les transporteurs et les assureurs excluent un emballage insuffisant, et la responsabilité est généralement plafonnée par colis, par exemple à 666,67 DTS en vertu des règles applicables. Une pièce de grande valeur endommagée par un mauvais emballage peut vous laisser avec la majeure partie de la perte."
-  - q: "Boîte, caisse ou palette, que dois-je utiliser ?"
-    a: "Les pièces légères de moins de 15 kg environ peuvent voyager dans des cartons solides. Les appareils électroniques fragiles ont besoin de mousse et d'une protection antistatique. Les unités lourdes de plus de 150 lb environ ont besoin de caisses NIMP 15 avec renfort interne. Les commandes en gros sont envoyées sur des palettes avec du film étirable."
-  - q: "De quelle quantité de déshydratant ai-je besoin ?"
-    a: "Cela dépend de la taille du conteneur et de la longueur du voyage. Un conteneur de 20 pieds utilise généralement 6 à 8 kg de chlorure de calcium ; un 40 pieds en utilise 12 à 14 kg. Placez des poteaux sur les murs et des sacs au-dessus de la cargaison, et ajoutez des cartes d'humidité à l'intérieur des emballages scellés."
-  - q: "Que dois-je dire à mon fournisseur concernant l'emballage avant la production ?"
-    a: "Spécifiez la méthode d'emballage dans le bon de commande, exigez du bois conforme à la NIMP 15 là où il est utilisé, demandez des photos lors de l'emballage et associez le paiement final à une inspection de l'emballage. Une spécification laissée verbale est une spécification sur laquelle vous ne pouvez pas faire valoir."
-  - q: "Comment puis-je vérifier l'emballage sans visiter l'usine ?"
-    a: "Demandez une vidéo en direct de la ligne d'emballage, des photos de l'intérieur de la caisse avant la fermeture, le déshydratant et le VCI utilisés, ainsi que le tampon IPPC. Notre guide d'audit virtuel montre comment effectuer ce contrôle."
+  - q: "Boîte, caisse ou palette, que dois-je utiliser ?"
+    a: "Les pièces légères de moins de 15 kg environ peuvent voyager dans des cartons solides. Les appareils électroniques fragiles ont besoin de mousse et d’une protection antistatique. Les unités lourdes de plus de 150 lb environ ont besoin de caisses NIMP 15 avec renfort interne. Les commandes en gros sont envoyées sur des palettes avec du film étirable."
+  - q: "De quelle quantité de déshydratant ai-je besoin ?"
+    a: "Cela dépend de la taille du conteneur et de la longueur du voyage. Un conteneur de 20 pieds utilise généralement 6 à 8 kg de chlorure de calcium ; un 40 pieds en utilise 12 à 14 kg. Placez des poteaux sur les murs et des sacs au-dessus de la cargaison, et ajoutez des cartes d’humidité à l’intérieur des emballages scellés."
+  - q: "Que dois-je dire à mon fournisseur concernant l’emballage avant la production ?"
+    a: "Spécifiez la méthode d’emballage dans le bon de commande, exigez du bois conforme à la NIMP 15 là où il est utilisé, demandez des photos lors de l’emballage et associez le paiement final à une inspection de l’emballage. Une spécification laissée verbale est une spécification sur laquelle vous ne pouvez pas faire valoir."
+  - q: "Comment puis-je vérifier l’emballage sans visiter l’usine ?"
+    a: "Demandez une vidéo en direct de la ligne d’emballage, des photos de l’intérieur de la caisse avant la fermeture, le déshydratant et le VCI utilisés, ainsi que le tampon IPPC. Notre guide d’audit virtuel montre comment effectuer ce contrôle."
 ---
 
 Un importateur de Rotterdam a ouvert un conteneur et a découvert un boîtier de différentiel dont l'oreille de montage était fissurée. La caisse avait l'air solide lorsque l'usine a envoyé des photos. Des cerclages en acier avaient frotté dans un coin, la pièce moulée s'était déplacée avec le roulis du navire et 1 850 dollars de pièces étaient devenus de la ferraille. Le transporteur a cité l'emballage comme cause et a refusé. L'assureur a cité la même clause. L'offre de règlement s'élevait à 666,67 DTS, soit environ 900 dollars, et même cela a nécessité une bagarre.
@@ -73,9 +73,9 @@ Un bon emballage d’exportation pour les pièces automobiles comporte quatre ri
 | Abmessungen | Fonte Principale de Riesgo | Plage centrale | Fallo typique |
 |---|---|---|---|
 | Humeur | 70–95 % HR, Inhaltsfluss, longue Ladung | Película barrera, seca, content seco. | Floração de óxido, moho, étiquettes disueltas. |
-| Choque et Vibration | Barco-, Manejo- et Carretera-Bewegung. | Sperrblock, Suspendierung, sem espaço livre. | Bedingung: Unzulänglichkeiten, Unzulänglichkeiten, gereizte Oberflächen |
-| Corrosion | Humedad mais acero desnudo, metais mixtos | Papier ou film VCI, huile, sans feuilles d'aço. | Cojinetes agarrotados, caras mecanizadas picadas |
-| Apilado et geladen | Peso arriba, Rolo de conteúdo | Caixas de Cartão, Mesas de Borda, Plano de Carga Classificado | Capa inférieure aplastada, Paleta colapsada |
+| Chocs et vibrations | Mouvement du navire, manutention, trajet routier | Blocage en mousse, suspension, aucun espace libre | Pièces coulées fissurées, supports pliés, surfaces frottées |
+| Corrosion | Humidité plus acier nu, métaux mixtes | Papier ou film VCI, huile, sans cerclage en acier | Roulements bloqués, surfaces usinées piquées |
+| Empilement et charge | Poids au-dessus, roulis du conteneur | Cartons certifiés, renforts d’angle, plan de chargement | Couche inférieure écrasée, palette affaissée |
 
 ### Les gains bon marché et les fausses économies
 
@@ -87,11 +87,11 @@ Il n’existe pas de box universelle. Adaptez le pack au poids, à la fragilité
 
 | Type de Pacote | Coût typique | Schutzniveau | Le meilleur pour |
 |---|---|---|---|
-| Carte double pared | Baixo | Basique | Filtre, Sensoren, kleine Formen, 15-kg-Kleinteile. |
-| Caixa avec espuma ou insertto moldado | Baixo à médio | Bem | ECU, Antriebe, Beleuchtung, Präzisionskomponenten. |
-| Caja de madera contrachapada | Médio | Alt | Peças fundidas, bombas, turbocompressors, carcaças mecanizadas. |
-| Cajón de madeira mit internem Refuerzo. | Moyen et Alt | muito alto | Plus de 150 lbs, Leerlaufgewichte, Gewichte |
-| Palette de films plus estirável et cantonês | Baixo por unidade | Médio | Cajas a Granel, Pedidos de SKU Mixtos |
+| Carton à double paroi | Faible | Basique | Filtres, capteurs, petits garnitures, pièces de moins de 15 kg |
+| Carton avec mousse ou insert moulé | Faible à moyen | Bon | ECU, actionneurs, éclairage, ensembles de précision |
+| Caisse en contreplaqué | Moyen | Élevé | Pièces coulées, pompes, turbocompresseurs, carters usinés |
+| Caisse en bois avec renforts internes | Moyen à élevé | Très élevé | Unités de plus de 150 lb, panneaux de carrosserie, essieux |
+| Palette avec film étirable et renforts d’angle | Faible par unité | Moyen | Cartons en vrac, commandes de SKU mixtes |
 
 ### Règles valables dans toutes les catégories
 
@@ -103,7 +103,7 @@ Il n’existe pas de box universelle. Adaptez le pack au poids, à la fragilité
 
 ### La spécification d'emballage qui appartient au bon de commande
 
-Écrivez-le comme une instruction, pas comme un souhait. "Une unité par carton, mousse de 30 mm sur toutes les faces, aucun mouvement libre lorsqu'il est secoué, carton marqué du numéro de pièce et du poids brut." Ajoutez ensuite les règles de la caisse et le traitement du bois. Une usine suivra une spécification écrite car elle la protège également en cas de litige.
+Écrivez-le comme une instruction, pas comme un souhait. « Une unité par carton, mousse de 30 mm sur toutes les faces, aucun mouvement libre lorsqu'il est secoué, carton marqué du numéro de pièce et du poids brut. » Ajoutez ensuite les règles de la caisse et le traitement du bois. Une usine suivra une spécification écrite car elle la protège également en cas de litige.
 
 ## NIMP 15 : La règle des caisses en bois qui peut rejeter un conteneur
 
@@ -121,7 +121,7 @@ Un acheteur expédiant des supports en aluminium usiné dans une caisse en pin n
 
 Le bois d'ingénierie est exempté : le contreplaqué, l'OSB, les panneaux de particules et le MDF sont tous traités comme transformés et ne nécessitent aucune marque IPPC, à condition qu'ils ne contiennent aucun composant en bois massif. Les caisses en plastique et les panneaux en nid d'abeilles robustes sont également exonérés. Si votre fournisseur fabrique des caisses à partir de contreplaqué et d'un châssis en contreplaqué, vous ignorez complètement la NIMP 15 et obtenez souvent une caisse plus légère et plus cohérente.
 
-Demandez lequel ils utilisent avant la production. "Nous utilisons toujours du bois" n'est pas une réponse. Le [Guide de classification HS](https://pepveri.com/fr/resources/sourcing-considerations/incoterms-landed-cost-payment/hs-code-carbon-fiber-auto-parts/) rappelle utilement que les matériaux d'emballage peuvent également modifier la façon dont une expédition est déclarée, en particulier lorsque le bois ou les matériaux composites dominent le chargement.
+Demandez lequel ils utilisent avant la production. « Nous utilisons toujours du bois » n'est pas une réponse. Le [Guide de classification HS](https://pepveri.com/fr/resources/sourcing-considerations/incoterms-landed-cost-payment/hs-code-carbon-fiber-auto-parts/) rappelle utilement que les matériaux d'emballage peuvent également modifier la façon dont une expédition est déclarée, en particulier lorsque le bois ou les matériaux composites dominent le chargement.
 
 ## Container Rain : déshydratants, barrières et VCI
 
@@ -129,11 +129,11 @@ La pluie dans les conteneurs est de la condensation, pas une fuite. L'air chaud 
 
 Vous le combattez sur trois fronts à la fois : éliminez la source d’humidité, ralentissez le transfert et protégez la surface métallique.
 
-| Ziel | Deséchant (Cloruro de Calcio) | Colocação | Ergänzungen |
+| Conteneur | Déshydratant (chlorure de calcium) | Placement | Accessoires |
 |---|---|---|---|
-| 20 tortins | 6 à 8 Quilogrammes | Postes de parede et sacs de laga na parte upper | 2 indicateurs d'humidité |
-| 40 tortillons | 12 à 14 Quilogrammes | Postes de pared, sacs supérieurs, sacs pour le final du porta. | 3-4 cartes |
-| 40 Tortas HC, Largo Viaje | 14-18 Quilogrammes | Oh mon Gott, plus un autre sur le Piso-Niveau | Barreira de Filme Sobre Paletas |
+| 20 pieds | 6 à 8 kg | Barres murales et sacs en haut de la cargaison | 2 cartes indicateurs d’humidité |
+| 40 pieds | 12 à 14 kg | Barres murales, sacs supérieurs, sac côté porte | 3 à 4 cartes |
+| 40 pieds HC, long voyage | 14–18 kg | Idem, plus les unités au niveau du plancher | Film barrière sur palettes |
 
 ### Le système en trois parties VCI
 
@@ -211,63 +211,63 @@ Pour une première commande, ajoutez une inspection avant expédition avec des p
 <details>
 <summary><strong>1. Pourquoi les pièces automobiles nécessitent-elles un emballage spécial pour le fret maritime ?</strong></summary>
 
-Un conteneur traverse 25 à 40 jours d'écarts de température, d'humidité supérieure à 70%, de condensation et de vibrations constantes. Les emballages qui fonctionnent sur un camion échouent souvent en mer. Le carton ondulé peut perdre environ la moitié de sa résistance à la compression en cas d’humidité élevée.
+Un conteneur subit 25 à 40 jours de variations de température, d’humidité supérieure à 70 %, de condensation et de vibrations constantes. Les emballages qui fonctionnent sur un camion échouent souvent en mer. Le carton ondulé peut perdre environ la moitié de sa résistance à la compression en cas d’humidité élevée.
 
 </details>
 
 <details>
-<summary><strong>2. Qu'est-ce que la NIMP 15 et en ai-je besoin ?</strong></summary>
+<summary><strong>2. Qu’est-ce que la NIMP 15 et en ai-je besoin ?</strong></summary>
 
-Il s'agit de la norme internationale pour les emballages en bois. Les caisses, palettes et fardages en bois massif doivent être traités thermiquement à 56°C pendant 30 minutes et porter le cachet IPPC. Le bois non conforme peut être rejeté ou fumigé à vos frais.
-
-</details>
-
-<details>
-<summary><strong>3. Comment puis-je empêcher les pièces automobiles de rouiller dans un conteneur ?</strong></summary>
-
-Utilisez trois couches ensemble : du papier ou un film VCI près de la surface métallique, une barrière contre l'humidité autour de la pièce et un dessicant à l'intérieur du boîtier. L’huile seule ne suffit pas lors d’un long voyage en mer, et les cerclages en acier peuvent introduire de la rouille.
+C’est la norme internationale pour les emballages en bois. Les caisses, palettes et fardages en bois massif doivent être traités thermiquement à 56°C pendant 30 minutes et porter le cachet IPPC. Le bois non conforme peut être rejeté ou fumigé à vos frais.
 
 </details>
 
 <details>
-<summary><strong>4. Qu’est-ce que la pluie de conteneurs et comment puis-je la prévenir ?</strong></summary>
+<summary><strong>3. Comment empêcher les pièces automobiles de rouiller dans un conteneur ?</strong></summary>
 
-Il s'agit de condensation qui se forme lorsqu'un conteneur refroidit la nuit et que l'humidité de l'air s'égoutte sur la cargaison. Contrôlez-le avec un déshydratant, un chargement sec, des barrières contre l'humidité et des cartes indicatrices d'humidité. Un conteneur de 40 pieds nécessite souvent 12 à 14 kg de dessicant chlorure de calcium.
-
-</details>
-
-<details>
-<summary><strong>5. Puis-je demander une indemnisation en cas de dommage à l'emballage ?</strong></summary>
-
-Souvent seulement en partie. Les transporteurs et les assureurs excluent l'emballage insuffisant et la responsabilité est généralement plafonnée par colis, par exemple 666,67 DTS en vertu des règles applicables. Une pièce de grande valeur endommagée par un mauvais emballage peut vous coûter la majeure partie de la perte.
+Utilisez trois couches ensemble : du papier ou un film VCI près de la surface métallique, une barrière contre l’humidité autour de la pièce et un dessicant à l’intérieur de l’enceinte. L’huile seule ne suffit pas lors d’un long voyage en mer, et les cerclages en acier peuvent introduire de la rouille.
 
 </details>
 
 <details>
-<summary><strong>6. Boîte, caisse ou palette, que dois-je utiliser ?</strong></summary>
+<summary><strong>4. Qu’est-ce que la pluie en conteneur et comment puis-je la prévenir ?</strong></summary>
 
-Les pièces légères de moins de 15 kg environ peuvent voyager dans des cartons solides. Les appareils électroniques fragiles ont besoin de mousse et d’une protection antistatique. Les unités lourdes pesant plus de 150 lb environ nécessitent des caisses NIMP 15 avec renfort interne. Les commandes groupées sont expédiées sur des palettes recouvertes d'un film étirable.
+C’est de la condensation qui se forme lorsqu’un conteneur refroidit la nuit et que l’humidité de l’air s’égoutte sur la cargaison. Contrôlez-la avec un dessicant, un chargement à sec, des barrières contre l’humidité et des cartes indicatrices d’humidité. Un conteneur de 40 pieds a souvent besoin de 12 à 14 kg de dessicant au chlorure de calcium.
+
+</details>
+
+<details>
+<summary><strong>5. Puis-je demander une indemnisation en cas de dommage à l’emballage ?</strong></summary>
+
+Souvent seulement en partie. Les transporteurs et les assureurs excluent un emballage insuffisant, et la responsabilité est généralement plafonnée par colis, par exemple à 666,67 DTS en vertu des règles applicables. Une pièce de grande valeur endommagée par un mauvais emballage peut vous laisser avec la majeure partie de la perte.
+
+</details>
+
+<details>
+<summary><strong>6. Boîte, caisse ou palette, que dois-je utiliser ?</strong></summary>
+
+Les pièces légères de moins de 15 kg environ peuvent voyager dans des cartons solides. Les appareils électroniques fragiles ont besoin de mousse et d’une protection antistatique. Les unités lourdes de plus de 150 lb environ ont besoin de caisses NIMP 15 avec renfort interne. Les commandes en gros sont envoyées sur des palettes avec du film étirable.
 
 </details>
 
 <details>
 <summary><strong>7. De quelle quantité de déshydratant ai-je besoin ?</strong></summary>
 
-Cela dépend de la taille du conteneur et de la durée du voyage. Un conteneur de 20 pieds utilise généralement 6 à 8 kg de chlorure de calcium ; un 40 pieds utilise 12 à 14 kg. Placez des poteaux sur les murs et des sacs au-dessus de la cargaison, et ajoutez des cartes d'humidité à l'intérieur des emballages scellés.
+Cela dépend de la taille du conteneur et de la longueur du voyage. Un conteneur de 20 pieds utilise généralement 6 à 8 kg de chlorure de calcium ; un 40 pieds en utilise 12 à 14 kg. Placez des poteaux sur les murs et des sacs au-dessus de la cargaison, et ajoutez des cartes d’humidité à l’intérieur des emballages scellés.
 
 </details>
 
 <details>
-<summary><strong>8. Que dois-je informer mon fournisseur concernant l'emballage avant la production ?</strong></summary>
+<summary><strong>8. Que dois-je dire à mon fournisseur concernant l’emballage avant la production ?</strong></summary>
 
-Spécifiez la méthode d'emballage dans le bon de commande, exigez du bois conforme à la NIMP 15 là où il est utilisé, demandez des photos lors de l'emballage et associez le paiement final à une inspection de l'emballage. Une spécification laissée verbale est une spécification sur laquelle vous ne pouvez pas prétendre.
+Spécifiez la méthode d’emballage dans le bon de commande, exigez du bois conforme à la NIMP 15 là où il est utilisé, demandez des photos lors de l’emballage et associez le paiement final à une inspection de l’emballage. Une spécification laissée verbale est une spécification sur laquelle vous ne pouvez pas faire valoir.
 
 </details>
 
 <details>
-<summary><strong>9. Comment puis-je vérifier l'emballage sans visiter l'usine ?</strong></summary>
+<summary><strong>9. Comment puis-je vérifier l’emballage sans visiter l’usine ?</strong></summary>
 
-Demandez une vidéo en direct de la ligne d'emballage, des photos de l'intérieur de la caisse avant fermeture, du déshydratant et du VCI utilisés, ainsi que du cachet IPPC. Notre guide d'audit virtuel montre comment effectuer cette vérification.
+Demandez une vidéo en direct de la ligne d’emballage, des photos de l’intérieur de la caisse avant la fermeture, le déshydratant et le VCI utilisés, ainsi que le tampon IPPC. Notre guide d’audit virtuel montre comment effectuer ce contrôle.
 
 </details>
 

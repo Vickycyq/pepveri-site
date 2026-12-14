@@ -1,7 +1,7 @@
 ---
-title: "Comparaison des canaux d'approvisionnement en pièces automobiles en Chine : Alibaba, 1688, salons professionnels et marchés locaux"
-description: "Alibaba, 1688, salons ou marchés locaux ? Comparez quatre canaux d'approvisionnement en pièces automobiles en Chine en termes de prix, de quantité minimale de commande, de protection des acheteurs et de coûts cachés, et apprenez à les combiner."
-lead: "Alibaba, 1688, salons ou marchés locaux ? Comparez quatre canaux d'approvisionnement en pièces automobiles en Chine en termes de prix, de quantité minimale de commande, de protection des acheteurs et de coûts cachés, et apprenez à les combiner."
+title: "Canaux d'approvisionnement pièces auto Chine"
+description: "Alibaba, 1688, salons et marchés locaux : comparaison des canaux d'approvisionnement en pièces auto en Chine, avec prix, MOQ et protection acheteur."
+lead: "Alibaba, 1688, salons et marchés locaux : comparaison des canaux d'approvisionnement en pièces auto en Chine, avec prix, MOQ et protection acheteur."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Bases de l’approvisionnement en pièces automobiles en Chine"
@@ -10,22 +10,22 @@ weight: 20
 date: "2026-12-11"
 draft: false
 faqs:
-  - q: "Est-ce que 1688 est vraiment moins cher qu'Alibaba pour les pièces automobiles ?"
-    a: "Souvent, de 20 à 50 %. Une pièce automobile cotée à 12 dollars sur Alibaba peut afficher entre 7 et 8 dollars sur 1688. L'écart existe parce que 1688 est le marché intérieur : pas de majoration à l'exportation, pas d'équipe de vente anglaise, pas de frais d'assurance commerciale. Mais une fois que vous ajoutez un agent, une inspection et un fret à l'exportation, le coût au débarquement converge. Comparez sur les mêmes Incoterms."
-  - q: "« Un acheteur étranger peut-il acheter directement sur 1688 ?"
-    a: "Pas facilement. L'interface est chinoise, le paiement s'effectue en RMB et les vendeurs expédient uniquement en Chine continentale. Les acheteurs étrangers utilisent WorldFirst KJB (1688 World Pay), un service d'achat transfrontalier facturant environ 5 à 10 %, ou un agent d'approvisionnement. Vous avez également besoin d'un transitaire avec un entrepôt en Chine pour exporter."
-  - q: "« Que couvre réellement Alibaba Trade Assurance ?"
-    a: "Il couvre les retards d'expédition et les non-conformités de qualité sur les commandes passées et payées via la plateforme auprès de fournisseurs couverts. Les acheteurs professionnels disposent généralement d'un délai de réclamation de 60 jours après la livraison. Pour gagner une réclamation, vous devez documenter les spécifications et les preuves d'inspection au préalable. Il s'agit d'une protection, pas d'une garantie de qualité."
-  - q: "Les salons professionnels en valent-ils la peine pour l'approvisionnement en pièces automobiles ?"
-    a: "Pour des pièces complexes ou personnalisées, oui. Automechanika Shanghai 2025 a attiré 7 465 exposants et 253 691 visiteurs professionnels de 190 pays. Les réunions en face à face renforcent la confiance plus rapidement que le courrier électronique. Mais si votre budget est inférieur à 300 000 CNY ou si votre équipe ne peut pas rester quatre jours, commencez par un salon régional ou un voyage d'achat organisé."
-  - q: "Quelle chaîne convient à une petite première commande ?"
-    a: "Les fournisseurs d'Alibaba RTS acceptent 1 à 50 unités avec expédition sous 7 à 15 jours. Le 1688, le dropshipping d'une seule pièce vous permet d'échantillonner sans MOQ. Les marchés locaux vendent des pièces uniques en stock. Les grandes usines commencent généralement à 500 unités, elles ne constituent donc pas le bon premier arrêt pour un petit acheteur."
-  - q: "Quelle est la réelle différence de coût entre ces canaux ?"
-    a: "Le prix unitaire ne représente qu'une seule ligne. Prévoyez environ 120 $ par fournisseur pour les échantillons, 5 à 8 % de commission d'agent sur le 1688, plus l'inspection et le fret d'exportation. Une pièce FOB de 10 $ peut atterrir à des totaux très différents selon l'itinéraire. Modèle de coût au débarquement, pas de prix départ usine."
-  - q: "Puis-je utiliser plusieurs chaînes en même temps ?"
-    a: "Oui, et la plupart des acheteurs expérimentés le font. Passez une ou deux premières commandes sur Alibaba pour vous protéger, puis déplacez les commandes répétées vers 1688 une fois les spécifications verrouillées. Utilisez les cotations d'Alibaba comme référence de prix. Achetez des emballages et des accessoires sur 1688 dès le début, car ils présentent un faible risque."
-  - q: "Comment puis-je vérifier un fournisseur 1688 lorsqu'il n'y a pas d'assurance commerciale ?"
-    a: "Utilisez l'outil de comparaison 2025 : vérifiez le numéro OE, le taux de litige et l'étiquette d'audit. Les annonces marquées d'un rapport d'audit d'usine ont des taux de litige beaucoup plus faibles. Vérifiez la licence commerciale, payez une inspection indépendante avant expédition et maintenez le paiement lié aux spécifications documentées. Un agent peut effectuer ces contrôles localement."
+  - q: "Est-ce que 1688 est vraiment moins cher qu’Alibaba pour les pièces automobiles ?"
+    a: "Souvent, de 20 à 50 %. Une pièce automobile cotée à 12 dollars sur Alibaba peut afficher entre 7 et 8 dollars sur 1688. L’écart existe parce que 1688 est le marché intérieur : pas de majoration à l’exportation, pas d’équipe de vente anglaise, pas de frais d’assurance commerciale. Mais une fois que vous ajoutez un agent, une inspection et un fret à l’exportation, le coût au débarquement converge. Comparez sur les mêmes Incoterms."
+  - q: "Un acheteur étranger peut-il acheter directement sur 1688 ?"
+    a: "Pas facilement. L’interface est chinoise, le paiement s’effectue en RMB et les vendeurs expédient uniquement en Chine continentale. Les acheteurs étrangers utilisent WorldFirst KJB (1688 World Pay), un service d’achat transfrontalier facturant environ 5 à 10 %, ou un agent d’approvisionnement. Vous avez également besoin d’un transitaire avec un entrepôt en Chine pour exporter."
+  - q: "Que couvre réellement Alibaba Trade Assurance ?"
+    a: "Il couvre les retards d’expédition et les non-conformités de qualité sur les commandes passées et payées via la plateforme auprès de fournisseurs couverts. Les acheteurs professionnels disposent généralement d’un délai de réclamation de 60 jours après la livraison. Pour gagner une réclamation, vous devez documenter les spécifications et les preuves d’inspection au préalable. Il s’agit d’une protection, pas d’une garantie de qualité."
+  - q: "Les salons professionnels en valent-ils la peine pour l’approvisionnement en pièces automobiles ?"
+    a: "Pour des pièces complexes ou personnalisées, oui. Automechanika Shanghai 2025 a attiré 7 465 exposants et 253 691 visiteurs professionnels de 190 pays. Les réunions en face à face renforcent la confiance plus rapidement que le courrier électronique. Mais si votre budget est inférieur à 300 000 CNY ou si votre équipe ne peut pas rester quatre jours, commencez par un salon régional ou un voyage d’achat organisé."
+  - q: "Quelle chaîne convient à une petite première commande ?"
+    a: "Les fournisseurs d’Alibaba RTS acceptent 1 à 50 unités avec expédition sous 7 à 15 jours. Le 1688, le dropshipping d’une seule pièce vous permet d’échantillonner sans MOQ. Les marchés locaux vendent des pièces uniques en stock. Les grandes usines commencent généralement à 500 unités, elles ne constituent donc pas le bon premier arrêt pour un petit acheteur."
+  - q: "Quelle est la réelle différence de coût entre ces canaux ?"
+    a: "Le prix unitaire ne représente qu’une seule ligne. Prévoyez environ 120 $ par fournisseur pour les échantillons, 5 à 8 % de commission d’agent sur le 1688, plus l’inspection et le fret d’exportation. Une pièce FOB de 10 $ peut atterrir à des totaux très différents selon l’itinéraire. Modèle de coût au débarquement, pas de prix départ usine."
+  - q: "Puis-je utiliser plusieurs chaînes en même temps ?"
+    a: "Oui, et la plupart des acheteurs expérimentés le font. Passez une ou deux premières commandes sur Alibaba pour vous protéger, puis déplacez les commandes répétées vers 1688 une fois les spécifications verrouillées. Utilisez les cotations d’Alibaba comme référence de prix. Achetez des emballages et des accessoires sur 1688 dès le début, car ils présentent un faible risque."
+  - q: "Comment puis-je vérifier un fournisseur 1688 lorsqu’il n’y a pas d’assurance commerciale ?"
+    a: "Utilisez l’outil de comparaison 2025 : vérifiez le numéro OE, le taux de litige et l’étiquette d’audit. Les annonces marquées d’un rapport d’audit d’usine ont des taux de litige beaucoup plus faibles. Vérifiez la licence commerciale, payez une inspection indépendante avant expédition et maintenez le paiement lié aux spécifications documentées. Un agent peut effectuer ces contrôles localement."
 ---
 
 Les canaux d’approvisionnement en pièces automobiles en Chine se répartissent en quatre types principaux et ils ne sont pas interchangeables. Alibaba vend de la protection et de la commodité. 1688 vend le prix d'usine national. Les salons professionnels vendent la confiance que vous pouvez ressentir dans une poignée de main. Les marchés locaux vendent rapidement et les actions que vous pouvez détenir aujourd'hui. Choisissez le mauvais et vous payez trop cher, attendez trop longtemps ou vous vous retrouvez avec une pièce qui ne convient jamais. Ce guide compare les quatre canaux d'approvisionnement sur le prix, le MOQ, la protection des acheteurs et les coûts cachés que la plupart des articles ignorent. Cela montre également comment les acheteurs expérimentés combinent ces canaux au lieu d’en choisir un seul.
@@ -60,7 +60,7 @@ Trade Assurance couvre les retards d'expédition et les non-conformités de qual
 
 Pour gagner une réclamation, vous avez besoin de spécifications documentées et de preuves d’inspection. Un acheteur qui avait écrit « plaquettes de frein de haute qualité » dans le contrat n'avait rien sur quoi s'appuyer lorsque les plaquettes sont arrivées fines. Un autre acheteur a joint une spécification du matériau, un exemple de rapport et des photos d'une inspection avant expédition. Il a récupéré son argent. La différence était la paperasse, pas la chance.
 
-Un badge n'est pas une preuve de qualité. "Gold Supplier" est un abonnement payant. « Fournisseur vérifié » signifie qu'un tiers a vérifié certains détails de l'entreprise. Ni l’un ni l’autre ne teste votre rôle. Notre [guide de vérification des fournisseurs](https://pepveri.com/fr/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/find-reliable-auto-parts-suppliers/) couvre les contrôles qui comptent réellement.
+Un badge n'est pas une preuve de qualité. « Gold Supplier » est un abonnement payant. « Fournisseur vérifié » signifie qu'un tiers a vérifié certains détails de l'entreprise. Ni l’un ni l’autre ne teste votre rôle. Notre [guide de vérification des fournisseurs](https://pepveri.com/fr/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/find-reliable-auto-parts-suppliers/) couvre les contrôles qui comptent réellement.
 
 Alibaba résout également le problème des petites commandes grâce à des fournisseurs RTS (prêts à expédier). Les MOQ peuvent être aussi bas que 1 à 50 unités, avec une expédition en 7 à 15 jours. C’est le moyen le plus rapide de tester une pièce sans s’engager dans une production.
 
@@ -126,12 +126,12 @@ Si un marché est votre canal principal, lisez notre [guide des marchés de gros
 
 Utilisez ce tableau comme filtre, pas comme classement. La colonne de droite dépend de votre commande et non de la réputation de la chaîne.
 
-| Canal | Prix ​​unitaire typique | Mentalité | Protection pour le Käufer | Sprachgem | Exportation feita por | Abdos Melhor |
+| Canal | Prix unitaire typique | MOQ typique | Protection acheteur | Langue | Export géré par | Idéal pour |
 |---|---|---|---|---|---|---|
-| Alibaba | Basiszines +20–50 % | 1–50 (RTS), les grandes tentes ne sont pas personnalisées | Kommerzielle Garantie auf unbezahlte Fahrräder | Anglais | Muitas vezes o fornecedor | Erste Schritte, spécialisation personnalisée, Ruhe |
-| 1688 | Petit prix intérieur | 1–2 pour estoque, flexible | Arbitrage domestique limité | Chinois | Você, un agent ou un absent | Descoberta de custos, pedidos repetitidos, embalagem |
-| Feiras | Avec la base dans la cotação, sans déconto | Negociado kein Einheimischer | Nenhum, construit personnellement | Misto, interprète de la communication | Accompagnement du fornecedor | Peças complexas, neue Beziehungen mit Vorgesetzten |
-| Marchés locaux | Médio, basé sur les actions | 1 Peça et Acima | Nenhum | Chinois | Stimuler | Dringende Peças, Peças Usadas, Pequenos Lotes Mistos |
+| Alibaba | Référence +20 à 50 % | 1–50 (RTS), plus élevé pour le sur-mesure | Trade Assurance sur les commandes couvertes | Anglais | Souvent le fournisseur | Premières commandes, spécifications sur mesure, tranquillité d'esprit |
+| 1688 | Prix intérieur le plus bas | 1–2 pour le stock, souple | Arbitrage intérieur limité | Chinois | Vous, un agent ou un transitaire | Découverte des coûts, commandes répétées, emballage |
+| Salons professionnels | Sur devis, sans remise | Négocié sur place | Aucune, la confiance se construit en personne | Mixte, interprètes courants | Le fournisseur relance | Pièces complexes, nouvelles relations fournisseurs |
+| Marchés locaux | Moyen, basé sur le stock | 1 pièce et plus | Aucune | Chinois | Vous | Pièces urgentes, pièces d'occasion, petits lots mixtes |
 
 Deux modèles ressortent. Alibaba et 1688 sont les mêmes usines avec des emballages différents. Les salons professionnels et les marchés locaux vendent quelque chose qu’Internet ne peut pas vendre : des preuves matérielles. Un acheteur qui comprend cela arrête de se disputer pour savoir quel canal est « le moins cher » et commence à faire correspondre les canaux aux tâches.
 
@@ -152,13 +152,13 @@ Les devoirs aggravent la situation de manière utile. Les droits sont facturés 
 
 Les acheteurs expérimentés choisissent rarement l’un de ces canaux. Ils exécutent une séquence. La séquence dépend de deux variables : l'état d'avancement de la commande et l'ampleur des dégâts qu'une erreur causerait.
 
-| Stade/risque | Peças de baixo risco (Acabamentos, Embalagens, Acessórios) | Pièces de haut risque (Freios, Airbags, Sicherheit) |
+| Étape / risque | Pièces à faible risque (garnitures, emballage, accessoires) | Pièces à haut risque (freins, airbags, sécurité) |
 |---|---|---|
-| Descoberta | Pesquisa 1688 por número OE, varredura do mercado local | Von Alibaba bestätigte Gründe, Wiedervereinigungen von Handelsfeierlichkeiten |
-| Premier achat | 1688 avec Agent, Petit Lote Misto | Alibaba RTS ou Trade Assurance, un Menge Kunden |
-| Validation | Vergleichen Sie, was Sie brauchen, prüfen Sie einmal | Tests im Terceiro-Labor, Spezifikationen der Materialdokumentation |
-| Escala | Les SKU Mova sont disponibles pour 1688 et consolidés | Mantenha Trade Assurance ou une longue période de fabrication |
-| Dringende Notwendigkeit | Lokaler Markt, teuer ou teuer | Le marché local a une véritable documentation |
+| Découverte | Recherche 1688 par numéro OE, passage en revue du marché local | Fournisseurs vérifiés Alibaba, entretiens en salon |
+| Première commande | 1688 avec agent, petit lot mixte | Alibaba RTS ou Trade Assurance, un lot d’échantillons |
+| Validation | Comparez trois fournisseurs, inspectez une fois | Essai en laboratoire tiers, spécification matière documentée |
+| Montée en volume | Transférez les SKU récurrents sur 1688 et consolidez | Gardez Trade Assurance ou une usine auditée sur le long terme |
+| Besoin urgent | Marché local, moyennant une prime | Marché local uniquement pour du stock réel avec documents |
 
 Un exemple pratique rend cela concret. Un vendeur a trouvé la bonne plaquette de frein via une recherche de numéro OE sur 1688, mais a fait passer les 200 premières pièces via Alibaba avec Trade Assurance. Il a verrouillé les spécifications du matériau et les photos d'inspection. Une fois que le fournisseur s'est avéré fiable, il a déplacé les commandes répétées vers 1 688 par l'intermédiaire d'un agent et a économisé environ 25 %. Il achète toujours des emballages sur 1688 dès le premier jour, car une mauvaise boîte ne coûte rien à réparer. Il rencontre toujours son principal fournisseur chez Automechanika chaque année, car cette conversation donne naissance à la prochaine idée de produit.
 
@@ -173,68 +173,68 @@ Rien de tout cela ne nécessite de choisir un camp. Cela nécessite de savoir da
 
 ## Foire aux questions
 
-**1. Est-ce que 1688 est vraiment moins cher qu'Alibaba pour les pièces automobiles ?**
+**1. Est-ce que 1688 est vraiment moins cher qu’Alibaba pour les pièces automobiles ?**
 
 <details>
 <summary>Réponse</summary>
 
-Souvent, de 20 à 50 %. Une pièce automobile cotée à 12 dollars sur Alibaba peut afficher entre 7 et 8 dollars sur 1688. L'écart existe parce que 1688 est le marché intérieur : pas de majoration à l'exportation, pas d'équipe de vente anglaise, pas de frais d'assurance commerciale. Mais une fois que vous ajoutez un agent, une inspection et un fret d’exportation, le coût au débarquement converge. Comparez sur les mêmes Incoterms.
+Souvent, de 20 à 50 %. Une pièce automobile cotée à 12 dollars sur Alibaba peut afficher entre 7 et 8 dollars sur 1688. L’écart existe parce que 1688 est le marché intérieur : pas de majoration à l’exportation, pas d’équipe de vente anglaise, pas de frais d’assurance commerciale. Mais une fois que vous ajoutez un agent, une inspection et un fret à l’exportation, le coût au débarquement converge. Comparez sur les mêmes Incoterms.
 </details>
 
-**2. « Un acheteur étranger peut-il acheter directement sur 1688 ?**
+**2. Un acheteur étranger peut-il acheter directement sur 1688 ?**
 
 <details>
 <summary>Réponse</summary>
 
-Pas facilement. L'interface est chinoise, le paiement s'effectue en RMB et les vendeurs expédient uniquement en Chine continentale. Les acheteurs étrangers utilisent WorldFirst KJB (1688 World Pay), un service d'achat transfrontalier facturant environ 5 à 10 %, ou un agent d'approvisionnement. Vous avez également besoin d’un transitaire disposant d’un entrepôt en Chine pour exporter.
+Pas facilement. L’interface est chinoise, le paiement s’effectue en RMB et les vendeurs expédient uniquement en Chine continentale. Les acheteurs étrangers utilisent WorldFirst KJB (1688 World Pay), un service d’achat transfrontalier facturant environ 5 à 10 %, ou un agent d’approvisionnement. Vous avez également besoin d’un transitaire avec un entrepôt en Chine pour exporter.
 </details>
 
-**3. « Que couvre réellement Alibaba Trade Assurance ?**
+**3. Que couvre réellement Alibaba Trade Assurance ?**
 
 <details>
 <summary>Réponse</summary>
 
-Elle couvre les retards d'expédition et les non-conformités de qualité sur les commandes passées et payées via la plateforme auprès des fournisseurs couverts. Les acheteurs professionnels disposent généralement d’un délai de réclamation de 60 jours après la livraison. Pour gagner une réclamation, vous devez documenter à l’avance les spécifications et les preuves d’inspection. C'est une protection, pas une garantie de qualité.
+Il couvre les retards d’expédition et les non-conformités de qualité sur les commandes passées et payées via la plateforme auprès de fournisseurs couverts. Les acheteurs professionnels disposent généralement d’un délai de réclamation de 60 jours après la livraison. Pour gagner une réclamation, vous devez documenter les spécifications et les preuves d’inspection au préalable. Il s’agit d’une protection, pas d’une garantie de qualité.
 </details>
 
-**4. Les salons professionnels en valent-ils la peine pour l'approvisionnement en pièces automobiles ?**
+**4. Les salons professionnels en valent-ils la peine pour l’approvisionnement en pièces automobiles ?**
 
 <details>
 <summary>Réponse</summary>
 
-Pour des pièces complexes ou personnalisées, oui. Automechanika Shanghai 2025 a attiré 7 465 exposants et 253 691 visiteurs professionnels de 190 pays. Les réunions en face à face renforcent la confiance plus rapidement que le courrier électronique. Mais si votre budget est inférieur à 300 000 CNY ou si votre équipe ne peut pas rester quatre jours, commencez par un salon régional ou un voyage d'achat organisé.
+Pour des pièces complexes ou personnalisées, oui. Automechanika Shanghai 2025 a attiré 7 465 exposants et 253 691 visiteurs professionnels de 190 pays. Les réunions en face à face renforcent la confiance plus rapidement que le courrier électronique. Mais si votre budget est inférieur à 300 000 CNY ou si votre équipe ne peut pas rester quatre jours, commencez par un salon régional ou un voyage d’achat organisé.
 </details>
 
-**5. Quelle chaîne convient à une petite première commande ?**
+**5. Quelle chaîne convient à une petite première commande ?**
 
 <details>
 <summary>Réponse</summary>
 
-Les fournisseurs d'Alibaba RTS acceptent 1 à 50 unités avec expédition sous 7 à 15 jours. Sur 1688, le dropshipping d'une seule pièce vous permet d'échantillonner sans MOQ. Les marchés locaux vendent des pièces uniques en stock. Les grandes usines commencent généralement à 500 unités, elles ne constituent donc pas le bon premier arrêt pour un petit acheteur.
+Les fournisseurs d’Alibaba RTS acceptent 1 à 50 unités avec expédition sous 7 à 15 jours. Le 1688, le dropshipping d’une seule pièce vous permet d’échantillonner sans MOQ. Les marchés locaux vendent des pièces uniques en stock. Les grandes usines commencent généralement à 500 unités, elles ne constituent donc pas le bon premier arrêt pour un petit acheteur.
 </details>
 
-**6. Quelle est la réelle différence de coût entre ces canaux ?**
+**6. Quelle est la réelle différence de coût entre ces canaux ?**
 
 <details>
 <summary>Réponse</summary>
 
-Le prix unitaire ne représente qu'une seule ligne. Prévoyez environ 120 $ par fournisseur pour les échantillons, 5 à 8 % de commission d'agent sur 1688, plus l'inspection et le fret d'exportation. Une partie FOB de 10 $ peut atterrir à des totaux très différents selon l'itinéraire. Coût au débarquement du modèle, pas prix départ usine.
+Le prix unitaire ne représente qu’une seule ligne. Prévoyez environ 120 $ par fournisseur pour les échantillons, 5 à 8 % de commission d’agent sur le 1688, plus l’inspection et le fret d’exportation. Une pièce FOB de 10 $ peut atterrir à des totaux très différents selon l’itinéraire. Modèle de coût au débarquement, pas de prix départ usine.
 </details>
 
-**7. Puis-je utiliser plusieurs chaînes en même temps ?**
+**7. Puis-je utiliser plusieurs chaînes en même temps ?**
 
 <details>
 <summary>Réponse</summary>
 
-Oui, et la plupart des acheteurs expérimentés le font. Exécutez la ou les deux premières commandes sur Alibaba pour vous protéger, puis déplacez les commandes répétées vers 1688 une fois la spécification verrouillée. Utilisez les cotations d’Alibaba comme référence de prix. Achetez dès le départ des emballages et des accessoires sur 1688, car ils présentent peu de risques.
+Oui, et la plupart des acheteurs expérimentés le font. Passez une ou deux premières commandes sur Alibaba pour vous protéger, puis déplacez les commandes répétées vers 1688 une fois les spécifications verrouillées. Utilisez les cotations d’Alibaba comme référence de prix. Achetez des emballages et des accessoires sur 1688 dès le début, car ils présentent un faible risque.
 </details>
 
-**8. Comment puis-je vérifier un fournisseur 1688 lorsqu'il n'y a pas d'assurance commerciale ?**
+**8. Comment puis-je vérifier un fournisseur 1688 lorsqu’il n’y a pas d’assurance commerciale ?**
 
 <details>
 <summary>Réponse</summary>
 
-Utilisez l'outil de comparaison 2025 : vérifiez le numéro OE, le taux de litige et l'étiquette d'audit. Les annonces marquées d'un rapport d'audit d'usine ont des taux de contestation beaucoup plus faibles. Vérifiez la licence commerciale, effectuez une inspection indépendante avant expédition et maintenez le paiement lié aux spécifications documentées. Un agent peut exécuter ces contrôles localement.
+Utilisez l’outil de comparaison 2025 : vérifiez le numéro OE, le taux de litige et l’étiquette d’audit. Les annonces marquées d’un rapport d’audit d’usine ont des taux de litige beaucoup plus faibles. Vérifiez la licence commerciale, payez une inspection indépendante avant expédition et maintenez le paiement lié aux spécifications documentées. Un agent peut effectuer ces contrôles localement.
 </details>
 
 ## Ressources connexes

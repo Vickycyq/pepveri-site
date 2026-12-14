@@ -1,7 +1,7 @@
 ---
-title: "Comment trouver des usines fiables de composites de fibre de carbone pour les pièces automobiles en Chine"
-description: "Comparez les négociants de tissus en carbone, les ateliers de confection manuelle et les usines d'autoclaves en Chine. Découvrez quel processus correspond à votre rôle, quels enregistrements demander et comment vérifier la capacité réelle."
-lead: "Comparez les négociants de tissus en carbone, les ateliers de confection manuelle et les usines d'autoclaves en Chine. Découvrez quel processus correspond à votre rôle, quels enregistrements demander et comment vérifier la capacité réelle."
+title: "Usines composites fibre de carbone chine"
+description: "Comment choisir une usine de composites en fibre de carbone en Chine : négociants, ateliers manuels et usines autoclave comparés sur MOQ et contrôle."
+lead: "Comment choisir une usine de composites en fibre de carbone en Chine : négociants, ateliers manuels et usines autoclave comparés sur MOQ et contrôle."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Bases de l’approvisionnement en pièces automobiles en Chine"
@@ -10,22 +10,22 @@ weight: 90
 date: "2026-12-11"
 draft: false
 faqs:
-  - q: "« Quelle est la différence entre un fournisseur de tissus de carbone et une usine de composites en fibre de carbone ?"
-    a: "Un fournisseur de tissu de carbone vend du tissu ou du préimprégné au mètre. Il n'a pas d'équipe de pose, pas de moules et pas d'équipement de durcissement. Une usine de composites prend votre dessin, construit ou possède le moule, dépose le matériau, le durcit et inspecte la pièce. Vous pouvez acheter du tissu auprès d'un commerçant, mais vous ne pouvez pas commander une hotte finie chez un commerçant."
-  - q: "Comment puis-je savoir si un fournisseur utilise un autoclave ?"
-    a: "Demandez une vidéo du récipient avec la porte ouverte, le tableau de durcissement de votre lot et la plaque signalétique de la machine. Un autoclave a besoin d'un récipient sous pression, d'un système de vide et d'une boucle de refroidissement contrôlée. Un atelier qui ne dispose que d'un four ou d'un sac sous vide ne peut pas produire de pièces préimprégnées durcies en autoclave."
-  - q: "Ai-je besoin de fibre de carbone autoclave pour les pièces automobiles de rechange ?"
-    a: "Pas pour toutes les pièces. Une coque de rétroviseur ou un panneau de garniture intérieure peut provenir d'un bon processus de stratification humide sous vide. Utilisez un préimprégné en autoclave pour les pièces porteuses, les roues, les maillons de suspension et tout ce qui supporte des charges de collision ou de fatigue. Adaptez le processus au travail et vous arrêtez de payer pour une résistance que vous n'utilisez jamais."
-  - q: "Quels certificats une usine de pièces automobiles en fibre de carbone doit-elle avoir ?"
-    a: "ISO 9001 est la référence. L'IATF 16949 est importante pour les pièces fournies aux programmes automobiles. Demandez la portée du certificat et vérifiez-la sur le site de l'organisme émetteur. Demandez également des certificats de matériaux, des enregistrements de durcissement et des rapports de tests. Un certificat sur le mur ne prouve jamais que la pièce a été fabriquée selon les spécifications."
-  - q: "Quels rapports de tests dois-je demander ?"
-    a: "Demandez les données de traction ASTM D3039, les données de flexion ASTM D7264 ou ISO 14125, le cisaillement interlaminaire ASTM D2344 et ASTM D3171 pour la teneur en volume de fibres. Exigez la méthode, le nombre d'échantillons et les valeurs brutes. Un seul numéro sans méthode est du marketing, pas une preuve."
-  - q: "Pourquoi deux devis pour une même pièce en carbone diffèrent-ils autant ?"
-    a: "Habituellement, le processus, le système de résine, le nombre de plis, la propriété du moule et la portée de l'inspection diffèrent. Un devis peut être un dépôt humide sur un moule copié sans test. Un autre peut être un préimprégné dans un outil numérisé en 3D avec un enregistrement de durcissement. Comparez ces cinq lignes avant de comparer les prix."
-  - q: "Comment repérer une société commerciale se faisant passer pour une usine ?"
-    a: "Vérifiez la licence commerciale sur gsxt.gov.cn et recherchez la fabrication dans le champ d'application. Demandez une visite en direct de la porte à la salle de préparation. Demandez quelles étapes ils effectuent en interne. Un commerçant répond souvent avec un catalogue et une liste de prix au lieu des noms de machines et des enregistrements de lots."
-  - q: "Quel est un MOQ et un délai de livraison réalistes pour les pièces automobiles en carbone personnalisées ?"
-    a: "Pour une pièce avec un moule existant, 10 à 50 pièces sont courantes et les échantillons peuvent être expédiés dans un délai d'une à trois semaines. Un nouvel outil ajoute environ trois à six semaines et des frais d'outillage. Les séries de production de 100 à 500 pièces prennent généralement quatre à huit semaines après l'approbation de l'échantillon. Considérez cela comme des plages de planification et non comme des promesses."
+  - q: "Quelle est la différence entre un fournisseur de tissus de carbone et une usine de composites en fibre de carbone ?"
+    a: "Un fournisseur de tissu de carbone vend du tissu ou du préimprégné au mètre. Il n’a pas d’équipe de pose, pas de moules et pas d’équipement de durcissement. Une usine de composites prend votre dessin, construit ou possède le moule, dépose le matériau, le durcit et inspecte la pièce. Vous pouvez acheter du tissu auprès d’un commerçant, mais vous ne pouvez pas commander une hotte finie chez un commerçant."
+  - q: "Comment puis-je savoir si un fournisseur utilise un autoclave ?"
+    a: "Demandez une vidéo du récipient avec la porte ouverte, le tableau de durcissement de votre lot et la plaque signalétique de la machine. Un autoclave a besoin d’un récipient sous pression, d’un système de vide et d’une boucle de refroidissement contrôlée. Un atelier qui ne dispose que d’un four ou d’un sac sous vide ne peut pas produire de pièces préimprégnées durcies en autoclave."
+  - q: "Ai-je besoin de fibre de carbone autoclave pour les pièces automobiles de rechange ?"
+    a: "Pas pour toutes les pièces. Une coque de rétroviseur ou un panneau de garniture intérieure peut provenir d’un bon processus de stratification humide sous vide. Utilisez un préimprégné en autoclave pour les pièces porteuses, les roues, les maillons de suspension et tout ce qui supporte des charges de collision ou de fatigue. Adaptez le processus au travail et vous arrêtez de payer pour une résistance que vous n’utilisez jamais."
+  - q: "Quels certificats une usine de pièces automobiles en fibre de carbone doit-elle avoir ?"
+    a: "ISO 9001 est la référence. L’IATF 16949 est importante pour les pièces fournies aux programmes automobiles. Demandez la portée du certificat et vérifiez-la sur le site de l’organisme émetteur. Demandez également des certificats de matériaux, des enregistrements de durcissement et des rapports de tests. Un certificat sur le mur ne prouve jamais que la pièce a été fabriquée selon les spécifications."
+  - q: "Quels rapports de tests dois-je demander ?"
+    a: "Demandez les données de traction ASTM D3039, les données de flexion ASTM D7264 ou ISO 14125, le cisaillement interlaminaire ASTM D2344 et ASTM D3171 pour la teneur en volume de fibres. Exigez la méthode, le nombre d’échantillons et les valeurs brutes. Un seul numéro sans méthode est du marketing, pas une preuve."
+  - q: "Pourquoi deux devis pour une même pièce en carbone diffèrent-ils autant ?"
+    a: "Habituellement, le processus, le système de résine, le nombre de plis, la propriété du moule et la portée de l’inspection diffèrent. Un devis peut être un dépôt humide sur un moule copié sans test. Un autre peut être un préimprégné dans un outil numérisé en 3D avec un enregistrement de durcissement. Comparez ces cinq lignes avant de comparer les prix."
+  - q: "Comment repérer une société commerciale se faisant passer pour une usine ?"
+    a: "Vérifiez la licence commerciale sur gsxt.gov.cn et recherchez la fabrication dans le champ d’application. Demandez une visite en direct de la porte à la salle de préparation. Demandez quelles étapes ils effectuent en interne. Un commerçant répond souvent avec un catalogue et une liste de prix au lieu des noms de machines et des enregistrements de lots."
+  - q: "Quel est un MOQ et un délai de livraison réalistes pour les pièces automobiles en carbone personnalisées ?"
+    a: "Pour une pièce avec un moule existant, 10 à 50 pièces sont courantes et les échantillons peuvent être expédiés dans un délai d’une à trois semaines. Un nouvel outil ajoute environ trois à six semaines et des frais d’outillage. Les séries de production de 100 à 500 pièces prennent généralement quatre à huit semaines après l’approbation de l’échantillon. Considérez cela comme des plages de planification et non comme des promesses."
 ---
 
 ---
@@ -38,7 +38,7 @@ La plupart des acheteurs commencent par une liste de fournisseurs. C'est à l'en
 
 ### Rédiger le cas de charge avant la RFQ
 
-Définissez quatre choses sur une seule page. Où se situe la pièce ? Est-ce qu'il porte une charge ? Quelle température voit-il? De combien de pièces avez-vous besoin ?
+Définissez quatre choses sur une seule page. Où se situe la pièce ? Est-ce qu'il porte une charge ? Quelle température voit-il ? De combien de pièces avez-vous besoin ?
 
 Un capuchon de rétroviseur voit les UV et les vibrations. Un séparateur voit les débris et la force d'appui. Une roue subit la fatigue, les chocs et la chaleur des freins. Ils n’appartiennent pas à la même usine.
 
@@ -68,11 +68,11 @@ Une usine d'autoclaves dépose le préimprégné dans un outil, le scelle sous v
 
 Vous obtenez un volume de fibres constant, un faible contenu de vides et des enregistrements vérifiables. Vous payez plus pour l'outillage et le temps de cycle. Pour les pièces de sécurité, ce coût permet d’acheter des preuves. Il s'agit des usines chinoises de composites en fibre de carbone qui soutiennent les programmes d'origine.
 
-| Type de forcedor | O que vende | Contrôleur de processus | Mentalité | Meilleure utilisation | Directeur Risco |
+| Type de fournisseur | Ce qu'il vend | Contrôle du procédé | MOQ typique | Meilleur usage | Risque principal |
 |---|---|---|---|---|---|
-| Materielbedarf | Tecido, vorimprägniert, reboque | Einige Echtheitszertifikate | 50 m de longueur | Programme Hauptmaterial | Ce n’est pas facile, car les problèmes sont résolus |
-| Manuel d'utilisation du système d'organisation | Peças cosméticas acabadas | Habilidade do trabalhador, forno ou saco | 1 à 50 pièces | Aparar, cobrir, montrer des pièces | Variation de résine et vazio |
-| Fabrique d'automobiles | Peças compostas projetadas | Kuratoriumsgrafiken, Lotsenregister, Hoden | 50 à 500 pièces | Rodas, pièces structurelles et OE | Hauptverwalter et Eingangsbereich |
+| Fournisseur de matière | Tissu, pré-imprégné, fil continu | Certificat de conformité par lot uniquement | 50 m et plus | Programmes de matière première | Ne peut pas fabriquer de pièces finies |
+| Atelier de stratification manuelle | Pièces esthétiques finies | Savoir-faire de l'opérateur, four ou sac | 1 à 50 pièces | Garnitures, caches, pièces d'exposition | Variabilité de résine et bulles |
+| Usine autoclave | Pièces composites techniques | Courbes de cuisson, registres de lots, essais | 50 à 500 pièces | Roues, pièces structurelles et OE | Coût et délai plus élevés |
 
 Utilisez ce tableau comme premier filtre. Vérifiez ensuite la réclamation. Le [guide de l'usine, du commerçant, du distributeur et du grossiste](https://pepveri.com/fr/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/) couvre le même problème sur le marché plus large des pièces détachées.
 
@@ -206,11 +206,11 @@ Un acheteur a comparé cinq devis pour un couvercle de coffre en carbone. Quatre
 
 Considérez-les comme des plages de planification. Votre dessin et votre volume les déplaceront.
 
-| Type de forcedor | Mentalité | Prazo de entrega da amostra | Prazo de Production | Custo de ferramentas | Gerador de custos |
+| Type de fournisseur | MOQ typique | Délai échantillon | Délai production | Coût outillage | Facteur de coût |
 |---|---|---|---|---|---|
-| Materielbedarf | 50 m de longueur | Dias | 1 à 3 semestre | Nenhum | Grau et Peso aus Faser |
-| Manuel d'utilisation du système d'organisation | 1 à 50 pièces | 1 à 2 semestre | 2 à 4 semestre | Baixo | Heures de travail |
-| Fabrique d'automobiles | 50 à 500 pièces | 2 à 4 semestre | 4 à 8 semestre | Alt | Tempo der Rad- und Klettersteige |
+| Fournisseur de matière | 50 m et plus | Quelques jours | 1 à 3 semaines | Aucun | Nuance et grammage de la fibre |
+| Atelier de stratification manuelle | 1 à 50 pièces | 1 à 2 semaines | 2 à 4 semaines | Faible | Heures de main-d’œuvre |
+| Usine autoclave | 50 à 500 pièces | 2 à 4 semaines | 4 à 8 semaines | Élevé | Temps de cycle et outillage |
 
 L'outillage domine le premier ordre. Un scan 3D et un outil prennent des semaines avant que la première pièce existe. Demandez à qui appartient le moule et où il se trouve entre les commandes. Mettez-le dans le contrat. Pour les données sur les coûts, lisez [MOQ des pièces automobiles, délais de livraison et prix](https://pepveri.com/fr/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/).
 
@@ -240,68 +240,68 @@ Trouver des noms est facile. Il est plus difficile de prouver sa capacité.
 
 ## FAQ
 
-**1. « Quelle est la différence entre un fournisseur de tissus de carbone et une usine de composites en fibre de carbone ?**
+**1. Quelle est la différence entre un fournisseur de tissus de carbone et une usine de composites en fibre de carbone ?**
 
 <details>
 <summary>Réponse</summary>
 
-Un fournisseur de tissus de carbone vend du tissu ou du préimprégné au mètre. Il n'y a pas d'équipe de drapage, pas de moules et pas d'équipement de durcissement. Une usine de composites prend votre dessin, construit ou possède le moule, dépose le matériau, le durcit et inspecte la pièce. Vous pouvez acheter du tissu chez un commerçant, mais vous ne pouvez pas lui commander une capuche finie.
+Un fournisseur de tissu de carbone vend du tissu ou du préimprégné au mètre. Il n’a pas d’équipe de pose, pas de moules et pas d’équipement de durcissement. Une usine de composites prend votre dessin, construit ou possède le moule, dépose le matériau, le durcit et inspecte la pièce. Vous pouvez acheter du tissu auprès d’un commerçant, mais vous ne pouvez pas commander une hotte finie chez un commerçant.
 </details>
 
-**2. Comment puis-je savoir si un fournisseur utilise un autoclave ?**
+**2. Comment puis-je savoir si un fournisseur utilise un autoclave ?**
 
 <details>
 <summary>Réponse</summary>
 
-Demandez une vidéo du récipient avec la porte ouverte, le tableau de durcissement de votre lot et la plaque signalétique de la machine. Un autoclave nécessite un récipient sous pression, un système de vide et une boucle de refroidissement contrôlée. Un atelier qui ne dispose que d’un four ou d’un sac sous vide ne peut pas produire de pièces préimprégnées durcies en autoclave.
+Demandez une vidéo du récipient avec la porte ouverte, le tableau de durcissement de votre lot et la plaque signalétique de la machine. Un autoclave a besoin d’un récipient sous pression, d’un système de vide et d’une boucle de refroidissement contrôlée. Un atelier qui ne dispose que d’un four ou d’un sac sous vide ne peut pas produire de pièces préimprégnées durcies en autoclave.
 </details>
 
-**3. Ai-je besoin de fibre de carbone autoclave pour les pièces automobiles de rechange ?**
+**3. Ai-je besoin de fibre de carbone autoclave pour les pièces automobiles de rechange ?**
 
 <details>
 <summary>Réponse</summary>
 
-Pas pour chaque partie. Une coque de rétroviseur ou un panneau de garniture intérieure peut provenir d'un bon processus de stratification humide sous vide. Utilisez un préimprégné autoclave pour les pièces porteuses, les roues, les maillons de suspension et tout ce qui supporte des charges de collision ou de fatigue. Adaptez le processus au travail et vous arrêtez de payer pour une force que vous n'utilisez jamais.
+Pas pour toutes les pièces. Une coque de rétroviseur ou un panneau de garniture intérieure peut provenir d’un bon processus de stratification humide sous vide. Utilisez un préimprégné en autoclave pour les pièces porteuses, les roues, les maillons de suspension et tout ce qui supporte des charges de collision ou de fatigue. Adaptez le processus au travail et vous arrêtez de payer pour une résistance que vous n’utilisez jamais.
 </details>
 
-**4. Quels certificats une usine de pièces automobiles en fibre de carbone doit-elle avoir ?**
+**4. Quels certificats une usine de pièces automobiles en fibre de carbone doit-elle avoir ?**
 
 <details>
 <summary>Réponse</summary>
 
-La norme ISO 9001 est la référence. IATF 16949 concerne les pièces fournies aux programmes de véhicules. Demandez la portée du certificat et vérifiez-la sur le site de l'organisme émetteur. Demandez également des certificats de matériaux, des dossiers de durcissement et des rapports de tests. Un certificat sur le mur ne prouve jamais que la pièce a été fabriquée selon les spécifications.
+ISO 9001 est la référence. L’IATF 16949 est importante pour les pièces fournies aux programmes automobiles. Demandez la portée du certificat et vérifiez-la sur le site de l’organisme émetteur. Demandez également des certificats de matériaux, des enregistrements de durcissement et des rapports de tests. Un certificat sur le mur ne prouve jamais que la pièce a été fabriquée selon les spécifications.
 </details>
 
-**5. Quels rapports de tests dois-je demander ?**
+**5. Quels rapports de tests dois-je demander ?**
 
 <details>
 <summary>Réponse</summary>
 
-Demandez les données de traction ASTM D3039, les données de flexion ASTM D7264 ou ISO 14125, le cisaillement interlaminaire ASTM D2344 et ASTM D3171 pour la teneur en volume de fibres. Exigez la méthode, le nombre d’échantillons et les valeurs brutes. Un numéro unique sans méthode constitue du marketing, pas une preuve.
+Demandez les données de traction ASTM D3039, les données de flexion ASTM D7264 ou ISO 14125, le cisaillement interlaminaire ASTM D2344 et ASTM D3171 pour la teneur en volume de fibres. Exigez la méthode, le nombre d’échantillons et les valeurs brutes. Un seul numéro sans méthode est du marketing, pas une preuve.
 </details>
 
-**6. Pourquoi deux devis pour une même pièce en carbone diffèrent-ils autant ?**
+**6. Pourquoi deux devis pour une même pièce en carbone diffèrent-ils autant ?**
 
 <details>
 <summary>Réponse</summary>
 
-Habituellement, le processus, le système de résine, le nombre de plis, la propriété du moule et la portée de l'inspection diffèrent. Un devis peut concerner une pose humide sur un moule copié sans test. Un autre peut être un préimprégné dans un outil numérisé en 3D avec un enregistrement de durcissement. Comparez ces cinq lignes avant de comparer les prix.
+Habituellement, le processus, le système de résine, le nombre de plis, la propriété du moule et la portée de l’inspection diffèrent. Un devis peut être un dépôt humide sur un moule copié sans test. Un autre peut être un préimprégné dans un outil numérisé en 3D avec un enregistrement de durcissement. Comparez ces cinq lignes avant de comparer les prix.
 </details>
 
-**7. Comment repérer une société commerciale se faisant passer pour une usine ?**
+**7. Comment repérer une société commerciale se faisant passer pour une usine ?**
 
 <details>
 <summary>Réponse</summary>
 
-Vérifiez la licence commerciale sur gsxt.gov.cn et recherchez la fabrication dans le champ d'application. Demandez une promenade en direct depuis la porte jusqu'à la salle de dépôt. Demandez quelles étapes ils effectuent en interne. Un commerçant répond souvent avec un catalogue et une liste de prix au lieu de noms de machines et d'enregistrements de lots.
+Vérifiez la licence commerciale sur gsxt.gov.cn et recherchez la fabrication dans le champ d’application. Demandez une visite en direct de la porte à la salle de préparation. Demandez quelles étapes ils effectuent en interne. Un commerçant répond souvent avec un catalogue et une liste de prix au lieu des noms de machines et des enregistrements de lots.
 </details>
 
-**8. Quel est un MOQ et un délai de livraison réalistes pour les pièces automobiles en carbone personnalisées ?**
+**8. Quel est un MOQ et un délai de livraison réalistes pour les pièces automobiles en carbone personnalisées ?**
 
 <details>
 <summary>Réponse</summary>
 
-Pour une pièce avec un moule existant, 10 à 50 pièces sont courantes et les échantillons peuvent être expédiés en une à trois semaines. Un nouvel outil ajoute environ trois à six semaines et des frais d'outillage. Les séries de production de 100 à 500 pièces prennent généralement quatre à huit semaines après l'approbation de l'échantillon. Traitez-les comme des plages de planification et non comme des promesses.
+Pour une pièce avec un moule existant, 10 à 50 pièces sont courantes et les échantillons peuvent être expédiés dans un délai d’une à trois semaines. Un nouvel outil ajoute environ trois à six semaines et des frais d’outillage. Les séries de production de 100 à 500 pièces prennent généralement quatre à huit semaines après l’approbation de l’échantillon. Considérez cela comme des plages de planification et non comme des promesses.
 </details>
 
 ## Ressources connexes

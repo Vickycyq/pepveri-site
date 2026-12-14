@@ -1,7 +1,7 @@
 ---
-title: "Centres de pièces automobiles du Guangdong : Guangzhou, Foshan et Shenzhen"
-description: "Guangzhou, Foshan et Shenzhen sont trois marchés différents de pièces automobiles. Découvrez ce que fabrique chaque hub, les véritables gammes de MOQ et comment vous procurer des pièces pour véhicules électriques, électroniques et de modification."
-lead: "Guangzhou, Foshan et Shenzhen sont trois marchés différents de pièces automobiles. Découvrez ce que fabrique chaque hub, les véritables gammes de MOQ et comment vous procurer des pièces pour véhicules électriques, électroniques et de modification."
+title: "Fournisseurs pièces automobiles Guangdong"
+description: "Guangzhou, Foshan et Shenzhen : trois marchés de pièces automobiles dans le Guangdong, avec leurs spécialités et leurs limites pour l'acheteur."
+lead: "Guangzhou, Foshan et Shenzhen : trois marchés de pièces automobiles dans le Guangdong, avec leurs spécialités et leurs limites pour l'acheteur."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Bases de l’approvisionnement en pièces automobiles en Chine"
@@ -10,22 +10,22 @@ weight: 20
 date: "2026-12-11"
 draft: false
 faqs:
-  - q: "Guangzhou ou Foshan sont-ils meilleurs pour les pièces automobiles ?"
+  - q: "Guangzhou ou Foshan sont-ils meilleurs pour les pièces automobiles ?"
     a: "Guangzhou est meilleur pour les SKU mixtes et les petites commandes. Ses marchés détiennent des stocks sur des milliers de références. Foshan est meilleur pour la fibre de carbone et les pièces de modification, où vous voulez voir la chaîne de production."
-  - q: "Pour quelles pièces automobiles Shenzhen est-elle connue ?"
+  - q: "Pour quelles pièces automobiles Shenzhen est-elle connue ?"
     a: "Shenzhen est forte dans les composants et l’électronique des véhicules électriques. La ville compte environ 2 700 entreprises de véhicules à énergies nouvelles. Les exportateurs se concentrent sur les batteries, les capteurs, l’éclairage et les pièces de commande électroniques."
-  - q: "Puis-je acheter des pièces automobiles en fibre de carbone à Foshan ?"
-    a: "Oui. Foshan possède de nombreuses usines fabriquant des capots, des spoilers, des séparateurs et des intérieurs en fibre de carbone pour les voitures de performance. Demandez-leur s'ils utilisent un préimprégné ou une couche humide et demandez une coupe transversale de l'échantillon."
-  - q: "Quel est le MOQ pour les pièces automobiles à Guangzhou ?"
-    a: "Les étals du marché acceptent souvent 50 à 300 pièces par SKU car ils détiennent des stocks. Les commandes personnalisées ou directes à l'usine commencent généralement plus haut, entre 500 et 1 000 pièces."
-  - q: "Les fournisseurs de pièces automobiles de Guangzhou sont-ils de véritables usines ?"
-    a: "Beaucoup sont des sociétés commerciales. Demandez une vidéo en direct de l'atelier, vérifiez la licence commerciale et faites correspondre le nom du compte bancaire. Une véritable usine peut montrer les machines qui ont fabriqué votre pièce."
-  - q: "De quelles certifications les fournisseurs de véhicules électriques de Shenzhen ont-ils besoin ?"
-    a: "Demandez les normes IATF 16949 et ISO 9001. Pour les batteries, attendez-vous à des certificats UN38.3 et d'emballage de marchandises dangereuses. Pour l'Europe, vérifiez E-Mark et REACH ; pour les États-Unis, DOT et SAE."
-  - q: "Puis-je visiter les trois villes en un seul voyage ?"
-    a: "Oui. Guangzhou, Foshan et Shenzhen se situent à environ une heure l'une de l'autre en train à grande vitesse. Deux jours à Guangzhou, un à Foshan et un à Shenzhen constituent un itinéraire réalisable."
-  - q: "Comment puis-je expédier des pièces depuis les trois hubs ensemble ?"
-    a: "Utilisez un transitaire pour consolider. Les marchandises de Guangzhou et de Foshan peuvent être transportées par route jusqu'au port de Yantian à Shenzhen, puis expédiées comme un seul conteneur. Une seule liste de colisage permet d'économiser du temps et de l'argent."
+  - q: "Puis-je acheter des pièces automobiles en fibre de carbone à Foshan ?"
+    a: "Oui. Foshan possède de nombreuses usines fabriquant des capots, des spoilers, des séparateurs et des intérieurs en fibre de carbone pour les voitures de performance. Demandez-leur s’ils utilisent un préimprégné ou une couche humide et demandez une coupe transversale de l’échantillon."
+  - q: "Quel est le MOQ pour les pièces automobiles à Guangzhou ?"
+    a: "Les étals du marché acceptent souvent 50 à 300 pièces par SKU car ils détiennent des stocks. Les commandes personnalisées ou directes à l’usine commencent généralement plus haut, entre 500 et 1 000 pièces."
+  - q: "Les fournisseurs de pièces automobiles de Guangzhou sont-ils de véritables usines ?"
+    a: "Beaucoup sont des sociétés commerciales. Demandez une vidéo en direct de l’atelier, vérifiez la licence commerciale et faites correspondre le nom du compte bancaire. Une véritable usine peut montrer les machines qui ont fabriqué votre pièce."
+  - q: "De quelles certifications les fournisseurs de véhicules électriques de Shenzhen ont-ils besoin ?"
+    a: "Demandez les normes IATF 16949 et ISO 9001. Pour les batteries, attendez-vous à des certificats UN38.3 et d’emballage de marchandises dangereuses. Pour l’Europe, vérifiez E-Mark et REACH ; pour les États-Unis, DOT et SAE."
+  - q: "Puis-je visiter les trois villes en un seul voyage ?"
+    a: "Oui. Guangzhou, Foshan et Shenzhen se situent à environ une heure l’une de l’autre en train à grande vitesse. Deux jours à Guangzhou, un à Foshan et un à Shenzhen constituent un itinéraire réalisable."
+  - q: "Comment puis-je expédier des pièces depuis les trois hubs ensemble ?"
+    a: "Utilisez un transitaire pour consolider. Les marchandises de Guangzhou et de Foshan peuvent être transportées par route jusqu’au port de Yantian à Shenzhen, puis expédiées comme un seul conteneur. Une seule liste de colisage permet d’économiser du temps et de l’argent."
 ---
 
 Les acheteurs de pièces automobiles de Guangzhou commettent souvent une erreur. Ils considèrent le Guangdong comme un marché unique. Ce n'est pas. La province gère trois pôles d’approvisionnement distincts, et chacun accomplit un travail différent. Guangzhou déplace le volume et la variété. Foshan fabrique des pièces modifiées et en fibre de carbone. Shenzhen fabrique des composants et des appareils électroniques pour véhicules électriques. Choisissez la mauvaise ville et vous perdez une semaine. Choisissez le bon et vous réduisez les coûts, les échantillons et le fret. Ce guide vous montre comment.
@@ -41,8 +41,8 @@ La plupart des guides d’approvisionnement regroupent le delta de la rivière d
 Considérez les trois villes comme trois réponses à une question.
 
 - **Guangzhou répond : « Que puis-je obtenir rapidement ? »** Les stocks sont stockés dans des entrepôts. Les SKU mixtes sont normaux. Les petites commandes fonctionnent.
-- **Foshan répond : "Pouvez-vous le construire à ma façon ?"** Les usines fabriquent des outils personnalisés, des couches de carbone et des kits de carrosserie.
-- **Shenzhen répond : "est-il conforme aux spécifications ?"** Les fournisseurs travaillent avec des circuits, des batteries, des capteurs et des certificats.
+- **Foshan répond : « Pouvez-vous le construire à ma façon ? »** Les usines fabriquent des outils personnalisés, des couches de carbone et des kits de carrosserie.
+- **Shenzhen répond : « est-il conforme aux spécifications ? »** Les fournisseurs travaillent avec des circuits, des batteries, des capteurs et des certificats.
 
 Un acheteur mexicain souhaitait 400 phares et 60 spoilers en carbone. Il a envoyé une demande de prix à Guangzhou. La citation des phares était nette. Le devis spoiler ne l’était pas, car le commerçant a dû le sous-traiter. Il a divisé la commande. Deux hubs, deux devis, un transitaire. C’est ainsi que l’approvisionnement dans le Guangdong est censé fonctionner.
 
@@ -77,7 +77,7 @@ Encore une chose à propos du commerce de pièces automobiles à Guangzhou. La v
 
 Consultez notre [liste de contrôle de vérification des fournisseurs](https://pepveri.com/fr/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/) avant de payer une caution sur un stand de marché.
 
-## Foshan Auto Parts : fibre de carbone et modification
+## Foshan  : fibre de carbone et modification
 
 Foshan est le lieu où le Guangdong fait preuve de créativité. La ville fabrique des capots, des séparateurs, des spoilers et des intérieurs personnalisés en fibre de carbone pour les voitures de performance. Les acheteurs d’Europe, du Moyen-Orient et d’Asie du Sud-Est s’approvisionnent ici.
 
@@ -103,7 +103,7 @@ Les usines de pièces automobiles de Foshan fonctionnent également à petite é
 
 Apprenez-en plus dans notre [guide d’approvisionnement en fibre de carbone](https://pepveri.com/fr/resources/sourcing-considerations/product-development-customization/carbon-fiber-auto-parts-product-development-workflow/).
 
-## Shenzhen Auto Parts : ceinture pour véhicules électriques et électroniques
+## Shenzhen  : ceinture pour véhicules électriques et électroniques
 
 Les fournisseurs de pièces automobiles de Shenzhen pensent en circuits et non en pièces moulées. La ville est l’une des chaînes d’approvisionnement en véhicules électriques les plus complètes au monde. Environ 2 700 entreprises travaillent sur les véhicules à énergies nouvelles.
 
@@ -137,10 +137,10 @@ Utilisez ce tableau comme premier filtre. C'est une carte, pas un classement.
 
 Commencez par votre produit, pas votre budget.
 
-- Besoin de 300 références différentes ? Canton.
-- Besoin d'un capot en carbone avec votre propre logo ? Foshan.
-- Besoin d'un capteur thermique de batterie avec un rapport de test ? Shenzhen.
-- Besoin des trois ? Prévoyez trois visites et un transitaire.
+- Besoin de 300 références différentes ? Canton.
+- Besoin d'un capot en carbone avec votre propre logo ? Foshan.
+- Besoin d'un capteur thermique de batterie avec un rapport de test ? Shenzhen.
+- Besoin des trois ? Prévoyez trois visites et un transitaire.
 
 Une erreur courante consiste à rechercher les prix dans toutes les villes. Un capteur de Shenzhen ne rivalisera jamais avec un stand de Guangzhou en termes de prix unitaire. Il n’essaie pas de le faire. Vous payez pour l’ingénierie et la conformité. Comparez la même chose dans le même hub.
 
@@ -195,7 +195,7 @@ Gérez-les avec un partenaire d'approvisionnement qui peut auditer les usines, v
 
 ## Foire aux questions
 
-**1. Guangzhou ou Foshan sont-ils meilleurs pour les pièces automobiles ?**
+**1. Guangzhou ou Foshan sont-ils meilleurs pour les pièces automobiles ?**
 
 <details>
 <summary>Réponse</summary>
@@ -203,7 +203,7 @@ Gérez-les avec un partenaire d'approvisionnement qui peut auditer les usines, v
 Guangzhou est meilleur pour les SKU mixtes et les petites commandes. Ses marchés détiennent des stocks sur des milliers de références. Foshan est meilleur pour la fibre de carbone et les pièces de modification, où vous voulez voir la chaîne de production.
 </details>
 
-**2. Pour quelles pièces automobiles Shenzhen est-elle connue ?**
+**2. Pour quelles pièces automobiles Shenzhen est-elle connue ?**
 
 <details>
 <summary>Réponse</summary>
@@ -211,52 +211,52 @@ Guangzhou est meilleur pour les SKU mixtes et les petites commandes. Ses marché
 Shenzhen est forte dans les composants et l’électronique des véhicules électriques. La ville compte environ 2 700 entreprises de véhicules à énergies nouvelles. Les exportateurs se concentrent sur les batteries, les capteurs, l’éclairage et les pièces de commande électroniques.
 </details>
 
-**3. Puis-je acheter des pièces automobiles en fibre de carbone à Foshan ?**
+**3. Puis-je acheter des pièces automobiles en fibre de carbone à Foshan ?**
 
 <details>
 <summary>Réponse</summary>
 
-Oui. Foshan possède de nombreuses usines fabriquant des capots, des spoilers, des séparateurs et des intérieurs en fibre de carbone pour les voitures de performance. Demandez-leur s'ils utilisent un préimprégné ou une couche humide et demandez une coupe transversale de l'échantillon.
+Oui. Foshan possède de nombreuses usines fabriquant des capots, des spoilers, des séparateurs et des intérieurs en fibre de carbone pour les voitures de performance. Demandez-leur s’ils utilisent un préimprégné ou une couche humide et demandez une coupe transversale de l’échantillon.
 </details>
 
-**4. Quel est le MOQ pour les pièces automobiles à Guangzhou ?**
+**4. Quel est le MOQ pour les pièces automobiles à Guangzhou ?**
 
 <details>
 <summary>Réponse</summary>
 
-Les étals du marché acceptent souvent 50 à 300 pièces par SKU car ils détiennent des stocks. Les commandes personnalisées ou directes à l'usine commencent généralement plus haut, entre 500 et 1 000 pièces.
+Les étals du marché acceptent souvent 50 à 300 pièces par SKU car ils détiennent des stocks. Les commandes personnalisées ou directes à l’usine commencent généralement plus haut, entre 500 et 1 000 pièces.
 </details>
 
-**5. Les fournisseurs de pièces automobiles de Guangzhou sont-ils de véritables usines ?**
+**5. Les fournisseurs de pièces automobiles de Guangzhou sont-ils de véritables usines ?**
 
 <details>
 <summary>Réponse</summary>
 
-Beaucoup sont des sociétés commerciales. Demandez une vidéo en direct de l'atelier, vérifiez la licence commerciale et faites correspondre le nom du compte bancaire. Une véritable usine peut montrer les machines qui ont fabriqué votre pièce.
+Beaucoup sont des sociétés commerciales. Demandez une vidéo en direct de l’atelier, vérifiez la licence commerciale et faites correspondre le nom du compte bancaire. Une véritable usine peut montrer les machines qui ont fabriqué votre pièce.
 </details>
 
-**6. De quelles certifications les fournisseurs de véhicules électriques de Shenzhen ont-ils besoin ?**
+**6. De quelles certifications les fournisseurs de véhicules électriques de Shenzhen ont-ils besoin ?**
 
 <details>
 <summary>Réponse</summary>
 
-Demandez les normes IATF 16949 et ISO 9001. Pour les batteries, attendez-vous à des certificats UN38.3 et d'emballage de marchandises dangereuses. Pour l'Europe, vérifiez E-Mark et REACH ; pour les États-Unis, DOT et SAE.
+Demandez les normes IATF 16949 et ISO 9001. Pour les batteries, attendez-vous à des certificats UN38.3 et d’emballage de marchandises dangereuses. Pour l’Europe, vérifiez E-Mark et REACH ; pour les États-Unis, DOT et SAE.
 </details>
 
-**7. Puis-je visiter les trois villes en un seul voyage ?**
+**7. Puis-je visiter les trois villes en un seul voyage ?**
 
 <details>
 <summary>Réponse</summary>
 
-Oui. Guangzhou, Foshan et Shenzhen se situent à environ une heure l'une de l'autre en train à grande vitesse. Deux jours à Guangzhou, un à Foshan et un à Shenzhen constituent un itinéraire réalisable.
+Oui. Guangzhou, Foshan et Shenzhen se situent à environ une heure l’une de l’autre en train à grande vitesse. Deux jours à Guangzhou, un à Foshan et un à Shenzhen constituent un itinéraire réalisable.
 </details>
 
-**8. Comment puis-je expédier des pièces depuis les trois hubs ensemble ?**
+**8. Comment puis-je expédier des pièces depuis les trois hubs ensemble ?**
 
 <details>
 <summary>Réponse</summary>
 
-Utilisez un transitaire pour consolider. Les marchandises de Guangzhou et de Foshan peuvent être transportées par route jusqu'au port de Yantian à Shenzhen, puis expédiées comme un seul conteneur. Une seule liste de colisage permet d'économiser du temps et de l'argent.
+Utilisez un transitaire pour consolider. Les marchandises de Guangzhou et de Foshan peuvent être transportées par route jusqu’au port de Yantian à Shenzhen, puis expédiées comme un seul conteneur. Une seule liste de colisage permet d’économiser du temps et de l’argent.
 </details>
 
 ## Ressources connexes

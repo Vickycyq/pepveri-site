@@ -1,7 +1,7 @@
 ---
-title: "OEM, pièces de rechange et pièces automobiles d'occasion : différences d'approvisionnement sur le marché chinois"
-description: "Les pièces d’origine, le marché secondaire et les pièces automobiles d’occasion sont trois activités différentes. Découvrez comment chacun est fabriqué, évalué et acheté en Chine, avec des données de marché réelles et un guide de décision de l'acheteur."
-lead: "Les pièces d’origine, le marché secondaire et les pièces automobiles d’occasion sont trois activités différentes. Découvrez comment chacun est fabriqué, évalué et acheté en Chine, avec des données de marché réelles et un guide de décision de l'acheteur."
+title: "OEM, après-vente et pièces d'occasion"
+description: "Pièces OEM, après-vente et d'occasion sur le marché chinois : différences de canal, de garantie et de prix pour un achat éclairé."
+lead: "Pièces OEM, après-vente et d'occasion sur le marché chinois : différences de canal, de garantie et de prix pour un achat éclairé."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Bases de l’approvisionnement en pièces automobiles en Chine"
@@ -10,22 +10,22 @@ weight: 120
 date: "2026-12-11"
 draft: false
 faqs:
-  - q: "Quelle est la différence entre les pièces automobiles d’origine et celles du marché secondaire ?"
-    a: "Les pièces OEM sont fabriquées selon les spécifications du constructeur automobile et fournies à la chaîne de montage. Les pièces de rechange sont fabriquées par n'importe quel fabricant et vendues sur le marché de la réparation. Une pièce de rechange peut atteindre ou surpasser les spécifications d'origine, mais elle n'est pas fournie par le canal du constructeur automobile."
-  - q: "Les pièces de rechange sont-elles de qualité inférieure à celles des pièces d'origine ?"
-    a: "Pas toujours. De nombreuses marques de rechange sont également des fournisseurs OEM et vendent la même pièce dans un emballage générique à un prix inférieur. La qualité varie, alors vérifiez le certificat, les spécifications du matériau et les données de compatibilité plutôt que l'étiquette."
-  - q: "Que sont les pièces automobiles usagées ou démontées ?"
-    a: "Les pièces usagées sont retirées des véhicules mis au rebut ou accidentés et revendues. Ils coûtent environ 30 à 50 % des pièces neuves et conviennent aux véhicules plus anciens pour lesquels une pièce neuve n'en vaut pas la peine. L’état et la garantie varient, alors inspectez avant d’acheter."
-  - q: "Que sont les pièces automobiles reconditionnées ?"
-    a: "Les pièces reconditionnées sont reconstruites selon les spécifications d'origine à partir de noyaux usagés, les composants usés étant remplacés et testés. La production chinoise de refabrication a dépassé les 40 milliards CNY en 2025, mais elle représente moins de 10 % du marché secondaire, contre plus de 70 % sur les marchés occidentaux matures."
-  - q: "Qu'est-ce que le numéro OE et pourquoi est-il important ?"
-    a: "Le numéro OE est le numéro de pièce d'équipement d'origine. C'est le moyen le plus fiable d'associer une pièce à un véhicule. Les photos peuvent induire en erreur, mais un numéro OE et le VIN permettent à un fournisseur de confirmer la version exacte avant de commander."
-  - q: "Pourquoi les pièces « originales » sont-elles tellement plus chères en Chine ?"
-    a: "Une partie de l’écart réside dans le ratio pièces/véhicule entier, qui dépasse 400 % pour de nombreux modèles. Une partie est liée à la marque : le code OE appartient souvent à l’usine sous contrat, et non au constructeur automobile. La même pièce peut se vendre beaucoup moins cher dans un emballage générique."
-  - q: "Les pièces détachées pour véhicules électriques sont-elles traitées de la même manière sur le marché secondaire ?"
-    a: "La réparation des transmissions électriques est dominée par les constructeurs automobiles et les réseaux agréés via les verrous OTA, l'accès aux données et les outils de diagnostic. Les ateliers de rechange indépendants ont du mal à se lancer dans la réparation approfondie des véhicules électriques. Procurez-vous plutôt des composants EV à partir de clusters certifiés."
-  - q: "Dans quelle catégorie un petit acheteur devrait-il s'approvisionner en Chine ?"
-    a: "Commencez par des pièces d'usure de rechange pour les petites commandes mixtes. Utilisez des pièces usagées pour les modèles plus anciens ou rares. Réservez les pièces conformes aux spécifications OEM aux acheteurs ayant un volume et une relation avec les fournisseurs. Un agent de sourcing peut vérifier quelle catégorie un fournisseur vend réellement."
+  - q: "Quelle est la différence entre les pièces automobiles d’origine et celles du marché secondaire ?"
+    a: "Les pièces OEM sont fabriquées selon les spécifications du constructeur automobile et fournies à la chaîne de montage. Les pièces de rechange sont fabriquées par n’importe quel fabricant et vendues sur le marché de la réparation. Une pièce de rechange peut atteindre ou surpasser les spécifications d’origine, mais elle n’est pas fournie par le canal du constructeur automobile."
+  - q: "Les pièces de rechange sont-elles de qualité inférieure à celles des pièces d’origine ?"
+    a: "Pas toujours. De nombreuses marques de rechange sont également des fournisseurs OEM et vendent la même pièce dans un emballage générique à un prix inférieur. La qualité varie, alors vérifiez le certificat, les spécifications du matériau et les données de compatibilité plutôt que l’étiquette."
+  - q: "Que sont les pièces automobiles usagées ou démontées ?"
+    a: "Les pièces usagées sont retirées des véhicules mis au rebut ou accidentés et revendues. Ils coûtent environ 30 à 50 % des pièces neuves et conviennent aux véhicules plus anciens pour lesquels une pièce neuve n’en vaut pas la peine. L’état et la garantie varient, alors inspectez avant d’acheter."
+  - q: "Que sont les pièces automobiles reconditionnées ?"
+    a: "Les pièces reconditionnées sont reconstruites selon les spécifications d’origine à partir de noyaux usagés, les composants usés étant remplacés et testés. La production chinoise de refabrication a dépassé les 40 milliards CNY en 2025, mais elle représente moins de 10 % du marché secondaire, contre plus de 70 % sur les marchés occidentaux matures."
+  - q: "Qu’est-ce que le numéro OE et pourquoi est-il important ?"
+    a: "Le numéro OE est le numéro de pièce d’équipement d’origine. C’est le moyen le plus fiable d’associer une pièce à un véhicule. Les photos peuvent induire en erreur, mais un numéro OE et le VIN permettent à un fournisseur de confirmer la version exacte avant de commander."
+  - q: "Pourquoi les pièces originales sont-elles tellement plus chères en Chine ?"
+    a: "Une partie de l’écart réside dans le ratio pièces/véhicule entier, qui dépasse 400 % pour de nombreux modèles. Une partie est liée à la marque : le code OE appartient souvent à l’usine sous contrat, et non au constructeur automobile. La même pièce peut se vendre beaucoup moins cher dans un emballage générique."
+  - q: "Les pièces détachées pour véhicules électriques sont-elles traitées de la même manière sur le marché secondaire ?"
+    a: "La réparation des transmissions électriques est dominée par les constructeurs automobiles et les réseaux agréés via les verrous OTA, l’accès aux données et les outils de diagnostic. Les ateliers de rechange indépendants ont du mal à se lancer dans la réparation approfondie des véhicules électriques. Procurez-vous plutôt des composants EV à partir de clusters certifiés."
+  - q: "Dans quelle catégorie un petit acheteur devrait-il s’approvisionner en Chine ?"
+    a: "Commencez par des pièces d’usure de rechange pour les petites commandes mixtes. Utilisez des pièces usagées pour les modèles plus anciens ou rares. Réservez les pièces conformes aux spécifications OEM aux acheteurs ayant un volume et une relation avec les fournisseurs. Un agent de sourcing peut vérifier quelle catégorie un fournisseur vend réellement."
 ---
 
 OEM vs pièces de rechange vs pièces automobiles d'occasion - les termes sont utilisés de manière vague. Un vendeur appelle une pièce « originale ». Un acheteur suppose qu’il est sorti de la chaîne de montage. Ce n’est pas le cas. Comprendre la différence entre ces trois catégories est la première étape pour bien les approvisionner en Chine. Il ne s’agit pas d’une échelle de prix. Ce sont trois entreprises différentes, avec des usines différentes, des clients différents et des règles différentes. Ce guide les sépare et vous montre comment acheter chacun d'eux.
@@ -78,19 +78,19 @@ La catégorie des pièces de rechange est celle où la plupart des acheteurs ach
 
 Les acheteurs chinois utilisent cinq étiquettes qui ne correspondent pas clairement à l'anglais. Les trier est important :
 
-| étiquette chinoise | Ce que cela signifie habituellement | Catégorie la plus proche |
+| Appellation chinoise | Ce que cela signifie habituellement | Catégorie la plus proche |
 |---|---|---|
 | 原厂件 (yuanchang jian) | Pièce vendue dans le canal du constructeur automobile, souvent fabriquée par une usine sous contrat | Canal OEM |
 | 品牌件 (pinpai jian) | Marque connue, souvent un fournisseur OEM vendant sous son propre nom | Pièces de rechange, authentiques |
 | 副厂件 (fuchang jian) | Fabricant indépendant, large gamme de qualité | Marché secondaire, variable |
-| 同质件 (tongzhi jian) | Revendiqué "même qualité" que l'original, non vérifié | Pièces de rechange, réclamation uniquement |
+| 同质件 (tongzhi jian) | Revendiqué « même qualité » que l'original, non vérifié | Pièces de rechange, réclamation uniquement |
 | 再制造件 (zaizhizao jian) | Noyau d'occasion reconstruit selon les spécifications et testé | Reconditionné |
 
 Une pièce de marque Bosch, Mann ou Mahle peut être identique à la pièce du revendeur et coûter beaucoup moins cher dans un emballage générique. Une pièce de copie peut avoir la même apparence et échouer en service. L’étiquette à elle seule ne vous dit pas grand-chose. Le numéro OE, les spécifications du matériau et le rapport de test vous en disent plus.
 
 ### L'échelle de prix expliquée
 
-Pourquoi cet énorme écart ? Le ratio pièces/véhicule complet en Chine – le coût de chaque pièce d'une voiture par rapport au prix de la voiture – dépasse 400 % pour de nombreux modèles grand public. Un seul phare peut représenter 2,5 % du prix de la voiture. Les concessionnaires ajoutent leur propre marge en plus.
+Pourquoi cet énorme écart ? Le ratio pièces/véhicule complet en Chine – le coût de chaque pièce d'une voiture par rapport au prix de la voiture – dépasse 400 % pour de nombreux modèles grand public. Un seul phare peut représenter 2,5 % du prix de la voiture. Les concessionnaires ajoutent leur propre marge en plus.
 
 Une comparaison courante : le même pare-chocs peut coûter 2 000 CNY chez un concessionnaire 4S, 800 CNY pour une pièce de rechange de marque et moins de 500 CNY pour une pièce d'occasion. La pièce d'origine peut entraîner une prime de 300 à 800 % par rapport à ce que facture l'usine sous contrat.
 
@@ -161,7 +161,7 @@ Chaque catégorie a des pièges. Les connaître fait partie d’un bon sourcing.
 
 Un acheteur de flotte a économisé 200 CNY sur un ensemble de capteurs et a perdu bien plus en carburant et en temps d'arrêt. La partie la moins chère était la plus chère. Notre [guide des risques d'approvisionnement](https://pepveri.com/fr/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/) approfondit la fraude et les défauts de qualité.
 
-## Quelle catégorie devriez-vous rechercher ?
+## Quelle catégorie devriez-vous rechercher ?
 
 Utilisez-le comme point de départ et non comme règle.
 
@@ -179,47 +179,47 @@ Voici un scénario qui relie tout cela. Un distributeur en Pologne avait besoin 
 
 ## Foire aux questions
 
-**1. Quelle est la différence entre les pièces automobiles d’origine et celles du marché secondaire ?**
+**1. Quelle est la différence entre les pièces automobiles d’origine et celles du marché secondaire ?**
 
 <details>
 <summary>Réponse</summary>
 
-Les pièces OEM sont fabriquées selon les spécifications du constructeur automobile et fournies à la chaîne de montage. Les pièces de rechange sont fabriquées par n'importe quel fabricant et vendues sur le marché de la réparation. Une pièce de rechange peut atteindre ou surpasser les spécifications d'origine, mais elle n'est pas fournie par le canal du constructeur automobile.
+Les pièces OEM sont fabriquées selon les spécifications du constructeur automobile et fournies à la chaîne de montage. Les pièces de rechange sont fabriquées par n’importe quel fabricant et vendues sur le marché de la réparation. Une pièce de rechange peut atteindre ou surpasser les spécifications d’origine, mais elle n’est pas fournie par le canal du constructeur automobile.
 </details>
 
-**2. Les pièces de rechange sont-elles de qualité inférieure à celles des pièces d'origine ?**
+**2. Les pièces de rechange sont-elles de qualité inférieure à celles des pièces d’origine ?**
 
 <details>
 <summary>Réponse</summary>
 
-Pas toujours. De nombreuses marques de rechange sont également des fournisseurs OEM et vendent la même pièce dans un emballage générique à un prix inférieur. La qualité varie, alors vérifiez le certificat, les spécifications du matériau et les données de compatibilité plutôt que l'étiquette.
+Pas toujours. De nombreuses marques de rechange sont également des fournisseurs OEM et vendent la même pièce dans un emballage générique à un prix inférieur. La qualité varie, alors vérifiez le certificat, les spécifications du matériau et les données de compatibilité plutôt que l’étiquette.
 </details>
 
-**3. Que sont les pièces automobiles usagées ou démontées ?**
+**3. Que sont les pièces automobiles usagées ou démontées ?**
 
 <details>
 <summary>Réponse</summary>
 
-Les pièces usagées sont retirées des véhicules mis au rebut ou accidentés et revendues. Ils coûtent environ 30 à 50 % des pièces neuves et conviennent aux véhicules plus anciens pour lesquels une pièce neuve n'en vaut pas la peine. L’état et la garantie varient, alors inspectez avant d’acheter.
+Les pièces usagées sont retirées des véhicules mis au rebut ou accidentés et revendues. Ils coûtent environ 30 à 50 % des pièces neuves et conviennent aux véhicules plus anciens pour lesquels une pièce neuve n’en vaut pas la peine. L’état et la garantie varient, alors inspectez avant d’acheter.
 </details>
 
-**4. Que sont les pièces automobiles reconditionnées ?**
+**4. Que sont les pièces automobiles reconditionnées ?**
 
 <details>
 <summary>Réponse</summary>
 
-Les pièces reconditionnées sont reconstruites selon les spécifications d'origine à partir de noyaux usagés, les composants usés étant remplacés et testés. La production chinoise de refabrication a dépassé les 40 milliards CNY en 2025, mais elle représente moins de 10 % du marché secondaire, contre plus de 70 % sur les marchés occidentaux matures.
+Les pièces reconditionnées sont reconstruites selon les spécifications d’origine à partir de noyaux usagés, les composants usés étant remplacés et testés. La production chinoise de refabrication a dépassé les 40 milliards CNY en 2025, mais elle représente moins de 10 % du marché secondaire, contre plus de 70 % sur les marchés occidentaux matures.
 </details>
 
-**5. Qu'est-ce que le numéro OE et pourquoi est-il important ?**
+**5. Qu’est-ce que le numéro OE et pourquoi est-il important ?**
 
 <details>
 <summary>Réponse</summary>
 
-Le numéro OE est le numéro de pièce d'équipement d'origine. C'est le moyen le plus fiable d'associer une pièce à un véhicule. Les photos peuvent induire en erreur, mais un numéro OE et le VIN permettent à un fournisseur de confirmer la version exacte avant de commander.
+Le numéro OE est le numéro de pièce d’équipement d’origine. C’est le moyen le plus fiable d’associer une pièce à un véhicule. Les photos peuvent induire en erreur, mais un numéro OE et le VIN permettent à un fournisseur de confirmer la version exacte avant de commander.
 </details>
 
-**6. Pourquoi les pièces « originales » sont-elles tellement plus chères en Chine ?**
+**6. Pourquoi les pièces originales sont-elles tellement plus chères en Chine ?**
 
 <details>
 <summary>Réponse</summary>
@@ -227,20 +227,20 @@ Le numéro OE est le numéro de pièce d'équipement d'origine. C'est le moyen l
 Une partie de l’écart réside dans le ratio pièces/véhicule entier, qui dépasse 400 % pour de nombreux modèles. Une partie est liée à la marque : le code OE appartient souvent à l’usine sous contrat, et non au constructeur automobile. La même pièce peut se vendre beaucoup moins cher dans un emballage générique.
 </details>
 
-**7. Les pièces détachées pour véhicules électriques sont-elles traitées de la même manière sur le marché secondaire ?**
+**7. Les pièces détachées pour véhicules électriques sont-elles traitées de la même manière sur le marché secondaire ?**
 
 <details>
 <summary>Réponse</summary>
 
-La réparation des transmissions électriques est dominée par les constructeurs automobiles et les réseaux agréés via les verrous OTA, l'accès aux données et les outils de diagnostic. Les ateliers de rechange indépendants ont du mal à se lancer dans la réparation approfondie des véhicules électriques. Procurez-vous plutôt des composants EV à partir de clusters certifiés.
+La réparation des transmissions électriques est dominée par les constructeurs automobiles et les réseaux agréés via les verrous OTA, l’accès aux données et les outils de diagnostic. Les ateliers de rechange indépendants ont du mal à se lancer dans la réparation approfondie des véhicules électriques. Procurez-vous plutôt des composants EV à partir de clusters certifiés.
 </details>
 
-**8. Dans quelle catégorie un petit acheteur devrait-il s'approvisionner en Chine ?**
+**8. Dans quelle catégorie un petit acheteur devrait-il s’approvisionner en Chine ?**
 
 <details>
 <summary>Réponse</summary>
 
-Commencez par des pièces d'usure de rechange pour les petites commandes mixtes. Utilisez des pièces usagées pour les modèles plus anciens ou rares. Réservez les pièces conformes aux spécifications OEM aux acheteurs ayant un volume et une relation avec les fournisseurs. Un agent de sourcing peut vérifier quelle catégorie un fournisseur vend réellement.
+Commencez par des pièces d’usure de rechange pour les petites commandes mixtes. Utilisez des pièces usagées pour les modèles plus anciens ou rares. Réservez les pièces conformes aux spécifications OEM aux acheteurs ayant un volume et une relation avec les fournisseurs. Un agent de sourcing peut vérifier quelle catégorie un fournisseur vend réellement.
 </details>
 
 ## Ressources connexes

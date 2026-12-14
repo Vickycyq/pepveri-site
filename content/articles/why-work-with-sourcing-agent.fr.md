@@ -1,7 +1,7 @@
 ---
-title: "Pourquoi travailler avec un agent d'approvisionnement en pièces automobiles en Chine pour les pièces de rechange et les pièces de véhicules électriques"
-description: "Un agent d'approvisionnement en pièces automobiles en Chine est une équipe locale, pas une majoration. Découvrez l'échelle tarifaire réelle, les neuf emplois qu'un agent exerce, pourquoi la certification EV augmente les enjeux et quand y aller directement."
-lead: "Un agent d'approvisionnement en pièces automobiles en Chine est une équipe locale, pas une majoration. Découvrez l'échelle tarifaire réelle, les neuf emplois qu'un agent exerce, pourquoi la certification EV augmente les enjeux et quand y aller directement."
+title: "Agent d'approvisionnement pièces auto chine"
+description: "Pourquoi travailler avec un agent d'approvisionnement en pièces auto en Chine : vérification locale, honoraires transparents et groupage des commandes."
+lead: "Pourquoi travailler avec un agent d'approvisionnement en pièces auto en Chine : vérification locale, honoraires transparents et groupage des commandes."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Bases de l’approvisionnement en pièces automobiles en Chine"
@@ -10,22 +10,22 @@ weight: 60
 date: "2026-12-11"
 draft: false
 faqs:
-  - q: "Pourquoi faire appel à un agent d'approvisionnement pour les pièces automobiles en Chine ?"
-    a: "Un bon agent est votre équipe locale. Ils vérifient les usines, comparent les devis, gèrent les échantillons, inspectent les marchandises et consolident les expéditions - un travail difficile à faire depuis l'étranger. Pour les acheteurs du marché secondaire qui jonglent avec de nombreux SKU et pour tous ceux qui achètent des pièces de VE avec une certification complexe, les erreurs évitées coûtent généralement plus cher que les frais."
-  - q: "Combien un agent d'approvisionnement en Chine facture-t-il pour les pièces automobiles ?"
-    a: "La plupart facturent 3 à 10 % de la valeur FOB de la commande. Les tarifs diminuent à mesure que les commandes augmentent : environ 8 à 10 % en dessous de 5 000 $, 5 à 8 % entre 5 000 et 50 000 $ et 3 à 5 % au-dessus de 50 000 $. Des frais de projet forfaitaires de 500 $ à 3 000 $ sont courants pour les petites commandes. Demandez un devis détaillé indiquant séparément le coût d'usine et la commission."
-  - q: "« Un agent d'approvisionnement est-il la même chose qu'une société commerciale ?"
-    a: "Non. Un agent facture des frais de service et vous contractez directement avec l'usine - la facture, le titre et le recours en matière de qualité restent clairs. Une société commerciale achète les marchandises et les revend avec une majoration, de sorte que l'usine est souvent cachée. Les deux ont leur place, mais ils sont juridiquement différents."
-  - q: "Qu'est-ce qu'un pot-de-vin caché et comment puis-je l'éviter ?"
-    a: "« Certains agents proposent un service « gratuit » ou 1 à 2 % et prélèvent 10 à 15 % auprès des usines, les récupérant en gonflant votre prix unitaire. Demandez le devis original de l'usine et une ligne de commission distincte. En vertu de la loi chinoise révisée contre la concurrence déloyale en vigueur en octobre 2025, les commissions non divulguées peuvent être considérées comme de la corruption commerciale."
-  - q: "Pourquoi les pièces détachées pour véhicules électriques sont-elles plus difficiles à trouver que les pièces de rechange ?"
-    a: "Certification. Une batterie au lithium a besoin de UN38.3 pour le transport et de la norme CEI 62133 ou UL 2054 pour la sécurité des produits - ce sont des documents différents. Le modèle de cellule sur le certificat doit correspondre à votre commande caractère par caractère ; \"LP504060\" et \"LP504060A\" sont des cellules différentes. Un agent qui connaît ces contrôles empêche un envoi bloqué à la douane."
-  - q: "UN38.3 signifie-t-il qu'une batterie peut être utilisée en toute sécurité ?"
-    a: "Le numéro UN38.3 est un document de transport couvrant huit tests de résistance pour l'expédition. Il ne certifie pas la sécurité des produits. Pour cela, vous avez besoin de la norme CEI 62133, UL 1642 pour les cellules ou UL 2054 pour les packs. Un fournisseur proposant uniquement UN38.3 lorsque votre marché a besoin d'une certification de sécurité est un problème."
-  - q: "Puis-je m'approvisionner sans agent ?"
+  - q: "Pourquoi faire appel à un agent d’approvisionnement pour les pièces automobiles en Chine ?"
+    a: "Un bon agent est votre équipe locale. Ils vérifient les usines, comparent les devis, gèrent les échantillons, inspectent les marchandises et consolident les expéditions - un travail difficile à faire depuis l’étranger. Pour les acheteurs du marché secondaire qui jonglent avec de nombreux SKU et pour tous ceux qui achètent des pièces de VE avec une certification complexe, les erreurs évitées coûtent généralement plus cher que les frais."
+  - q: "Combien un agent d’approvisionnement en Chine facture-t-il pour les pièces automobiles ?"
+    a: "La plupart facturent 3 à 10 % de la valeur FOB de la commande. Les tarifs diminuent à mesure que les commandes augmentent : environ 8 à 10 % en dessous de 5 000 $, 5 à 8 % entre 5 000 et 50 000 $ et 3 à 5 % au-dessus de 50 000 $. Des frais de projet forfaitaires de 500 $ à 3 000 $ sont courants pour les petites commandes. Demandez un devis détaillé indiquant séparément le coût d’usine et la commission."
+  - q: "Un agent d’approvisionnement est-il la même chose qu’une société commerciale ?"
+    a: "Non. Un agent facture des frais de service et vous contractez directement avec l’usine - la facture, le titre et le recours en matière de qualité restent clairs. Une société commerciale achète les marchandises et les revend avec une majoration, de sorte que l’usine est souvent cachée. Les deux ont leur place, mais ils sont juridiquement différents."
+  - q: "Qu’est-ce qu’un pot-de-vin caché et comment puis-je l’éviter ?"
+    a: "Certains agents proposent un service « gratuit » ou 1 à 2 % et prélèvent 10 à 15 % auprès des usines, les récupérant en gonflant votre prix unitaire. Demandez le devis original de l’usine et une ligne de commission distincte. En vertu de la loi chinoise révisée contre la concurrence déloyale en vigueur en octobre 2025, les commissions non divulguées peuvent être considérées comme de la corruption commerciale."
+  - q: "Pourquoi les pièces détachées pour véhicules électriques sont-elles plus difficiles à trouver que les pièces de rechange ?"
+    a: "Certification. Une batterie au lithium a besoin de UN38.3 pour le transport et de la norme CEI 62133 ou UL 2054 pour la sécurité des produits - ce sont des documents différents. Le modèle de cellule sur le certificat doit correspondre à votre commande caractère par caractère ; »LP504060«  et »LP504060A«  sont des cellules différentes. Un agent qui connaît ces contrôles empêche un envoi bloqué à la douane."
+  - q: "UN38.3 signifie-t-il qu’une batterie peut être utilisée en toute sécurité ?"
+    a: "Le numéro UN38.3 est un document de transport couvrant huit tests de résistance pour l’expédition. Il ne certifie pas la sécurité des produits. Pour cela, vous avez besoin de la norme CEI 62133, UL 1642 pour les cellules ou UL 2054 pour les packs. Un fournisseur proposant uniquement UN38.3 lorsque votre marché a besoin d’une certification de sécurité est un problème."
+  - q: "Puis-je m’approvisionner sans agent ?"
     a: "Oui, si vous avez des compétences linguistiques locales, une expérience en assurance qualité et du temps pour auditer les fournisseurs. Pour une seule commande de plateforme de faible valeur, un agent peut ne pas payer lui-même. Pour une première commande, plusieurs SKU ou composants EV, une erreur évitée couvre généralement des années de frais."
-  - q: "« Quand dois-je arrêter de recourir à un agent et créer ma propre entreprise ?"
-    a: "De nombreux acheteurs examinent cela lorsque les achats annuels se stabilisent au-dessus d'environ 300 000 $. À ce stade, une équipe interne peut justifier son coût fixe. En attendant, un agent transparent vous offre une couverture locale sans effectif."
+  - q: "Quand dois-je arrêter de recourir à un agent et créer ma propre entreprise ?"
+    a: "De nombreux acheteurs examinent cela lorsque les achats annuels se stabilisent au-dessus d’environ 300 000 $. À ce stade, une équipe interne peut justifier son coût fixe. En attendant, un agent transparent vous offre une couverture locale sans effectif."
 ---
 
 Travailler avec un agent d'approvisionnement en pièces automobiles en Chine ne consiste pas à payer quelqu'un pour trouver une usine que vous pourriez trouver vous-même : un bon agent d'approvisionnement fait bien plus. Il s’agit d’avoir une équipe locale qui vérifie, inspecte et consolide tout en restant concentré sur la demande et les clients. Pour les acheteurs du marché secondaire qui manipulent des dizaines de SKU et pour toute personne recherchant des composants pour véhicules électriques avec une certification à plusieurs niveaux, les frais sont souvent rentabilisés en une seule erreur évitée. Ce guide explique ce que fait réellement un agent, ce que les frais achètent, pourquoi les pièces électriques placent la barre plus haut et quand il est plus logique d'aller directement.
@@ -36,11 +36,11 @@ Le terme agent de sourcing porte des bagages. De nombreux acheteurs entendent «
 
 La distinction qui compte est de savoir qui détient le contrat. Un agent d'approvisionnement vous facture des frais de service et vous signez le contrat d'achat directement avec l'usine. La facture, le titre de propriété des marchandises et le chemin vers une réclamation de qualité restent clairs. Une société commerciale achète à l’usine et vous revend avec une majoration. L'usine est cachée et votre recours passe par le commerçant.
 
-| Modèle | Avec qui tu as signé un contrat | Visibilité de l'usine | Structure de prix | Abdos Melhor |
+| Modèle | Avec qui vous signez | Usine visible | Structure de prix | Idéal pour |
 |---|---|---|---|---|
 | Fabrique directe | Une chose | Sim | Prix ​​d'usine, vous gérez tout | Große Wiederholungstäter, erfahrene Kaufleute |
-| Agent de fornecimento | Une chose; agent de paiement pour vous | Sim | Le prix des articles n'est pas disponible aujourd'hui | Primeiros pedidos, SKU mistos, peças EV |
-| Entreprise-Werbung | Une entreprise-Werbespot | De nombreuses choses ne sont pas faites | Un prix agrégé avec une marge de profit | Pequenas cestas mistas, Händler fragen nach einem Kontakt |
+| Agent de sourcing | L'usine ; agent rémunéré par vous | Oui | Prix usine plus honoraires annoncés | Premières commandes, SKU mélangés, pièces EV |
+| Société commerciale | La société commerciale | Souvent non | Un prix global avec marge | Petits paniers mélangés, acheteurs voulant un seul interlocuteur |
 
 Un agent honnête vous dira quel rôle il joue sur chaque commande. Si un « agent d'approvisionnement » ne nomme pas l'usine ou ne montre pas le devis original, vous faites affaire avec un commerçant utilisant un titre plus convivial.
 
@@ -52,18 +52,18 @@ Demandez à n’importe quel acheteur pourquoi il évite les agents et la répon
 
 La plupart des agents facturent entre 3 et 10 % de la valeur FOB de la commande. Le taux diminue à mesure que la commande augmente, car le travail fixe d'audits d'usine et de coordination des échantillons s'étend sur plusieurs unités.
 
-| Valeur du colis (FOB) | Commission typique | Das ist im Großen und Ganzen enthalten |
+| Valeur de la commande (FOB) | Commission typique | Généralement inclus |
 |---|---|---|
-| Weniger à 5.000 dollars américains | 8 à 10 % pour un prix de 500 à 800 dollars américains | Bitte prüfen Sie, ob Sie den Hersteller besucht and vor dem Versand überprüft haben |
-| 5 000 à 50 000 dollars américains | 5 à 8 % | Vollständiger Leistungsumfang, Gutachten, Inspektion, Konsolidierung |
+| Moins de 5 000 USD | 8 à 10 %, ou forfait de 500 à 800 USD | Recherche fournisseur, une visite d'usine, contrôle avant expédition |
+| 5 000 à 50 000 $ US | 5 à 8 % | Gestion complète des fournisseurs, échantillons, inspection, consolidation |
 | 50 000 à 100 000 dollars américains | 3 à 5 % | Coordination spéciale, plus de matériaux, contrôle des documents |
-| Acima de 100 000 $ US | 2–3 %, verhandelbar | Fortsetzung der Inhalte et Lautstärke |
+| Au-dessus de 100 000 $ US | 2 à 3 %, négociable | Gestion de compte continue, conditions de volume |
 
 Des frais de projet fixes de 500 $ à 3 000 $ sont courants pour les commandes petites ou ponctuelles, et des honoraires mensuels de 500 $ à 3 000 $ conviennent aux acheteurs ayant un volume stable. Le modèle de pourcentage aligne les incitations : si l'agent négocie un prix unitaire inférieur, vos dépenses diminuent et l'agent conserve une commission équitable sur un plus petit nombre.
 
 Le piège se situe au bas de l’échelle. Un agent d'approvisionnement proposant un service « gratuit » ou 1 à 2 % collecte généralement 10 à 15 % auprès des usines, puis les récupère en gonflant votre prix unitaire. Vous ne voyez jamais la citation originale. Un agent transparent affiche trois colonnes : coût d'usine, commission et coûts répercutés tels que l'inspection et le fret – et promet de ne pas majorer les services tiers.
 
-Un acheteur a comparé un jour deux offres pour le même disque de frein. L'agent "sans frais" a indiqué 18,50 $ chacun. L'agent transparent a affiché un prix d'usine de 14,20 $ plus une commission de 6 %, soit près de 15,05 $. Le service gratuit coûtait 3,45 $ de plus par unité. Sur une commande de 2 000 pièces, cela représentait près de 7 000 $, soit environ dix fois la commission. Un prix sans panne n'est pas une économie.
+Un acheteur a comparé un jour deux offres pour le même disque de frein. L'agent « sans frais » a indiqué 18,50 $ chacun. L'agent transparent a affiché un prix d'usine de 14,20 $ plus une commission de 6 %, soit près de 15,05 $. Le service gratuit coûtait 3,45 $ de plus par unité. Sur une commande de 2 000 pièces, cela représentait près de 7 000 $, soit environ dix fois la commission. Un prix sans panne n'est pas une économie.
 
 ## Les neuf choses qu'un bon agent fait réellement
 
@@ -95,7 +95,7 @@ La paperasse comporte plusieurs couches. Un résumé UN38.3 valide répertorie l
 
 ### Faire correspondre le modèle de cellule caractère par caractère
 
-L'astuce la plus courante consiste à joindre un certificat valide pour le modèle A à un envoi du modèle B. Les noms de cellules diffèrent par un seul caractère : "LP504060" et "LP504060A" ne sont pas la même cellule. Un agent qui sait croiser le bon de commande avec le certificat ligne par ligne le détecte avant que le conteneur ne soit scellé.
+L'astuce la plus courante consiste à joindre un certificat valide pour le modèle A à un envoi du modèle B. Les noms de cellules diffèrent par un seul caractère : « LP504060 » et « LP504060A » ne sont pas la même cellule. Un agent qui sait croiser le bon de commande avec le certificat ligne par ligne le détecte avant que le conteneur ne soit scellé.
 
 Les composants EV portent une autre couche. Un fournisseur peut revendiquer le statut IATF 16949 ou Tier-1, mais le certificat peut appartenir à une entité juridique différente. Vérifiez le certificat IATF à sept chiffres et le code du site USI, puis associez le titulaire au vendeur sur votre facture pro forma. Demandez le PPAP et la traçabilité des lots. Notre [guide de vérification des commandes groupées](https://pepveri.com/fr/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) couvre ces documents en détail.
 
@@ -120,7 +120,7 @@ Un agent d’approvisionnement peut également être à l’origine du problème
 - **Une responsabilité légère.** Certains agents opèrent avec peu de capital. Une erreur coûteuse peut ne pas être récupérable.
 - **Écart de contrat.** Si votre accord est uniquement avec l'agent, vous risquez de perdre tout recours direct contre le fabricant.
 
-La loi chinoise répond désormais en partie à ce problème. La loi révisée contre la concurrence déloyale, entrée en vigueur le 15 octobre 2025, exige que les commissions soient divulguées et enregistrées. Les remises non divulguées des usines peuvent être considérées comme de la corruption commerciale, avec de lourdes sanctions. À compter du 1er octobre 2025, les règles fiscales ont également mis fin à la pratique consistant à utiliser les documents d'exportation d'un tiers ; La déclaration en nom réel exige désormais que l’exportateur et le fabricant soient correctement identifiés. Les deux changements favorisent les agents transparents et rendent l’ancien modèle « service gratuit, balisage caché » plus risqué pour toutes les personnes impliquées.
+La loi chinoise répond désormais en partie à ce problème. La loi révisée contre la concurrence déloyale, entrée en vigueur le 15 octobre 2025, exige que les commissions soient divulguées et enregistrées. Les remises non divulguées des usines peuvent être considérées comme de la corruption commerciale, avec de lourdes sanctions. À compter du 1er octobre 2025, les règles fiscales ont également mis fin à la pratique consistant à utiliser les documents d'exportation d'un tiers ; La déclaration en nom réel exige désormais que l’exportateur et le fabricant soient correctement identifiés. Les deux changements favorisent les agents transparents et rendent l’ancien modèle « service gratuit, balisage caché » plus risqué pour toutes les personnes impliquées.
 
 Choisissez un agent qui mettra trois choses par écrit : le taux de commission et sa base, une ventilation détaillée des coûts et une clause de non-pot-de-vin. Pour une vision plus large des risques, consultez notre [guide des risques d'approvisionnement](https://pepveri.com/fr/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/).
 
@@ -128,11 +128,11 @@ Choisissez un agent qui mettra trois choses par écrit : le taux de commission e
 
 Avant de signer quoi que ce soit, posez ces cinq questions et faites attention à la rapidité et à la précision avec lesquelles elles reçoivent des réponses.
 
-1. **Voulez-vous me montrer le devis original de l'usine avec vos honoraires ?** Un vrai partenaire le peut. Un revendeur déclare que le prix est « confidentiel » ou donne un numéro groupé.
-2. **Qui signe le contrat d'achat : moi ou votre entreprise ?** Si vous signez directement avec l'usine, vos droits de qualité et de garantie restent la propriété du producteur. Si l'agent se présente comme le vendeur, vous avez acheté une couche que vous ne pouvez pas voir à travers.
-3. **Puis-je visiter ou appeler l'usine par vidéo avant le début de la production ?** La réticence ici signifie généralement que l'usine ne leur appartient pas.
+1. **Voulez-vous me montrer le devis original de l'usine avec vos honoraires ?** Un vrai partenaire le peut. Un revendeur déclare que le prix est « confidentiel » ou donne un numéro groupé.
+2. **Qui signe le contrat d'achat : moi ou votre entreprise ?** Si vous signez directement avec l'usine, vos droits de qualité et de garantie restent la propriété du producteur. Si l'agent se présente comme le vendeur, vous avez acheté une couche que vous ne pouvez pas voir à travers.
+3. **Puis-je visiter ou appeler l'usine par vidéo avant le début de la production ?** La réticence ici signifie généralement que l'usine ne leur appartient pas.
 4. **Comment l'inspection, le transport et les tests sont-ils facturés ?** Ceux-ci doivent être facturés au prix coûtant, ou au prix coûtant plus les frais de traitement indiqués. Les citer dans le prix unitaire masque la marge.
-5. **Que se passe-t-il lorsqu'un lot échoue à l'inspection ?** Demandez la solution par écrit (reprise, remplacement ou crédit) et qui paie le transport. Une réponse vague devient très coûteuse une fois que les marchandises sont à bord d’un navire.
+5. **Que se passe-t-il lorsqu'un lot échoue à l'inspection ?** Demandez la solution par écrit (reprise, remplacement ou crédit) et qui paie le transport. Une réponse vague devient très coûteuse une fois que les marchandises sont à bord d’un navire.
 
 Un acheteur a réalisé ce court entretien avec trois candidats. Deux d'entre eux n'ont pas pu produire un devis d'usine original et ont détourné la question contractuelle. Le troisième a envoyé un exemple de fiche de coûts dans la journée, nommant l'usine et incluant une clause selon laquelle les échecs d'inspection étaient retravaillés aux frais du fournisseur. Les frais étaient les plus élevés des trois. Le risque total était le plus faible. La rapidité et la spécificité de ces réponses prédisent comment la relation se déroulera en cas de problème – ce qui finira par se produire dans le cadre d’une longue relation d’approvisionnement.
 
@@ -146,68 +146,68 @@ Le test honnête est simple. Notez ce que vous feriez autrement vous-même (visi
 
 ## Foire aux questions
 
-**1. Pourquoi faire appel à un agent d'approvisionnement pour les pièces automobiles en Chine ?**
+**1. Pourquoi faire appel à un agent d’approvisionnement pour les pièces automobiles en Chine ?**
 
 <details>
 <summary>Réponse</summary>
 
-Un bon agent est votre équipe locale. Ils vérifient les usines, comparent les devis, gèrent les échantillons, inspectent les marchandises et consolident les expéditions – un travail difficile à effectuer depuis l’étranger. Pour les acheteurs du marché secondaire qui jonglent avec de nombreux SKU et pour tous ceux qui achètent des pièces de VE avec une certification complexe, les erreurs évitées coûtent généralement plus cher que les frais.
+Un bon agent est votre équipe locale. Ils vérifient les usines, comparent les devis, gèrent les échantillons, inspectent les marchandises et consolident les expéditions - un travail difficile à faire depuis l’étranger. Pour les acheteurs du marché secondaire qui jonglent avec de nombreux SKU et pour tous ceux qui achètent des pièces de VE avec une certification complexe, les erreurs évitées coûtent généralement plus cher que les frais.
 </details>
 
-**2. Combien un agent d'approvisionnement en Chine facture-t-il pour les pièces automobiles ?**
+**2. Combien un agent d’approvisionnement en Chine facture-t-il pour les pièces automobiles ?**
 
 <details>
 <summary>Réponse</summary>
 
-La plupart facturent 3 à 10 % de la valeur FOB de la commande. Les tarifs diminuent à mesure que les commandes augmentent : environ 8 à 10 % en dessous de 5 000 $, 5 à 8 % entre 5 000 $ et 50 000 $ et 3 à 5 % au-dessus de 50 000 $. Des frais de projet forfaitaires de 500 $ à 3 000 $ sont courants pour les petites commandes. Demandez un devis détaillé indiquant séparément le coût d’usine et la commission.
+La plupart facturent 3 à 10 % de la valeur FOB de la commande. Les tarifs diminuent à mesure que les commandes augmentent : environ 8 à 10 % en dessous de 5 000 $, 5 à 8 % entre 5 000 et 50 000 $ et 3 à 5 % au-dessus de 50 000 $. Des frais de projet forfaitaires de 500 $ à 3 000 $ sont courants pour les petites commandes. Demandez un devis détaillé indiquant séparément le coût d’usine et la commission.
 </details>
 
-**3. « Un agent d'approvisionnement est-il la même chose qu'une société commerciale ?**
+**3. Un agent d’approvisionnement est-il la même chose qu’une société commerciale ?**
 
 <details>
 <summary>Réponse</summary>
 
-Non. Un agent facture des frais de service et vous contractez directement avec l'usine — la facture, le titre et le recours en matière de qualité restent clairs. Une société commerciale achète les marchandises et les revend avec une majoration, de sorte que l'usine est souvent cachée. Les deux ont leur place, mais ils sont juridiquement différents.
+Non. Un agent facture des frais de service et vous contractez directement avec l’usine - la facture, le titre et le recours en matière de qualité restent clairs. Une société commerciale achète les marchandises et les revend avec une majoration, de sorte que l’usine est souvent cachée. Les deux ont leur place, mais ils sont juridiquement différents.
 </details>
 
-**4. Qu'est-ce qu'un pot-de-vin caché et comment puis-je l'éviter ?**
+**4. Qu’est-ce qu’un pot-de-vin caché et comment puis-je l’éviter ?**
 
 <details>
 <summary>Réponse</summary>
 
-Certains agents proposent un service « gratuit » ou 1 à 2 % et prélèvent 10 à 15 % aux usines, les récupérant en gonflant votre prix unitaire. Demandez le devis original de l'usine et une ligne de commission distincte. En vertu de la loi chinoise révisée contre la concurrence déloyale, entrée en vigueur en octobre 2025, les commissions non divulguées peuvent être considérées comme de la corruption commerciale.
+Certains agents proposent un service « gratuit » ou 1 à 2 % et prélèvent 10 à 15 % auprès des usines, les récupérant en gonflant votre prix unitaire. Demandez le devis original de l’usine et une ligne de commission distincte. En vertu de la loi chinoise révisée contre la concurrence déloyale en vigueur en octobre 2025, les commissions non divulguées peuvent être considérées comme de la corruption commerciale.
 </details>
 
-**5. Pourquoi les pièces détachées pour véhicules électriques sont-elles plus difficiles à trouver que les pièces de rechange ?**
+**5. Pourquoi les pièces détachées pour véhicules électriques sont-elles plus difficiles à trouver que les pièces de rechange ?**
 
 <details>
 <summary>Réponse</summary>
 
-Attestation. Une batterie au lithium nécessite UN38.3 pour le transport et IEC 62133 ou UL 2054 pour la sécurité des produits – ce sont des documents différents. Le modèle de cellule sur le certificat doit correspondre à votre commande caractère par caractère ; "LP504060" et "LP504060A" sont des cellules différentes. Un agent qui connaît ces contrôles évite qu'un envoi soit bloqué à la douane.
+Certification. Une batterie au lithium a besoin de UN38.3 pour le transport et de la norme CEI 62133 ou UL 2054 pour la sécurité des produits - ce sont des documents différents. Le modèle de cellule sur le certificat doit correspondre à votre commande caractère par caractère ; »LP504060«  et »LP504060A«  sont des cellules différentes. Un agent qui connaît ces contrôles empêche un envoi bloqué à la douane.
 </details>
 
-**6. UN38.3 signifie-t-il qu'une batterie peut être utilisée en toute sécurité ?**
+**6. UN38.3 signifie-t-il qu’une batterie peut être utilisée en toute sécurité ?**
 
 <details>
 <summary>Réponse</summary>
 
-Le numéro UN38.3 est un document de transport couvrant huit tests de résistance pour l'expédition. Il ne certifie pas la sécurité des produits. Pour cela, vous avez besoin de la norme CEI 62133, UL 1642 pour les cellules ou UL 2054 pour les packs. Un fournisseur proposant uniquement UN38.3 lorsque votre marché a besoin d'une certification de sécurité est un problème.
+Le numéro UN38.3 est un document de transport couvrant huit tests de résistance pour l’expédition. Il ne certifie pas la sécurité des produits. Pour cela, vous avez besoin de la norme CEI 62133, UL 1642 pour les cellules ou UL 2054 pour les packs. Un fournisseur proposant uniquement UN38.3 lorsque votre marché a besoin d’une certification de sécurité est un problème.
 </details>
 
-**7. Puis-je m'approvisionner sans agent ?**
+**7. Puis-je m’approvisionner sans agent ?**
 
 <details>
 <summary>Réponse</summary>
 
-Oui, si vous possédez des compétences linguistiques locales, une expérience en assurance qualité et du temps pour auditer les fournisseurs. Pour une seule commande de plateforme de faible valeur, un agent peut ne pas payer lui-même. Pour une première commande de plusieurs SKU ou composants EV, une erreur évitée couvre généralement des années de frais.
+Oui, si vous avez des compétences linguistiques locales, une expérience en assurance qualité et du temps pour auditer les fournisseurs. Pour une seule commande de plateforme de faible valeur, un agent peut ne pas payer lui-même. Pour une première commande, plusieurs SKU ou composants EV, une erreur évitée couvre généralement des années de frais.
 </details>
 
-**8. « Quand dois-je arrêter de recourir à un agent et créer ma propre entreprise ?**
+**8. Quand dois-je arrêter de recourir à un agent et créer ma propre entreprise ?**
 
 <details>
 <summary>Réponse</summary>
 
-De nombreux acheteurs examinent cela lorsque les achats annuels se stabilisent au-dessus d'environ 300 000 $. À ce stade, une équipe interne peut justifier son coût fixe. En attendant, un agent transparent vous assure une couverture locale sans effectif.
+De nombreux acheteurs examinent cela lorsque les achats annuels se stabilisent au-dessus d’environ 300 000 $. À ce stade, une équipe interne peut justifier son coût fixe. En attendant, un agent transparent vous offre une couverture locale sans effectif.
 </details>
 
 ## Ressources connexes

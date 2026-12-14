@@ -1,7 +1,7 @@
 ---
-title: "Incoterms pour l'importation de pièces automobiles : EXW, FOB, CIF, DAP et DDP"
-description: "Quel Incoterm s’applique aux importations de pièces automobiles en provenance de Chine ? Comparez EXW, FOB, CIF, DAP et DDP sur les règles de coût, de risque et de droits de douane 2026."
-lead: "Quel Incoterm s’applique aux importations de pièces automobiles en provenance de Chine ? Comparez EXW, FOB, CIF, DAP et DDP sur les règles de coût, de risque et de droits de douane 2026."
+title: "Incoterms importation pièces automobiles"
+description: "Incoterms pour l'importation de pièces automobiles : EXW, FOB, CIF, DAP et DDP comparés sur le fret, le risque et le dédouanement."
+lead: "Incoterms pour l'importation de pièces automobiles : EXW, FOB, CIF, DAP et DDP comparés sur le fret, le risque et le dédouanement."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Considérations relatives à l'approvisionnement"
@@ -10,24 +10,24 @@ weight: 10
 date: "2026-12-11"
 draft: false
 faqs:
-  - q: "« Les Incoterms déterminent-ils qui paie les droits d'importation ?"
-    a: "Pas toujours. Sous EXW, FOB, CIF et DAP, l'acheteur paie les droits d'importation et dédouane. Seul DDP rend le vendeur responsable du dédouanement et des droits d'importation. L'Incoterm définit qui s'en occupe ; le taux provient toujours de votre code SH."
-  - q: "Quel Incoterm convient le mieux aux pièces automobiles importées de Chine ?"
-    a: "Pour le fret maritime, FOB est la valeur par défaut courante car le fournisseur gère le dédouanement à l'exportation tandis que vous contrôlez le fret principal. Si vous souhaitez un prix au débarquement, le DDP fonctionne, mais en 2026, vous devez vérifier que le transitaire a correctement fixé le prix des droits actuels."
-  - q: "Quelle est la différence entre FOB et CIF ?"
-    a: "Les deux transfèrent le risque lorsque les marchandises sont chargées sur le navire. Sous FOB, vous réservez et payez le fret maritime ; sous CIF, c'est le vendeur qui le fait. CIF n'inclut qu'une assurance de fret minimale, les clauses de l'Institut C, donc de nombreux acheteurs ajoutent encore une couverture."
-  - q: "Pourquoi les fournisseurs recommandent-ils EXW ?"
-    a: "EXW donne le prix de produit le plus bas parce que le vendeur exclut toute logistique. Le problème est qu'un acheteur étranger ne peut souvent pas déposer une autorisation d'exportation en Chine. FCA est généralement un choix plus propre pour les expéditions par conteneurs ou par avion."
-  - q: "Quelle est la différence entre DAP et DDP ?"
+  - q: "Les Incoterms déterminent-ils qui paie les droits d’importation ?"
+    a: "Pas toujours. Sous EXW, FOB, CIF et DAP, l’acheteur paie les droits d’importation et dédouane. Seul DDP rend le vendeur responsable du dédouanement et des droits d’importation. L’Incoterm définit qui s’en occupe ; le taux provient toujours de votre code SH."
+  - q: "Quel Incoterm convient le mieux aux pièces automobiles importées de Chine ?"
+    a: "Pour le fret maritime, FOB est la valeur par défaut courante car le fournisseur gère le dédouanement à l’exportation tandis que vous contrôlez le fret principal. Si vous souhaitez un prix au débarquement, le DDP fonctionne, mais en 2026, vous devez vérifier que le transitaire a correctement fixé le prix des droits actuels."
+  - q: "Quelle est la différence entre FOB et CIF ?"
+    a: "Les deux transfèrent le risque lorsque les marchandises sont chargées sur le navire. Sous FOB, vous réservez et payez le fret maritime ; sous CIF, c’est le vendeur qui le fait. CIF n’inclut qu’une assurance de fret minimale, les clauses de l’Institut C, donc de nombreux acheteurs ajoutent encore une couverture."
+  - q: "Pourquoi les fournisseurs recommandent-ils EXW ?"
+    a: "EXW donne le prix de produit le plus bas parce que le vendeur exclut toute logistique. Le problème est qu’un acheteur étranger ne peut souvent pas déposer une autorisation d’exportation en Chine. FCA est généralement un choix plus propre pour les expéditions par conteneurs ou par avion."
+  - q: "Quelle est la différence entre DAP et DDP ?"
     a: "Sous DAP, le vendeur livre à votre destination mais vous dédouanez et payez les droits. Sous DDP, le vendeur dédouane et paie les droits. DDP semble plus simple, mais vous devez confirmer que le calcul des droits du vendeur est à jour."
-  - q: "« Le DDP est-il sans danger pour les importations américaines de pièces automobiles en 2026 ?"
-    a: "C'est possible, mais les règles ont changé. Le traitement en franchise de droits de minimis a été suspendu et un nouveau droit de 12,5 % au titre de l'article 301 est entré en vigueur le 24 juillet 2026. Demandez le code HTS exact et le montant des droits par écrit avant d'accepter un prix DDP."
-  - q: "Qui est l'importateur officiel sous DDP ?"
-    a: "Cela dépend de la manière dont l'expédition est organisée. Dans de nombreux accords DDP, le transitaire ou le vendeur utilise sa propre caution et importe en votre nom. Confirmez qui signe l'entrée, car cette partie assume la responsabilité de conformité."
-  - q: "Dois-je ajouter une assurance cargo sous CIF ou DAP ?"
-    a: "CIF n'oblige le vendeur qu'à une couverture minimale. DAP n'impose aucune obligation d'assurance au vendeur. Dans les deux cas, vérifiez vous-même la police. L'assurance coûte environ 0,3 à 0,5 % de la valeur déclarée."
-  - q: "Que dois-je écrire sur le bon de commande pour éviter un litige Incoterm ?"
-    a: "Nommez la règle, la version et le lieu nommé exact : par exemple, FOB Ningbo, Incoterms 2020. Un terme sans port ou lieu nommé est ambigu, notamment pour DAP et DDP."
+  - q: "Le DDP est-il sans danger pour les importations américaines de pièces automobiles en 2026 ?"
+    a: "C’est possible, mais les règles ont changé. Le traitement en franchise de droits de minimis a été suspendu et un nouveau droit de 12,5 % au titre de l’article 301 est entré en vigueur le 24 juillet 2026. Demandez le code HTS exact et le montant des droits par écrit avant d’accepter un prix DDP."
+  - q: "Qui est l’importateur officiel sous DDP ?"
+    a: "Cela dépend de la manière dont l’expédition est organisée. Dans de nombreux accords DDP, le transitaire ou le vendeur utilise sa propre caution et importe en votre nom. Confirmez qui signe l’entrée, car cette partie assume la responsabilité de conformité."
+  - q: "Dois-je ajouter une assurance cargo sous CIF ou DAP ?"
+    a: "CIF n’oblige le vendeur qu’à une couverture minimale. DAP n’impose aucune obligation d’assurance au vendeur. Dans les deux cas, vérifiez vous-même la police. L’assurance coûte environ 0,3 à 0,5 % de la valeur déclarée."
+  - q: "Que dois-je écrire sur le bon de commande pour éviter un litige Incoterm ?"
+    a: "Nommez la règle, la version et le lieu nommé exact : par exemple, FOB Ningbo, Incoterms 2020. Un terme sans port ou lieu nommé est ambigu, notamment pour DAP et DDP."
 ---
 
 Un acheteur a reçu un devis DDP pour un conteneur de plaquettes de frein. Le prix semblait complet. A la frontière, l'envoi a été retenu. Le transitaire avait fixé le prix des droits en utilisant le taux de l'année dernière, et le nouveau tarif chinois était déjà entré en vigueur. L'acheteur a payé la différence pour faire circuler son stock.
@@ -54,13 +54,13 @@ Pour bien utiliser les Incoterms pour l’importation de pièces automobiles, il
 
 La plupart des commandes de pièces automobiles utilisent cinq des onze règles. Ce tableau montre qui paie quoi et où les risques sont transférés.
 
-| Termino | Dépôt d'exportation | Directeur de la Fracht | Sécurité | Versand et Direkteinfuhr | Transferts de risque |
+| Terme | Dédouanement export | Fret principal | Assurance | Import et droits | Transfert de risque |
 |---|---|---|---|---|---|
-| EXW | Comprador | Comprador | Comprador | Comprador | Nas-Installationen vom Verkäufer |
-| ENGAÑAR | Verkäufer | Comprador | Comprador | Comprador | Ein Bordo au Porto de Origem |
-| CIF | Verkäufer | Verkäufer | Anbieter, minime | Comprador | Ein Bordo au Porto de Origem |
-| SALTO | Verkäufer | Verkäufer | Pecado-Kompromiss | Comprador | Kein Ziel, Liste pour baisser. |
-| DDP | Verkäufer | Verkäufer | Pecado-Kompromiss | Verkäufer | Kein Ziel, Liste pour baisser. |
+| EXW | Acheteur | Acheteur | Acheteur | Acheteur | Dans les locaux du vendeur |
+| FOB | Vendeur | Acheteur | Acheteur | Acheteur | À bord au port d'origine |
+| CIF | Vendeur | Vendeur | Vendeur, minimal | Acheteur | À bord au port d'origine |
+| DAP | Vendeur | Vendeur | Aucune obligation | Acheteur | À destination, prêt à décharger |
+| DDP | Vendeur | Vendeur | Aucune obligation | Vendeur | À destination, prêt à décharger |
 
 Lisez la ligne CIF deux fois. Le vendeur paie le fret jusqu'au port de destination désigné, mais le risque se déplace lorsque les marchandises franchissent le bastingage du navire à l'origine. La destination dans le terme n'est pas le point où commence votre responsabilité.
 
@@ -94,13 +94,13 @@ Selon les Incoterms 2020, le CIF n'exige que les clauses C de l'Institute Cargo,
 
 Un acheteur a expédié un conteneur de jantes en alliage CIF. Les dommages causés par l'eau salée ont été exclus en vertu des conditions minimales. La perte n'a pas été couverte. Sa propre police d'assurance Tous Risques aurait coûté environ 0,4 % de la valeur de la cargaison.
 
-| Pergunta | ENGAÑAR | CIF |
+| Question | FOB | CIF |
 |---|---|---|
-| Est-ce que c'est la Barco-Reserve ? | Di | Verkäufer |
-| Est-ce que kostet eine Reise nach Marítima ? | Di | Verkäufer |
-| Était-ce passé, quand vous êtes sich auf den Weg machen ? | Ao carregar | Ao carregar |
-| Quien Asegura | Di | Verkäufer, keine Mindestbestellmenge |
-| Melhor quando | Il s'agit d'une station de chargement | Quero uma tarefa a menos |
+| Qui réserve le navire | Vous | Vendeur |
+| Qui paie le fret maritime | Vous | Vendeur |
+| Quand le risque est transféré | Au chargement | Au chargement |
+| Qui assure | Vous | Vendeur, couverture minimale |
+| Meilleur choix | Vous avez un levier sur le fret | Vous voulez une tâche de moins |
 
 Si vous souhaitez savoir en détail comment le fret s'adapte à l'ensemble de la commande, le [guide des données d'exportation](https://pepveri.com/fr/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-export-data-trends/) met l'expédition en contexte.
 
@@ -114,7 +114,7 @@ Un distributeur allemand est passé du FOB au DAP pour ne plus payer à l'avance
 
 ### La question que personne ne se pose sur le DDP
 
-Qui est l’importateur officiel ? Dans de nombreuses configurations DDP, le transitaire ou le vendeur utilise sa propre caution douanière et importe en votre nom. Cette partie signe l'entrée. Cette partie assume également la responsabilité de conformité. Si la classification est erronée, vous risquez toujours d'être confronté à une entrée corrigée ou à un envoi retenu pendant que les documents sont corrigés.
+Qui est l’importateur officiel ? Dans de nombreuses configurations DDP, le transitaire ou le vendeur utilise sa propre caution douanière et importe en votre nom. Cette partie signe l'entrée. Cette partie assume également la responsabilité de conformité. Si la classification est erronée, vous risquez toujours d'être confronté à une entrée corrigée ou à un envoi retenu pendant que les documents sont corrigés.
 
 Demandez trois éléments par écrit avant d'accepter un prix DDP : le code HTS utilisé, le taux de droit appliqué et le nom de l'importateur officiel. Un vendeur qui ne peut pas répondre aux trois est en train de deviner.
 
@@ -142,13 +142,13 @@ Les Incoterms divisent les responsabilités. Le coût au débarquement montre le
 | Produit, valeur FOB | 25 000 dollars américains |
 | Seetransport, LCL avec 12 CBM | 1,440 dollar américain |
 | Emballage d'origine | 350 dollars américains |
-| Fracht des Ziels | 450 dollars américains |
+| Frais à destination | 450 USD |
 | Arancel estadounidense, 2,5% | 625 dollars américains |
-| Strafe aus Abschnitt 301, 25 % | 6,250 dollars américains |
+| Droit Section 301, 25 % | 6 250 USD |
 | Tarif de traitement des marchandises, 0,3464 % | 86,60 Dollar américain |
 | Frachtsicherheit, 0,4 % | 100 dollars américains |
-| Entrega-Finale | DDP inclusif |
-| **Custo total sans destination** | **34 301,60 $** |
+| Livraison finale | Incluse dans le DDP |
+| **Coût rendu total** | **34 301,60 USD** |
 
 La traversée océanique représentait 4,2% du total. Les tâches étaient le véritable moteur. Pour chaque dollar payé pour les marchandises, l’acheteur dépensait environ 1,37 $ au moment où le conteneur était livré.
 
@@ -162,25 +162,25 @@ Les frais de traitement des marchandises ont un plancher et un plafond, d'enviro
 
 Utilisez l'expérience de l'acheteur, le mode de transport et le type de fret pour choisir. Il n’y a pas de meilleur terme. Les Incoterms appropriés pour l'importation de pièces automobiles dépendent de ce que vous pouvez contrôler et de ce que vous préférez remettre au vendeur. Un nouvel acheteur sans courtier ne devrait pas choisir les mêmes termes qu’un importateur disposant d’une équipe de fret.
 
-| Votre situation | Melhor ajuste | Por que |
+| Votre situation | Meilleur choix | Pourquoi |
 |---|---|---|
-| Transporte marítimo, importador experimentalado. | ENGAÑAR | Vous avez le contrôle sur les meilleurs organes et vous pouvez les utiliser. |
-| Transport maritime, c'est un prix. | DDP, ausgewählt | Un peu à l'intérieur, je dois mourir en mathématiques |
-| Réponse au jeu, qui n'a qu'un seul appareil chinois | FCA | Der Verkäufer autorisiert den Export; Mantém o kontrollieren Sie die Ladung |
-| C'est une tâche facile, qui vous permettra de vous sentir doux | SALTO | Lorsque les services d'entretien avec les transports sont améliorés, ils doivent vous aider avec les équipements de transport. |
-| Primeiro pedido, petit comprador. | FOB ou DDP en tant qu'agent | Vermeiden Sie den Versand per EXW |
-| Batteries ou pièces de voiture Perigosas | MANDO ou FCA | Nous sommes au service des transports et de la DG spécialisée |
+| Transport maritime, importateur expérimenté | FOB | Vous contrôlez le fret et pouvez le négocier |
+| Transport maritime, un prix unique souhaité | DDP, vérifié | Une seule facture, mais vérifiez le calcul des droits |
+| Conteneur ou aérien, sans entité en Chine | FCA | Le vendeur dédouane l'export ; vous gardez le contrôle du fret |
+| Marchandise à livrer, dédouanement par vous-même | DAP | Le vendeur gère le transport, vous l’importation |
+| Première commande, petit acheteur | FOB ou DDP avec agent | Évite le piège de l'export en EXW |
+| Batteries ou pièces automobiles dangereuses | FOB ou FCA | Le fret spécialisé et les documents marchandises dangereuses vous incombent |
 
 Pour les batteries au lithium et autres marchandises réglementées, conservez sous votre propre contrôle les documents de fret et de marchandises dangereuses. Notre [Guide des pièces automobiles EV](https://pepveri.com/fr/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/) explique pourquoi ces envois nécessitent une manutention spécialisée. Si vous souhaitez de l'aide pour décider qui doit assumer quelle tâche, le [guide de valeur de l'agent](https://pepveri.com/fr/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) détaille le coût du support local.
 
 ## Écrire le terme dans le bon de commande sans ambiguïté
 
-Un code à trois lettres ne suffit pas à lui seul. Les Incoterms exigent un lieu ou un port nommé, et le lieu change qui paie. "FOB China" ne dit presque rien au vendeur. « FOB Ningbo, Incoterms 2020 » est clair.
+Un code à trois lettres ne suffit pas à lui seul. Les Incoterms exigent un lieu ou un port nommé, et le lieu change qui paie. « FOB China » ne dit presque rien au vendeur. « FOB Ningbo, Incoterms 2020 » est clair.
 
 ### Les quatre lignes pour réussir
 
 - Nommez la règle exactement, sans hybride inventé tel que « destination FOB ».
-- Ajoutez "Incoterms 2020" pour que la version soit corrigée.
+- Ajoutez « Incoterms 2020 » pour que la version soit corrigée.
 - Nommer le lieu : un port pour FOB et CIF, un point nommé pour DAP et DDP.
 - Indiquez qui est l’importateur officiel lors de l’utilisation du DDP.
 
@@ -189,65 +189,65 @@ Faites correspondre les termes au contrat et à la facture. Une inadéquation en
 ## Foire aux questions
 
 <details>
-<summary><strong>1. Les Incoterms déterminent-ils qui paie les droits d'importation ?</strong></summary>
+<summary><strong>1. Les Incoterms déterminent-ils qui paie les droits d’importation ?</strong></summary>
 
-Pas toujours. Sous EXW, FOB, CIF et DAP, l'acheteur paie les droits d'importation et dédouane. Seul DDP rend le vendeur responsable du dédouanement et des droits d'importation. L'Incoterm définit qui s'en occupe ; le taux provient toujours de votre code HS.
+Pas toujours. Sous EXW, FOB, CIF et DAP, l’acheteur paie les droits d’importation et dédouane. Seul DDP rend le vendeur responsable du dédouanement et des droits d’importation. L’Incoterm définit qui s’en occupe ; le taux provient toujours de votre code SH.
 
 </details>
 
 <details>
 <summary><strong>2. Quel Incoterm convient le mieux aux pièces automobiles importées de Chine ?</strong></summary>
 
-Pour le fret maritime, FOB est la valeur par défaut courante car le fournisseur gère le dédouanement à l'exportation tandis que vous contrôlez le fret principal. Si vous souhaitez un prix au débarquement unique, le DDP fonctionne, mais en 2026, vous devez vérifier que le transitaire a correctement fixé le prix du droit actuel.
+Pour le fret maritime, FOB est la valeur par défaut courante car le fournisseur gère le dédouanement à l’exportation tandis que vous contrôlez le fret principal. Si vous souhaitez un prix au débarquement, le DDP fonctionne, mais en 2026, vous devez vérifier que le transitaire a correctement fixé le prix des droits actuels.
 
 </details>
 
 <details>
-<summary><strong>3. Quelle est la différence entre FOB et CIF ?</strong></summary>
+<summary><strong>3. Quelle est la différence entre FOB et CIF ?</strong></summary>
 
-Les deux transfèrent le risque lorsque les marchandises sont chargées sur le navire. Sous FOB, vous réservez et payez le fret maritime ; sous CIF, le vendeur le fait. CIF n'inclut qu'une assurance de fret minimale, les clauses de l'Institut C, de sorte que de nombreux acheteurs ajoutent encore une couverture.
+Les deux transfèrent le risque lorsque les marchandises sont chargées sur le navire. Sous FOB, vous réservez et payez le fret maritime ; sous CIF, c’est le vendeur qui le fait. CIF n’inclut qu’une assurance de fret minimale, les clauses de l’Institut C, donc de nombreux acheteurs ajoutent encore une couverture.
 
 </details>
 
 <details>
 <summary><strong>4. Pourquoi les fournisseurs recommandent-ils EXW ?</strong></summary>
 
-EXW donne le prix du produit le plus bas car le vendeur exclut toute logistique. Le problème est qu’un acheteur étranger ne peut souvent pas déposer une autorisation d’exportation en Chine. FCA est généralement un choix plus propre pour les expéditions par conteneurs ou par avion.
+EXW donne le prix de produit le plus bas parce que le vendeur exclut toute logistique. Le problème est qu’un acheteur étranger ne peut souvent pas déposer une autorisation d’exportation en Chine. FCA est généralement un choix plus propre pour les expéditions par conteneurs ou par avion.
 
 </details>
 
 <details>
-<summary><strong>5. Quelle est la différence entre DAP et DDP ?</strong></summary>
+<summary><strong>5. Quelle est la différence entre DAP et DDP ?</strong></summary>
 
-Sous DAP, le vendeur livre à votre destination mais vous dédouanez et payez les droits. Dans le cadre du DDP, le vendeur dédouane et paie les droits. DDP semble plus simple, mais vous devez confirmer que le calcul des droits du vendeur est à jour.
-
-</details>
-
-<details>
-<summary><strong>6. Le DDP est-il sûr pour les importations de pièces automobiles américaines en 2026 ?</strong></summary>
-
-C’est possible, mais les règles ont changé. Le traitement en franchise de droits de minimis a été suspendu et un nouveau droit de 12,5 % au titre de l'article 301 est entré en vigueur le 24 juillet 2026. Demandez le code HTS exact et le montant des droits par écrit avant d'accepter un prix DDP.
+Sous DAP, le vendeur livre à votre destination mais vous dédouanez et payez les droits. Sous DDP, le vendeur dédouane et paie les droits. DDP semble plus simple, mais vous devez confirmer que le calcul des droits du vendeur est à jour.
 
 </details>
 
 <details>
-<summary><strong>7. Qui est l'importateur officiel sous DDP ?</strong></summary>
+<summary><strong>6. Le DDP est-il sans danger pour les importations américaines de pièces automobiles en 2026 ?</strong></summary>
 
-Cela dépend de la manière dont l'envoi est organisé. Dans de nombreux accords DDP, le transitaire ou le vendeur utilise sa propre caution et importe en votre nom. Confirmez qui signe l'entrée, car cette partie assume la responsabilité de conformité.
-
-</details>
-
-<details>
-<summary><strong>8. Dois-je ajouter une assurance cargo sous CIF ou DAP ?</strong></summary>
-
-Le CIF n'oblige le vendeur qu'à une couverture minimale. DAP n’impose aucune obligation d’assurance au vendeur. Dans les deux cas, vérifiez vous-même la politique. L'assurance coûte environ 0,3 à 0,5 % de la valeur déclarée.
+C’est possible, mais les règles ont changé. Le traitement en franchise de droits de minimis a été suspendu et un nouveau droit de 12,5 % au titre de l’article 301 est entré en vigueur le 24 juillet 2026. Demandez le code HTS exact et le montant des droits par écrit avant d’accepter un prix DDP.
 
 </details>
 
 <details>
-<summary><strong>9. Que dois-je écrire sur le bon de commande pour éviter un litige Incoterm ?</strong></summary>
+<summary><strong>7. Qui est l’importateur officiel sous DDP ?</strong></summary>
 
-Nommez la règle, la version et le lieu nommé exact : par exemple, FOB Ningbo, Incoterms 2020. Un terme sans port ou lieu nommé est ambigu, notamment pour DAP et DDP.
+Cela dépend de la manière dont l’expédition est organisée. Dans de nombreux accords DDP, le transitaire ou le vendeur utilise sa propre caution et importe en votre nom. Confirmez qui signe l’entrée, car cette partie assume la responsabilité de conformité.
+
+</details>
+
+<details>
+<summary><strong>8. Dois-je ajouter une assurance cargo sous CIF ou DAP ?</strong></summary>
+
+CIF n’oblige le vendeur qu’à une couverture minimale. DAP n’impose aucune obligation d’assurance au vendeur. Dans les deux cas, vérifiez vous-même la police. L’assurance coûte environ 0,3 à 0,5 % de la valeur déclarée.
+
+</details>
+
+<details>
+<summary><strong>9. Que dois-je écrire sur le bon de commande pour éviter un litige Incoterm ?</strong></summary>
+
+Nommez la règle, la version et le lieu nommé exact : par exemple, FOB Ningbo, Incoterms 2020. Un terme sans port ou lieu nommé est ambigu, notamment pour DAP et DDP.
 
 </details>
 
