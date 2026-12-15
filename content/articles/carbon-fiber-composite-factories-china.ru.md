@@ -1,7 +1,7 @@
 ---
-title: "Как найти надежные заводы по производству композитных материалов из углеродного волокна для автозапчастей в Китае"
-description: "Сравните торговцев углеродной тканью, мастерские ручной укладки и автоклавные фабрики в Китае. Узнайте, какой процесс подходит именно вам, какие записи запрашивать и как проверить реальные возможности."
-lead: "Сравните торговцев углеродной тканью, мастерские ручной укладки и автоклавные фабрики в Китае. Узнайте, какой процесс подходит именно вам, какие записи запрашивать и как проверить реальные возможности."
+title: "Заводы карбоновых композитов в Китае: как выбрать"
+description: "Как найти надёжный завод карбоновых композитов в Китае: поставщик материалов, мастерская ручной укладки или автоклав. MOQ, сроки образцов и стоимость оснастки."
+lead: "Поставщик ткани, мастерская и автоклавный завод продают разные вещи, хотя все говорят «карбон». Выбор начинается с того, что именно вы покупаете."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Основы поиска автозапчастей в Китае"
@@ -11,26 +11,26 @@ date: "2026-12-11"
 draft: false
 faqs:
   - q: "В чем разница между поставщиком углеродной ткани и заводом по производству композитных материалов из углеродного волокна?"
-    a: "«Поставщик углеродной ткани продает ткань или препрег по метрам. У него нет команды по укладке, форм и оборудования для отверждения. Завод по производству композитов берет ваш чертеж, изготавливает или владеет формой, укладывает материал, отверждает его и проверяет деталь. Вы можете купить ткань у продавца, но не можете заказать у него готовый капюшон»."
+    a: "Поставщик углеродной ткани продает ткань или препрег по метрам. У него нет команды по укладке, форм и оборудования для отверждения. Завод по производству композитов берет ваш чертеж, изготавливает или владеет формой, укладывает материал, обрабатывает его и проверяет деталь. Вы можете купить ткань у торговца, но не можете заказать у него готовый капюшон."
   - q: "Как узнать, использует ли поставщик автоклав?"
     a: "Попросите видео сосуда с открытой дверцей, схему отверждения вашей партии и паспортную табличку машины. Автоклаву необходим сосуд под давлением, вакуумная система и контролируемый контур охлаждения. Цех, в котором есть только печь или вакуумный мешок, не может производить детали из препрега, отверждаемые в автоклаве."
   - q: "Нужно ли мне автоклавное углеродное волокно для вторичного рынка автозапчастей?"
     a: "Не для каждой части. Крышка зеркала или панель внутренней отделки могут быть получены путем хорошей влажной укладки в вакуумном пакете. Используйте препрег для автоклавной обработки для несущих деталей, колес, рычагов подвески и всего, что подвергается ударным или усталостным нагрузкам. Сопоставьте процесс с работой, и вы перестанете платить за силу, которую никогда не используете."
   - q: "Какие сертификаты должен иметь завод автозапчастей из углеродного волокна?"
-    a: "ISO 9001 является базовым. IATF 16949 имеет значение для деталей, поставляемых для программ транспортных средств. Запросите область действия сертификата и проверьте ее на сайте органа, выдавшего сертификат. Также запросите сертификаты на материалы, записи об отверждении и отчеты об испытаниях. Сертификат на стене никогда не доказывает, что деталь была изготовлена ​​по спецификациям."
+    a: "ISO 9001 является базовым. IATF 16949 имеет значение для деталей, поставляемых для программ транспортных средств. Запросите область действия сертификата и проверьте ее на сайте органа, выдавшего сертификат. Также запросите сертификаты на материалы, записи об отверждении и отчеты об испытаниях. Сертификат на стене никогда не доказывает, что деталь была изготовлена по спецификациям."
   - q: "Какие протоколы испытаний мне следует запросить?"
     a: "Запросите данные по растяжению ASTM D3039, данные по изгибу ASTM D7264 или ISO 14125, межламинарному сдвигу ASTM D2344 и ASTM D3171 для определения объемного содержания волокон. Требуйте метод, количество образцов и исходные значения. Единая цифра без метода – это маркетинг, а не доказательство."
   - q: "Почему две цены на одну и ту же углеродную часть так сильно различаются?"
     a: "Обычно процесс, система смолы, количество слоев, принадлежность пресс-формы и объем проверки различаются. Одним из предложений может быть мокрая укладка на скопированной форме без испытаний. Другой может быть препрегом в 3D-сканере с записью отверждения. Сравните эти пять строк, прежде чем сравнивать цену."
   - q: "Как распознать торговую компанию, выдающую себя за фабрику?"
-    a: "Check the business license on gsxt.gov.cn and look for manufacturing in the scope. Ask for a live walk from the gate to the layup room. Спросите, какие шаги они делают самостоятельно. A trader often answers with a catalog and a price list instead of machine names and batch records."
-  - q: "Каков реалистичный минимальный заказ и время выполнения заказных карбоновых автозапчастей?"
-    a: "For a part with an existing mold, 10 to 50 pieces is common and samples can ship in one to three weeks. A new tool adds roughly three to six weeks and a tooling fee. Production runs of 100 to 500 pieces usually take four to eight weeks after sample approval. Относитесь к ним как к диапазонам планирования, а не как к обещаниям."
+    a: "Проверьте бизнес-лицензию на gsxt.gov.cn и убедитесь, что в перечне видов деятельности есть производство. Попросите пройти в прямом эфире от ворот до помещения укладки. Узнайте, какие шаги компания выполняет сама. Трейдер обычно отвечает каталогом и прайс-листом вместо названий станков и записей партий."
+  - q: "Каков реалистичный минимальный заказ и срок поставки заказных карбоновых автозапчастей?"
+    a: "Для детали с готовой формой обычно берут от 10 до 50 штук, а образцы отправляют за одну–три недели. Новая оснастка добавляет примерно три–шесть недель и плату за инструмент. Партии от 100 до 500 штук обычно занимают четыре–восемь недель после утверждения образца. Считайте это диапазонами планирования, а не обещаниями."
 ---
 
 ---
 
-Чтобы найти надежные заводы по производству композитных материалов из углеродного волокна в Китае, нужно нечто большее, чем просто поиск по платформе. Три разных предприятия используют одну и ту же фразу. Карбоновую ткань продают пометрами. Ткань укладывают вручную. Один управляет препрегом, формами и автоклавом с протоколами партий. Они цитируют одинаковые детали по очень разным ценам, и только один может доказать, что они сделали. В этом руководстве показано, как их разделить и что спрашивать.
+Чтобы найти надежные заводы по производству композитных материалов из углеродного волокна в Китае, нужно нечто большее, чем просто поиск по платформе. Три разных предприятия используют одну и ту же фразу. Карбоновую ткань продают пометрами. Ткань укладывают вручную. Один управляет препрегом, формами и автоклавом с протоколами партий. Они указывают цену одинаковые детали по очень разным ценам, и только один может доказать, что они сделали. В этом руководстве показано, как их разделить и что спрашивать.
 
 ## Начните с детали, а не с поставщика
 
@@ -44,7 +44,7 @@ faqs:
 
 Представьте себе покупателя, который отправил один запрос цен на капот, спойлер и внутреннюю отделку. Он попросил сухой уголь для всех трех. Один завод указал плату за оснастку за деталь. Другой указал низкую цену и отсутствие данных о лечении. Ни один ответ не помог. Он разделил его на три труса. Ответы стали сопоставимыми через неделю.
 
-Separate appearance parts from semi-structural parts from safety parts. Our [руководство по поиску поставщиков](https://pepveri.com/ru/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/find-reliable-auto-parts-suppliers/) covers the wider search.
+Разделяйте косметические детали, полусиловые и детали безопасности. Наше [руководство по поиску поставщиков](https://pepveri.com/ru/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/find-reliable-auto-parts-suppliers/) охватывает более широкий поиск.
 
 ## Три типа поставщиков углеродного волокна в Китае
 
@@ -68,11 +68,12 @@ Separate appearance parts from semi-structural parts from safety parts. Our [р�
 
 Вы получаете постоянный объем волокна, низкое содержание пустот и проверяемые записи. Вы платите больше за инструменты и время цикла. Что касается деталей безопасности, эта стоимость покупает доказательства. Это заводы по производству композитных материалов из углеродного волокна в Китае, которые поддерживают программы оригинального оборудования.
 
-| Cyfrowe forzatore | О quello che vendi | Процесс контроля | Ментальный | Найлепше выкорзистание | Директор Риско |
-|---|---|---|---|---|---|
-| Материал | Tecido, vorimprägniert, reboque | Einige Echtheitszertifikate | 50 м от Плуца | Программа Хауптматериал | Это не так просто, но проблемы с риском |
-| Руководство по использованию системы организации | Акабадские косметические средства | Abilità nel lavoro, nel forno или nel sacco | 1 за 50 пецци | Aparar, cobrir, montrer des pièces | Вариация смолы и вацио |
-| Фабрика самоходов | Пецци компости прогеттати | Кураториумсграфикен, Лоценрегистр, Ходен | Да 50 за 500 пецци | Роды, pezzi strutturali и OE | Хауптвервальтер и Айнгангсберайх |
+
+| Тип поставщика | Что продаёт | Контроль процесса | Типичный MOQ | Лучшее применение | Главный риск |
+| --- | --- | --- | --- | --- | --- |
+| Поставщик материалов | Ткань, препрег, жгут | Только сертификат на партию | От 50 м | Программы по сырью | Не делает готовые детали |
+| Мастерская ручной укладки | Готовые косметические детали | Навык рабочего, печь или вакуумный пакет | От 1 до 50 шт. | Отделка, крышки, шоу-экземпляры | Разброс смолы и пустот |
+| Автоклавный завод | Инженерные композитные детали | Кривые отверждения, записи партий, испытания | От 50 до 500 шт. | Диски, силовые и оригинальные детали | Выше цена и срок поставки |
 
 Используйте эту таблицу в качестве первого фильтра. Затем проверьте утверждение. [Руководство для заводов, торговцев, дистрибьюторов и оптовиков](https://pepveri.com/ru/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/) охватывает ту же проблему на более широком рынке запчастей.
 
@@ -96,7 +97,7 @@ Separate appearance parts from semi-structural parts from safety parts. Our [р�
 
 Запросите бизнес-лицензию и ее 18-значный код. Проверьте это на gsxt.gov.cn. Объем работ должен включать производство. Затем сравните лицензионное имя с банком-бенефициаром. Несоответствие требует письменного объяснения.
 
-For the full check, read [как проверить поставщиков перед оптовыми заказами](https://pepveri.com/ru/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/).
+Для полной проверки прочитайте [как проверить поставщиков перед оптовыми заказами](https://pepveri.com/ru/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/).
 
 ## Когда мастер-класс по ручной укладке — правильный выбор
 
@@ -146,7 +147,7 @@ For the full check, read [как проверить поставщиков пе�
 
 Хорошая фабрика подвергает сомнению ваш рисунок. Это указывает на острый внутренний радиус, в котором задерживается смола, или на вставку, для которой требуется формованная бобышка.
 
-A seller who answers every question with "no problem" is taking an order, not engineering your part. Our [руководство по источникам данных](https://pepveri.com/ru/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-export-data-trends/) adds market context.
+Продавец, который отвечает на любой вопрос «без проблем», принимает заказ, а не проектирует вашу деталь. Наше [руководство по источникам данных](https://pepveri.com/ru/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-export-data-trends/) добавляет рыночный контекст.
 
 ## Документы, которые необходимо запросить перед оплатой
 
@@ -175,19 +176,19 @@ A seller who answers every question with "no problem" is taking an order, not en
 - **ASTM D2344** — прочность на межламинарный сдвиг
 - **ASTM D3171** — объемное содержание волокон, часто от 55 до 65 процентов в деталях препрега.
 
-Ask how many specimens they tested and who ran the test. Запрашивайте необработанные значения, а не просто среднее значение. Повторное тестирование третьей стороной разрешает спор.
+Спросите, сколько образцов они испытали и кто проводил испытание. Запрашивайте необработанные значения, а не только среднее. Повторное тестирование третьей стороной разрешает спор.
 
-Watch for dry fiber numbers sold as laminate numbers. A supplier may quote 5,800 MPa from a fiber datasheet. Затвердевший ламинат не достигнет такого показателя. If they cannot explain the basis, the number is decoration.
+Следите, чтобы характеристики сухого волокна не выдавали за характеристики ламината. Поставщик может указать 5 800 МПа из паспорта волокна. Затвердевший ламинат не достигнет такого показателя. Если он не может объяснить основу цифры, она нужна только для украшения презентации.
 
 ### Используйте сценарий сбоя, чтобы проверить ответ
 
 Задайте этот вопрос в запросе цен: «Капот расслаивается после шести месяцев пребывания в жарком климате. Какой рекорд вы бы поставили первым?»
 
-A strong factory names the material lot, the cure chart and the surface prep record. Слабый предлагает еще один капюшон. В ответе рассказывается, как они обрабатывают претензии. See [Объяснение качества китайских автозапчастей](https://pepveri.com/ru/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/).
+Сильный завод назовёт партию материала, кривую отверждения и запись о подготовке поверхности. Слабый предложит ещё один капот. В ответе важно, как они работают с претензиями. См. [уровни качества неоригинальных автозапчастей](https://pepveri.com/ru/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/).
 
-## Красные флажки в цитатах из углеродного волокна
+## Красные флажки в ценовое предложениех из углеродного волокна
 
-У плохой цитаты есть форма. Научитесь его читать.
+У плохой ценовые предложения есть форма. Научитесь его читать.
 
 Хорошие заводы по производству композитных материалов из углеродного волокна в Китае оценивают процесс, а не обещания.
 
@@ -200,17 +201,18 @@ A strong factory names the material lot, the cure chart and the surface prep rec
 - **Цена намного ниже поля ** — обычно более тонкая укладка или меньше слоев
 - **Давление оплатить личный счет** — завершить разговор
 
-One buyer compared five quotes for a carbon trunk lid. Четыре из них стоили от 260 до 340 долларов. Пятый стоил 120 долларов. That quote used a fiberglass skin with a carbon print. Задний край выдал это. У такого большого ценового разрыва есть причина.
+Один покупатель сравнил пять ценовых предложений на карбоновую крышку багажника. Четыре составляли от 260 до 340 долларов, пятое — 120 долларов. В последнем случае была стекловолоконная основа с карбоновой печатью. Задняя кромка выдала подделку. У такого разрыва в цене всегда есть причина.
 
-## Стоимость, минимальный заказ и время выполнения по типу поставщика
+## Стоимость, минимальный заказ и срок поставки по типу поставщика
 
 Считайте их диапазонами планирования. Ваш рисунок и объем сдвинут их.
 
-| Cyfrowe forzatore | Ментальный | Prazo de entrega da amostra | Prazo de Production | Opiekun ferramentów | Gerador de custos |
-|---|---|---|---|---|---|
-| Материал | 50 м от Плуца | Śr | semestr 1 i 3 | Ненхума | Grau et Peso aus Faser |
-| Руководство по использованию системы организации | 1 за 50 пецци | семестр 1 и 2 | Даль 2 и 4 семестра | Байшо | Руда лаворо |
-| Фабрика самоходов | Да 50 за 500 пецци | Даль 2 и 4 семестра | Даль 4 all'8 семестр | Альтернативный вариант | Tempo der Rad- und Klettersteige |
+
+| Тип поставщика | Типичный MOQ | Срок поставки образца | Срок поставки партии | Стоимость оснастки | Что двигает цену |
+| --- | --- | --- | --- | --- | --- |
+| Поставщик материалов | От 50 м | Дни | От 1 до 3 недель | Нет | Марка волокна и его плотность |
+| Мастерская ручной укладки | От 1 до 50 шт. | 1–2 недели | 2–4 недели | Низкая | Трудозатраты |
+| Автоклавный завод | От 50 до 500 шт. | 2–4 недели | 4–8 недель | Высокая | Время цикла и оснастка |
 
 Инструментальная обработка доминирует в первом порядке. 3D-сканирование и инструмент занимают недели, прежде чем появится первая деталь. Спросите, кому принадлежит форма и где она находится между заказами. Пропишите это в договоре. Данные о стоимости см. в [Минимальный заказ автозапчастей, сроки выполнения заказа и цены](https://pepveri.com/ru/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/).
 
@@ -232,7 +234,7 @@ One buyer compared five quotes for a carbon trunk lid. Четыре из них 
 
 - **Platforms** — отфильтруйте подтвержденный статус и срок владения, а затем проверьте независимо. [Руководство по Alibaba и 1688](https://pepveri.com/ru/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/sourcing-auto-parts-alibaba-1688/) расшифровывает каждый значок.
 - **Clusters** — Гуандун для вторичного рынка запасных частей и инструментов, Цзянсу и Чжэцзян для промышленных композитов и программ оригинального оборудования.
-- **Shows** — Automechanika Shanghai и CIAPE разместили на стенде инженерно-технический персонал.
+− **Выставки** — Automechanika Shanghai и CIAPE разместили на стенде инженерно-технический персонал.
 - **Referrals** — спросите поставщика смол, какие производители покупают их материал.
 - **Рыночные данные** — отслеживайте спрос, прежде чем использовать тот или иной инструмент. См. [Данные и тенденции экспорта автозапчастей в Китай](https://pepveri.com/ru/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-export-data-trends/).
 
@@ -293,15 +295,15 @@ ISO 9001 является базовым. IATF 16949 имеет значение
 <details>
 <summary>Отвечать</summary>
 
-Check the business license on gsxt.gov.cn and look for manufacturing in the scope. Ask for a live walk from the gate to the layup room. Спросите, какие шаги они делают самостоятельно. A trader often answers with a catalog and a price list instead of machine names and batch records.
+Проверьте бизнес-лицензию на gsxt.gov.cn и убедитесь, что в перечне видов деятельности есть производство. Попросите пройти в прямом эфире от ворот до помещения укладки. Узнайте, какие шаги компания выполняет сама. Трейдер обычно отвечает каталогом и прайс-листом вместо названий станков и записей партий.
 </details>
 
-**8. Каков реалистичный минимальный заказ и время выполнения заказных карбоновых автозапчастей?**
+**8. Каков реалистичный минимальный заказ и срок поставки заказных карбоновых автозапчастей?**
 
 <details>
 <summary>Отвечать</summary>
 
-For a part with an existing mold, 10 to 50 pieces is common and samples can ship in one to three weeks. A new tool adds roughly three to six weeks and a tooling fee. Production runs of 100 to 500 pieces usually take four to eight weeks after sample approval. Относитесь к ним как к диапазонам планирования, а не как к обещаниям.
+Для детали с готовой формой обычно берут от 10 до 50 штук, а образцы отправляют за одну–три недели. Новая оснастка добавляет примерно три–шесть недель и плату за инструмент. Партии от 100 до 500 штук обычно занимают четыре–восемь недель после утверждения образца. Считайте это диапазонами планирования, а не обещаниями.
 </details>
 
 ## Связанные ресурсы
@@ -311,7 +313,7 @@ For a part with an existing mold, 10 to 50 pieces is common and samples can ship
 - [Инкотермс для импорта автозапчастей: EXW, FOB, CIF, DAP и DDP](https://pepveri.com/ru/resources/sourcing-considerations/incoterms-landed-cost-payment/incoterms-for-auto-parts-import/) — EXW, FOB, CIF, DAP и DDP для импорта автозапчастей.
 - [Покупка автозапчастей для электромобилей из Китая: соблюдение требований, доставка и установка](https://pepveri.com/ru/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/) — тот же метод, основанный на доказательствах, для композитов для электромобилей.
 - [Рабочий процесс разработки продуктов для автозапчастей из углеродного волокна: 3D-сканирование, пресс-форма, укладка, отверждение](https://pepveri.com/ru/resources/sourcing-considerations/product-development-customization/carbon-fiber-auto-parts-product-development-workflow/) — рабочий процесс, который работает в реальном магазине композитов.
-- [Оснастка для автозапчастей и изготовление пресс-форм в Китае: риски, время выполнения заказа и право собственности](https://pepveri.com/ru/resources/sourcing-considerations/product-development-customization/auto-parts-tooling-mold-making-china/) — владение пресс-формой в производстве композитных инструментов.
+- [Оснастка для автозапчастей и изготовление пресс-форм в Китае: риски, срок поставки и право собственности](https://pepveri.com/ru/resources/sourcing-considerations/product-development-customization/auto-parts-tooling-mold-making-china/) — владение пресс-формой в производстве композитных инструментов.
 - [Разработка и кастомизация автозапчастей из Китая: Полный рабочий процесс](https://pepveri.com/ru/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/) — разработка в комплексной категории.
 - [Прослеживаемость материала из углеродного волокна: от партии волокна до готовой детали](https://pepveri.com/ru/resources/sourcing-considerations/supplier-verification-factory-audit/carbon-fiber-material-traceability/) — отслеживание партии от волокна до детали.
 - [Рейтинг и управление поставщиками автозапчастей после аудита: Стратегия AVL](https://pepveri.com/ru/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/) — ранжирование и управление поставщиками после аудита.
@@ -323,16 +325,16 @@ For a part with an existing mold, 10 to 50 pieces is common and samples can ship
 - [Автозапчасти, обработанные на станках с ЧПУ: закупки из Китая](https://pepveri.com/ru/resources/auto-parts-sourcing-basics/auto-parts-terms/cnc-machined-auto-parts-sourcing-china/) — механическая обработка как второстепенная операция.
 - [Покупка автозапчастей из Китая: уровни качества и ошибки](https://pepveri.com/ru/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/) — назовите класс перед покупкой.
 - [Что такое номер детали оригинального оборудования и как его использовать при поиске поставщиков в Китае](https://pepveri.com/ru/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-part-number-sourcing-auto-parts-china/) — найдите и используйте правильную ссылку.
-- [Описание OE, OEM, VIN, оригинальных и послепродажных автозапчастей](https://pepveri.com/ru/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-oem-vin-genuine-aftermarket-parts-difference/) — расшифровывайте этикетки, которые путают покупатели.
+- [Описание OE, OEM, VIN, оригинальных и неоригинальных автозапчастей](https://pepveri.com/ru/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-oem-vin-genuine-aftermarket-parts-difference/) — расшифровывайте этикетки, которые путают покупатели.
 
-- [Как найти надежных поставщиков автозапчастей в Китае](https://pepveri.com/ru/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/find-reliable-auto-parts-suppliers/) — the full discovery and vetting sequence.
-- [Проверьте китайских поставщиков автозапчастей перед оптовыми заказами.](https://pepveri.com/ru/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) — PPAP, Cpk and payment milestones.
+- [Как найти надёжных поставщиков автозапчастей в Китае](https://pepveri.com/ru/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/find-reliable-auto-parts-suppliers/) — полный порядок поиска и проверки.
+- [Проверьте китайских поставщиков автозапчастей перед оптовыми заказами](https://pepveri.com/ru/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) — PPAP, Cpk и этапы оплаты.
 - [Различия фабрики, торговца, дистрибьютора и оптовика](https://pepveri.com/ru/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/) — какой тип поставщика подходит вашему заказу.
-- [Сравнение каналов поставок автозапчастей в Китае](https://pepveri.com/ru/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-sourcing-channels/) — where each channel works best.
-- [Поиск автозапчастей на Alibaba и 1688.](https://pepveri.com/ru/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/sourcing-auto-parts-alibaba-1688/) — platform tools and limits.
-- [Выставки и рекомендации по продаже автозапчастей](https://pepveri.com/ru/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/auto-parts-trade-shows-referrals/) — the 24 to 48 hour lead check.
-- [Зачем работать с агентом по поиску автозапчастей в Китае](https://pepveri.com/ru/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) — local verification and fees.
-- [Данные и тенденции экспорта автозапчастей из Китая](https://pepveri.com/ru/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-export-data-trends/) — demand signals by category.
+- [Сравнение каналов поставок автозапчастей в Китае](https://pepveri.com/ru/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-sourcing-channels/) — где каждый канал работает лучше.
+- [Поиск автозапчастей на Alibaba и 1688](https://pepveri.com/ru/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/sourcing-auto-parts-alibaba-1688/) — инструменты платформ и их ограничения.
+- [Выставки автозапчастей в Китае](https://pepveri.com/ru/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/auto-parts-trade-shows-referrals/) — проверка поставщика за 24–48 часов.
+- [Зачем работать с агентом по закупкам автозапчастей в Китае](https://pepveri.com/ru/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) — локальная проверка и комиссии.
+- [Данные и тенденции экспорта автозапчастей из Китая](https://pepveri.com/ru/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-export-data-trends/) — сигналы спроса по категориям.
 - [Сертификаты автозапчастей: IATF 16949, DOT и E-Mark](https://pepveri.com/ru/resources/sourcing-considerations/supplier-verification-factory-audit/auto-parts-compliance-certifications/) — сертификаты по рынкам.
 - [Объяснение качества китайских автозапчастей](https://pepveri.com/ru/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/) — как протестировать поставщика.
 - [Минимальный заказ автозапчастей, сроки выполнения и цены](https://pepveri.com/ru/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/) — драйверы объема и цены.

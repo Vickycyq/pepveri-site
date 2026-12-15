@@ -1,7 +1,7 @@
 ---
-title: "Данные и тенденции экспорта автозапчастей в Китай: что следует знать покупателям (2026 г.)"
-description: "Данные об экспорте автозапчастей из Китая расшифрованы для покупателей. Объяснены три определения данных, разбивка по категориям, рост электромобилей, тарифы и смена пунктов назначения — и показано, что каждая тенденция означает для поиска поставщиков."
-lead: "Данные об экспорте автозапчастей из Китая расшифрованы для покупателей. Объяснены три определения данных, разбивка по категориям, рост электромобилей, тарифы и смена пунктов назначения — и показано, что каждая тенденция означает для поиска поставщиков."
+title: "Экспорт автозапчастей из Китая: цифры 2026"
+description: "Экспорт автозапчастей из Китая в цифрах: $95 млрд по широкой базе, HS 8708, структуру поставок и доли провинций. Что это меняет для покупателя."
+lead: "Цифры статики помогают понять, где находится реальный объём, а где — маркетинг. Мы свели данные таможни и отраслевых источников в одну картину."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Основы поиска автозапчастей в Китае"
@@ -11,13 +11,13 @@ date: "2026-12-11"
 draft: false
 faqs:
   - q: "Сколько Китай экспортировал автозапчастей в 2025 году?"
-    a: "Это зависит от определения. Broad auto parts exports reached about $95.1 billion, up 2.4% according to CAAM data from customs. The narrower \"traditional auto parts\" figure was $95.7 billion, up 2.6%. The HS 8708 category came in at $59.1 billion, up 4.07%. Разрыв – это статистический масштаб, а не ошибка."
+    a: "Это зависит от определения. Широкий экспорт автозапчастей достиг около $95,1 млрд, +2,4% по данным CAAM на основе таможенной статистики. Более узкая категория «традиционные автозапчасти» — $95,7 млрд, +2,6%. Группа HS 8708 составила $59,1 млрд, +4,07%. Разрыв объясняется масштабом статистики, а не ошибкой."
   - q: "Почему показатели экспорта автозапчастей в Китай так сильно различаются?"
-    a: "Потому что источники используют разные границы. A broad definition includes tires, glass and batteries. Узкий учитывает только детали HS 8708. Neither is wrong, but they cannot be added together. Always check which definition a number uses before you compare it."
+    a: "Потому что источники используют разные границы. Широкое определение включает шины, стекло и аккумуляторы. Узкое учитывает только детали HS 8708. Оба верны, но их нельзя складывать. Всегда проверяйте, какое определение стоит за цифрой, прежде чем сравнивать."
   - q: "Экспорт автозапчастей растет или замедляется?"
-    a: "И то, и другое, в зависимости от категории. Traditional parts grew 2-4% in 2025, after double-digit growth earlier. In 2026 the pace recovered to about 8% in the first eight months. Медленные категории являются зрелыми; the fast ones are new energy and smart components."
+    a: "И то, и другое, в зависимости от категории. Традиционные детали выросли на 2–4% в 2025 году после двузначного роста в предыдущие годы. В 2026 году темп восстановился до примерно 8% за первые восемь месяцев. Медленные категории зрелые; быстрые — новые источники энергии и интеллектуальные компоненты."
   - q: "Какие автозапчасти Китай экспортирует больше всего?"
-    a: "Body parts led at about $10 billion in 2025, followed by braking systems at $8.1 billion and wheel systems at $7 billion. Шины были основной категорией с стоимостью 19,2 миллиарда долларов. Key parts made up 46.4% of traditional parts exports."
+    a: "Кузовные детали лидировали с примерно $10 млрд в 2025 году, затем тормозные системы — $8,1 млрд и колёсные системы — $7 млрд. Шины были крупнейшей категорией на $19,2 млрд. Ключевые детали составили 46,4% экспорта традиционных запчастей."
   - q: "Как компоненты электромобилей меняют структуру экспорта Китая?"
     a: "В 2025 году объем продаж запчастей для автомобилей на новых источниках энергии вырос примерно на 58,6%, а интеллектуальных компонентов - на 72,4%, что намного превышает объем традиционных запчастей. Экспорт литий-ионных аккумуляторов достиг $76,7 млрд, а силовых батарей — $47,6 млрд, что составляет почти 70% доли мирового рынка."
   - q: "Как пошлины США повлияли на экспорт автозапчастей в Китай?"
@@ -40,11 +40,12 @@ faqs:
 
 В 2025 году вы увидите три разных показателя экспорта автозапчастей из Китая:
 
-| Czcionka | Sortowanie danych 2025 | Crescimento | O che conta |
-|---|---|---|---|
-| CAAM/alfândega (ampli) | 95,1 miliardów dolarów amerykańskich | +2,4% | Prodotto dell'industria automobilistica, definicja ausführliche |
-| Les alfandegárias tradizionali | 95,7 miliardów dolarów amerykańskich | +2,6% | Autopeças tradicionais, escopo aduaneiro |
-| HS 8708 (estremo) | 59,1 miliardów dolarów amerykańskich | +4,07% | 15 kodyków na ces Ziffern: Sob 8708 |
+
+| Источник | Данные за 2025 год | Рост | Что учитывается |
+| --- | --- | --- | --- |
+| CAAM / таможня (широкое определение) | $95,1 млрд | +2,4% | Продукция автозапчастей, широкое определение |
+| Таможня, традиционные запчасти | $95,7 млрд | +2,6% | Традиционные автозапчасти в таможенном охвате |
+| HS 8708 (узкое определение) | $59,1 млрд | +4,07% | 15 шестизначных кодов в группе 8708 |
 
 Разрыв не является ошибкой. Это граница. В широкое определение входят шины, стекла и аккумуляторы. Узкая область применения HS 8708 охватывает определенный набор деталей и аксессуаров автомобиля. Одна отраслевая организация оценивает стоимость традиционных деталей в 95,73 миллиарда долларов. Торговая палата, использующая HS 8708, сообщает о $59,05 млрд. Оба верны в отношении того, что они измеряют.
 
@@ -76,31 +77,32 @@ faqs:
 
 Вот контраст, который объясняет весь рынок. В 2025 году общий экспорт автомобилей вырос на 21,4% до 142,44 миллиарда долларов. Автозапчасти подорожали примерно на 2,4%. В начале 2026 года экспорт автомобилей вырос более чем на 50%, тогда как объем запасных частей оставался однозначным.
 
-Причина в типе спроса. Экспорт автозапчастей в основном обслуживает рынок послепродажного обслуживания — ремонт и техническое обслуживание на рынках с большим существующим автопарком. Этот спрос является жестким, и его трудно быстро вырастить. Экспорт транспортных средств гонится за новыми покупками и переходом на электромобили, где рост является взрывным.
+Причина в типе спроса. Экспорт автозапчастей в основном обслуживает рынок неоригинальных запчастей — ремонт и техническое обслуживание на рынках с большим существующим автопарком. Этот спрос является жестким, и его трудно быстро вырастить. Экспорт транспортных средств гонится за новыми покупками и переходом на электромобили, где рост является взрывным.
 
-For a buyer, this is good news. Aftermarket supply is stable. It does not swing wildly with consumer trends. Our [руководство по оптовым рынкам](https://pepveri.com/ru/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-wholesale-markets-guide/) shows how that aftermarket reaches buyers.
+Для покупателя это хорошая новость: предложение на вторичном рынке стабильно и не зависит от всплесков потребительского спроса. Наше [руководство по оптовым рынкам](https://pepveri.com/ru/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-wholesale-markets-guide/) показывает, как эти детали доходят до покупателей.
 
 Внутри данных есть второй путь роста. Китайские автопроизводители экспортируют автомобили с рекордной скоростью, и их поставщики следуют за ними. В 2025 году BYD экспортировала более миллиона автомобилей, что на 145 % больше. Чанган и Великая стена тоже выросли. Когда автопроизводитель строит завод за рубежом, его партнеры-компоненты часто строят завод поблизости. Вот почему Мексика, Таиланд и Венгрия теперь имеют большое значение в данных об экспорте автозапчастей в Китай, хотя эти детали никогда не пересекают китайскую границу.
 
-Для покупателя запасных частей это открывает возможности. Те же производители компонентов, которые обслуживают эти новые зарубежные заводы, также продают свою продукцию на независимый рынок послепродажного обслуживания. Их системы качества совершенствуются, потому что этого требует работа в области оригинального оборудования. Спросите поставщика, поставляет ли он программу для автомобилей, а затем спросите, какие детали доступны на вторичном рынке. Этот вопрос — быстрый способ отделить серьезную фабрику от торгового посредника.
+Для покупателя запасных частей это открывает возможности. Те же производители компонентов, которые обслуживают эти новые зарубежные заводы, также продают свою продукцию на независимый рынок неоригинальных запчастей. Их системы качества совершенствуются, потому что этого требует работа в области оригинального оборудования. Спросите поставщика, поставляет ли он программу для автомобилей, а затем спросите, какие детали доступны на вторичном рынке. Этот вопрос — быстрый способ отделить серьезную фабрику от торгового посредника.
 
 ## Что на самом деле экспортирует Китай
 
 Разбивка по категориям — это то место, где данные об экспорте автозапчастей из Китая могут оказаться полезными для поиска поставщиков.
 
-| Kategoria | Esportazione 2025 | Compartilhar / adnotare |
-|---|---|---|
-| Hauptmerkmale (Motoren, Freilauf, Fahrwerk) | 44,4 miliardów dolarów amerykańskich | 46,4% tradycyjnych dań |
-| Zubehör i Zubehör | 30,7 miliardów dolarów amerykańskich | 32,0% tradycyjnych dań |
-| Pneumatyka | 19,2 miliardów dolarów amerykańskich | +5,8% |
-| Samochód Vidro | 1,46 miliardów dolarów amerykańskich | +0,6% |
-| Teile des Unternehmens (HS 870829) | 10,0 miliardów dolarów amerykańskich | Hauptkategorie der Peça única |
-| Sistemi di raffreddamento (HS 870830) | 8,1 миллиард американских долларов | Второй мажор |
-| Система Родас (HS 870870) | 7,0 миллиардов американских долларов | Terzo większe |
+
+| Категория | Экспорт за 2025 год | Доля / примечание |
+| --- | --- | --- |
+| Ключевые детали (двигатели, тормоза, шасси) | $44,4 млрд | 46,4% традиционных запчастей |
+| Аксессуары и оснастка | $30,7 млрд | 32,0% традиционных запчастей |
+| Шины | $19,2 млрд | +5,8% |
+| Автомобильное стекло | $1,46 млрд | +0,6% |
+| Кузовные детали (HS 870829) | $10,0 млрд | Крупнейшая отдельная категория |
+| Тормозные системы (HS 870830) | $8,1 млрд | Вторая по объёму |
+| Колёсные системы (HS 870870) | $7,0 млрд | Третья по объёму |
 
 Ключевые детали — в частности рама и тормозная система — доминируют в дорогостоящем сегменте. Детали кузова и тормозной системы соответствуют специальным нормам. Кондиционеры и компрессоры были самой быстрорастущей традиционной категорией (около 21,5%).
 
-One buyer used this table to change his sourcing plan. He had been buying generic accessories, where growth was 1.9% and price competition was brutal. He moved part of his budget into body panels, where Chinese suppliers were gaining share fast. The data told him where capability was building, not just where volume sat. For the factories behind these categories, see the [Карта промышленных кластеров](https://pepveri.com/ru/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-industrial-clusters/).
+Один покупатель использовал эту таблицу, чтобы изменить план закупок. Раньше он брал универсальные аксессуары, где рост составил 1,9%, а ценовая конкуренция была жестокой. Часть бюджета он перенёс в кузовные панели, где китайские поставщики быстро наращивали долю. Данные показали, где накапливается компетенция, а не только объём. За заводами этих категорий обратитесь к [карте промышленных кластеров](https://pepveri.com/ru/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-industrial-clusters/).
 
 ## Настоящая история кроется в структуре
 
@@ -124,25 +126,25 @@ One buyer used this table to change his sourcing plan. He had been buying generi
 
 ### Доля США падает
 
-The US raised tariffs on auto parts in 2025, with rates around 25% on many categories. Эффективные пошлины по некоторым позициям выросли до 47,5%. Дополнительные меры в 2026 году усилили давление. China's share of US auto parts imports fell from about 20% to 7.4%.
+США повысили пошлины на автозапчасти в 2025 году — примерно 25% на многие категории. Эффективные ставки по отдельным позициям достигли 47,5%. Дополнительные меры 2026 года усилили давление. Доля Китая в импорте автозапчастей в США упала с примерно 20% до 7,4%.
 
-Вот ключевой момент. Экспорт не рухнул. China's auto parts exports still hit a record in 2025. The destination mix changed instead. Тарифы не устранили спрос. Они изменили способ поступления спроса.
+Вот ключевой момент: экспорт не рухнул. В 2025 году он снова установил рекорд — изменилась география поставок. Тарифы не устранили спрос, они изменили маршрут его удовлетворения.
 
 ### Мексика, Юго-Восточная Азия и Ближний Восток поднимаются
 
-In the first nine months of 2025, the US still led at about 18% of Chinese parts exports. Mexico was next at 7.6%, then Japan at 7.4% and Germany at 5.4%. Мексика обогнала Японию и Германию. More than 20 Chinese parts suppliers have built plants in Mexico to serve North America. Thailand, Vietnam and Malaysia are growing even faster from a smaller base. The Middle East and parts of Southeast Asia posted growth above 38%.
+За первые девять месяцев 2025 года США оставались крупнейшим направлением — около 18% китайского экспорта запчастей. Далее шли Мексика — 7,6%, Япония — 7,4% и Германия — 5,4%. Мексика обогнала Японию и Германию. Более 20 китайских поставщиков запчастей построили заводы в Мексике, чтобы обслуживать Северную Америку. Таиланд, Вьетнам и Малайзия растут быстрее с меньшей базы. Ближний Восток и часть Юго-Восточной Азии cũng增大ют закупки.
 
-Россия пошла другим путем. Exports there fell about 26% in 2025 under geopolitical pressure. Один рынок закрылся, а другие открылись.
+Россия пошла другим путём: в 2025 году экспорт туда снизился примерно на 26% под геополитическим давлением. Один рынок закрылся, другие открылись.
 
-For a buyer, the practical lesson is simple. Check the tariff treatment of your destination before you lock a price. A part that is competitive into Europe may face a very different landed cost in the US. Our [руководство по рискам при выборе поставщиков](https://pepveri.com/ru/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/) covers how to protect a deal when rules shift.
+Для покупателя практический вывод простой: проверьте тарифный режим страны назначения до фиксации цены. Деталь конкурентоспособная в Европе, может иметь совсем другую итоговую стоимость в США. Наше [руководство по рискам при выборе поставщиков](https://pepveri.com/ru/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/) показывает, как защитить первый заказ.
 
 ## От поставки запчастей к наращиванию потенциала
 
 Структурное изменение находится под целевыми данными. Китайские поставщики переносят производство за границу.
 
-In 2025, overseas investment by Chinese vehicle makers exceeded domestic investment for the first time. За ним последовали поставщики запчастей. Plants in Mexico, Thailand and Hungary now serve local customers directly. Европа импортировала из Китая автозапчастей на 8,2 млрд евро в 2025 году и еще на 5 млрд евро в первой половине 2026 года, что на 23% больше, чем в прошлом году.
+В 2025 году зарубежные инвестиции китайских автопроизводителей впервые превысили внутренние. За ними последовали поставщики запчастей. Заводы в Мексике, Таиланде и Венгрии теперь работают на местных потребителей. Европа импортировала из Китая автозапчастей на 8,2 млрд евро в 2025 году и ещё на 5 млрд евро в первой половине 2026 года, что на 23% больше прошлогоднего показателя.
 
-Это меняет понятие «поставки из Китая». The company may be Chinese, the process may be the same, but the shipment could leave from Monterrey or Bangkok. Ask a supplier where the goods physically ship from. It affects lead time, duties and your documentation. The [как импортировать руководство](https://pepveri.com/ru/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/) explains the paperwork side.
+Это меняет понятие «поставки из Китая». Компания может быть китайской и процесс — тем же, но груз уходит из Монтеррея или Бангкока. Спросите поставщика, откуда физически отправляется товар. Это влияет на срок поставки, пошлины и документы. [Руководство по расчёту стоимости доставки](https://pepveri.com/ru/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/) объясняет, как это считать.
 
 ### Превратите данные о тенденциях в решение о выборе поставщиков
 
@@ -159,13 +161,14 @@ In 2025, overseas investment by Chinese vehicle makers exceeded domestic investm
 
 Карта экспорта соответствует промышленным кластерам.
 
-| Провинция | Valor de eksportação (Jahr 2025 plus comme un an) | Форза |
-|---|---|---|
-| Shandong | 9,9 miliardów juanów | Pneus, Composants Pesados |
-| Zhejiang | 8,7 miliardów RMB | Peças de desgaste, stampi, eletrônicos |
-| Jiangsu | 6,33 miliardów RMB | Schmerzen im Auto, Präzisionsschäden |
 
-These three accounted for about 49.5% of national parts exports in that month. The Yangtze River Delta alone regularly exceeds 40%. This is why cluster knowledge matters. If you know which province makes your part, you know where to start looking. The [Путеводитель по Вэньчжоу и Жуйаню](https://pepveri.com/ru/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) and the [Путеводитель по транспортным узлам Гуандуна](https://pepveri.com/ru/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangdong-auto-parts-hubs/) map two of the biggest regions.
+| Провинция | Экспорт (октябрь 2025, один месяц) | Сильная сторона |
+| --- | --- | --- |
+| Шаньдун | 9,9 млрд юаней | Шины, тяжёлые компоненты |
+| Чжэцзян | 8,7 млрд юаней | Расходники, пресс-формы, электроника |
+| Цзянсу | 6,33 млрд юаней | Кузовные панели, точные детали |
+
+Эти три провинции дали около 49,5% национального экспорта запчастей в том месяце. Только дельта Янцзы регулярно превышает 40%. Поэтому знание кластеров важно: зная, какая провинция делает вашу деталь, вы знаете, где начинать поиск. [Путеводитель по Вэньчжоу и Жуйаню](https://pepveri.com/ru/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) и [обзор хабов Гуандуна](https://pepveri.com/ru/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangdong-auto-parts-hubs/) показывают два крупнейших региона.
 
 ## Часто задаваемые вопросы
 
@@ -174,7 +177,7 @@ These three accounted for about 49.5% of national parts exports in that month. T
 <details>
 <summary>Отвечать</summary>
 
-Это зависит от определения. Broad auto parts exports reached about $95.1 billion, up 2.4% according to CAAM data from customs. The narrower "traditional auto parts" figure was $95.7 billion, up 2.6%. The HS 8708 category came in at $59.1 billion, up 4.07%. Разрыв – это статистический масштаб, а не ошибка.
+Это зависит от определения. Широкий экспорт автозапчастей достиг около $95,1 млрд, +2,4% по данным CAAM на основе таможенной статистики. Более узкая категория «традиционные автозапчасти» — $95,7 млрд, +2,6%. Группа HS 8708 составила $59,1 млрд, +4,07%. Разрыв объясняется масштабом статистики, а не ошибкой.
 </details>
 
 **2. Почему показатели экспорта автозапчастей в Китай так сильно различаются?**
@@ -182,7 +185,7 @@ These three accounted for about 49.5% of national parts exports in that month. T
 <details>
 <summary>Отвечать</summary>
 
-Потому что источники используют разные границы. A broad definition includes tires, glass and batteries. Узкий учитывает только детали HS 8708. Neither is wrong, but they cannot be added together. Always check which definition a number uses before you compare it.
+Потому что источники используют разные границы. Широкое определение включает шины, стекло и аккумуляторы. Узкое учитывает только детали HS 8708. Оба верны, но их нельзя складывать. Всегда проверяйте, какое определение стоит за цифрой, прежде чем сравнивать.
 </details>
 
 **3. Экспорт автозапчастей растет или замедляется?**
@@ -190,7 +193,7 @@ These three accounted for about 49.5% of national parts exports in that month. T
 <details>
 <summary>Отвечать</summary>
 
-И то, и другое, в зависимости от категории. Traditional parts grew 2-4% in 2025, after double-digit growth earlier. In 2026 the pace recovered to about 8% in the first eight months. Медленные категории являются зрелыми; the fast ones are new energy and smart components.
+И то, и другое, в зависимости от категории. Традиционные детали выросли на 2–4% в 2025 году после двузначного роста в предыдущие годы. В 2026 году темп восстановился до примерно 8% за первые восемь месяцев. Медленные категории зрелые; быстрые — новые источники энергии и интеллектуальные компоненты.
 </details>
 
 **4. Какие автозапчасти Китай экспортирует больше всего?**
@@ -198,7 +201,7 @@ These three accounted for about 49.5% of national parts exports in that month. T
 <details>
 <summary>Отвечать</summary>
 
-Body parts led at about $10 billion in 2025, followed by braking systems at $8.1 billion and wheel systems at $7 billion. Шины были основной категорией с стоимостью 19,2 миллиарда долларов. Key parts made up 46.4% of traditional parts exports.
+Кузовные детали лидировали с примерно $10 млрд в 2025 году, затем тормозные системы — $8,1 млрд и колёсные системы — $7 млрд. Шины были крупнейшей категорией на $19,2 млрд. Ключевые детали составили 46,4% экспорта традиционных запчастей.
 </details>
 
 **5. Как компоненты электромобилей меняют структуру экспорта Китая?**
@@ -240,7 +243,7 @@ Body parts led at about $10 billion in 2025, followed by braking systems at $8.1
 - [Инкотермс для импорта автозапчастей: EXW, FOB, CIF, DAP и DDP](https://pepveri.com/ru/resources/sourcing-considerations/incoterms-landed-cost-payment/incoterms-for-auto-parts-import/) — объем груза.
 - [Покупка автозапчастей для электромобилей из Китая: соответствие требованиям, доставка и установка](https://pepveri.com/ru/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/) — куда движется объем компонентов для электромобилей.
 - [Рабочий процесс разработки изделий из углеродного волокна для автозапчастей: 3D-сканирование, формование, укладка, отверждение](https://pepveri.com/ru/resources/sourcing-considerations/product-development-customization/carbon-fiber-auto-parts-product-development-workflow/) — от 3D-сканирования до формования, укладки и отверждения.
-- [Оснастка для автозапчастей и изготовление пресс-форм в Китае: риски, время выполнения заказа и ответственность](https://pepveri.com/ru/resources/sourcing-considerations/product-development-customization/auto-parts-tooling-mold-making-china/) — решения по инструментам, определяющие объемы экспорта.
+- [Оснастка для автозапчастей и изготовление пресс-форм в Китае: риски, срок поставки и ответственность](https://pepveri.com/ru/resources/sourcing-considerations/product-development-customization/auto-parts-tooling-mold-making-china/) — решения по инструментам, определяющие объемы экспорта.
 - [Разработка и настройка продуктов автозапчастей из Китая: полный рабочий процесс](https://pepveri.com/ru/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/) — полный рабочий процесс разработки.
 - [Прослеживаемость материалов из углеродного волокна: от партии волокна до готовой детали](https://pepveri.com/ru/resources/sourcing-considerations/supplier-verification-factory-audit/carbon-fiber-material-traceability/) — проверьте цепочку материалов.
 - [Рейтинг и управление поставщиками автозапчастей после аудита: Стратегия AVL](https://pepveri.com/ru/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/) — ранжирование и управление поставщиками после аудита.
@@ -252,7 +255,7 @@ Body parts led at about $10 billion in 2025, followed by braking systems at $8.1
 - [Автозапчасти, обработанные на станках с ЧПУ: закупки из Китая](https://pepveri.com/ru/resources/auto-parts-sourcing-basics/auto-parts-terms/cnc-machined-auto-parts-sourcing-china/) — как найти детали, изготовленные на заказ.
 - [Покупка автозапчастей из Китая: уровни качества и ошибки](https://pepveri.com/ru/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/) — ассортимент марок на экспортном рынке.
 - [Что такое номер детали оригинального оборудования и как его использовать при поиске поставщиков в Китае](https://pepveri.com/ru/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-part-number-sourcing-auto-parts-china/) — найдите и используйте правильную ссылку.
-- [Описание OE, OEM, VIN, оригинальных и послепродажных автозапчастей](https://pepveri.com/ru/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-oem-vin-genuine-aftermarket-parts-difference/) — расшифровывайте этикетки, которые путают покупатели.
+- [Описание OE, OEM, VIN, оригинальных и неоригинальных автозапчастей](https://pepveri.com/ru/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-oem-vin-genuine-aftermarket-parts-difference/) — расшифровывайте этикетки, которые путают покупатели.
 - [Найдите надежные заводы по производству композитных материалов из углеродного волокна в Китае](https://pepveri.com/ru/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/carbon-fiber-composite-factories-china/) — классифицируйте поставщиков углерода, прежде чем составлять короткий список.
 - [Зачем работать с китайским агентом по поиску автозапчастей](https://pepveri.com/ru/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) — стоимость, комиссии и запчасти для электромобилей.
 - [Проверяйте поставщиков автозапчастей перед оптовыми заказами](https://pepveri.com/ru/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) — чек-лист глубокой комплексной проверки.

@@ -87,7 +87,10 @@ summaryLength = 30
   languageName = "Русский"
   languageCode = "ru-RU"
   weight = 8
-  title = "Pepveri Автозапчасти | B2B-поставщик запчастей из Китая"
+  title = "Pepveri — поставщик автозапчастей из Китая"
+
+[languages.ru.params]
+  description = "Поставщик автозапчастей из Китая: проверенные заводы, подбор по VIN и OEM-номеру, контроль качества и консолидация смешанных партий для импортёров."
 
 [languages.hu]
   languageName = "Magyar"
