@@ -1,7 +1,7 @@
 ---
-title: "Industriecluster für Autoteile in China: wo Einkäufer wirklich beschaffen"
-description: "Karte der chinesischen Autoteile-Cluster. Guangzhou, Ningbo, Taizhou und Chongqing nach Produkt, MOQ und Preis vergleichen und gezielt einkaufen."
-lead: "Karte der chinesischen Autoteile-Cluster. Guangzhou, Ningbo, Taizhou und Chongqing nach Produkt, MOQ und Preis vergleichen und gezielt einkaufen."
+title: "Industriecluster für Autoteile in China"
+description: "Industriecluster für Autoteile in China: Guangzhou, Zhejiang, Jiangsu und Sichuan im Vergleich – was jede Region herstellt und wohin ein Käufer wirklich geht."
+lead: "Autoteile aus China kommen nicht aus einer Stadt. Jedes Cluster hat seine eigene Spezialität."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Grundlagen der Autoteile-Beschaffung in China"
@@ -290,7 +290,6 @@ Halten Sie immer einen Ersatzlieferanten im selben Cluster. Fällt Ihre erste Wa
 ## Häufige Fragen
 
 **1. Welche sind die wichtigsten Industriecluster für Autoteile in China?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -298,7 +297,6 @@ Die größten sind Guangzhou und Foshan im Süden, Ningbo, Yuyao und Taizhou in 
 </details>
 
 **2. Welche Stadt ist die beste für den Autoteile-Einkauf in China?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -306,7 +304,6 @@ Das hängt davon ab, was Sie kaufen. Für gemischte SKUs und kleine Mengen ist G
 </details>
 
 **3. Können kleine Einkäufer direkt bei der Fabrik kaufen?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -314,7 +311,6 @@ Manchmal. Die meisten Fabriken verlangen 500 bis 2.000 Stück pro SKU. Wenn Sie 
 </details>
 
 **4. Woran erkenne ich, ob ein Lieferant eine echte Fabrik ist?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -322,7 +318,6 @@ Verlangen Sie ein Live-Video aus der Werkhalle, keinen aufgezeichneten Clip. Fra
 </details>
 
 **5. Sind die Preise in Binnenclustern wie Chongqing niedriger?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -330,7 +325,6 @@ Nicht immer. Die Arbeit im Binnenland ist günstiger, der Exportfrachtweg kann j
 </details>
 
 **6. Wie lange dauert eine Musterrunde?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -338,7 +332,6 @@ Lagerteile brauchen drei bis sieben Tage. Kundenspezifisch gespritzte oder gesta
 </details>
 
 **7. Welche Zertifikate sollte ich verlangen?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -346,7 +339,6 @@ Für das Qualitätsmanagement IATF 16949 oder ISO 9001. Für den US-Markt bei Be
 </details>
 
 **8. Kann ich mehrere Cluster auf einer Reise besuchen?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -389,7 +381,7 @@ Ja, aber versuchen Sie nicht, alle abzudecken. Guangzhou, Foshan und Dongguan li
 - [Beschaffung von Kohlefaser-Autoteilen](https://pepveri.com/de/resources/sourcing-considerations/product-development-customization/carbon-fiber-auto-parts-product-development-workflow/) – nasses Layup vs. Prepreg und wie man es überprüft.
 - [EV-Teile und Komponenten aus China](https://pepveri.com/de/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/) – die schnell wachsenden Kategorien und Standards.
 - [OEM vs. Aftermarket-Teile](https://pepveri.com/de/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-oem-vin-genuine-aftermarket-parts-difference/) – welcher Weg zu Ihrem Geschäftsmodell passt.
-- [Wenzhou & Rui'an Aftermarket-Cluster](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) – Bremsen, Filter und Sensoren aus Chinas Autoteilehauptstadt.
+- [Wenzhou & Rui’an Aftermarket-Cluster](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) – Bremsen, Filter und Sensoren aus Chinas Autoteilehauptstadt.
 - [Autoteilezentren in Guangdong](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangdong-auto-parts-hubs/) – Elektrofahrzeuge, Elektronik und Modifikationsteile.
 - [Autoteilegroßhandelsmärkte in Guangzhou](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangzhou-wholesale-auto-parts-markets/) – Bezirk für Bezirk, mit einem Tagesplan.
 - [Formenbeschaffung in Ningbo und Yuyao](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/ningbo-yuyao-mold-sourcing/) – die dreitägige Schimmelroute.

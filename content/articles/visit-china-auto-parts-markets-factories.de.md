@@ -1,7 +1,7 @@
 ---
-title: "So besuchen Sie chinesische Autoteilemärkte und -fabriken für die persönliche Beschaffung"
-description: "Ein Leitfaden für den Besuch chinesischer Autoteilemärkte und -fabriken im Jahr 2026. Visa-Regeln, ein Zeitplan für die Canton Fair, ein 30-minütiges Werksaudit und die roten Fahnen, die bedeuten, dass man weggehen muss."
-lead: "Ein Leitfaden für den Besuch chinesischer Autoteilemärkte und -fabriken im Jahr 2026. Visa-Regeln, ein Zeitplan für die Canton Fair, ein 30-minütiges Werksaudit und die roten Fahnen, die bedeuten, dass man weggehen muss."
+title: "Chinesische Autoteilemärkte und Fabriken besuchen"
+description: "Chinesische Autoteilemärkte und Fabriken besuchen: Visum, Route, Dolmetscher, Verhandlungsbasis und Checkliste für eine Reise, die nicht im Chaos endet."
+lead: "Wer persönlich nach China reist, sieht in drei Tagen mehr als in drei Monaten E-Mail-Verkehr."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Grundlagen der Beschaffung von Autoteilen in China"
@@ -135,14 +135,14 @@ Fügen Sie den Kontrollplan und die SPC-Diagramme hinzu. Ein Lieferant, der stun
 
 Einige Signale weisen Sie darauf hin, bei einer Fabrikbesichtigung anzuhalten. Man könnte eine harmlose Erklärung haben. Zwei zusammen bedeuten normalerweise, dass Sie nicht mit einem Hersteller sprechen.
 
-| Rote Fahne | Was es bedeuten kann | Was zu tun |
+| Warnsignal | was es bedeuten kann | was zu tun ist |
 |---|---|---|
-| Preis 30 % unter dem Marktpreis, keine Kostenaufschlüsselung | Köderzitat oder minderwertiges Material | Fordern Sie die Materialspezifikation schriftlich an |
-| Keine Fabrikadresse, nur ein Handelsbüro | Mittelsmann gibt sich als Hersteller aus | Fordern Sie ein Live-Video der Werkstatt an |
-| Die Zertifikatsadresse weicht von der Anlage ab | Geliehenes oder Schwesterfirmenzertifikat | Überprüfen Sie dies auf der Website der ausstellenden Stelle |
-| Es kann keine Chargen- oder Chargennummer angegeben werden | Keine wirkliche Rückverfolgbarkeit | Halten Sie vor den Proben an |
-| Volle Vorauszahlung, keine Inspektion durch Dritte | Bargeldraub, schwache Qualitätskontrolle | Bieten Sie eine Anzahlung plus Inspektion an |
-| Das Probengewicht weicht um mehr als 10 % von der Masse ab. | Unterschiedliches Material in der Produktion | Testen Sie die Großprobe selbst |
+| Preis 30 % unter Markt, keine Kostenaufschlüsselung | Köderangebot oder minderwertiges Material | Materialspezifikation schriftlich anfordern |
+| keine Fabrikadresse, nur ein Handelsbüro | Zwischenhändler gibt sich als Hersteller aus | Live-Video der Werkstatt anfordern |
+| Zertifikatsadresse weicht vom Werk ab | geliehenes Zertifikat oder Schwesterfirma | auf der Website der ausstellenden Stelle prüfen |
+| keine Charge oder Schmelznummer möglich | keine echte Rückverfolgbarkeit | vor den Mustern abbrechen |
+| volle Vorauszahlung, keine Prüfung durch Dritte | Abzocke, schwache Qualitätskontrolle | Anzahlung plus Prüfung anbieten |
+| Mustergewicht weicht über 10 % von der Serie ab | anderes Material in der Produktion | Serienmuster selbst testen |
 
 Stellen Sie sich das vor. Im nächsten Angebot wurden einem Käufer Karosserieteile zu einem Preis von 35 % angeboten. Der Verkäufer verfügte über kein Werkzeuglager und konnte die Stanzpressen nicht benennen. Der Käufer ging. Zwei Monate später bestellte ein anderer Käufer bei derselben Firma und erhielt Platten mit dünner Elektrotauchlackierung. Die Rostschäden begannen innerhalb eines Jahres. Das günstige Angebot war das teure.
 
@@ -176,7 +176,6 @@ Ein Käufer besuchte neun Tage lang Fabriken in China, füllte ein Notizbuch, gi
 ## Häufig gestellte Fragen
 
 **1. Kann ich ohne Visum nach China reisen, um Autoteile zu beschaffen?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -184,7 +183,6 @@ Bürger aus 57 Ländern können die visumfreie 240-Stunden-Transitrichtlinie nut
 </details>
 
 **2. Wie lange dauert der visumfreie Aufenthalt von 240 Stunden?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -192,7 +190,6 @@ Zehn Tage. Die Uhr beginnt um 00:00 Uhr am Tag nach Ihrer Einreise, nicht erst b
 </details>
 
 **3. Benötige ich ein Einladungsschreiben für ein Geschäftsvisum für China?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -200,7 +197,6 @@ Für ein M-Visum ja. Sie können eines über das Käufersystem von Canton Fair o
 </details>
 
 **4. Wann ist die beste Reisezeit für Autoteile?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -208,7 +204,6 @@ Die Herbstveranstaltung der Canton Fair findet vom 15. Oktober bis 4. November 2
 </details>
 
 **5. Woher weiß ich, dass es sich bei einem Lieferanten um eine echte Fabrik und nicht um einen Händler handelt?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -216,7 +211,6 @@ Die Herbstveranstaltung der Canton Fair findet vom 15. Oktober bis 4. November 2
 </details>
 
 **6. Was sollte ich bei einer 30-minütigen Werksbesichtigung beachten?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -224,7 +218,6 @@ Fünf Dinge: Ordnen Sie die Adresse des Zertifikats dem Standort zu, überprüfe
 </details>
 
 **7. Was ist Cpk und warum ist es wichtig?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -232,7 +225,6 @@ Cpk misst, ob ein Prozess innerhalb der Toleranz bleibt. Ein Wert über 1,33 ist
 </details>
 
 **8. Kann ich persönlich einkaufen, wenn ich kleine Mengen bestelle?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -265,7 +257,7 @@ Ja, aber passen Sie den Plan an. Marktstände eignen sich für kleine gemischte 
 - [Leitfaden zu den Großhandelsmärkten für Autoteile in China](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-wholesale-markets-guide/) – Wählen Sie zuerst den richtigen Markt aus.
 - [Autoteilegroßhandelsmärkte in Guangzhou](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangzhou-wholesale-auto-parts-markets/) – eine dreitägige Einkaufsroute.
 - [Autoteilezentren in Guangdong](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangdong-auto-parts-hubs/) – Guangzhou, Foshan und Shenzhen.
-- [Wenzhou & Rui'an Aftermarket-Cluster](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) – Verschleißteile im großen Maßstab.
+- [Wenzhou & Rui’an Aftermarket-Cluster](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) – Verschleißteile im großen Maßstab.
 - [Changzhou-Karosserieteile und Crash-Teile](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/changzhou-auto-parts-hub/) – Karosserieteile in Erstausrüsterqualität.
 - [Formenbeschaffung in Ningbo und Yuyao](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/ningbo-yuyao-mold-sourcing/) – die Werkzeugroute.
 - [Taizhou Autoteile-Cluster](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/taizhou-auto-parts-cluster/) – Motoren und Motorräder.

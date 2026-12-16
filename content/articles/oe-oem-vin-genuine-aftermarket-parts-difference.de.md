@@ -1,7 +1,7 @@
 ---
-title: "OE-, OEM-, VIN-, Original- und Aftermarket-Autoteile: Was ist der Unterschied für Käufer?"
-description: "Dekodieren Sie OE-, OEM-, OES-, Original- und Aftermarket-Autoteile. Erfahren Sie, wie VIN- und OE-Nummern zusammenarbeiten, erkennen Sie falsche OE-Qualitätsaussagen und kaufen Sie die richtige Qualität."
-lead: "Dekodieren Sie OE-, OEM-, OES-, Original- und Aftermarket-Autoteile. Erfahren Sie, wie VIN- und OE-Nummern zusammenarbeiten, erkennen Sie falsche OE-Qualitätsaussagen und kaufen Sie die richtige Qualität."
+title: "OE vs OEM Autoteile: Unterschied und VIN"
+description: "OE vs OEM Autoteile, OES, Original und Aftermarket im Vergleich: was VIN- und OE-Nummern wirklich beweisen – mit Entscheidungstabelle für Käufer."
+lead: "Drei Lieferanten, drei Etiketts, drei Preise. Erst wenn Sie die Begriffe kennen, können Sie Angebote vergleichen."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Grundlagen der Beschaffung von Autoteilen in China"
@@ -16,7 +16,7 @@ faqs:
     a: "Es kann sich um dasselbe physische Teil aus derselben Baureihe handeln, aber es handelt sich nicht um dasselbe Produkt. Originalteile werden in der Verpackung des Fahrzeugherstellers mit Nummer und Garantie geliefert. OEM-Teile tragen die Marke und Nummer des Komponentenherstellers und werden außerhalb des Händlerkanals verkauft. Überprüfen Sie die genaue Referenz, bevor Sie von Gleichwertigkeit ausgehen."
   - q: "Was bedeutet OES für Autoteile?"
     a: "Original Equipment Supplier. Kennzeichnet ein Unternehmen, das Teile an einen Fahrzeughersteller liefert und auch unter seiner eigenen Marke verkauft. Eine OES-Box ist nicht automatisch mit dem Originalteil identisch. Überprüfen Sie die Lieferantennummer, den Querverweis und den Antrag."
-  - q: "Sag mir die Fahrgestellnummer, welches Teil passt?"
+  - q: "Sagen Sie mir die Fahrgestellnummer – welches Teil passt?"
     a: "Eine VIN identifiziert das genaue Fahrzeug, nicht das Teil. Sie gibt Aufschluss über Motor, Werk, Modelljahr und Ausstattung, was den Katalog einschränkt. Sie benötigen immer noch die OE-Teilenummer, das Produktionsdatum und die Optionscodes, um den Einbau zu bestätigen. Eine VIN-Entschlüsselung ist ein Ausgangspunkt, keine Garantie."
   - q: "Was ist eine OE-Nummer und ist sie ein Echtheitsnachweis?"
     a: "Eine OE-Nummer ist die Referenz des Fahrzeugherstellers für ein Teil, die verwendet wird, um das richtige Teil zu finden und zu überprüfen. Sie ist kein Beweis dafür, dass ein Teil echt ist. Nummern werden auch ersetzt, sodass eine ältere Nummer möglicherweise in ein neueres Teil umgewandelt wird. Bestätigen Sie die Quelle und die aktuelle Referenz."
@@ -32,7 +32,7 @@ faqs:
 
 ---
 
-Drei Lieferanten bieten denselben Querlenker an. Man nennt es echt. Einer sagt OEM. Man sagt OE-Qualität. Die Preise betragen 42 $, 26 $ und 11 $. Sie können keines dieser Zitate beurteilen, bis Sie wissen, was jedes Wort bedeutet.
+Drei Lieferanten bieten denselben Querlenker an. Man nennt es echt. Einer sagt OEM. Man sagt OE-Qualität. Die Preise betragen 42 $, 26 $ und 11 $. Sie können keines dieser Angebote beurteilen, bis Sie wissen, was jedes Wort bedeutet.
 
 „Erstausrüster vs. Erstausrüster vs. Aftermarket-Autoteile“ ist kein Vokabelquiz. Wenn Sie etwas falsch machen, versenden Sie das falsche Teil, verlieren einen Garantieanspruch oder zahlen für ein Logo, das Sie nie benötigt haben. In diesem Leitfaden wird jedes Etikett definiert. Es zeigt, wie VIN- und OE-Nummern zusammenarbeiten. Es endet mit einer Entscheidungstabelle, die Sie beim nächsten Angebot verwenden können.
 
@@ -40,13 +40,13 @@ Drei Lieferanten bieten denselben Querlenker an. Man nennt es echt. Einer sagt O
 
 Verkäufer verwenden diese Worte locker. Jeder hat eine enge Bedeutung. Die meisten Leitfäden zu OE-, OEM- und Aftermarket-Autoteilen beschränken sich auf einen einzigen Satz. Hier erhalten Sie das vollständige Bild.
 
-| Termino | quien lo hace | Marca na caixa | Kanal | o que eu testei |
+| Begriff | wer stellt es her | Marke auf der Box | Kanal | was es belegt |
 |---|---|---|---|---|
-| Echt | Hersteller von Komponenten, entsprechend den Spezifikationen des Fahrzeugherstellers. | Hersteller von Fahrzeugen | Red de distribuidores | Technische Daten mit mehr Herstellergarantie. |
-| OE/OES | Hersteller von Fahrzeugkomponenten oder Hersteller von Fahrzeugen. | Marca própria do proprodor. | Venta ao prefeito e ao menor | Beziehung zur Gerichtsbarkeit, keine genauen Angaben. |
-| OEM | Stoffreste; Kein Kleinhändler, kein Händlermenü | Varia | Varia | Nada por si sozinho |
-| Zubehörmarkt | unabhängiger Hersteller | Markenname oder Markenname | Mercado aberto | Nada por si sozinho |
-| Gebraucht / wiederaufbereitet | Außerhalb des Fahrzeugs oder auf einer Rekonstruktionsplattform | Nenhuma marca da loja | Desmanteladores | Bedingung individuell |
+| Original | Komponentenhersteller, nach Vorgabe des Fahrzeugbauers | Fahrzeugbauer | Händlernetz | Werksvorgabe plus Herstellergarantie |
+| OE / OES | Komponentenhersteller, beliefert den Fahrzeugbauer | eigene Marke des Lieferanten | Groß- und Einzelhandel | Lieferbeziehung, nicht identische Spezifikation |
+| OEM | streng genommen die Fabrik; im Handel oft die Händlerbox | unterschiedlich | unterschiedlich | für sich allein nichts |
+| Aftermarket | unabhängiger Hersteller | eigene oder keine Marke | freier Markt | für sich allein nichts |
+| gebraucht / aufgearbeitet | anderes Fahrzeug oder Aufarbeitungsbetrieb | keine oder Werkstattmarke | Demontagebetriebe | nur der Zustand |
 
 Ein Käufer, mit dem ich zusammengearbeitet habe, fragte drei Fabriken nach einer Wasserpumpe. Alle drei schrieben auf dem Angebot „OEM-Qualität“. Lediglich einer konnte den Originallieferanten benennen und einen Querverweis aufzeigen. Dieser Lieferant hat den Auftrag erhalten. Das Wort auf der Seite hat nicht darüber entschieden. Die Beweise taten es.
 
@@ -168,15 +168,15 @@ Bei beliebten Teilen steigt das Fälschungsrisiko. Ein Bremsbelag, der in große
 
 Passen Sie die Note an die Stelle an. Verwenden Sie diese Tabelle als Ausgangspunkt. Es verwandelt OE vs. OEM vs. Aftermarket-Autoteile von einem Namensspiel in eine Kaufentscheidung.
 
-| Situation | Ponto de partida sensato | Por que |
+| Situation | sinnvoller Ausgangspunkt | warum |
 |---|---|---|
-| Neues Auto mit Garantie. | Echter Kanal oder Rache | Mantém o caminho da reivindicação simples |
-| Peça de serviço de rotina | Es handelt sich um ein originalgetreues Gerät oder einen getesteten Verkäufer | Mismo ajuste, menor custo |
-| Vollständiges elektronisches Modul | Original, kompatibel mit VIN | Kodifizierung und Überarbeitung sind wichtig |
-| Kritische Komponente zur Sicherheit | Fornecedor original or OE rastreável | O custo da briga übersteigt den Horror. |
-| Moldura oder aus dem Katalog stammendes Fahrzeug | Peça echt verwendet | Es existiert noch nicht |
-| Aktualisierung der Wiedergabe | Spezialisierter und dokumentierter Spezial- und Dokumentationsmarkt | Die Absicht ist, die Etikette besser zu gestalten |
-| Privates Markenprogramm | Hersteller von Möglichkeiten gemäß Ihren Spezifikationen | Você controla o desenho. |
+| Neufahrzeug unter Garantie | Original oder Händlerkanal | hält den Garantieweg einfach |
+| Wartungsteil im Alltag | qualitativ guter OE-Lieferant oder bewährter Aftermarket | gleiche Passung, geringere Kosten |
+| komplexes Elektronikmodul | Original, auf die VIN abgestimmt | Kodierung und Revisionen zählen |
+| sicherheitskritisches Bauteil | rückverfolgbares Original oder OE-Lieferant | Ausfallkosten übersteigen die Ersparnis |
+| ausgelaufene Verkleidung oder Karosserieblech | gebrauchtes Originalteil | keine Neulagerware vorhanden |
+| Performance-Aufrüstung | dokumentierter Spezial-Aftermarket | Konstruktionsabsicht schlägt das Etikett |
+| Private-Label-Programm | Aftermarket-Hersteller nach Ihrer Vorgabe | Sie steuern die Zeichnung |
 
 Ein kleiner Flottenbetreiber in Polen nutzte diesen Tisch für eine Mischung aus Filtern, Bremsscheiben und Spiegelgehäusen. Er kaufte Filter von einer Aftermarket-Marke, Scheiben von einem Erstausrüster und gebrauchte Spiegel. Für die Elektronikmodule behielt er Originalteile. Seine jährliche Teilerechnung sank um 22 Prozent, ohne dass die Garantieansprüche anstiegen.
 
@@ -202,75 +202,66 @@ Für einen umfassenderen Kostenüberblick lesen Sie unsere [Anmerkungen zu MOQ, 
 ## FAQ
 
 **1. Was ist der Unterschied zwischen OE- und OEM-Autoteilen?**
-
 <details>
 <summary>Antwort</summary>
 
-OE beschreibt das im Werk eingebaute Teil oder die Referenznummer des Herstellers dafür. OEM bedeutet eigentlich das Unternehmen, das dieses Teil für den Fahrzeughersteller hergestellt hat. Im Einzelhandel bezeichnen Verkäufer mit „OEM“ häufig die Box mit der Marke des Händlers. Überprüfen Sie die Nummer und den Hersteller, nicht das Wort auf der Auflistung.
+OE beschreibt das im Werk eingebaute Teil oder die Referenznummer des Herstellers dafür. Mit OEM ist eigentlich das Unternehmen gemeint, das dieses Teil für den Fahrzeughersteller hergestellt hat. Im Einzelhandel bezeichnen Verkäufer mit „OEM“ oft die Box mit der Aufschrift des Händlers. Überprüfen Sie die Nummer und den Hersteller, nicht das Wort auf der Auflistung.
 </details>
 
 **2. Sind Originalteile und OEM-Teile dasselbe?**
-
 <details>
 <summary>Antwort</summary>
 
-Es kann sich um dasselbe physische Teil aus derselben Linie handeln, es handelt sich jedoch nicht um dasselbe Produkt. Originalteile werden in der Verpackung des Fahrzeugherstellers mit Nummer und Garantie geliefert. OEM-Teile tragen die Marke und Nummer des Komponentenherstellers und werden außerhalb des Händlerkanals verkauft. Überprüfen Sie die genaue Referenz, bevor Sie von einer Gleichwertigkeit ausgehen.
+Es kann sich um dasselbe physische Teil aus derselben Baureihe handeln, aber es handelt sich nicht um dasselbe Produkt. Originalteile werden in der Verpackung des Fahrzeugherstellers mit Nummer und Garantie geliefert. OEM-Teile tragen die Marke und Nummer des Komponentenherstellers und werden außerhalb des Händlerkanals verkauft. Überprüfen Sie die genaue Referenz, bevor Sie von Gleichwertigkeit ausgehen.
 </details>
 
 **3. Was bedeutet OES für Autoteile?**
-
 <details>
 <summary>Antwort</summary>
 
-Erstausrüster. Es kennzeichnet ein Unternehmen, das Teile an einen Fahrzeughersteller liefert und auch unter seiner eigenen Marke verkauft. Eine OES-Box ist nicht automatisch identisch mit dem Originalteil. Überprüfen Sie die Lieferantennummer, den Querverweis und den Antrag.
+Original Equipment Supplier. Kennzeichnet ein Unternehmen, das Teile an einen Fahrzeughersteller liefert und auch unter seiner eigenen Marke verkauft. Eine OES-Box ist nicht automatisch mit dem Originalteil identisch. Überprüfen Sie die Lieferantennummer, den Querverweis und den Antrag.
 </details>
 
-**4. Sag mir die Fahrgestellnummer, welches Teil passt?**
-
+**4. Sagen Sie mir die Fahrgestellnummer – welches Teil passt?**
 <details>
 <summary>Antwort</summary>
 
-Eine VIN identifiziert das genaue Fahrzeug, nicht das Teil. Es werden Motor, Werk, Modelljahr und Ausstattung angezeigt, was den Katalog einschränkt. Sie benötigen weiterhin die OE-Teilenummer, das Produktionsdatum und die Optionscodes, um den Einbau zu bestätigen. Eine VIN-Dekodierung ist ein Ausgangspunkt, keine Garantie.
+Eine VIN identifiziert das genaue Fahrzeug, nicht das Teil. Sie gibt Aufschluss über Motor, Werk, Modelljahr und Ausstattung, was den Katalog einschränkt. Sie benötigen immer noch die OE-Teilenummer, das Produktionsdatum und die Optionscodes, um den Einbau zu bestätigen. Eine VIN-Entschlüsselung ist ein Ausgangspunkt, keine Garantie.
 </details>
 
 **5. Was ist eine OE-Nummer und ist sie ein Echtheitsnachweis?**
-
 <details>
 <summary>Antwort</summary>
 
-Eine OE-Nummer ist die Referenz des Fahrzeugherstellers für ein Teil und dient dazu, den richtigen Artikel zu finden und zu überprüfen. Es ist kein Beweis dafür, dass ein Teil echt ist. Nummern werden ebenfalls ersetzt, sodass eine ältere Nummer möglicherweise in einen neueren Teil aufgelöst wird. Bestätigen Sie die Quelle und die aktuelle Referenz.
+Eine OE-Nummer ist die Referenz des Fahrzeugherstellers für ein Teil, die verwendet wird, um das richtige Teil zu finden und zu überprüfen. Sie ist kein Beweis dafür, dass ein Teil echt ist. Nummern werden auch ersetzt, sodass eine ältere Nummer möglicherweise in ein neueres Teil umgewandelt wird. Bestätigen Sie die Quelle und die aktuelle Referenz.
 </details>
 
 **6. Erlöschen Aftermarket-Ersatzteile meine Garantie?**
-
 <details>
 <summary>Antwort</summary>
 
-In den Vereinigten Staaten nein. Gemäß dem Magnuson-Moss Warranty Act führt die Verwendung von Aftermarket- oder recycelten Teilen nicht automatisch zum Erlöschen einer Garantie. Der Hersteller muss nachweisen, dass das Teil den Fehler verursacht hat, bevor er einen Anspruch ablehnt. In anderen Märkten gelten andere Regeln.
+In den Vereinigten Staaten nicht. Nach dem Magnuson-Moss Warranty Act führt die Verwendung von Aftermarket- oder recycelten Teilen nicht automatisch zum Erlöschen einer Garantie. Der Hersteller muss nachweisen, dass das Teil den Fehler verursacht hat, bevor er einen Anspruch ablehnt. In anderen Märkten gelten andere Regeln.
 </details>
 
 **7. Was bedeutet OE-Qualität in einer Teileliste?**
-
 <details>
 <summary>Antwort</summary>
 
-Es handelt sich um einen Compliance-Anspruch des Verkäufers, nicht um eine Zertifizierung. Es heißt, dass das Teil der Originalspezifikation entsprechen soll. Fragen Sie nach Referenznummer, Testdaten, Materialspezifikation und Querverweis. Ohne Beweise hat der Satz kein Gewicht.
+Es handelt sich um einen Konformitätsanspruch des Verkäufers, nicht um eine Zertifizierung. Darin heißt es, dass das Teil der Originalspezifikation entsprechen soll. Fragen Sie nach der Referenznummer, den Testdaten, der Materialspezifikation und dem Querverweis. Ohne Beweise hat der Satz kein Gewicht.
 </details>
 
 **8. Warum haben zwei Angebote für dasselbe Teil unterschiedliche Preise?**
-
 <details>
 <summary>Antwort</summary>
 
-Normalerweise unterscheiden sich Qualität, Marke, Kanal und Lieferumfang. Bei einem Angebot kann es sich um ein Original mit Garantie handeln, bei einem anderen um eine Erstausrüsterverpackung, bei einem anderen um eine preisgünstige Kopie ohne Buchsen oder Schrauben. Vergleichen Sie zunächst Teilenummer, Seite, Menge, Inhalt und Rückgabebedingungen.
+Normalerweise unterscheiden sich Qualität, Marke, Kanal und Lieferumfang. Ein Angebot kann ein Original mit Garantie sein, ein anderes eine Originalverpackung, ein anderes ein preisgünstiges Exemplar ohne Buchsen oder Schrauben. Vergleichen Sie zuerst Teilenummer, Seite, Menge, Inhalt und Rückgabebedingungen.
 </details>
 
 **9. Kann ich einem Teil vertrauen, weil es in einer Markenverpackung ankommt?**
-
 <details>
 <summary>Antwort</summary>
 
-Nein. Verpackungen lassen sich am einfachsten kopieren. Überprüfen Sie die Lieferantenidentität, den Rechnungspfad, die Etikettenkonsistenz und die Chargenaufzeichnungen. Bewahren Sie bei sicherheitsrelevanten Teilen Fotos des Kartons und des Etiketts zusammen mit Ihren Bestellunterlagen auf.
+Nein. Verpackungen lassen sich am einfachsten kopieren. Überprüfen Sie die Lieferantenidentität, die Rechnungsspur, die Etikettenkonsistenz und die Chargenaufzeichnungen. Bewahren Sie bei sicherheitsrelevanten Teilen Fotos der Verpackung und des Etiketts zusammen mit Ihren Bestelldokumenten auf.
 </details>
 
 ## Verwandte Ressourcen

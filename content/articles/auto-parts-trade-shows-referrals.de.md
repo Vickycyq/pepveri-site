@@ -1,7 +1,7 @@
 ---
-title: "Messen für Autoteile und Empfehlungen: So finden Sie verifizierte Lieferanten in China"
-description: "Nutzen Sie das Ausstellerverzeichnis als kostenlose Vorabprüfung, erfassen Sie die richtigen Felder an jedem Stand und überprüfen Sie jeden Lead innerhalb von 48 Stunden – ein Einkaufsführer für Messen und Empfehlungen."
-lead: "Nutzen Sie das Ausstellerverzeichnis als kostenlose Vorabprüfung, erfassen Sie die richtigen Felder an jedem Stand und überprüfen Sie jeden Lead innerhalb von 48 Stunden – ein Einkaufsführer für Messen und Empfehlungen."
+title: "Autoteile Messen und Empfehlungen in China nutzen"
+description: "Autoteile Messen und Empfehlungen in China: Ausstellerlisten als Vorprüfung, die richtigen Felder am Stand und Nachverfolgung innerhalb von 48 Stunden."
+lead: "Eine Messe liefert mehr als Visitenkarten – wenn Sie wissen, welche Fragen Sie an jedem Stand stellen."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Grundlagen der Beschaffung von Autoteilen in China"
@@ -72,14 +72,14 @@ Bereiten Sie vor der Reise ein kurzes Beschaffungspaket vor. Geben Sie die genau
 
 Nach vierzig Kabinen sieht alles beim Alten aus. Schreiben Sie sofort auf die Visitenkarte: Standnummer und Ihren Eindruck. Tragen Sie dann jeden Lieferanten in eine Tabelle mit denselben Spalten ein.
 
-| Feld zum Aufzeichnen | Weil es wichtig ist |
+| zu erfassendes Feld | warum es zählt |
 |---|---|
-| Produktfoto | Unterscheidet später ähnlich aussehende Teile |
-| Karte des benannten Kontakts | Sie brauchen die Person, die die Bestellung abwickelt, nicht den Standbegrüßer |
-| Preis an eine Menge gebunden | Um den Preis nicht zu beziffern, gibt es keine Kosten |
-| Mindestbestellmenge | Entscheidet, ob der Lieferant zu Ihrer ersten Bestellung passt |
-| Vorlaufzeit | Revela se eles mantêm estoque ou fazem schluchzen encomenda |
-| Ihr Eindruck | Fabrik oder Handel, schnell oder schnell, warten Sie, bevor Sie es besuchen oder nicht |
+| Produktfoto | unterscheidet später ähnlich aussehende Teile |
+| Karte des benannten Kontakts | Sie brauchen die Person, die die Bestellung bearbeitet, nicht den Standbegrüßer |
+| Preis mit Bezugsmenge | ein Preis ohne Menge ist kein Angebot |
+| Mindestbestellmenge | entscheidet, ob der Lieferant zu Ihrer Erstbestellung passt |
+| Lieferzeit | zeigt, ob der Anbieter Lager hält oder auf Bestellung fertigt |
+| Ihr Eindruck | Fabrik oder Händler, schnell oder langsam, ein Besuch wert oder nicht |
 
 Streben Sie drei glaubwürdige Kandidaten pro Teil an. Senden Sie jeweils eine Musteranfrage und eine formelle Angebotsanfrage. Beobachten Sie, wer zuerst antwortet. Ein Lieferant, der vor der Bestellung langsam ist, wird nach der Bestellung selten schnell. Der beste Kandidat ist oft derjenige, der ein echtes, detailliertes Angebot sendet, bevor ihn jemand verfolgt.
 
@@ -152,67 +152,59 @@ Messen und Empfehlungen bieten Ihnen bessere Ausgangspunkte als eine Kaltsuche. 
 ## Häufig gestellte Fragen
 
 **1. Lohnt es sich auf Messen für die Beschaffung von Autoteilen noch?**
-
 <details>
 <summary>Antwort</summary>
 
-Ja, um schnell eine verifizierte Auswahlliste zu erstellen. Die Automechanika Shanghai 2025 zog 7.465 Aussteller aus 44 Ländern auf 383.000 Quadratmetern an. Sie können physische Muster prüfen, die technische Tiefe beurteilen und mehrere Lieferanten an einem Ort treffen. Entscheiden Sie sich für eine Auswahlliste, nicht nur für einen Reisepass.
+Ja, für die schnelle Erstellung einer verifizierten Auswahlliste. Die Automechanika Shanghai 2025 zog 7.465 Aussteller aus 44 Ländern auf 383.000 Quadratmetern an. Sie können physische Muster prüfen, die technische Tiefe beurteilen und mehrere Lieferanten an einem Ort treffen. Wählen Sie eine Auswahlliste, nicht nur einen Reisepass.
 </details>
 
 **2. Kann ich ein Messeverzeichnis nutzen, ohne vor Ort zu sein?**
-
 <details>
 <summary>Antwort</summary>
 
-Ja. Ausstellerlisten sind öffentlich. Laden Sie das Verzeichnis herunter, filtern Sie nach Kategorie und Land und senden Sie dann eine E-Mail an die passenden Unternehmen mit derselben technischen Frage, die Sie auf einer Plattform stellen würden. Fragen Sie nach den Messen, an denen sie teilnehmen, und nach der Standnummer. Sie können die Antwort anhand des offiziellen Verzeichnisses überprüfen – eine vage Antwort ist ein Signal.
+Ja. Ausstellerlisten sind öffentlich. Laden Sie das Verzeichnis herunter, filtern Sie nach Kategorie und Land und senden Sie dann eine E-Mail an die passenden Unternehmen mit der gleichen technischen Frage, die Sie auf einer Plattform stellen würden. Fragen Sie, an welchen Messen sie teilnehmen und welche Standnummer sie haben. Sie können die Antwort anhand des offiziellen Verzeichnisses überprüfen – eine vage Antwort ist ein Signal.
 </details>
 
 **3. Was soll ich an jedem Stand aufzeichnen?**
-
 <details>
 <summary>Antwort</summary>
 
-Erfassen Sie sechs Felder: Produktfoto, die Visitenkarte der Person, mit der Sie tatsächlich zu tun haben, an eine Menge gebundener Preis, MOQ, Lieferzeit und Ihren Eindruck – Fabrik oder Händler, schnell oder langsam. Nach vierzig Kabinen sieht alles beim Alten aus. Eine gemeinsame Tabelle sorgt für einen ehrlichen Vergleich.
+Erfassen Sie sechs Felder: Produktfoto, die Visitenkarte der Person, mit der Sie tatsächlich zu tun haben, an eine Menge gebundener Preis, MOQ, Lieferzeit und Ihren Eindruck – Fabrik oder Händler, schnell oder langsam. Nach vierzig Ständen sieht alles beim Alten aus. Eine gemeinsame Tabelle sorgt für einen ehrlichen Vergleich.
 </details>
 
 **4. Wie überprüfe ich einen Lieferanten, den ich auf einer Messe getroffen habe?**
-
 <details>
 <summary>Antwort</summary>
 
-Erhalten Sie innerhalb von 24 bis 48 Stunden den genauen chinesischen Firmennamen und die 18-stellige USCC, prüfen Sie auf gsxt.gov.cn den aktiven Status und den Herstellungsumfang, überprüfen Sie Gerichts- und unehrliche Schuldneraufzeichnungen und bestätigen Sie, dass der Zahlungsempfänger auf der Proforma-Rechnung mit dem lizenzierten Unternehmen übereinstimmt. Überweisen Sie niemals eine Einzahlung auf ein Privatkonto.
+Besorgen Sie sich innerhalb von 24 bis 48 Stunden den genauen chinesischen Firmennamen und die 18-stellige USCC, prüfen Sie auf gsxt.gov.cn den aktiven Status und den Herstellungsumfang, überprüfen Sie Gerichts- und unehrliche Schuldnerunterlagen und bestätigen Sie, dass der Zahlungsempfänger auf der Proforma-Rechnung mit dem lizenzierten Unternehmen übereinstimmt. Überweisen Sie niemals eine Anzahlung auf ein Privatkonto.
 </details>
 
 **5. Bedeutet ein großer Stand, dass ein Lieferant eine echte Fabrik ist?**
-
 <details>
 <summary>Antwort</summary>
 
-Nein. Auf einem Stand wird angezeigt, dass der Aussteller für die Fläche bezahlt und die Waren versandt hat. Dies ist ein nützlicher Kostenfilter und kein Eigentumsnachweis. Erkundigen Sie sich, wo sich die Fabrik befindet, fordern Sie ein Live-Workshop-Video und aktuelle Frachtbriefe an. Ein echter Hersteller freut sich über einen Werksbesuch nach der Messe; ein Handelsvermittler bleibt stehen.
+Nein. Ein Stand zeigt, wie der Aussteller für die Fläche bezahlt und die Waren versandt hat. Das ist ein nützlicher Kostenfilter und kein Eigentumsnachweis. Erkundigen Sie sich, wo sich die Fabrik befindet, fordern Sie ein Live-Workshop-Video und aktuelle Frachtbriefe an. Ein seriöser Hersteller freut sich über einen Werksbesuch nach der Messe; ein Handelsvermittler steht an den Ständen.
 </details>
 
 **6. Sind Empfehlungen bei der Lieferantensuche zuverlässig?**
-
 <details>
 <summary>Antwort</summary>
 
-Sie sind oft die besten Leads. Eine Empfehlung von jemandem, der bereits drei Bestellungen bei einem Lieferanten aufgegeben hat, übertrifft ein Plattform-Badge. Stellen Sie jedoch eine konkrete Frage – eine Teilekategorie, eine Mindestbestellmenge und einen Zielmarkt – und nicht „Kennen Sie einen guten Lieferanten.“ Und überprüfen Sie die Überweisung anhand derselben Checkliste.
+Sie sind oft die besten Leads. Eine Empfehlung von jemandem, der bereits drei Bestellungen bei einem Lieferanten aufgegeben hat, ist besser als ein Plattform-Abzeichen. Stellen Sie jedoch eine bestimmte Frage – eine Teilekategorie, eine Mindestbestellmenge und einen Zielmarkt – und nicht „Kennen Sie einen guten Lieferanten“. Und überprüfen Sie die Empfehlung anhand derselben Checkliste.
 </details>
 
 **7. Kann ich den Lieferanten eines Mitbewerbers finden?**
-
 <details>
 <summary>Antwort</summary>
 
-In den USA sind Importaufzeichnungen öffentlich. Dienste wie ImportGenius, Panjiva und ImportYeti zeigen, welche ausländische Fabrik eine Marke liefert. Das Vereinigte Königreich und die EU veröffentlichen nicht die gleichen Daten auf Sendungsebene. Erstellen Sie damit eine Auswahlliste und überprüfen Sie diese dann unabhängig.
+In den USA sind Importaufzeichnungen öffentlich. Dienste wie ImportGenius, Panjiva und ImportYeti zeigen, welche ausländische Fabrik eine Marke liefert. Das Vereinigte Königreich und die EU veröffentlichen nicht dieselben Daten auf Sendungsebene. Erstellen Sie damit eine Auswahlliste und überprüfen Sie sie dann unabhängig.
 </details>
 
 **8. Soll ich auf der Messe eine Bestellung aufgeben?**
-
 <details>
 <summary>Antwort</summary>
 
-Normalerweise nein. Sammeln Sie Angebote und Muster, erhalten Sie schriftliche Antworten auf Ihre Fragen und vergleichen Sie diese, bevor Sie sich verpflichten. Ein Lieferant, der vor der Bestellung nur langsam antwortet, beschleunigt danach selten. Versenden Sie Muster per Kurier nach Hause und vergleichen Sie sie mit Ihren Spezifikationen, bevor Sie einen Pilotauftrag erteilen.
+Normalerweise nein. Holen Sie Angebote und Muster ein, holen Sie sich schriftliche Antworten auf Ihre Fragen und vergleichen Sie sie dann, bevor Sie sich verpflichten. Ein Lieferant, der vor der Bestellung nur langsam antwortet, beschleunigt danach selten. Versenden Sie Muster per Kurier nach Hause und vergleichen Sie sie mit Ihren Spezifikationen, bevor Sie einen Pilotauftrag erteilen.
 </details>
 
 ## Verwandte Ressourcen

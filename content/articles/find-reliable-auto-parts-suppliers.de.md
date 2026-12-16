@@ -1,7 +1,7 @@
 ---
-title: "So finden Sie zuverlässige Autoteilelieferanten in China (vollständiger Leitfaden)"
-description: "Eine Schritt-für-Schritt-Anleitung zur Suche nach zuverlässigen Autoteilelieferanten in China. Vergleichen Sie Beschaffungskanäle, überprüfen Sie Geschäftslizenzen und IATF 16949, unterscheiden Sie Fabriken von Händlern und testen Sie, bevor Sie skalieren."
-lead: "Eine Schritt-für-Schritt-Anleitung zur Suche nach zuverlässigen Autoteilelieferanten in China. Vergleichen Sie Beschaffungskanäle, überprüfen Sie Geschäftslizenzen und IATF 16949, unterscheiden Sie Fabriken von Händlern und testen Sie, bevor Sie skalieren."
+title: "Zuverlässige Autoteilelieferanten China finden"
+description: "Zuverlässige Autoteilelieferanten in China finden: Alibaba, 1688, Messen und geprüfte Kanäle im Vergleich – mit Checkliste für Audit, Muster und Passung."
+lead: "Die richtigen Lieferanten zu finden ist kein Zufall. Es beginnt mit einer klaren Teilespezifikation und endet mit einem Audit."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Grundlagen der Beschaffung von Autoteilen in China"
@@ -50,7 +50,7 @@ Die meisten Beschaffungsprobleme beginnen, bevor der erste Lieferant kontaktiert
 
 Ein klares Briefing bewirkt zwei Dinge. Dadurch können Fabriken präzise Angebote abgeben und Sie können diese fair vergleichen. Versenden Sie das gleiche Briefing an fünf Lieferanten, und die Unterschiede in ihren Antworten werden nützlich. Senden Sie eine einzeilige Frage und jede Antwort sieht gleich aus.
 
-Ein Käufer suchte nach „Bremsbeläge für Toyota“ und erhielt elf Angebote, die zwischen 3 und 14 US-Dollar lagen. Die Zitate waren nicht vergleichbar. Einige waren aus Keramik, andere aus Halbmetall. Einige enthielten eine Reibungsformel, andere nicht. Er hat den Auftrag mit der genauen OE-Nummer, dem Reibungsgrad und den Zertifizierungsanforderungen umgeschrieben. Die zweite Runde ergab drei echte Notierungen mit einem Abstand von 8 % zueinander. Die Spezifikation führte die Filterung durch, bevor er ein einzelnes Unternehmen verifizierte.
+Ein Käufer suchte nach „Bremsbeläge für Toyota“ und erhielt elf Angebote, die zwischen 3 und 14 US-Dollar lagen. Die Angebote waren nicht vergleichbar. Einige waren aus Keramik, andere aus Halbmetall. Einige enthielten eine Reibungsformel, andere nicht. Er hat den Auftrag mit der genauen OE-Nummer, dem Reibungsgrad und den Zertifizierungsanforderungen umgeschrieben. Die zweite Runde ergab drei echte Notierungen mit einem Abstand von 8 % zueinander. Die Spezifikation führte die Filterung durch, bevor er ein einzelnes Unternehmen verifizierte.
 
 ## Wo man Autoteilelieferanten in China findet
 
@@ -78,12 +78,12 @@ In Branchenverzeichnissen und vertrauenswürdigen Empfehlungen finden sich oft F
 
 Verwenden Sie diese Tabelle, um zu entscheiden, wo Sie beginnen möchten.
 
-| Plataforma | Überprüfung | Guter Schutz | Melhor Abs | Hauptbeschränkung |
+| Plattform | Prüfung | bester Schutz | am besten für |Haupteinschränkung |
 |---|---|---|---|---|
-| Alibaba.com | Fornecedor de ouro, fornecedor verificado | Kommerzielle Garantie auf unbezahlte Fahrräder | Ampla gama, PME | Handelsliste und auch Stoffe |
-| Zurück zu China.com | Bitte beachten Sie, dass die Auditorien der Terceiros nicht zugänglich sind | Überprüfungen von Dokumenten und Auditorien | Maschinen, Großindustrielle | Base de fornecedores menor |
-| Fontes Globeais | Verifizierter Hersteller, Auditorien nicht lokal | Überprüfen Sie die Standortsysteme | Eletrônicos, Compradors Sofisticados | Weniger Gründe, mehr als genug |
-| 1688.com | Etwas plataforma doméstica | Nichts für internationale Käufer | Preise direkt aus dem Stoff | Chinesische Sprache, genau ein Agent |
+| Alibaba.com | Gold Supplier, Verified Supplier | Trade Assurance auf abgedeckten Bestellungen | breites Sortiment, KMU | listet auch Händler, nicht nur Fabriken |
+| Made-in-China.com | Assessed Supplier, Prüfungen durch Dritte | Dokumenten- und Auditprüfung | Maschinen, Industrieteile | kleinere Lieferantenbasis |
+| Global Sources | Verified Manufacturer, Vor-Ort-Audits | systematische lokale Prüfungen | Elektronik, anspruchsvolle Käufer | weniger Lieferanten, höhere Preise |
+| 1688.com | nur Inlandsplattform | für internationale Käufer keiner | Preise direkt ab Fabrik | chinesische Sprache, Agent nötig |
 
 Ein Gold-Lieferantenabzeichen ist eine kostenpflichtige Mitgliedschaft. Es kostet ungefähr 3.000 bis 6.000 US-Dollar pro Jahr und garantiert keine Ehrlichkeit. Schauen Sie genauer hin, bevor Sie handeln.
 
@@ -137,14 +137,14 @@ Stellen Sie eine Frage, die nur ein Produzent kennen würde. „Welche Presskraf
 
 Vergleichen Sie es mit drei weiteren Signalen:
 
-| Sinal | Stoff | Empresa-Werbung |
+| Signal | Fabrik | Handelsunternehmen |
 |---|---|---|
-| Ende der Lizenz | Industriezone | Kommerzieller Schreibschreiber |
-| Produktauswahl | Peças estreitas e relacionadas | Mehrere Kategorien sind nicht relevant |
-| Zugang zum Büro | Vídeo ao vivo, Maschinen benannt | Banco de fotos, prêmios na parede |
-| Perguntas de Processo | Spezifische Zahlen | Respostas vagas |
+| Adresse der Gewerbelizenz | Industriegebiet | Geschäftsbüro |
+| Produktpalette | schmal, verwandte Teile | viele unzusammenhängende Kategorien |
+| Werkstattzugang | Live-Video, benannte Maschinen | Stockfotos, Auszeichnungen an der Wand |
+| Fragen zum Prozess | konkrete Zahlen | vage Antworten |
 
-Ein Käufer fragte eine angebliche Injektorfabrik nach deren Prüfgeräten. Der Verkäufer schickte eine Broschüre. Ein zweiter Lieferant beschrieb den Prüfstand und schickte ein Live-Video vom laufenden Betrieb. Das zweite Zitat war höher. Es war auch die echte Fabrik.
+Ein Käufer fragte eine angebliche Injektorfabrik nach deren Prüfgeräten. Der Verkäufer schickte eine Broschüre. Ein zweiter Lieferant beschrieb den Prüfstand und schickte ein Live-Video vom laufenden Betrieb. Das zweite Angebot war höher. Es war auch die echte Fabrik.
 
 Wenn Sie planen, zur Verifizierung auszufliegen, deckt unser [Visit China Guide](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) die Routine vor Ort ab.
 
@@ -178,67 +178,59 @@ Ein Signal könnte eine Erklärung haben. Zwei zusammen sollten Sie langsamer ma
 ## Häufig gestellte Fragen
 
 **1. Wie finde ich zuverlässige Autoteilelieferanten in China?**
-
 <details>
 <summary>Antwort</summary>
 
-Beginnen Sie mit einer klaren Teilespezifikation und durchsuchen Sie dann verifizierte Kanäle – Alibaba, Made-in-China, Global Sources und Messen. Erstellen Sie eine Auswahlliste mit drei bis fünf Personen. Überprüfen Sie dann jeden einzeln. Einen Namen zu finden ist Entdeckung; Die Bestätigung, dass es echt ist, ist eine Verifizierung.
+Beginnen Sie mit einer klaren Teilespezifikation und durchsuchen Sie dann verifizierte Kanäle – Alibaba, Made-in-China, Global Sources und Messen. Erstellen Sie eine Auswahlliste von drei bis fünf. Überprüfen Sie dann jeden einzeln. Einen Namen zu finden ist Entdeckung; zu bestätigen, dass er echt ist, ist Verifizierung.
 </details>
 
 **2. Ist Alibaba Goldlieferant genug, um einem Lieferanten zu vertrauen?**
-
 <details>
 <summary>Antwort</summary>
 
-Nein. Gold Supplier ist eine kostenpflichtige Mitgliedschaft, keine Qualitätsgarantie. Das Abzeichen kostet etwa 3.000 bis 6.000 US-Dollar pro Jahr. Überprüfen Sie den Status des verifizierten Lieferanten, die Trade Assurance-Grenzwerte und den Transaktionsverlauf und überprüfen Sie dann unabhängig die Geschäftslizenz.
+Nein. Goldlieferant ist eine kostenpflichtige Mitgliedschaft, keine Qualitätsgarantie. Das Abzeichen kostet etwa 3.000 bis 6.000 US-Dollar pro Jahr. Überprüfen Sie den Status des verifizierten Lieferanten, die Trade Assurance-Grenzen und den Transaktionsverlauf und überprüfen Sie dann unabhängig die Geschäftslizenz.
 </details>
 
 **3. Wie überprüfe ich eine chinesische Geschäftslizenz?**
-
 <details>
 <summary>Antwort</summary>
 
-Fordern Sie die Lizenz und den 18-stelligen Unified Social Credit Code an. Geben Sie es im National Enterprise Credit Information Publicity System (gsxt.gov.cn / NECIPS) ein. Bestätigen Sie den Namen, das Registrierungsdatum und den Status und stellen Sie sicher, dass der Geschäftsumfang die Herstellung und nicht nur den Handel umfasst.
+Fordern Sie die Lizenz und ihren 18-stelligen Unified Social Credit Code an. Geben Sie sie im National Enterprise Credit Information Publicity System (gsxt.gov.cn / NECIPS) ein. Bestätigen Sie den Namen, das Registrierungsdatum und den Status und stellen Sie sicher, dass der Geschäftsumfang die Fertigung und nicht nur den Handel umfasst.
 </details>
 
 **4. Wie verifiziere ich ein IATF 16949-Zertifikat?**
-
 <details>
 <summary>Antwort</summary>
 
-Nutzen Sie das IATF-Kundenportal. Suchen Sie nach der Zertifikatsnummer oder dem USI-Standortcode – nicht nach der internen Nummer der Zertifizierungsstelle. Überprüfen Sie den Status: „Ausgestellt“ ist gültig, „Gesperrt“ oder „Zurückgezogen“ ist ein Problem. Es kann zwei bis vier Wochen dauern, bis neue Zertifikate erscheinen. Eine aktuelle Lücke ist also nicht immer ein Betrug.
+Verwenden Sie das IATF-Kundenportal. Suchen Sie nach der Zertifikatsnummer oder dem USI-Standortcode – nicht nach der internen Nummer der Zertifizierungsstelle. Überprüfen Sie den Status: „Ausgestellt“ ist gültig, „Ausgesetzt“ oder „Zurückgezogen“ stellt ein Problem dar. Es kann zwei bis vier Wochen dauern, bis neue Zertifikate angezeigt werden, sodass eine aktuelle Lücke nicht immer ein Betrug ist.
 </details>
 
 **5. Wie kann ich eine Fabrik von einem Handelsunternehmen unterscheiden?**
-
 <details>
 <summary>Antwort</summary>
 
-Stellen Sie eine bestimmte Prozessfrage, z. B. welche Presskraft für ein Teil verwendet wird. Eine Fabrik antwortet mit einer Nummer; ein Händler lenkt ab. Überprüfen Sie die Lizenzadresse – ein Industriegebiet deutet auf eine Fabrik hin, ein Handelsbüro auf einen Händler. Ein Live-Video der Linie klärt die Sache.
+Stellen Sie eine bestimmte Prozessfrage, beispielsweise welche Presstonnage sie für ein Teil verwenden. Eine Fabrik antwortet mit einer Nummer; ein Händler lenkt ab. Überprüfen Sie die Lizenzadresse – ein Industriegebiet schlägt eine Fabrik vor, ein Handelsbüro schlägt einen Händler vor. Ein Live-Video der Linie klärt die Sache.
 </details>
 
 **6. Welche Messe eignet sich am besten für die Beschaffung von Autoteilen?**
-
 <details>
 <summary>Antwort</summary>
 
-Die Automechanika Shanghai ist die größte in Asien – 2025 lockte sie über 7.000 Aussteller auf 383.000 Quadratmetern an. Die Canton Fair findet zweimal im Jahr statt. CIAPE verfügt über starke OE-Lieferanten und die Ruian Auto Parts Expo bietet direkten Zugang zu Herstellern aus Wenzhou.
+Die Automechanika Shanghai ist die größte in Asien – 2025 lockte sie über 7.000 Aussteller auf 383.000 Quadratmetern an. Die Canton Fair findet zweimal im Jahr statt. CIAPE verfügt über starke Erstausrüster und die Ruian Auto Parts Expo bietet direkten Zugang zu Herstellern aus Wenzhou.
 </details>
 
 **7. Wie viele Lieferanten sollte ich kontaktieren, bevor ich mich entscheide?**
-
 <details>
 <summary>Antwort</summary>
 
-Nehmen Sie drei bis fünf in die engere Auswahl und vergleichen Sie Leistungsfähigkeit, Compliance, Kommunikation und Preis. Die Vergabe an einen Lieferanten ohne Vergleich verringert Ihren Einfluss. Das günstigste Angebot ist oft aus gutem Grund günstig.
+Nehmen Sie drei bis fünf in die engere Auswahl und vergleichen Sie Leistungsfähigkeit, Compliance, Kommunikation und Preis. Die Vergabe an einen Lieferanten ohne Vergleich nimmt Ihren Einfluss. Das günstigste Angebot ist oft aus gutem Grund günstig.
 </details>
 
 **8. Soll ich einen Sourcing-Agenten nutzen, um Lieferanten zu finden?**
-
 <details>
 <summary>Antwort</summary>
 
-Ein Agent mit einem lokalen Netzwerk kann innerhalb von Tagen statt Wochen eine verifizierte Auswahlliste liefern und berechnet in der Regel eine Provision von 2–10 %. Bei einem Erstauftrag oder einem kleinen Team kosten die verhinderten Fehler oft mehr als das Honorar. Sie können die Schritte hier auch verwenden, um es selbst zu tun.
+Ein Agent mit einem lokalen Netzwerk kann innerhalb von Tagen statt Wochen eine verifizierte Auswahlliste liefern und berechnet in der Regel eine Provision von 2–10 %. Bei einem Erstauftrag oder einem kleinen Team kosten die verhinderten Fehler oft mehr als die Gebühr. Sie können die Schritte hier auch nutzen, um es selbst zu erledigen.
 </details>
 
 ## Verwandte Ressourcen
@@ -280,9 +272,9 @@ Ein Agent mit einem lokalen Netzwerk kann innerhalb von Tagen statt Wochen eine 
 - [Erklärung der Qualität chinesischer Autoteile](https://pepveri.com/de/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/) – Testen Sie einen Lieferanten.
 - [MOQ für Autoteile, Lieferzeiten und Preise](https://pepveri.com/de/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/) – Menge und Preis.
 - [So importieren Sie Autoteile aus China](https://pepveri.com/de/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/) – der vollständige Prozess.
-- [Wenzhou & Rui'an Aftermarket-Cluster](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) – Verschleißteile im großen Maßstab.
+- [Wenzhou & Rui’an Aftermarket-Cluster](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) – Verschleißteile im großen Maßstab.
 - [Autoteilezentren in Guangdong](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangdong-auto-parts-hubs/) – Guangzhou, Foshan und Shenzhen.
-- [Auto Parts Compliance Guide: IATF 16949, ECE, CCC und Import Rules](https://pepveri.com/de/resources/sourcing-considerations/supplier-verification-factory-audit/auto-parts-compliance-certifications/) – Sortiersystem aus der Produktzertifizierung.
+- [Leitfaden zu Autoteile-Zertifizierungen: IATF 16949, ECE, CCC und Importvorschriften](https://pepveri.com/de/resources/sourcing-considerations/supplier-verification-factory-audit/auto-parts-compliance-certifications/) – Sortiersystem aus der Produktzertifizierung.
 
 ## Arbeiten Sie mit einem Pepveri Beschaffungspartner zusammen
 

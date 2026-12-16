@@ -1,7 +1,7 @@
 ---
-title: "Beschaffung von Aftermarket-Autoteilen aus China: Qualitätsstufen und häufige Fehler"
-description: "Machen Sie sich mit den vier Qualitätsstufen von Aftermarket-Autoteilen in China vertraut, wie Sie jedes einzelne mit echten Beweisen überprüfen können, welche Stufe zu jedem Teil passt und welche Fehler Käufer Geld kosten."
-lead: "Machen Sie sich mit den vier Qualitätsstufen von Aftermarket-Autoteilen in China vertraut, wie Sie jedes einzelne mit echten Beweisen überprüfen können, welche Stufe zu jedem Teil passt und welche Fehler Käufer Geld kosten."
+title: "Qualitätsstufen Aftermarket Autoteile China"
+description: "Qualitätsstufen von Aftermarket Autoteilen aus China: OEM-äquivalent, Premium, Economy und White-Label – mit Prüfungen, die den Preis erklären."
+lead: "Vier Stufen, die im Katalog identisch aussehen und sich in Material und Tests unterscheiden."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Grundlagen der Beschaffung von Autoteilen in China"
@@ -48,18 +48,18 @@ Sagen Sie die Stufe bei jeder Anfrage laut. Schreiben Sie es auf die Bestellung.
 
 Hinter dem Spread stehen vier Kostenfaktoren. Die Materialqualität steht an erster Stelle. Eine aus FC200-Eisen gegossene Bremsscheibe kostet weniger als eine aus FC250 gegossene. Im Regal sehen die beiden gleich aus. Sie verhalten sich bei Hitze ganz anders. Es folgen Wärmebehandlung und Bearbeitung. Ein Rotor, dessen Bearbeitung nicht den Toleranzen entspricht, wird sich verziehen. Als nächstes kommt es auf die Inspektionsrate an; Eine Fabrik, die jedes Los prüft, kostet mehr als eine, die eine Probe prüft. Rückverfolgbarkeit und Garantie schließen die Liste ab. Beide kosten Geld und beide schützen Sie im Schadensfall.
 
-Eine Ersparnis von 0,50 $ bei einem Rotor sieht gering aus. Bei 10.000 Einheiten geht es für die Fabrik um echtes Geld. Es wird für Sie zu einem Garantieproblem. Aus diesem Grund beginnt die Beschaffung von Aftermarket-Autoteilen aus China mit der Qualität und nicht mit dem Preis. Bei zwei Zitaten, die sich um 40 % unterscheiden, handelt es sich in der Regel um zwei unterschiedliche Produkte mit demselben Namen.
+Eine Ersparnis von 0,50 $ bei einem Rotor sieht gering aus. Bei 10.000 Einheiten geht es für die Fabrik um echtes Geld. Es wird für Sie zu einem Garantieproblem. Aus diesem Grund beginnt die Beschaffung von Aftermarket-Autoteilen aus China mit der Qualität und nicht mit dem Preis. Bei zwei Angeboten, die sich um 40 % unterscheiden, handelt es sich in der Regel um zwei unterschiedliche Produkte mit demselben Namen.
 
 ## Die vier Qualitätsstufen von Aftermarket-Autoteilen
 
 Verwenden Sie diese Tabelle, um ein Angebot abzugeben, bevor Sie den Preis beurteilen. Der Index verwendet den Händlerteil als 100.
 
-| Nivel | o que é | Preisindex | Tente solicitar | O melhor para | Regisseur Riesgo |
+| Stufe | Was es ist | Preisindex | Nachweis anfordern | Gut geeignet für | Hauptrisiko |
 |---|---|---|---|---|---|
-| 1. Entspricht einem OEM/OES | Hergestellt von einem OE-Verkäufer gemäß den Originalspezifikationen, Markenrecht. | 45–70 | Prüfercode, veröffentlicht, IATF 16949, keine Website | Peças de ségurança eletrônica. | Der Täter könnte nur wenige andere Möglichkeiten bieten |
-| 2. Mercado de repuestos premium | Marken unabhängig davon, ob sie den OE-Spezifikationen entsprechen oder übertroffen werden | 25–50 | Markenhinweise, Testbericht, Garantie. | Suspensão, bombas, peças de desgaste. | Qualidade ideal em todas as linhas de produtos |
-| 3. Padrão/Wirtschaft | Konstruieren Sie ein gleichwertiges Preis-Leistungs-Verhältnis mit entspannter Toleranz | 15–35 | Grundlegende Abmessungen und Materialspezifikationen. | Carros elegantes e de baixa quilometragem | Vida corta, prefeito tasa de fallas |
-| 4. Etiqueta branca/cópia | Bescheinigung auf dem Markt, gebrochen oder neu | 8–25 | Im Großen und Ganzen nichts | Es gibt keine Kritiker von Kosmetika | Sem trazabilidade, exposição segura |
+| 1. OEM-äquivalent / OES | Von einem OE-Lieferanten nach Originalspezifikation gefertigt, unter eigener Marke | 45–70 | Lieferantencode, Zeichnung, IATF 16949 am Standort | sicherheitsrelevante Teile, Elektronik | Lieferant stellt möglicherweise eine andere Aftermarket-Linie her |
+| 2. Premium-Aftermarket | Unabhängige Marke, die OE-Spezifikation erfüllt oder übertrifft | 25–50 | Markendaten, Prüfbericht, Garantie | Fahrwerk, Pumpen, Verschleißteile | Ungleichmäßige Qualität zwischen Produktlinien |
+| 3. Standard / Economy | Auf einen Preispunkt ausgelegt, großzügige Toleranzen | 15–35 | Grundabmessungen, Materialspezifikation | Verkleidung, Fahrzeuge mit geringer Laufleistung | kurze Lebensdauer, höhere Ausfallrate |
+| 4. White-Label / Kopie | Ohne Marke, schwache oder keine Zertifizierung | 8–25 | in der Regel keiner | nur unkritische Kosmetikteile | keine Rückverfolgbarkeit, Sicherheitsrisiko |
 
 ### Tier 1 – OEM-Äquivalent / OES
 
@@ -104,14 +104,14 @@ Weitere Informationen zu den Lieferanten, die hinter der Behauptung stehen, find
 
 Legen Sie niemals eine Ebene für den gesamten Katalog fest. Legen Sie eine Regel pro Teilefamilie fest.
 
-| Teil der Familie | nível sensato | Razão |
+| Teilefamilie | Sinnvolle Stufe | Grund |
 |---|---|---|
-| Frenos, Richtung, Airbags. | Stufe 1 | O custo do fracasso supera com o crescimento do Horror |
-| Motor-, Spulen- und Modulsensoren. | Stufe 1 | Probleme bei der Ableitung und den Anschlüssen bei der Verwendung oder im Auto |
-| Braços de controle, bombas de água, arrancadores. | Stufe 2 | Weniger Markenzeichen oder Originalausrüstung |
-| Filtros, Limpiaparabrisas, Bombillas. | Stufe 2 oder 3 | Artigos de curta duração, pouco em jogo |
-| Molduras Innenräume, Carcaças de Espelho | Stufe 3 oder 4 | Ein Blick ist das Wichtigste, was Sie tun müssen |
-| Wiederaufbereitete Teile | Von einem Spezialisten geprüft | Die Qualität wird zentral beurteilt, da vorläufig über das Ergebnis entschieden wird |
+| Bremsen, Lenkung, Airbags | Stufe 1 | Ausfallkosten übersteigen die Ersparnis bei weitem |
+| Motorsensoren, Zündspulen, Steuergeräte | Stufe 1 | Drift und Steckerprobleme legen das Fahrzeug still |
+| Querlenker, Wasserpumpen, Anlasser | Stufe 2 | Gute Marken erreichen oder übertreffen OE-Qualität |
+| Filter, Wischer, Glühbirnen | Stufe 2 oder 3 | kurzlebige Teile, geringes Risiko |
+| Innenverkleidung, Außenspiegel-Kappen | Stufe 3 oder 4 | Aussehen zählt mehr als Technik |
+| Aufgearbeitete Aggregate | geprüfter Spezialist | Kernqualität und Prüfung entscheiden über das Ergebnis |
 
 Schreiben Sie die Regel in Ihre Bestellung. Ein Lieferant, der Tier 1 für Bremsen angeben muss, kann nicht stillschweigend Tier 3 senden. Eine Matrix wie diese ist der schnellste Weg, die Beschaffung von Ersatzteilen für den Ersatzteilmarkt aus China vorhersehbar zu machen. Sie legen die Stufe fest, bevor der Lieferant ein Angebot macht. Der Lieferant konkurriert dann um den Preis innerhalb der von Ihnen gewählten Qualität und nicht darum, wie wenig er in das Teil investieren kann.
 
@@ -121,7 +121,7 @@ Die Stufen sind nach Region gruppiert. Die Kenntnis der Karte erspart Wege.
 
 - **Guangzhou und Foshan** – die größte Auswahl, von Tier-1-Exportfabriken bis hin zu Marktständen. Gut für japanische Anwendungen und gemischte Behälter.
 - **Shanghai und Ningbo** – stärker bei hochwertigen Passagierteilen und neuen Energiekomponenten. Besser für Tier-1- und Tier-2-Programme.
-- **Wenzhou und Rui'an** – tief im Fahrwerk, in den Brems- und Elektroteilen. Starke Fabriken stehen neben kleinen Werkstätten. Überprüfen Sie sorgfältig.
+- **Wenzhou und Rui’an** – tief im Fahrwerk, in den Brems- und Elektroteilen. Starke Fabriken stehen neben kleinen Werkstätten. Überprüfen Sie sorgfältig.
 - **Changzhou und das Jangtse-Delta** – Karosserieteile, Crash-Teile und Werkzeuge.
 - **Chongqing und Sichuan** – Hochleistungs-, Motor- und Elektrofahrzeugkomponenten.
 
@@ -159,63 +159,55 @@ Eine Fabrik antwortet mit Zahlen und einer Frage. Ein Händler antwortet mit ein
 ## FAQ
 
 **1. Welche Qualitätsstufen gibt es für Aftermarket-Autoteile?**
-
 <details>
 <summary>Antwort</summary>
 
-Der Großteil des Marktes ist in vier Stufen unterteilt: OEM-Äquivalent oder OES, Premium-Ersatzteilmarkt, Standard oder Economy und White-Label-Kopien. Sie können in einem Katalog identisch aussehen. Sie unterscheiden sich in Materialien, Tests, Rückverfolgbarkeit und Preis. Erkundigen Sie sich, welche Stufe ein Angebot abdeckt, bevor Sie Zahlen vergleichen.
+Der Großteil des Marktes ist in vier Stufen eingeteilt: OEM-äquivalent oder OES, Premium-Aftermarket, Standard oder Economy und White-Label-Kopien. Sie können in einem Katalog identisch aussehen. Sie unterscheiden sich in Materialien, Tests, Rückverfolgbarkeit und Preis. Fragen Sie, welche Stufe ein Angebot abdeckt, bevor Sie Zahlen vergleichen.
 </details>
 
 **2. Ist Aftermarket dasselbe wie OEM-Qualität?**
-
 <details>
 <summary>Antwort</summary>
 
-Nein. Aftermarket ist ein Kanal, keine Klasse. Es umfasst ehemalige Tier-1-Lieferanten und kleine Werkstätten ohne Zertifizierung. Einige Aftermarket-Teile entsprechen dem Original oder übertreffen es. Andere scheitern früh. Der Anbieter und der Lieferant entscheiden, nicht das Wort Aftermarket.
+Nein. Aftermarket ist ein Kanal, keine Klasse. Dazu gehören ehemalige Tier-1-Lieferanten und kleine Werkstätten ohne Zertifizierung. Einige Aftermarket-Teile entsprechen dem Original oder übertreffen es. Andere scheitern frühzeitig. Die Klasse und der Lieferant entscheiden, nicht das Wort Aftermarket.
 </details>
 
 **3. Was bedeutet OEM-Äquivalent?**
-
 <details>
 <summary>Antwort</summary>
 
-Dabei handelt es sich um ein Teil, das nach den Originalspezifikationen hergestellt wird, oft vom selben Lieferanten, aber ohne die Marke des Fahrzeugherstellers verkauft wird. Es kostet normalerweise 30–60 % weniger als das Händlerteil. Überprüfen Sie die Referenznummer und die Testdaten, anstatt dem Etikett zu vertrauen.
+Damit ist ein Teil gemeint, das nach der Originalspezifikation hergestellt wird, oft vom selben Lieferanten, aber ohne die Marke des Fahrzeugherstellers verkauft wird. Es kostet normalerweise 30–60 % weniger als das Händlerteil. Überprüfen Sie die Referenznummer und die Testdaten, anstatt sich auf das Etikett zu verlassen.
 </details>
 
 **4. Welche Zertifizierung sollten Aftermarket-Bremsbeläge haben?**
-
 <details>
 <summary>Antwort</summary>
 
-In Europa und vielen GCC-Märkten gilt ECE R90 für Ersatzbremsbeläge. Die Markierung sollte sich auf der Trägerplatte befinden, nicht nur auf der Box. Fordern Sie den Reibungskoeffizienten und einen ausführlichen Prüfbericht an. Ein Zertifikat an der Wand ist kein Beweis für ein bestimmtes Teil.
+In Europa und vielen GCC-Märkten gilt ECE R90 für Ersatzbremsbeläge. Die Kennzeichnung sollte auf der Trägerplatte und nicht nur auf der Verpackung erfolgen. Fragen Sie nach dem Reibungskoeffizienten und einem eingebetteten Prüfbericht. Ein Zertifikat an der Wand ist kein Beweis für ein bestimmtes Teil.
 </details>
 
 **5. Wie überprüfe ich die Qualität von Aftermarket-Teilen in China?**
-
 <details>
 <summary>Antwort</summary>
 
-Fragen Sie nach dem Produktionsstandort, der Materialgüte, dem Prüfplan und den Chargenprotokollen. Für Bremsen fordern Sie R90 und einen Prüfstandsbericht an. Fragen Sie bei Querlenkern nach der Buchsenmischung und Härte. Testen Sie anschließend ein kostenpflichtiges Muster, bevor Sie die Produktion freigeben.
+Fragen Sie nach dem Produktionsstandort, der Materialqualität, dem Prüfplan und den Chargenprotokollen. Für Bremsen fordern Sie R90 und einen Prüfstandsbericht an. Bei Querlenkern fragen Sie nach der Buchsenmischung und Härte. Testen Sie dann ein bezahltes Muster, bevor Sie die Produktion genehmigen.
 </details>
 
 **6. Warum geben zwei Lieferanten für das gleiche Teil sehr unterschiedliche Preise an?**
-
 <details>
 <summary>Antwort</summary>
 
-Sie zitieren oft verschiedene Stufen. Ein Preis kann ein OE-Lieferantenteil mit Prüfung und Garantie abdecken. Bei einem anderen handelt es sich möglicherweise um eine Kopie ohne Markenzeichen und ohne Testbericht. Vergleichen Sie Material, Prüfumfang, Verpackung, Garantie und Lieferzeit anhand derselben Spezifikation.
+Oft bieten sie unterschiedliche Stufen an. Ein Preis deckt möglicherweise ein OE-Lieferantenteil mit Tests und Garantie ab. Ein anderer kann eine Kopie ohne Markenzeichen ohne Testbericht sein. Vergleichen Sie Material, Inspektionsumfang, Verpackung, Garantie und Lieferzeit mit derselben Spezifikation.
 </details>
 
 **7. Sind White-Label-Autoteile sicher?**
-
 <details>
 <summary>Antwort</summary>
 
-Sie eignen sich hervorragend für unkritische Zier- oder Innenausstattungsteile. Vermeiden Sie sie für Bremsen, Lenkung, Airbags und Teile des Motormanagements. Ohne einen benannten Hersteller und Chargenaufzeichnungen gibt es niemanden, der für den Ausfall eines Teils verantwortlich ist.
+Sie können für unkritische Verkleidungs- oder Innenraumteile in Ordnung sein. Vermeiden Sie sie für Bremsen, Lenkung, Airbags und Teile des Motormanagements. Ohne einen namentlich genannten Hersteller und Chargenaufzeichnungen gibt es niemanden, der für den Ausfall eines Teils verantwortlich ist.
 </details>
 
 **8. Welche Aftermarket-Stufe passt zu einer Flotte oder Werkstatt?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -223,11 +215,10 @@ Die meisten Werkstätten verwenden Premium-Ersatzteile für Verschleißteile und
 </details>
 
 **9. Beweist ein IATF 16949-Zertifikat, dass ein Aftermarket-Teil gut ist?**
-
 <details>
 <summary>Antwort</summary>
 
-Nein. Es zertifiziert ein Qualitätsmanagementsystem an einem definierten Standort und Umfang. Überprüfen Sie, ob es sich bei der Website um die Herstellung Ihres Teils handelt und ob der Umfang diesen abdeckt. Dann fordern Sie für Ihren Auftrag die spezifischen Prüfberichte und Chargenprotokolle an.
+Nein. Es zertifiziert ein Qualitätsmanagementsystem an einem definierten Standort und Umfang. Überprüfen Sie, ob der Standort derjenige ist, der Ihr Teil herstellt, und ob der Geltungsbereich es abdeckt. Fordern Sie dann die spezifischen Prüfberichte und Chargenprotokolle für Ihre Bestellung an.
 </details>
 
 ## Verwandte Ressourcen
@@ -260,7 +251,7 @@ Nein. Es zertifiziert ein Qualitätsmanagementsystem an einem definierten Stando
 - [Erklärung der Qualität chinesischer Autoteile](https://pepveri.com/de/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/) – wie man einen Lieferanten testet.
 - [MOQ für Autoteile, Lieferzeiten und Preise](https://pepveri.com/de/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/) – Mengen- und Preistreiber.
 - [So importieren Sie Autoteile aus China](https://pepveri.com/de/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/) – der vollständige Importvorgang.
-- [Auto Parts Compliance Guide: IATF 16949, ECE, CCC und Import Rules](https://pepveri.com/de/resources/sourcing-considerations/supplier-verification-factory-audit/auto-parts-compliance-certifications/) – Genehmigungsstatus als Stufennachweis.
+- [Leitfaden zu Autoteile-Zertifizierungen: IATF 16949, ECE, CCC und Importvorschriften](https://pepveri.com/de/resources/sourcing-considerations/supplier-verification-factory-audit/auto-parts-compliance-certifications/) – Genehmigungsstatus als Stufennachweis.
 
 ## Arbeiten Sie mit einem Pepveri Beschaffungspartner zusammen
 

@@ -1,7 +1,7 @@
 ---
-title: "Incoterms für den Autoteileimport: EXW, FOB, CIF, DAP und DDP"
-description: "Welcher Incoterm gilt für Autoteileimporte aus China? Vergleichen Sie EXW, FOB, CIF, DAP und DDP hinsichtlich Kosten, Risiko und Zollregeln für 2026."
-lead: "Welcher Incoterm gilt für Autoteileimporte aus China? Vergleichen Sie EXW, FOB, CIF, DAP und DDP hinsichtlich Kosten, Risiko und Zollregeln für 2026."
+title: "Incoterms für den Autoteileimport: FOB vs CIF"
+description: "Incoterms für den Autoteileimport: EXW, FOB, CIF, DAP und DDP – wer Zoll und Fracht zahlt und woran Sie im Angebot erkennen."
+lead: "Der Incoterm in einer Zeile entscheidet über Tausende Euro Kosten."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Beschaffungsentscheidungen"
@@ -54,13 +54,13 @@ Um die Incoterms für den Import von Autoteilen richtig zu verstehen, müssen Si
 
 Bei den meisten Bestellungen von Autoteilen gelten fünf der elf Regeln. Diese Tabelle zeigt, wer was zahlt und wohin das Risiko transferiert wird.
 
-| Termino | Despacho de exportação | Frachtdirektor | Seguro | Versand und Direkteinfuhr | Transferências de risco |
+| Klausel | Exportabfertigung | Hauptfracht | Versicherung | Importabfertigung und Zoll | Gefahrübergang |
 |---|---|---|---|---|---|
-| EXW | Komprador | Komprador | Komprador | Komprador | Nas-Installationen vom Verkäufer |
-| ENGAÑAR | Verkäufer | Komprador | Komprador | Komprador | Ein Bordo aus Porto de Origem |
-| CIF | Verkäufer | Verkäufer | Anbieter, minimal | Komprador | Ein Bordo aus Porto de Origem |
-| SALTO | Verkäufer | Verkäufer | Pecado-Kompromiss | Komprador | Kein Ziel, Lista para baixar. |
-| DDP | Verkäufer | Verkäufer | Pecado-Kompromiss | Verkäufer | Kein Ziel, Lista para baixar. |
+| EXW | Käufer | Käufer | Käufer | Käufer | am Sitz des Verkäufers |
+| FOB | Verkäufer | Käufer | Käufer | Käufer | an Bord im Verschiffungshafen |
+| CIF | Verkäufer | Verkäufer | Verkäufer, minimal | Käufer | an Bord im Verschiffungshafen |
+| DAP | Verkäufer | Verkäufer | keine Pflicht | Käufer | am Bestimmungsort, entladungsbereit |
+| DDP | Verkäufer | Verkäufer | keine Pflicht | Verkäufer | am Bestimmungsort, entladungsbereit |
 
 Lesen Sie die CIF-Zeile zweimal. Der Verkäufer zahlt die Fracht bis zum benannten Zielhafen, das Risiko geht jedoch über, wenn die Ware am Ursprungsort die Schiffsreling überquert. Das Ziel im Semester ist nicht der Ort, an dem Ihre Verantwortung beginnt.
 
@@ -68,7 +68,7 @@ Lesen Sie die CIF-Zeile zweimal. Der Verkäufer zahlt die Fracht bis zum benannt
 
 FCA eignet sich besser für Container- und Luftfracht als FOB. CPT und CIP sind die multimodalen Cousins ​​von CFR und CIF. DPU ist wie DAP, aber der Verkäufer entlädt. Sie werden seltener anzutreffen sein, aber sie füllen die Lücken, wenn die Güter nicht auf dem Seeweg transportiert werden.
 
-## EXW: Das niedrigste Zitat, das die meisten Probleme verursacht
+## EXW: Das niedrigste Angebot, das die meisten Probleme verursacht
 
 EXW bedeutet, dass der Verkäufer die Waren in seinem Werk oder Lager bereitstellt. Alles, was danach kommt, gehört Ihnen: Verladung, Exportabfertigung, LKW-Transport zum Hafen, Fracht, Versicherung und Import.
 
@@ -94,13 +94,13 @@ Gemäß den Incoterms 2020 erfordert CIF nur die Institute Cargo Clauses C, die 
 
 Ein Käufer versendete einen Container mit Leichtmetallfelgen CIF. Salzwasserschäden waren im Rahmen der Mindestlaufzeiten ausgeschlossen. Der Schaden wurde nicht gedeckt. Seine eigene All-Risk-Police hätte etwa 0,4 % des Frachtwertes gekostet.
 
-| Pergunta | ENGAÑAR | CIF |
+| Frage | FOB | CIF |
 |---|---|---|
-| Was ist die Barco-Reserve? | Di | Verkäufer |
-| Was kostet eine Reise nach Marítima? | Di | Verkäufer |
-| Was passiert, wenn Sie sich auf den Weg machen? | Ao carregar | Ao carregar |
-| Quien Asegura | Di | Verkäufer, keine Mindestbestellmenge |
-| Melhor quando | Es handelt sich um eine Ladestation | Quero uma tarefa a menos |
+| Wer bucht das Schiff? | Sie | Verkäufer |
+| Wer zahlt die Seefracht? | Sie | Verkäufer |
+| Wann geht die Gefahr über? | bei Verladung | bei Verladung |
+| Wer versichert? | Sie | Verkäufer, nur minimal |
+| wann sinnvoll? | Sie haben Verhandlungsmacht bei Fracht | Sie wollen eine Aufgabe weniger |
 
 Wenn Sie genau wissen möchten, wie die Fracht zur gesamten Bestellung passt, stellt der [Exportdaten-Leitfaden](https://pepveri.com/de/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-export-data-trends/) den Versand in einen Kontext.
 
@@ -162,16 +162,16 @@ Für die Warenbearbeitungsgebühr gibt es eine Unter- und eine Obergrenze, etwa 
 
 Nutzen Sie bei der Auswahl die Erfahrung des Käufers, das Transportmittel und die Frachtart. Es gibt keinen einzigen besten Begriff. Die richtigen Incoterms für den Autoteileimport hängen davon ab, was Sie kontrollieren können und was Sie lieber dem Verkäufer übergeben möchten. Ein neuer Käufer ohne Makler sollte nicht den gleichen Begriff wählen wie ein Importeur mit einem Frachtteam.
 
-| Ihre Situation | Melhor ajuste | Por que |
+| Ihre Situation | bessere Wahl | warum |
 |---|---|---|
-| Transporte marítimo, importador experimentado. | ENGAÑAR | Sie haben die Kontrolle über den Bestellvorgang und können verhandeln. |
-| Transporte marítimo, quero um preço. | DDP, ausgewählt | Um ehrlich zu sein, ich muss die Mathematik überprüfen |
-| Anwärter auf die Luft, kein einziges chinesisches Unternehmen | FCA | Der Verkäufer autorisiert den Export; Mantém o kontrollieren Sie die Ladung |
-| Es ist eine Ladung erforderlich, die Sie mir sofort mitteilen | SALTO | Wenn der Verkäufer mit dem Transport beauftragt ist, müssen Sie ihn mit der Einfuhr beauftragen. |
-| Primeiro pedido, pequeno comprador. | FOB oder DDP als Agent | Vermeiden Sie den Versand per EXW |
-| Batterien oder Peças de Automóvel Perigosas | MANDO oder FCA | Wir sind auf den Transport und die DG spezialisiert |
+| Seefracht, erfahrener Importeur | FOB | Sie steuern die Fracht und können verhandeln |
+| Seefracht, ein Festpreis gewünscht | DDP, geprüft | eine Rechnung, aber Zollrechnung prüfen |
+| Container oder Luftfracht, keine China-Niederlassung | FCA | Verkäufer erledigt Export, Sie behalten Frachtkontrolle |
+| Ware muss geliefert werden, Zoll selbst abwickeln | DAP | Verkäufer organisiert Transport, Sie die Einfuhr |
+| Erstbestellung, kleiner Käufer | FOB oder DDP mit Agent | EXW-Falle vermeiden |
+| Batterie- oder Gefahrgut-Autoteile | FOB oder FCA | Spezialfracht und Gefahrgutpapiere liegen bei Ihnen |
 
-Halten Sie für Lithiumbatterien und andere regulierte Fracht die Fracht- und Gefahrgutdokumente unter Ihrer eigenen Kontrolle. Unser [Leitfaden für Elektroautoteile](https://pepveri.com/de/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/) erklärt, warum diese Sendungen eine spezielle Abwicklung erfordern. Wenn Sie Hilfe bei der Entscheidung benötigen, wer welche Aufgabe übernehmen soll, finden Sie im [Agent Value Guide](https://pepveri.com/de/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) eine Aufschlüsselung der Kosten für den lokalen Support.
+Halten Sie für Lithiumbatterien und andere regulierte Fracht die Fracht- und Gefahrgutdokumente unter Ihrer eigenen Kontrolle. Unser [Leitfaden für Elektroautoteile](https://pepveri.com/de/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/) erklärt, warum diese Sendungen eine spezielle Abwicklung erfordern. Wenn Sie Hilfe bei der Entscheidung benötigen, wer welche Aufgabe übernehmen soll, finden Sie im [Leitfaden zum Nutzen eines Agenten](https://pepveri.com/de/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) eine Aufschlüsselung der Kosten für den lokalen Support.
 
 ## Den Begriff ohne Mehrdeutigkeit in die Bestellung schreiben
 
@@ -189,66 +189,57 @@ Passen Sie die Laufzeit an den Vertrag und die Rechnung an. Eine Diskrepanz zwis
 ## Häufig gestellte Fragen
 
 <details>
-<summary><strong>1. Bestimmen die Incoterms, wer die Einfuhrzölle zahlt?</strong></summary>
+<summary><strong>1. Bestimmen Incoterms, wer Einfuhrzölle zahlt?</strong></summary>
 
-Nicht immer. Bei EXW, FOB, CIF und DAP zahlt der Käufer Einfuhrzölle und erledigt die Zollabfertigung. Nur DDP macht den Verkäufer für die Einfuhrabfertigung und den Zoll verantwortlich. Der Incoterm legt fest, wer damit umgeht; Der Tarif ergibt sich immer noch aus Ihrem HS-Code.
-
+Nicht immer. Bei EXW, FOB, CIF und DAP zahlt der Käufer die Einfuhrzölle und erledigt den Zoll. Nur DDP macht den Verkäufer für die Einfuhrabfertigung und die Zölle verantwortlich. Das Incoterm legt fest, wer sich darum kümmert; der Tarif ergibt sich immer noch aus Ihrem HS-Code.
 </details>
 
 <details>
 <summary><strong>2. Welcher Incoterm eignet sich am besten für aus China importierte Autoteile?</strong></summary>
 
-Bei Seefracht ist FOB die übliche Standardeinstellung, da der Lieferant die Exportabfertigung übernimmt, während Sie die Hauptfracht kontrollieren. Wenn Sie einen Festpreis wünschen, funktioniert DDP, aber im Jahr 2026 müssen Sie überprüfen, ob der Spediteur den aktuellen Zollpreis korrekt festgesetzt hat.
-
+Für Seefracht ist FOB die übliche Standardeinstellung, da der Lieferant die Exportabfertigung übernimmt, während Sie die Hauptfracht kontrollieren. Wenn Sie einen Festpreis wünschen, funktioniert DDP, aber im Jahr 2026 müssen Sie überprüfen, ob der Spediteur den aktuellen Zollpreis korrekt berechnet hat.
 </details>
 
 <details>
 <summary><strong>3. Was ist der Unterschied zwischen FOB und CIF?</strong></summary>
 
-Mit der Verladung der Ware auf das Schiff übertragen beide das Risiko. Unter FOB buchen und bezahlen Sie die Seefracht; unter CIF tut der Verkäufer dies. CIF beinhaltet nur die Mindestfrachtversicherung, Institute Clauses C, daher fügen viele Käufer dennoch eine Versicherung hinzu.
-
+Beide übertragen das Risiko, wenn die Waren auf das Schiff geladen werden. Bei FOB buchen und bezahlen Sie die Seefracht, bei CIF übernimmt der Verkäufer. CIF beinhaltet nur eine Mindestfrachtversicherung, Institute Clauses C, daher fügen viele Käufer immer noch eine Versicherung hinzu.
 </details>
 
 <details>
 <summary><strong>4. Warum empfehlen Lieferanten EXW?</strong></summary>
 
-EXW gibt den niedrigsten angegebenen Produktpreis an, da der Verkäufer jegliche Logistik ausschließt. Der Haken daran ist, dass ein ausländischer Käufer oft keine Exportgenehmigung in China einreichen kann. Für Container- oder Lufttransporte ist FCA in der Regel die sauberere Wahl.
-
+EXW bietet den niedrigsten angebotenen Produktpreis, da der Verkäufer die gesamte Logistik ausschließt. Der Haken daran ist, dass ein ausländischer Käufer oft keine Exportgenehmigung in China einreichen kann. FCA ist normalerweise eine sauberere Wahl für Container- oder Lufttransporte.
 </details>
 
 <details>
 <summary><strong>5. Was ist der Unterschied zwischen DAP und DDP?</strong></summary>
 
-Bei DAP liefert der Verkäufer an Ihren Bestimmungsort, aber Sie erledigen die Zollabwicklung und zahlen Zoll. Bei DDP übernimmt der Verkäufer die Zollabwicklung und zahlt Zoll. DDP klingt einfacher, Sie sollten jedoch sicherstellen, dass die Zollberechnung des Verkäufers aktuell ist.
-
+Beim DAP liefert der Verkäufer an Ihren Bestimmungsort, aber Sie erledigen die Zollabwicklung und zahlen Zölle. Bei DDP erledigt der Verkäufer die Zölle und zahlt Zölle. DDP hört sich einfacher an, aber Sie sollten sich vergewissern, dass die Zollberechnung des Verkäufers aktuell ist.
 </details>
 
 <details>
 <summary><strong>6. Ist DDP für US-Autoteileimporte im Jahr 2026 sicher?</strong></summary>
 
 Das kann sein, aber die Regeln haben sich geändert. Die De-minimis-Zollfreiheit wurde ausgesetzt und am 24. Juli 2026 trat ein neuer Zollsatz von 12,5 % gemäß Abschnitt 301 in Kraft. Fragen Sie schriftlich nach dem genauen HTS-Code und der Zollzahl, bevor Sie einen DDP-Preis akzeptieren.
-
 </details>
 
 <details>
-<summary><strong>7. Wer ist der eingetragene Importeur gemäß DDP?</strong></summary>
+<summary><strong>7. Wer ist gemäß DDP der eingetragene Importeur?</strong></summary>
 
-Dies hängt davon ab, wie die Sendung eingerichtet ist. Bei vielen DDP-Vereinbarungen nutzt der Spediteur oder Verkäufer seine eigene Bürgschaft und importiert in Ihrem Namen. Bestätigen Sie, wer den Eintrag unterzeichnet, da diese Partei die Compliance-Haftung trägt.
-
+Das hängt davon ab, wie die Sendung organisiert ist. Bei vielen DDP-Vereinbarungen nutzt der Spediteur oder Verkäufer seine eigene Bürgschaft und importiert in Ihrem Namen. Bestätigen Sie, wer den Eintrag unterzeichnet, denn diese Partei trägt die Haftung für die Einhaltung.
 </details>
 
 <details>
-<summary><strong>8. Sollte ich eine Frachtversicherung unter CIF oder DAP hinzufügen?</strong></summary>
+<summary><strong>8. Soll ich eine Frachtversicherung im Rahmen von CIF oder DAP abschließen?</strong></summary>
 
-CIF verpflichtet den Verkäufer lediglich zur Mindestdeckung. DAP erhebt keinerlei Versicherungspflicht für den Verkäufer. Überprüfen Sie in beiden Fällen die Police selbst. Die Versicherungskosten betragen etwa 0,3 bis 0,5 % des angegebenen Wertes.
-
+CIF verpflichtet den Verkäufer nur zur Mindestdeckung. DAP erhebt überhaupt keine Versicherungspflicht für den Verkäufer. Überprüfen Sie in beiden Fällen die Police selbst. Die Versicherung kostet etwa 0,3 bis 0,5 % des angegebenen Wertes.
 </details>
 
 <details>
-<summary><strong>9. Was sollte ich auf die Bestellung schreiben, um einen Incoterm-Streit zu vermeiden?</strong></summary>
+<summary><strong>9. Was muss ich auf die Bestellung schreiben, um einen Incoterm-Streit zu vermeiden?</strong></summary>
 
-Benennen Sie die Regel, die Version und den genau benannten Ort: zum Beispiel FOB Ningbo, Incoterms 2020. Ein Begriff ohne benannten Hafen oder Ort ist nicht eindeutig, insbesondere für DAP und DDP.
-
+Nennen Sie die Regel, die Version und den genau benannten Ort: zum Beispiel FOB Ningbo, Incoterms 2020. Ein Begriff ohne benannten Hafen oder Ort ist nicht eindeutig, insbesondere für DAP und DDP.
 </details>
 
 ## Verwandte Ressourcen
@@ -258,7 +249,7 @@ Benennen Sie die Regel, die Version und den genau benannten Ort: zum Beispiel FO
 
 - [Beschaffung von EV-Autoteilen aus China: Compliance, Versand und Montage](https://pepveri.com/de/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/) – regulierte Fracht und Spezialfracht.
 - [Vergleich der Beschaffungskanäle für Autoteile](https://pepveri.com/de/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-sourcing-channels/) – wie die einzelnen Kanäle Angebote erstellen und versenden.
-- [Warum mit einem China Auto Parts Sourcing Agent zusammenarbeiten](https://pepveri.com/de/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) – wer sollte jede Aufgabe übernehmen?
+- [Warum mit einem Autoteile-Beschaffungsagenten in China zusammenarbeiten](https://pepveri.com/de/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) – wer sollte jede Aufgabe übernehmen?
 - [Überprüfen Sie chinesische Autoteilelieferanten vor Großbestellungen](https://pepveri.com/de/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) – Unternehmens- und Standortprüfungen vor dem Versand.
 - [Häufige Risiken bei der Beschaffung von Autoteilen aus chinesischen Märkten](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/) – die umfassendere Risikogruppe erster Ordnung.
 - [Daten und Trends zum Export von Autoteilen aus China: Was Käufer wissen sollten (2026)](https://pepveri.com/de/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-export-data-trends/) – das Volumen hinter der Fracht.
@@ -269,4 +260,4 @@ Benennen Sie die Regel, die Version und den genau benannten Ort: zum Beispiel FO
 
 ## Arbeiten Sie mit einem Beschaffungspartner zusammen
 
-Drei Buchstaben in einem Zitat haben viel Gewicht. Pepveri prüft, ob der Incoterm zu Ihrer Ladung passt, ob der benannte Ort klar ist und ob ein DDP-Zollsatz den aktuellen Regeln entspricht. Wenn Sie Autoteile aus China importieren, sprechen Sie mit uns, bevor Sie die Versandbedingungen in einer Bestellung festlegen.
+Drei Buchstaben in einem Angebot haben viel Gewicht. Pepveri prüft, ob der Incoterm zu Ihrer Ladung passt, ob der benannte Ort klar ist und ob ein DDP-Zollsatz den aktuellen Regeln entspricht. Wenn Sie Autoteile aus China importieren, sprechen Sie mit uns, bevor Sie die Versandbedingungen in einer Bestellung festlegen.

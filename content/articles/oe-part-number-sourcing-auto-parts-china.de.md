@@ -1,7 +1,7 @@
 ---
-title: "Was ist eine OE-Teilenummer und wie wird sie bei der Beschaffung von Autoteilen aus China verwendet?"
-description: "Erfahren Sie, was eine OE-Teilenummer ist, wie Sie Markenformate lesen, die richtige Nummer finden, mit Ersetzungen und Querverweisen umgehen und eine China-Anfrage verfassen, die das richtige Teil erhält."
-lead: "Erfahren Sie, was eine OE-Teilenummer ist, wie Sie Markenformate lesen, die richtige Nummer finden, mit Ersetzungen und Querverweisen umgehen und eine China-Anfrage verfassen, die das richtige Teil erhält."
+title: "OE-Teilenummer: finden und in China beschaffen"
+description: "Was ist eine OE-Teilenummer und wie finden Sie Autoteile danach in China? Markenformate lesen, Querverweise prüfen und Passung bestätigen."
+lead: "Die OE-Nummer ist der Ausgangspunkt jeder seriösen Teilesuche – aber kein Echtheitsbeweis."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Grundlagen der Beschaffung von Autoteilen in China"
@@ -56,14 +56,14 @@ Ein Importeur in Dubai bestellte einmal 400 Filtersätze nur aufgrund der Beschr
 
 Jeder Hersteller verwendet sein eigenes Format. Es gibt keinen globalen Standard. Lernen Sie das Muster und Sie können einen Tippfehler erkennen, bevor Sie die Angebotsanfrage senden.
 
-| Fabricante | Typisches Format | Beispiel | Como ler |
+| Hersteller | typisches Format | Beispiel | wie man es liest |
 |---|---|---|---|
-| Toyota/Lexus | 5 Ziffern + 5 Zeichen | 90919-01253 | Der erste Blockname oder die Art von Peça |
-| VW/Audi/Skoda | 3 + 3 + 3 + letras de sufixo | 06H905611C | Ein Teil des Zwischenblocks und der Hauptgruppe (1 Motor, 3 Getriebekästen, 6 Freiläufer) |
-| BMW/Mini | 11 Ziffern | 31206795959 | Die ersten beiden Ziffern des Gruppenleiters (31 Tage, 34 Freie) |
-| Mercedes-Benz | A + 10 Ziffern | A2043200389 | 204 Stück pro Serie, 320 Stück pro Funktionsgruppe |
-| Ford | Mistura de letras e digitos | F01R00A039 | Das Format variiert zwischen der Familie und den Kleinen |
-| GM | Hauptsächlich 6 bis 8 Ziffern | 12621258 | Weitere Informationen finden Sie hier |
+| Toyota / Lexus | 5 Ziffern + 5 Zeichen | 90919-01253 | erster Block benennt die Teileart |
+| VW / Audi / Škoda | 3 + 3 + 3 + Buchstabensuffix | 06H905611C | Beginn des Mittelblocks ist die Hauptgruppe (1 Motor, 3 Getriebe, 6 Bremsen) |
+| BMW / Mini | 11 Ziffern | 31206795959 | erste zwei Ziffern sind die Hauptgruppe (31 Vorderachse, 34 Bremsen) |
+| Mercedes-Benz | A + 10 Ziffern | A2043200389 | 204 ist die Baureihe, 320 die Funktionsgruppe |
+| Ford | Mischung aus Buchstaben und Ziffern | F01R00A039 | Format variiert je Teilefamilie |
+| GM | meist 6 bis 8 Ziffern | 12621258 | kürzere numerische Referenz |
 
 ### Lieferantencodes laufen auf einem anderen System
 
@@ -125,13 +125,13 @@ Fragen Sie den Verkäufer, welche OE-Referenz hinter jeder Nummer im Angebot ste
 
 Ein einzelner Bremsbelagsatz kann fünf Referenzen tragen. Jeder hat einen anderen Eigentümer und ein anderes Gewicht bei Ihrer Entscheidung.
 
-| Nummerntyp | quien lo emite | Das ist es, was Sie wissen | Confiança para o juste |
+| Nummerntyp | wer gibt sie aus | was sie aussagt | Vertrauenswürdigkeit für Passung |
 |---|---|---|---|
-| Nummer der Originalausrüstung | Hersteller von Fahrzeugen | Peça publicada para este veículo | Mehr noch, eine Katalog-VIN |
-| Numero substituído | Hersteller von Fahrzeugen | Vorherige oder letzte Revision | Alt, mehr unidirektional |
-| Nummer OES/Nível 1 | Original vom Anbieter | Sein Code für meinen Teil. | Hoch für die entsprechende App |
-| Markennummer des Zubehörmarktes | Unabhängige Marke | uma peça de repuesto | Neue Medien, nach Katalog |
-| Código interno de fábrica | qualquer fabrica | Die Anzahl der verwendeten Stoffmodelle. | Médio, ich überarbeite es |
+| OE-Nummer | Fahrzeughersteller | Teil, wie es für dieses Fahrzeug freigegeben wurde | am höchsten, aus einem VIN-Katalog |
+| ersetzte Nummer | Fahrzeughersteller | ältere oder neuere Revision | hoch, aber einseitig |
+| OES- / Tier-1-Nummer | Erstausrüster | dessen Code für dasselbe Teil | hoch für die passende Anwendung |
+| Aftermarket-Markennummer | unabhängige Marke | ein Ersatzteil | mittel bis hoch, je nach Katalog |
+| interne Werksnummer | beliebige Fabrik | modellinterne Nummer der Fabrik | mittel, bis geprüft |
 
 Behandeln Sie die OES-Nummer sorgfältig. Ein Tier-1-Zulieferer kann ein Teil für die Montagelinie und ein anderes Teil für den Ersatzteilmarkt bauen. Beide tragen die gleiche Marke. Nur eines stimmt mit der Originalzeichnung überein. Fordern Sie den Querverweis und die Bewerbung an.
 
@@ -166,7 +166,7 @@ Ein Foto beweist nur, was auf dieser Probe sichtbar ist. Es ist kein Beweis für
 Achten Sie auf diese Signale:
 
 - Der Verkäufer zitiert nach Beschreibung und weigert sich, eine Nummer anzugeben
-- Zwei Zitate verwenden unterschiedliche OE-Referenzen für dieselbe Position
+- Zwei Angebote verwenden unterschiedliche OE-Referenzen für dieselbe Position
 - Die Nummer hat kein Suffix, wo Ihr Katalog eines enthält
 - Der Lieferant kann die OE-Referenz hinter seinem eigenen Code nicht benennen
 - Der Preis liegt weit unter dem Marktpreis, ohne Angabe der Qualität
@@ -192,47 +192,41 @@ Füllen Sie die Seite nicht mit Varianten. Eine eindeutige Nummer, unterstützt 
 ## FAQ
 
 **1. Was ist eine OE-Teilenummer?**
-
 <details>
 <summary>Antwort</summary>
 
-Es handelt sich um die Referenz des Fahrzeugherstellers für eine bestimmte Komponente. Betrachten Sie es als die Identitätsnummer des Teils. Es sagt einem Lieferanten genau, welchen Artikel Sie meinen, ohne sich auf einen Produktnamen verlassen zu müssen, der sich von Verkäufer zu Verkäufer ändert.
+Es ist die Referenz des Fahrzeugherstellers für eine bestimmte Komponente. Betrachten Sie es als die Identitätsnummer des Teils. Es sagt einem Lieferanten genau, welchen Artikel Sie meinen, ohne sich auf einen Produktnamen verlassen zu müssen, der sich von Verkäufer zu Verkäufer ändert.
 </details>
 
 **2. Ist eine OE-Nummer dasselbe wie eine OEM-Nummer?**
-
 <details>
 <summary>Antwort</summary>
 
-Im täglichen Handel nutzen Verkäufer beides als Referenz des Fahrzeugherstellers. Streng genommen bedeutet OE Originalausrüstung und OEM bedeutet das Unternehmen, das das Teil hergestellt hat. Die Nummer im Katalog des Autoherstellers ist die OE-Nummer. Der eigene Code eines Lieferanten ist eine andere Nummer.
+Im täglichen Handel verwenden Verkäufer beides als Referenz des Fahrzeugherstellers. Streng genommen bedeutet OE Originalausrüstung und OEM bedeutet das Unternehmen, das das Teil hergestellt hat. Die Nummer im Katalog des Autoherstellers ist die OE-Nummer. Der eigene Code eines Lieferanten ist eine andere Nummer.
 </details>
 
 **3. Wie finde ich die OE-Nummer für mein Auto?**
-
 <details>
 <summary>Antwort</summary>
 
-Entschlüsseln Sie die VIN in einem Herstellerkatalog oder EPC, lesen Sie die auf dem Altteil eingestanzte Nummer oder fragen Sie einen Händler. Verwenden Sie die vollständige Zeichenfolge, einschließlich Suffixbuchstaben. Dann überprüfen Sie die aktuelle Referenz, bevor Sie bestellen.
+Entschlüsseln Sie die VIN in einem Herstellerkatalog oder EPC, lesen Sie die auf dem alten Teil eingestanzte Nummer oder fragen Sie einen Händler. Verwenden Sie die vollständige Zeichenfolge, einschließlich Suffixbuchstaben. Überprüfen Sie dann die aktuelle Referenz, bevor Sie bestellen.
 </details>
 
 **4. Kann ich eine OE-Nummer verwenden, um eine günstigere Alternative zu finden?**
-
 <details>
 <summary>Antwort</summary>
 
-Ja. Suchen Sie in einem Ersatzteilkatalog nach der genauen Nummer, um Querverweise zu finden. Überprüfen Sie dann die Abmessungen, Anschlüsse, Nennwerte und Einbauhinweise. Eine ähnliche Beschreibung allein beweist noch keine Austauschbarkeit.
+Ja. Suchen Sie in einem Ersatzteilkatalog nach der genauen Nummer, um Querverweise zu finden. Überprüfen Sie dann die Abmessungen, Anschlüsse, Nennwerte und Einbauhinweise. Eine ähnliche Beschreibung allein beweist nicht die Austauschbarkeit.
 </details>
 
 **5. Was ist eine ersetzte OE-Nummer?**
-
 <details>
 <summary>Antwort</summary>
 
-Es handelt sich um eine alte Referenz, die durch eine neuere ersetzt wurde, nachdem der Hersteller das Teil überarbeitet hatte. Der Austausch funktioniert oft nur in eine Richtung. Suchen Sie vor dem Kauf nach beiden Nummern und vergewissern Sie sich, dass das neue Teil zu Ihrem Fahrzeug passt.
+Es handelt sich um eine alte Referenz, die durch eine neuere ersetzt wurde, nachdem der Hersteller das Teil überarbeitet hat. Der Austausch funktioniert oft nur in einer Richtung. Suchen Sie nach beiden Nummern und vergewissern Sie sich, dass das neue Teil zu Ihrem Fahrzeug passt, bevor Sie es kaufen.
 </details>
 
 **6. Warum hat meine Teilenummer am Ende Buchstaben?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -240,27 +234,24 @@ Suffixbuchstaben kennzeichnen normalerweise eine Revision oder Version. VW- und 
 </details>
 
 **7. Was ist der Unterschied zwischen einer VIN- und einer OE-Nummer?**
-
 <details>
 <summary>Antwort</summary>
 
-Eine VIN identifiziert ein Fahrzeug. Eine OE-Nummer identifiziert ein Teil. Verwenden Sie die VIN, um den Katalog einzugrenzen, und ermitteln Sie dann die OE-Nummer für dieses Modell. Verwenden Sie beide zusammen für eine zuverlässige Übereinstimmung.
+Eine VIN identifiziert ein Fahrzeug. Eine OE-Nummer identifiziert ein Teil. Verwenden Sie die VIN, um den Katalog einzugrenzen, und nehmen Sie dann die OE-Nummer für dieses Modell. Verwenden Sie beide zusammen für eine zuverlässige Übereinstimmung.
 </details>
 
 **8. Verwenden alle Autos desselben Modells und Baujahrs dieselbe Teilenummer?**
-
 <details>
 <summary>Antwort</summary>
 
-Nein. Motor, Markt, Ausstattung und Produktionsdatum ändern alle die Referenz. Bei einer Revision zur Jahresmitte oder einem Gulf-Spezifikations-Build kann ein anderes Teil verwendet werden. Deshalb ist ein VIN-spezifischer Katalog wichtig.
+Nein. Motor, Markt, Ausstattung und Produktionsdatum ändern alle die Referenz. Bei einer Überarbeitung zur Jahresmitte oder einem Bau nach Gulf-Spezifikation kann ein anderes Teil verwendet werden. Deshalb ist ein VIN-spezifischer Katalog wichtig.
 </details>
 
 **9. Beweist ein Foto der Teilenummer, dass das Teil echt ist?**
-
 <details>
 <summary>Antwort</summary>
 
-Nein. Ein Foto bestätigt, was auf dieser Probe sichtbar ist. Es ist kein Beweis für Herkunft, Charge oder Lieferantenidentität. Bewahren Sie für Sicherheitsteile die Rechnung, Etikettenfotos und Chargenprotokolle zusammen mit Ihrer Bestellung auf.
+Nein. Ein Foto bestätigt, was auf dieser Probe sichtbar ist. Es beweist nicht die Herkunft, Charge oder Lieferantenidentität. Bewahren Sie bei Sicherheitsteilen die Rechnung, die Etikettenfotos und die Chargenaufzeichnungen zusammen mit Ihrer Bestellung auf.
 </details>
 
 ## Verwandte Ressourcen
@@ -292,7 +283,7 @@ Nein. Ein Foto bestätigt, was auf dieser Probe sichtbar ist. Es ist kein Beweis
 - [Autoteilemessen und Empfehlungen](https://pepveri.com/de/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/auto-parts-trade-shows-referrals/) – Treffen Sie Lieferanten persönlich.
 - [MOQ für Autoteile, Lieferzeiten und Preise](https://pepveri.com/de/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/) – Mengen- und Preistreiber.
 - [Autoteilezertifizierungen: IATF 16949, DOT und E-Mark](https://pepveri.com/de/resources/sourcing-considerations/supplier-verification-factory-audit/auto-parts-compliance-certifications/) – Zertifikate nach Markt.
-- [Auto Parts Compliance Guide: IATF 16949, ECE, CCC und Import Rules](https://pepveri.com/de/resources/sourcing-considerations/supplier-verification-factory-audit/auto-parts-compliance-certifications/) – Konformität beweist nicht die Passgenauigkeit.
+- [Leitfaden zu Autoteile-Zertifizierungen: IATF 16949, ECE, CCC und Importvorschriften](https://pepveri.com/de/resources/sourcing-considerations/supplier-verification-factory-audit/auto-parts-compliance-certifications/) – Konformität beweist nicht die Passgenauigkeit.
 
 ## Arbeiten Sie mit einem Pepveri Beschaffungspartner zusammen
 

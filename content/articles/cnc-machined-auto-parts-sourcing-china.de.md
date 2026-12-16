@@ -1,7 +1,7 @@
 ---
-title: "CNC-bearbeitete Autoteile: Was sie sind und wie man kundenspezifische CNC-Teile in China beschafft"
-description: "Erfahren Sie, was CNC-bearbeitete Autoteile sind, welcher Prozess zu Ihrem Design passt, wie Sie Zeichnungen senden, einen chinesischen Lieferanten überprüfen und die Qualität mit FAI- und CMM-Berichten überprüfen."
-lead: "Erfahren Sie, was CNC-bearbeitete Autoteile sind, welcher Prozess zu Ihrem Design passt, wie Sie Zeichnungen senden, einen chinesischen Lieferanten überprüfen und die Qualität mit FAI- und CMM-Berichten überprüfen."
+title: "CNC-bearbeitete Autoteile China: Leitfaden"
+description: "CNC-bearbeitete Autoteile aus China beschaffen: Prozess wählen, Zeichnungen senden, Lieferanten prüfen und Qualität mit FAI- und CMM-Berichten sichern."
+lead: "CNC-Teile beginnen mit einer Zeichnung – und enden mit einem Messbericht."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Grundlagen der Beschaffung von Autoteilen in China"
@@ -50,14 +50,14 @@ Eine Modifikationsmarke in Kalifornien benötigte 300 Aluminium-Distanzscheiben 
 
 Die meisten Käufer sagen „CNC“, als wäre es ein Prozess. Es handelt sich um eine Methodenfamilie. Wählen Sie das Falsche und Sie zahlen für Setups, die Sie nicht benötigen.
 
-| Prozess | como funciona | O melhor para | Peças típicas |
+| Verfahren | Funktionsweise | am besten für | typische Teile |
 |---|---|---|---|
-| fresado de 3 ejes | A ferramenta se move em X, Y e Z. | Caras Planas, Ranuras, Bolsillos. | Supportes, Placas, Carcaças. |
-| fresado de 4 ejes | Agrega um eje giratorio. | Merkmale in verschiedenen Kategorien. | Coletores, blocos curvos |
-| fresado de 5 ejes | Die einzelnen Stahlbleche sind in einer einzigen Konfiguration aufgebaut | Oberflächen der Buchform, angepasste Geometrie | Impulsoren, Flugzeuge, Formen. |
-| Torneado CNC | Der Arbeitsaufwand liegt bei, die permanente Bearbeitung ist gewährleistet | Charakteristische Redondas und Zylinder. | Ejes, Pasadores, Casquilhos, Conectores. |
-| Torneado tipo suíço | Apoie-se no ponto de corte. | Große, große und kleine Durchmesser. | Beispiele im Miniaturformat, präzise gefertigt. |
-| Elektroerosion durch Hilo | Ein elektrischer Kurzschluss oder ein widerstandsfähiges Material. | Metais duros, perfis finos. | Engranajes, Matrizen, Ranuras intrincadas |
+| 3-Achs-Fräsen | Werkzeug bewegt sich auf X, Y und Z | ebene Flächen, Nuten, Taschen | Halter, Platten, Gehäuse |
+| 4-Achs-Fräsen | ergänzt eine drehende Achse | Merkmale auf mehreren Seiten | Verteiler, gewölbte Blöcke |
+| 5-Achs-Fräsen | Werkzeug erreicht komplexe Winkel in einer Aufspannung | Freiformflächen, enge Geometrie | Laufräder, Aero-Teile, Formen |
+| CNC-Drehen | Werkstück dreht, Werkzeug steht fest | runde und zylindrische Merkmale | Wellen, Stifte, Buchsen, Verbinder |
+| Drehen nach Schweizer Bauart | Abstützung direkt an der Schnittstelle | lange, dünne Teile mit kleinem Durchmesser | Miniaturwellen, Präzisionsstifte |
+| Drahterodieren | Funkentladung schneidet gehärtetes Material | harte Metalle, feine Konturen | Zahnräder, Matrizen, enge Nuten |
 
 ### Fräsen und Drehen lösen unterschiedliche Probleme
 
@@ -79,13 +79,13 @@ Langdrehmaschinen stützen die Stange direkt am Fräser ab. Dadurch wird verhind
 
 Die Wahl des Materials verändert sowohl den Preis der Aktie als auch die Zeit für den Abbau. Aluminium 6061 ist leicht zu bearbeiten und kostengünstig. Edelstahl 304 und 316L sind korrosionsbeständig, verfestigen sich jedoch. Titan Grad 5 ist stark und lässt sich nur langsam schneiden. Messingmaschinen schnell. PEEK und POM kommen dort zum Einsatz, wo Metall zu schwer oder leitfähig ist.
 
-| Familie der Materialien | Comunas de Grados | Weil unsere Käufer so elegisch sind | Nota de mecanizado |
+| Werkstoffgruppe | gängige Sorten | warum Käufer sie wählen | Bearbeitungshinweis |
 |---|---|---|---|
-| Aluminium | 6061, 7075, 6082 | Ligero, forte, anodiza bem. | Schnelle Reinigung und Reduzierung der Bearbeitungszeit |
-| Aço inoxidável | 304, 316L, 17-4PH | Korrosionsbeständigkeit, Kraft. | Mais devagar, o trabalho se aguenta |
-| Titânio | Grau 2, Grau 5 | Höhere Widerstandsfähigkeit gegenüber Peso | Custo de herramienta lento e alto |
-| Latão und cobre | C360, C110 | Condutividade, einfache Mechanik. | Rápido, die Chips werden nicht mehr benötigt |
-| Engharia-Kunststoff | PEEK, POM, Nagel | Luz, widerstandskraft química. | Cuidado com o calor e a tolerância. |
+| Aluminium | 6061, 7075, 6082 | leicht, fest, gut anodisierbar | schnell, geringer Werkzeugverschleiß |
+| Edelstahl | 304, 316L, 17-4PH | Korrosionsbeständigkeit, Festigkeit | langsamer, Kaltverfestigung |
+| Titan | Grad 2, Grad 5 | hohes Festigkeits-Gewicht-Verhältnis | langsam, hohe Werkzeugkosten |
+| Messing und Kupfer | C360, C110 | Leitfähigkeit, gut zerspanbar | schnell, Späne gut beherrschbar |
+| Technischer Kunststoff | PEEK, POM, Nylon | leicht, chemisch beständig | Temperatur und Toleranz beachten |
 
 Die Endbearbeitung erhöht die Kosten und die Vorlaufzeit. Eloxieren verleiht Aluminium Farbe und Oberflächenschutz. Perlstrahlen entfernt Werkzeugspuren. Passivierung schützt Edelstahl. Galvanisieren und Pulverbeschichten sind ein weiterer Schritt, oft außerhalb der Maschinenwerkstatt.
 
@@ -95,7 +95,7 @@ Eine Beleuchtungsmarke bestellte 1.500 eloxierte Gehäuse. Die Hälfte der Teile
 
 ## So bereiten Sie Zeichnungen und Dateien für eine CNC-Werkstatt in China vor
 
-Ihre Zeichnung ist der Vertrag. Eine vage Zeichnung lädt zu einem vagen Zitat und einem Teil ein, der nicht passt. Senden Sie eine 3D-STEP- oder IGES-Datei zusammen mit einer 2D-Zeichnung im PDF- oder DWG-Format. Die Qualität von CNC-bearbeiteten Autoteilen beginnt hier, lange bevor die Maschine läuft.
+Ihre Zeichnung ist der Vertrag. Eine vage Zeichnung lädt zu einem vagen Angebot und einem Teil ein, der nicht passt. Senden Sie eine 3D-STEP- oder IGES-Datei zusammen mit einer 2D-Zeichnung im PDF- oder DWG-Format. Die Qualität von CNC-bearbeiteten Autoteilen beginnt hier, lange bevor die Maschine läuft.
 
 Markieren Sie diese Punkte deutlich:
 
@@ -132,14 +132,14 @@ Fabrik oder Händler ändern die Gleichung. Eine Fabrik bietet direkte technisch
 
 Bei der Endkontrolle werden fehlerhafte Teile entdeckt, nachdem sie vorhanden sind. Bis dahin könnte eine ganze Charge abgedriftet sein. Werkzeugverschleiß und Hitze verschieben die Abmessungen während eines Laufs langsam. Sie benötigen Kontrollen, während die Maschine noch schneidet.
 
-| Kontrollieren | Cuando | Que solicitar |
+| Prüfpunkt | wann | was anzufordern ist |
 |---|---|---|
-| Überarbeitung des Buchs und des DFM. | Vor der Produktion | Probleme markiert, Modell fertiggestellt |
-| Materialkontrolle | À legada de estoque | Molino-, Lot- und Kalorienzertifizierung. |
-| Erstmalige Inspektion | Hauptteil 3 bis 5 Teile | Informieren Sie die FAI über Ihr Konto, dados CMM |
-| Prozesskontrollen | 25 %, 50 %, 75 % der Ausführung | Größe: Pontuais, SPC-Grafik |
-| Endgültige Inspektion | depois da carreira | Informieren Sie sich vollständig über die Abmessungen und die Oberflächenüberprüfung. |
-| verificar saliente | Vorher empacar | Visuelle Informationen und Fotos der Verpackung. |
+| Zeichnungs- und DFM-Prüfung | vor der Produktion | markierte Punkte, finales Modell |
+| Werkstoffprüfung | bei Wareneingang | Walzzeugnis, Charge und Schmelznummer |
+| Erstmusterprüfung | erste 3 bis 5 Teile | FAI-Bericht bezogen auf Ihre Zeichnung, CMM-Daten |
+| Prüfungen im Prozess | 25 %, 50 %, 75 % der Serie | Stichmaße, SPC-Diagramme |
+| Endprüfung | nach der Serie | vollständiger Maßbericht, Oberflächenprüfung |
+| Ausgangsprüfung | vor dem Verpacken | Sichtbericht, Verpackungsfotos |
 
 FAI ist der wertvollste Schritt. Es vergleicht jede Toleranzangabe mit einem realen Teil, bevor das Volumen beginnt. Genehmigen Sie dieses Muster schriftlich. Dann halten Sie den Lieferanten daran fest.
 
@@ -177,75 +177,66 @@ Ein deutscher Käufer hat einmal die FAI übersprungen, um bei einer Markteinfü
 ## FAQ
 
 **1. Was sind CNC-bearbeitete Autoteile?**
-
 <details>
 <summary>Antwort</summary>
 
-Dabei handelt es sich um Bauteile, die mit computergesteuerten Werkzeugen aus einem massiven Block aus Metall oder Kunststoff geschnitten werden. Ein digitales Programm führt den Fräser, sodass Form, Toleranz und Oberflächenbeschaffenheit von der Zeichnung und nicht von einer Form stammen. CNC eignet sich für enge Toleranzen, komplexe Geometrien und kleine bis mittlere Stückzahlen.
+Es handelt sich um Komponenten, die mit computergesteuerten Werkzeugen aus einem massiven Metall- oder Kunststoffblock geschnitten werden. Ein digitales Programm führt den Fräser, sodass Form, Toleranz und Oberflächenbeschaffenheit aus der Zeichnung und nicht aus einer Gussform stammen. CNC eignet sich für enge Toleranzen, komplexe Geometrie und kleine bis mittlere Stückzahlen.
 </details>
 
 **2. Wann sollte ich CNC anstelle von Gießen oder Stanzen verwenden?**
-
 <details>
 <summary>Antwort</summary>
 
-Verwenden Sie CNC für Prototypen, kleine Stückzahlen, enge Toleranzen und Teile, die sich häufig ändern. Das Gießen oder Prägen gewinnt bei einfachen Formen in großen Stückzahlen an Bedeutung, sobald die Werkzeuge bezahlt sind. Ein üblicher Break-Even-Wert liegt je nach Werkzeug bei Hunderten bis wenigen Tausenden von Stücken.
+Verwenden Sie CNC für Prototypen, kleine Stückzahlen, enge Toleranzen und Teile, die sich häufig ändern. Gießen oder Stanzen gewinnt bei einfachen Formen in großen Stückzahlen, sobald die Werkzeuge bezahlt sind. Ein üblicher Break-Even liegt bei Hunderten bis wenigen Tausend Stücken, je nach Werkzeug.
 </details>
 
 **3. Was ist der Unterschied zwischen CNC-Fräsen und CNC-Drehen?**
-
 <details>
 <summary>Antwort</summary>
 
-Beim Fräsen dreht sich das Werkzeug um ein festes Werkstück und erzeugt flache Flächen, Schlitze und Taschen. Beim Drehen wird das Werkstück gegen ein festes Werkzeug gedreht und es entstehen Wellen, Stifte und runde Elemente. Viele Teile benötigen beides, oft in einem Aufbau.
+Beim Fräsen dreht sich das Werkzeug um ein festes Werkstück und erzeugt flache Flächen, Schlitze und Taschen. Beim Drehen dreht sich das Werkstück gegen ein festes Werkzeug und erzeugt Wellen, Stifte und runde Merkmale. Viele Teile benötigen beides, oft in einer Aufspannung.
 </details>
 
 **4. Benötige ich für mein Teil eine 5-Achsen-CNC?**
-
 <details>
 <summary>Antwort</summary>
 
-Nur wenn die Geometrie es erfordert. Die Fünf-Achsen-Bearbeitung erreicht komplexe Oberflächen in einer Aufspannung und reduziert Handhabungsfehler, allerdings ist der Stundensatz höher. Eine einfache Halterung an einer 3-Achsen-Maschine ist günstiger. Bitten Sie den Lieferanten, die Achsenanzahl in Ihrer Zeichnung zu begründen.
+Nur wenn die Geometrie es erfordert. Die Fünf-Achsen-Bearbeitung erreicht komplexe Oberflächen in einer Aufspannung und reduziert Handhabungsfehler, aber der Stundensatz ist höher. Eine einfache Halterung an einer 3-Achsen-Maschine ist günstiger. Bitten Sie den Lieferanten, die Achsenanzahl in Ihrer Zeichnung zu begründen.
 </details>
 
 **5. Welche Toleranzen kann eine chinesische CNC-Werkstatt einhalten?**
-
 <details>
 <summary>Antwort</summary>
 
-Viele Betriebe geben als Standardproduktionsfähigkeit plus oder minus 0,01 mm an. Ausgewählte Merkmale können 0,005 mm erreichen, und das Schleifen kann 0,002 mm erreichen. Fragen Sie, welche Merkmale die Toleranz einhalten, bei welchem ​​Material, wie sie gemessen wird und ob die Temperatur kontrolliert wird.
+Viele Betriebe geben plus oder minus 0,01 mm als Standardproduktionsfähigkeit an. Ausgewählte Merkmale können 0,005 mm und das Schleifen 0,002 mm erreichen. Fragen Sie, welche Merkmale die Toleranz einhalten, bei welchem ​​Material, wie sie gemessen wird und ob die Temperatur kontrolliert wird.
 </details>
 
 **6. Was ist die Erstmusterprüfung und warum ist sie wichtig?**
-
 <details>
 <summary>Antwort</summary>
 
-FAI ist eine vollständige Maßprüfung des ersten Teils oder der Kleinserie, die jeder Beschriftung Ihrer Zeichnung zugeordnet ist. Es erkennt Fehler vor der Serienproduktion. Fordern Sie einen FAI-Bericht mit CMM-Daten an und genehmigen Sie die Probe, bevor der Lieferant fortfährt.
+FAI ist eine vollständige Maßprüfung des ersten Teils oder einer kleinen Charge, die jeder Beschriftung Ihrer Zeichnung zugeordnet ist. Es erkennt Fehler vor der Serienproduktion. Fordern Sie einen FAI-Bericht mit CMM-Daten an und genehmigen Sie das Muster, bevor der Lieferant fortfährt.
 </details>
 
 **7. Wie überprüfe ich einen CNC-Bearbeitungslieferanten in China?**
-
 <details>
 <summary>Antwort</summary>
 
-Überprüfen Sie die Geschäftslizenz und den Unified Social Credit Code im nationalen Register. Stellen Sie sicher, dass der Geltungsbereich des Zertifikats die CNC-Bearbeitung am Standort, an dem Ihr Teil hergestellt wird, abdeckt. Fordern Sie eine Maschinenliste, einen CMM-Bericht und DFM-Feedback an, bevor Sie Volumen platzieren.
+Überprüfen Sie die Geschäftslizenz und den Unified Social Credit Code im nationalen Register. Überprüfen Sie, ob der Geltungsbereich des Zertifikats die CNC-Bearbeitung am Standort abdeckt, an dem Ihr Teil hergestellt wird. Fordern Sie eine Maschinenliste, einen CMM-Bericht und DFM-Feedback an, bevor Sie Volumen platzieren.
 </details>
 
 **8. Warum unterscheiden sich zwei CNC-Angebote so sehr?**
-
 <details>
 <summary>Antwort</summary>
 
-Im Angebot können verschiedene Materialien, Maschinenstunden, Rüstkosten, Oberflächen und Inspektionsumfang ausgeblendet werden. Ein Preis weit unterhalb des Feldes bedeutet normalerweise eine günstigere Qualität, übersprungene Vorgänge oder weniger Schecks. Fordern Sie vor dem Vergleich eine Aufschlüsselung der Werbebuchungen an.
+Im Angebot können verschiedene Materialien, Maschinenstunden, Rüstkosten, Endbearbeitungen und Inspektionsumfang verborgen bleiben. Ein Preis, der weit unter dem angegebenen Preis liegt, bedeutet normalerweise eine günstigere Qualität, übersprungene Arbeitsgänge oder weniger Kontrollen. Fragen Sie nach einer Aufschlüsselung der Einzelposten, bevor Sie vergleichen.
 </details>
 
 **9. Welche Dateien sollte ich für ein CNC-Angebot senden?**
-
 <details>
 <summary>Antwort</summary>
 
-Senden Sie eine 3D-STEP- oder IGES-Datei sowie eine 2D-Zeichnung im PDF- oder DWG-Format. Markieren Sie Toleranzen, Material, Oberflächenbeschaffenheit, Bezugspunkte und jede beliebige Links- oder Rechtsausrichtung. Ein Lieferant, der Fragen zur Zeichnung stellt, ist in der Regel sicherer als einer, der innerhalb einer Stunde ein Angebot macht.
+Senden Sie eine 3D-STEP- oder IGES-Datei sowie eine 2D-Zeichnung im PDF- oder DWG-Format. Markieren Sie Toleranzen, Material, Oberflächenbeschaffenheit, Bezugspunkte und alle Links- oder Rechtsausrichtungen. Ein Lieferant, der Fragen zur Zeichnung stellt, ist normalerweise sicherer als einer, der innerhalb einer Stunde ein Angebot macht.
 </details>
 
 ## Verwandte Ressourcen

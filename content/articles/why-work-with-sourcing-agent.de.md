@@ -1,7 +1,7 @@
 ---
-title: "Warum mit einem China-Autoteilebeschaffungsagenten für Aftermarket- und Elektrofahrzeugteile zusammenarbeiten?"
-description: "Ein chinesischer Autoteile-Beschaffungsagent ist ein lokales Team und kein Preisaufschlag. Sehen Sie sich die tatsächliche Gebührenliste an, die neun Jobs, die ein Makler ausübt, warum die EV-Zertifizierung den Einsatz erhöht und wann Sie direkt vorgehen sollten."
-lead: "Ein chinesischer Autoteile-Beschaffungsagent ist ein lokales Team und kein Preisaufschlag. Sehen Sie sich die tatsächliche Gebührenliste an, die neun Jobs, die ein Makler ausübt, warum die EV-Zertifizierung den Einsatz erhöht und wann Sie direkt vorgehen sollten."
+title: "Agent für Autoteilebeschaffung China: Warum lohnt er sich?"
+description: "Ein Agent für Autoteilebeschaffung China prüft Fabriken, vergleicht Angebote und konsolidiert Teile. Wann lohnt er sich gegenüber DIY?"
+lead: "Ein lokaler Agent prüft, was Sie aus der Ferne nicht prüfen können: Fabriken, Muster, OE-Referenzen und Fracht."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Grundlagen der Beschaffung von Autoteilen in China"
@@ -36,11 +36,11 @@ Der Begriff „Sourcing-Agent“ trägt Gepäck. Viele Käufer hören „Zwische
 
 Entscheidend ist, wer den Vertrag innehat. Ein Sourcing-Agent berechnet Ihnen eine Servicegebühr und Sie schließen den Kaufvertrag direkt mit der Fabrik ab. Die Rechnung, das Eigentum an der Ware und der Weg zur Qualitätsreklamation bleiben klar. Ein Handelsunternehmen kauft in der Fabrik ein und verkauft es zu einem Aufschlag an Sie weiter. Die Fabrik ist versteckt und Ihr Zugriff erfolgt über den Händler.
 
-| Modelo | Com quem você contrata | Visível de fábrica | Estrutura de preços | Melhor Abs |
+| Modell | mit wem Sie kontrahieren | Fabrik sichtbar | Preisstruktur | am besten für |
 |---|---|---|---|---|
-| Fábrica direta | Ein Stoff | Sim | Preço de fábrica, você gerencia tudo | Große Wiederholungstäter, erfahrene Kaufleute |
-| Agente de fornecimento | Ein Stoff; agente pago por você | Sim | Der Preis des Stoffes wurde noch nicht einmal bekannt gegeben | Primeiros pedidos, SKUs mistos, peças EV |
-| Empresa-Werbung | Ein Empresa-Werbespot | Muitas vezes não | Ein Preço agrupado com margem de lucro | Pequenas cestas mistas, Händler fragen nach einem Kontakt |
+| direkte Fabrik | die Fabrik | ja | Fabrikpreis, Sie steuern alles | große Wiederholbestellungen, erfahrene Käufer |
+| Beschaffungsagent | die Fabrik; Agent wird von Ihnen bezahlt | ja | Fabrikpreis plus offengelegte Gebühr | Erstbestellungen, Misch-SKUs, EV-Teile |
+| Handelsunternehmen | das Handelsunternehmen | oft nein | ein Bündelpreis mit Aufschlag | kleine Mischkörbe, Käufer mit einer Ansprechperson |
 
 Ein ehrlicher Agent wird Ihnen bei jeder Bestellung sagen, welche Rolle er spielt. Wenn ein „Sourcing-Agent“ die Fabrik nicht nennt oder das Originalangebot nicht zeigt, haben Sie es mit einem Händler zu tun, der einen freundlicheren Titel verwendet.
 
@@ -52,12 +52,12 @@ Fragen Sie jeden Käufer, warum er Agenten meidet, und die Antwort lautet normal
 
 Die meisten Agenten berechnen 3 % bis 10 % des FOB-Bestellwerts. Die Rate sinkt mit zunehmendem Auftrag, da sich die feste Arbeit der Fabrikaudits und der Musterkoordination auf mehrere Einheiten verteilt.
 
-| Valor do pedido (FOB) | Typische Kommission | Das ist im Großen und Ganzen enthalten |
+| Bestellwert (FOB) | typische Provision | was üblicherweise enthalten ist |
 |---|---|---|
-| Weniger als 5.000 US-Dollar | 8–10 % oder eine feste Gebühr von 500–800 US-Dollar | Bitte prüfen Sie, ob Sie den Hersteller besucht und vor dem Versand überprüft haben |
-| 5.000–50.000 US-Dollar | 5–8 % | Vollständiger Leistungsumfang, Gutachten, Inspektion, Konsolidierung |
-| 50.000–100.000 US-Dollar | 3–5 % | Spezielle Koordination, mehrere Materialien, Dokumentenkontrolle |
-| Acima de US$ 100.000 | 2–3 %, verhandelbar | Fortsetzung der Inhalte und Lautstärke |
+| unter 5.000 US-Dollar | 8–10 % oder 500–800 US-Dollar Pauschale | Lieferantensuche, ein Fabrikbesuch, Prüfung vor Versand |
+| 5.000–50.000 US-Dollar | 5–8 % | vollständige Lieferantensteuerung, Muster, Prüfung, Konsolidierung |
+| 50.000–100.000 US-Dollar | 3–5 % | dedizierte Koordination, mehrere Fabriken, Dokumentensteuerung |
+| über 100.000 US-Dollar | 2–3 %, verhandelbar | laufende Betreuung, Volumenkonditionen |
 
 Feste Projektgebühren von 500 bis 3.000 US-Dollar sind für kleine oder einmalige Aufträge üblich, und monatliche Anzahlungen von 500 bis 3.000 US-Dollar eignen sich für Käufer mit stetigem Volumen. Das Prozentmodell gleicht die Anreize aus: Wenn der Makler einen niedrigeren Stückpreis aushandelt, sinken Ihre Ausgaben und der Makler behält eine faire Gebühr für eine kleinere Stückzahl.
 
@@ -147,67 +147,59 @@ Der ehrliche Test ist einfach. Schreiben Sie auf, was Sie sonst selbst tun würd
 ## Häufig gestellte Fragen
 
 **1. Warum einen Sourcing-Agenten für Autoteile in China beauftragen?**
-
 <details>
 <summary>Antwort</summary>
 
-Ein guter Agent ist Ihr lokales Team. Sie überprüfen Fabriken, vergleichen Angebote, verwalten Muster, prüfen Waren und konsolidieren Sendungen – Arbeiten, die im Ausland nur schwer zu erledigen sind. Für Aftermarket-Käufer, die mit vielen SKUs jonglieren, und für jeden, der Elektrofahrzeugteile mit komplexer Zertifizierung kauft, kosten die verhinderten Fehler in der Regel mehr als die Gebühr.
+Ein guter Agent ist Ihr lokales Team. Sie überprüfen Fabriken, vergleichen Angebote, verwalten Muster, prüfen Waren und konsolidieren Sendungen – Arbeiten, die aus Übersee nur schwer zu erledigen sind. Für Aftermarket-Käufer, die mit vielen SKUs jonglieren, und für jeden, der EV-Teile mit komplexer Zertifizierung kauft, kosten die verhinderten Fehler normalerweise mehr als die Gebühr.
 </details>
 
 **2. Wie viel verlangt ein China-Sourcing-Agent für Autoteile?**
-
 <details>
 <summary>Antwort</summary>
 
-Die meisten berechnen 3 % bis 10 % des FOB-Bestellwerts. Die Preise sinken mit steigenden Bestellungen: etwa 8–10 % unter 5.000 US-Dollar, 5–8 % zwischen 5.000 und 50.000 US-Dollar und 3–5 % über 50.000 US-Dollar. Für kleine Aufträge sind Pauschalprojektgebühren von 500 bis 3.000 US-Dollar üblich. Fordern Sie ein detailliertes Angebot an, in dem die Fabrikkosten und die Provision separat aufgeführt sind.
+Die meisten berechnen 3 % bis 10 % des FOB-Bestellwerts. Die Preise sinken, wenn die Bestellungen wachsen: etwa 8–10 % unter 5.000 US-Dollar, 5–8 % zwischen 5.000 und 50.000 US-Dollar und 3–5 % über 50.000 US-Dollar. Pauschalprojektgebühren von 500 bis 3.000 US-Dollar sind bei kleinen Bestellungen üblich. Fordern Sie ein detailliertes Angebot an, in dem die Fabrikkosten und die Provision separat aufgeführt sind.
 </details>
 
 **3. Ist ein Sourcing-Agent dasselbe wie ein Handelsunternehmen?**
-
 <details>
 <summary>Antwort</summary>
 
-Nein. Ein Vertreter erhebt eine Servicegebühr und Sie schließen den Vertrag direkt mit der Fabrik ab – Rechnung, Titel und Qualitätsanspruch bleiben klar. Ein Handelsunternehmen kauft die Waren und verkauft sie zu einem Aufschlag weiter, sodass die Fabrik oft versteckt ist. Beide haben ihren Platz, sind aber rechtlich unterschiedlich.
+Nein. Ein Agent erhebt eine Servicegebühr und Sie schließen direkt einen Vertrag mit der Fabrik ab – Rechnung, Titel und Qualitätsanspruch bleiben klar. Ein Handelsunternehmen kauft die Waren und verkauft sie zu einem Aufschlag weiter, sodass die Fabrik oft verborgen bleibt. Beide haben ihren Platz, sind aber rechtlich unterschiedlich.
 </details>
 
 **4. Was ist ein versteckter Rückschlag und wie vermeide ich ihn?**
-
 <details>
 <summary>Antwort</summary>
 
-Einige Agenten bieten „kostenlosen“ Service oder 1–2 % Service an und nehmen 10–15 % von den Fabriken ab, um diese durch eine Erhöhung des Stückpreises wieder hereinzuholen. Fordern Sie das Originalangebot der Fabrik und eine separate Provisionszeile an. Nach Chinas überarbeitetem Gesetz zur Bekämpfung unlauteren Wettbewerbs, das im Oktober 2025 in Kraft tritt, können nicht offengelegte Provisionen als kommerzielle Bestechung gewertet werden.
+Einige Agenten geben einen „kostenlosen“ oder 1–2 %igen Service an und nehmen 10–15 % von den Fabriken, indem sie Ihren Stückpreis erhöhen. Fordern Sie das Originalangebot der Fabrik und eine separate Provisionszeile an. Nach Chinas überarbeitetem Gesetz zur Bekämpfung unlauteren Wettbewerbs, das im Oktober 2025 in Kraft tritt, können nicht offengelegte Provisionen als kommerzielle Bestechung gewertet werden.
 </details>
 
 **5. Warum sind Teile für Elektrofahrzeuge schwieriger zu beschaffen als Ersatzteile für den Ersatzteilmarkt?**
-
 <details>
 <summary>Antwort</summary>
 
-Zertifizierung. Eine Lithiumbatterie benötigt UN38.3 für den Transport und IEC 62133 oder UL 2054 für die Produktsicherheit – das sind unterschiedliche Dokumente. Das Zellmodell auf dem Zertifikat muss zeichenweise mit Ihrer Bestellung übereinstimmen; „LP504060“ und „LP504060A“ sind unterschiedliche Zellen. Ein Agent, der sich mit diesen Kontrollen auskennt, verhindert, dass eine Sendung beim Zoll hängen bleibt.
+Zertifizierung. Eine Lithiumbatterie benötigt UN38.3 für den Transport und IEC 62133 oder UL 2054 für die Produktsicherheit – das sind unterschiedliche Dokumente. Das Zellenmodell auf dem Zertifikat muss Zeichen für Zeichen mit Ihrer Bestellung übereinstimmen; „LP504060“ und „LP504060A“ sind unterschiedliche Zellen. Ein Agent, der diese Prüfungen kennt, verhindert, dass eine Sendung beim Zoll hängen bleibt.
 </details>
 
 **6. Bedeutet UN38.3, dass die Verwendung einer Batterie sicher ist?**
-
 <details>
 <summary>Antwort</summary>
 
-Nein. UN38.3 ist ein Transportdokument, das acht Stresstests für den Versand abdeckt. Es bescheinigt keine Produktsicherheit. Dafür benötigen Sie IEC 62133, UL 1642 für Zellen oder UL 2054 für Packs. Ein Lieferant, der nur UN38.3 anbietet, wenn Ihr Markt eine Sicherheitszertifizierung benötigt, ist ein Problem.
+Nein. UN38.3 ist ein Transportdokument, das acht Stresstests für den Versand abdeckt. Es zertifiziert keine Produktsicherheit. Dafür benötigen Sie IEC 62133, UL 1642 für Zellen oder UL 2054 für Packungen. Ein Lieferant, der nur UN38.3 anbietet, wenn Ihr Markt eine Sicherheitszertifizierung benötigt, ist ein Problem.
 </details>
 
 **7. Kann ich ohne einen Agenten einkaufen?**
-
 <details>
 <summary>Antwort</summary>
 
-Ja, wenn Sie über lokale Sprachkenntnisse, Erfahrung in der Qualitätssicherung und Zeit für die Prüfung von Lieferanten verfügen. Für eine einzelne Plattformbestellung mit geringem Wert zahlt sich ein Agent möglicherweise nicht selbst aus. Bei einer Erstbestellung, mehreren SKUs oder EV-Komponenten deckt ein verhinderter Fehler in der Regel jahrelange Gebühren ab.
+Ja, wenn Sie über lokale Sprachkenntnisse, QA-Erfahrung und Zeit für die Prüfung von Lieferanten verfügen. Für eine einzelne Plattformbestellung mit geringem Wert zahlt sich ein Agent möglicherweise nicht aus. Bei einer ersten Bestellung, mehreren SKUs oder EV-Komponenten deckt ein verhinderter Fehler normalerweise jahrelange Gebühren ab.
 </details>
 
 **8. Wann sollte ich aufhören, einen Agenten zu beauftragen und mein eigenes Unternehmen gründen?**
-
 <details>
 <summary>Antwort</summary>
 
-Viele Käufer prüfen dies, wenn sich der jährliche Einkaufswert über etwa 300.000 US-Dollar stabilisiert. An diesem Punkt kann ein internes Team seine Fixkosten rechtfertigen. Bis dahin bietet Ihnen ein transparenter Makler lokale Abdeckung ohne Personalaufwand.
+Viele Käufer prüfen dies, wenn sich der Jahreseinkauf über etwa 300.000 US-Dollar stabilisiert. An diesem Punkt kann ein internes Team seine Fixkosten rechtfertigen. Bis dahin bietet Ihnen ein transparenter Makler lokale Abdeckung ohne Personalaufwand.
 </details>
 
 ## Verwandte Ressourcen

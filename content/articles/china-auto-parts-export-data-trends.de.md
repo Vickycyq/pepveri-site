@@ -1,7 +1,7 @@
 ---
-title: "Daten und Trends zum Export von Autoteilen aus China: Was Käufer wissen sollten (2026)"
-description: "Daten zum Export von Autoteilen aus China für Käufer entschlüsselt. Drei Datendefinitionen erklärt, Aufschlüsselung nach Kategorien, Wachstum von Elektrofahrzeugen, Zölle und wechselnde Bestimmungsorte – und was jeder Trend für die Beschaffung bedeutet."
-lead: "Daten zum Export von Autoteilen aus China für Käufer entschlüsselt. Drei Datendefinitionen erklärt, Aufschlüsselung nach Kategorien, Wachstum von Elektrofahrzeugen, Zölle und wechselnde Bestimmungsorte – und was jeder Trend für die Beschaffung bedeutet."
+title: "China Autoteile Export Daten und Trends 2026"
+description: "China Autoteile Export Daten für Käufer: drei Datendefinitionen, Kategorien, EV-Wachstum und Zölle – und was jeder Trend für Ihre Beschaffung bedeutet."
+lead: "Exportzahlen klingen eindeutig. Doch je nach Definition bedeuten sie etwas anderes."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Grundlagen der Beschaffung von Autoteilen in China"
@@ -40,11 +40,11 @@ Beginnen Sie hier, denn hier verlieren die meisten Artikel an Glaubwürdigkeit.
 
 Für das Jahr 2025 sehen Sie drei verschiedene Zahlen für Chinas Autoteileexporte:
 
-| Fonte | Wert von 2025 | Crescimento | O que conta |
+| Quelle | Wert 2025 | Wachstum | was gezählt wird |
 |---|---|---|---|
-| CAAM/alfândega (ampla) | 95,1 Milliarden US-Dollar | +2,4% | Produkte aus der Automobilindustrie, ausführliche Definition |
-| Teile traditioneller alfandegárias | 95,7 Milliarden US-Dollar | +2,6% | Autopeças tradicionais, escopo aduaneiro |
-| HS 8708 (estreito) | 59,1 Milliarden US-Dollar | +4,07 % | 15 Codes für diese Ziffern: Sob 8708 |
+| CAAM / Zoll (breit) | 95,1 Mrd. US-Dollar | +2,4 % | Autoteile-Produkte, breite Definition |
+| Zoll, klassische Teile | 95,7 Mrd. US-Dollar | +2,6 % | klassische Autoteile, Zollumfang |
+| HS 8708 (eng) | 59,1 Mrd. US-Dollar | +4,07 % | 15 sechsstellige Codes unter 8708 |
 
 Die Lücke ist kein Fehler. Es ist eine Grenze. Die weit gefasste Definition umfasst Reifen, Glas und Batterien. Der schmale Geltungsbereich HS 8708 deckt einen definierten Satz an Fahrzeugteilen und Zubehör ab. Ein Branchenverband beziffert den Wert herkömmlicher Teile auf 95,73 Milliarden US-Dollar. Eine Handelskammer, die HS 8708 verwendet, meldet 59,05 Milliarden US-Dollar. Beide sind für das, was sie messen, korrekt.
 
@@ -88,15 +88,15 @@ Für einen Käufer von Ersatzteilen ergibt sich daraus eine Öffnung. Dieselben 
 
 Die Aufschlüsselung nach Kategorien ist der Punkt, an dem China-Autoteile-Exportdaten für die Beschaffung hilfreich sind.
 
-| Kategorien | Exportwert 2025 | Compartilhar / anotar |
+| Kategorie | Exportwert 2025 | Anteil / Hinweis |
 |---|---|---|
-| Hauptmerkmale (Motoren, Freilauf, Fahrwerk) | 44,4 Milliarden US-Dollar | 46,4 % der traditionellen Peças |
-| Zubehör und Zubehör | 30,7 Milliarden US-Dollar | 32,0 % der traditionellen Peças |
-| Pneus | 19,2 Milliarden US-Dollar | +5,8 % |
-| Vidro Automotive | 1,46 Milliarden US-Dollar | +0,6% |
-| Teile des Unternehmens (HS 870829) | 10,0 Milliarden US-Dollar | Hauptkategorie der Peça única |
-| Freischaltsysteme (HS 870830) | 8,1 Milliarden US-Dollar | Segundo maior |
-| Rodas-Systeme (HS 870870) | 7,0 Milliarden US-Dollar | Terceiro maior |
+| Schlüsselteile (Motoren, Bremsen, Fahrwerk) | 44,4 Mrd. US-Dollar | 46,4 % der klassischen Teile |
+| Zubehör und Ausstattung | 30,7 Mrd. US-Dollar | 32,0 % der klassischen Teile |
+| Reifen | 19,2 Mrd. US-Dollar | +5,8 % |
+| Autoglas | 1,46 Mrd. US-Dollar | +0,6 % |
+| Karosserieteile (HS 870829) | 10,0 Mrd. US-Dollar | größte Einzelkategorie |
+| Bremssysteme (HS 870830) | 8,1 Mrd. US-Dollar | zweitgrößte |
+| Radsysteme (HS 870870) | 7,0 Mrd. US-Dollar | drittgrößte |
 
 Wichtige Teile – insbesondere Rahmen und Bremssysteme – dominieren den hochwertigen Teil. Karosserie- und Bremsteile führen die spezifischen Codes. Klimaanlagen und Kompressoren waren mit etwa 21,5 % die am schnellsten wachsende traditionelle Kategorie.
 
@@ -159,42 +159,38 @@ Ein Käufer von Kompressoren nutzte diese Logik, um seinen Mitbewerbern einen Sc
 
 Die Exportkarte orientiert sich an den Industrieclustern.
 
-| Provinz | Valor de exportação (Jahr 2025, mehr als ein Jahr) | Força |
+| Provinz | Exportwert (Oktober 2025, ein Monat) | Stärke |
 |---|---|---|
-| Shandong | 9,9 Milliarden Yuan | Pneus, Componentes Pesados |
-| Zhejiang | 8,7 Milliarden RMB | Peças de desgaste, mouldes, eletrônicos |
-| Jiangsu | 6,33 Milliarden RMB | Schmerzen im Auto, Präzisionsschäden |
+| Shandong | 9,9 Mrd. Yuan | Reifen, schwere Komponenten |
+| Zhejiang | 8,7 Mrd. RMB | Verschleißteile, Formen, Elektronik |
+| Jiangsu | 6,33 Mrd. RMB | Karosseriebleche, Präzisionsteile |
 
-Auf diese drei Länder entfielen in diesem Monat etwa 49,5 % der nationalen Teileexporte. Allein im Jangtse-Delta beträgt der Anteil regelmäßig über 40 %. Deshalb ist Clusterwissen wichtig. Wenn Sie wissen, welche Provinz Ihren Beitrag leistet, wissen Sie, wo Sie mit der Suche beginnen müssen. Der [Wenzhou- und Rui'an-Führer](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) und der [Guangdong-Hubs-Führer](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangdong-auto-parts-hubs/) kartieren zwei der größten Regionen.
+Auf diese drei Länder entfielen in diesem Monat etwa 49,5 % der nationalen Teileexporte. Allein im Jangtse-Delta beträgt der Anteil regelmäßig über 40 %. Deshalb ist Clusterwissen wichtig. Wenn Sie wissen, welche Provinz Ihren Beitrag leistet, wissen Sie, wo Sie mit der Suche beginnen müssen. Der [Wenzhou- und Rui’an-Führer](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) und der [Guangdong-Hubs-Führer](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangdong-auto-parts-hubs/) kartieren zwei der größten Regionen.
 
 ## Häufig gestellte Fragen
 
 **1. Wie viel exportierte China im Jahr 2025 an Autoteilen?**
-
 <details>
 <summary>Antwort</summary>
 
-Es kommt auf die Definition an. Laut CAAM-Daten des Zolls beliefen sich die Exporte von Autoteilen auf rund 95,1 Milliarden US-Dollar, was einem Anstieg von 2,4 % entspricht. Der enger gefasste Wert für „traditionelle Autoteile“ belief sich auf 95,7 Milliarden US-Dollar, ein Plus von 2,6 %. Die Kategorie HS 8708 kam auf 59,1 Milliarden US-Dollar, ein Plus von 4,07 %. Die Lücke ist statistischer Natur und kein Fehler.
+Das hängt von der Definition ab. Die allgemeinen Exporte von Autoteilen erreichten etwa 95,1 Milliarden US-Dollar, ein Plus von 2,4 %, laut CAAM-Daten des Zolls. Der engere Wert für „traditionelle Autoteile“ belief sich auf 95,7 Milliarden US-Dollar, ein Plus von 2,6 %. Die Kategorie HS 8708 belief sich auf 59,1 Milliarden US-Dollar, ein Plus von 4,07 %. Die Lücke ist statistischer Natur und kein Fehler.
 </details>
 
 **2. Warum unterscheiden sich die chinesischen Exportzahlen für Autoteile so sehr?**
-
 <details>
 <summary>Antwort</summary>
 
-Weil Quellen unterschiedliche Grenzen verwenden. Eine weit gefasste Definition umfasst Reifen, Glas und Batterien. Ein schmaler zählt nur HS 8708 Teile. Beides ist nicht falsch, aber sie können nicht addiert werden. Überprüfen Sie immer, welche Definition eine Zahl verwendet, bevor Sie sie vergleichen.
+Weil Quellen unterschiedliche Grenzen verwenden. Eine breite Definition umfasst Reifen, Glas und Batterien. Eine enge Definition zählt nur HS 8708-Teile. Beides ist nicht falsch, aber sie können nicht addiert werden. Überprüfen Sie immer, welche Definition eine Zahl verwendet, bevor Sie sie vergleichen.
 </details>
 
 **3. Wachsen oder verlangsamen sich die Exporte von Autoteilen?**
-
 <details>
 <summary>Antwort</summary>
 
-Beides, je nach Kategorie. Traditionelle Teile wuchsen im Jahr 2025 um 2–4 %, nachdem sie zuvor zweistellig gewachsen waren. Im Jahr 2026 erholte sich das Tempo in den ersten acht Monaten auf etwa 8 %. Die langsamen Kategorien sind ausgereift; Die schnellen sind neue Energie und intelligente Komponenten.
+Beides, abhängig von der Kategorie. Traditionelle Teile wuchsen im Jahr 2025 um 2–4 %, nachdem sie zuvor zweistellig gewachsen waren. Im Jahr 2026 erholte sich das Tempo auf etwa 8 % in den ersten acht Monaten. Die langsamen Kategorien sind ausgereift; die schnellen sind neue Energie und intelligente Komponenten.
 </details>
 
 **4. Welche Autoteile exportiert China am meisten?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -202,15 +198,13 @@ Karosserieteile waren im Jahr 2025 mit etwa 10 Milliarden US-Dollar führend, ge
 </details>
 
 **5. Wie verändern EV-Komponenten Chinas Exportmix?**
-
 <details>
 <summary>Antwort</summary>
 
-Im Jahr 2025 wuchs der Markt für neue Energiefahrzeugteile um etwa 58,6 % und für intelligente Komponenten um 72,4 % und lag damit weit über dem Anteil herkömmlicher Teile. Die Exporte von Lithium-Ionen-Batterien erreichten einen Wert von 76,7 Milliarden US-Dollar, der von Power-Batterien lag bei 47,6 Milliarden US-Dollar und erreichte einen weltweiten Marktanteil von fast 70 %.
+Neue Energiefahrzeugteile wuchsen im Jahr 2025 um etwa 58,6 % und intelligente Komponenten um 72,4 %, weit über herkömmliche Teile. Die Exporte von Lithium-Ionen-Batterien erreichten 76,7 Milliarden US-Dollar, wobei Power-Batterien 47,6 Milliarden US-Dollar und einen Weltmarktanteil von fast 70 % erreichten.
 </details>
 
 **6. Wie wirkten sich US-Zölle auf Chinas Autoteileexporte aus?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -218,19 +212,17 @@ Die USA erhöhten die Zölle auf Autoteile auf etwa 25 %, wodurch sich der effek
 </details>
 
 **7. Welche Länder kaufen die meisten chinesischen Autoteile?**
-
 <details>
 <summary>Antwort</summary>
 
-Die USA blieben im Jahr 2025 mit rund 18 % der größte Einzelmarkt, gefolgt von Mexiko mit 7,6 % und Japan mit 7,4 %. Mexiko überholte Japan und Deutschland, als chinesische Zulieferer dort Fabriken bauten, um Nordamerika zu beliefern.
+Die USA blieben im Jahr 2025 mit etwa 18 % der größte Einzelmarkt, gefolgt von Mexiko mit 7,6 % und Japan mit 7,4 %. Mexiko überholte Japan und Deutschland, da chinesische Zulieferer dort Werke bauten, um Nordamerika zu beliefern.
 </details>
 
 **8. Was bedeuten diese Daten für einen Käufer, der aus China einkauft?**
-
 <details>
 <summary>Antwort</summary>
 
-Das bedeutet, dass die Angebotsbasis stabil ist, sich aber verändert. Herkömmliche Teile bleiben wettbewerbsfähig, während die Leistungsfähigkeit bei Elektrofahrzeugen und intelligenten Komponenten am schnellsten wächst. Überprüfen Sie die Zollbelastung für Ihr Zielland und prüfen Sie, ob ein Lieferant direkt oder von einem Werk im Ausland exportiert.
+Das bedeutet, dass die Lieferbasis stabil ist, sich aber verändert. Herkömmliche Teile bleiben wettbewerbsfähig, während die Leistungsfähigkeit bei Elektrofahrzeugen und intelligenten Komponenten am schnellsten wächst. Überprüfen Sie die Zollbelastung für Ihr Zielland und überprüfen Sie, ob ein Lieferant direkt oder von einem Werk in Übersee exportiert.
 </details>
 
 ## Verwandte Ressourcen
@@ -272,7 +264,7 @@ Das bedeutet, dass die Angebotsbasis stabil ist, sich aber verändert. Herkömml
 - [So importieren Sie Autoteile aus China](https://pepveri.com/de/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/) – der vollständige Prozess.
 - [Versand von Autoteilen aus China](https://pepveri.com/de/resources/sourcing-considerations/incoterms-landed-cost-payment/shipping-auto-parts-from-china/) – Frachtoptionen.
 - [Autoteilezertifizierungen: IATF 16949, DOT, E-Mark](https://pepveri.com/de/resources/sourcing-considerations/supplier-verification-factory-audit/auto-parts-compliance-certifications/) – Zertifikate nach Markt.
-- [Wenzhou & Rui'an Aftermarket-Cluster](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) – Verschleißteile im großen Maßstab.
+- [Wenzhou & Rui’an Aftermarket-Cluster](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) – Verschleißteile im großen Maßstab.
 
 ## Arbeiten Sie mit einem Pepveri Beschaffungspartner zusammen
 

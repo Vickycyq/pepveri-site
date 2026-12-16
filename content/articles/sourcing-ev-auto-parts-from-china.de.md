@@ -1,7 +1,7 @@
 ---
-title: "Beschaffung von Autoteilen für Elektrofahrzeuge aus China: Compliance, Versand und Montage"
-description: "Ein Leitfaden für Käufer zur Beschaffung von Autoteilen für Elektrofahrzeuge aus China. Die vier Teilefamilien, UN38.3 und Klasse 9-Versand, Software-Matching und Garantierisiko."
-lead: "Ein Leitfaden für Käufer zur Beschaffung von Autoteilen für Elektrofahrzeuge aus China. Die vier Teilefamilien, UN38.3 und Klasse 9-Versand, Software-Matching und Garantierisiko."
+title: "Autoteile für Elektrofahrzeuge aus China beschaffen"
+description: "Autoteile für Elektrofahrzeuge aus China: BYD, Tesla und MG – Batterie-Compliance, UN 38.3, Gefahrgut und Passung für EV-Ersatzteile."
+lead: "EV-Teile sind kein gewöhnlicher Aftermarket. Batterien verändern Fracht und Papierkram."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Beschaffungsentscheidungen"
@@ -58,12 +58,12 @@ Als allgemeine Grundlage für die Beschaffung beginnen Sie mit unserem [Leitfade
 
 Nicht jedes Elektrofahrzeugteil ist eine Batterie. Bei der Beschaffung von Autoteilen für Elektrofahrzeuge aus China teilt sich die Kategorie in vier Familien mit sehr unterschiedlichen Versand- und Compliance-Anforderungen. Sie in einem Plan zu vermischen, ist der häufigste Fehler erster Ordnung.
 
-| Teil der Familie | Beispiele | Envio e cumprimento | Sensibilidade ao custo |
+| Teilefamilie | Beispiele | Versand und Compliance | Preissensitivität |
 |---|---|---|---|
-| Energie und Batterie | Pakete, Module, Zellen, BMS | Mercadorias perigosas de classe 9, ONU 38.3 komplett | muito alto |
-| Ladesysteme | Wallboxen, CC-Schnellladegeräte, Cabos | Konformitätszertifiziert, EMV-geprüft | Mittel und Alt |
-| Acionamento elétrico e eletrônico de potência. | Motoren, Wechselrichter, OBC, Kontrolleinheiten. | Transportieren Sie regelmäßig mit konformer Technik. | Médio |
-| Elektrischer Strom und Carroceria. | Sensoren, Kameras, Displays, LED, Schmerzen. | Bitte beachten Sie, dass dies nicht der Fall ist | Baixo |
+| Antrieb und Batterie | Packs, Module, Zellen, BMS | Gefahrgutklasse 9, vollständige UN 38.3 | sehr hoch |
+| Ladesysteme | Wallboxen, DC-Schnelllader, Kabel | Konformitätsbescheinigungen, EMV-Prüfungen | mittel bis hoch |
+| Elektroantrieb und Leistungselektronik | Motoren, Wechselrichter, OBC, Steuergeräte | normale Fracht mit technischer Konformität | mittel |
+| allgemeine Elektrik und Karosserie | Sensoren, Kameras, Displays, LED, Bleche | ähnlich wie konventionelle Teile | niedrig |
 
 Ein Gulf-Importeur baute einen ersten Auftrag rund um Filter und Aufhängungen für Haval- und MG-Modelle und verlegte sich dann nach der Einrichtung der Werkstattbasis auf elektrische Teile mit höheren Gewinnspannen. Diese Reihenfolge ist absichtlich. Lernen Sie eine Familie kennen, bevor Sie gefährliche Bestände transportieren.
 
@@ -79,14 +79,14 @@ Der größte mentale Wandel für einen traditionellen Teilekäufer ist folgender
 
 Diese Haltung kommt aus der Architektur. Cell-to-Pack-Designs verbinden Zellen mit Klebstoff in der Struktur. Beim Öffnen einer Packung besteht die Gefahr, dass benachbarte Zellen beschädigt werden. Selbst eine erfolgreiche physische Reparatur hinterlässt im Batteriemanagementsystem Fehlercodes, die nur durch Werkssoftware gelöscht werden können.
 
-| parte caída | Typische Haltung des Herstellers | Praktische B2B-Rota | Ladeklasse | Banda de custos ca |
+| ausgefallenes Teil | typische Haltung des Herstellers | praktischer B2B-Weg | Frachtklasse | grober Preisrahmen |
 |---|---|---|---|---|
-| Pacote de hochspannungm | Ersetzen Sie alles durch Pacote | Autorisierter Kundendienst oder autorisiertes Zentrum | Aula 9 | 8.000–15.000 US-Dollar |
-| Submodulo BMS | Ersetzen Sie alles durch Pacote | Wiederaufbereitungsmodul mit Autorisierung, Fahrgestellnummer dokumentiert | Varia | Baixo a médio |
-| Motor de Tração | Ersetzen Sie die motorische Verbindung | Direkt zum Hersteller von Stufe 1 | Padrão | 3.000–6.000 US-Dollar |
-| Wechselrichter | Reemplazar unidade | Direkt zum Hersteller von Stufe 1 | Padrão | 1.500–3.000 US-Dollar |
-| Carregador a bordo | Ersetzen Sie die Verbindung | Stufe 1 oder mit Lizenz | Padrão | 1.000–2.000 US-Dollar |
-| Hochspannungskontakt | Sobald das Gerät isoliert ist, ist eine Reparatur möglich | Elektroverteiler der Stufe 2 | Padrão | 100–300 US-Dollar |
+| Hochvolt-Pack | gesamtes Pack ersetzen | lizenzierter Servicelieferant oder autorisiertes Zentrum | Klasse 9 | 8.000–15.000 US-Dollar |
+| BMS-Untermodul | gesamtes Pack ersetzen | autorisiertes aufgearbeitetes Modul, VIN dokumentiert | unterschiedlich | niedrig bis mittel |
+| Antriebsmotor | Motorbaugruppe ersetzen | direkt vom Tier-1-Hersteller | Standard | 3.000–6.000 US-Dollar |
+| Wechselrichter | Gerät ersetzen | direkt vom Tier-1-Hersteller | Standard | 1.500–3.000 US-Dollar |
+| On-Board-Lader | Baugruppe ersetzen | Tier-1 oder lizenzierter Partner | Standard | 1.000–2.000 US-Dollar |
+| Hochvolt-Schütz | manchmal isolierte Reparatur erlaubt | Tier-2-Elektronikhändler | Standard | 100–300 US-Dollar |
 
 ### Warum aus einem Modulfehler eine ganze Baugruppe wird
 
@@ -132,11 +132,11 @@ Fragen Sie bei 540-V- bis 800-V-Systemen auch nach Isolationsüberwachung, Schü
 
 Es gibt keinen einzelnen guten Kanal für jeden EV-Teil. Der richtige Weg hängt davon ab, ob es sich bei dem Teil um eine regulierte Baugruppe oder um eine elektronische Standardkomponente handelt.
 
-| Ruta | O melhor para | Fortaleza | Limitar |
+| Weg | am besten für | Stärke | Grenze |
 |---|---|---|---|
-| Direkt zum Hersteller von Stufe 1 | Motoren, Wechselrichter, OBC | Lieferung bis zur Fertigungsebene, vor der Treppe | Kompromisse bei der Lautstärke, als Marke des Automobils |
-| Autorisierter Sozialdienst in China | Batteriepakete, inklusive OEM | Rechtsvergleich, gesetzliche Bestimmungen, Exportdokumente. | Es ist notwendig, dass ein Dokumentarfilm nicht entfremdet wird |
-| Komponentenverteiler der Stufe 2 | Contators, Relés, Kleingeräte, Elektrogeräte. | Baixo custo, rápido para peças pequenas | Sem Garantia de nível de ensamblaje |
+| direkt vom Tier-1-Hersteller | Motoren, Wechselrichter, OBC | Rückverfolgbarkeit auf Herstellerebene, Preise bei Volumen | Mengenverpflichtungen, keine Fahrzeugmarke |
+| lizenzierter china Servicepartner | Batterie-Packs, OEM-Baugruppen | legaler Kauf, nachvollziehbare Rechnungen, Exportdokumente | erfordert dokumentierte Inbetriebnahme im Ausland |
+| Tier-2-Komponentenhändler | Schütze, Relais, kleine Elektronik | geringe Kosten, schnell für kleine Teile | keine Garantie auf Baugruppenebene |
 
 Generell ist es nicht möglich, einen Automarkenmotor zu kaufen. Sie können die Baugruppe oft bei dem Unternehmen kaufen, das sie herstellt, nachdem Sie die Teilenummer, den Softwarepfad und die Garantiegrenzen schriftlich bestätigt haben. Die Unterscheidung ist sowohl für die Rechtmäßigkeit als auch für die Unterstützung von Bedeutung.
 
@@ -192,66 +192,57 @@ Bei Teilen für Elektrofahrzeuge gibt es mehr Spielraum als in vielen herkömmli
 ## Häufig gestellte Fragen
 
 <details>
-<summary><strong>1. Kann ich EV-Batteriepakete aus China importieren?</strong></summary>
+<summary><strong>1. Kann ich EV-Batteriepacks aus China importieren?</strong></summary>
 
-Ja, aber sie werden als Gefahrgut der Klasse 9 versendet. Sie benötigen einen vollständigen UN 38.3-Prüfbericht, eine korrekte Gefahrgutdeklaration, eine konforme Verpackung und einen für Lithiumbaugruppen zertifizierten Spediteur. Buchen Sie niemals einen Akku als normale Fracht.
-
+Ja, aber sie werden als Gefahrgut der Klasse 9 versendet. Sie benötigen einen vollständigen UN 38.3-Prüfbericht, eine korrekte Gefahrgutdeklaration, eine konforme Verpackung und einen für Lithiumbaugruppen zertifizierten Spediteur. Buchen Sie einen Akku niemals als normale Fracht.
 </details>
 
 <details>
-<summary><strong>2. Warum kann eine Werkstatt nicht einfach eine defekte Zelle in einer chinesischen Elektrofahrzeugbatterie austauschen?</strong></summary>
+<summary><strong>2. Warum kann eine Werkstatt nicht einfach eine defekte Zelle in einer chinesischen Elektrofahrzeugbatterie ersetzen?</strong></summary>
 
-Die meisten modernen Packungen verwenden eine Zelle-zu-Pack-Konstruktion mit Strukturklebstoffen, die sich nur schwer entfernen lassen, ohne benachbarte Zellen zu beschädigen. Selbst nach einer physischen Reparatur benötigen Sie die OEM-Software, um das Paket neu auszubalancieren und BMS-Fehlercodes zu löschen, sonst bleibt das Auto bewegungsunfähig.
-
+Die meisten modernen Pakete verwenden eine Zelle-zu-Paket-Konstruktion mit Strukturklebstoffen, die schwer zu entfernen sind, ohne benachbarte Zellen zu beschädigen. Selbst nach einer physischen Reparatur benötigen Sie die OEM-Software, um das Paket neu auszubalancieren und BMS-Fehlercodes zu löschen, sonst bleibt das Auto bewegungsunfähig.
 </details>
 
 <details>
 <summary><strong>3. Was sind die drei elektrischen Teile eines Elektrofahrzeugs?</strong></summary>
 
-Dabei handelt es sich um die Batterie, den Fahrmotor und die elektrische Steuereinheit, zu der auch der Wechselrichter gehört. Bei vielen chinesischen Elektrofahrzeugen führt ein Fehler in einem dieser Teile dazu, dass die gesamte Baugruppe ausgetauscht und nicht repariert wird. Das beeinflusst sowohl die Kosten als auch die Beschaffungsroute.
-
+Dabei handelt es sich um die Batterie, den Fahrmotor und die elektrische Steuereinheit, zu der auch der Wechselrichter gehört. Bei vielen chinesischen Elektrofahrzeugen bedeutet ein Fehler in einem dieser Elektrofahrzeuge, dass die gesamte Baugruppe ausgetauscht und nicht repariert wird. Das beeinflusst sowohl die Kosten als auch den Beschaffungsweg.
 </details>
 
 <details>
 <summary><strong>4. Was ist UN 38.3 und wer muss es bereitstellen?</strong></summary>
 
-Es handelt sich um eine Reihe von acht Transporttests für Lithiumzellen und -batterien mit den Nummern T1 bis T8. Bitten Sie den Zellenhersteller um den vollständigen Bericht, nicht um eine Zusammenfassung des Verkäufers. Der Zoll kann eine Sendung beschlagnahmen, die ohne dieses Dokument ankommt.
-
+Es handelt sich um einen Satz von acht Transporttests für Lithiumzellen und -batterien mit den Nummern T1 bis T8. Bitten Sie den Zellenhersteller um den vollständigen Bericht, nicht um eine Zusammenfassung des Verkäufers. Der Zoll kann eine Sendung beschlagnahmen, die ohne diesen ankommt.
 </details>
 
 <details>
 <summary><strong>5. Gibt es für EV-Teile aus China eine Garantie?</strong></summary>
 
-Gehen Sie nicht davon aus. Parallelexportfahrzeuge fallen im Zielmarkt häufig nicht unter die offizielle Garantie. Holen Sie sich die schriftlichen Geschäftsbedingungen des Verkäufers für Ihre Fahrgestellnummer und Ihr Land. Viele Importeure kalkulieren eine Garantiereserve oder kaufen eine Drittversicherung ein.
-
+Gehen Sie nicht davon aus. Parallelexportfahrzeuge fallen oft nicht unter die offizielle Garantie auf dem Zielmarkt. Holen Sie sich die schriftlichen Bedingungen des Verkäufers für Ihre Fahrgestellnummer und Ihr Land. Viele Importeure berechnen eine Garantiereserve oder kaufen eine Deckung durch Dritte.
 </details>
 
 <details>
 <summary><strong>6. Kann ich EV-Motoren und Wechselrichter direkt von Tier-1-Lieferanten beziehen?</strong></summary>
 
-Oftmals ja, bei funktional gleichwertigen Baugruppen. Bestätigen Sie vor der Bestellung schriftlich die Teilenummer, den Software-Initialisierungspfad, die Garantiegrenze und die Zielmarktkonformität. Normalerweise können Sie keine Einheit mit der Marke eines Autos kaufen, aber Sie können die Baugruppe des Herstellers kaufen.
-
+Oft ja, für funktionell gleichwertige Baugruppen. Bestätigen Sie die Teilenummer, den Software-Initialisierungspfad, die Garantiegrenze und die Einhaltung der Zielmarktbestimmungen schriftlich, bevor Sie bestellen. Normalerweise können Sie keine Einheit mit Automarke kaufen, aber Sie können die Baugruppe des Herstellers kaufen.
 </details>
 
 <details>
-<summary><strong>7. Was ist ein OBC und was sollte ich vor dem Kauf überprüfen?</strong></summary>
+<summary><strong>7. Was ist ein OBC und was sollte ich vor dem Kauf prüfen?</strong></summary>
 
 Das integrierte Ladegerät wandelt den Wechselstromeingang in Gleichstrom für die Batterie um. Überprüfen Sie Eingangsspannung, Nennleistung, Steckertyp und Protokollkompatibilität mit Ihrem Fahrzeug. Bestätigen Sie für Europa und die USA die EMV- und Konformitätszertifikate für Ihren Markt.
-
 </details>
 
 <details>
-<summary><strong>8. Wie verifiziere ich einen chinesischen EV-Teilelieferanten?</strong></summary>
+<summary><strong>8. Wie überprüfe ich einen chinesischen EV-Teilelieferanten?</strong></summary>
 
-Stellen Sie fest, wer das Teil tatsächlich herstellt, bestätigen Sie, dass IATF 16949 den Fertigungsstandort abdeckt, und überprüfen Sie den Diagnose- und Inbetriebnahmezugang. Arbeiten Sie bei Batteriebaugruppen mit einem lizenzierten chinesischen Servicepartner zusammen, der nachverfolgbare Rechnungen und Exportdokumente ausstellen kann.
-
+Ermitteln Sie, wer das Teil tatsächlich herstellt, bestätigen Sie, dass IATF 16949 den Fertigungsstandort abdeckt, und überprüfen Sie den Diagnose- und Inbetriebnahmezugang. Arbeiten Sie bei Batteriebaugruppen mit einem lizenzierten chinesischen Servicepartner zusammen, der nachverfolgbare Rechnungen und Exportdokumente ausstellen kann.
 </details>
 
 <details>
-<summary><strong>9. Sind EV-Ersatzteile aus China günstiger als OEM-Ersatzteile?</strong></summary>
+<summary><strong>9. Sind Elektroauto-Ersatzteile aus China günstiger als OEM-Ersatzteile?</strong></summary>
 
-Normalerweise beträgt der Stückpreis jedoch nur einen Block der Gesamtkosten. Fügen Sie Gefahrgutfracht, Konformitätsprüfungen, eine Garantiereserve und mögliche Nacharbeiten für den Softwareabgleich hinzu. Modellieren Sie all dies, bevor Sie ein Angebot mit einem OEM-Preis vergleichen.
-
+Normalerweise beträgt der Stückpreis jedoch nur einen Block der Gesamtkosten. Fügen Sie Gefahrgutfracht, Konformitätsprüfungen, eine Garantiereserve und mögliche Nacharbeiten für die Softwareanpassung hinzu. Modellieren Sie all dies, bevor Sie ein Angebot mit einem OEM-Preis vergleichen.
 </details>
 
 ## Verwandte Ressourcen
@@ -264,7 +255,7 @@ Normalerweise beträgt der Stückpreis jedoch nur einen Block der Gesamtkosten. 
 - [Werkzeug- und Formenbau für Autoteile in China](https://pepveri.com/de/resources/sourcing-considerations/product-development-customization/auto-parts-tooling-mold-making-china/) – Eigentum und Vorlaufzeit für kundenspezifische Teile.
 - [So überprüfen Sie chinesische Autoteilelieferanten vor Großbestellungen](https://pepveri.com/de/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) – Das Unternehmen und der Standort prüfen, ob noch Teile für Elektrofahrzeuge benötigt werden.
 - [Häufige Risiken bei der Beschaffung von Autoteilen aus chinesischen Märkten](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/) – das umfassendere Risikoset für neue Importeure.
-- [Warum mit einem China Auto Parts Sourcing Agent zusammenarbeiten](https://pepveri.com/de/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) – wenn sich die Hilfe vor Ort bezahlt macht.
+- [Warum mit einem Autoteile-Beschaffungsagenten in China zusammenarbeiten](https://pepveri.com/de/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) – wenn sich die Hilfe vor Ort bezahlt macht.
 - [Daten und Trends zum Export von Autoteilen aus China: Was Käufer wissen sollten (2026)](https://pepveri.com/de/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-export-data-trends/) – wohin sich das Elektrofahrzeugvolumen entwickelt.
 - [Fabrikkapazitätsprüfung für Autoteile](https://pepveri.com/de/resources/sourcing-considerations/supplier-verification-factory-audit/factory-capacity-audit-auto-parts/) – bestätigen Sie, dass die Linie mit der Geschwindigkeit laufen kann.
 - [So finden Sie zuverlässige Fabriken für Kohlefaserverbundwerkstoffe](https://pepveri.com/de/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/carbon-fiber-composite-factories-china/) – der gleiche evidenzorientierte Ansatz für Verbundwerkstoffe.

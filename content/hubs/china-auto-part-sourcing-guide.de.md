@@ -1,9 +1,9 @@
 ---
 title: "Leitfaden zur Autoteile-Beschaffung in China"
+description: "Leitfaden zur Autoteile-Beschaffung in China: Lieferanten finden, Alibaba 1688, Fabrik versus Händler und Agent – Schritt für Schritt."
 layout: "hub"
 cat: "auto-parts-sourcing-basics"
 accent: "in China"
-lead: "Die praktische Reihenfolge für die erste Bestellung: Teil definieren, Fabriken vorauswählen, Passung prüfen, Container freigeben."
 url: "/de/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/"
 weight: 2
 ---

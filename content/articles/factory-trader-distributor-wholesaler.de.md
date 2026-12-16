@@ -1,7 +1,7 @@
 ---
-title: "China Autoteile: Unterschiede zwischen Fabrik, Händler, Händler und Großhändler"
-description: "Fabrik, Handelsunternehmen, Distributor oder Großhändler? Vier Lieferantentypen werden anhand realer Kostenbeispiele, der Realität einer 30-teiligen Bestellung und einer Matrix zur Auswahl des richtigen Anbieters erläutert."
-lead: "Fabrik, Handelsunternehmen, Distributor oder Großhändler? Vier Lieferantentypen werden anhand realer Kostenbeispiele, der Realität einer 30-teiligen Bestellung und einer Matrix zur Auswahl des richtigen Anbieters erläutert."
+title: "Fabrik vs Händler Autoteile China: Wer liefert was?"
+description: "Fabrik, Handelsunternehmen, Distributor oder Großhändler in China: Wer stellt Autoteile her, wer handelt nur? Mit echten Kostenbeispielen und Auswahlmatrix."
+lead: "Vier Lieferantentypen, vier Preisniveaus. Wer die Rollen kennt, zahlt nicht für einen Zwischenhändler, den er nicht braucht."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Grundlagen der Beschaffung von Autoteilen in China"
@@ -38,12 +38,12 @@ In den meisten Reiseführern geht es um Fabriken und Handelsunternehmen. Der rea
 
 ### Eine Definition jeder Rolle
 
-| Tipo | O que isso faz | Força | Limit |
+| Typ | was er tut | Stärke | Grenze |
 |---|---|---|---|
-| Fabricante | Fabrica peças em sua pópria fábrica | Menor preço unitário em volume, controle técnico, marca própria | Höchste Mindestbestellmenge (Mindestbestellmenge) für den Fall, dass dies der Fall ist |
-| Empresa-Werbung | Kaufen Sie verschiedene Stoffe und kaufen Sie sie in einem einzigen Vertrag | Große Auswahl, flexibles MOQ, eine Nachbestellung und Dokumente | Um einen Preis für die Herstellung zu erzielen, ohne die Kontrolle über die Produktion zu haben |
-| Atacadista de estoque | Mantém estoque e vende a partir from estoque | Sofort verfügbar, kleine Mengen, Markenartikel | Preço unitário mais alto, limitado ao estoque |
-| Agente de fornecimento | Encontra, verifica e consolida para o comprador | Funktion für Sie, transparente Preise für Ehrlichkeit | A Qualidade do Serviço Varia; alguns são comercites disfarçados |
+| Hersteller | fertigt Teile im eigenen Werk | niedrigster Stückpreis bei Volumen, technische Kontrolle, Private Label | hohe MOQ je Teil, schmales Sortiment |
+| Handelsunternehmen | kauft bei mehreren Fabriken, verkauft über einen Vertrag | breites Sortiment, flexible MOQ, eine Sendung und Dokumente | Marge auf den Fabrikpreis, keine Fertigungskontrolle |
+| Lager-Großhändler | hält Bestand und verkauft ab Lager | sofort verfügbar, kleine Mengen, Markenteile | höherer Stückpreis, auf Lagerbestand begrenzt |
+| Beschaffungsagent | sucht, prüft und konsolidiert für den Käufer | arbeitet für Sie, transparente Preise bei Seriosität | Qualität schwankt; manche sind getarnte Händler |
 
 Nichts davon ist schlecht. Das Problem ist eine Falschdarstellung. Ein Händler, der behauptet, eine Fabrik zu sein, oder ein Agent, der eine Marge verheimlicht, verleitet Sie zu falschen Erwartungen. Für einen Kleinkäufer kann ein gutes Handelsunternehmen die beste Wahl sein. Eine schlechte Fabrik kann einen Container verschwenden.
 
@@ -86,11 +86,11 @@ Handelsunternehmen schlagen in der Regel 5 bis 30 % auf den Fabrikpreis auf, wob
 
 Folgen Sie einer Einheit über drei Pfade. Gehen Sie von einem Fabrikpreis von 10 US-Dollar FOB, einem Minimum von 3.000 Stück, einem Zoll von 25 % und 0,50 US-Dollar pro Einheit für Fracht und Bearbeitung aus.
 
-| Caminho | Preço unitário | Obrigação | Frete | Custo-Finale | Doença |
+| Weg | Stückpreis | Zoll | Fracht | Gesamtkosten | Bedingung |
 |---|---|---|---|---|---|
-| Direkt aus dem Stoff | 10,00 US-Dollar | 2,50 US-Dollar | 0,50 US-Dollar | 13,00 US-Dollar | Genauigkeit von 3.000 Stück |
-| Gewerbeimmobilie (Marge von 15 %) | 11,50 US-Dollar | 2,88 US-Dollar | 0,50 US-Dollar | 14,88 US-Dollar | Mindestmenge |
-| Atacadista dos EUA (Marge von 25 %) | 16,25 US-Dollar | inklusive | inklusive | 16,25 US-Dollar | Do estoque, não espere |
+| direkt ab Fabrik | 10,00 US-Dollar | 2,50 US-Dollar | 0,50 US-Dollar | 13,00 US-Dollar | erfordert 3.000 Stück |
+| Handelsunternehmen (15 % Marge) | 11,50 US-Dollar | 2,88 US-Dollar | 0,50 US-Dollar | 14,88 US-Dollar | niedrigere MOQ |
+| US-Großhändler (25 % Marge) | 16,25 US-Dollar | enthalten | enthalten | 16,25 US-Dollar | ab Lager, keine Wartezeit |
 
 Direkte Gewinne von 1,88 $ gegenüber dem Händler und 3,25 $ gegenüber dem Großhändler – jedoch nur über dem Fabrikminimum. Bei einer Erstbestellung von 300 Stück wird die Fabrik nicht für 10 $ oder überhaupt nicht verkaufen. Die anderen beiden Pfade sind die einzigen, die versenden.
 
@@ -114,15 +114,15 @@ Innerhalb Chinas ist diese Schicht riesig. Ende 2024 waren mehr als 180.000 Unte
 
 Verwenden Sie diese Matrix als ersten Filter.
 
-| Ihre Situation | Melhor ajuste | Por que |
+| Ihre Situation | beste Wahl | warum |
 |---|---|---|
-| Viele Zahlen von Hunden, mehr als zehn Jahre alt | Geschäfts- oder Geschäftshaus | Es absorbiert die Mindestbestellmenge des Stoffes zwischen unseren Kunden |
-| Alle Zahlen von Hunderttausenden oder Tausenden von Hunderttausenden | Fabricante | O volume justifica o preço direto |
-| Ihre eigene Marke und Verpackung | Hersteller oder Händler im Handelsregister eingetragen | Sie erhalten genaue Informationen über die genaue Kontrolle |
-| Peças originais para uma marka de veículo | Atacadista de estoque | Da die Materialien nicht im Originalzustand aufbewahrt werden, dürfen sie nicht verkauft werden |
-| Pedido misto pequeno, präzise und schnell | Atacadista oder kommerzielles Unternehmen | Estoque und Konsolidierung übertrafen die Vorlaufzeit der Produktion |
-| Sem örtliche Ausrüstung, sem fähig zur Kontrolle der Qualität | Agente de fornecimento | Wir verifizieren, prüfen und konsolidieren für Sie |
-| Personalisierte Ferramentas oder ein neues Design | Fabricante | Ein Teil der Fabrik kontrolliert Formen und P&D |
+| viele Teilenummern, jeweils ein paar Dutzend | Handelsunternehmen oder Großhändler | sie verteilen die Fabrik-MOQ auf mehrere Käufer |
+| wenige Teilenummern, jeweils Hunderte oder Tausende | Hersteller | Volumen rechtfertigt Direktpreise |
+| eigene Marke und Verpackung | Hersteller oder Händler mit Private-Label-Historie | Sie brauchen Kontrolle über die Spezifikation |
+| Originalteile für eine Fahrzeugmarke | Lager-Großhändler | Aftermarket-Fabriken verkaufen keine Originalteile |
+| kleine Mischbestellung, dringend | Großhändler oder Handelsunternehmen | Lager und Konsolidierung schlagen die Produktionszeit |
+| kein lokales Team, keine Qualitätsprüfung | Beschaffungsagent | er prüft, kontrolliert und konsolidiert für Sie |
+| Sonderwerkzeug oder neues Design | Hersteller | nur die Fabrik steuert Formen und Entwicklung |
 
 Ein Käufer, der die Bestellung dem Typ zuordnet, spart Zeit. Wer auf einer Fabrik für eine 30-teilige Mischbestellung besteht, wird wochenlang abgelehnt. Unser [MOQ- und Lieferzeitleitfaden](https://pepveri.com/de/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/) gibt die Mengenbereiche an, die diesen Entscheidungen zugrunde liegen.
 
@@ -165,67 +165,59 @@ Was bedeutet das für einen ausländischen Käufer? Zwei Dinge. Erstens werden d
 ## Häufig gestellte Fragen
 
 **1. Was ist der Unterschied zwischen einer Fabrik, einem Händler und einem Großhändler?**
-
 <details>
 <summary>Antwort</summary>
 
-Eine Fabrik stellt das Teil in ihrem eigenen Werk her. Ein Handelsunternehmen kauft bei mehreren Fabriken ein und verkauft es im Rahmen eines Vertrags weiter. Ein lagerhaltender Großhändler besitzt Lagerbestände und versendet ab Lager. Ein Sourcing-Agent arbeitet für den Käufer und erhebt eine Gebühr. Jeder löst ein anderes Problem.
+Eine Fabrik stellt das Teil in ihrem eigenen Werk her. Ein Handelsunternehmen kauft bei mehreren Fabriken ein und verkauft es im Rahmen eines Vertrags weiter. Ein lagerhaltender Großhändler besitzt Lagerbestände und versendet ab Lager. Ein Beschaffungsagent arbeitet für den Käufer und berechnet eine Gebühr. Jeder löst ein anderes Problem.
 </details>
 
 **2. Ist ein Handelsunternehmen immer teurer als eine Fabrik?**
-
 <details>
 <summary>Antwort</summary>
 
-Auf den Stückpreis normalerweise ja – ein Händler addiert etwa 5 bis 30 %. Aber die Werksroute erfordert Volumen und mehr Arbeit. Bei einer kleinen oder gemischten Bestellung kann der Händler insgesamt günstiger sein, da Sie bei dieser Menge nicht den Fabrikpreis erhalten.
+Auf den Stückpreis, normalerweise ja – ein Händler addiert ungefähr 5 bis 30 %. Aber der Fabrikweg erfordert Volumen und mehr Arbeit. Bei einer kleinen oder gemischten Bestellung kann der Händler insgesamt günstiger sein, weil man bei dieser Menge nicht den Fabrikpreis bekommen kann.
 </details>
 
 **3. Warum bezeichnen sich die meisten Lieferanten auf Alibaba als Hersteller?**
-
 <details>
 <summary>Antwort</summary>
 
-Weil „Fabrik“ Käufer anzieht. Viele davon sind Handelsunternehmen mit guten Fabrikbeziehungen. Das ist nicht automatisch schlecht. Das Problem liegt in der Falschdarstellung – man zahlt einen Fabrikpreis an einen Zwischenhändler oder weiß nie, wer die Qualität kontrolliert.
+„Weil „Fabrik“ Käufer anzieht. Viele sind Handelsunternehmen mit guten Fabrikbeziehungen.
 </details>
 
 **4. Wie kann ich eine echte Fabrik von einem Handelsunternehmen unterscheiden?**
-
 <details>
 <summary>Antwort</summary>
 
-Überprüfen Sie den Gewerbeschein. Die Fertigung im Geschäftsbereich deutet auf eine Fabrik hin; Verkauf und Import-Export schlagen einen Händler vor. Stellen Sie eine technische Frage, die nur ein Hersteller kennt, beispielsweise die Maschinentonnage. Ein Live-Video der Produktionslinie ist der stärkste Beweis.
+Überprüfen Sie die Gewerbelizenz. Die Fertigung im Geschäftsbereich deutet auf eine Fabrik hin; Verkäufe und Import-Export deuten auf einen Händler hin. Stellen Sie eine technische Frage, die nur ein Hersteller kennt, wie zum Beispiel die Maschinentonnage. Ein Live-Video der Produktionslinie ist der stärkste Beweis.
 </details>
 
 **5. Was ist ein lagerhaltender Großhändler?**
-
 <details>
 <summary>Antwort</summary>
 
-Ein Unternehmen, das fertige Teile in großen Mengen kauft und aus dem Lagerbestand verkauft. Es bietet sofortige Verfügbarkeit, kleine Mengen und echte Markenteile. Der Stückpreis ist höher – oft etwa 20 % über den Importkosten – und es gibt keine Anpassungsmöglichkeiten.
+Ein Unternehmen, das fertige Teile in großen Mengen kauft und aus dem Lagerbestand verkauft. Es bietet sofortige Verfügbarkeit, kleine Mengen und Original-Markenteile. Der Stückpreis ist höher – oft etwa 20 % über den Importkosten – und es gibt keine kundenspezifische Anpassung.
 </details>
 
 **6. Wann sollte ich einen Sourcing-Agenten nutzen, anstatt direkt einzukaufen?**
-
 <details>
 <summary>Antwort</summary>
 
-Wenn es Ihnen an lokaler Präsenz, Sprache oder QC-Kapazität mangelt. Ein Agent findet Lieferanten, verifiziert sie, prüft Waren und konsolidiert Sendungen gegen eine Provision, oft 2 bis 10 %. Bei einem Erstauftrag oder einem kleinen Team kann ein verhinderter Fehler das Honorar übersteigen.
+Wenn es Ihnen an lokaler Präsenz, Sprache oder QC-Kapazität mangelt. Ein Agent findet Lieferanten, verifiziert sie, inspiziert Waren und konsolidiert Sendungen gegen eine Provision, oft 2 % bis 10 %. Bei einer ersten Bestellung oder einem kleinen Team kann ein verhinderter Fehler die Gebühr übersteigen.
 </details>
 
 **7. Kostet der Aufschlag eines Zwischenhändlers wirklich mehr, als es aussieht?**
-
 <details>
 <summary>Antwort</summary>
 
-Ja, wenn Zölle anfallen. Auf den Rechnungswert werden Zölle erhoben. Bei einem Zollsatz von 25 % entspricht eine Handelsspanne von 15 % etwa 18,75 % zusätzlichen Gesamtkosten. Modellieren Sie immer die Anschaffungskosten, nicht nur den Ab-Werk-Preis.
+Ja, wenn Zölle anfallen. Zölle werden auf den Rechnungswert erhoben. Bei einem Zollsatz von 25 % entspricht eine Handelsspanne von 15 % etwa 18,75 % zusätzlichen Anschaffungskosten. Modellieren Sie immer die Anschaffungskosten, nicht nur den Preis ab Werk.
 </details>
 
 **8. Kann ich bei einem Handelsunternehmen anfangen und später in die Fabrik wechseln?**
-
 <details>
 <summary>Antwort</summary>
 
-Ja, und das tun viele Käufer. Nutzen Sie einen Händler, um mehrere Artikel in kleinen Mengen zu testen. Wenn eine Teilenummer belegt, dass es sich in großen Mengen verkauft, wenden Sie sich direkt an das Werk. Sie verfügen dann über die Daten und den Hebel, um eine direkte Beziehung zu rechtfertigen.
+Ja, und viele Käufer tun das. Beauftragen Sie einen Händler, um mehrere SKUs in kleinen Mengen zu testen. Wenn eine Teilenummer beweist, dass sie in großen Mengen verkauft wird, wenden Sie sich direkt an das Werk. Sie verfügen dann über die Daten und den Hebel, um eine direkte Beziehung zu rechtfertigen.
 </details>
 
 ## Verwandte Ressourcen

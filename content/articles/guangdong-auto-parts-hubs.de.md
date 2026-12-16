@@ -1,7 +1,7 @@
 ---
-title: "Guangdong-Autoteilezentren: Guangzhou, Foshan und Shenzhen"
-description: "Guangzhou, Foshan und Shenzhen sind drei verschiedene Autoteilemärkte. Erfahren Sie, was jeder Hub herstellt, echte MOQ-Bereiche und wie Sie Elektro-, Elektronik- und Modifikationsteile beschaffen."
-lead: "Guangzhou, Foshan und Shenzhen sind drei verschiedene Autoteilemärkte. Erfahren Sie, was jeder Hub herstellt, echte MOQ-Bereiche und wie Sie Elektro-, Elektronik- und Modifikationsteile beschaffen."
+title: "Autoteilelieferanten Guangdong: Guangzhou, Foshan, Shenzhen"
+description: "Autoteilelieferanten in Guangdong: Guangzhou für Bremsen, Foshan für Karosserie, Shenzhen für Export und EV – mit regionaler Einschätzung."
+lead: "Guangzhou, Foshan und Shenzhen sind drei verschiedene Beschaffungsmärkte."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Grundlagen der Beschaffung von Autoteilen in China"
@@ -44,7 +44,7 @@ Stellen Sie sich die drei Städte als drei Antworten auf eine Frage vor.
 - **Foshan antwortet: „Können Sie es nach meinen Vorstellungen bauen?“** Fabriken stellen kundenspezifische Werkzeuge, Carbon-Layups und Karosseriebausätze her.
 - **Shenzhen antwortet: „Erfüllt es die Spezifikation?“** Lieferanten arbeiten mit Schaltkreisen, Batterien, Sensoren und Zertifikaten.
 
-Ein Käufer aus Mexiko wollte 400 Scheinwerfer und 60 Carbon-Spoiler. Er schickte eine Ausschreibung nach Guangzhou. Das Scheinwerferzitat war scharf. Das Spoiler-Zitat war es nicht, da der Händler es an einen Subunternehmer vergeben musste. Er teilte die Bestellung auf. Zwei Hubs, zwei Angebote, ein Spediteur. So soll die Beschaffung in Guangdong funktionieren.
+Ein Käufer aus Mexiko wollte 400 Scheinwerfer und 60 Carbon-Spoiler. Er schickte eine Ausschreibung nach Guangzhou. Das Scheinwerferzitat war scharf. Das Spoiler-Angebot war es nicht, da der Händler es an einen Subunternehmer vergeben musste. Er teilte die Bestellung auf. Zwei Hubs, zwei Angebote, ein Spediteur. So soll die Beschaffung in Guangdong funktionieren.
 
 Für das nationale Bild lesen Sie unsere [Übersicht über Industriecluster für Autoteile in China](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-industrial-clusters/).
 
@@ -71,7 +71,7 @@ Die Beschaffung von Autoteilen in Guangzhou eignet sich für Großhändler, Flot
 
 Es ist nicht das Richtige für Sie, wenn Sie umfassende Maßarbeit oder umfassende technische Unterstützung benötigen. Viele Stände sind Handelsunternehmen. Sie besitzen die Form nicht. Sie können die Zeichnung nicht ändern.
 
-Ein Käufer aus Dubai benötigte 300 gemischte Karosserieteile für eine Reparaturkette. Er ging einen Morgen lang durch ein Gebäude und sammelte elf Zitate. Er wählte drei Lieferanten aus und verschiffte einen Container. Ein anderer Käufer wünschte sich eine individuelle Aluminiumhalterung mit einem neuen Werkzeug. Stattdessen ging er nach Foshan. Gleiche Provinz, richtige Stadt.
+Ein Käufer aus Dubai benötigte 300 gemischte Karosserieteile für eine Reparaturkette. Er ging einen Morgen lang durch ein Gebäude und sammelte elf Angebote. Er wählte drei Lieferanten aus und verschiffte einen Container. Ein anderer Käufer wünschte sich eine individuelle Aluminiumhalterung mit einem neuen Werkzeug. Stattdessen ging er nach Foshan. Gleiche Provinz, richtige Stadt.
 
 Noch etwas zum Autoteilehandel in Guangzhou. Die Stadt veranstaltet neben der Canton Fair zwei Jahrmärkte. Käufer, die ihren Besuch auf diese Termine festlegen, treffen in drei Tagen mehr Lieferanten als in zwei Wochen mit E-Mails. Wenn Sie Autoteile aus Guangzhou zum besten Preis wünschen, buchen Sie Ihre Reise rund um die Frühlings- oder Herbstsaison. Bringen Sie eine schriftliche Spezifikation mit, nicht nur ein Produktfoto. Verkäufer kommen schneller voran, wenn sie Angebote anhand einer echten Teilenummer anbieten können.
 
@@ -196,7 +196,6 @@ Erledigen Sie diese mit einem Beschaffungspartner, der Fabriken auditieren, Zert
 ## Häufig gestellte Fragen
 
 **1. Ist Guangzhou oder Foshan besser für Autoteile?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -204,7 +203,6 @@ Guangzhou eignet sich besser für gemischte SKUs und kleine Bestellungen. Die M�
 </details>
 
 **2. Für welche Autoteile ist Shenzhen bekannt?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -212,7 +210,6 @@ Shenzhen ist stark bei Komponenten und Elektronik für Elektrofahrzeuge. In der 
 </details>
 
 **3. Kann ich in Foshan Autoteile aus Kohlefaser kaufen?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -220,7 +217,6 @@ Ja. In Foshan gibt es viele Fabriken, die Motorhauben, Spoiler, Splitter und Inn
 </details>
 
 **4. Wie hoch ist die Mindestbestellmenge für Autoteile in Guangzhou?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -228,7 +224,6 @@ Marktstände akzeptieren oft 50 bis 300 Stück pro Artikel, da sie vorrätig sin
 </details>
 
 **5. Sind Autoteilelieferanten in Guangzhou echte Fabriken?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -236,7 +231,6 @@ Viele davon sind Handelsunternehmen. Fordern Sie ein Live-Video des Workshops an
 </details>
 
 **6. Welche Zertifizierungen benötigen Lieferanten von Elektrofahrzeugen in Shenzhen?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -244,7 +238,6 @@ Fragen Sie nach IATF 16949 und ISO 9001. Für Batterien erwarten Sie UN38.3- und
 </details>
 
 **7. Kann ich alle drei Städte auf einer Reise besuchen?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -252,7 +245,6 @@ Ja. Guangzhou, Foshan und Shenzhen liegen mit der Hochgeschwindigkeitsbahn etwa 
 </details>
 
 **8. Wie versende ich Teile von allen drei Hubs zusammen?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -285,10 +277,10 @@ Verwenden Sie zum Konsolidieren einen Forwarder. Fracht aus Guangzhou und Foshan
 
 - [Übersicht über die Industriecluster für Autoteile in China](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-industrial-clusters/) – die vollständige landesweite Karte der Beschaffungszentren.
 - [Hub für Karosserieteile und Crashteile in Changzhou](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/changzhou-auto-parts-hub/) – Karosserieteile in Erstausrüsterqualität.
-- [Wenzhou & Rui'an: Zhejiangs Komplett-Aftermarket-Cluster](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) – Bremsen, Filter und Sensoren.
+- [Wenzhou & Rui’an: Zhejiangs Komplett-Aftermarket-Cluster](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) – Bremsen, Filter und Sensoren.
 - [Autoteilegroßhandelsmärkte in Guangzhou: eine dreitägige Route](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangzhou-wholesale-auto-parts-markets/) – Bezirk für Bezirk, mit einem Tagesplan.
 - [Werkzeugreise nach Ningbo und Yuyao](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/ningbo-yuyao-mold-sourcing/) – die dreitägige Formenroute.
-- [Taizhou Auto Parts Cluster Guide](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/taizhou-auto-parts-cluster/) – Motoren und Motorräder.
+- [Leitfaden zum Autoteile-Cluster Taizhou](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/taizhou-auto-parts-cluster/) – Motoren und Motorräder.
 - [Autoteile-Cluster aus Sichuan und Chongqing](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/sichuan-chongqing-auto-parts-cluster/) – Motoren, Hochleistungs- und Elektrofahrzeugkomponenten.
 - [Leitfaden zur Lieferkette für Autoteile in China](https://pepveri.com/de/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/) – wie ein Teil vom Rohmaterial zum Export gelangt.
 - [So importieren Sie Autoteile aus China](https://pepveri.com/de/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/) – Dokumente, Pflichten und der Schritt-für-Schritt-Prozess.

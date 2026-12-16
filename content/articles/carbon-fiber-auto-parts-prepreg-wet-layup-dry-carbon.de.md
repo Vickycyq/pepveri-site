@@ -1,7 +1,7 @@
 ---
-title: "Autoteile aus Kohlefaser: Prepreg, Wet Layup, Dry Carbon – Was Käufer wissen müssen"
-description: "Verstehen Sie Prepreg-, Nasslaminat- und Trocken-Carbonfaser-Autoteile. Vergleichen Sie Gewicht, Festigkeit und Kosten, erfahren Sie, welcher Prozess für jedes Teil geeignet ist, und erkennen Sie, was ein Lieferant wirklich verkauft."
-lead: "Verstehen Sie Prepreg-, Nasslaminat- und Trocken-Carbonfaser-Autoteile. Vergleichen Sie Gewicht, Festigkeit und Kosten, erfahren Sie, welcher Prozess für jedes Teil geeignet ist, und erkennen Sie, was ein Lieferant wirklich verkauft."
+title: "Prepreg, Wet Layup, Dry Carbon bei Autoteilen"
+description: "Prepreg, Wet Layup und Dry Carbon bei Autoteilen: Gewicht, Festigkeit, Kosten und Herstellung im Vergleich – und was ein Lieferant wirklich verkauft."
+lead: "Drei Verfahren, drei Preise. Das Etikett allein verrät nicht, was in der Schale steckt."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Grundlagen der Beschaffung von Autoteilen in China"
@@ -62,16 +62,16 @@ Overlay ist wieder anders. Eine Werkstatt nimmt ein vorhandenes Teil, schleift d
 
 In der folgenden Tabelle werden typische Branchenbereiche verwendet. Betrachten Sie die Zahlen als Orientierung, nicht als Spezifikation für Ihren Teil.
 
-| Metrisch | Bandeja mojada a mão | Bandeja úmida em bolsa a vácuo | Vorimprägniert, in Holz geschnitten | Vorimprägniert, autoklaviert |
+| Kenngröße | Handlaminat Nass | Nasslaminat im Vakuumbeutel | Prepreg, Ofenhärtung | Prepreg, Autoklav |
 |---|---|---|---|---|
-| Faservolumen | 30–45 % | 45–55 % | 55-60 % | 58–65 % |
-| Conteúdo nulo | 2-5 % | 1-3% | Weniger als 2 % | Weniger als 1 % |
-| Temperatura curada | Ambiente | Pós-curado sanft und stimmungsvoll | 120–180°C | 120–180°C |
-| Pressão | Ninguno | Solo-Sauger | Vakuum | Vakuum über 85–100 psi |
-| Materialbewaffnung | Umgebungstemperatur | Umgebungstemperatur | Congelado | Congelado |
-| vida trabalhista | Aberto | Aberto | 10 bis 30 Tage für den Gefrierschrank | 10 bis 30 Tage für den Gefrierschrank |
-| Tempo des Fahrrads | Horas | Horas | 2 bis 6 Stunden | 2 bis 6 Stunden |
-| Custo unitário relativo | Baixo | Baixo a médio | Alt | mehr Alt |
+| Faservolumenanteil | 30–45 % | 45–55 % | 55–60 % | 58–65 % |
+| Hohlraumanteil | 2–5 % | 1–3 % | unter 2 % | unter 1 % |
+| Härtungstemperatur | Umgebung | Umgebung, leichte Nachhärtung | 120–180 °C | 120–180 °C |
+| Druck | keiner | nur Vakuum | Vakuum | Vakuum plus 85–100 psi |
+| Materiallagerung | Raumtemperatur | Raumtemperatur | gefroren | gefroren |
+| Verarbeitungszeit | unbegrenzt | unbegrenzt | 10–30 Tage außerhalb des Gefrierschranks | 10–30 Tage außerhalb des Gefrierschranks |
+| Zykluszeit | Stunden | Stunden | 2–6 Stunden | 2–6 Stunden |
+| relativer Stückpreis | niedrig | niedrig bis mittel | hoch | am höchsten |
 
 Zwei Reihen verdienen Aufmerksamkeit. Zuerst einfrieren. Das Prepreg kommt kalt an und beginnt sich auszubreiten, sobald es sich erwärmt. Jede Stunde außerhalb des Gefrierschranks verbringt einen Teil seines Arbeitslebens. Ein Laden, der Rollen auf einer Bank liegen lässt, verkauft Material am Fenster vorbei.
 
@@ -93,15 +93,15 @@ Finish folgt der gleichen Logik. Prepreg hält gerade Weblinien über eine lange
 
 Trockener Kohlenstoff ist nicht immer die richtige Antwort. Passen Sie den Prozess an die Last, die Hitze und den Kunden an. Diese Tabelle verwandelt Kohlefaser-Autoteile von einer Etikettenauswahl in eine Spezifikationsauswahl.
 
-| Parte o uso | Sensationeller Prozess | Por que |
+| Teil oder Einsatz | sinnvolles Verfahren | warum |
 |---|---|---|
-| Spiegelkarkassen, Innenformen, Abzeichen | Superposição oder disposição úmida | Klein, ästhetisch, viele Montagefunktionen. |
-| Capó, maletero, Painel de techo, uso na rua | Eingesaugt oder im Vakuum eingeklemmt. | Großer Raum, bescheidener Frachtraum, wichtiger Kunde |
-| Labio delantero, Divisor, Difusor | Bandeja húmeda para calle; Vorimprägniert für die Piste | Las partes bajas recebem golpes; Der Substitutionsbeauftragte ist wichtig |
-| Motorkeller, Wärmeschränke | vorimprägniert | Ein Kunstharz, das in der Farbe Weiß gehalten ist, um Wärme zu erzeugen. |
-| Aero de carga, infelizmente de carreira. | Vorimprägniert im Autoklaven | Schwierigkeit und Wiederholbarkeit sind wichtig |
-| Sehen Sie sich Premium-Angebote für Luxuskunden an | vorimprägniert | Akabado und erwartungsvoll von der Marke. |
-| Protótipo de baixo volume or automóvel de exposição | bandeja mojada | Vorrangig sind die Wander- und Radfahrer anwesend |
+| Spiegelkappen, Innenverkleidung, Embleme | Decklaminat oder Nasslaminat | klein, kosmetisch, viele Befestigungsdetails |
+| Motorhaube, Kofferraumdeckel, Dach, Straßeneinsatz | Nasslaminat oder Vakuumbeutel | große Fläche, moderate Last, Kosten zählen |
+| Frontlippe, Splitter, Diffusor | Nasslaminat für die Straße; Prepreg für die Rennstrecke | tiefe Teile erhalten Schläge; Austauschkosten zählen |
+| Motorraumabdeckungen, Hitzeschilder | Prepreg | Harz für Raumtemperatur erweicht in Hitzenähe |
+| tragende Aerodynamik, Rennflügel | Prepreg im Autoklaven | Steifigkeit und Wiederholbarkeit zählen |
+| hochwertige sichtbare Teile für Luxuskunden | Prepreg | Oberfläche und Markenerwartung |
+| Prototyp in kleiner Stückzahl oder Showcar | Nasslaminat | Werkzeug- und Zykluskosten dominieren |
 
 Eine Tuningmarke hatte zwei Versionen einer Wasserpumpenabdeckung im Angebot. Die Version mit zusammengesetztem Laufrad diente Alltagsfahrern. Die Version mit Metalllaufrad diente Kunden, die eine dauerhafte Lösung wünschten. Das Anbieten einer Option hätte eine dieser Gruppen verloren. Die gleiche Logik gilt für Kohlenstoff. Zwei Prozesse können zwei SKUs sein, nicht eine richtige und eine falsche Antwort.
 
@@ -152,71 +152,62 @@ Fügen Sie für Strukturteile eine Erstmusterprüfung und Chargenprotokolle hinz
 ## FAQ
 
 **1. Woraus bestehen Kohlefaser-Autoteile?**
-
 <details>
 <summary>Antwort</summary>
 
-Zu Stoff verwobene und durch ein Harz gebundene Kohlenstofffasern. Die Faser verleiht Steifheit und Festigkeit; Das Harz hält die Fasern in Form und überträgt Lasten. Das Weben und das Harz sind bei allen Prozessen ähnlich. Was sich verändert, ist die Art und Weise, wie das Harz in das Tuch gelangt.
+In Stoff eingewebte und durch ein Harz gebundene Kohlenstofffasern. Die Faser verleiht Steifheit und Festigkeit; das Harz hält die Fasern in Form und überträgt Last. Das Weben und das Harz sind in allen Prozessen ähnlich. Wie das Harz in den Stoff gelangt, ändert sich.
 </details>
 
 **2. Ist nasser Kohlenstoff von schlechter Qualität?**
-
 <details>
 <summary>Antwort</summary>
 
-Nein. Beim Nasslaminieren handelt es sich um einen echten Herstellungsprozess, nicht um eine Qualitätsstufe. Es eignet sich für kosmetische Teile, kleine Stückzahlen und Budget-Builds. Seine Grenzen sind ein höherer Harzgehalt, ein höheres Gewicht und eine größere Chargenvariation. Ein gut gemachtes Nassaufbauteil kann einer Straßenbahn gute Dienste leisten.
+Nein. Das Nasslaminieren ist ein echter Herstellungsprozess, kein Qualitätsmerkmal. Es eignet sich für kosmetische Teile, kleine Stückzahlen und preisgünstige Bauten. Seine Grenzen sind ein höherer Harzgehalt, ein höheres Gewicht und eine größere Chargenvariation. Ein gut gemachtes Nasslaminatteil kann einer Straßenbahn gute Dienste leisten.
 </details>
 
 **3. Was ist der Unterschied zwischen Dry Carbon und Prepreg?**
-
 <details>
 <summary>Antwort</summary>
 
-Prepreg ist das Material: Carbongewebe mit einer präzisen Harzdosis, die werksseitig aufgetragen wird. Trockener Kohlenstoff ist die gebräuchliche Bezeichnung für ein fertiges Teil, das aus diesem Material hergestellt und unter Hitze und Druck ausgehärtet wird. Die Begriffe beziehen sich auf unterschiedliche Dinge.
+Prepreg ist das Material: Kohlenstoffgewebe, auf das im Werk eine präzise Dosis Harz aufgetragen wird. Trockenkohlenstoff ist die gebräuchliche Bezeichnung für ein fertiges Teil, das aus diesem Material hergestellt und unter Hitze und Druck ausgehärtet wird. Die Begriffe beziehen sich auf verschiedene Dinge.
 </details>
 
 **4. Warum ist Trockenkohle teurer?**
-
 <details>
 <summary>Antwort</summary>
 
-Prepreg-Material kostet mehr, muss gefroren gelagert werden und hat eine begrenzte Haltbarkeit. Die Aushärtung erfordert einen Autoklaven und einen Zyklus von zwei bis sechs Stunden. Das sind echte Kosten. Der Preisunterschied von etwa dem Drei- bis Fünffachen spiegelt den Prozess wider, nicht nur den Markennamen.
+Prepreg-Material kostet mehr, muss gefroren gelagert werden und hat eine begrenzte Lebensdauer. Für die Aushärtung sind ein Autoklav und ein zwei- bis sechsstündiger Zyklus erforderlich. Das sind echte Kosten. Der Preisunterschied von etwa dem Drei- bis Fünffachen spiegelt den Prozess wider, nicht nur den Markennamen.
 </details>
 
 **5. Wie kann ich trockenen Kohlenstoff von nassem Kohlenstoff unterscheiden?**
-
 <details>
 <summary>Antwort</summary>
 
-Schauen Sie sich das Gewebe an. Prepreg-Teile halten gerade, gleichmäßige Linien; handverlegte Teile weisen oft Welligkeit auf. Überprüfen Sie die Rückseite auf eine saubere, gleichmäßige Oberfläche. Heben Sie das Teil an – trockenes Carbon ist spürbar leichter. Oder verwenden Sie ein Multimeter: Echter Kohlenstoff leitet Strom, während dies bei einer bedruckten oder im Wasserbad behandelten Oberfläche nicht der Fall ist.
+Sehen Sie sich das Gewebe an. Prepreg-Teile halten gerade, gleichmäßige Linien; handgelegte Teile weisen oft Wellen auf. Überprüfen Sie die Rückseite auf eine saubere, gleichmäßige Oberfläche. Heben Sie das Teil an – trockener Kohlenstoff ist merklich leichter. Oder verwenden Sie ein Multimeter: Echter Kohlenstoff leitet Elektrizität, während dies bei einer bedruckten oder wassergetränkten Oberfläche nicht der Fall ist.
 </details>
 
 **6. Was ist eine Kohlefaserauflage?**
-
 <details>
 <summary>Antwort</summary>
 
-Eine Werkstatt nimmt ein vorhandenes Kunststoff- oder Ersatzteilteil, schleift es und legt Carbongewebe auf die Oberfläche. Es verleiht den Carbon-Look ohne ein vollständig geformtes Teil. Häufig bei Spiegelkappen und Innenverkleidungen. Es ist zwar günstiger, aber gekrümmte Bereiche können sich mit der Zeit ablösen.
+Eine Werkstatt nimmt ein vorhandenes Kunststoff- oder Aftermarket-Teil, schleift es und legt Carbongewebe über die Oberfläche. Es verleiht dem Carbon-Look ohne ein vollständig geformtes Teil. Üblich bei Spiegelkappen und Innenverkleidungen. Es ist billiger, aber gebogene Bereiche können sich mit der Zeit ablösen.
 </details>
 
 **7. Werden Kohlefaserteile gelb werden?**
-
 <details>
 <summary>Antwort</summary>
 
-Billiges Nasslackharz ohne UV-Stabilisatoren kann bei starker Sonneneinstrahlung innerhalb von vier bis achtzehn Monaten vergilben. Gutes Epoxidharz mit einem UV-stabilen Klarlack hält deutlich länger. Fragen Sie nach der Spezifikation des Klarlacks, nicht nur nach der Kohlenstoffsorte.
+Billiges Nasslackharz ohne UV-Stabilisatoren kann bei starker Sonneneinstrahlung in vier bis achtzehn Monaten vergilben. Gutes Epoxidharz mit einem UV-stabilen Klarlack hält viel länger. Fragen Sie nach der Spezifikation des Klarlacks, nicht nur nach der Kohlenstoffqualität.
 </details>
 
 **8. Welches Verfahren soll ich für eine Motorhaube oder einen Spoiler wählen?**
-
 <details>
 <summary>Antwort</summary>
 
-Große Paneele und Aero-Teile eignen sich gut für den Straßengebrauch im Nassaufbau. Wählen Sie Prepreg, wenn es auf Gewicht, Hitzeeinwirkung oder wiederholbare Qualität ankommt, z. B. bei Schienenteilen, Motorraumteilen oder hochwertigen sichtbaren Komponenten. Passen Sie den Prozess an die Aufgabe an.
+Große Platten und Aeroteile eignen sich gut für den Nassaufbau für den Straßeneinsatz. Wählen Sie Prepreg, wenn es auf Gewicht, Hitzeeinwirkung oder wiederholbare Qualität ankommt, wie zum Beispiel bei Schienenteilen, Motorraumteilen oder hochwertigen sichtbaren Komponenten. Passen Sie den Prozess an die Aufgabe an.
 </details>
 
 **9. Soll ich Testberichte zu Carbonteilen anfordern?**
-
 <details>
 <summary>Antwort</summary>
 

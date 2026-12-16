@@ -60,7 +60,10 @@ summaryLength = 30
   languageName = "Deutsch"
   languageCode = "de-DE"
   weight = 4
-  title = "Pepveri Autoteile | B2B-Lieferant für Autoteile aus China"
+  title = "Pepveri Autoteile | B2B-Lieferant China"
+
+[languages.de.params]
+  description = "Pepveri: chinesischer Autoteilelieferant für Importeure. OE-Abgleich, Passungsprüfung, Qualitätskontrolle und konsolidierte Sendungen aus geprüften Fabriken."
 
 [languages.fr]
   languageName = "Français"

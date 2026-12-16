@@ -1,7 +1,7 @@
 ---
-title: "OEM vs. Aftermarket vs. gebrauchte Autoteile: Beschaffungsunterschiede auf dem chinesischen Markt"
-description: "OEM, Aftermarket und gebrauchte Autoteile sind drei verschiedene Geschäfte. Erfahren Sie, wie jedes Produkt in China hergestellt, bepreist und bezogen wird – mit echten Marktdaten und einem Entscheidungsleitfaden für Käufer."
-lead: "OEM, Aftermarket und gebrauchte Autoteile sind drei verschiedene Geschäfte. Erfahren Sie, wie jedes Produkt in China hergestellt, bepreist und bezogen wird – mit echten Marktdaten und einem Entscheidungsleitfaden für Käufer."
+title: "OEM, Aftermarket und gebrauchte Autoteile im Vergleich"
+description: "OEM, Aftermarket und gebrauchte Autoteile sind drei Geschäfte. Herkunft, Garantie, Preis und Beschaffungsrisiko im Vergleich für China-Einkäufer."
+lead: "Drei Kategorien, die im Katalog gleich aussehen und in der Praxis sehr verschieden sind."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Grundlagen der Beschaffung von Autoteilen in China"
@@ -180,7 +180,6 @@ Hier ist ein Szenario, das alles miteinander verbindet. Ein Händler in Polen be
 ## Häufig gestellte Fragen
 
 **1. Was ist der Unterschied zwischen OEM- und Aftermarket-Autoteilen?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -188,7 +187,6 @@ OEM-Teile werden nach den Spezifikationen des Fahrzeugherstellers gefertigt und 
 </details>
 
 **2. Sind Aftermarket-Teile von geringerer Qualität als OEM-Teile?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -196,7 +194,6 @@ Nicht immer. Viele Aftermarket-Marken sind auch OEM-Lieferanten und verkaufen da
 </details>
 
 **3. Was sind gebrauchte oder demontierte Autoteile?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -204,7 +201,6 @@ Gebrauchte Teile werden aus Schrott- oder Unfallfahrzeugen ausgebaut und weiterv
 </details>
 
 **4. Was sind wiederaufbereitete Autoteile?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -212,7 +208,6 @@ Wiederaufbereitete Teile werden nach Originalspezifikationen aus gebrauchten Ker
 </details>
 
 **5. Was ist die OE-Nummer und warum ist sie wichtig?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -220,7 +215,6 @@ Die OE-Nummer ist die Teilenummer der Erstausrüstung. Dies ist die zuverlässig
 </details>
 
 **6. Warum sind „Original“-Teile in China so viel teurer?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -228,7 +222,6 @@ Ein Teil der Lücke ist auf das Verhältnis von Teilen zu Gesamtfahrzeug zurück
 </details>
 
 **7. Werden EV-Teile im Aftermarket auf die gleiche Weise gehandhabt?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -236,7 +229,6 @@ Nein. Die Reparatur elektrischer Antriebsstränge wird von Autoherstellern und a
 </details>
 
 **8. Welche Kategorie sollte ein kleiner Käufer aus China beziehen?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -269,7 +261,7 @@ Beginnen Sie mit Aftermarket-Verschleißteilen für kleine gemischte Bestellunge
 - [Häufige Beschaffungsrisiken und wie ein Agent hilft](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/) – Vermeiden Sie Betrug und fehlerhafte Lieferungen.
 - [Besuchen Sie chinesische Autoteilemärkte und Fabriken](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) – planen Sie eine persönliche Reise.
 - [Autoteilegroßhandelsmärkte in Guangzhou](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangzhou-wholesale-auto-parts-markets/) – eine dreitägige Route.
-- [Wenzhou & Rui'an Aftermarket-Cluster](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) – Verschleißteile im großen Maßstab.
+- [Wenzhou & Rui’an Aftermarket-Cluster](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) – Verschleißteile im großen Maßstab.
 - [Changzhou-Karosserieteile und Crash-Teile](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/changzhou-auto-parts-hub/) – Karosserieteile in Erstausrüsterqualität.
 - [Autoteilezentren in Guangdong](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangdong-auto-parts-hubs/) – Guangzhou, Foshan und Shenzhen.
 - [So überprüfen Sie Autoteilelieferanten in China](https://pepveri.com/de/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/) – Audits und Proben.

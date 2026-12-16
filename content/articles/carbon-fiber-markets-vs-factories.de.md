@@ -1,7 +1,7 @@
 ---
-title: "Großhandelsmärkte für Kohlefaser-Autoteile im Vergleich zu spezialisierten Verbundwerkstofffabriken"
-description: "Sollten Sie Kohlefaser-Autoteile auf einem Großhandelsmarkt oder einer spezialisierten Fabrik kaufen? Ein echter Vergleich von Preis, Mindestbestellmenge, Qualitätsrisiko und Individualisierung – mit einer hybriden Beschaffungsstrategie."
-lead: "Sollten Sie Kohlefaser-Autoteile auf einem Großhandelsmarkt oder einer spezialisierten Fabrik kaufen? Ein echter Vergleich von Preis, Mindestbestellmenge, Qualitätsrisiko und Individualisierung – mit einer hybriden Beschaffungsstrategie."
+title: "Kohlefaser-Autoteile: Markt vs spezialisierte Fabrik"
+description: "Kohlefaser-Autoteile auf dem Großhandelsmarkt oder in der Spezialfabrik? Preis, Mindestmenge, Qualitätsrisiko und Individualisierung im direkten Vergleich."
+lead: "Dieselbe Motorhaube kann aus zwei Welten kommen – mit sehr unterschiedlichem Ergebnis."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Grundlagen der Beschaffung von Autoteilen in China"
@@ -109,7 +109,7 @@ Auch Fabriken schützen Ihr Design. Eine Geheimhaltungsvereinbarung, eine privat
 
 Für die Überprüfung einer Fabrik ist eine kurze Checkliste erforderlich. Fordern Sie die Gewerbelizenz an und prüfen Sie den Umfang des nationalen Kreditsystems. Fordern Sie einen Live-Videorundgang mit einer unbearbeiteten Route an: Layup-Raum, Formenlager, Endfertigungshalle und QC-Labor. Fragen Sie den Techniker, welches Harzsystem er verwendet und wie der Aushärtungszyklus abläuft. Wenn die Antwort „Wir produzieren Kohlenstoff“ lautet, sprechen Sie mit einem Vertriebsbüro und nicht mit einer Verbundwerkstofffabrik.
 
-Ein Käufer hätte beinahe eine Sonderbestellung bei einem Lieferanten aufgegeben, der sich selbst als Kohlefaserfabrik bezeichnete. Der Videorundgang zeigte einen sauberen Ausstellungsraum und keine Schimmelpilze. Als er darum bat, den Autoklav zu sehen, sagte der Verkäufer, er sei „in Wartung“ und bot stattdessen Fotos an. Er blieb stehen. Ein zweiter Lieferant führte ihn durch eine aktive Layup-Linie, zeigte ihm seinen eigenen Formenladen und nannte den Prepreg-Lieferanten. Das zweite Zitat war höher. Es war auch echt. Dieser Unterschied ist genau das, was Ihnen die Werksroute bringen soll.
+Ein Käufer hätte beinahe eine Sonderbestellung bei einem Lieferanten aufgegeben, der sich selbst als Kohlefaserfabrik bezeichnete. Der Videorundgang zeigte einen sauberen Ausstellungsraum und keine Schimmelpilze. Als er darum bat, den Autoklav zu sehen, sagte der Verkäufer, er sei „in Wartung“ und bot stattdessen Fotos an. Er blieb stehen. Ein zweiter Lieferant führte ihn durch eine aktive Layup-Linie, zeigte ihm seinen eigenen Formenladen und nannte den Prepreg-Lieferanten. Das zweite Angebot war höher. Es war auch echt. Dieser Unterschied ist genau das, was Ihnen die Werksroute bringen soll.
 
 ## Die beiden Routen im Vergleich
 
@@ -143,13 +143,13 @@ Führen Sie diese vier Prüfungen für jedes Carbonteil durch:
 3. **Überprüfen Sie den Klarlack.** Ein dünner, gleichmäßiger Anstrich weist auf eine ordnungsgemäße Endbearbeitung hin. Eine dicke, „plastisch glänzende“ Schicht bedeckt oft Blasen und Orangenschalen. Fragen Sie nach UV-stabilem 2K-Klarlack.
 4. **Wiegen Sie es.** Vergleichen Sie zwei gleich große Teile. Carbon ist viel leichter als Glasfaser oder Kunststoff. Wenn auf dem Preis Carbon und auf dem Gewicht Kunststoff steht, glauben Sie dem Gewicht.
 
-| Zeichen | Echter trockener Kohlenstoff | Nasser Kohlenstoff | Wassertransferdruck |
+| Merkmal | echtes Trocken-Carbon | Nass-Carbon | Wassertransferdruck |
 |---|---|---|---|
-| Auf der Rückseite weben | Sauber, sogar | Rau, uneben | Keine, flache Oberfläche |
-| Kanten | Dünn, scharf | Harzansammlung | Geformter Kunststoffrand |
-| Klarlack | Dünn, sogar | Dick, um Mängel zu verbergen | Bedruckte Schicht unter Glanz |
-| Gewicht | Am leichtesten | Medium | Ähnlich wie Kunststoff |
-| Querschnitt | Kohlenstoffschichten sichtbar | Faser aus Harz | Kunststoffkern |
+| Gewebe auf der Rückseite | sauber, gleichmäßig | rau, ungleichmäßig | keines, glatte Oberfläche |
+| Kanten | dünn, scharf | Harzansammlung | geformter Kunststoffrand |
+| Klarlack | dünn, gleichmäßig | dick, um Mängel zu verdecken | gedruckte Schicht unter Glanz |
+| Gewicht | am leichtesten | mittel | ähnlich wie Kunststoff |
+| Querschnitt | Carbonschichten sichtbar | Faser in Harz | Kunststoffkern |
 
 Ein Käufer wünschte ein Querschnittsfoto einer „Dry Carbon“-Motorhaube. Der Verkäufer schickte ein Bild mit einem Kunststoffkern und einer bedruckten Oberfläche. Der Eintrag wurde innerhalb einer Stunde entfernt. Diese einzige Frage hat eine Bestellung im Wert von 4.000 US-Dollar gerettet.
 
@@ -185,7 +185,6 @@ Keines dieser Signale allein beweist einen Betrug. Zwei zusammen sollten Sie lan
 ## Häufig gestellte Fragen
 
 **1. Sollte ich Kohlefaser-Autoteile auf einem Markt oder in einer Fabrik kaufen?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -193,7 +192,6 @@ Es hängt von Ihrem Ziel ab. Märkte eignen sich für einmalige Lagerteile, schn
 </details>
 
 **2. Wie kann ich einen Handelsstand von einer echten Verbundwerkstofffabrik unterscheiden?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -201,7 +199,6 @@ Fragen Sie nach der Werkstattadresse, einem Live-Video der Produktionslinie und 
 </details>
 
 **3. Was ist Wassertransferdruck und warum ist er ein Problem?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -209,7 +206,6 @@ Beim Wassertransferdruck wird ein Karbonfasermuster auf Kunststoff aufgebracht. 
 </details>
 
 **4. Wie hoch ist die Mindestbestellmenge für kundenspezifische Kohlefaserteile?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -217,7 +213,6 @@ Teile mit serienmäßigem Erscheinungsbild können bei einem Stück beginnen. Ku
 </details>
 
 **5. Sind Kohlefaserteile direkt ab Werk wirklich günstiger?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -225,7 +220,6 @@ Nicht immer zum Stückpreis. Ein Marktstand bietet möglicherweise weniger für 
 </details>
 
 **6. Welche Zertifizierungen sollte eine Carbonfaserfabrik haben?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -233,7 +227,6 @@ Achten Sie mindestens auf ISO 9001. IATF 16949 gilt für Automobilstrukturteile 
 </details>
 
 **7. Kann man dem „trockenen Kohlenstoff“ eines Marktverkäufers vertrauen?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -241,7 +234,6 @@ Achten Sie mindestens auf ISO 9001. IATF 16949 gilt für Automobilstrukturteile 
 </details>
 
 **8. Wann sollte ich vom Markteinkauf auf eine Fabrik umsteigen?**
-
 <details>
 <summary>Antwort</summary>
 

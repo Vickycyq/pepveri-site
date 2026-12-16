@@ -1,7 +1,7 @@
 ---
-title: "So überprüfen Sie chinesische Autoteilelieferanten, bevor Sie Großbestellungen aufgeben"
-description: "Eine Checkliste zur Überprüfung von Großbestellungen: Überprüfen Sie die juristische Person, lesen Sie den IATF 16949-Geltungsbereich, fordern Sie PPAP- und Cpk-Nachweise, verfolgen Sie das Material und strukturieren Sie die Zahlung als Risikokontrolle."
-lead: "Eine Checkliste zur Überprüfung von Großbestellungen: Überprüfen Sie die juristische Person, lesen Sie den IATF 16949-Geltungsbereich, fordern Sie PPAP- und Cpk-Nachweise, verfolgen Sie das Material und strukturieren Sie die Zahlung als Risikokontrolle."
+title: "Chinesische Autoteilelieferanten vor Großauftrag prüfen"
+description: "Chinesische Autoteilelieferanten vor einer Großbestellung prüfen: Rechtsperson, Produktionsstandort, Zertifikat und Chargenprotokolle – mit Checkliste."
+lead: "Vor der Großbestellung zählt nur das, was Sie belegen können."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Grundlagen der Beschaffung von Autoteilen in China"
@@ -64,12 +64,12 @@ Ein Käufer erhielt einmal ein Angebot, das 44 % unter dem Marktpreis lag, mit d
 
 Für Automobilteile ist IATF 16949 das grundlegende Qualitätssystem. Die meisten Käufer prüfen lediglich, ob ein Zertifikat vorhanden ist. Das ist nicht genug. Lesen Sie es aus drei Gründen.
 
-| Überprüfen | O que procurar | Sinal de falha |
+| Prüfung | worauf achten | Warnsignal |
 |---|---|---|
-| Corpo-Emissor | Auf der Liste steht ein von der IATF bestätigter Zertifizierungsorganismus | Corpo desconhecido oder nicht aufgeführt |
-| Escopo | Cobre sua familie de peças e prozess | Wenn Sie diese Zeit in Anspruch nehmen, erhalten Sie genaue Informationen |
-| Endereço do site | Entspricht dem von Ihnen gekauften Material | Endereço da sede ou outra cidade |
-| Wachsamkeit | Auditoria, jährliche Registrierung | Sem vigilância após o primeiro ano |
+| ausstellende Stelle | in der Liste der von der IATF anerkannten Zertifizierungsstellen | unbekannte oder nicht gelistete Stelle |
+| Geltungsbereich | deckt Ihre Teilefamilie und Ihren Prozess ab | Geltungsbereich nur Bearbeitung, Sie brauchen Guss |
+| Standortadresse | stimmt mit der Fabrik überein, bei der Sie kaufen | Adresse der Zentrale oder eine andere Stadt |
+| Überwachung | aktuelle jährliche Auditierung dokumentiert | keine Überwachung nach dem ersten Jahr |
 
 IATF 16949 zertifiziert einen Produktionsstandort, nicht eine Unternehmensgruppe. Zwei Fabriken in derselben Stadt können nicht ein Zertifikat teilen. Das Zertifikat hat eine Laufzeit von drei Jahren mit jährlichen Überwachungsaudits und erfordert zwölf Monate Leistungsnachweise. Eine legitime Fabrik kann auf Anfrage die Zertifikatsnummer, den Geltungsbereich, das Ablaufdatum und das Datum der letzten Überwachung vorlegen.
 
@@ -132,7 +132,7 @@ Nehmen Sie Incoterms in den Vertrag auf. FOB ist eine sinnvolle Standardeinstell
 
 Einige Signale sollten den Prozess stoppen.
 
-- Ein Zitat, das weit unter allen anderen Angeboten liegt, ohne Erklärung
+- Ein Angebot, das weit unter allen anderen Angeboten liegt, ohne Erklärung
 - Ein Registrierungsdatum innerhalb des letzten Jahres
 - Ein auf den Handel beschränkter Geschäftsumfang, der als Herstellung verkauft wird
 - Ein Zertifikatsbereich, der Ihren Teil ausschließt
@@ -150,67 +150,59 @@ Die Verifizierung hat auch eine positive Seite. Ein Lieferant, der die technisch
 ## Häufig gestellte Fragen
 
 **1. Was ist die wichtigste Prüfung vor einer Großbestellung?**
-
 <details>
 <summary>Antwort</summary>
 
-Überprüfen Sie die juristische Person und den Produktionsstandort und lesen Sie dann das Qualitätszertifikat auf Umfang und Ablauf. Ein Zertifikat, das die Bearbeitung, aber nicht Ihre Teilefamilie abdeckt, ist wertlos. Überprüfen Sie die USCC auf gsxt.gov.cn, stellen Sie sicher, dass der Zahlungsempfänger mit dem lizenzierten Unternehmen übereinstimmt, und überprüfen Sie die Website, bevor Sie eine große Anzahlung tätigen.
+Überprüfen Sie die juristische Person und den Produktionsstandort und lesen Sie dann das Qualitätszertifikat auf Geltungsbereich und Ablaufdatum. Ein Zertifikat, das die Bearbeitung, aber nicht Ihre Teilefamilie abdeckt, ist wertlos. Überprüfen Sie die USCC auf gsxt.gov.cn, bestätigen Sie, dass der Zahlungsempfänger mit dem lizenzierten Unternehmen übereinstimmt, und inspizieren Sie den Standort, bevor Sie eine große Anzahlung leisten.
 </details>
 
 **2. Wie verifiziere ich ein IATF 16949-Zertifikat?**
-
 <details>
 <summary>Antwort</summary>
 
-Überprüfen Sie drei Dinge: Die ausstellende Stelle steht auf der IATF-Anerkennungsliste, der Geltungsbereich deckt Ihre Teilefamilie ab und die Standortadresse stimmt mit dem Werk mit einem aktuellen Überwachungsaudit überein. IATF 16949 zertifiziert einen Produktionsstandort, nicht einen Hauptsitz – zwei Fabriken in derselben Stadt können sich kein Zertifikat teilen. Die Gültigkeitsdauer des Zertifikats beträgt drei Jahre bei jährlicher Überwachung.
+Überprüfen Sie drei Dinge: Die ausstellende Stelle steht auf der IATF-Anerkennungsliste, der Geltungsbereich deckt Ihre Teilefamilie ab und die Standortadresse stimmt mit der Fabrik mit einem aktuellen Überwachungsaudit überein. IATF 16949 zertifiziert einen Produktionsstandort, nicht einen Hauptsitz – zwei Fabriken in derselben Stadt können sich kein Zertifikat teilen. Das Zertifikat ist bei jährlicher Überwachung drei Jahre lang gültig.
 </details>
 
 **3. Was ist PPAP und warum ist es für Großbestellungen wichtig?**
-
 <details>
 <summary>Antwort</summary>
 
-PPAP ist der Produktionsteil-Genehmigungsprozess. Fordern Sie auf Stufe 3 die Prozessfähigkeit für Element 11 mit einem Cpk-Wert von mindestens 1,67 aus der Produktion, für Element 8 eine Messsystemanalyse, für Element 9 ein neunteiliges Layout und für Element 17 Material aus der tatsächlichen Charge an. Leistungsdaten aus einem Probelauf sind nicht akzeptabel.
+PPAP ist der Produktionsteil-Genehmigungsprozess. Auf Stufe 3 fordern Sie die Prozessfähigkeit von Element 11 mit einem Cpk-Wert von 1,67 oder mehr aus der Produktion, eine Messsystemanalyse von Element 8, ein neunteiliges Layout von Element 9 und Material von Element 17 aus der tatsächlichen Charge an. Fähigkeitsdaten aus einem Probelauf sind nicht akzeptabel.
 </details>
 
 **4. Wie soll ich die Zahlung für einen Großauftrag strukturieren?**
-
 <details>
 <summary>Antwort</summary>
 
-Nutzen Sie Meilensteine. Eine übliche Struktur ist eine Anzahlung von 30 %, 60 % nach bestandener Inspektion vor dem Versand und 10 % nach Erhalt und Annahme. Viele Käufer akzeptieren 30/70 bei kleineren Bestellungen, aber die zusätzlichen 10 % verändern den Anreiz des Lieferanten. Zahlen Sie niemals 100 % im Voraus auf ein Privatkonto.
+Verwenden Sie Meilensteine. Eine übliche Struktur ist 30 % Anzahlung, 60 % nach bestandener Inspektion vor dem Versand und 10 % nach Erhalt und Annahme. Viele Käufer akzeptieren 30/70 bei kleineren Bestellungen, aber die zusätzlichen 10 % verändern den Anreiz des Lieferanten. Zahlen Sie niemals 100 % im Voraus auf ein persönliches Konto.
 </details>
 
 **5. Wie häufig kommt Lieferantenbetrug vor und kann ich das Geld zurückerhalten?**
-
 <details>
 <summary>Antwort</summary>
 
-Laut Branchendaten für das Jahr 2025 belaufen sich die weltweiten Verluste durch Lieferantenbetrug auf 47 Milliarden US-Dollar, wobei 73 % der Fälle auf eine unzureichende Verifizierung zurückzuführen sind und die Wiederherstellung weniger als 15 % beträgt. Prävention ist die einzig realistische Strategie. Verwenden Sie eine Zahlungsmethode mit Anspruchspfad, halten Sie Nachrichten und Spezifikationen schriftlich fest und überprüfen Sie Bankänderungen telefonisch unter einer bekannten Nummer.
+Branchendaten für das Jahr 2025 beziffern die weltweiten Verluste durch Lieferantenbetrug auf 47 Milliarden US-Dollar, wobei 73 % der Fälle auf eine unzureichende Verifizierung zurückzuführen sind und die Wiederherstellungsrate unter 15 % liegt. Prävention ist die einzig realistische Strategie. Verwenden Sie eine Zahlungsmethode mit einem Anspruchspfad, halten Sie Nachrichten und Spezifikationen schriftlich fest und überprüfen Sie Bankänderungen telefonisch unter einer bekannten Nummer.
 </details>
 
 **6. Was ist ein BEC-Bankkontobetrug?**
-
 <details>
 <summary>Antwort</summary>
 
-Kompromittierung geschäftlicher E-Mails. Die E-Mail-Adresse eines Lieferanten ist manipuliert und eine am Zahlungstag eintreffende Nachricht leitet die Einzahlung auf ein neues Konto um. Die durch diesen Betrug verursachten Verluste überstiegen im Jahr 2025 weltweit 3 ​​Milliarden US-Dollar. Bestätigen Sie jeden Bankwechsel telefonisch oder per Video mit einer Nummer, die Sie bereits hatten, niemals in der E-Mail.
+Geschäfts-E-Mail-Kompromittierung. Die E-Mail eines Lieferanten ist kompromittiert und eine am Tag der Zahlung eintreffende Nachricht leitet die Einzahlung auf ein neues Konto weiter. Die Verluste durch diesen Betrug überstiegen im Jahr 2025 weltweit 3 ​​Milliarden US-Dollar. Bestätigen Sie jede Bankänderung per Telefon oder Video mit einer Nummer, die Sie bereits hatten, niemals in der E-Mail.
 </details>
 
 **7. Benötige ich eine Fremdprüfung für Autoteile?**
-
 <details>
 <summary>Antwort</summary>
 
-Ja. Für eine erste Großbestellung verwenden Sie die AQL 2.5-Vorabprüfung, wenn die Produktion zu 80 % bis 100 % abgeschlossen ist. Ein qualifizierter Prüfer kostet etwa 300 bis 420 US-Dollar pro Mann und Tag und liefert in ein bis zwei Tagen einen Fotobericht. Kombinieren Sie es mit einer signierten Probe als Referenzstandard.
+Ja. Für eine erste Großbestellung verwenden Sie die AQL 2.5-Vorabprüfung, wenn die Produktion zu 80 % bis 100 % abgeschlossen ist. Ein qualifizierter Inspektor kostet etwa 300 bis 420 US-Dollar pro Manntag und liefert in ein bis zwei Tagen einen Fotobericht. Kombinieren Sie ihn mit einem unterschriebenen Muster als Referenzstandard.
 </details>
 
 **8. Kann ein Zertifikat gefälscht werden?**
-
 <details>
 <summary>Antwort</summary>
 
-Das Dokument kann kopiert werden, das System kann jedoch nicht gepflegt werden. IATF 16949 erfordert jährliche Überwachungsaudits und 12-monatige Leistungsaufzeichnungen. Überprüfen Sie die Zertifikatsnummer bei der ausstellenden Stelle und bestätigen Sie den Geltungsbereich und den Standort. Ein Lieferant, der die Überprüfung verweigert oder einen Umfang angibt, der Ihr Teil ausschließt, ist ein Problem.
+Das Dokument kann kopiert werden, aber das System kann nicht gewartet werden. IATF 16949 verlangt jährliche Überwachungsaudits und 12-monatige Leistungsaufzeichnungen. Überprüfen Sie die Zertifikatsnummer bei der ausstellenden Stelle und bestätigen Sie den Geltungsbereich und den Standort. Ein Lieferant, der die Verifizierung verweigert oder einen Geltungsbereich vorweist, der Ihr Teil ausschließt, ist ein Problem.
 </details>
 
 ## Verwandte Ressourcen
@@ -248,7 +240,7 @@ Das Dokument kann kopiert werden, das System kann jedoch nicht gepflegt werden. 
 - [So importieren Sie Autoteile aus China](https://pepveri.com/de/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/) – der vollständige Prozess.
 - [Chinas Beschaffungskanäle für Autoteile im Vergleich](https://pepveri.com/de/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-sourcing-channels/) – wo jeder Kanal passt.
 - [OEM vs. Aftermarket vs. gebrauchte Autoteile](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/oem-aftermarket-used-auto-parts/) – drei Beschaffungskategorien.
-- [Auto Parts Compliance Guide: IATF 16949, ECE, CCC und Import Rules](https://pepveri.com/de/resources/sourcing-considerations/supplier-verification-factory-audit/auto-parts-compliance-certifications/) – was jedes Zertifikat tatsächlich abdeckt.
+- [Leitfaden zu Autoteile-Zertifizierungen: IATF 16949, ECE, CCC und Importvorschriften](https://pepveri.com/de/resources/sourcing-considerations/supplier-verification-factory-audit/auto-parts-compliance-certifications/) – was jedes Zertifikat tatsächlich abdeckt.
 
 ## Arbeiten Sie mit einem Pepveri Beschaffungspartner zusammen
 

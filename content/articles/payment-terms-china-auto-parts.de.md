@@ -1,7 +1,7 @@
 ---
-title: "Zahlungsbedingungen für China-Autoteilebestellungen: T/T, L/C, Treuhandkonto und Handelsrisiken"
-description: "T/T, L/C oder Treuhandkonto für China-Autoteilebestellungen? Vergleichen Sie Kosten, Geschwindigkeit und Käuferschutz und erfahren Sie, wie Sie Zahlungsbetrug und BEC vermeiden."
-lead: "T/T, L/C oder Treuhandkonto für China-Autoteilebestellungen? Vergleichen Sie Kosten, Geschwindigkeit und Käuferschutz und erfahren Sie, wie Sie Zahlungsbetrug und BEC vermeiden."
+title: "Zahlungsbedingungen China Autoteile: T/T und L/C"
+description: "Zahlungsbedingungen für China-Autoteile: T/T, L/C, Treuhandkonto und Handelssicherheit – mit Kosten, Risiko und Einsatzempfehlung."
+lead: "Die Zahlungsbedingung entscheidet, wer das Risiko trägt – oft mehr als der Preis."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Beschaffungsentscheidungen"
@@ -56,12 +56,12 @@ Deshalb ist die Struktur wichtiger als das Etikett. Eine sorgfältig inszenierte
 
 Die meisten Bestellungen von Autoteilen in China nutzen eine von vier Methoden. Vergleichen Sie sie anhand dessen, was Ihnen wirklich am Herzen liegt.
 
-| Methode | Custo para o comprador | Velocidade | Schutz für den Käufer | Funciona melhor para |
+| Methode | Kosten für den Käufer | Geschwindigkeit | Käuferschutz | am besten geeignet für |
 |---|---|---|---|---|
-| Cabo T/T | 20 $ bis 50 weitere Divisionen | 1 bis 3 Durchm | Ninguno gegründet | Mehr als zwei kleine Kinder und Jugendliche |
-| L/C à la vista | 0,5 bis 3 % mehr Tarife zwischen 500 und 1 500 Dollar | 5 bis 10 Tage | Forte se os documentos estiverem corretos | Der Preis liegt bei 50.000 Dollar |
-| Kaution auf Garantie oder kommerzielle Garantie | 2-3%, insgesamt weniger als der Verkäufer | Sofort zur Konfiguration | Regras da plataforma, Janela de Recuperação Curta | Erste Schritte und Vorführungen. |
-| Schule D/P | Banküberweisungen mit hohem Frachtrisiko | Varia | Moderado, die Bienes können auch Varados sein | Dies sind etablierte Beziehungen |
+| T/T-Überweisung | 20–50 US-Dollar plus Wechselkursspanne | 1–3 Tage | keiner integriert | die meisten kleinen und mittleren Bestellungen |
+| L/C at sight | 0,5–3 % plus 500–1.500 US-Dollar Gebühren | 5–10 Tage | stark, wenn Dokumente stimmen | Bestellungen ab rund 50.000 US-Dollar |
+| Treuhand oder Trade Assurance | 2–3 %, meist vom Verkäufer getragen | sofort eingerichtet | Plattformregeln, kurze Einspruchsfrist | Erstbestellungen und Muster |
+| D/P-Inkasso | Bankgebühren plus Frachtrisiko | unterschiedlich | mittel, Ware kann stranden | nur etablierte Geschäftsbeziehungen |
 
 Zahlungsschutz ist nicht dasselbe wie Produktqualität. Ein Akkreditiv zahlt sich aus, wenn die Dokumente übereinstimmen. Ein Treuhanddienst folgt den Plattformregeln. Beides beweist nicht, dass das Teil in Ihr Auto passt. Unser [Leitfaden zur Verifizierung von Großbestellungen](https://pepveri.com/de/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) behandelt die Kontrollen, die die Qualität schützen.
 
@@ -91,13 +91,13 @@ Die Standardstruktur im China-Handel ist eine Anzahlung von 30 % und 70 % vor de
 
 Diese Struktur bereitet Ihnen immer noch ein Problem. Wenn die 70 % fällig sind, bevor Sie etwas inspiziert haben, zahlen Sie im Rahmen eines Versprechens. Die 30/40/30-Struktur behebt das Problem.
 
-| Estrutura | Anzahlung | pago médio | finales Pagamento | Apalancamento do comprador |
+| Struktur | Anzahlung | Zwischenzahlung | Schlusszahlung | Verhandlungsmacht des Käufers |
 |---|---|---|---|---|
-| 100 % por adelantado | 100 % | Ninguno | Ninguno | Ninguno |
-| 50/50 | 50 % | Ninguno | 50 % Antes do envio | muito baixo |
-| Padrão 30/70 | 30 % | Ninguno | 70 % der Antes do envio | Moderado |
-| 30/70 kontra B/L | 30 % | Ninguno | 70 % auf die Einschiffungskopie | Melhor |
-| Inspecionado 30/40/30 | 30 % | 40 % laut Inspektion | 30 % Vorschusskosten | Alt |
+| 100 % im Voraus | 100 % | keine | keine | keine |
+| 50/50 | 50 % | keine | 50 % vor Versand | sehr gering |
+| 30/70 Standard | 30 % | keine | 70 % vor Versand | mittel |
+| 30/70 gegen B/L | 30 % | keine | 70 % gegen Kopie des Konnossements | besser |
+| 30/40/30 nach Prüfung | 30 % | 40 % nach Prüfung | 30 % vor Versand | hoch |
 
 Bitten Sie um das Recht zur Besichtigung vor der mittleren Zahlung. Eine Prüfung durch Dritte bei 50 bis 80 % der Produktion kostet ein paar Hundert Dollar und kann dazu führen, dass ein Materialaustausch erfolgt, bevor der Rest erledigt ist. Unser [Tooling-Artikel](https://pepveri.com/de/resources/sourcing-considerations/product-development-customization/auto-parts-tooling-mold-making-china/) wendet dieselbe abgestufte Logik auf Formenzahlungen an.
 
@@ -188,64 +188,55 @@ Für die typische Bestellung gemischter Autoteile ist ein gut strukturiertes T/T
 <details>
 <summary><strong>1. Was sind die Standardzahlungsbedingungen für China-Autoteilebestellungen?</strong></summary>
 
-Eine Anzahlung von 30 % und 70 % vor dem Versand ist die übliche Standardeinstellung. Eine sicherere Variante ist 30/40/30: Anzahlung, Zahlung nach Prüfung, dann der Restbetrag vor dem Versand. Zahlen Sie bei einer Erstbestellung niemals 100 % im Voraus.
-
+Eine Anzahlung von 30 % und 70 % vor dem Versand ist die übliche Standardeinstellung. Eine sicherere Variante ist 30/40/30: Anzahlung, Zahlung nach Prüfung, dann der Restbetrag vor dem Versand. Zahlen Sie bei einer ersten Bestellung niemals 100 % im Voraus.
 </details>
 
 <details>
 <summary><strong>2. Ist T/T für die Bezahlung eines chinesischen Lieferanten sicher?</strong></summary>
 
-T/T selbst ist zuverlässig; Die Struktur ist das Risiko. Ein Draht kann nicht einfach zurückgerufen werden. Schützen Sie sich mit gestaffelten Zahlungen, einem Prüfmeilenstein und verifizierten Bankdaten, anstatt sich nur auf die Methode zu verlassen.
-
+T/T selbst ist zuverlässig; die Struktur ist das Risiko. Eine Überweisung kann nicht einfach zurückgerufen werden. Schützen Sie sich mit gestaffelten Zahlungen, einem Inspektionsmeilenstein und überprüften Bankdaten, anstatt sich nur auf die Methode zu verlassen.
 </details>
 
 <details>
-<summary><strong>3. Wann sollte ich ein Akkreditiv verwenden?</strong></summary>
+<summary><strong>3. Wann sollte ich ein Akkreditiv nutzen?</strong></summary>
 
-Bei Großaufträgen, typischerweise über 50.000 US-Dollar, oder wenn Sie dem Lieferanten noch nicht vertrauen. Ein Akkreditiv kostet etwa 0,5 % bis 3 % zuzüglich Bankgebühren. Es zahlt sich gegen konforme Dokumente aus, nicht gegen gute Qualität.
-
+Für große Bestellungen, typischerweise über 50.000 US-Dollar, oder wenn Sie dem Lieferanten noch nicht vertrauen. Ein Akkreditiv kostet etwa 0,5 bis 3 % zuzüglich Bankgebühren. Es zahlt sich bei konformen Dokumenten aus, nicht bei guter Qualität.
 </details>
 
 <details>
 <summary><strong>4. Was ist Trade Assurance und was deckt sie nicht ab?</strong></summary>
 
-Es handelt sich um den Treuhandservice von Alibaba. Es umfasst Qualität unterhalb der vereinbarten Spezifikation, verspätete Lieferung und Zahlungsbetrug bei Plattformbestellungen. Subjektive Qualität, Zollverzögerungen oder Zahlungen außerhalb der Plattform sind nicht abgedeckt und Ansprüche müssen innerhalb von etwa 30 Tagen eingereicht werden.
-
+Es handelt sich um den Treuhandservice von Alibaba. Er deckt Qualität unterhalb der vereinbarten Spezifikation, verspätete Lieferung und Zahlungsbetrug bei Plattformbestellungen ab. Subjektive Qualität, Zollverzögerungen oder Zahlungen außerhalb der Plattform werden nicht abgedeckt, und Ansprüche müssen innerhalb von etwa 30 Tagen eingereicht werden.
 </details>
 
 <details>
-<summary><strong>5. Warum kam meine Überweisung zu spät an?</strong></summary>
+<summary><strong>5. Warum kam meine Überweisung zu kurz?</strong></summary>
 
-SWIFT-Überweisungen können über zwischengeschaltete Banken erfolgen, die jeweils eine Gebühr erheben, oft 15 bis 50 US-Dollar. Fragen Sie, ob die Überweisung OUR, BEN oder SHA ist, denn das entscheidet darüber, wer diese Abzüge übernimmt.
-
+SWIFT-Überweisungen können über zwischengeschaltete Banken erfolgen, die jeweils eine Gebühr von 15 bis 50 US-Dollar abziehen. Fragen Sie, ob die Überweisung OUR, BEN oder SHA ist, denn das entscheidet darüber, wer diese Abzüge übernimmt.
 </details>
 
 <details>
 <summary><strong>6. Was soll ich tun, wenn ein Lieferant neue Bankdaten per E-Mail sendet?</strong></summary>
 
-Behandeln Sie es bis zur Überprüfung als Betrug. Rufen Sie den Lieferanten unter einer Telefonnummer an, die Sie bereits aus dem Vertrag oder einer früheren Rechnung kennen. Verwenden Sie niemals eine Nummer in der E-Mail und genehmigen Sie eine Änderung niemals allein per E-Mail.
-
+Behandeln Sie es bis zur Überprüfung als Betrug. Rufen Sie den Lieferanten unter einer Telefonnummer an, die Sie bereits aus dem Vertrag oder einer früheren Rechnung haben. Verwenden Sie niemals eine Nummer in der E-Mail und genehmigen Sie eine Änderung niemals allein per E-Mail.
 </details>
 
 <details>
-<summary><strong>7. Soll ich per Western Union oder Kryptowährung bezahlen?</strong></summary>
+<summary><strong>7. Soll ich mit Western Union oder Kryptowährung bezahlen?</strong></summary>
 
-Nein. Diese bieten keinen Käuferschutz und kommen häufig in Betrugsfällen vor. In einem Fall aus dem Jahr 2025 gingen 78.000 US-Dollar durch eine Western Union-Zahlung für Motorräder verloren, die nie ankamen. Krypto ist in China auch kein rechtmäßiger Abwicklungsweg.
-
+Nein. Diese bieten keinen Käuferschutz und kommen häufig in Betrugsfällen vor. In einem Fall aus dem Jahr 2025 verloren 78.000 US-Dollar durch eine Western Union-Zahlung für Motorräder, die nie ankamen. Krypto ist in China auch kein rechtmäßiger Abwicklungsweg.
 </details>
 
 <details>
-<summary><strong>8. Wer sollte die Bankgebühren für ein T/T bezahlen?</strong></summary>
+<summary><strong>8. Wer sollte die Bankgebühren für einen T/T bezahlen?</strong></summary>
 
-Normalerweise trägt der Käufer die Gebühren seiner eigenen Bank und der Begünstigte seine eigenen. Diese Anordnung wird SHA genannt und ist die gängige Standardeinstellung. Klären Sie dies im Vertrag, damit der Lieferant keine Minderzahlung geltend macht.
-
+Normalerweise zahlt der Käufer die Gebühren seiner eigenen Bank und der Begünstigte zahlt seine eigenen. Diese Vereinbarung wird SHA genannt und ist die übliche Standardeinstellung. Klären Sie dies im Vertrag, damit der Lieferant keine Minderzahlung verlangt.
 </details>
 
 <details>
 <summary><strong>9. Wie mache ich die Zahlungsfrist durchsetzbar?</strong></summary>
 
-Schreiben Sie die genaue Struktur in die Proforma-Rechnung: Anzahlung, Meilenstein für jeden Saldo, Name des Begünstigten entsprechend der Geschäftslizenz und die PI-Nummer in der Überweisungsnotiz. Binden Sie die Abschlusszahlung an eine Inspektion oder eine Frachtbriefkopie.
-
+Schreiben Sie die genaue Struktur in die Proforma-Rechnung: Anzahlung, Meilenstein für jeden Saldo, Name des Begünstigten passend zur Geschäftslizenz und die PI-Nummer in der Überweisungsnotiz. Verknüpfen Sie die Abschlusszahlung mit einer Inspektion oder einer Frachtbriefkopie.
 </details>
 
 ## Verwandte Ressourcen
@@ -256,7 +247,7 @@ Schreiben Sie die genaue Struktur in die Proforma-Rechnung: Anzahlung, Meilenste
 - [Werkzeug- und Formenbau für Autoteile in China](https://pepveri.com/de/resources/sourcing-considerations/product-development-customization/auto-parts-tooling-mold-making-china/) – gestaffelte Zahlungen für Werkzeuge.
 - [Überprüfen Sie chinesische Autoteilelieferanten vor Großbestellungen](https://pepveri.com/de/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) – die Schecks, die vor einer Anzahlung erfolgen.
 - [Häufige Risiken bei der Beschaffung von Autoteilen aus chinesischen Märkten](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/) – das umfassendere Bild von Betrug und Qualität.
-- [Warum mit einem China Auto Parts Sourcing Agent zusammenarbeiten](https://pepveri.com/de/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) – wenn sich die lokale Überprüfung auszahlt.
+- [Warum mit einem Autoteile-Beschaffungsagenten in China zusammenarbeiten](https://pepveri.com/de/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) – wenn sich die lokale Überprüfung auszahlt.
 - [Beschaffung von Autoteilen auf Alibaba & 1688](https://pepveri.com/de/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/sourcing-auto-parts-alibaba-1688/) – wie Plattform-Treuhandkonto in der Praxis funktioniert.
 - [Fabrikkapazitätsprüfung für Autoteile](https://pepveri.com/de/resources/sourcing-considerations/supplier-verification-factory-audit/factory-capacity-audit-auto-parts/) – bestätigen Sie die Zeile, bevor Sie die Produktion finanzieren.
 - [Genehmigte Lieferantenlistenstrategie](https://pepveri.com/de/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/) – Halten Sie die Zahlungsbedingungen fest.

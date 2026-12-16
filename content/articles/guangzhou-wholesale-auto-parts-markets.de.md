@@ -1,7 +1,7 @@
 ---
-title: "Großhandelsmärkte für Autoteile in Guangzhou: Eine dreitägige Beschaffungsroute"
-description: "Eine dreitägige Route eines Käufers durch die Großhandelsmärkte für Autoteile in Guangzhou. Wo Sie hingehen, was jeder Markt verkauft, echte MOQ-Stufen und wie Sie gebrauchte Teile sicher kaufen."
-lead: "Eine dreitägige Route eines Käufers durch die Großhandelsmärkte für Autoteile in Guangzhou. Wo Sie hingehen, was jeder Markt verkauft, echte MOQ-Stufen und wie Sie gebrauchte Teile sicher kaufen."
+title: "Guangzhou Autoteile Großhandelsmarkt: 3-Tage-Route"
+description: "Guangzhou Autoteile Großhandelsmarkt: eine dreitägige Route durch Chen Tian und Co., mit Händlertypen, Preisen und Fallen für Erstbesucher."
+lead: "Guangzhou ist der größte, aber nicht der günstigste Markt. Die Route entscheidet."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Grundlagen der Beschaffung von Autoteilen in China"
@@ -158,7 +158,7 @@ Besuchen Sie nicht jeden Markt. Wählen Sie zwei oder drei aus, die zu Ihrer Lis
 |---|---|---|---|---|
 | Tag 1 | 9:00–12:00 Uhr | Anhua, Baiyun | Begehen Sie die Etagen und notieren Sie sich die Standnummern | Auswahlliste von 10 Ständen |
 | Tag 1 | 14:00–17:00 Uhr | Sanyuanli / Yongfu | Preise vergleichen, Muster sammeln | 6 Kontakte, 2 Proben |
-| Tag 2 | 9:00–12:00 Uhr | Neu Chen Tian, ​​Huadu | Quelle gebrauchter Teile anhand der Fahrgestellnummer | 3 Zitate pro Teil |
+| Tag 2 | 9:00–12:00 Uhr | Neu Chen Tian, ​​Huadu | Quelle gebrauchter Teile anhand der Fahrgestellnummer | 3 Angebote pro Teil |
 | Tag 2 | 14:00–16:00 Uhr | Shiling | Überprüfen Sie die Teile und Papiere des Elektrofahrzeugs | Testberichte |
 | Tag 3 | 9:00–12:00 Uhr | Pazhou / gebuchte Treffen | Bestätigen Sie die Spezifikationen und MOQ | Preisstufen |
 | Tag 3 | 14:00–17:00 Uhr | Hotel / Büro | Video-Audit, Ausschreibungen senden | 2 Lieferanten-Shortlist |
@@ -209,7 +209,6 @@ Ein Importeur nutzte drei Spediteure für drei Märkte. Seine Frachtrechnung lag
 ## Häufig gestellte Fragen
 
 **1. Ist der Autoteilemarkt von Chen Tian noch geöffnet?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -217,7 +216,6 @@ Nein. Der ursprüngliche Chen Tian-Markt in Baiyun wurde während der Stadtsanie
 </details>
 
 **2. Welcher Markt in Guangzhou eignet sich am besten für gebrauchte Autoteile?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -225,7 +223,6 @@ Der neue Chen Tian-Markt in Huadu ist der wichtigste Umschlagplatz für zerlegte
 </details>
 
 **3. Was sollte ich zu einem Autoteilemarkt in Guangzhou mitbringen?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -233,7 +230,6 @@ Bringen Sie Ihren Reisepass, die Fahrgestellnummer oder die Fahrgestellnummer de
 </details>
 
 **4. Wie erhalte ich einen guten Preis auf den Autoteilemärkten in Guangzhou?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -241,7 +237,6 @@ Vergleichen Sie vor dem Kauf mindestens drei Stände. Fragen Sie, wie sich der P
 </details>
 
 **5. Kann ich in Guangzhou Autoteile in kleinen Mengen kaufen?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -249,7 +244,6 @@ Ja. Marktstände nehmen oft Einzelstücke oder kleine Mengen an, da sie vorräti
 </details>
 
 **6. Wann ist die beste Zeit, die Autoteilemärkte in Guangzhou zu besuchen?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -257,7 +251,6 @@ Im Frühjahr und Herbst finden neben der Canton Fair viele Messen statt. Dann gi
 </details>
 
 **7. Sind Gebrauchtteile aus Guangzhou zuverlässig?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -265,7 +258,6 @@ Der Zustand variiert. Fragen Sie nach Bezugsquelle, Kilometerstand und Garantie.
 </details>
 
 **8. Wie versende ich in Guangzhou gekaufte Teile?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -299,9 +291,9 @@ Verwenden Sie einen Spediteur, um marktübergreifend zu konsolidieren. Bitten Si
 - [Guangdong-Autoteilezentren: Guangzhou, Foshan und Shenzhen](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangdong-auto-parts-hubs/) – die Drei-Hub-Karte.
 - [Übersicht über die Industriecluster für Autoteile in China](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-industrial-clusters/) – das vollständige nationale Bild.
 - [Hub für Karosserieteile und Crashteile in Changzhou](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/changzhou-auto-parts-hub/) – Karosserieteile in Erstausrüsterqualität.
-- [Wenzhou & Rui'an: Zhejiangs Komplett-Aftermarket-Cluster](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) – Bremsen, Filter und Sensoren.
+- [Wenzhou & Rui’an: Zhejiangs Komplett-Aftermarket-Cluster](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) – Bremsen, Filter und Sensoren.
 - [Werkzeugreise nach Ningbo und Yuyao](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/ningbo-yuyao-mold-sourcing/) – die dreitägige Formenroute.
-- [Taizhou Auto Parts Cluster Guide](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/taizhou-auto-parts-cluster/) – Motoren und Motorräder.
+- [Leitfaden zum Autoteile-Cluster Taizhou](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/taizhou-auto-parts-cluster/) – Motoren und Motorräder.
 - [Autoteile-Cluster aus Sichuan und Chongqing](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/sichuan-chongqing-auto-parts-cluster/) – Motoren, Hochleistungs- und Elektrofahrzeugkomponenten.
 - [Leitfaden zur Lieferkette für Autoteile in China](https://pepveri.com/de/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/) – wie ein Teil vom Rohmaterial zum Export gelangt.
 - [So importieren Sie Autoteile aus China](https://pepveri.com/de/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/) – Dokumente, Pflichten und der gesamte Prozess.

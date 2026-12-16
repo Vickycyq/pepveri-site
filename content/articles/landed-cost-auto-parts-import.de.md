@@ -1,7 +1,7 @@
 ---
-title: "So berechnen Sie die Gesamtkosten für aus China importierte Autoteile"
-description: "Eine Schritt-für-Schritt-Formel für die Gesamtkosten für Autoteile aus China: Zoll, Abschnitt 301, MPF, HMF, Maklergebühren, Beispiele aus der Praxis und die versteckten Kosten, die Käufer übersehen."
-lead: "Eine Schritt-für-Schritt-Formel für die Gesamtkosten für Autoteile aus China: Zoll, Abschnitt 301, MPF, HMF, Maklergebühren, Beispiele aus der Praxis und die versteckten Kosten, die Käufer übersehen."
+title: "Gesamtkosten Autoteile Import aus China berechnen"
+description: "Gesamtkosten beim Autoteileimport aus China berechnen: Produktpreis, Fracht, Zoll, HS-Code, Einfuhrumsatzsteuer und Verpackung Schritt für Schritt."
+lead: "Der Stückpreis ist nur eine Zeile. Die Rechnung endet erst am Lager."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Beschaffungsentscheidungen"
@@ -60,17 +60,17 @@ Die Arbeitsformel ist eine Summe. Schreiben Sie es einmal auf und verwenden Sie 
 
 **Landekosten = Produktkosten + Fracht + Versicherung + Zölle + Sonderzölle + Bundesgebühren + Hafengebühren + Kaution + Maklergebühren + lokale Lieferung**
 
-| Komponente | Quien Elo Cobra | Basistyp | quando aterriza |
+| Bestandteil | wer berechnet ihn | typische Grundlage | wann er anfällt |
 |---|---|---|---|
-| Kundenspezifisches Produkt | Anbieter | Valor de fato | Antes tun envio |
-| Frota International | Transportist o Transportist | Für Behälter, CBM oder kg | Keine Reservierung oder Freiheit |
-| Sicherheit der Ladung | Segurador | 0,3–0,5 % des Wertes | Vorher sagte ich |
-| Basis de Deber | Autoridade Aduanera | Tasa HTS × Tapferkeit imponível | Na entrada |
-| Abschnitt 301 | Autoridade Aduanera | Tasa × Tapferkeit imponível | Na entrada |
-| MPF und HMF | Autoridade Aduanera | Porcentagem do valor agregado | Na entrada |
-| Porto und Manipulation | Terminal und Agent | Fijo por envio | À legada |
-| Bom e corredor | corredor o fiador | Von hier aus oder jährlich | Na entrada |
-| Entrega lokal | Transportunternehmen | Por envio | Nach Autorisierung |
+| Produktkosten | Lieferant | Rechnungswert | vor oder bei Versand |
+| internationale Fracht | Spediteur oder Carrier | pro Container, CBM oder kg | bei Buchung oder Freigabe |
+| Frachtversicherung | Versicherer | 0,3–0,5 % des Werts | vor Abfahrt |
+| Grundzoll | Zollbehörde | HTS-Satz × verzollbarer Wert | bei Einfuhr |
+| Section 301 | Zollbehörde | Satz × verzollbarer Wert | bei Einfuhr |
+| MPF und HMF | Zollbehörde | Prozent des Einfuhrwerts | bei Einfuhr |
+| Hafen und Umschlag | Terminal und Agent | fest je Sendung | bei Ankunft |
+| Bürgschaft und Zollagent | Agent oder Bürge | je Einfuhr oder jährlich | bei Einfuhr |
+| lokale Zustellung | Spediteur | je Sendung | nach Abfertigung |
 
 ### Staatliche Gebühren im Vergleich zu Marktpreisen
 
@@ -118,7 +118,7 @@ Die Pflicht beginnt mit der HS-Einstufung Ihres Teils. Das Harmonisierte System 
 
 Für ein Teil mit Ursprung in China kann die Zolllinie zwei Ebenen haben. Der erste ist der normale HTS-Tarif. Die zweite ist jede zusätzliche Pflicht gemäß Abschnitt 301, die für diesen Code gilt. Diese stapeln sich; sie ersetzen einander nicht.
 
-Preise und Listen haben sich wiederholt geändert. Behandeln Sie jede Abbildung in einem Artikel als Planungsbeispiel und nicht als Zitat. Bestätigen Sie den aktuellen Tarif für Ihren genauen 10-stelligen Code bei CBP oder einem lizenzierten Broker, bevor Sie einen Preis festlegen.
+Preise und Listen haben sich wiederholt geändert. Behandeln Sie jede Abbildung in einem Artikel als Planungsbeispiel und nicht als Angebot. Bestätigen Sie den aktuellen Tarif für Ihren genauen 10-stelligen Code bei CBP oder einem lizenzierten Broker, bevor Sie einen Preis festlegen.
 
 Klassifizierungsfehler sind teuer. Ein einstelliger Fehler kann die Rate um zweistellige Werte verschieben und Ihnen Strafen drohen. Wenn ein Teil vernünftigerweise unter zwei Codes fallen könnte, fordern Sie eine verbindliche Entscheidung an. Der [Exportdatenleitfaden](https://pepveri.com/de/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-export-data-trends/) zeigt, wie Kategorien in Handelsstatistiken definiert werden, was bei der Formulierung der Frage hilft.
 
@@ -174,15 +174,15 @@ Fügen Sie für Güter, die eine Gefahrgutabwicklung erfordern, Spezialfracht hi
 
 Die Formel deckt die Standardlinien ab. Mehrere andere Kosten fallen später an und können leicht weggelassen werden.
 
-| Custo oculto | Rango Tipico | Wenn du überrascht bist |
+| versteckte Kosten | typischer Rahmen | wann sie überraschen |
 |---|---|---|
-| Konversation de moeda | 1-3 % tun Valor | Quanto paga em RMB |
-| Banküberweisung oder Kreditkarte | 25–50 US-Dollar, oder 1–3 % | Al pagar |
-| Prüfung und zusätzliche Ausrüstung. | 100–300 US-Dollar pro Tag | Quando um envio foi retido |
-| Produkttests und -zertifizierung. | 500–5.000 US-Dollar pro SKU | Vor dem Import |
-| Laden Sie es vorübergehend auf | 20-40 % por cima da cozedura | vor einem Jahr |
-| Entrega em árreas remotetas | 200–800 US-Dollar pro Tag | Quando seu almacén está no inside |
-| Imposto sobre as devoluções | Totalmente pago, não reembolsado | Wenn unsere Kunden Produkte abgeben |
+| Währungsumrechnung | 1–3 % des Werts | wenn Sie in RMB zahlen |
+| Überweisung oder Akkreditiv | 25–50 US-Dollar oder 1–3 % | bei Zahlung |
+| Zollprüfung und Lagerung | 100–300 US-Dollar pro Tag | wenn eine Sendung festgehalten wird |
+| Produkttests und Zertifizierung | 500–5.000 US-Dollar pro SKU | vor der Einfuhr |
+| Hochsaison-Zuschlag | 20–40 % über Angebot | August bis Oktober |
+| Zustellung in Randgebieten | 200–800 US-Dollar je Sendung | wenn Ihr Lager im Binnenland liegt |
+| Zoll auf Rücksendungen | vollständig gezahlt, nicht erstattet | wenn Kunden Waren zurückgeben |
 
 Ein Container, der wegen eines Dokumentationsproblems in Long Beach festgehalten wurde, kostete einen Importeur vier Tage lang 275 US-Dollar pro Tag. Das waren 1.100 US-Dollar für eine 6.000-Dollar-Sendung, Geld, das er nie modelliert hatte. Eine dreitägige Wartefrist für eine andere Bestellung erhöhte den Preis um 3 US-Dollar pro Einheit.
 
@@ -197,64 +197,55 @@ Erstellen Sie Spalten für Lieferanten-SKU, Stückpreis, Menge, HTS-Code, Zollsa
 <details>
 <summary><strong>1. Was sind die Gesamtkosten beim Import von Autoteilen?</strong></summary>
 
-Dabei handelt es sich um die Gesamtkosten eines Teils bis zum Zeitpunkt, an dem es Ihr Lager erreicht: Produktpreis, Fracht, Versicherung, Zölle, Zölle, Zollgebühren, Maklergebühren und örtliche Lieferung. Die Lieferantenrechnung ist nur die erste Zeile.
-
+Es handelt sich um die Gesamtkosten eines Teils bis zum Zeitpunkt, an dem es Ihr Lager erreicht: Produktpreis, Fracht, Versicherung, Zölle, Zölle, Zollgebühren, Maklergebühren und örtliche Lieferung. Die Lieferantenrechnung ist nur die erste Zeile.
 </details>
 
 <details>
 <summary><strong>2. Wie berechne ich die Gesamtkosten pro Einheit?</strong></summary>
 
-Addieren Sie alle Kostenpositionen für die Sendung und teilen Sie sie dann durch die Anzahl der Einheiten. Behalten Sie feste Gebühren wie Maklergebühren und MPF in separaten Zeilen bei, damit Sie sehen können, wie sie sich mit der Auftragsgröße ändern.
-
+Fügen Sie jede Kostenzeile für die Sendung hinzu und dividieren Sie sie dann durch die Anzahl der Einheiten. Behalten Sie feste Gebühren wie Maklergebühren und MPF als separate Zeilen bei, damit Sie sehen können, wie sie sich mit der Bestellgröße ändern.
 </details>
 
 <details>
-<summary><strong>3. Wird der Zoll auf den FOB- oder CIF-Wert berechnet?</strong></summary>
+<summary><strong>3. Wird der Zoll auf der Grundlage des FOB- oder CIF-Werts berechnet?</strong></summary>
 
-In den Vereinigten Staaten basiert der Zoll auf dem Transaktionswert, im Allgemeinen dem FOB-Wert im ausländischen Hafen. Fracht und Versicherung sind ausgeschlossen. Die EU und die meisten WTO-Bewertungsländer verwenden die CIF-Basis, sodass der zollpflichtige Wert Fracht und Versicherung umfasst.
-
+In den Vereinigten Staaten basiert der Zoll auf dem Transaktionswert, im Allgemeinen dem FOB-Wert am ausländischen Hafen; Fracht und Versicherung sind ausgeschlossen. Die EU und die meisten WTO-Bewertungsländer verwenden eine CIF-Basis, sodass der zollpflichtige Wert Fracht und Versicherung umfasst.
 </details>
 
 <details>
 <summary><strong>4. Was sind MPF und HMF?</strong></summary>
 
-MPF ist die Warenbearbeitungsgebühr, 0,3464 % des eingegebenen Wertes innerhalb eines gesetzlichen Minimums und Maximums. HMF ist die Hafenwartungsgebühr von 0,125 %, die nur für Seetransporte erhoben wird. Bei beiden handelt es sich um US-Bundesgebühren.
-
+MPF ist die Warenbearbeitungsgebühr, 0,3464 % des eingegebenen Wertes innerhalb eines gesetzlichen Mindest- und Höchstwerts. HMF ist die Hafenwartungsgebühr, 0,125 %, die nur für Seetransporte gilt. Beides sind US-Bundesgebühren.
 </details>
 
 <details>
 <summary><strong>5. Wie wirkt sich Abschnitt 301 auf die Gesamtkosten für Autoteile aus?</strong></summary>
 
-Für viele Autoteile chinesischer Herkunft gilt zusätzlich zum normalen HTS-Satz ein zusätzlicher Zollsatz gemäß Abschnitt 301. Der Satz hängt von der Klassifizierung des Produkts ab. Bestätigen Sie immer den aktuellen Wert Ihres 10-stelligen Codes, bevor Sie einen Preis festlegen.
-
+Für viele Autoteile chinesischen Ursprungs fällt zusätzlich zum normalen HTS-Satz ein zusätzlicher Zollsatz gemäß Abschnitt 301 an. Der Satz hängt von der Klassifizierung des Produkts ab. Bestätigen Sie immer den aktuellen Wert für Ihren 10-stelligen Code, bevor Sie einen Preis festlegen.
 </details>
 
 <details>
 <summary><strong>6. Welche versteckten Kosten vergessen Importeure?</strong></summary>
 
-Währungsumrechnungsspannen, Überweisungsgebühren, Zollprüfungen, Liegegelder und Zurückhaltung, Produkttests, Zuschläge in der Hochsaison, Lieferungen in abgelegene Gebiete und Zollgebühren für zurückgegebene Waren, die nicht zurückerstattet werden können.
-
+Währungsumrechnungsspannen, Überweisungsgebühren, Zollprüfungen, Standgelder und Zurückhaltung, Produkttests, Zuschläge in der Hochsaison, Lieferungen in abgelegene Gebiete und Zollgebühren für zurückgegebene Waren, die nicht zurückerstattet werden können.
 </details>
 
 <details>
 <summary><strong>7. Warum sinken meine Gesamtkosten pro Einheit, wenn ich mehr bestelle?</strong></summary>
 
-Fixkosten wie Maklergebühren, Anleihen und MPF-Mindestkosten werden auf mehrere Einheiten verteilt. Auch die Fracht verbessert sich mit dem Volumen. Aus diesem Grund kann eine kleine Probebestellung pro Stück teuer aussehen.
-
+Fixkosten wie Maklergebühren, Kaution und MPF-Mindestkosten werden auf mehrere Einheiten verteilt. Auch die Fracht verbessert sich mit dem Volumen. Aus diesem Grund kann eine kleine Probebestellung pro Stück teuer aussehen.
 </details>
 
 <details>
-<summary><strong>8. Benötige ich zur Berechnung einen Zollagenten?</strong></summary>
+<summary><strong>8. Brauche ich einen Zollagenten, um das zu berechnen?</strong></summary>
 
-Für eine Sendung mit gestaffelten Tarifen oder einem Wert über der informellen Eingangsschwelle lohnt sich ein lizenzierter Makler. Sie können auch Ihren HTS-Code und den aktuellen Tarif bestätigen.
-
+Für eine Sendung mit gestaffelten Tarifen oder einem Wert über der informellen Eingangsschwelle lohnt sich die Gebühr eines lizenzierten Maklers. Dieser kann auch Ihren HTS-Code und den aktuellen Tarif bestätigen.
 </details>
 
 <details>
-<summary><strong>9. Was ist der häufigste Fehler bei den Gesamtkosten?</strong></summary>
+<summary><strong>9. Was ist der häufigste Fehler bei den Anschaffungskosten?</strong></summary>
 
-Verwenden Sie den Rechnungspreis des Lieferanten als Ihre Warenkosten. Wenn Sie für ein Teil den Preis festlegen, bevor Zölle, Gebühren und Lieferung hinzukommen, kann sich eine gesunde Marge in einen Verlust verwandeln, ohne dass in Ihren Verkaufsdaten eine Warnung erscheint.
-
+Wenn Sie den Rechnungspreis des Lieferanten als Ihre Warenkosten verwenden. Die Preisfestsetzung für ein Teil vor Hinzurechnung von Zöllen, Gebühren und Lieferung kann eine gesunde Marge in einen Verlust verwandeln, ohne dass in Ihren Verkaufsdaten eine Warnung angezeigt wird.
 </details>
 
 ## Verwandte Ressourcen
@@ -265,7 +256,7 @@ Verwenden Sie den Rechnungspreis des Lieferanten als Ihre Warenkosten. Wenn Sie 
 - [Beschaffung von EV-Autoteilen aus China: Compliance, Versand und Montage](https://pepveri.com/de/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/) – die zusätzlichen Kosten für regulierte Fracht.
 - [Daten und Trends zum Export von Autoteilen aus China: Was Käufer wissen sollten (2026)](https://pepveri.com/de/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-export-data-trends/) – Kategorien und Klassifizierungskontext.
 - [Überprüfen Sie chinesische Autoteilelieferanten vor Großbestellungen](https://pepveri.com/de/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) – bestätigen Sie, wer an wen verkauft, bevor Sie den Wert angeben.
-- [Warum mit einem China Auto Parts Sourcing Agent zusammenarbeiten](https://pepveri.com/de/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) – wenn sich die Hilfe vor Ort bezahlt macht.
+- [Warum mit einem Autoteile-Beschaffungsagenten in China zusammenarbeiten](https://pepveri.com/de/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) – wenn sich die Hilfe vor Ort bezahlt macht.
 - [Häufige Risiken bei der Beschaffung von Autoteilen aus chinesischen Märkten](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/) – andere Kosten, die nach dem Angebot erscheinen.
 - [China-Beschaffungskanäle für Autoteile im Vergleich](https://pepveri.com/de/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-sourcing-channels/) – wie jeder Kanal einen Preis strukturiert.
 - [Workflow für Produktentwicklung und Anpassung von Autoteilen](https://pepveri.com/de/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/) – die Kosten vor der ersten Lieferung.

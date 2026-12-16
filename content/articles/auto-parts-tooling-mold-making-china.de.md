@@ -1,7 +1,7 @@
 ---
-title: "Werkzeug- und Formenbau für Autoteile in China: Risiken, Durchlaufzeit und Eigentum"
-description: "Wem gehört die Form, die Sie in China bezahlt haben? Echte Werkzeugvorlaufzeiten, Eigentumsklauseln, Zahlungsfallen und wie man Werkzeuggeiselsituationen vermeidet."
-lead: "Wem gehört die Form, die Sie in China bezahlt haben? Echte Werkzeugvorlaufzeiten, Eigentumsklauseln, Zahlungsfallen und wie man Werkzeuggeiselsituationen vermeidet."
+title: "Werkzeug- und Formenbau Autoteile China"
+description: "Werkzeug- und Formenbau für Autoteile in China: Vorlaufzeit, Eigentumsklauseln, Zahlungsfallen und wie Sie Werkzeuggeiselsituationen vermeiden."
+lead: "Wem die Form gehört, entscheidet über Ihre Lieferfähigkeit – nicht der Preis."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Beschaffungsentscheidungen"
@@ -64,11 +64,11 @@ Weitere Informationen zur Überprüfung eines Lieferanten vor der Zahlung finden
 
 Der Marktstandard ist eine stufenweise Freigabe, die an physische Beweise gebunden ist.
 
-| Estrutura | quando pagas | Apalancamento do comprador | onde cabe |
+| Struktur | Zahlungszeitpunkt | Verhandlungsmacht des Käufers | Einsatzbereich |
 |---|---|---|---|
-| até 50/30/20 | Depósito/mostras T1/mostra dorada mais piloto | Alt | Personalisierte Ferramentas, meistens in zwei Fällen |
-| até 40/30/30 | Pedido / Tests T1 / Endgültige Genehmigung | Médio | Gewöhnliche Kaufleute aus der Vergangenheit. |
-| 100 % por adelantado | Auf Bestellung | Ninguno | Vermeiden Sie personalisierte Trabalhos |
+| 50/30/20 nach Meilensteinen | Anzahlung / T1-Muster / Goldmuster plus Pilot | hoch | kundenspezifische Werkzeuge, die meisten Fälle |
+| 40/30/30 nach Meilensteinen | Bestellung / T1-Muster / Endabnahme | mittel | Wiederholungskäufer mit Historie |
+| 100 % im Voraus | bei Bestellung | keine | bei Sonderanfertigungen vermeiden |
 
 Verknüpfen Sie jede Phase mit einem Dokument, nicht mit einem Versprechen. Fordern Sie bei T1 einen Koordinatenmessgerätebericht an. Fordern Sie bei der Schlusszahlung ein unterschriebenes Abnahmeprotokoll an. Ein Lieferant, der dies begrüßt, ist an seriöse Käufer gewöhnt.
 
@@ -78,7 +78,7 @@ Ein amortisiertes Angebot sieht großzügig aus. Eine Fabrik sagt, sie werde die
 
 Erstens behält die Fabrik in der Regel das rechtliche Eigentum. Sie können das Werkzeug nicht bewegen, wenn der Stückpreis nach 50.000 Stück hoch bleibt. Ein polnischer Käufer fand dies heraus, nachdem sein Stückpreis für 70.000 Teile bei 4,10 US-Dollar lag. Der Schimmel war „frei“, also hatte er kein Vermögen, das er bewegen konnte.
 
-Zweitens wird bei freien Formen häufig billiger Weichstahl verwendet. Das „kostenlose“ Werkzeug eines Käufers starb bei 20.000 Schüssen. Ein gehärtetes Werkzeug hätte bei ungefähr den gleichen Stückkosten eine halbe Million Stück gekostet. Sehen Sie sich unseren [Sourcing Agent Value Guide](https://pepveri.com/de/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) an, um zu erfahren, wie ein Agent diese Kompromisse bepreist.
+Zweitens wird bei freien Formen häufig billiger Weichstahl verwendet. Das „kostenlose“ Werkzeug eines Käufers starb bei 20.000 Schüssen. Ein gehärtetes Werkzeug hätte bei ungefähr den gleichen Stückkosten eine halbe Million Stück gekostet. Sehen Sie sich unseren [Leitfaden zum Nutzen eines Beschaffungsagenten](https://pepveri.com/de/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) an, um zu erfahren, wie ein Agent diese Kompromisse bepreist.
 
 ## Werkzeugvorlaufzeit in China, aufgeschlüsselt nach Phasen
 
@@ -97,14 +97,14 @@ Planen Sie 10 bis 16 Wochen durchgehend ein.
 
 Der Werkzeugtyp ändert die Zahl stark.
 
-| Tipo de ferramenta | Mostra T1 | Kompletter Wanderweg | Uso típico |
+| Werkzeugtyp | T1-Muster | kompletter Werkzeugzyklus | typischer Einsatz |
 |---|---|---|---|
-| Aluminium-Prototyp | 7 bis 15 Tage | 3 bis 5 Semester | Regler zur Einstellung der Lautstärke |
-| Acero de uma só cávida | 4 bis 8 Semester | 6 bis 8 Semester | 10.000 bis 100.000 Peças |
-| Vielfältig oder vertraut | 5 bis 9 Semester | 8 bis 10 Semester | Mehr als 100.000 Stück |
-| Molde automotriz grande | 10 bis 14 Wochen | 10 bis 14 Wochen | Parachoques, Tableros |
-| Troquel Progressivo Simples | 4 bis 6 Semester | 4 bis 6 Semester | Unterstützt, Clips |
-| Troquel de transferência | 8 bis 12 Semester | 8 bis 12 Semester | Painéis de carroceria |
+| Aluminium-Prototyp | 7–15 Tage | 3–5 Wochen | Passungsprüfung, geringe Stückzahlen |
+| Stahl, eine Kavität | 4–8 Wochen | 6–8 Wochen | 10.000–100.000 Teile |
+| Mehrkavität oder Familienform | 5–9 Wochen | 8–10 Wochen | über 100.000 Teile |
+| große Kfz-Form | 10–14 Wochen | 10–14 Wochen | Stoßfänger, Armaturenbretter |
+| einfaches Folgewerkzeug | 4–6 Wochen | 4–6 Wochen | Halterungen, Clips |
+| Transferwerkzeug | 8–12 Wochen | 8–12 Wochen | Karosseriebleche |
 
 Drei Dinge verlängern den Zeitplan. Oberflächen der Klasse A müssen wiederholt von Hand nachbearbeitet werden. Gehärtete Stähle schneiden langsam und benötigen eine Wärmebehandlung. Und Ihre eigene Genehmigungsgeschwindigkeit zählt: Eine Woche, die beim Warten auf die Freigabe eines Musters verloren geht, ist eine Woche, die das Werk nicht zurückbekommt.
 
@@ -135,17 +135,17 @@ Wenn Ihr Teil mit einer Originalreferenz übereinstimmen muss, erklärt unser [O
 
 Bei der Stahlsorte verbirgt sich in der Regel ein niedriger Preis, der seine Einsparungen verbirgt. Passen Sie den Stahl an Ihr Volumen und Harz an.
 
-| Grau de aço | Dureza | vida esperada | uso comum | Impacto no tempo de entera |
+| Stahlgüte | Härte | erwartete Lebensdauer | typischer Einsatz | Auswirkung auf Lieferzeit |
 |---|---|---|---|---|
-| P20/718 Vormodell | 28–32 CDH | 100.000 bis 300.000 Disparos | Carcasas, Peças de Baixo-Volumen. | Base |
-| 718H/NAK80 | 30–40 HRC | 300.000 bis 500.000 Disparos | Peças Cosméticas de Alto Brilho | um pouco mais largo |
-| H13/8407 | 46–52 CDH | 500.000–1 Mio.+ Disparos | Troqueles de produktion, rellenos de nagelon. | +15–20 % |
-| S136 Edelstahl | 48–52 CDH | 500.000–1 Mio.+ Disparos | Ätzende Harze, Medikamente. | +15–20 % |
-| S50C höflich | Weniger als 25 HRC | Insgesamt 20.000 Exemplare | Moldes promocionais „gratuitos“ | Leben Sie schnell und kurz |
+| P20 / 718 vorgehärtet | 28–32 HRC | 100.000–300.000 Schüsse | Gehäuse, geringe Stückzahlen | Basis |
+| 718H / NAK80 | 30–40 HRC | 300.000–500.000 Schüsse | hochglänzende Kosmetikteile | etwas länger |
+| H13 / 8407 | 46–52 HRC | 500.000–1 Mio.+ Schüsse | Serienwerkzeuge, gefülltes Nylon | +15–20 % |
+| S136 Edelstahl | 48–52 HRC | 500.000–1 Mio.+ Schüsse | aggressive Kunstharze, Medizintechnik | +15–20 % |
+| S50C weich | unter 25 HRC | rund 20.000 Schüsse | „gratis"-Werbeformen | schnell, kurze Lebensdauer |
 
 ### Wie Lieferanten Stahl herabstufen, ohne zu lügen
 
-Ein Zitat kann eine Note benennen und dennoch etwas Weicheres liefern. Fordern Sie ein Mühlenzertifikat für die tatsächlichen Blöcke an. Fordern Sie einen Härtewert für die fertige Wendeschneidplatte an. Ordnen Sie die Lebensdauer des Ziels in Schüssen und nicht in Jahren an.
+Ein Angebot kann eine Note benennen und dennoch etwas Weicheres liefern. Fordern Sie ein Mühlenzertifikat für die tatsächlichen Blöcke an. Fordern Sie einen Härtewert für die fertige Wendeschneidplatte an. Ordnen Sie die Lebensdauer des Ziels in Schüssen und nicht in Jahren an.
 
 Ein Käufer aus Dubai spezifizierte H13 für ein glasfaserverstärktes Gehäuse. Das Werkzeug wurde korrekt angegeben, lief aber nach 30.000 Schüssen warm. Ein Härtetest ergab 34 HRC, nicht die 48, für die er bezahlt hatte. Der Lieferant tauschte die Beilagen aus, allerdings erst, nachdem die Vertragsklausel dies vorschrieb.
 
@@ -231,64 +231,55 @@ Führen Sie die Arbeit an Werkzeugen und Formenbau für Autoteile in China vor d
 <details>
 <summary><strong>1. Wem gehört eine in China hergestellte Spritzgussform?</strong></summary>
 
-Der Käufer, aber nur, wenn in einem von der Firma, die die Form besitzt, unterzeichneten Werkzeugvertrag den Käufer als Eigentümer nennt und der Werkzeugpreis bezahlt wird. Gemäß Artikel 783 des chinesischen Zivilgesetzbuchs kann ein Formenbauer, dem eine Zahlung geschuldet ist, die fertige Form behalten, es sei denn, der Vertrag schließt dies aus. Setzen Sie die Klausel vor der ersten Einzahlung ein.
-
+Der Käufer, aber nur, wenn in einem von der Firma, die die Form besitzt, unterzeichneten Werkzeugvertrag den Käufer als Eigentümer nennt und der Werkzeugpreis bezahlt wird. Gemäß Artikel 783 des chinesischen Zivilgesetzbuchs kann ein Formenbauer, dem eine Zahlung geschuldet wird, die fertige Form behalten, es sei denn, der Vertrag schließt dies aus. Setzen Sie die Klausel vor der ersten Anzahlung ein.
 </details>
 
 <details>
 <summary><strong>2. Wie lange dauert die Werkzeugherstellung für Autoteile in China?</strong></summary>
 
-Planen Sie 10 bis 16 Wochen durchgehend ein. Das entspricht etwa einer Woche für Angebote, einer für die Bewertung, 6 bis 10 Wochen für die Erstellung des Werkzeugs, 1 bis 2 Wochen für Muster und Überarbeitungen und 1 bis 6 Wochen für den Versand. Aluminium-T1-Proben können innerhalb von 7 bis 15 Tagen eintreffen; eine Stahlform mit einer Kavität benötigt 4 bis 8 Wochen; einer großen Automobilform 10 bis 14 Wochen. Fügen Sie zwei Wochen hinzu, wenn Ihr Projekt auf das chinesische Neujahr fällt.
-
+Planen Sie 10 bis 16 Wochen von Anfang bis Ende ein. Das bedeutet etwa eine Woche für Angebote, eine für die Bewertung, 6 bis 10 Wochen für den Bau des Werkzeugs, 1 bis 2 Wochen für Muster und Überarbeitungen und 1 bis 6 Wochen für den Versand. Aluminium-T1-Muster können in 7 bis 15 Tagen eintreffen; eine Stahlform mit einer Kavität benötigt 4 bis 8 Wochen; eine große Automobilform 10 bis 14 Wochen. Fügen Sie zwei Wochen hinzu, wenn Ihr Projekt über das chinesische Neujahr hinausgeht.
 </details>
 
 <details>
 <summary><strong>3. Was ist eine T1-Probe und wie unterscheidet sie sich von T0?</strong></summary>
 
-T0 ist der werksinterne erste Versuch, der ohne Sie durchgeführt wird und häufig mit sichtbaren Einfallstellen und Graten auftritt. T1 ist die erste Probe, die im angegebenen Harz aufgenommen und mit einem Maßbericht an Sie gesendet wird. T2 ist ein Korrekturlauf, wenn T1 den Ausdruck verpasst. Unterschreiben Sie das goldene Muster erst nach T1- oder T2-Abmessungen und Funktionsdurchlauf.
-
+„T0 ist der werksinterne erste Versuch, der ohne Sie durchgeführt wird, oft mit sichtbaren Einfallstellen und Graten. T1 ist der erste Probeschuss im angegebenen Harz, der Ihnen mit einem Dimensionsbericht zugesandt wird.
 </details>
 
 <details>
 <summary><strong>4. Was ist eine Geiselnahme und wie vermeide ich sie?</strong></summary>
 
-Dies liegt vor, wenn ein Lieferant sich während eines Preis- oder Qualitätsstreits weigert, Ihre Form freizugeben. Verhindern Sie dies mit einer ausdrücklichen Eigentumsklausel, einem physischen Vermögenswertschild mit Ihrem Firmennamen, einem bedingungslosen Recht auf Entfernung innerhalb einer festgelegten Anzahl von Tagen und einer Kautionsklausel, die besagt, dass das Werk das Werkzeug nur für Ihre Bestellungen behält.
-
+Das liegt vor, wenn sich ein Lieferant während eines Preis- oder Qualitätsstreits weigert, Ihr Werkzeug freizugeben. Verhindern Sie dies mit einer ausdrücklichen Eigentumsklausel, einem physischen Vermögenswertschild mit Ihrem Firmennamen, einem bedingungslosen Recht auf Entfernung innerhalb einer festgelegten Anzahl von Tagen und einer Kautionsklausel, die besagt, dass das Werk das Werkzeug nur für Ihre Bestellungen behält.
 </details>
 
 <details>
-<summary><strong>5. Soll ich für die Werkzeugausstattung 100 % im Voraus bezahlen?</strong></summary>
+<summary><strong>5. Soll ich die Werkzeugausstattung zu 100 % im Voraus bezahlen?</strong></summary>
 
-Nein. Durch die vollständige Zahlung entfällt Ihr Einfluss bei der Probenahme. Eine übliche Struktur ist eine Anzahlung von 50 % auf die Werkzeugbestellung, 30 % auf genehmigte T1-Muster und 20 % nach dem Golden Sample und einem Pilotlauf. Binden Sie jede Zahlung an ein objektives Dokument wie einen CMM-Bericht und nicht an eine mündliche Zusage.
-
+Nein. Wenn Sie den vollen Betrag bezahlen, entfällt Ihr Einfluss bei der Bemusterung. Eine übliche Struktur besteht darin, 50 % Anzahlung auf die Werkzeugbestellung, 30 % auf genehmigte T1-Muster und 20 % nach dem Golden Sample und einem Pilotlauf zu leisten. Binden Sie jede Zahlung an ein objektives Dokument wie einen CMM-Bericht und nicht an eine mündliche Zusage.
 </details>
 
 <details>
 <summary><strong>6. Ist kostenloses Tooling jemals ein gutes Geschäft?</strong></summary>
 
-Manchmal, aber lesen Sie das Kleingedruckte. Bei einem amortisierten System behält die Fabrik in der Regel das rechtliche Eigentum und verteilt die Kosten für die Formen auf ein festgelegtes Volumen, beispielsweise 50.000 Stück. Wenn der Stückpreis nach diesem Volumen hoch bleibt oder Sie die Form verschieben möchten, haben Sie nur einen geringen Einfluss. Freie Formen werden oft auch aus weichem Stahl gebaut und haben eine viel kürzere Lebensdauer.
-
+Manchmal, aber lesen Sie das Kleingedruckte. Bei einem amortisierten System behält die Fabrik in der Regel das rechtliche Eigentum und verteilt die Formkosten auf ein festgelegtes Volumen, beispielsweise 50.000 Stück. Wenn der Stückpreis nach diesem Volumen hoch bleibt oder Sie die Form bewegen möchten, haben Sie nur wenig Einfluss. Kostenlose Formen werden oft auch aus weichem Stahl mit einer viel kürzeren Lebensdauer gebaut.
 </details>
 
 <details>
-<summary><strong>7. Welche Stahlsorte sollte meine Autoteileform verwenden?</strong></summary>
+<summary><strong>7. Welche Stahlsorte sollte ich für meine Autoteile-Form verwenden?</strong></summary>
 
-Passen Sie Stahl an Volumen und Harz an. P20 oder 718 eignen sich für etwa 100.000 bis 300.000 Aufnahmen; 718H oder NAK80 eignet sich für 300.000 bis 500.000; gehärtetes S136 oder H13 eignet sich für 500.000 bis 1.000.000 oder mehr. Fordern Sie das Werkszertifikat und einen Härtewert an, da die Güteklasse im Angebot kein Beweis für den Stahl im Block ist.
-
+Passen Sie Stahl an Volumen und Harz an. P20 oder 718 eignet sich für etwa 100.000 bis 300.000 Schüsse; 718H oder NAK80 eignet sich für 300.000 bis 500.000; gehärtetes S136 oder H13 eignet sich für 500.000 bis 1.000.000 oder mehr. Fordern Sie das Werkszertifikat und einen Härtewert an, da der Grad im Angebot angegeben ist.“ ist kein Beweis für den Stahl im Block.
 </details>
 
 <details>
 <summary><strong>8. Kann ich meine Form an eine andere Fabrik versenden?</strong></summary>
 
-Ja. Schimmelpilze werden unter HS 8480.71 deklariert und Massivholzkisten benötigen eine ISPM 15-Behandlung. Senden Sie die Konstruktionsdateien, Stahlzertifikate, Heißkanaldokumente, Kühlpläne, Ersatzteile, den endgültigen Maßbericht und genehmigte Muster mit dem Tool. Ihr neuer Spritzgießer wird seinen eigenen ersten Versuch mit diesen Referenzen durchführen.
-
+Ja. Formen werden unter HS 8480.71 deklariert und Massivholzkisten benötigen eine ISPM 15-Behandlung. Senden Sie die Konstruktionsdateien, Stahlzertifikate, Heißkanaldokumente, Kühllayout, Ersatzteile, endgültigen Maßbericht und genehmigte Muster mit dem Werkzeug. Ihr neuer Former wird seinen ersten eigenen Versuch anhand dieser Referenzen durchführen.
 </details>
 
 <details>
 <summary><strong>9. Was sollte ich vor der ersten Werkzeugzahlung prüfen?</strong></summary>
 
-Eine unterzeichnete Werkzeugvereinbarung des Unternehmens, das die Form tatsächlich besitzt, seine Geschäftslizenz, die in der Bestellung aufgeführte Stahlsorte und Anzahl der Hohlräume, ein genehmigtes DFM und eine Füllsimulation sowie ein klares Typenschild und einen Anlagennummernplan. Wenn sich der Lieferant einem dieser Punkte widersetzt, betrachten Sie dies als Warnsignal.
-
+Eine unterzeichnete Werkzeugvereinbarung von dem Unternehmen, das tatsächlich über die Form verfügt, seine Geschäftslizenz, die in der Bestellung aufgeführte Stahlsorte und Hohlraumanzahl, ein genehmigtes DFM und eine Füllsimulation sowie ein klares Typenschild und einen Anlagennummernplan. Wenn sich der Lieferant einem dieser Punkte widersetzt, betrachten Sie dies als Warnsignal.
 </details>
 
 ## Verwandte Ressourcen
@@ -305,7 +296,7 @@ Eine unterzeichnete Werkzeugvereinbarung des Unternehmens, das die Form tatsäch
 - [Autoteilelieferanten vor Großbestellungen überprüfen](https://pepveri.com/de/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) – Schecks vor der ersten Einzahlung.
 - [Risiken bei der Beschaffung von Autoteilen und wie ein Agent sie reduziert](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/) – die umfassendere Risikogruppe.
 - [Warum mit einem Sourcing-Agenten zusammenarbeiten](https://pepveri.com/de/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) – was ein Agent bei Werkzeugentscheidungen spart.
-- [Besuchen Sie China Auto Parts Markets and Factories](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) – bestätigen Sie, wo sich Ihr Werkzeug befindet.
+- [Besuchen Sie chinesische Autoteilemärkte und Fabriken](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) – bestätigen Sie, wo sich Ihr Werkzeug befindet.
 - [Fabrikkapazitätsprüfung für Autoteile](https://pepveri.com/de/resources/sourcing-considerations/supplier-verification-factory-audit/factory-capacity-audit-auto-parts/) – Überprüfen Sie, ob die Linie mit der Geschwindigkeit laufen kann.
 - [Genehmigte Lieferantenlistenstrategie](https://pepveri.com/de/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/) – Kontrolldatensätze nach der Bewegung eines Werkzeugs.
 - [Was ist eine OE-Teilenummer und wie wird sie verwendet?](https://pepveri.com/de/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-part-number-sourcing-auto-parts-china/) – Schreiben Sie die Referenz in Ihre Werkzeuganfrage.

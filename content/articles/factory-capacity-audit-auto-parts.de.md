@@ -1,7 +1,7 @@
 ---
-title: "Kapazitätsaudit der Autoteilefabrik: Kann Ihr Lieferant Ihr Volumen liefern?"
-description: "Überprüfen Sie die tatsächliche Produktionskapazität eines Lieferanten, bevor Sie eine Verpflichtung eingehen. Erfahren Sie mehr über die drei Kapazitätsebenen, wie Sie den Engpass, die OEE und die zugesagte Kapazität finden und wie Sie den Testlauf beweisen."
-lead: "Überprüfen Sie die tatsächliche Produktionskapazität eines Lieferanten, bevor Sie eine Verpflichtung eingehen. Erfahren Sie mehr über die drei Kapazitätsebenen, wie Sie den Engpass, die OEE und die zugesagte Kapazität finden und wie Sie den Testlauf beweisen."
+title: "Kapazitätsaudit Autoteile Fabrik in China"
+description: "Kapazitätsaudit einer Autoteilefabrik in China: drei Kapazitätsebenen, Engpass, OEE und Testlauf – bevor Sie eine Menge zusagen."
+lead: "Eine Fabrik kann klein oder groß sein. Ob sie Ihre Menge liefert, sagt erst das Audit."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Beschaffungsentscheidungen"
@@ -46,11 +46,11 @@ Dies ist die erste Regel einer Fabrikkapazitätsprüfung. Verweigern Sie jedes M
 
 Lieferanten lügen selten absichtlich. Sie geben eine theoretische Zahl an und überlassen diese dem Käufer als Versprechen. Bei einer Fabrikkapazitätsprüfung geht es hauptsächlich darum, zu unterscheiden, was eine Produktionslinie leisten könnte und was sie für Sie tun wird. Trennen Sie drei Schichten und die Verwirrung verschwindet.
 
-| Kap | o que significa | eis que ignora |
+| Ebene | was sie bedeutet | was sie ignoriert |
 |---|---|---|
-| Theoretisch | Maximale Produktion bei idealer Geschwindigkeit, in jedem Fall | Puesta en marcha, averías, desguaces, wendet sich. |
-| Praktisch | Die Produktion erfolgt unter normalen Bedingungen | Sein Qualifikationsniveau ist gering |
-| Efetivo (gültig) | Boas peças são realmente produzidas depois de perdidas. | Nada: Das ist eine echte Nummer. |
+| theoretisch | maximale Leistung bei idealer Geschwindigkeit, ohne Pause | Rüstzeiten, Ausfälle, Ausschuss, Schichten |
+| praktisch | nachhaltige Leistung unter normalen Bedingungen | Ihr Qualitätsniveau, geteilte Anlagen |
+| effektiv (validiert) | tatsächlich produzierte gute Teile nach Verlusten | nichts – das ist die reale Zahl |
 
 Die Zahl, auf die es ankommt, ist die effektive Gutteilausbeute. Eine Presse, die für 40 Hübe pro Minute ausgelegt ist, kann weitaus weniger akzeptierte Teile liefern, wenn man Spulenwechsel, Werkzeugwartung und Nacharbeit berücksichtigt. Eine Broschüre zeigt die erste Schicht. Ihr Liefertermin hängt vom dritten ab. Planen Sie bei der Markteinführung nie eine Zahl, die der Lieferant nicht Zeile für Zeile erklären kann.
 
@@ -124,7 +124,7 @@ Es können lediglich Dokumente bereitgestellt werden. Verwenden Sie mehrere unab
 
 Ein Einkäufer in Dubai überprüfte die Stromrechnungen und Rohstofflieferungen eines Automobilzulieferers. Beide wiesen auf etwa die Hälfte der behaupteten Leistung hin. Er teilte die Bestellung auf zwei Werke auf, anstatt sich nur auf eines zu verlassen. Die Vorlaufzeit hielt sich in einem geschäftigen Quartal. Dies ist die Art von Ergebnis, die bei einer Fabrikkapazitätsprüfung nur in Papierform nicht möglich ist, da jedes vom Lieferanten gesendete Dokument mit der Aussage übereinstimmte.
 
-Nichts davon beweist allein die Fähigkeit. Zusammen ergeben sie ein Bild. Wenn das Bild nicht mit dem Zitat übereinstimmt, glauben Sie dem Bild. Unser [Remote-Audit-Leitfaden](https://pepveri.com/de/resources/sourcing-considerations/supplier-verification-factory-audit/virtual-factory-audit-auto-parts/) zeigt, wie man einen Großteil davon ohne Flug sammeln kann.
+Nichts davon beweist allein die Fähigkeit. Zusammen ergeben sie ein Bild. Wenn das Bild nicht mit dem Angebot übereinstimmt, glauben Sie dem Bild. Unser [Remote-Audit-Leitfaden](https://pepveri.com/de/resources/sourcing-considerations/supplier-verification-factory-audit/virtual-factory-audit-auto-parts/) zeigt, wie man einen Großteil davon ohne Flug sammeln kann.
 
 ## Beweisen Sie es mit einem Probelauf
 
@@ -161,84 +161,66 @@ Ein europäischer Importeur gab eine erste Bestellung über 30.000 Stück bei ei
 ## Häufig gestellte Fragen
 
 **1. Was ist ein Fabrikkapazitätsaudit?**
-
 <details>
 <summary>Antwort</summary>
 
-Es handelt sich um eine Prüfung, ob ein Lieferant tatsächlich Ihre Menge produzieren und termingerecht liefern kann. Eine Kapazitätsprüfung geht über die Broschürennummer hinaus. Es testet den Engpassschritt, die tatsächliche Zykluszeit, Schichtstunden, OEE, Ausschuss und wie viel Kapazität bereits für andere Kunden reserviert ist.
-
+Es handelt sich um eine Prüfung, ob ein Lieferant Ihr Volumen tatsächlich pünktlich produzieren und liefern kann. Bei einem Kapazitätsaudit wird über die Broschürennummer hinausgegangen. Es prüft den Engpassschritt, die tatsächliche Zykluszeit, Schichtstunden, OEE, Ausschuss und wie viel Kapazität bereits für andere Kunden reserviert ist.
 </details>
 
 **2. Was ist der Unterschied zwischen theoretischer und effektiver Kapazität?**
-
 <details>
 <summary>Antwort</summary>
 
-Bei der theoretischen Kapazität wird davon ausgegangen, dass die Linie ununterbrochen läuft, ohne Rüstzeiten, ohne Ausfälle und ohne Ausschuss. Durch die effektive Kapazität werden Umrüstungen, Wartung, Ausfallzeiten und Ausschussteile abgezogen. Die tatsächliche Gutteilenummer ist diejenige, die Ihren Liefertermin beeinflusst.
-
+Bei der theoretischen Kapazität wird davon ausgegangen, dass die Linie ununterbrochen läuft, ohne Einrichtung, ohne Ausfälle und ohne Ausschuss. Bei der effektiven Kapazität werden Umrüstungen, Wartungsarbeiten, Ausfallzeiten und Ausschussteile abgezogen. Die tatsächliche Gutteilenummer ist diejenige, die Ihren Liefertermin beeinflusst.
 </details>
 
 **3. Wie finde ich den Engpass in einer Fabrik?**
-
 <details>
 <summary>Antwort</summary>
 
-Gehen Sie den Prozess durch und finden Sie heraus, wo sich die laufende Arbeit häuft. Ein Werk verfügt möglicherweise über zehn schnelle Montagelinien und einen kleinen Aushärteofen. Der Ofen stellt die tatsächliche Leistung ein. Berechnen Sie die Kapazität an jeder Station und verwenden Sie den niedrigsten Wert, nicht die Summe aller Maschinen.
-
+Gehen Sie durch den Prozess und finden Sie heraus, wo sich die laufende Arbeit stapelt. Ein Werk verfügt möglicherweise über zehn schnelle Montagelinien und einen kleinen Aushärtungsofen. Der Ofen legt die tatsächliche Leistung fest. Berechnen Sie die Kapazität an jeder Station und verwenden Sie den niedrigsten Wert, nicht die Summe aller Maschinen.
 </details>
 
 **4. Was ist OEE und warum ist es für die Kapazität wichtig?**
-
 <details>
 <summary>Antwort</summary>
 
-OEE steht für Overall Equipment Effectiveness. Es vervielfacht Verfügbarkeit, Leistung und Qualität. Es wandelt die auf dem Typenschild angegebene Geschwindigkeit einer Maschine in die guten Teile um, die eine Linie tatsächlich produziert. Eine Fabrik, die ihre volle Kapazität angibt, aber mit 60 Prozent OEE arbeitet, kann die Broschürennummer nicht liefern.
-
+OEE steht für Overall Equipment Effectiveness. Es vervielfacht Verfügbarkeit, Leistung und Qualität. Es wandelt die auf dem Typenschild angegebene Geschwindigkeit einer Maschine in die guten Teile um, die eine Linie tatsächlich produziert. Eine Fabrik, die ihre volle Kapazität angibt, aber mit 60 Prozent OEE läuft, kann die Broschürenzahl nicht liefern.
 </details>
 
 **5. Was ist Commited Capacity?**
-
 <details>
 <summary>Antwort</summary>
 
-Dabei handelt es sich um den Anteil der Leistung, der anderen Kunden bereits zugesagt wurde. Eine Anlage mit 100.000 Einheiten monatlicher Kapazität und 95.000 festgeschriebenen Einheiten hat nur 5.000 für Sie. Fragen Sie nach dem Produktionsplan oder dem Rückstand. Die Gesamtkapazität bedeutet wenig ohne verfügbare Kapazität.
-
+Es handelt sich um den Anteil der Produktion, der bereits anderen Kunden zugesagt wurde. Eine Anlage mit 100.000 Einheiten monatlicher Kapazität und 95.000 zugesagten Einheiten hat nur 5.000 für Sie. Fragen Sie nach dem Produktionsplan oder dem Rückstand. Die Gesamtkapazität bedeutet wenig ohne verfügbare Kapazität.
 </details>
 
 **6. Wie kann eine Probebestellung die Kapazität überprüfen?**
-
 <details>
 <summary>Antwort</summary>
 
-Ein bezahlter Pilotlauf von 500 bis 1.000 Teilen zeigt die tatsächliche Zykluszeit, Ausschussrate und Betriebszeit. Messen Sie die guten Stücke an den versprochenen Tagen. Ein Lieferant, der eine kleine Testversion ablehnt, sagt Ihnen, dass der Anspruch nicht aufrechterhalten werden kann.
-
+Ein bezahlter Pilotlauf von 500 bis 1.000 Teilen zeigt die tatsächliche Zykluszeit, Ausschussrate und Betriebszeit. Messen Sie die guten Teile anhand der versprochenen Tage. Ein Lieferant, der einen kleinen Testlauf ablehnt, sagt Ihnen, dass die Behauptung nicht haltbar ist.
 </details>
 
 **7. Können Stromrechnungen die Kapazität einer Fabrik belegen?**
-
 <details>
 <summary>Antwort</summary>
 
-Sie sind ein nützlicher Hinweis. Eine Anlage, die behauptet, rund um die Uhr zu produzieren, aber niedrige Stromrechnungen aufweist, liegt weit unter ihren Ansprüchen. Kombinieren Sie Versorgungsunterlagen mit Rohstoffbelegen, Versandprotokollen und dem Live-Plan. Kein einzelnes Dokument allein belegt die Leistungsfähigkeit.
-
+Sie sind ein nützlicher Hinweis. Eine Anlage, die behauptet, rund um die Uhr zu produzieren, aber niedrige Stromrechnungen aufweist, liegt weit unter ihren Ansprüchen. Kombinieren Sie Versorgungsunterlagen mit Rohmaterialbelegen, Versandprotokollen und dem Live-Plan. Kein einzelnes Dokument allein belegt die Kapazität.
 </details>
 
 **8. Auf welche Auslastung sollte ich bei einem Lieferanten achten?**
-
 <details>
 <summary>Antwort</summary>
 
-Viele Käufer bevorzugen etwa 70 bis 85 Prozent. Das lässt Spielraum für Ihre Bestellung und für einen schlechten Tag. Ein Lieferant, der nahezu 100 Prozent erreicht, hat keinen Puffer, sodass eine kleine Verzögerung oder eine Eilbestellung von jemand anderem Ihre Lieferung verzögern wird. Betrachten Sie den Bereich als Leitfaden.
-
+Viele Käufer bevorzugen etwa 70 bis 85 Prozent. Das lässt Spielraum für Ihre Bestellung und für einen schlechten Tag. Ein Lieferant mit nahezu 100 Prozent hat keinen Puffer, sodass eine kleine Verzögerung oder eine Eilbestellung von jemand anderem Ihre Lieferung verzögern wird. Betrachten Sie die Spanne als Richtschnur.
 </details>
 
 **9. Welche Warnsignale zeigen, dass eine Kapazitätsbehauptung gefälscht ist?**
-
 <details>
 <summary>Antwort</summary>
 
-Die gleiche Nummer für jedes Produkt, ein Angebot, das ohne Überprüfung des Zeitplans angenommen wird, keine Aufschlüsselung der Schichten oder Zykluszeiten, stillstehende Maschinen ohne Erklärung, die Weigerung, den Rückstand anzuzeigen, und eine Fabrik, die kein Pilotprojekt durchführt. Alle zwei sollten die Bestellung stoppen.
-
+Die gleiche Nummer für jedes Produkt, ein Angebot, das ohne Überprüfung des Zeitplans angenommen wurde, keine Aufteilung der Schichten oder Zykluszeiten, stillstehende Maschinen ohne Erklärung, die Weigerung, den Rückstand anzuzeigen, und eine Fabrik, die kein Pilotprojekt durchführt. Alle zwei sollten den Auftrag stoppen.
 </details>
 
 ## Verwandte Ressourcen
@@ -254,7 +236,7 @@ Die gleiche Nummer für jedes Produkt, ein Angebot, das ohne Überprüfung des Z
 - [Ranking und Management von Autoteilelieferanten nach dem Audit: AVL-Strategie](https://pepveri.com/de/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/) – Tragen Sie die Kapazität in die Scorecard ein.
 
 - [Virtuelles Werksaudit für Autoteile](https://pepveri.com/de/resources/sourcing-considerations/supplier-verification-factory-audit/virtual-factory-audit-auto-parts/) – Überprüfen Sie die Website und die Dokumente per Video.
-- [So besuchen Sie China Auto Parts Markets & Factories](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) – das Vor-Ort-Audit, einschließlich des Rückverfolgbarkeitstests.
+- [So besuchen Sie chinesische Autoteilemärkte und Fabriken](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) – das Vor-Ort-Audit, einschließlich des Rückverfolgbarkeitstests.
 - [So überprüfen Sie chinesische Autoteilelieferanten vor Großbestellungen](https://pepveri.com/de/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) – die Dokumentebene.
 - [So finden Sie zuverlässige Autoteilelieferanten in China](https://pepveri.com/de/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/find-reliable-auto-parts-suppliers/) – Erstellen Sie eine Auswahlliste, bevor Sie die Kapazität prüfen.
 - [Beschaffung von Aftermarket-Autoteilen: Qualitätsstufen und Fehler](https://pepveri.com/de/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/) – Ordnen Sie die Lieferantenqualität dem Teil zu.

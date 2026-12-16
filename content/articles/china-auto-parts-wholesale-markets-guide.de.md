@@ -1,7 +1,7 @@
 ---
-title: "Leitfaden zu den Großhandelsmärkten für Autoteile in China: Welcher Markt Ihren Beschaffungsanforderungen entspricht?"
-description: "Ein Einkaufsführer für chinesische Großhandelsmärkte für Autoteile. Welche Märkte es noch gibt, was jeder verkauft und wie man gebrauchte Teile, gemischte SKUs und EV-Komponenten kauft, ohne eine Reise zu verschwenden."
-lead: "Ein Einkaufsführer für chinesische Großhandelsmärkte für Autoteile. Welche Märkte es noch gibt, was jeder verkauft und wie man gebrauchte Teile, gemischte SKUs und EV-Komponenten kauft, ohne eine Reise zu verschwenden."
+title: "Großhandelsmärkte für Autoteile China: Leitfaden"
+description: "Großhandelsmärkte für Autoteile in China: welche Märkte offen sind, was jeder verkauft und wie Sie gemischte SKUs und EV-Teile ohne Fehlgriff kaufen."
+lead: "Alte Listen chinesischer Großhandelsmärkte vermischen offene und geschlossene Märkte."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Grundlagen der Beschaffung von Autoteilen in China"
@@ -80,7 +80,7 @@ Hier schlagen die chinesischen Großhandelsmärkte für Autoteile die Fabriken. 
 
 Es dominieren Verschleißteile: Filter, Bremsbeläge, Riemen, Glühbirnen, Scheibenwischer. Die Mindestbestellmenge ist niedrig, da der Lagerbestand bereits vorhanden ist. Fragen Sie, wie sich der Preis bei 50, 100 und 500 Stück verändert. Volumenstufen verschieben die Zahl mehr, als es das Feilschen jemals tun wird.
 
-Ein Besitzer einer Reparaturkette aus Dubai ging einmal einen Morgen lang durch ein Gebäude in Guangzhou. Er sammelte elf Zitate. Er wählte drei Lieferanten aus und verschiffte einen Container. Das ist der Markt von seiner besten Seite.
+Ein Besitzer einer Reparaturkette aus Dubai ging einmal einen Morgen lang durch ein Gebäude in Guangzhou. Er sammelte elf Angebote. Er wählte drei Lieferanten aus und verschiffte einen Container. Das ist der Markt von seiner besten Seite.
 
 ### Nutzfahrzeuge und schwere Teile
 
@@ -205,7 +205,6 @@ Unsere [Übersicht über Industriecluster für Autoteile in China](https://pepve
 ## Häufig gestellte Fragen
 
 **1. Sind Chinas Autoteilemärkte noch geöffnet?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -213,7 +212,6 @@ Viele sind es, aber einige berühmte haben geschlossen. Chen Tian in Guangzhou w
 </details>
 
 **2. Welches ist der größte Autoteilemarkt in China?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -221,7 +219,6 @@ Der Markt ist auf mehrere Hubs und nicht auf einen Standort verteilt. Guangzhou,
 </details>
 
 **3. Was ist ein Demontageteilemarkt?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -229,7 +226,6 @@ Es verkauft gebrauchte Teile aus Schrott- oder Unfallfahrzeugen. Die Preise betr
 </details>
 
 **4. Kann ich auf diesen Märkten kleine Mengen kaufen?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -237,7 +233,6 @@ Ja. Stände akzeptieren oft Einzelstücke oder kleine Partien, da sie Vorräte h
 </details>
 
 **5. Wie stelle ich sicher, dass ein Teil zu meinem Fahrzeug passt?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -245,7 +240,6 @@ Bringen Sie die Fahrgestellnummer und klare Fotos des alten Teils mit. Passen Si
 </details>
 
 **6. Sind Autoteilemärkte gut für EV-Teile?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -253,7 +247,6 @@ Weniger als bei Benzinteilen. EV-Komponenten benötigen Hochspannungssicherheit,
 </details>
 
 **7. Warum schließen einige Märkte?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -261,7 +254,6 @@ Der Grundstückswert ist der Hauptgrund. Ein Teilemarkt kann weniger als 50 CNY 
 </details>
 
 **8. Wie versende ich Teile, die ich in mehreren Märkten gekauft habe?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -294,7 +286,7 @@ Verwenden Sie zum Konsolidieren einen Forwarder. Markieren Sie jeden Karton, fra
 - [Übersicht über die Industriecluster für Autoteile in China](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-industrial-clusters/) – die vollständige Landeskarte.
 - [Autoteilegroßhandelsmärkte in Guangzhou](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangzhou-wholesale-auto-parts-markets/) – eine dreitägige Einkaufsroute.
 - [Autoteilezentren in Guangdong](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangdong-auto-parts-hubs/) – Guangzhou, Foshan und Shenzhen.
-- [Wenzhou & Rui'an Aftermarket-Cluster](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) – Verschleißteile im großen Maßstab.
+- [Wenzhou & Rui’an Aftermarket-Cluster](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) – Verschleißteile im großen Maßstab.
 - [Changzhou-Karosserieteile und Crash-Teile](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/changzhou-auto-parts-hub/) – Karosserieteile in Erstausrüsterqualität.
 - [Formenbeschaffung in Ningbo und Yuyao](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/ningbo-yuyao-mold-sourcing/) – die Werkzeugroute.
 - [Taizhou Autoteile-Cluster](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/taizhou-auto-parts-cluster/) – Motoren und Motorräder.

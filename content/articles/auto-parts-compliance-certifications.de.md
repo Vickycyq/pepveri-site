@@ -1,7 +1,7 @@
 ---
-title: "Leitfaden zur Einhaltung von Autoteilen: IATF 16949, ECE, CCC und Importregeln"
-description: "Ein Leitfaden für Käufer zur Einhaltung von Autoteilen: IATF 16949, ISO 9001, ECE R90, E-Prüfzeichen, CCC und DOT. Erfahren Sie, welches Zertifikat zu welchem ​​Markt passt."
-lead: "Ein Leitfaden für Käufer zur Einhaltung von Autoteilen: IATF 16949, ISO 9001, ECE R90, E-Prüfzeichen, CCC und DOT. Erfahren Sie, welches Zertifikat zu welchem ​​Markt passt."
+title: "Autoteile Zertifizierungen: IATF 16949 und ECE R90"
+description: "Autoteile Zertifizierungen in China: IATF 16949, ISO 9001, ECE R90, E-Prüfzeichen, CCC und DOT – mit TÜV-Hinweisen für den EU-Markt."
+lead: "Ein Zertifikat an der Wand ist kein Nachweis für ein bestimmtes Teil."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Beschaffungsentscheidungen"
@@ -54,14 +54,14 @@ Stellen Sie stattdessen zwei separate Fragen. Welches Qualitätssystem gilt für
 
 ISO 9001 ist die allgemeine Qualitätsmanagementnorm. Jede Branche kann es halten. IATF 16949 ist die Automobilerweiterung: Sie erfordert ISO 9001 als Grundlage und fügt automobilspezifische Anforderungen rund um kundenspezifische Anforderungen, Produktsicherheit, Fehlermodusanalyse, Kontrollpläne, Wartung, Werkzeugverwaltung und Rückverfolgbarkeit hinzu.
 
-| | Norm ISO 9001 | IATF16949 |
+| | ISO 9001 | IATF 16949 |
 |---|---|---|
-| Alcance | Qualquer indústria | Wartungs- und Produktionskosten für Kraftfahrzeuge. |
-| Grundvoraussetzung | Ninguno | Die Norm ISO 9001 muss gültig sein. |
-| Historische Darstellung der Entwicklung | Nicht erforderlich | 12 Monate nach der Qualifizierung, oder eine Konformitätskarte vor kurzem |
-| Rundgang durch das Auditorium | 3 Jahre später Wache | 3 Jahre mehr jährliche Überwachung |
-| Expedido por | Qualquer organismo acreditado | Einige Zertifizierungsorganismen wurden von der IATF abgelehnt |
-| Kubiertas | Verwaltungssystem | Das System verfügt über mehr spezifische Anforderungen für die Automobilindustrie |
+| Geltungsbereich | beliebige Branche | Automobilproduktion und Service-Ersatzteile |
+| Grundanforderung | keine | ISO 9001 muss vorhanden sein |
+| Leistungshistorie | nicht erforderlich | 12 Monate Qualitätsdaten oder Konformitätsschreiben bei kürzerem Bestehen |
+| Auditzyklus | 3 Jahre plus Überwachung | 3 Jahre plus jährliche Überwachung |
+| Ausgestellt von | jeder akkreditierten Stelle | nur von der IATF beauftragte Zertifizierungsstellen |
+| Umfasst | Qualitätsmanagementsystem | System plus automobilspezifische Anforderungen |
 
 ### Die 12-Monats-Regel, die neue Fabriken zum Erliegen bringt
 
@@ -94,12 +94,12 @@ Dadurch erfahren Sie nicht, dass das Werk über freie Kapazitäten für Ihre Bes
 
 Die Produktgenehmigung ist marktspezifisch und hier passieren die meisten Fehler bei der Einhaltung der Autoteile-Konformität. Der gleiche Bremsbelag braucht unterschiedliche Nachweise in München, Detroit und Shanghai.
 
-| Mercado | Estrutura | Peças típicas cubiertas | Naturaleza |
+| Markt | Regelwerk | typische betroffene Teile | Art |
 |---|---|---|---|
-| Europäische Union | Vorschriften ECE von ONU, Marke E | Freiluftreibung (R90), Beleuchtung (R112, R148), Spiegel, Kristalle | Homologation des Typs durch einen Techniker |
-| Estados Unidos | FMVSS, Autozertifizierung | Beleuchtung, Freilicht, Neumatik, Videos, Asien. | Der zertifizierte Hersteller wurde von der Agentur abgeholt |
-| Porzellan | CCC | Sicherheitskristalle, Sicherheitsringe, Beleuchtung, Spiegel, Reposacabezas, Tacógrafos, Refletiva-Sinalisierung | Terceros-Zertifizierung, basierend auf dem Katalog |
-| Golfo, Russland, Brasilien | OSG, CAO, INMETRO | Erweiterte Fahrzeugkategorien | Regionale Homologation |
+| Europäische Union | UN-ECE-Vorschriften, E-Prüfzeichen | Bremsbeläge (R90), Beleuchtung (R112, R148), Spiegel, Glas | Typgenehmigung durch einen technischen Dienst |
+| USA | FMVSS, Selbstzertifizierung | Beleuchtung, Bremsen, Reifen, Verglasung, Sitze | Hersteller zertifiziert, Behörde überwacht |
+| China | CCC | Sicherheitsglas, Sicherheitsgurte, Beleuchtung, Spiegel, Kopfstützen, Tachografen, Reflexmarkierung | Zertifizierung durch Dritte, katalogbasiert |
+| Golfstaaten, Russland, Brasilien | GSO, EAC, INMETRO | breite Fahrzeugkategorien | regionale Typgenehmigung |
 
 ### Die Regel, die alles entscheidet
 
@@ -115,12 +115,12 @@ Diese beiden werden als Synonyme verwendet. Das sind sie nicht.
 
 **Ein E-Zeichen** ist eine Kennzeichnung gemäß der UN-Verordnung, die für ein Bauteil gilt. Beleuchtung ist neben Spiegeln, Glas und Sicherheitsgurten der übliche Fall. Das Zeichen trägt die Regulierungsnummer und das Land, das die Zulassung erteilt hat.
 
-| | CEPE R90 | Marca E (außerhalb der Vorschriften) |
+| | ECE R90 | E-Prüfzeichen (andere Vorschriften) |
 |---|---|---|
-| Bitte bewerben Sie sich a | Pastilhas und Forros de Freeo | Beleuchtung, Spiegel, Videos, Cinturões und viel mehr. |
-| Rota de otorgamiento | Testen Sie die technische Unterstützung bei Peça OE. | Homologation durch einen Teil einer nationalen Behörde |
-| Klassifizierung | Die Genehmigungsnummer lautet weder für das Produkt noch für die Verpackung. | Es gibt eine Nummer in einem Kreis, die jedoch reguliert wird. |
-| ¿Transferível zu anderen Teilen? | Nicht mit genehmigten Varianten verbunden | Não, ligado ao tipo homologado |
+| Gilt für | Bremsbeläge und Bremsbacken | Beleuchtung, Spiegel, Glas, Gurte und mehr |
+| Genehmigungsweg | Technischer Dienst prüft gegen das OE-Teil | Typgenehmigung durch eine nationale Behörde |
+| Kennzeichnung | Genehmigungsnummer auf Produkt oder Verpackung | E und eine Zahl im Kreis, plus Vorschriftsnummer |
+| Auf andere Teile übertragbar? | Nein, an die genehmigten Varianten gebunden | Nein, an den genehmigten Typ gebunden |
 
 ### Das Zertifikat, das echt ist, aber Ihren Teil nicht abdeckt
 
@@ -183,15 +183,15 @@ Die Rückverfolgbarkeit ist die übliche Lücke. Ein Zertifikat deckt einen Prod
 
 Arbeiten Sie die Spalten nach unten. Die rechte Spalte ist die einzige, die eine Diskussion beendet.
 
-| Parte e mercado | Bescheinigung für Solicitar | Dieses Dokument wurde tatsächlich von Ihnen getestet |
+| Teil und Markt | anzuforderndes Zertifikat | Dokument, das es tatsächlich belegt |
 |---|---|---|
-| Pastilhas de freio, UE | CEPE R90 | Die Anzahl der Genehmigungen, die als Varianten von Ihrem Hund angegeben sind, wird auf der Verpackung gedruckt |
-| Beleuchtung, UE | Marke E Baixo R112 oder R148 | Genehmigung durch die Nummer der Regulierungsbehörde und des Landes |
-| Beleuchtung oder Sicherheitsglas, China | CCC | Zertifiziert im CCC-Katalog, gültig ab 2027. |
-| Beleuchtung oder Neumatik, EE. UU. | Autozertifizierung FMVSS | Bitte informieren Sie sich, wenn Sie die Marke DOT oder AS benötigen |
-| Qualquer parte, qualquer mercado | ISO 9001 oder IATF 16949 | Eingetragen auf Basis der IATF-Daten, die für die lokale Herstellung zuständig sind |
-| Pieza nueva, qualquer mercado. | PPAP oder erster Hersteller | Bestellen Sie eine Firmenpräsentation mit weiteren Informationen. |
-| pedido wiederholen | Prozessauditorien | Letztes Jahr VDA 6.3 oder Auditoriumsbeziehung |
+| Bremsbeläge, EU | ECE R90 | Genehmigungsnummer mit Ihren Teilvarianten, auf der Verpackung gedruckt |
+| Beleuchtung, EU | E-Prüfzeichen nach R112 oder R148 | Genehmigung mit Vorschriftsnummer und erteilendem Land |
+| Beleuchtung oder Sicherheitsglas, China | CCC | Zertifikat im CCC-Katalog, gültig ab 2027 |
+| Beleuchtung oder Reifen, USA | FMVSS-Selbstzertifizierung | Prüfbericht plus erforderliche DOT- oder AS-Kennzeichnung |
+| beliebiges Teil, beliebiger Markt | ISO 9001 oder IATF 16949 | IATF-Datenbankeintrag mit dem Produktionsstandort |
+| neues Teil, beliebiger Markt | PPAP oder Erstmuster | unterzeichnete Vorlagenbestätigung plus Maßbericht |
+| Wiederholbestellung | Prozessaudit | aktueller VDA-6.3- oder Second-Party-Auditbericht |
 
 ### Fünf Fragen, mit denen die meisten Compliance-Argumente beendet werden
 
@@ -212,64 +212,55 @@ Bewahren Sie für jedes Teil einen Compliance-Ordner auf: Zertifikat, Genehmigun
 <details>
 <summary><strong>1. Was ist der Unterschied zwischen IATF 16949 und ISO 9001?</strong></summary>
 
-ISO 9001 ist ein allgemeiner Qualitätsmanagementstandard für jede Branche. IATF 16949 baut darauf mit automobilspezifischen Anforderungen auf. Weder zertifiziert ein Produkt; Beide beschreiben, wie eine Fabrik die Qualität verwaltet.
-
+ISO 9001 ist ein allgemeiner Qualitätsmanagementstandard für jede Branche. IATF 16949 baut darauf mit automobilspezifischen Anforderungen auf. Keiner von beiden zertifiziert ein Produkt; beide beschreiben, wie eine Fabrik die Qualität verwaltet.
 </details>
 
 <details>
 <summary><strong>2. Ist IATF 16949 für Aftermarket-Autoteile verpflichtend?</strong></summary>
 
-Normalerweise nicht. Für Tier-1-Zulieferer der Fahrzeughersteller ist dies effektiv erforderlich. Für reine Aftermarket-Teile ist dies freiwillig, obwohl einige Käufer dies verlangen. Kundenverträge und Lieferantenhandbücher entscheiden.
-
+Normalerweise nicht. Für Tier-1-Zulieferer von Fahrzeugherstellern ist es faktisch vorgeschrieben. Für reine Aftermarket-Teile ist es freiwillig, obwohl einige Käufer es verlangen. Kundenverträge und Lieferantenhandbücher entscheiden.
 </details>
 
 <details>
 <summary><strong>3. Bedeutet ein IATF 16949-Zertifikat, dass die Teile gut sind?</strong></summary>
 
-Nein. Das bedeutet, dass das Werk über ein dokumentiertes Qualitätssystem für die Automobilindustrie verfügt. Sie benötigen weiterhin Nachweise auf Produktebene, z. B. ECE R90 für Bremsbeläge, einen Maßbericht oder PPAP für ein bestimmtes Teil.
-
+Nein. Das bedeutet, dass das Werk über ein dokumentiertes Automobilqualitätssystem verfügt. Sie benötigen weiterhin Nachweise auf Produktebene, wie z. B. ECE R90 für Bremsbeläge, einen Maßbericht oder PPAP für ein bestimmtes Teil.
 </details>
 
 <details>
 <summary><strong>4. Wie verifiziere ich ein IATF 16949-Zertifikat?</strong></summary>
 
-Nutzen Sie die Gültigkeitsprüfung des IATF-Zertifikats, bestätigen Sie, dass die ausstellende Stelle einen Vertrag mit der IATF hat, und prüfen Sie, ob der Geltungsbereich den tatsächlichen Produktionsstandort abdeckt. Ein Zertifikat in einer Zentrale gilt nicht für das Werk einer anderen Stadt.
-
+Verwenden Sie die Gültigkeitsprüfung des IATF-Zertifikats, bestätigen Sie, dass die ausstellende Stelle einen Vertrag mit der IATF hat, und prüfen Sie, ob der Geltungsbereich den tatsächlichen Produktionsstandort abdeckt. Ein Zertifikat in einer Zentrale deckt nicht das Werk einer anderen Stadt ab.
 </details>
 
 <details>
 <summary><strong>5. Was ist ECE R90 und welche Teile benötigen es?</strong></summary>
 
-ECE R90 ist eine UN-Vorschrift für in Europa verkaufte Ersatzteile für Bremsreibungen. Bei den Tests wird die Leistung mit der des Originalteils verglichen, einschließlich Kälteleistung, Geschwindigkeitsempfindlichkeit, Verblassen und Erholung, Kompressibilität und Scherfestigkeit.
-
+ECE R90 ist eine UN-Vorschrift für in Europa verkaufte Ersatz-Bremsreibungsteile. Bei Tests wird die Leistung mit der des Originalteils verglichen, einschließlich Kälteleistung, Geschwindigkeitsempfindlichkeit, Fading und Erholung, Kompressibilität und Scherfestigkeit.
 </details>
 
 <details>
 <summary><strong>6. Was ist der Unterschied zwischen ECE R90 und E-Prüfzeichen?</strong></summary>
 
-R90 gilt für Bremsreibungsteile. Für andere Kategorien wie beispielsweise Beleuchtung gilt ein E-Prüfzeichen gemäß einer UN-Verordnung. Die Regulierungsnummer ist wichtig; Eine Note für eine Kategorie wird nicht auf eine andere übertragen.
-
+R90 gilt für Bremsreibungsteile. Ein E-Prüfzeichen gemäß einer UN-Verordnung gilt für andere Kategorien wie Beleuchtung. Die Verordnungsnummer ist wichtig; eine Markierung für eine Kategorie wird nicht auf eine andere übertragen.
 </details>
 
 <details>
 <summary><strong>7. Was hat sich mit der CCC-Zertifizierung im Jahr 2026 geändert?</strong></summary>
 
-Mit der SAMR-Ankündigung 57 wurden sieben Kfz-Teilekategorien von der Selbstdeklaration auf die Zertifizierung durch Dritte umgestellt. Die Antragstellung begann am 1. Juli 2026, die Umstellung muss bis zum 31. Dezember 2026 erfolgen und das Zertifikat und das Zeichen werden ab dem 1. Januar 2027 verpflichtend.
-
+Mit der SAMR-Ankündigung 57 wurden sieben Kfz-Teilekategorien von der Selbstdeklaration auf die Zertifizierung durch Dritte umgestellt. Die Anträge wurden am 1. Juli 2026 eröffnet, die Umstellung ist bis zum 31. Dezember 2026 fällig und das Zertifikat und das Zeichen werden am 1. Januar 2027 obligatorisch.
 </details>
 
 <details>
-<summary><strong>8. Benötigen Autoteile in den Vereinigten Staaten eine DOT-Zulassung?</strong></summary>
+<summary><strong>8. Benötigen Autoteile in den USA eine DOT-Zulassung?</strong></summary>
 
 In den USA wird im Allgemeinen die Selbstzertifizierung des Herstellers gemäß FMVSS anstelle eines Typgenehmigungssystems verwendet. Ein Teil mit einem E-Prüfzeichen ist in den USA nicht automatisch konform. Fragen Sie nach, nach welchem ​​Standard der Lieferant zertifiziert ist.
-
 </details>
 
 <details>
 <summary><strong>9. Welche Zertifizierungen sollte ich bei einer ersten Aftermarket-Bestellung anfordern?</strong></summary>
 
-Beginnen Sie mit den Marktregeln für den jeweiligen Teil. Fordern Sie IATF 16949 oder ISO 9001 als Systemsignal, das entsprechende Produktzertifikat für den Bestimmungsort und einen Musterprüfbericht an. Überprüfen Sie jedes Dokument vor der Zahlung.
-
+Beginnen Sie mit den Marktregeln für das spezifische Teil. Fordern Sie IATF 16949 oder ISO 9001 als Systemsignal, das entsprechende Produktzertifikat für den Bestimmungsort und einen Mustertestbericht an. Überprüfen Sie jedes Dokument vor der Zahlung.
 </details>
 
 ## Verwandte Ressourcen

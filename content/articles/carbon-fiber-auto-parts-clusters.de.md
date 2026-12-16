@@ -1,7 +1,7 @@
 ---
-title: "Industriecluster für Kohlefaser- und Verbundwerkstoff-Autoteile in China"
-description: "Chinas Kohlefaser-Autoteileindustrie besteht aus drei Schichten und nicht aus einem Markt. Erfahren Sie, welcher Cluster Rohfasern, Modifikationsteile und Strukturkomponenten herstellt – und wie man sie jeweils beschafft."
-lead: "Chinas Kohlefaser-Autoteileindustrie besteht aus drei Schichten und nicht aus einem Markt. Erfahren Sie, welcher Cluster Rohfasern, Modifikationsteile und Strukturkomponenten herstellt – und wie man sie jeweils beschafft."
+title: "Industriecluster für Kohlefaser-Autoteile in China"
+description: "Industriecluster für Kohlefaser-Autoteile in China: drei Schichten von Rohfaser über Modifikation bis Strukturbauteil – und wie Sie jeweils beschaffen."
+lead: "Chinas Kohlefaserbranche ist kein einzelner Markt, sondern drei Stufen."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Grundlagen der Beschaffung von Autoteilen in China"
@@ -183,7 +183,6 @@ Ein weiterer Trend ist es wert, beobachtet zu werden. Recycelte Kohlenstofffaser
 ## Häufig gestellte Fragen
 
 **1. Wo werden in China Autoteile aus Kohlefaser hergestellt?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -191,7 +190,6 @@ Unterschiedliche Schichten sitzen an unterschiedlichen Stellen. Modifikations- u
 </details>
 
 **2. Was ist der Unterschied zwischen Trockenkohle und Nasskohle?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -199,7 +197,6 @@ Dry Carbon verwendet in einem Autoklaven ausgehärtetes Prepreg-Tuch. Es ist lei
 </details>
 
 **3. Wie kann ich echtes Carbon von einem Fake-Look unterscheiden?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -207,7 +204,6 @@ Echter Carbon zeigt auf jeder Oberfläche, einschließlich Kanten und Rückseite
 </details>
 
 **4. Was bedeutet T700 in Kohlefaser?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -215,7 +211,6 @@ T700 ist eine Fasersorte, die die Zugfestigkeit angibt. Höhere Zahlen bedeuten 
 </details>
 
 **5. Wie hoch ist die Mindestbestellmenge für Kohlefaser-Autoteile?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -223,7 +218,6 @@ Lagerteile mit Erscheinungsbild aus Foshan-Fabriken können bei einem Stück beg
 </details>
 
 **6. Sind Kohlefaserteile aus China von guter Qualität?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -231,7 +225,6 @@ Die Qualität variiert je nach Prozess und Fabrik. Die Ausbeute an Kohlenstofffa
 </details>
 
 **7. Sind Kohlefaserteile für den Straßenverkehr zugelassen?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -239,7 +232,6 @@ Die Qualität variiert je nach Prozess und Fabrik. Die Ausbeute an Kohlenstofffa
 </details>
 
 **8. Warum sind chinesische Kohlefaserteile günstiger?**
-
 <details>
 <summary>Antwort</summary>
 

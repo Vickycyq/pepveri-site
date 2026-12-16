@@ -1,7 +1,7 @@
 ---
-title: "Chinas Beschaffungskanäle für Autoteile im Vergleich: Alibaba, 1688, Messen und lokale Märkte"
-description: "Alibaba, 1688, Messen oder lokale Märkte? Vergleichen Sie vier Beschaffungskanäle für Autoteile in China hinsichtlich Preis, Mindestbestellmenge, Käuferschutz und versteckten Kosten – und erfahren Sie, wie Sie diese kombinieren können."
-lead: "Alibaba, 1688, Messen oder lokale Märkte? Vergleichen Sie vier Beschaffungskanäle für Autoteile in China hinsichtlich Preis, Mindestbestellmenge, Käuferschutz und versteckten Kosten – und erfahren Sie, wie Sie diese kombinieren können."
+title: "Autoteile Beschaffungskanäle China im Vergleich"
+description: "Autoteile Beschaffungskanäle in China vergleichen: Alibaba, 1688, Messen und lokale Märkte nach Preis, Mindestmenge, Käuferschutz und Kosten."
+lead: "Vier Kanäle, vier Preisniveaus, vier Risiken. Die Kombination entscheidet über Ihren Gewinn."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Grundlagen der Beschaffung von Autoteilen in China"
@@ -126,12 +126,12 @@ Wenn ein Markt Ihr Hauptkanal ist, lesen Sie unseren [Leitfaden für Großmärkt
 
 Verwenden Sie diese Tabelle als Filter, nicht als Ranking. Die rechte Spalte hängt von Ihrer Bestellung ab, nicht von der Reputation des Kanals.
 
-| Kanal | Preço unitário típico | Mindestmenge | Schutz für den Käufer | Sprachgem | Exportação feita por | Melhor Abs |
+| Kanal | üblicher Stückpreis | typische MOQ | Käuferschutz | Sprache | Export abgewickelt von | am besten für |
 |---|---|---|---|---|---|---|
-| Alibaba | Basiszins +20–50 % | 1–50 (RTS), größtenteils nicht personalisiert | Kommerzielle Garantie auf unbezahlte Fahrräder | Englisch | Muitas vezes o fornecedor | Erste Schritte, personalisierte Spezifikationen, Ruhe |
-| 1688 | Menor preço interno | 1–2 para estoque, flexível | Arbitragem doméstica limitada | Chinesisch | Você, ein Agent oder Absender | Descoberta de custos, pedidos repetitidos, embalagem |
-| Feiras | Com base em cotação, sem desconto | Negociado kein Einheimischer | Nenhum, construída pessoalmente | Misto, interpretiert die Kommunikation | Acompanhamento do fornecedor | Peças complexas, neue Beziehungen mit Vorgesetzten |
-| Mercados locais | Médio, baseado em ações | 1 Peça und Acima | Nenhum | Chinesisch | Stimme | Dringende Peças, Peças Usadas, Pequenos Lotes Mistos |
+| Alibaba | Basis +20–50 % | 1–50 (RTS), höher bei Sonderanfertigung | Trade Assurance auf abgedeckten Bestellungen | Englisch | oft der Lieferant | Erstbestellungen, Sondervorgaben, Sicherheit |
+| 1688 | niedrigster Inlandspreis | 1–2 für Lager, flexibel | begrenzte Inland-Schiedsstellung | Chinesisch | Sie, ein Agent oder Spediteur | Preisfindung, Wiederholbestellungen, Verpackung |
+| Messen | angebotsbasiert, kein Rabatt | vor Ort verhandelt | keiner, Vertrauen persönlich aufgebaut | gemischt, Dolmetscher üblich | Lieferant folgt nach | komplexe Teile, neue Lieferantenbeziehungen |
+| lokale Märkte | mittel, lagerbasiert | ab 1 Stück | keiner | Chinesisch | Sie | dringende Teile, Gebrauchtteile, kleine Mischlose |
 
 Zwei Muster springen heraus. Alibaba und 1688 sind die gleichen Fabriken mit unterschiedlichen Verpackungen. Messen und lokale Märkte verkaufen etwas, was das Internet nicht verkaufen kann: physische Beweise. Ein Käufer, der das versteht, hört auf, darüber zu streiten, welcher Kanal „billiger“ ist, und beginnt, Kanäle den Aufgaben zuzuordnen.
 
@@ -152,13 +152,13 @@ Zölle verschlimmern dies auf nützliche Weise. Der Zoll wird auf den Rechnungsw
 
 Erfahrene Käufer entscheiden sich selten für einen dieser Kanäle. Sie führen eine Sequenz durch. Die Reihenfolge hängt von zwei Variablen ab: Wie weit die Reihenfolge fortgeschritten ist und wie viel Schaden ein Fehler verursachen würde.
 
-| Estágio/risco | Peças de baixo risco (Acabamentos, Embalagens, Acessórios) | Peças de alto risco (Freios, Airbags, Sicherheit) |
+| Phase / Risiko | geringrisikoteile (Verkleidung, Verpackung, Zubehör) | hochrisikoteile (Bremsen, Airbags, Sicherheit) |
 |---|---|---|
-| Descoberta | Pesquisa 1688 por número OE, varredura do mercado local | Von Alibaba bestätigte Gründe, Wiedervereinigungen von Handelsfeierlichkeiten |
-| Primeiro pedido | 1688 com Agente, Pequeno Lote Misto | Alibaba RTS oder Trade Assurance, eine Menge Kunden |
-| Validierung | Vergleichen Sie, was Sie brauchen, prüfen Sie einmal | Tests im Terceiro-Labor, Spezifikationen der Materialdokumentation |
-| Escala | Mova-SKUs wiederholen sich für 1688 und konsolidieren | Mantenha Trade Assurance oder eine lange Zeit geprüfte Fabrik |
-| Dringende Notwendigkeit | Lokaler Markt, teuer oder teuer | Der lokale Markt bietet echte Dokumentation |
+| Recherche | 1688-Suche nach OE-Nummer, lokaler Markt | Alibaba-Verified-Supplier, Messegespräche |
+| Erstbestellung | 1688 mit Agent, kleines Mischlos | Alibaba RTS oder Trade Assurance, eine Mustercharge |
+| Prüfung | drei Lieferanten vergleichen, einmal prüfen | Laborprüfung durch Dritte, dokumentierte Materialspezifikation |
+| Hochlauf | Wiederhol-SKUs auf 1688 verlagern, konsolidieren | Trade Assurance oder langjährig auditierte Fabrik behalten |
+| dringender Bedarf | lokaler Markt, Aufschlag zahlen | lokaler Markt nur für Original-Lagerware mit Papieren |
 
 Ein praktisches Beispiel macht dies konkret. Ein Verkäufer fand über die Suche nach der OE-Nummer 1688 den richtigen Bremsbelag, ließ die ersten 200 Stück jedoch über Alibaba mit Trade Assurance laufen. Er hat die Materialspezifikation und die Inspektionsfotos gesperrt. Nachdem sich der Lieferant als zuverlässig erwiesen hatte, verlagerte er Nachbestellungen über einen Agenten an 1688 und sparte etwa 25 %. Er kauft immer noch vom ersten Tag an Verpackungen bei 1688, weil die Reparatur eines falschen Kartons nichts kostet. Noch immer trifft er seinen wichtigsten Lieferanten jedes Jahr auf der Automechanika, denn aus diesem Gespräch entsteht die nächste Produktidee.
 
@@ -174,67 +174,59 @@ Nichts davon erfordert die Wahl einer Seite. Dazu müssen Sie wissen, worin die 
 ## Häufig gestellte Fragen
 
 **1. Ist 1688 für Autoteile wirklich günstiger als Alibaba?**
-
 <details>
 <summary>Antwort</summary>
 
-Oftmals um 20 bis 50 %. Ein auf Alibaba für 12 US-Dollar gelistetes Autoteil kann bei 1688 für 7 bis 8 US-Dollar angezeigt werden. Die Lücke besteht, weil 1688 der Inlandsmarkt ist: kein Exportaufschlag, kein englisches Verkaufsteam, keine Handelsversicherungsgebühren. Sobald Sie jedoch einen Agenten, Inspektion und Exportfracht hinzufügen, konvergieren die Gesamtkosten. Vergleichen Sie mit denselben Incoterms.
+Häufig um 20 bis 50 %. Ein auf Alibaba für 12 US-Dollar gelistetes Autoteil kann bei 1688 für 7 bis 8 US-Dollar angezeigt werden. Die Lücke besteht, weil 1688 der Inlandsmarkt ist: kein Exportaufschlag, kein englisches Verkaufsteam, keine Handelsversicherungsgebühren. Aber sobald man einen Agenten, Inspektion und Exportfracht hinzufügt, gleichen sich die Anschaffungskosten an. Vergleichen Sie mit denselben Incoterms.
 </details>
 
 **2. Kann ein ausländischer Käufer direkt bei 1688 kaufen?**
-
 <details>
 <summary>Antwort</summary>
 
-Nicht einfach. Die Schnittstelle ist chinesisch, die Zahlung erfolgt in RMB und Verkäufer versenden nur innerhalb des chinesischen Festlandes. Käufer aus dem Ausland nutzen WorldFirst KJB (1688 World Pay), einen grenzüberschreitenden Einkaufsservice, der etwa 5 bis 10 % berechnet, oder einen Beschaffungsagenten. Für den Export benötigen Sie außerdem einen Spediteur mit einem Lager in China.
+Nicht einfach. Die Schnittstelle ist chinesisch, die Zahlung erfolgt in RMB und Verkäufer versenden nur innerhalb des chinesischen Festlandes. Käufer aus Übersee nutzen WorldFirst KJB (1688 World Pay), einen grenzüberschreitenden Einkaufsservice, der etwa 5 bis 10 % berechnet, oder einen Sourcing-Agenten. Für den Export benötigen Sie außerdem einen Spediteur mit einem Lagerhaus in China.
 </details>
 
 **3. Was deckt Alibaba Trade Assurance eigentlich ab?**
-
 <details>
 <summary>Antwort</summary>
 
-Sie deckt verspätete Lieferungen und Qualitätsmängel bei Bestellungen ab, die über die Plattform bei abgedeckten Lieferanten aufgegeben und bezahlt werden. Unternehmenskäufer haben in der Regel eine 60-tägige Reklamationsfrist nach der Lieferung. Um einen Anspruch zu gewinnen, müssen Sie im Voraus Spezifikationen und Inspektionsnachweise dokumentieren. Es handelt sich um einen Schutz, nicht um eine Qualitätsgarantie.
+Es deckt verspätete Lieferungen und Qualitätsmängel bei Bestellungen ab, die über die Plattform bei abgedeckten Lieferanten aufgegeben und bezahlt werden. Unternehmenseinkäufer haben in der Regel eine 60-tägige Reklamationsfrist nach der Lieferung. Um einen Reklamationsanspruch zu gewinnen, müssen Sie im Voraus Spezifikationen und Inspektionsnachweise dokumentieren. Es handelt sich um einen Schutz, nicht um eine Qualitätsgarantie.
 </details>
 
 **4. Lohnt es sich, auf Messen Autoteile zu beschaffen?**
-
 <details>
 <summary>Antwort</summary>
 
-Für komplexe oder kundenspezifische Teile, ja. Die Automechanika Shanghai 2025 zog 7.465 Aussteller und 253.691 Fachbesucher aus 190 Ländern an. Persönliche Treffen schaffen schneller Vertrauen als E-Mails. Wenn Ihr Budget jedoch unter 300.000 CNY liegt oder Ihr Team nicht vier Tage bleiben kann, beginnen Sie mit einer regionalen Show oder einer organisierten Einkaufsreise.
+Für komplexe oder kundenspezifische Teile, ja. Die Automechanika Shanghai 2025 zog 7.465 Aussteller und 253.691 Fachbesucher aus 190 Ländern an. Persönliche Treffen bauen schneller Vertrauen auf als E-Mails. Aber wenn Ihr Budget unter 300.000 CNY liegt oder Ihr Team nicht vier Tage bleiben kann, beginnen Sie mit einer regionalen Messe oder einer veranstalteten Einkaufsreise.
 </details>
 
 **5. Welcher Kanal eignet sich für eine kleine Erstbestellung?**
-
 <details>
 <summary>Antwort</summary>
 
-Alibaba RTS-Lieferanten akzeptieren 1 bis 50 Einheiten mit Versand innerhalb von 7 bis 15 Tagen. Bei 1688 können Sie mit One-Piece-Dropshipping Muster ohne Mindestbestellmenge testen. Lokale Märkte verkaufen Einzelstücke ab Lager. Große Fabriken beginnen in der Regel bei 500 Einheiten und sind daher nicht die richtige erste Anlaufstelle für einen kleinen Käufer.
+Alibaba RTS-Lieferanten akzeptieren 1 bis 50 Einheiten mit Versand in 7 bis 15 Tagen. Bei 1688 können Sie mit One-Piece-Dropshipping Muster ohne Mindestbestellmenge anfertigen. Lokale Märkte verkaufen Einzelstücke aus Lagerbeständen. Große Fabriken beginnen normalerweise bei 500 Einheiten, daher sind sie nicht die richtige erste Anlaufstelle für einen kleinen Käufer.
 </details>
 
 **6. Was ist der tatsächliche Kostenunterschied zwischen diesen Kanälen?**
-
 <details>
 <summary>Antwort</summary>
 
-Der Stückpreis beträgt nur eine Zeile. Budgetieren Sie etwa 120 US-Dollar pro Lieferant für Muster, 5 bis 8 % Maklerprovision für 1688 sowie Inspektion und Exportfracht. Ein 10-Dollar-FOB-Teil kann je nach Route zu sehr unterschiedlichen Gesamtbeträgen führen. Modell-Einstandskosten, nicht Preis ab Werk.
+Der Stückpreis ist nur eine Zeile. Budgetieren Sie etwa 120 US-Dollar pro Lieferant für Muster, 5 % bis 8 % Agentenprovision für 1688, plus Inspektion und Exportfracht. Ein FOB-Teil im Wert von 10 US-Dollar kann je nach Route zu sehr unterschiedlichen Gesamtkosten landen. Modell-Einstandskosten, nicht Preis ab Werk.
 </details>
 
 **7. Kann ich mehr als einen Kanal gleichzeitig nutzen?**
-
 <details>
 <summary>Antwort</summary>
 
-Ja, und die meisten erfahrenen Käufer tun das auch. Führen Sie zum Schutz die erste oder zweite Bestellung auf Alibaba aus und verschieben Sie dann Folgebestellungen auf 1688, sobald die Spezifikation gesperrt ist. Nutzen Sie Alibaba-Angebote als Preisbenchmark. Kaufen Sie Verpackungen und Zubehör von Anfang an bei 1688, da diese ein geringes Risiko darstellen.
+Ja, und die meisten erfahrenen Käufer tun das. Führen Sie die erste oder zweite Bestellung auf Alibaba aus, um sich zu schützen, und verschieben Sie dann Nachbestellungen auf 1688, sobald die Spezifikation gesperrt ist. Verwenden Sie Alibaba-Angebote als Preisrichtwert. Kaufen Sie Verpackungen und Zubehör von Anfang an auf 1688, da sie ein geringes Risiko darstellen.
 </details>
 
 **8. Wie überprüfe ich einen 1688-Lieferanten, wenn es keine Handelsgarantie gibt?**
-
 <details>
 <summary>Antwort</summary>
 
-Nutzen Sie das Vergleichstool 2025: Überprüfen Sie die OE-Nummer, die Streitquote und das Audit-Tag. Bei Angeboten, die mit einem Werksauditbericht gekennzeichnet sind, ist die Streitquote deutlich geringer. Überprüfen Sie die Geschäftslizenz, führen Sie eine unabhängige Inspektion vor dem Versand durch und halten Sie die Zahlung an dokumentierte Spezifikationen gebunden. Ein Agent kann diese Prüfungen lokal durchführen.
+Verwenden Sie das Vergleichstool 2025: Überprüfen Sie die OE-Nummer, die Streitquote und das Audit-Tag. Angebote, die mit einem Werksauditbericht gekennzeichnet sind, weisen viel niedrigere Streitquoten auf. Überprüfen Sie die Geschäftslizenz, zahlen Sie eine unabhängige Inspektion vor dem Versand und halten Sie die Zahlung an dokumentierte Spezifikationen gebunden. Ein Agent kann diese Prüfungen vor Ort durchführen.
 </details>
 
 ## Verwandte Ressourcen

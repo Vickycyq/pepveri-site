@@ -1,7 +1,7 @@
 ---
-title: "Rückverfolgbarkeit von Kohlefasermaterialien: Von der Fasercharge bis zum fertigen Teil"
-description: "Überprüfen Sie die Rückverfolgbarkeit von Kohlefasermaterialien durchgängig. Verfolgen Sie die Charge von der Faser bis zum fertigen Teil, finden Sie Brüche, führen Sie einen Seriennummern-Rückverfolgungstest durch und lesen Sie MTRs und CoCs."
-lead: "Überprüfen Sie die Rückverfolgbarkeit von Kohlefasermaterialien durchgängig. Verfolgen Sie die Charge von der Faser bis zum fertigen Teil, finden Sie Brüche, führen Sie einen Seriennummern-Rückverfolgungstest durch und lesen Sie MTRs und CoCs."
+title: "Rückverfolgbarkeit von Carbonfaser-Materialien"
+description: "Rückverfolgbarkeit von Carbonfasern vom Faserlos bis zum fertigen Teil: Chargen, MTR, CoC und Seriennummern-Test für lieferbare Nachweise."
+lead: "Rückverfolgbarkeit heißt, dass Sie jede Charge bis zur Faser zurückverfolgen können."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Beschaffungsentscheidungen"
@@ -46,14 +46,14 @@ Die Tiefe sollte dem Risiko entsprechen. Ein dekoratives Innenverkleidungsteil b
 
 Betrachten Sie Rückverfolgbarkeit als eine Genealogie. Jede Stufe muss ihre Identität an die nächste weitergeben. Brechen Sie ein Glied und die Kette ist nicht mehr nützlich.
 
-| Enlaçar | Identificador para capturar | Das ist es, was Sie wissen müssen |
+| Verknüpfung | zu erfassender Identifikator | was er belegen muss |
 |---|---|---|
-| 1. Fasern und Harz | Hersteller, grau, Carrete oder Lot of Resina | Llegó o material aprovado. |
-| 2. Rollo vorimprägniert | Viele interne Daten, Herstellungsdaten, nützliches Leben. | Das Material wird mit Daten versehen und kontrolliert. |
-| 3. Kit de corte | ID do kit vinculado à lista de pais | Las capas vinieron de ese rollo. |
-| 4. Bandeja | Ordem de trabalho, ángulos das capas, operador, tempo de espera | Zur Verwendung oder Genehmigung des Cronograms. |
-| 5. Execução de cura | ID de lote, curva de ciclo, ferramenta, vácuo | La parte vio el ciclo grabado. |
-| 6. Peça terminada | Seriennummer, Prüfregister | Dies geschieht nur durch Ihre eigenen Kontrollen. |
+| 1. Faser und Harz | Hersteller, Qualität, Spule oder Harzcharge | zugelassenes Material ist angekommen |
+| 2. Prepreg-Rolle | interne Charge, Herstellungsdatum, Haltbarkeit | Material war innerhalb der Frist und kontrolliert |
+| 3. Schnittsatz | Satz-ID verknüpft mit Mutterrolle | die Lagen stammen aus dieser Rolle |
+| 4. Laminieren | Arbeitsauftrag, Lagenwinkel, Bediener, Standzeit | der freigegebene Plan wurde eingehalten |
+| 5. Aushärtung | Chargen-ID, Zykluskurve, Werkzeug, Vakuum | das Teil durchlief den protokollierten Zyklus |
+| 6. fertiges Teil | Seriennummer, Prüfprotokoll | dieses Bauteil bestand seine eigenen Prüfungen |
 
 Ein Lieferant, der Sie durch alle sechs Schritte führen kann, führt einen kontrollierten Prozess durch. Ein Lieferant, der am Ende nur eine Schachtel mit Zertifikaten hat, baut im Nachhinein eine Geschichte zusammen.
 
@@ -107,13 +107,13 @@ Ein europäischer Käufer hat dies bei zwei Kohlenstofflieferanten versucht. Ein
 
 Lieferanten senden Dokumente mit sicheren Namen. Lernen Sie den Unterschied kennen, denn jede beantwortet eine andere Frage und keine von ihnen beweist die gesamte Kette für sich. Ein Käufer, der sich mit der Rückverfolgbarkeit von Kohlefasermaterialien auskennt, liest diese Dokumente als Teile eines Datensatzes und nicht als vollständige Antwort.
 
-| Dokumento | que contém | Das ist kein Experiment |
+| Dokument | was es enthält | was es nicht belegt |
 |---|---|---|
-| MTR – Relatório de verificação de materiais | Mögliche Eigenschaften: Grad, Widerstand, Modul, Tg, Testmethoden | Das ist für Ihren Teil wichtig |
-| CoC: Konformitätszertifikat | Es wurde erklärt, dass das Material eine spezifische Spezifikation enthält. | Wertvolle Medikamente oder Identitätsnachweis für Sie |
-| COA – Certificado de análise | Spezielle Testergebnisse für eine bestimmte Menge | Die Geschichte der Heilung und Manipulation von Peça. |
-| Registro de cura | Temperatur, Druck und Vakuum für eine Ausführung | Que foi colocado o material adéquado |
-| Informieren Sie sich über die Inspektion | Abmessungen und Abmessungen eines Stücks oder einer Menge. | Eine vollständige Genealogie des Prozesses. |
+| MTR – Materialprüfbericht | gemessene Eigenschaften: Qualität, Festigkeit, Modul, Tg, Prüfverfahren | dass diese Charge in Ihr Teil einging |
+| CoC – Konformitätszertifikat | Erklärung, dass Material einer genannten Spezifikation entspricht | Messwerte oder Chargenidentität allein |
+| COA – Analyse-Zertifikat | Prüfergebnisse zu einer konkreten Charge | Aushärtungs- und Handhabungsgeschichte des Teils |
+| Aushärtungsprotokoll | tatsächliche Temperatur, Druck und Vakuum eines Laufs | dass das richtige Material eingelegt wurde |
+| Prüfbericht | Abmessungen und Fehler eines Teils oder einer Charge | die vollständige Prozessgenealogie |
 
 Jedes Dokument umfasst einen Abschnitt. Unter Rückverfolgbarkeit versteht man den Vorgang des Zusammenfügens der Scheiben. Ein Stapel von Zertifikaten ohne gemeinsame Chargennummer ist keine Kette.
 
@@ -137,96 +137,78 @@ Für jede Übergabe ist eine Regel erforderlich. Wenn Material das Werk verläss
 
 Nicht jeder Teil benötigt das gleiche Plattenpaket. Übermäßige Spezifizierung verschwendet Geld. Wenn Sie zu wenig spezifizieren, sind Sie ungeschützt.
 
-| Tipo de peça | Profundidade de trazabilidade | Razão típica |
+| Teileart | Tiefe der Rückverfolgbarkeit | typischer Grund |
 |---|---|---|
-| Revestimiento Interior, Cubierta Cosmética | Identifizieren Sie das Material, kontrollieren Sie die Hände und geben Sie es endgültig ein. | Aparência e o juste dominam |
-| Painéis de carroceria, peças aerodinâmicas | Materialmenge, Entsorgung, Kuriermenge, Inspektion | Garantie und Gewährleistung. |
-| Unterstützende Struktur, geringe Aufhängung | Vollständige Genealogie, Inspektion durch den Staat, Testsieg | Sicherheit und Trazabilidade no campo |
-| Komponente für Luft- und Raumfahrt oder Medizin | Vollständige Genealogie, kontrollierte Überprüfung, verlängerte Aufbewahrung. | Sichere Regulierung und Sicherheit |
+| Innenverkleidung, Kosmetikabdeckung | Materialidentität, Schlüsselprüfungen, Endabnahme | Aussehen und Passung dominieren |
+| Karosseriebleche, Aerodynamikteile | Materialcharge, Laminat, Aushärtungscharge, Prüfung | Gleichmäßigkeit und Garantieumfang |
+| tragender Halter, Aufhängungsteil | vollständige Genealogie, Prüfung je Stück, Testverknüpfung | Sicherheit und Rückverfolgbarkeit im Feld |
+| Luftfahrt- oder Medizinbauteil | vollständige Genealogie, kontrollierte Revisionen, lange Aufbewahrung | Regulierung und Flugsicherheit |
 
 Tragen Sie die erforderliche Tiefe in die Bestellung ein. Sagen Sie, welche Kennungen Sie erwarten und wie schnell Sie diese erwarten. Ein Lieferant, der die Anforderung von Anfang an kennt, baut die Aufzeichnungen in den Auftrag ein. Wer es nach dem Versand lernt, wird improvisieren. Der [Leitfaden zur Liste genehmigter Anbieter](https://pepveri.com/de/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/) zeigt, wie diese Anforderung nach der Genehmigung aufrechterhalten werden kann.
 
 ## Häufig gestellte Fragen
 
 **1. Was ist die Rückverfolgbarkeit von Kohlefasermaterialien?**
-
 <details>
 <summary>Antwort</summary>
 
-Dabei handelt es sich um die Fähigkeit zu rekonstruieren, wie ein fertiges Teil hergestellt wurde. Eine rückverfolgbare Aufzeichnung verknüpft das Teil mit seiner Fasercharge, seiner Harzcharge, seinem Aufbau, seinem Aushärtungszyklus und seinem Inspektionsergebnis. Ohne diese Kette sagt ein Zertifikat wenig über den konkreten Teil in Ihrer Hand aus.
-
+Es ist die Fähigkeit zu rekonstruieren, wie ein fertiges Teil hergestellt wurde. Eine rückverfolgbare Aufzeichnung verknüpft das Teil mit seiner Fasercharge, Harzcharge, Schichtung, Aushärtungszyklus und Inspektionsergebnis. Ohne diese Kette sagt ein Zertifikat wenig über das spezifische Teil in Ihrer Hand aus.
 </details>
 
 **2. Was soll Ihnen die Chargennummer einer Kohlefaser sagen?**
-
 <details>
 <summary>Antwort</summary>
 
-Eine Chargennummer sollte den vollständigen Verlauf dieser Charge öffnen. Es sollte die Faserspule und die Harzcharge, den Herstellungszeitpunkt des Materials, seine Haltbarkeits- und Gefrierhistorie, die verwendeten Teile sowie die mit diesen Teilen verknüpften Aushärtungs- und Inspektionsprotokolle offenlegen.
-
+Eine Chargennummer sollte die vollständige Historie dieser Charge öffnen. Sie sollte die Faserspule und die Harzcharge offenbaren, wann das Material hergestellt wurde, seine Haltbarkeits- und Gefrierhistorie, welche Teile es verwendet haben und die mit diesen Teilen verknüpften Aushärtungs- und Inspektionsprotokolle.
 </details>
 
 **3. Was ist Out-Life und warum ist es wichtig?**
-
 <details>
 <summary>Antwort</summary>
 
-Unter Lebensdauer versteht man die Zeit, die Prepregs außerhalb des Gefrierschranks verbringen können, bevor es verwendet oder entsorgt werden muss. Eine Rolle, die zu lange auf einer Bank lag, härtet nicht gemäß den Spezifikationen aus. Bei der Rückverfolgbarkeit müssen die Gefrier- und Ausfallzeitaufzeichnungen jeder Rolle und nicht nur das Ankunftsdatum angezeigt werden.
-
+Die Lebensdauer ist die Zeit, die das Prepreg außerhalb des Gefrierschranks verbringen kann, bevor es verwendet oder entsorgt werden muss. Eine Rolle, die zu lange auf einer Werkbank lag, härtet nicht entsprechend den Spezifikationen aus. Die Rückverfolgbarkeit muss den Gefrierschrank und die Haltbarkeitsdauer jeder Rolle anzeigen, nicht nur ihr Ankunftsdatum.
 </details>
 
 **4. Was ist der Unterschied zwischen einem MTR und einem CoC?**
-
 <details>
 <summary>Antwort</summary>
 
-Ein Materialtestbericht listet gemessene Eigenschaften wie Faserqualität, Zugfestigkeit und Modul anhand benannter Testmethoden auf. Ein Konformitätszertifikat besagt, dass das Material einer Spezifikation entspricht. Der MTR zeigt Testdaten; Der CoC ist eine Entsprechenserklärung.
-
+Ein Materialtestbericht listet gemessene Eigenschaften wie Faserqualität, Zugfestigkeit und Modul anhand benannter Testmethoden auf. Ein Konformitätszertifikat gibt an, dass das Material einer Spezifikation entspricht. Das MTR zeigt Testdaten; der CoC ist eine Konformitätserklärung.
 </details>
 
 **5. Wie führe ich einen Rückverfolgbarkeitstest bei einem Lieferanten durch?**
-
 <details>
 <summary>Antwort</summary>
 
-Wählen Sie eine Seriennummer aus einem fertigen Teil aus und bitten Sie den Lieferanten, innerhalb eines Tages die vollständigen Unterlagen abzurufen. Die Antwort sollte die Materialcharge, die Form, den Aushärtungslauf und das Inspektionsergebnis für diese Einheit nennen. Eine langsame oder allgemeine Antwort bedeutet, dass die Datensätze nicht live sind.
-
+Wählen Sie eine Seriennummer aus einem fertigen Teil aus und bitten Sie den Lieferanten, innerhalb eines Tages seine vollständigen Aufzeichnungen abzurufen. Die Antwort sollte die Materialcharge, die Form, den Aushärtungslauf und das Inspektionsergebnis für diese Einheit nennen. Eine langsame oder allgemeine Antwort bedeutet, dass die Aufzeichnungen nicht aktuell sind.
 </details>
 
 **6. Wo bricht die Rückverfolgbarkeit von Carbonfasern normalerweise?**
-
 <details>
 <summary>Antwort</summary>
 
 Es geht kaputt, wenn eine Rolle geteilt wird, ohne dass die übergeordnete Charge erhalten bleibt, wenn ein Schnittsatz neu etikettiert wird, wenn übrig gebliebenes Material unerkannt ins Lager zurückkehrt oder wenn ein Schritt wie Aushärten oder Lackieren an eine andere Werkstatt geschickt wird. Bei jeder Übertragung muss die ursprüngliche Identität gewahrt bleiben.
-
 </details>
 
 **7. Benötige ich eine vollständige Rückverfolgbarkeit für jedes Carbon-Autoteil?**
-
 <details>
 <summary>Antwort</summary>
 
-Nein. Ein dekoratives Zierteil benötigt weniger Tiefe als ein Struktur- oder Sicherheitsteil. Automobil-, Luft- und Raumfahrt- sowie Medizinprogramme erfordern die umfassendsten Aufzeichnungen. Bei kosmetischen Teilen reichen in der Regel die Materialidentität, wichtige Prozessprüfungen und die Endabnahme aus. Passen Sie die Tiefe an das Risiko an.
-
+Nein. Ein dekoratives Verkleidungsteil benötigt weniger Tiefe als ein Struktur- oder Sicherheitsteil. Automobil-, Luft- und Raumfahrt- sowie Medizinprogramme erfordern die tiefsten Aufzeichnungen. Für kosmetische Teile reichen in der Regel die Materialidentität, wichtige Prozessprüfungen und die Endabnahme aus. Passen Sie die Tiefe an das Risiko an.
 </details>
 
 **8. Welche Standards decken die Rückverfolgbarkeit von Materialien ab?**
-
 <details>
 <summary>Antwort</summary>
 
-ISO 9001 Abschnitt 8.5.2 behandelt die Identifizierung und Rückverfolgbarkeit in der Produktion. Automobilprogramme fügen IATF 16949 hinzu, und Luft- und Raumfahrtprogramme fügen häufig AS9100D- und NADCAP-Erwartungen hinzu. Der Standard ist weniger wichtig als die Frage, ob der Lieferant eine vollständige Dokumentation Ihres Teils vorweisen kann.
-
+ISO 9001 Abschnitt 8.5.2 deckt die Identifizierung und Rückverfolgbarkeit in der Produktion ab. Automobilprogramme fügen IATF 16949 hinzu, und Luft- und Raumfahrtarbeiten fügen häufig AS9100D- und NADCAP-Erwartungen hinzu. Der Standard ist weniger wichtig als die Frage, ob der Lieferant eine vollständige Aufzeichnung für Ihr Teil vorweisen kann.
 </details>
 
 **9. Kann ein Handelsunternehmen eine echte Rückverfolgbarkeit gewährleisten?**
-
 <details>
 <summary>Antwort</summary>
 
-Selten. Die Rückverfolgbarkeit findet in der Anlage statt, die das Teil schneidet, auflegt und aushärtet. Ein Händler kann zwar Zertifikate weiterleiten, aber keinen Aushärtungsprozess rekonstruieren oder feststellen, welche Rolle in ein Laminat eingelaufen ist. Kaufen Sie bei der Fabrik, der die Schallplatten gehören.
-
+Selten. Die Rückverfolgbarkeit liegt in der Fabrik, die das Teil schneidet, auflegt und aushärtet. Ein Händler kann Zertifikate weiterleiten, aber er kann keinen Aushärtevorgang rekonstruieren oder identifizieren, welche Rolle in ein Laminat gelangt ist. Kaufen Sie in der Fabrik, die die Aufzeichnungen besitzt.
 </details>
 
 ## Verwandte Ressourcen

@@ -1,7 +1,7 @@
 ---
-title: "Häufige Risiken bei der Beschaffung von Autoteilen aus chinesischen Märkten und wie ein Beschaffungsagent hilft"
-description: "Die wahren Risiken bei der Beschaffung von Autoteilen aus China – gefälschte Lieferanten, Qualität von Ködern und Wechseln, Zahlungsbetrug und gefälschte Teile – und wie ein Beschaffungsagent jedes Risiko reduziert."
-lead: "Die wahren Risiken bei der Beschaffung von Autoteilen aus China – gefälschte Lieferanten, Qualität von Ködern und Wechseln, Zahlungsbetrug und gefälschte Teile – und wie ein Beschaffungsagent jedes Risiko reduziert."
+title: "Risiken beim Autoteileimport aus China – und Abhilfe"
+description: "Risiken beim Autoteileimport aus China: falsche Lieferanten, Wechselqualität, Zahlungsbetrug und Fälschungen – und wie ein Agent jedes Risiko senkt."
+lead: "Die gröbsten Fehler passieren nicht beim Versand, sondern vor der Bestellung."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Grundlagen der Beschaffung von Autoteilen in China"
@@ -187,7 +187,7 @@ Welches Modell zu Ihnen passt, hängt von der Lautstärke, der Sprache und der R
 | Faktor | Beschaffungsagent | Handelsunternehmen | Heimwerken |
 |---|---|---|---|
 | Für wen sie arbeiten | Sie, der Käufer | Ihre eigene Marge | Sie direkt |
-| Preistransparenz | Originalangebot plus Honorarzeile | Verstecktes Markup | Direktes Zitat |
+| Preistransparenz | Originalangebot plus Honorarzeile | Verstecktes Markup | Direktes Angebot |
 | Fabrikidentität | Offengelegt | Oft versteckt | Offengelegt |
 | Qualitätskontrolle | Inspektion angeordnet | Ihr eigener Anspruch | Sie müssen es ausführen |
 | Einlagensicherung | Stark mit Schecks und Treuhandkonto | Variiert | Schwach bei ersten Bestellungen |
@@ -199,7 +199,6 @@ Erfahrene Importeure mit langjährigen Fabrikbeziehungen verzichten manchmal auf
 ## Häufig gestellte Fragen
 
 **1. Was sind die größten Risiken bei der Beschaffung von Autoteilen aus China?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -207,7 +206,6 @@ Die Hauptrisiken sind gefälschte Lieferanten, ungeeignete Qualität, Zahlungsbe
 </details>
 
 **2. Woher weiß ich, ob ein Autoteilelieferant seriös ist?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -215,7 +213,6 @@ Die Hauptrisiken sind gefälschte Lieferanten, ungeeignete Qualität, Zahlungsbe
 </details>
 
 **3. Wie viel verlangt ein China-Sourcing-Agent?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -223,7 +220,6 @@ Die meisten Makler berechnen eine Provision von 5–10 % auf den Bestellwert, be
 </details>
 
 **4. Verhindert ein Beschaffungsagent Betrug?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -231,7 +227,6 @@ Ein guter Agent reduziert das Risiko, indem er Lieferanten überprüft, Bankdate
 </details>
 
 **5. Was ist Lockvogeltaktik bei der Beschaffung?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -239,7 +234,6 @@ Der Lieferant sendet perfekte Muster und ersetzt dann in der Massenproduktion g�
 </details>
 
 **6. Ist es sicherer, über Alibaba Trade Assurance zu bezahlen?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -247,7 +241,6 @@ Trade Assurance behält die Gelder bis zur Lieferung und deckt Nichtversand- und
 </details>
 
 **7. Was ist ein Double-Dipping-Agent?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -255,7 +248,6 @@ Ein Agent, der Ihnen eine Servicegebühr berechnet und heimlich eine Rückerstat
 </details>
 
 **8. Kann ich ohne einen Agenten sicher einkaufen?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -293,7 +285,7 @@ Ja, wenn Sie über Chinesischkenntnisse, Erfahrung in der Qualitätssicherung un
 - [Übersicht über die Industriecluster für Autoteile in China](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-industrial-clusters/) – die nationale Karte.
 - [Autoteilegroßhandelsmärkte in Guangzhou](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangzhou-wholesale-auto-parts-markets/) – eine dreitägige Route.
 - [Autoteilezentren in Guangdong](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangdong-auto-parts-hubs/) – Guangzhou, Foshan und Shenzhen.
-- [Wenzhou & Rui'an Aftermarket-Cluster](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) – Verschleißteile im großen Maßstab.
+- [Wenzhou & Rui’an Aftermarket-Cluster](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) – Verschleißteile im großen Maßstab.
 - [Changzhou-Karosserieteile und Crash-Teile](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/changzhou-auto-parts-hub/) – Karosserieteile in Erstausrüsterqualität.
 - [Versand von Autoteilen aus China](https://pepveri.com/de/resources/sourcing-considerations/incoterms-landed-cost-payment/shipping-auto-parts-from-china/) – Frachtoptionen.
 - [EV-Teile und Komponenten aus China](https://pepveri.com/de/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/) – Kategorien und Standards.

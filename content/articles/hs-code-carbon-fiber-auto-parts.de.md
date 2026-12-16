@@ -1,7 +1,7 @@
 ---
-title: "HS-Klassifizierung, Zölle und versteckte Kosten für Autoteile aus Kohlefaserverbundwerkstoff"
-description: "Welcher HS-Code passt zu Kohlefaser-Autoteilen, 6815 oder 8708? Vergleichen Sie Zollsätze, Kosten gemäß Abschnitt 301 und versteckte Kosten für Verbundimporte."
-lead: "Welcher HS-Code passt zu Kohlefaser-Autoteilen, 6815 oder 8708? Vergleichen Sie Zollsätze, Kosten gemäß Abschnitt 301 und versteckte Kosten für Verbundimporte."
+title: "HS-Code für Autoteile aus Carbon in China"
+description: "HS-Code für Autoteile aus Carbonfasern in China: 6815 versus 8708, Zölle, Mehrwertsteuer und versteckte Kosten – mit Einordnungshilfen."
+lead: "Die falsche Zollposition kostet mehr als der Unterschied im Stückpreis."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Beschaffungsentscheidungen"
@@ -53,12 +53,12 @@ Die Incoterms legen fest, wer die einzelnen Lieferkosten trägt. Die Gesamtkoste
 
 Der harmonisierte Zolltarif der USA trennt Kohlefasermaterialien von Fahrzeugteilen. Hier sehen Sie den Vergleich der beiden Überschriften.
 
-| Titel | Cobertura | Typ NMF von EE.UU. | Artigos típicos de carbono |
+| Position | Umfang | US-Meistbegünstigungssatz | typische Carbonartikel |
 |---|---|---|---|
-| 6815.11 | Carbonfasern | Gratis | Fibra crua, estopa |
-| 6815.12 | Tecidos de fibras de carbono. | Gratis | Tela tejida, tela vorimprägniert |
-| 6815.13 | Outras-Faserhersteller aus Carbon. | Gratis | Peças moldadas, vigas estruturais. |
-| 8708 | Peças und Zubehör für motorisierte Fahrzeuge. | 2,5 % | Pára-choques, Painéis de Carroceria, besondere Komponenten |
+| 6815.11 | Carbonfasern | frei | Rohfaser, Tow |
+| 6815.12 | Gewebe aus Carbonfasern | frei | Webware, Prepreg-Gewebe |
+| 6815.13 | andere Waren aus Carbonfasern | frei | Formteile, Strukturträger |
+| 8708 | Teile und Zubehör für Kraftfahrzeuge | 2,5 % | Stoßfänger, Karosseriebleche, Spezialbauteile |
 
 Zu Position 6815 gehören ausdrücklich Kohlenstofffasern und Waren aus Kohlenstofffasern für nichtelektrische Zwecke. In Zolldatenbanken sind unter anderem Kohlefaser-Formstoßstangen, Fahrradrahmen und Hitzeschilde angemeldet. Das macht es zu einer attraktiven Linie für einen Verbundimporteur.
 
@@ -79,13 +79,13 @@ Arbeiten Sie die Entscheidung der Reihe nach durch. Beginnen Sie mit dem objekti
 - Woraus besteht es und wie ist es aufgebaut?
 - Stützen Ihre Beweise die Überschrift, die Sie deklarieren möchten?
 
-| Beweise | Pontos Abs. 6815 | Pontos para 8708 |
+| Nachweis | spricht für 6815 | spricht für 8708 |
 |---|---|---|
-| Absicht des Designs | Leistung der Lampe aus Carbono generischem. | Projekt für ein Modell mit Namen |
-| Dokumentation | Apenas uma hora de dados do material | Montageplan und Fahrzeuganwendung. |
-| Forma | Rollo, Tela, Tubo, Viga. | Parachoques, Painel oder Spoiler |
-| Komprador | Hersteller oder Händler | Eigentümer des Fahrzeugs oder des Alt-Tunings |
-| Beschreibung des Verkaufs | Vendido por material e tamanho. | Verkauf durch Marke, Modell und Jahr. |
+| Konstruktionsabsicht | generisches Carbonprofil oder Platte | für ein konkretes Modell werkzeuggebunden |
+| Dokumentation | nur Materialdatenblatt | Einbauzeichnung und Fahrzeuganwendung |
+| Form | Rolle, Gewebe, Rohr, Träger | fertiger Stoßfänger, Blech oder Spoiler |
+| Käufer | Verarbeiter oder Händler | Fahrzeughalter oder Tuningbetrieb |
+| Verkaufsbeschreibung | nach Material und Größe verkauft | nach Marke, Modell und Jahr verkauft |
 
 Keine einzelne Reihe entscheidet über den Fall. Die Beweiskraft schon. Ein Teil mit vier Reihen auf der rechten Seite ist ein starkes Fahrzeugteil. Ein Teil mit vier links ist ein Carbonartikel.
 
@@ -101,16 +101,16 @@ Dieser Artikel gibt einen Rahmen vor, keine rechtliche Schlussfolgerung. Nur ein
 
 ## Zollsätze, die Sie im Jahr 2026 tatsächlich zahlen
 
-Der Basiszinssatz ist nur die erste Zeile. Seit 2025 haben zusätzliche Maßnahmen die Summe stark verändert. Bei diesen Zahlen handelt es sich um Planungsreferenzen, nicht um Zitate. Die Preise ändern sich nach Benachrichtigung und Ihr zehnstelliger Code steuert das Ergebnis. Der HS-Code für Kohlefaser-Autoteile bestimmt, welche dieser Zeilen gilt. Legen Sie daher die Klassifizierung fest, bevor Sie die Kosten modellieren.
+Der Basiszinssatz ist nur die erste Zeile. Seit 2025 haben zusätzliche Maßnahmen die Summe stark verändert. Bei diesen Zahlen handelt es sich um Planungsreferenzen, nicht um Angebote. Die Preise ändern sich nach Benachrichtigung und Ihr zehnstelliger Code steuert das Ergebnis. Der HS-Code für Kohlefaser-Autoteile bestimmt, welche dieser Zeilen gilt. Legen Sie daher die Klassifizierung fest, bevor Sie die Kosten modellieren.
 
-| Cargar | Base | Figura de planejamento | Bitte bewerben Sie sich a |
+| Abgabe | Bemessungsgrundlage | Planungswert | gilt für |
 |---|---|---|---|
-| Derecho NMF, 6815 | Valor aggregado | Gratis | Artigos de fibra de carbono, EE. UU. |
-| Derecho NMF, 8708 | Valor aggregado | 2,5 % | Peças de veículos motorizados, EE. UU. |
-| Recarga por trabalho forzoso | Valor aggregado | 10 % oder 12,5 % | Weitere Ursprünge seit Juli 2026 |
-| Abschnitt 301 von China | Valor aggregado | Zweite Sekunde oder Untertitel wechseln | Ursprüngliche chinesische Produkte |
-| Imposto da UE, 8708 | Tapferkeit cif | Alrededor do 2,7% promedio | Wichtige Informationen aus der EU |
-| IVA de importação da UE | CIF bitte direkt | 17-27 % pro Jahr | Wichtige Informationen aus der EU |
+| Meistbegünstigungszoll, 6815 | Einfuhrwert | frei | Carbonfaserwaren, USA |
+| Meistbegünstigungszoll, 8708 | Einfuhrwert | 2,5 % | Kfz-Teile, USA |
+| Zuschlag für Zwangsarbeit | Einfuhrwert | 10 % oder 12,5 % | viele Ursprungsländer seit Juli 2026 |
+| China Section 301 | Einfuhrwert | je nach Unterposition | Waren chinesischen Ursprungs |
+| EU-Zoll, 8708 | CIF-Wert | etwa 2,7 % im Mittel | EU-Einfuhren |
+| EU-Einfuhrumsatzsteuer | CIF plus Zoll | 17–27 % je Mitgliedstaat | EU-Einfuhren |
 
 In den Vereinigten Staaten ersetzte am 24. Juli 2026 ein Zuschlag von 10 % die frühere Maßnahme gemäß Abschnitt 122. Einige Herkunftsländer, darunter China, liegen in der Stufe von 12,5 %. Auf Waren chinesischer Herkunft kann auch ein Zollsatz gemäß Abschnitt 301 gestapelt sein. Auf 6815 zeigt ein veröffentlichtes Planungsbeispiel einen Zuschlag von etwa 1.250 US-Dollar für eine 10.000-Dollar-Sendung vor dem China-spezifischen Zusatzzoll.
 
@@ -184,66 +184,57 @@ Fügen Sie nun die anderen Zeilen hinzu. Fracht, Versicherung, MPF, HMF, Maklerg
 ## Häufig gestellte Fragen
 
 <details>
-<summary><strong>1. Welcher HS-Code wird für Autoteile aus Kohlefaser verwendet?</strong></summary>
+<summary><strong>1. Welcher HS-Code wird für Kohlefaser-Autoteile verwendet?</strong></summary>
 
-Im Allgemeinen treffen zwei Überschriften zu. Kohlefaserartikel für nichtelektrische Zwecke fallen unter 6815.11 bis 6815.13. Teile, die speziell für Kraftfahrzeuge entwickelt wurden, können unter Nummer 8708 fallen. Der richtige Code hängt von der Funktion und Konstruktion des Teils ab, nicht nur von seinem Material.
-
+Gewöhnlich gelten zwei Überschriften. Kohlefaserartikel für nichtelektrische Zwecke fallen unter 6815.11 bis 6815.13. Teile, die speziell für Kraftfahrzeuge entwickelt wurden, können unter 8708 fallen. Der richtige Code hängt von der Funktion und Konstruktion des Teils ab, nicht nur von seinem Material.
 </details>
 
 <details>
 <summary><strong>2. Ist die Einfuhr von Kohlefaser in die Vereinigten Staaten zollfrei?</strong></summary>
 
-Der MFN-Tarif unter 6815.11 ist kostenlos und 8708 beträgt 2,5 %. Für Waren mit Ursprung in China können jedoch zusätzliche Zölle gemäß Abschnitt 301 anfallen, und seit Juli 2026 gilt für viele Ursprungsgüter ein Zuschlag von 10 % oder 12,5 %. Überprüfen Sie den aktuellen Wert, bevor Sie den Preis festlegen.
-
+Der MFN-Satz unter 6815.11 ist kostenlos und 8708 kostet 2,5 %. Für Waren mit Ursprung in China können jedoch zusätzliche Zölle gemäß Abschnitt 301 erhoben werden, und seit Juli 2026 gilt für viele Ursprungsländer ein Zuschlag von 10 % oder 12,5 %. Überprüfen Sie den aktuellen Wert, bevor Sie den Preis festlegen.
 </details>
 
 <details>
 <summary><strong>3. Soll ich einen Kohlefaserspoiler unter 6815 oder 8708 einordnen?</strong></summary>
 
-Es kommt darauf an, ob das Teil speziell für eine bestimmte Fahrzeugreihe konzipiert ist. In 8708 gehört oft ein modellspezifisches Karosserieteil; Ein allgemeiner Kohlenstoffartikel kann in 6815 bleiben. Im Zweifelsfall fordern Sie eine verbindliche Entscheidung an.
-
+Es hängt davon ab, ob das Teil speziell für eine bestimmte Fahrzeugreihe entwickelt wurde. Ein modellspezifisches Karosseriebauteil gehört oft in 8708; ein allgemeiner Carbon-Artikel kann in 6815 bleiben. Im Zweifelsfall eine verbindliche Entscheidung einholen.
 </details>
 
 <details>
 <summary><strong>4. Was ist die Zollbasis für Kohlefaserteile in der EU?</strong></summary>
 
-Die EU verwendet den CIF-Wert, der Waren, Fracht und Versicherung umfasst. Auf HS 8708-Teile fallen durchschnittlich etwa 2,7 % Zoll an, und auf den verzollten Wert wird eine Einfuhrumsatzsteuer von 17 bis 27 % erhoben. Für registrierte Unternehmen ist die Mehrwertsteuer in der Regel erstattungsfähig.
-
+Die EU verwendet den CIF-Wert, der Waren, Fracht und Versicherung umfasst. HS 8708-Teile unterliegen im Durchschnitt einem Zoll von etwa 2,7 %, und auf den verzollten Wert wird eine Einfuhrumsatzsteuer von 17 bis 27 % erhoben. Die Mehrwertsteuer ist in der Regel für registrierte Unternehmen erstattungsfähig.
 </details>
 
 <details>
-<summary><strong>5. Warum hat der Zoll meine Einstufung als Carbonfaser abgelehnt?</strong></summary>
+<summary><strong>5. Warum hat der Zoll meine Carbonfaser-Einstufung abgelehnt?</strong></summary>
 
-Häufige Gründe hierfür sind fehlende Materialdetails, die Beschreibung eines speziellen Fahrzeugteils als allgemeiner Kohlenstoffartikel oder das Weglassen von Kohlenstoffgehalt und spezifischem Modul. Deklarationselemente wie Zusammensetzung und Verwendung müssen den Code unterstützen.
-
+Häufige Gründe sind das Fehlen von Materialdetails, die Beschreibung eines speziellen Fahrzeugteils als allgemeiner Kohlenstoffartikel oder das Weglassen von Kohlenstoffgehalt und spezifischem Modul. Deklarationselemente wie Zusammensetzung und Verwendung müssen den Code unterstützen.
 </details>
 
 <details>
 <summary><strong>6. Gilt Abschnitt 301 für Kohlefaserteile aus China?</strong></summary>
 
-Es kann. Für Waren chinesischen Ursprungs gemäß Nummer 6815 und 8708 kann ein zusätzlicher Zoll gemäß Abschnitt 301 anfallen. Der genaue Satz hängt von der Zwischenüberschrift und den aktuellen Bekanntmachungen ab. Wenden Sie sich daher an einen Makler, anstatt davon auszugehen, dass der Materialcode dies vermeidet.
-
+Das ist möglich. Für Waren chinesischen Ursprungs unter Nummer 6815 und 8708 kann ein zusätzlicher Zollsatz gemäß Abschnitt 301 anfallen. Der genaue Satz hängt von der Unterposition und den aktuellen Bekanntmachungen ab. Informieren Sie sich daher bei einem Makler, anstatt davon auszugehen, dass der Materialcode dies vermeidet.
 </details>
 
 <details>
 <summary><strong>7. Welche Dokumente unterstützen eine Klassifizierung von Verbundteilen?</strong></summary>
 
 Eine Handelsrechnung mit Material und Verwendung, eine Packliste, der Frachtbrief, ein Ursprungszeugnis, Materialzertifikate, in denen die Faser und das Harz aufgeführt sind, und gegebenenfalls die genehmigte Zeichnung oder der Abweichungsbericht.
-
 </details>
 
 <details>
 <summary><strong>8. Kann ich eine verbindliche Entscheidung nutzen, um das Risiko zu reduzieren?</strong></summary>
 
-Ja. Mit einer verbindlichen Zollauskunftsentscheidung erhalten Sie eine schriftliche Zollposition für ein definiertes Produkt. Es braucht Zeit, ist aber günstiger als eine wiederholte Neuklassifizierung und Strafe für jede Sendung.
-
+Ja. Mit einer verbindlichen Zolltarifauskunftsentscheidung erhalten Sie eine schriftliche Zollposition für ein definiertes Produkt. Das kostet Zeit, ist aber günstiger als eine wiederholte Umklassifizierung und Strafe für jede Sendung.
 </details>
 
 <details>
-<summary><strong>9. Wie vermeide ich Überraschungskosten bei einer Carbonfaser-Bestellung?</strong></summary>
+<summary><strong>9. Wie vermeide ich überraschende Kosten bei einer Carbonfaser-Bestellung?</strong></summary>
 
-Klassifizieren Sie, bevor Sie ein Angebot abgeben, modellieren Sie alle gestapelten Zölle, bestätigen Sie die Zollbasis für Ihren Markt und fügen Sie eine Notfalllinie hinzu. Unser Leitfaden zu den Gesamtkosten zeigt, wie Sie das gesamte Blatt erstellen.
-
+Klassifizieren Sie, bevor Sie ein Angebot abgeben, modellieren Sie alle gestapelten Zölle, bestätigen Sie die Zollbasis für Ihren Markt und fügen Sie eine Notfalllinie hinzu. Unser Leitfaden zu den Gesamtkosten zeigt, wie Sie das vollständige Blatt erstellen.
 </details>
 
 ## Verwandte Ressourcen

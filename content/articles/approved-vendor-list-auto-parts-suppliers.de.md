@@ -1,7 +1,7 @@
 ---
-title: "Ranking und Verwaltung von Autoteilelieferanten nach dem Audit: Liste genehmigter Lieferanten"
-description: "Verwandeln Sie ein bestandenes Audit in eine fortlaufende Kontrolle. Erstellen Sie eine Liste zugelassener Anbieter, bewerten Sie Lieferanten, legen Sie KPI-Auslöser fest, führen Sie CAPA-Schleifen aus und halten Sie eine Backup-Quelle warm."
-lead: "Verwandeln Sie ein bestandenes Audit in eine fortlaufende Kontrolle. Erstellen Sie eine Liste zugelassener Anbieter, bewerten Sie Lieferanten, legen Sie KPI-Auslöser fest, führen Sie CAPA-Schleifen aus und halten Sie eine Backup-Quelle warm."
+title: "Liste genehmigter Autoteilelieferanten führen"
+description: "Liste genehmigter Autoteilelieferanten nach dem Audit: Bewertung, KPI-Auslöser, CAPA-Schleifen und Backup-Quelle für Lieferanten in China."
+lead: "Ein bestandenes Audit ist der Anfang, nicht das Ziel."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Beschaffungsentscheidungen"
@@ -48,12 +48,12 @@ Käufer, die eine seriöse AVL betreiben, treffen Entscheidungen schneller. Sie 
 
 Eine flache Namensliste ist keine AVL. Es ist ein Adressbuch. Eine echte AVL bewertet jeden Lieferanten und verknüpft die Bewertung mit Konsequenzen.
 
-| Klassifizierung | Stand | Permissão de pedido | Revisar |
+| Einstufung | Status | Bestellberechtigung | Überprüfung |
 |---|---|---|---|
-| A – Aprovado | Rendimento estável e totalmente qualificado | Vollständiger Band, vorrangige Programme. | Reauditoria-Jahrbuch |
-| B-Bedingt | Eingeordnet mit einem Element des besseren Namens | Normalerweise gibt es keine neuen Programme. | Überarbeitung von 90 Tagen |
-| C – Liberdade bedingt | Korrigieren Sie ein Grabproblem | Einige wenige Minuten dauern nicht automatisch | Mensualmente até o cierre |
-| D-Entkalkt | Sie sind freiwillig | Es liegen keine neuen Kaufaufträge vor | Recalificar desde o passo um |
+| A – Zugelassen | vollständig qualifiziert, stabile Leistung | volles Volumen, Prioritätsprogramme | jährliches Re-Audit |
+| B – Bedingt | qualifiziert mit benanntem Verbesserungspunkt | normale Bestellungen, keine neuen Programme | Überprüfung nach 90 Tagen |
+| C – Bewährung | behebt ein ernstes Problem | nur kleine Bestellungen, keine automatische Freigabe | monatlich bis zur Klärung |
+| D – Ausgeschlossen | Audit nicht bestanden oder freiwillig ausgetreten | keine neuen Bestellungen | Neuzulassung ab Schritt eins |
 
 Schreiben Sie den Umfang in jede Zeile. Ein für Bremsscheiben zugelassener Lieferant ist nicht automatisch auch für Bremsbeläge zugelassen, und ein für Ersatzteilmarkt qualifiziertes Werk ist möglicherweise nicht für ein OE-Programm qualifiziert. Notieren Sie die Teilefamilie, den Standort, das Genehmigungsdatum und die Person, die das Dokument unterzeichnet hat.
 
@@ -69,14 +69,14 @@ Ein polnischer Käufer führte hierfür eine Tabelle mit vier Spalten: Lieferant
 
 Die Scorecard ist der Motor der Liste. Es wandelt Meinungen in Zahlen um, die Sie lieferantenübergreifend und monatelang vergleichen können.
 
-| Kategorien | Peso típico | Medida | Fonte |
+| Kategorie | typische Gewichtung | Kennzahl | Quelle |
 |---|---|---|---|
-| Qualität | 30 % | PPM, Rückfalltaxa, Defizitflucht | Inspektion, Reklamationen. |
-| Entrega | 25 % | Insgesamt Pontualidade, Variation des Einstiegstempos | Ordens de compra, recibos |
-| Costo | 15 % | Stabilität der Preise, Zahlungsbedingungen, Lagerverwahrung. | Cotações, fatos |
-| Sensibilität | 10 % | Cotização-Tempo, Reaktionstempo, Problemmanöver | Korrespondenzregister |
-| Cumprimento | 10 % | Estado do certificado, trazabilidade, requisitos de auditia | Dokumentationen, Auditorien. |
-| Kapazität | 10 % | Verwendung, vorbehalten für Ihr Programm | Auditoria de capacidade, Cronograma |
+| Qualität | 30 % | PPM, Rücklaufquote, entgangene Fehler | Wareneingangsprüfung, Reklamationen |
+| Lieferung | 25 % | termingerecht und vollständig, Schwankung der Lieferzeit | Bestellungen, Wareneingänge |
+| Kosten | 15 % | Preisstabilität, Zahlungsbedingungen, Werkzeugkosten | Angebote, Rechnungen |
+| Reaktionsfähigkeit | 10 % | Angebotszeit, Antwortzeit, Problemlösung | Korrespondenzprotokoll |
+| Compliance | 10 % | Zertifikatsstatus, Rückverfolgbarkeit, Auditfeststellungen | Dokumente, Audits |
+| Kapazität | 10 % | Auslastung, Reserve für Ihr Programm | Kapazitätsaudit, Terminplan |
 
 Die Gewichte sind ein Ausgangspunkt, kein Gesetz. Wenn Sie Sicherheitsteile importieren, erhöhen Sie Qualität und Compliance. Wenn Sie ein Saisonprogramm durchführen, erhöhen Sie die Lieferung. Behalten Sie das ganze Jahr über die gleichen Gewichte bei, der Trend bedeutet also etwas.
 
@@ -161,84 +161,66 @@ Ein niederländischer Käufer hat eine Anlage nach zwei unvermeidlichen Mängeln
 ## Häufig gestellte Fragen
 
 **1. Was ist eine Liste zugelassener Anbieter?**
-
 <details>
 <summary>Antwort</summary>
 
-Dabei handelt es sich um eine abgestufte Auflistung der Lieferanten, bei denen Sie sich zum Kauf qualifiziert haben. Eine gute Liste zugelassener Anbieter ist keine flache Liste. Es ordnet jeden Lieferanten nach Leistung und legt Bestelllimits, Überprüfungstermine und die Bedingungen für den Verbleib auf der Liste fest. Es verwandelt eine einmalige Prüfung in eine laufende Kontrolle.
-
+Es handelt sich um eine abgestufte Liste der Lieferanten, bei denen Sie sich zum Kauf qualifiziert haben. Eine gute Liste zugelassener Lieferanten ist keine flache Liste. Sie ordnet jeden Lieferanten nach Leistung und legt Bestelllimits, Überprüfungstermine und die Bedingungen für den Verbleib auf der Liste fest. Dadurch wird aus einer einmaligen Prüfung eine fortlaufende Kontrolle.
 </details>
 
 **2. Wann sollte ein Lieferant zu einer Liste zugelassener Lieferanten hinzugefügt werden?**
-
 <details>
 <summary>Antwort</summary>
 
-Nachdem die Unterlagen, ein bezahltes Muster, eine Probecharge und eine Kapazitätsprüfung bestanden wurden, sind alle Prüfungen erfolgreich. Eine Prüfung allein reicht nicht aus. Notieren Sie den Geltungsbereich, für den sie zugelassen sind, da ein für Halterungen qualifizierter Lieferant möglicherweise nicht für Sicherheitsteile qualifiziert ist.
-
+Nachdem alle Dokumente, ein bezahltes Muster, eine Probecharge und eine Kapazitätsprüfung bestanden wurden, reicht ein Audit allein nicht aus. Notieren Sie den Umfang, für den sie zugelassen sind, denn ein für Halterungen qualifizierter Lieferant ist möglicherweise nicht für Sicherheitsteile qualifiziert.
 </details>
 
 **3. Was sollte eine Scorecard für Autoteilelieferanten messen?**
-
 <details>
 <summary>Antwort</summary>
 
-Qualität, Lieferung, Kosten, Reaktionsfähigkeit, Compliance und Kapazität. Qualität bedeutet normalerweise PPM oder Rücklaufquote; Lieferung bedeutet pünktliche Lieferung. Geben Sie jeder Kategorie eine Gewichtung, ziehen Sie Zahlen aus echten Datensätzen und punkten Sie jeden Monat nach dem gleichen Zeitplan.
-
+Qualität, Lieferung, Kosten, Reaktionsfähigkeit, Compliance und Kapazität. Qualität bedeutet normalerweise PPM oder Rücklaufquote; Lieferung bedeutet Pünktlichkeit in voller Höhe. Geben Sie jeder Kategorie eine Gewichtung, beziehen Sie Zahlen aus echten Datensätzen und bewerten Sie jeden Monat nach dem gleichen Zeitplan.
 </details>
 
 **4. Welche KPI-Schwellenwerte sollten Importeure festlegen?**
-
 <details>
 <summary>Antwort</summary>
 
-Behandeln Sie Zahlen als Richtlinien, nicht als Regeln. Viele Käufer achten auf PPM, eine pünktliche Lieferung über einem festgelegten Niveau und einen zusammengesetzten Wert, der eine Überprüfung auslöst, wenn er sinkt. Legen Sie Ihre eigenen Zahlen aus Ihrer Kategorie und Ihrem Verlauf fest und schreiben Sie die Triggerpunkte in die Lieferantenvereinbarung.
-
+Behandeln Sie Zahlen als Richtwerte, nicht als Regeln. Viele Käufer achten auf PPM, pünktliche Lieferung über einem festgelegten Niveau und einen zusammengesetzten Wert, der eine Überprüfung auslöst, wenn er sinkt. Legen Sie Ihre eigenen Zahlen aus Ihrer Kategorie und Ihrem Verlauf fest und schreiben Sie die Auslösepunkte in die Lieferantenvereinbarung.
 </details>
 
 **5. Wie oft sollte ich die Lieferantenleistung überprüfen?**
-
 <details>
 <summary>Antwort</summary>
 
-Sammeln Sie monatlich Daten und führen Sie vierteljährlich eine formelle Überprüfung durch. Jährlich oder früher nach einem schwerwiegenden Mangel eine erneute Prüfung durchführen. Ein Lieferant, der nur von Ihnen hört, wenn etwas kaputt geht, wird sich von alleine nicht verbessern.
-
+Erfassen Sie monatlich Daten und führen Sie vierteljährlich eine formelle Überprüfung durch. Führen Sie jährlich ein erneutes Audit durch, oder früher nach einem schwerwiegenden Defekt. Ein Lieferant, der nur von Ihnen hört, wenn etwas kaputt geht, wird sich nicht von alleine verbessern.
 </details>
 
 **6. Was ist ein CAPA- oder 8D-Bericht?**
-
 <details>
 <summary>Antwort</summary>
 
-Korrigierende und vorbeugende Maßnahmen. Nach einem Defekt dokumentiert der Lieferant das Problem, die Grundursache, die Eindämmung, die dauerhafte Lösung, den Eigentümer und das Datum. Die Schleife schließt sich erst, wenn Sie überprüfen, ob der Fix bei späteren Chargen funktioniert hat. Ein Bericht allein reicht nicht aus.
-
+Korrektur- und Vorbeugungsmaßnahmen. Nach einem Defekt dokumentiert der Lieferant das Problem, die Grundursache, die Eindämmung, die dauerhafte Lösung, den Eigentümer und das Datum. Die Schleife schließt sich erst, wenn Sie überprüfen, ob die Lösung bei späteren Chargen funktioniert hat. Ein Bericht allein schließt sie nicht.
 </details>
 
 **7. Warum brauche ich eine zweite Quelle für das gleiche Teil?**
-
 <details>
 <summary>Antwort</summary>
 
-Jeder Lieferant hat ein schlechtes Quartal. Ein benannter Backup schützt Sie vor einem Werk, das mit einem größeren Kunden überfüllt ist, einen wichtigen Bediener verliert oder einen Werkzeugausfall hat. Halten Sie die Sicherung bei kleinen Bestellungen warm, damit ihre Linie und Ihre Zeichnung aktuell bleiben.
-
+Jeder Lieferant hat ein schlechtes Quartal. Ein benannter Backup schützt Sie vor einem Werk, das mit einem größeren Kunden voll wird, einen wichtigen Mitarbeiter verliert oder einen Werkzeugausfall hat. Halten Sie den Backup bei kleinen Aufträgen warm, damit seine Linie und Ihre Zeichnung auf dem neuesten Stand bleiben.
 </details>
 
 **8. Was sollte eine Lieferantenherabstufung auslösen?**
-
 <details>
 <summary>Antwort</summary>
 
-Wiederholte Fehler nach einer dokumentierten Warnung, einem Defekt, der Ihren Kunden erreicht, einem ungültigen Zertifikat oder einem nicht genehmigten Wechsel des Subunternehmers. Geben Sie ein klares Verbesserungsfenster an. Verschieben Sie neue Bestellungen in eine höhere Klasse, während sie korrigiert werden.
-
+Wiederholte Fehler nach einer dokumentierten Warnung, einem Mangel, der Ihren Kunden erreicht, einem Zertifikat, das ungültig wird, oder einem nicht genehmigten Wechsel des Subunternehmers. Geben Sie ein klares Verbesserungsfenster an. Verschieben Sie neue Aufträge in eine höhere Qualität, während sie korrigiert werden.
 </details>
 
 **9. Wie kann ich einen Lieferanten aus der Liste nehmen, ohne die Versorgung zu unterbrechen?**
-
 <details>
 <summary>Antwort</summary>
 
-Qualifizieren Sie zuerst die Alternative und verschieben Sie dann die Lautstärke schrittweise und nicht auf einmal. Halten Sie den ausgehenden Lieferanten am Leben, bis der Ersatz Ihre erste Charge bestanden hat. Dokumentieren Sie den Grund. Ein sauberer Ausstieg schützt sowohl Ihr Angebot als auch Ihre Hebelwirkung gegenüber den verbleibenden Anbietern.
-
+Qualifizieren Sie zuerst die Alternative und verlagern Sie dann das Volumen schrittweise und nicht auf einmal. Halten Sie den ausgehenden Lieferanten am Leben, bis der Ersatz Ihre erste Charge besteht. Dokumentieren Sie den Grund. Ein sauberer Ausstieg schützt sowohl Ihr Angebot als auch Ihre Hebelwirkung gegenüber den verbleibenden Lieferanten.
 </details>
 
 ## Verwandte Ressourcen
@@ -254,7 +236,7 @@ Qualifizieren Sie zuerst die Alternative und verschieben Sie dann die Lautstärk
 
 - [Virtuelles Werksaudit für Autoteile](https://pepveri.com/de/resources/sourcing-considerations/supplier-verification-factory-audit/virtual-factory-audit-auto-parts/) – die Prüfung, die vor der Liste steht.
 - [Kapazitätsaudit der Autoteilefabrik: Kann Ihr Lieferant Ihr Volumen liefern?](https://pepveri.com/de/resources/sourcing-considerations/supplier-verification-factory-audit/factory-capacity-audit-auto-parts/) – Legen Sie die Kapazitätsbasislinie für Ihre Scorecard fest.
-- [So besuchen Sie China Auto Parts Markets & Factories](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) – beinhaltet den vierstufigen Onboarding-Plan.
+- [So besuchen Sie chinesische Autoteilemärkte und Fabriken](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) – beinhaltet den vierstufigen Onboarding-Plan.
 - [So überprüfen Sie chinesische Autoteilelieferanten vor Großbestellungen](https://pepveri.com/de/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) – die Dokumentprüfung erfolgt hinter der Genehmigung.
 - [Beschaffung von Aftermarket-Autoteilen: Qualitätsstufen und Fehler](https://pepveri.com/de/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/) – Gleichen Sie die Lieferantenqualität mit der Teilequalität aus.
 

@@ -1,7 +1,7 @@
 ---
-title: "Beschaffung von Autoteilen auf Alibaba & 1688: Tipps für Aftermarket-Käufer"
-description: "Ein praktischer Leitfaden zum Kauf von Aftermarket-Teilen auf Alibaba und 1688 – nach OE-Nummer abgleichen, Dampfbestand herausfiltern, Plattform-Tools verwenden und Fabrik und Teil überprüfen, bevor Sie bezahlen."
-lead: "Ein praktischer Leitfaden zum Kauf von Aftermarket-Teilen auf Alibaba und 1688 – nach OE-Nummer abgleichen, Dampfbestand herausfiltern, Plattform-Tools verwenden und Fabrik und Teil überprüfen, bevor Sie bezahlen."
+title: "Autoteile Beschaffung Alibaba 1688 im Vergleich"
+description: "Autoteile Beschaffung auf Alibaba und 1688: Preise, Mindestmengen, Käuferschutz und versteckte Kosten vergleichen – und beide Plattformen richtig kombinieren."
+lead: "Alibaba und 1688 verkaufen nicht dasselbe. Der Unterschied liegt in Preis, Käuferschutz und Versand."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Grundlagen der Beschaffung von Autoteilen in China"
@@ -47,13 +47,13 @@ Bitten Sie dann den Lieferanten, den Einbau anhand eines unabhängigen Teilekata
 
 Für jede Kategorie sind bestimmte Zahlen wichtiger als der Preis. Erfahren Sie die kleine Liste für Ihren Teil.
 
-| Kategorie der Kinder | Bestätigen Sie den Text | Das ist für Sie beliebt |
+| Teilekategorie | schriftlich bestätigen | was passiert, wenn Sie es versäumen |
 |---|---|---|
-| Ölfilter/ar | Tamanho da rosca, Diametro da junta, altura, pressão de bypass | Stellen Sie sicher, dass die Filterung fehlerhaft ist oder der Fluss eingeschränkt ist |
-| Cinto | Komprimierung, Schaden, Zahnansteckung, Profil | Schließen Sie den Zahn falsch an, entfernen Sie ihn oder entfernen Sie ihn |
-| Pastilhas de freio | Zusammensetzung der Reibung, der Hitze, des Sensors | Ruído, schnellstmöglich los oder ein Licht der Werbung, das jetzt auf dich wartet |
-| Sensor | Anschlussformat, Signaltyp, Temperatureinstellung | O plugue se encaixa, as a ECU lê e valor errado |
-| Braço de suspensão | Lado, composto de bucha, diametro da junta esférica | Sie haben es noch nicht getan oder müssen es abgeben |
+| Öl-/Luftfilter | Gewindegröße, Dichtdurchmesser, Höhe, Umgehungsdruck | passt mechanisch, filtert aber schlecht oder drosselt den Durchfluss |
+| Keilriemen | Längenkonvention, Breite, Zahnzahl, Profil | falscher Zahneingriff, rutscht oder reißt aus |
+| Bremsbeläge | Reibungsmischung, Dicke, Sensorverkabelung | Geräusche, schneller Verschleiß oder eine Warnleuchte, die nie erlischt |
+| Sensor | Steckerform, Signaltyp, Temperaturbereich | Stecker passt, aber das Steuergerät liest einen falschen Wert |
+| Aufhängungsarm | Seite, Buchsenwerkstoff, Kugelgelenkdurchmesser | lässt sich nicht verschrauben oder verschleißt früh |
 
 Ein Käufer hat einmal 400 Filter beschafft, indem er nur das Foto abgeglichen hat. Der Faden passt. Der Bypass-Druck funktionierte nicht. Der Motor lief in der Stadt einwandfrei und verhungerte bei hohen Drehzahlen. Die Spezifikation stand die ganze Zeit im Datenblatt des Lieferanten – niemand hat danach gefragt.
 
@@ -99,7 +99,7 @@ Stellen Sie im selben Anruf zwei weitere Fragen: Wie lange dauert es, bis die L�
 
 Die durchschnittliche Streitquote der Plattform liegt bei etwa 2,9 %. Lieferanten mit einem Werksaudit-Tag liegen weitaus darunter. Ein Versandwert über 90 bedeutet normalerweise, dass das Teil innerhalb von 72 Stunden versandt wird. Mehr als 2.000 zertifizierte Ersatzteilfabriken verknüpfen ihre Systeme mit dem Tool und die Preise werden innerhalb von etwa 15 Minuten aktualisiert.
 
-Stellen Sie sich drei Zitate für dieselbe OE-Nummer vor. Lieferant A verlangt etwas mehr, hält aber Lagerbestände und weist eine niedrige Streitquote auf. Lieferant B ist am günstigsten, verlangt aber eine hohe Mindestbestellmenge, keine Kreditbedingungen und hat eine schlechtere Streitquote. Lieferant C sitzt in der Mitte. Die günstigste Nummer auf dem Bildschirm ist nicht der beste Kauf. Das Vergleichstool gibt es, weil der Preis allein in die Irre führt.
+Stellen Sie sich drei Angebote für dieselbe OE-Nummer vor. Lieferant A verlangt etwas mehr, hält aber Lagerbestände und weist eine niedrige Streitquote auf. Lieferant B ist am günstigsten, verlangt aber eine hohe Mindestbestellmenge, keine Kreditbedingungen und hat eine schlechtere Streitquote. Lieferant C sitzt in der Mitte. Die günstigste Nummer auf dem Bildschirm ist nicht der beste Kauf. Das Vergleichstool gibt es, weil der Preis allein in die Irre führt.
 
 73 % der Teilekäufer vergleichen mittlerweile vor der Bestellung mindestens drei Lieferanten. Das Entscheidungsfenster schrumpft auf etwa 48 Stunden. Das schnelle Arbeiten mit dem Werkzeug gehört zum Können.
 
@@ -159,14 +159,14 @@ Informationen zu den Unterlagen zu diesem Schritt finden Sie in unserem [Importl
 
 Verwenden Sie diese Tabelle, um zu entscheiden, wo jeder Schritt hingehört. Es ist ein Arbeitsablauf, kein Urteil.
 
-| Tarefa | Alibaba | 1688 |
+| Aufgabe | Alibaba | 1688 |
 |---|---|---|
-| Idioma e pagamento | Englisch, Karten und Transfers, Trade Assurance | Chinesisch, RMB, Kaufservice oder erforderlicher Agent |
-| Es handelt sich um einen Fornecedor | Schauen und überprüfen Sie es mit dem Video | Pesquise por número OE, use a comparação |
-| Sinais deconfiança | Anos de adesão, capacidade OEM, video do armazém | Überprüfung nicht vor Ort, Online-Verwaltung, grenzüberschreitende Prüfung |
-| Schutz für den Käufer | Kommerzielle Garantie auf unbezahlte Fahrräder | Plattform- und Vergütungsverhältnis, Cobertura mais fraca |
-| Preço típico | Inklusive erstklassiger Exportdienstleistungen | Preços de fábrica nacionais mais baixos |
-| Melhor uso | Erste Schritte, personalisierte Spezifikationen, internationale Unterstützung | Referenzen zu Preisen, wiederholten SKUs, Zubehör und Verpackungen |
+| Sprache und Zahlung | Englisch, Karten und Überweisung, Trade Assurance | Chinesisch, RMB, Einkaufsservice oder Agent nötig |
+| Lieferanten finden | suchen, dann Lager per Video bestätigen | nach OE-Nummer suchen, Vergleichstool nutzen |
+| Vertrauenssignale | Mitgliedsjahre, OEM-Fähigkeit, Lager-Video | Vor-Ort-Prüfung, Chef online, grenzüberschreitende Lieferung |
+| Käuferschutz | Trade Assurance auf abgedeckten Bestellungen | Plattformmeldung und Entschädigung, schwächer abgedeckt |
+| typischer Preis | höher, Exportdienstleistungen inbegriffen | niedriger, Preise direkt ab chinesischer Fabrik |
+| bester Einsatz | Erstbestellungen, Sondervorgaben, Exportunterstützung | Preisvergleich, Wiederhol-SKUs, Zubehör und Verpackung |
 
 Die beiden arbeiten zusammen. Nutzen Sie Alibaba-Kurse als kostenlosen Maßstab. Wenn die Lücke groß genug ist, verschieben Sie die Wiederholungs-SKU über einen Agenten auf 1688 und behalten Sie die Ersparnisse. Unser [Leitfaden zum Kanalvergleich](https://pepveri.com/de/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-sourcing-channels/) behandelt die Kostenstruktur hinter dieser Wahl.
 
@@ -175,67 +175,59 @@ Keiner der Schritte in diesem Artikel ist kompliziert. Alle von ihnen sind spezi
 ## Häufig gestellte Fragen
 
 **1. Soll ich Aftermarket-Teile über Alibaba oder 1688 beziehen?**
-
 <details>
 <summary>Antwort</summary>
 
-Benutzen Sie beides. Alibaba ist bei einer Erstbestellung einfacher: Englisch, Handelssicherheit und exportfähige Lieferanten. Es bringt auch einen Preisaufschlag mit sich und viele Händler haben keine echten Aktien. 1688 entspricht eher den Fabrikpreisen, ist jedoch nur für China erhältlich und erfordert einen Makler oder einen Einkaufsservice. Viele Käufer vergleichen ihre Produkte auf Alibaba und kaufen dann wiederholte SKUs bei 1688.
+Verwenden Sie beides. Alibaba ist für eine Erstbestellung einfacher: Englisch, Handelssicherheit und exportbereite Lieferanten. Es bietet auch einen Preisaufschlag und viele Händler ohne echte Lagerbestände. 1688 zeigt näher an den Fabrikpreisen an, ist aber nur auf Chinesisch und erfordert einen Agenten oder Einkaufsservice. Viele Käufer vergleichen auf Alibaba und kaufen dann Wiederholungs-SKUs auf 1688.
 </details>
 
 **2. Wie stelle ich sicher, dass ein Teil zum Fahrzeug passt?**
-
 <details>
 <summary>Antwort</summary>
 
-Beginnen Sie mit der OE-Nummer, nicht mit einem Foto. Fügen Sie die Fahrgestellnummer, die Modelljahre und die Marktvariante hinzu. Bestätigen Sie schriftlich die strukturellen Spezifikationen – Gewindegröße, Dichtungsdurchmesser und Bypassdruck für einen Filter; Zahnzahl- und Längenkonvention für einen Riemen. Bitten Sie den Lieferanten, vor der Probenahme die Passgenauigkeit anhand eines unabhängigen Katalogs zu bestätigen.
+Beginnen Sie mit der OE-Nummer, nicht mit einem Foto. Fügen Sie die Fahrgestellnummer, die Modelljahre und die Marktvariante hinzu. Bestätigen Sie die strukturellen Spezifikationen schriftlich – Gewindegröße, Dichtungsdurchmesser und Bypassdruck für einen Filter; Zahnanzahl und Längenkonvention für einen Riemen. Bitten Sie den Lieferanten, vor der Probenahme die Passung anhand eines unabhängigen Katalogs zu bestätigen.
 </details>
 
 **3. Was ist „Vapor Stock“ auf Alibaba?**
-
 <details>
 <summary>Antwort</summary>
 
-Einträge, die reichlich erscheinen, aber nur über wenig echten Bestand verfügen. Für einen chinesischen SUV gab es Hunderte von Angeboten, aber nur drei oder vier Exporteure verfügten über verifizierte Lagerbestands- und Ausstattungskenntnisse. Der Test ist ein Live-Lagervideo mit Ihren spezifischen SKUs und einem aktuellen Zeitstempel. Händler können es nicht herstellen; Aktionäre können.
+Auflistungen, die reichlich aussehen, aber nur wenig tatsächlichen Bestand haben. Für einen chinesischen SUV gab es Hunderte von Angeboten, aber nur drei oder vier Exporteure verfügten über verifizierte Lagerbestands- und Ausstattungskenntnisse. Der Test ist ein Live-Lagervideo mit Ihren spezifischen SKUs und einem aktuellen Zeitstempel. Händler können es nicht produzieren; Aktionäre schon.
 </details>
 
 **4. Wie verwende ich das Preisvergleichstool von 1688?**
-
 <details>
 <summary>Antwort</summary>
 
-Suchen Sie nach der OE-Nummer oder einer Kombination aus Marke und Teil. Öffnen Sie das Vergleichsfenster, um den Stückpreis, die Mindestbestellmenge, die Zahlungsbedingungen und die aktuelle Streitquote für jeden Lieferanten anzuzeigen. Die durchschnittliche Streitquote der Plattform liegt bei etwa 2,9 %. Lieferanten mit einem Vor-Ort-Audit-Abzeichen schneiden deutlich schlechter ab. Wählen Sie nicht den niedrigsten Stückpreis, wenn MOQ und Streitquote schlechter sind.
+Suchen Sie nach der OE-Nummer oder einer Marke-plus-Teile-Kombination. Öffnen Sie das Vergleichsfeld, um Stückpreis, Mindestbestellmenge, Zahlungsbedingungen und die aktuelle Streitquote für jeden Lieferanten anzuzeigen. Die durchschnittliche Streitquote auf der Plattform liegt bei etwa 2,9 %. Lieferanten mit einem Vor-Ort-Prüfungsausweis schneiden deutlich schlechter ab. Wählen Sie nicht den niedrigsten Stückpreis, wenn Mindestbestellmenge und Streitquote schlechter sind.
 </details>
 
 **5. Welche Abzeichen von 1688 bedeuten eigentlich etwas?**
-
 <details>
 <summary>Antwort</summary>
 
-Bei der Vor-Ort-Verifizierung handelt es sich um eine Überprüfung der Anlage durch Dritte. Online-Fabrikdirektoren bedeuten eine schnelle Videoantwort – diese Fabriken antworten in etwa 91 % der Fälle innerhalb von fünf Minuten. Grenzüberschreitende Lieferung bedeutet, dass die Exportqualifikationen überprüft wurden. Anxinbuy bietet Rückerstattungen und Strafen für Fälschungen. Abzeichen reduzieren den Lärm; Sie ersetzen keine Inspektion.
+Vor-Ort-Überprüfung bedeutet, dass ein Dritter das Werk überprüft hat. Fabrikleiter online bedeutet schnelle Videoantwort – diese Fabriken antworten in etwa 91 % der Fälle innerhalb von fünf Minuten. Grenzüberschreitende Lieferung bedeutet, dass Exportqualifikationen überprüft wurden. Anxinbuy bietet Rückerstattungen und Strafen für Fälschungen. Abzeichen reduzieren den Lärm; sie ersetzen keine Inspektion.
 </details>
 
 **6. Benötige ich vor dem Versand eine Inspektion?**
-
 <details>
 <summary>Antwort</summary>
 
-Ja, insbesondere bei einer ersten Bestellung. Fordern Sie vor der endgültigen Zahlung Fotos oder Videos Ihres Referenzteils an, gemessen an Ihren Spezifikationen. Bei Kfz-Elektronik ist das Versäumnis einer Werkskontrolle mit einer Streitquote von etwa 23 % verbunden, was deutlich über dem Plattformdurchschnitt liegt. Ein Sourcing-Agent kann die Prüfung und Inspektion lokal durchführen.
+Ja, insbesondere bei einer ersten Bestellung. Fordern Sie vor der endgültigen Zahlung Fotos oder Videos Ihres Referenzteils an, die anhand Ihrer Spezifikation gemessen werden. Bei Autoelektronik ist das Überspringen einer Werksprüfung mit einer Streitquote von etwa 23 % verbunden, was deutlich über dem Plattformdurchschnitt liegt. Ein Beschaffungsagent kann die Prüfung und Inspektion vor Ort durchführen.
 </details>
 
 **7. Welche Zertifizierungen sollte ein Aftermarket-Teilelieferant haben?**
-
 <details>
 <summary>Antwort</summary>
 
-Für die Automobilindustrie ist IATF 16949 wichtiger als die generische ISO 9001. Für die EU prüfen Sie E-Mark und REACH; für die USA, DOT oder SAE auf Sicherheitsteile. Überprüfen Sie stets die Zertifikatsnummer, den Geltungsbereich und die abgedeckte Charge. Produkte ohne E-Prüfzeichen unterliegen in Europa einer hohen Zollbeschlagnahmequote.
+Für die Automobilindustrie ist IATF 16949 wichtiger als die generische ISO 9001. Für die EU prüfen Sie E-Mark und REACH; für die USA DOT oder SAE für Sicherheitsteile. Überprüfen Sie immer die Zertifikatsnummer, den Geltungsbereich und die Charge, die es abdeckt. Produkte ohne E-Mark-Nummer unterliegen in Europa einer hohen Zollaufbewahrungsquote.
 </details>
 
 **8. Wie sollte eine erste Probeanordnung aussehen?**
-
 <details>
 <summary>Antwort</summary>
 
-Behalten Sie den Preis bei etwa 1.500 bis 2.000 US-Dollar für 12 bis 20 SKUs – Filter, Bremsen, Kühlung und ein Kollisionsteil. Per Flugzeug versenden, um die Rückkopplungsschleife zu komprimieren. Überprüfen Sie bei der Ankunft die Ausstattung, das Material und die Verpackung. Ein kleiner, maßvoller Pilot lehrt Sie mehr als ein großer, optimistischer Befehl.
+Halten Sie den Preis bei etwa 1.500 bis 2.000 US-Dollar für 12 bis 20 SKUs – Filter, Bremsen, Kühlung und ein Kollisionsteil. Versenden Sie per Flugzeug, um die Rückkopplungsschleife zu komprimieren. Überprüfen Sie bei der Ankunft die Ausstattung, das Material und die Verpackung. Ein kleiner, maßvoller Pilot lehrt Sie mehr als eine große, optimistische Bestellung.
 </details>
 
 ## Verwandte Ressourcen

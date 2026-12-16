@@ -1,7 +1,7 @@
 ---
-title: "Autoteile-Cluster Sichuan und Chongqing: Hochleistungs-, Elektrofahrzeug- und Motorkomponenten"
-description: "Im Autoteile-Cluster Chengdu-Chongqing. Was jede Stadt herstellt, die 80-prozentige lokale Beschaffungsrate, echte Lieferkettendaten und wie man dort Schwerlast- und Elektrofahrzeugteile kauft."
-lead: "Im Autoteile-Cluster Chengdu-Chongqing. Was jede Stadt herstellt, die 80-prozentige lokale Beschaffungsrate, echte Lieferkettendaten und wie man dort Schwerlast- und Elektrofahrzeugteile kauft."
+title: "Autoteile Cluster Sichuan und Chongqing für EV"
+description: "Autoteile Cluster Sichuan und Chongqing: Batterien, Motorwellen und Differentialgehäuse – mit 80 % lokaler Zulieferung und EV-Schwerpunkt."
+lead: "Der Chengdu-Chongqing-Cluster denkt in Batterien und Antrieb, nicht in Verschleißteilen."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Grundlagen der Beschaffung von Autoteilen in China"
@@ -17,7 +17,7 @@ faqs:
   - q: "Wo werden in diesem Cluster Elektrofahrzeugbatterien hergestellt?"
     a: "Hauptsächlich in Yibin, Sichuan. Die dortige CATL-Anlage erreichte im Jahr 2025 eine Kapazität von 175,9 GWh. Jede zehnte weltweit hergestellte Batterie stammt von Yibin. Auch Chengdu und Yibin sind Standort großer Batterie- und Festkörperprojekte."
   - q: "Für welche Autoteile ist Sichuan bekannt?"
-    a: "Sichuan ist stark in den Bereichen Energiebatterien, Motorwellen, Differentialgehäuse und Software. Neijiang stellt Motorwellen her, Guang'an stellt Differentialgehäuse her und Mianyang arbeitet an Getriebemagneten."
+    a: "Sichuan ist stark in den Bereichen Energiebatterien, Motorwellen, Differentialgehäuse und Software. Neijiang stellt Motorwellen her, Guang’an stellt Differentialgehäuse her und Mianyang arbeitet an Getriebemagneten."
   - q: "Kann ich in Chongqing schwere LKW-Teile kaufen?"
     a: "Ja. Chongqing verfügt über eine starke Nutzfahrzeugbasis. Qingling exportiert in 35 Länder und arbeitet mit Isuzu an Elektrofahrzeugmodellen zusammen, die in 28 Märkten verkauft werden. Die Region ist auch eine Drehscheibe für den Batteriewechsel von Elektro-Lkw."
   - q: "Wie versende ich Autoteile aus dem chinesischen Inland?"
@@ -44,7 +44,7 @@ Chongqing ist das Fahrzeug- und Technikzentrum. Es verfügt über 19 Fahrzeugher
 
 Sichuan ist das Energie- und Präzisionszentrum. Yibin stellt Batterien her. Chengdu stellt Fahrzeuge und Software her. Kleinere Städte stellen Wellen, Gehäuse und Magnetspulen her. Eine lokale Phrase bringt es auf den Punkt. Chongqing baut das Auto. Yibin speist es mit Strom.
 
-Ein reales Beispiel zeigt die Spaltung. Die Batterie für ein Seres-Fahrzeug stammt aus dem CATL-Werk in Yibin. Die Hinterachsbaugruppe und der Heckrahmen stammen von einem Zulieferer aus Jian'an in Sichuan. Der Kabelbaum stammt von Sichuan Fan Hua. Das Auto wird in Chongqing zusammengebaut. Nichts davon überschreitet eine Provinzgrenze im alten Sinne. Es ist eine durchgehende Kette.
+Ein reales Beispiel zeigt die Spaltung. Die Batterie für ein Seres-Fahrzeug stammt aus dem CATL-Werk in Yibin. Die Hinterachsbaugruppe und der Heckrahmen stammen von einem Zulieferer aus Jian’an in Sichuan. Der Kabelbaum stammt von Sichuan Fan Hua. Das Auto wird in Chongqing zusammengebaut. Nichts davon überschreitet eine Provinzgrenze im alten Sinne. Es ist eine durchgehende Kette.
 
 ### Die 80 % lokale Beschaffungsregel
 
@@ -101,7 +101,7 @@ Die Wirtschaftsentwicklungszone von Chengdu verzeichnete im Jahr 2025 902.000 Fa
 Die kleineren Städte haben scharfe Spezialitäten:
 
 - **Neijiang:** Motorwellen und Rotorwellen. Ein Unternehmen ist von Kurbelwellen für Motoren auf Wellen für Elektrofahrzeuge umgestiegen und liefert Muster innerhalb von drei Monaten.
-- **Guang'an:** Differentialgehäuse und Sicherheitsgurtbänder, geliefert an Integratoren in Chongqing, bevor sie Changan und BYD erreichen.
+- **Guang’an:** Differentialgehäuse und Sicherheitsgurtbänder, geliefert an Integratoren in Chongqing, bevor sie Changan und BYD erreichen.
 - **Mianyang:** Übertragungsmagnete, gemeinsam mit der Qingshan-Industrie in Chongqing durch Winter- und Sommertests entwickelt.
 - **Jiangjin:** Druckgussformen, hochfeste Verbindungselemente und Wärmemanagement-Aluminiumrohre.
 
@@ -120,7 +120,7 @@ Verwenden Sie diese Tabelle, um zu entscheiden, ob das Autoteile-Cluster Sichuan
 | Sichuan (Chengdu) | Fahrzeuge, Software, Baugruppen | Antriebsstrang, Fahrwerk, Innenraum | 42 % | EV-Händler | Schienensee |
 | Sichuan (Bezirke) | Präzisionskomponenten | Motorwellen, Differentiale, Magnetspulen | Teil einer 80 %-Region | Komponentenkäufer | Straße nach Chongqing |
 | Guangdong | Handel und Modifikation | Mischteile, Carbon, Elektronik | Niedriger, händlerlastig | Kleine Käufer, Händler | Seefracht |
-| Zhejiang / Rui'an | Verschleißteile, Vollsortiment | Bremsen, Filter, Stoßdämpfer | Lokal sehr hoch | Großhändler | Seefracht |
+| Zhejiang / Rui’an | Verschleißteile, Vollsortiment | Bremsen, Filter, Stoßdämpfer | Lokal sehr hoch | Großhändler | Seefracht |
 
 ### Wenn der Binnencluster Sinn macht
 
@@ -157,10 +157,10 @@ Senden Sie nicht eine einzige Ausschreibung an die gesamte Region. Ordnen Sie da
 - Motoren und Getriebe: Chongqing und Bishan
 - Schwerlast- und kommerzielle Teile: Chongqing, Jiangjin
 - Batteriemodule und Zellen: Yibin
-- Motorwellen und Differentialgehäuse: Neijiang und Guang'an
+- Motorwellen und Differentialgehäuse: Neijiang und Guang’an
 - Software und intelligente Komponenten: Chengdu
 
-Senden Sie Ihre OE-Nummer, Zeichnung und Jahresmenge an Lieferanten in einer Stadt. Vergleiche Gleiches mit Gleichem. Fünf Zitate aus Chongqing erfahren Sie über mehr als zwanzig aus vier Provinzen.
+Senden Sie Ihre OE-Nummer, Zeichnung und Jahresmenge an Lieferanten in einer Stadt. Vergleiche Gleiches mit Gleichem. Mit fünf Angeboten aus Chongqing erfahren Sie mehr als mit zwanzig aus vier Provinzen.
 
 ### Schritt 2: Prüfen Sie die Lieferkette, nicht eine Fabrik
 
@@ -212,7 +212,6 @@ Autoteile aus Sichuan und Chongqing belohnen Käufer, die planen. Informieren Si
 ## Häufig gestellte Fragen
 
 **1. Ist Chongqing ein guter Ort für die Beschaffung von Autoteilen?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -220,7 +219,6 @@ Ja, wenn Sie Motoren, Getriebe, Hochleistungsteile oder EV-Komponenten benötige
 </details>
 
 **2. Wie unterscheidet sich der Autocluster Chengdu-Chongqing von den Küstenzentren?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -228,7 +226,6 @@ Es ist auf zwei Provinzen aufgeteilt. Chongqing baut Fahrzeuge und Motoren. Sich
 </details>
 
 **3. Wo werden in diesem Cluster Elektrofahrzeugbatterien hergestellt?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -236,15 +233,13 @@ Hauptsächlich in Yibin, Sichuan. Die dortige CATL-Anlage erreichte im Jahr 2025
 </details>
 
 **4. Für welche Autoteile ist Sichuan bekannt?**
-
 <details>
 <summary>Antwort</summary>
 
-Sichuan ist stark in den Bereichen Energiebatterien, Motorwellen, Differentialgehäuse und Software. Neijiang stellt Motorwellen her, Guang'an stellt Differentialgehäuse her und Mianyang arbeitet an Getriebemagneten.
+Sichuan ist stark in den Bereichen Energiebatterien, Motorwellen, Differentialgehäuse und Software. Neijiang stellt Motorwellen her, Guang’an stellt Differentialgehäuse her und Mianyang arbeitet an Getriebemagneten.
 </details>
 
 **5. Kann ich in Chongqing schwere LKW-Teile kaufen?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -252,7 +247,6 @@ Ja. Chongqing verfügt über eine starke Nutzfahrzeugbasis. Qingling exportiert 
 </details>
 
 **6. Wie versende ich Autoteile aus dem chinesischen Inland?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -260,7 +254,6 @@ Nutzen Sie den Rail-Sea-Express oder die China-Europa-Bahnlinie. Ein Schienen-Se
 </details>
 
 **7. Wie hoch ist die lokale Beschaffungsrate in Chengdu-Chongqing?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -268,7 +261,6 @@ Nutzen Sie den Rail-Sea-Express oder die China-Europa-Bahnlinie. Ein Schienen-Se
 </details>
 
 **8. Sollte ein kleiner Käufer aus Sichuan oder Chongqing beziehen?**
-
 <details>
 <summary>Antwort</summary>
 
@@ -301,11 +293,11 @@ Beginnen Sie mit einem Beschaffungspartner. Die Lieferkette erstreckt sich über
 
 - [Übersicht über die Industriecluster für Autoteile in China](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-industrial-clusters/) – die vollständige landesweite Karte der Beschaffungszentren.
 - [Hub für Karosserieteile und Crashteile in Changzhou](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/changzhou-auto-parts-hub/) – Karosserieteile in Erstausrüsterqualität.
-- [Wenzhou & Rui'an: Zhejiangs Komplett-Aftermarket-Cluster](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) – Bremsen, Filter und Sensoren.
+- [Wenzhou & Rui’an: Zhejiangs Komplett-Aftermarket-Cluster](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) – Bremsen, Filter und Sensoren.
 - [Autoteilezentren in Guangdong: Guangzhou, Foshan und Shenzhen](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangdong-auto-parts-hubs/) – Elektrofahrzeuge, Elektronik und Modifikation.
 - [Autoteilegroßhandelsmärkte in Guangzhou: eine dreitägige Route](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangzhou-wholesale-auto-parts-markets/) – Bezirk für Bezirk.
 - [Werkzeugreise nach Ningbo und Yuyao](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/ningbo-yuyao-mold-sourcing/) – die dreitägige Formenroute.
-- [Taizhou Auto Parts Cluster Guide](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/taizhou-auto-parts-cluster/) – Motoren und Motorräder.
+- [Leitfaden zum Autoteile-Cluster Taizhou](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/taizhou-auto-parts-cluster/) – Motoren und Motorräder.
 - [Leitfaden zur Lieferkette für Autoteile in China](https://pepveri.com/de/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/) – wie ein Teil vom Rohmaterial zum Export gelangt.
 - [So importieren Sie Autoteile aus China](https://pepveri.com/de/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/) – Dokumente, Pflichten und der gesamte Prozess.
 - [So überprüfen Sie Autoteilelieferanten in China](https://pepveri.com/de/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/) – Fabrikaudits und Stichprobenkontrollen.

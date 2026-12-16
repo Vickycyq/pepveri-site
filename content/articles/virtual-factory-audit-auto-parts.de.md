@@ -1,7 +1,7 @@
 ---
-title: "Virtuelles Fabrikaudit für Autoteile: Was Sie überprüfen sollten, ohne China zu besuchen"
-description: "Auditieren Sie einen Autoteilelieferanten, ohne nach China fliegen zu müssen. Ein Live-Rundgang-Skript, Gegenprüfungen von Dokumenten, Warnsignale und wann ein externer Prüfer hinzugezogen werden sollte."
-lead: "Auditieren Sie einen Autoteilelieferanten, ohne nach China fliegen zu müssen. Ein Live-Rundgang-Skript, Gegenprüfungen von Dokumenten, Warnsignale und wann ein externer Prüfer hinzugezogen werden sollte."
+title: "Virtuelles Fabrikaudit für Autoteile"
+description: "Virtuelles Fabrikaudit für Autoteile: Live-Video, Dokumentenprüfung und Referenzen – was Sie ohne China-Reise klären können und was nicht."
+lead: "Ein Video ersetzt keine Reise. Es ersetzt aber die meisten Ausreden."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Beschaffungsentscheidungen"
@@ -74,15 +74,15 @@ Ein Lieferant, der eine echte Linie betreibt, meistert diese problemlos. Wer sic
 
 Eine zufällige Videotour verschwendet Zeit. Führen Sie eine feste Agenda durch und vergleichen Sie Lieferanten auf der Grundlage derselben Beweise. Ein strukturiertes virtuelles Fabrikaudit dauert etwa eine Stunde und hinterlässt Notizen, die Sie später verteidigen können.
 
-| Tempo | Segmento | O que confirmar |
+| Zeit | Abschnitt | was zu bestätigen ist |
 |---|---|---|
-| 0-5 minutos | Introdução e identidade | Licença de câmera, nome coincidente com contato |
-| 5 a 15 minutos | almacén de materia prima | Grados, etiquetas de lotes, condições de armazenamento. |
-| 15 a 30 minutos | Linha de montagem | Máquinas em funcionamento, placas de identificação, ordens de trabalho. |
-| 30 a 40 minutos | Trabalho em progresso | Peças em etapas, não apenas produtos terminados. |
-| 40-50 minutos | Inspeção e laboratório | Medidores, etiquetas de calibração, configurações de testes, registros |
-| 50-55 minutos | Embalagem e despacho | Cajas, etiquetas, estoque, envio para quem. |
-| 55 bis 60 Minuten | Perguntas | Eigentum des Prozesses, Unterauftragnehmer, Kapazität. |
+| 0–5 Min. | Vorstellung und Identität | Lizenz im Bild, Name stimmt mit Kontakt überein |
+| 5–15 Min. | Rohstofflager | Sorten, Chargenetiketten, Lagerbedingungen |
+| 15–30 Min. | Produktionslinie | laufende Maschinen, Typenschilder, Arbeitsaufträge |
+| 30–40 Min. | Ware in Arbeit | Teile in verschiedenen Stufen, nicht nur Fertigware |
+| 40–50 Min. | Prüfung und Labor | Messmittel, Kalibrieretiketten, Prüfaufbau, Aufzeichnungen |
+| 50–55 Min. | Verpackung und Versand | Kartons, Etiketten, Bestand, Sendung für wen |
+| 55–60 Min. | Fragen | Prozessverantwortung, Fremdvergabe, Kapazität |
 
 Befolgen Sie bei jedem Kandidaten die gleiche Reihenfolge. Dann reihen sich Ihre Notizen aneinander und aus einem virtuellen Fabrikaudit wird ein fairer Vergleich statt einer Reihe von Eindrücken. Fragen Sie, wer für jeden Schritt im Prozess verantwortlich ist. Ein Lieferant, der an einem kleinen Standort sagt: „Wir machen alles“, verrät entweder die Wahrheit oder verheimlicht den Subunternehmer. Notieren Sie sich die Maschinennamen und Chargennummern, die Sie sehen. Wenn Sie mit dem nächsten Lieferanten sprechen, werden dieselben Fragen noch schärfer gestellt.
 
@@ -139,15 +139,15 @@ Ein Importeur in Dubai lieferte eine erste Bestellung von Querlenkern, deren Wer
 
 Keine der beiden Methoden ist immer richtig. Passen Sie die Methode an das Risiko und die Phase an.
 
-| Situation | Virtuelle Verwendung | Uso keine Website |
+| Situation | virtuell nutzen | vor Ort nutzen |
 |---|---|---|
-| Erster Kontakt, viele Kandidaten | Si | Nein |
-| Pedido de teste pequeno, peça de baixo riesgo | Si | Nein |
-| Anbieter in einer anderen Region | Si | Tal vez |
-| Peça strutural ou de segurança | Erkennung einzelner Personen | Sim, Antes machen Lautstärke |
-| Große erste Produktionszeit | Nein | Si |
-| Renovieren Sie einen großen Platz | Schnelle Verarbeitung | Auditoria completa periodica |
-| Disputa oder Falha de Qualidade | Grundierung passo | Fazer eine Begleitung |
+| Erstkontakt, viele Kandidaten | ja | nein |
+| kleine Testbestellung, geringrisiko-Teil | ja | nein |
+| Lieferant in einer anderen Region | ja | eventuell |
+| sicherheits- oder strukturkritisches Teil | nur zur Vorauswahl | ja, vor Serienbeginn |
+| große erste Produktionsserie | nein | ja |
+| Verlängerung eines langjährigen Lieferanten | schnelle Prüfung | periodisches Vollaudit |
+| Streitfall oder Qualitätsfehler | erster Schritt | Nachverfolgung |
 
 Der günstige Weg geht zunächst virtuell, später vor Ort. Verwenden Sie den Anruf, um eine Liste von acht auf zwei zu reduzieren. Dann geben Sie Ihr Reisebudget für die beiden wichtigen Dinge aus. Unser [persönlicher Beschaffungsleitfaden](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) erklärt, was zu tun ist, wenn Sie vor Ort sind.
 
@@ -174,84 +174,66 @@ Ein Lieferant, der sich auf diese Liste vorbereitet, ist kein schlechtes Zeichen
 ## FAQ
 
 **1. Kann ich einen chinesischen Autoteilelieferanten überprüfen, ohne ihn persönlich zu besuchen?**
-
 <details>
 <summary>Antwort</summary>
 
-Ja, aber mit Grenzen. Ein Live-Video-Audit und Dokumentenprüfungen können bestätigen, dass die Site existiert, die Maschinen laufen und die Leute ihren Prozess kennen. Es kann weder die Rückverfolgbarkeit der Charge noch die Tatsache nachgewiesen werden, dass das Werk genau Ihre Bestellung aufgegeben hat. Fügen Sie eine Inspektion durch Dritte hinzu, wenn viel auf dem Spiel steht.
-
+Ja, aber mit Einschränkungen. Ein Live-Video-Audit plus Dokumentenprüfungen können bestätigen, dass der Standort existiert, die Maschinen laufen und die Leute ihren Prozess kennen. Es kann nicht die Chargenrückverfolgbarkeit nachweisen oder dass die Fabrik Ihre genaue Bestellung aufgegeben hat. Fügen Sie eine Inspektion durch Dritte hinzu, wenn viel auf dem Spiel steht.
 </details>
 
 **2. Warum sollte ich ein aufgezeichnetes Werksvideo ablehnen?**
-
 <details>
 <summary>Antwort</summary>
 
-Clips werden zwischen Verkäufern wiederverwendet. Eine aufgezeichnete Tour zeigt, was jemand Ihnen zeigen möchte, gefilmt, wenn es ihm passt. Bitten Sie um einen Live-Anruf, bei dem Sie den Rundgang leiten, einen außerplanmäßigen Stopp im Lager beantragen und beobachten, wie der Lieferant auf unerwartete Fragen reagiert.
-
+Clips werden zwischen Verkäufern wiederverwendet. Ein aufgezeichneter Rundgang zeigt, was jemand Ihnen zeigen möchte, gefilmt, wenn es ihm passt. Bitten Sie um einen Live-Anruf, bei dem Sie den Rundgang leiten, einen außerplanmäßigen Halt im Lager anfordern und beobachten, wie der Lieferant auf unerwartete Fragen reagiert.
 </details>
 
 **3. Worauf sollte ich bei einem Live-Fabrikrundgang achten?**
-
 <details>
 <summary>Antwort</summary>
 
-Beobachten Sie den Weg vom Tor durch das Rohstofflager, die Produktionslinie, die laufenden Arbeiten, die Inspektion und den Verpackungsbereich. Suchen Sie nach Maschinentypenschildern, Chargenkarten, Kalibrierungsetiketten und aktiven Arbeiten. Eine fertige Wand allein beweist wenig.
-
+Beobachten Sie den Weg vom Tor über das Rohstofflager, die Produktionslinie, die laufenden Arbeiten, die Inspektion und den Verpackungsbereich. Achten Sie auf Maschinentypenschilder, Chargenkarten, Kalibrierungsetiketten und aktive Arbeiten. Eine Wand mit fertigen Waren allein beweist sehr wenig.
 </details>
 
 **4. Woher weiß ich, dass das Video wirklich ihre Fabrik ist?**
-
 <details>
 <summary>Antwort</summary>
 
-Bitten Sie sie, den Gewerbeschein und das Fabrikschild in derselben Aufnahme zu zeigen, wobei das heutige Datum auf Papier geschrieben sein muss. Vergleichen Sie den Namen mit der USCC-Registrierung. Fragen Sie die Arbeiter, was sie herstellen. Überprüfen Sie die Adresse auf einer Karte. Mehrere kleine Bestätigungen schlugen ein ausgefeiltes Video.
-
+Bitten Sie sie, die Geschäftslizenz und das Fabrikschild in derselben Aufnahme zu zeigen, wobei das heutige Datum auf Papier geschrieben ist. Vergleichen Sie den Namen mit der USCC-Registrierung. Fragen Sie die Arbeiter, was sie herstellen. Überprüfen Sie die Adresse auf einer Karte. Mehrere kleine Bestätigungen schlagen ein ausgefeiltes Video.
 </details>
 
 **5. Was kann ein virtuelles Audit nicht überprüfen?**
-
 <details>
 <summary>Antwort</summary>
 
-Es kann nicht nachgewiesen werden, wer Ihre Charge tatsächlich hergestellt hat, wie hoch die tatsächliche monatliche Kapazität ist, ob Zertifikate diese Linie abdecken oder ob der Lieferant Unteraufträge vergibt. Dafür benötigen Sie Chargenprotokolle, Prüfberichte, eine Fremdprüfung oder einen Vor-Ort-Besuch vor einem Großauftrag.
-
+Es kann nicht nachgewiesen werden, wer Ihre Charge tatsächlich hergestellt hat, wie hoch die tatsächliche monatliche Kapazität ist, ob Zertifikate diese Linie abdecken oder ob der Lieferant Unteraufträge vergibt. Dafür benötigen Sie Chargenprotokolle, Testberichte, eine Inspektion durch Dritte oder einen Besuch vor Ort vor einer Großbestellung.
 </details>
 
 **6. Wann sollte ich für eine Werksinspektion durch einen Dritten bezahlen?**
-
 <details>
 <summary>Antwort</summary>
 
-Wenn die erste Bestellung groß ist, das Teil sicherheitsrelevant ist, Sie keine Vorgeschichte mit dem Lieferanten haben oder das Video Zweifel aufkommen lässt. Ein Inspektor kann die Linie überprüfen, Proben bezeugen und Dokumente vor Ort bestätigen, um einen Bruchteil eines potenziellen Verlusts zu ermitteln.
-
+Wenn der erste Auftrag groß ist, das Teil sicherheitsrelevant ist, Sie keine Vorgeschichte mit dem Lieferanten haben oder das Video Zweifel aufkommen lässt. Ein Inspektor kann die Linie überprüfen, Proben bezeugen und Dokumente vor Ort bestätigen, um einen Bruchteil des potenziellen Verlusts zu gewährleisten.
 </details>
 
 **7. Was ist der Unterschied zwischen einem virtuellen und einem Vor-Ort-Audit?**
-
 <details>
 <summary>Antwort</summary>
 
-Ein virtuelles Audit ist schnell, günstig und gut zur Überprüfung. Bei einem Vor-Ort-Audit können Sie Teile anfassen, Maschinen öffnen, die Kalibrierung überprüfen und Chargenprotokolle ohne Filter lesen. Nutzen Sie die virtuelle Möglichkeit, um in die engere Auswahl zu kommen, und vor Ort, bevor Sie sich auf Volumen festlegen.
-
+Ein virtuelles Audit ist schnell, kostengünstig und gut für die Überprüfung. Bei einem Vor-Ort-Audit können Sie Teile anfassen, Maschinen öffnen, die Kalibrierung überprüfen und Chargenprotokolle ohne Filter lesen. Verwenden Sie virtuell, um eine Auswahl zu treffen, und vor Ort, bevor Sie sich auf Volumen festlegen.
 </details>
 
 **8. Welche Dokumente sollte ich während eines Videoanrufs überprüfen?**
-
 <details>
 <summary>Antwort</summary>
 
-Die Geschäftslizenz und ihr 18-stelliger Code, der Umfang eines etwaigen IATF 16949- oder ISO-Zertifikats, ein aktuelles Materialzertifikat und der Name des Bankbegünstigten. Jedes sollte mit dem Namen und der Website übereinstimmen, die Sie auf der Kamera sehen.
-
+Die Geschäftslizenz und ihr 18-stelliger Code, der Umfang eines etwaigen IATF 16949- oder ISO-Zertifikats, ein aktuelles Materialzertifikat und der Name des Bankbegünstigten. Alles sollte mit dem Namen und der Website übereinstimmen, die Sie auf der Kamera sehen.
 </details>
 
 **9. Was sind die Warnsignale bei einem virtuellen Fabrikaudit?**
-
 <details>
 <summary>Antwort</summary>
 
-Ablehnung eines Live-Anrufs, Signalausfälle in entscheidenden Momenten, Anzeige nur fertiger Teile, ein Schild, das nicht zur Lizenz passt, ein Angebot, das nicht zur Anlagengröße passt, und Muster, die von einer anderen Adresse eintreffen. Zwei davon sollten die Bestellung stoppen.
-
+Verweigerung eines Live-Anrufs, Signalausfälle in entscheidenden Momenten, Anzeige nur fertiger Teile, ein Schild, das nicht mit der Lizenz übereinstimmt, ein Angebot, das nicht zur Anlagengröße passt, und Muster, die von einer anderen Adresse eintreffen. Alle zwei davon sollten die Bestellung stoppen.
 </details>
 
 ## Verwandte Ressourcen
@@ -270,7 +252,7 @@ Ablehnung eines Live-Anrufs, Signalausfälle in entscheidenden Momenten, Anzeige
 - [So überprüfen Sie chinesische Autoteilelieferanten vor Großbestellungen](https://pepveri.com/de/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) – die Dokumentenebene der Überprüfung.
 - [So finden Sie zuverlässige Autoteilelieferanten in China](https://pepveri.com/de/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/find-reliable-auto-parts-suppliers/) – Erstellen Sie die Auswahlliste, bevor Sie ein Audit durchführen.
 - [Fabrik, Händler, Händler und Großhändler](https://pepveri.com/de/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/) – wissen Sie, wer am anderen Ende des Gesprächs ist.
-- [So besuchen Sie China Auto Parts Markets & Factories](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) – die Vor-Ort-Version dieses Audits.
+- [So besuchen Sie chinesische Autoteilemärkte und Fabriken](https://pepveri.com/de/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) – die Vor-Ort-Version dieses Audits.
 - [So finden Sie zuverlässige Fabriken für Kohlefaserverbundwerkstoffe in China](https://pepveri.com/de/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/carbon-fiber-composite-factories-china/) – ein Live-Walk-Beispiel für eine Kategorie.
 - [Was ist eine OE-Teilenummer und wie wird sie verwendet?](https://pepveri.com/de/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-part-number-sourcing-auto-parts-china/) – Geben Sie die richtige Nummer in die Audit-Anfrage ein.
 - [Verpacken von Autoteilen für die Seefracht](https://pepveri.com/de/resources/sourcing-considerations/incoterms-landed-cost-payment/packing-auto-parts-sea-freight/) – Durchführung der Verpackungskontrolle in einem Live-Videoanruf.
