@@ -42,7 +42,7 @@ Chen Tian geschlossen. Der Guangzhou-Markt war einst der berühmteste Gebrauchtt
 
 Tianjin Bohai wurde im Jahr 2025 geräumt. Es umfasste 400 mu und beherbergte 800 Händler mit einem Jahreshandel von über 5 Milliarden CNY. Die Seite wurde geleert. Der alte Zhiyou-Markt in Guangzhou wurde 2022 geschlossen. Auf seinem Höhepunkt wickelte er die Hälfte des Ersatzteilverkaufs der Stadt ab.
 
-Stellen Sie sich das vor. Sie haben einen Leitfaden zu Autoteilemärkten in China aus dem Jahr 2018 gelesen. Sie buchen ein Hotel in der Nähe von Chen Tian. Sie kommen mit einem leeren Einkaufswagen und einer Liste mit Geschäftsnummern an. Keiner von ihnen antwortet. Du hast zwei Tage verloren. Dies geschieht jeden Monat.
+Stellen Sie sich das vor. Sie haben einen Leitfaden zu Autoteilemärkten in China aus dem Jahr 2018 gelesen. Sie buchen ein Hotel in der Nähe von Chen Tian. Sie kommen mit einem leeren Einkaufswagen und einer Liste mit Geschäftsnummern an. Keiner von ihnen antwortet. Sie haben zwei Tage verloren. Dies geschieht jeden Monat.
 
 Bestätigen Sie die Adresse bei Ihrem Lieferanten eine Woche vor Ihrem Flug zu einem Autoteilemarkt. Nicht im Monat zuvor. Die Märkte bewegen sich derzeit schnell.
 

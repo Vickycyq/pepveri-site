@@ -116,7 +116,7 @@ Eine umfassendere Sicht darauf, wie Werkzeuge zu einem Entwicklungsprogramm pass
 
 Die Versuche klingen gleich, aber jeder beantwortet eine andere Frage. Eine Verwechslung führt zu schlechten Zulassungen.
 
-- **T0** ist der interne Test der Fabrik. Du bist nicht da. Erwarten Sie Einfallstellen, Blitzlicht und kurze Aufnahmen.
+- **T0** ist der interne Test der Fabrik. Sie sind nicht dabei. Erwarten Sie Einfallstellen, Grate und Kurzschüsse.
 - **T1** ist die erste Probe des angegebenen Harzes, die Ihnen mit einem Maßbericht zugesandt wird.
 - **T2** ist ein Korrekturlauf, wenn T1 die Zeichnung verfehlt.
 - **Goldene Probe** ist die genehmigte Einheit, der die zukünftige Produktion entsprechen muss.

@@ -54,7 +54,7 @@ Hinter dem Label „Carbonfaserfabrik“ verbergen sich drei Geschäftsmodelle. 
 
 Ein Materiallieferant verkauft Carbongewebe, Prepreg oder Tow. Es geht um 3K-Twill, 200 g/m² und T700-Qualität. Es verfügt über Rollen, ein Lager und einen Schneidetisch. Es gibt keine Formen, keinen Layup-Raum und keinen Aushärtezyklus.
 
-Diese Lieferanten kennen ihr Material. Sie können das Harzsystem und die Fasercharge benennen. Sie können deine Kapuze nicht herstellen. Wenn ein Stoffhändler ein fertiges Teil anbietet, zitiert er das Geschäft eines anderen. Sie verlieren die Kontrolle über den Prozess. Gute Fabriken für Kohlefaserverbundwerkstoffe in China verkaufen zwar auch Material, zeigen Ihnen aber die Linie, aus der das Teil hergestellt wird.
+Diese Lieferanten kennen ihr Material. Sie können das Harzsystem und die Fasercharge benennen. Sie können Ihre Motorhaube nicht herstellen. Wenn ein Stoffhändler ein fertiges Teil anbietet, gibt er das Angebot einer anderen Fabrik weiter. Sie verlieren die Kontrolle über den Prozess. Gute Fabriken für Kohlefaserverbundwerkstoffe in China verkaufen zwar auch Material, zeigen Ihnen aber die Linie, aus der das Teil hergestellt wird.
 
 ### Handlayup-Workshops: günstig, schnell, variabel
 

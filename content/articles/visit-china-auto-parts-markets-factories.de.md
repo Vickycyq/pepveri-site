@@ -68,7 +68,7 @@ Märkte und Fabriken lösen unterschiedliche Probleme. Sie zu vermischen, versch
 | | Marktbesuch | Werksbesichtigung |
 |---|---|---|
 | Hauptziel | Sortiment ansehen, Preise vergleichen, Lagerbestand finden | Überprüfen Sie Prozess, Kapazität und Qualitätssystem |
-| Was du ansiehst | Stände, Muster, Mindestbestellmengen | Maschinen, Kalibrierung, Chargenprotokolle |
+| Was Sie ansehen | Stände, Muster, Mindestbestellmengen | Maschinen, Kalibrierung, Chargenprotokolle |
 | Am besten für | Kleine Konvolute, Gebrauchtteile, Schnellversuche | Kundenspezifische Teile, Sicherheitsteile, langfristige Lieferung |
 | Typische Ausgabe | 5–10 Lieferantenkontakte, Musterbeutel | Auditergebnis, FAI, Kontrollplan |
 | Benötigte Zeit | 1–2 Tage pro Stadt | Halber bis ganzer Tag pro Fabrik |

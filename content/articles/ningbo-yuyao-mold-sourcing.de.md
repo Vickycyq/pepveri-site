@@ -171,7 +171,7 @@ Eine niedrige Zahl ist nicht immer ein gutes Angebot. Schauen Sie sich fünf Din
 
 Geben Sie im Vertrag die Formeigentümerschaft auf Ihren Namen an. Notieren Sie die Formnummer und machen Sie Fotos des Werkzeugs mit Ihrer Teilenummer darauf. Fügen Sie eine Klausel hinzu, mit der Sie das Werkzeug in eine andere Fabrik verschieben können.
 
-Hier liegt ein echter Misserfolg vor. Ein Käufer zahlte für eine Form im Wert von 6.000 US-Dollar, ohne die Eigentumsrechte schriftlich festzuhalten. Zwei Jahre später wollte er die Produktion verlagern. Der Lieferant sagte, das Werkzeug gehöre ihm. Der Käufer zahlte erneut, um seine eigene Form zurückzubekommen. Das passiert oft. Lass es nicht zu, dass es dir passiert.
+Hier liegt ein echter Misserfolg vor. Ein Käufer zahlte für eine Form im Wert von 6.000 US-Dollar, ohne die Eigentumsrechte schriftlich festzuhalten. Zwei Jahre später wollte er die Produktion verlagern. Der Lieferant sagte, das Werkzeug gehöre ihm. Der Käufer zahlte erneut, um seine eigene Form zurückzubekommen. Das passiert oft. Lassen Sie es nicht zu, dass es Ihnen passiert.
 
 Fragen Sie nach T1-, T2- und T3-Proben. T1 prüft die Form. T2 prüft die Passform. T3 prüft Material und Verarbeitung. Bezahlen Sie den Restbetrag des Werkzeugs erst nach T3-Genehmigung.
 

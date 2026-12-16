@@ -141,7 +141,7 @@ Für viele Aftermarket-Teile reicht eine Erstmusterprüfung plus Kontrollplan au
 
 ## Schützen Sie das Werkzeug und das Design
 
-Du hast die Form bezahlt. Das bedeutet nicht, dass es Ihnen gehört. Tragen Sie es in den Vertrag ein.
+Sie haben die Form bezahlt. Das bedeutet nicht, dass sie Ihnen gehört. Tragen Sie es in den Vertrag ein.
 
 - Nennen Sie den Eigentümer des Werkzeugs, der Zeichnungen und des CAD.
 - Notieren Sie den Standort der Form, die Anzahl der Hohlräume und die Wartungspflicht.
