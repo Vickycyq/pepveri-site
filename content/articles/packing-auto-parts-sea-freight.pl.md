@@ -1,7 +1,7 @@
 ---
-title: "Pakowanie części samochodowych do transportu morskiego: jak uniknąć uszkodzeń w transporcie"
-description: "Jak pakować części samochodowe do transportu morskiego: skrzynki ISPM 15, środki zapobiegające rdzy VCI, środki osuszające i zasady zgłaszania roszczeń decydujące o tym, kto płaci w przypadku awarii opakowania."
-lead: "Jak pakować części samochodowe do transportu morskiego: skrzynki ISPM 15, środki zapobiegające rdzy VCI, środki osuszające i zasady zgłaszania roszczeń decydujące o tym, kto płaci w przypadku awarii opakowania."
+title: "Pakowanie Części Samochodowych do Transportu Morskiego"
+description: "Pakowanie części samochodowych do transportu morskiego: kartony, palety, wilgoć i etykiety. Jak zapobiec uszkodzeniom w drodze."
+lead: "Dobra część może dotrzeć uszkodzona – o pakowaniu decyduje więcej niż o cenie."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Rozważania dotyczące zaopatrzenia"
@@ -11,30 +11,30 @@ date: "2026-12-12"
 draft: false
 faqs:
   - q: "Dlaczego części samochodowe wymagają specjalnego opakowania do transportu morskiego?"
-    a: "„Kontener przebywa od 25 do 40 dni w warunkach wahań temperatury, wilgotności powyżej 70%, kondensacji i ciągłych wibracji. Opakowanie, które sprawdza się w ciężarówce, często zawodzi na morzu. Tektura falista może stracić około połowę swojej wytrzymałości na ściskanie przy wysokiej wilgotności”."
+    a: "Kontener przebywa od 25 do 40 dni w warunkach wahań temperatury, wilgotności powyżej 70%, kondensacji i ciągłych wibracji. Opakowanie, które sprawdza się w ciężarówce, często zawodzi na morzu. Tektura falista może stracić około połowę swojej wytrzymałości na ściskanie przy wysokiej wilgotności”."
   - q: "Co to jest ISPM 15 i czy go potrzebuję?"
     a: "To międzynarodowy standard dotyczący opakowań drewnianych. Skrzynie, palety i materiały sztauerskie z litego drewna muszą być poddawane obróbce cieplnej w temperaturze 56°C przez 30 minut i opatrzone pieczęcią IPPC. Drewno niespełniające wymagań może zostać odrzucone lub poddane fumigacji na własny koszt."
   - q: "Jak zapobiec rdzewieniu części samochodowych w kontenerze?"
-    a: "„Użyj razem trzech warstw: papieru lub folii VCI w pobliżu metalowej powierzchni, bariery dla wilgoci wokół części i środka osuszającego wewnątrz obudowy. Sam olej nie wystarczy na długą podróż morską, a stalowe taśmy mogą wprowadzić rdzę”."
+    a: "Użyj razem trzech warstw: papieru lub folii VCI w pobliżu metalowej powierzchni, bariery dla wilgoci wokół części i środka osuszającego wewnątrz obudowy. Sam olej nie wystarczy na długą podróż morską, a stalowe taśmy mogą wprowadzić rdzę”."
   - q: "Co to jest deszcz kontenerowy i jak mu zapobiegać?"
-    a: "„To kondensacja, która powstaje, gdy kontener ochładza się w nocy, a wilgoć z powietrza kapie na ładunek. Kontroluj go za pomocą środka osuszającego, suchego ładunku, barier przeciw wilgoci i kart wskaźników wilgotności. Kontener o długości 40 stóp często potrzebuje od 12 do 14 kg środka osuszającego na bazie chlorku wapnia”."
+    a: "To kondensacja, która powstaje, gdy kontener ochładza się w nocy, a wilgoć z powietrza kapie na ładunek. Kontroluj go za pomocą środka osuszającego, suchego ładunku, barier przeciw wilgoci i kart wskaźników wilgotności. Kontener o długości 40 stóp często potrzebuje od 12 do 14 kg środka osuszającego na bazie chlorku wapnia”."
   - q: "Czy mogę ubiegać się o odszkodowanie w przypadku uszkodzenia opakowania?"
-    a: "„Często tylko częściowo. Przewoźnicy i ubezpieczyciele wykluczają niewystarczające opakowanie, a odpowiedzialność jest zwykle ograniczona do jednej przesyłki, na przykład do 666,67 SDR zgodnie z odpowiednimi przepisami. Część o wysokiej wartości uszkodzona przez złe opakowanie może spowodować większość strat”."
+    a: "Często tylko częściowo. Przewoźnicy i ubezpieczyciele wykluczają niewystarczające opakowanie, a odpowiedzialność jest zwykle ograniczona do jednej przesyłki, na przykład do 666,67 SDR zgodnie z odpowiednimi przepisami. Część o wysokiej wartości uszkodzona przez złe opakowanie może spowodować większość strat”."
   - q: "Pudełko, skrzynia czy paleta, czego powinienem użyć?"
-    a: "„Lekkie części o masie poniżej około 15 kg można przewozić w mocnych kartonach. Delikatna elektronika wymaga pianki i ochrony antystatycznej. Ciężkie jednostki o wadze powyżej około 150 funtów wymagają skrzyń ISPM 15 z wewnętrznymi wzmocnieniami. Zamówienia masowe są dostarczane na paletach owiniętych folią stretch”."
+    a: "Lekkie części o masie poniżej około 15 kg można przewozić w mocnych kartonach. Delikatna elektronika wymaga pianki i ochrony antystatycznej. Ciężkie jednostki o wadze powyżej około 150 funtów wymagają skrzyń ISPM 15 z wewnętrznymi wzmocnieniami. Zamówienia masowe są dostarczane na paletach owiniętych folią stretch”."
   - q: "Ile środka osuszającego potrzebuję?"
-    a: "„To zależy od wielkości kontenera i długości rejsu. W kontenerze 20-stopowym zwykle zużywa się od 6 do 8 kg chlorku wapnia, a w kontenerze 40-stopowym od 12 do 14 kg. Umieść słupki na ścianach i torby na wierzchu ładunku, a do zapieczętowanych opakowań dodaj karty wilgotności”."
+    a: "To zależy od wielkości kontenera i długości rejsu. W kontenerze 20-stopowym zwykle zużywa się od 6 do 8 kg chlorku wapnia, a w kontenerze 40-stopowym od 12 do 14 kg. Umieść słupki na ścianach i torby na wierzchu ładunku, a do zapieczętowanych opakowań dodaj karty wilgotności”."
   - q: "Co powinienem powiedzieć mojemu dostawcy o pakowaniu przed produkcją?"
-    a: "„Określ metodę pakowania w zamówieniu, wymagaj drewna ISPM 15, jeśli jest używane, poproś o zdjęcia podczas pakowania i powiąż końcową płatność z kontrolą pakowania. Specyfikacja pozostawiona ustnie to specyfikacja, na podstawie której nie możesz się ubiegać”."
+    a: "Określ metodę pakowania w zamówieniu, wymagaj drewna ISPM 15, jeśli jest używane, poproś o zdjęcia podczas pakowania i powiąż końcową płatność z kontrolą pakowania. Specyfikacja pozostawiona ustnie to specyfikacja, na podstawie której nie mogą Państwo się ubiegać”."
   - q: "Jak sprawdzić opakowanie bez wizyty w fabryce?"
-    a: "„Poproś o transmisję wideo na żywo z linii pakowania, zdjęcia wnętrza skrzynek przed zamknięciem, użytego środka osuszającego i VCI oraz pieczątkę IPPC. Nasz wirtualny przewodnik po audycie pokazuje, jak przeprowadzić tę kontrolę”."
+    a: "Poproś o transmisję wideo na żywo z linii pakowania, zdjęcia wnętrza skrzynek przed zamknięciem, użytego środka osuszającego i VCI oraz pieczątkę IPPC. Nasz wirtualny przewodnik po audycie pokazuje, jak przeprowadzić tę kontrolę”."
 ---
 
 Importer z Rotterdamu otworzył kontener i znalazł obudowę mechanizmu różnicowego z pękniętym uchem montażowym. Kiedy fabryka przesłała zdjęcia, skrzynia wyglądała solidnie. Stalowe taśmy przetarły róg, odlew przesunął się wraz z przechyleniem statku, a część o wartości 1850 dolarów stała się złomem. Przewoźnik jako przyczynę podał opakowanie i odmówił. Ubezpieczyciel powołał się na tę samą klauzulę. Oferta ugody wyniosła 666,67 SDR, czyli około 900 dolarów, a i to wymagało walki.
 
-Pakowanie części samochodowych do transportu morskiego nie jest czynnością polegającą na oklejaniu taśmą i bąbelkami. To inżynieria ryzyka. Kontener wykona określone czynności z Twoim ładunkiem w ciągu 25–40 dni, a podpisane przez Ciebie dokumenty zadecydują, kto zapłaci, kiedy to nastąpi. W tym przewodniku omówione są obie strony: jak się pakować i jak zasady dotyczące roszczeń kształtują, co tak naprawdę oznacza „wystarczająco dobre”.
+Pakowanie części samochodowych do transportu morskiego nie jest czynnością polegającą na oklejaniu taśmą i bąbelkami. To inżynieria ryzyka. Kontener wykona określone czynności z Państwa ładunkiem w ciągu 25–40 dni, a podpisane przez Ciebie dokumenty zadecydują, kto zapłaci, kiedy to nastąpi. W tym przewodniku omówione są obie strony: jak się pakować i jak zasady dotyczące roszczeń kształtują, co tak naprawdę oznacza „wystarczająco dobre”.
 
-## Co właściwie pojemnik robi z Twoim opakowaniem
+## Co właściwie pojemnik robi z Państwa opakowaniem
 
 Kontener nie jest magazynem, który się przemieszcza. Jest to stalowa skrzynia, która ma własną pogodę i poddaje jednocześnie pięciu naprężeniom wszystko, co zbudowano do pakowania części samochodowych do transportu morskiego.
 
@@ -70,12 +70,12 @@ Celnicy i inspektorzy przeprowadzają przybliżony test: czy rozsądny nadawca, 
 
 Dobre opakowanie eksportowe części samochodowych radzi sobie z czterema zagrożeniami jednocześnie. Większość niepowodzeń w pakowaniu części samochodowych do transportu morskiego wynika z zakrycia jednego i ignorowania pozostałych.
 
-| Abmessengen | Fonte Chiefe de Riesgo | Spiaggia centralna | Fallo tipico |
-|---|---|---|---|
-| Umore | 70–95% HR, Inhaltsfluss, longue Ladung | Película barrera, seca, content seco. | Floração de ossido, moho, etykieta disueltas. |
-| Choque i wibracje | Barco-, Manejo- i Carretera-Bewegung. | Sperrblock, Suspendierung, senza spazio livre. | Bedingung: Unzulänglichkeiten, Unzulänglichkeiten, gereizte Oberflächen |
-| Korozja | Humedad mais acero desnudo, metais mixtos | Carta o pellicola VCI, huile, sans feuilles d'aço. | Cojinetes agarrotados, caras mecanizadas picadas |
-| Apilado i geladen | Peso arriba, Rolo de conteúdo | Caixas de Cartão, Mesas de Borda, Plano de Carga Classificado | Capa inférieure aplastada, Paleta colapsada |
+| wymiar | główny ryzyko źródło | podstawowy działanie | typowy awaria |
+| --- | --- | --- | --- |
+| wilgoć | 70–95% RH, kontener deszcz, mokry załadunek | bariera folia, środek osuszający, suchy kontener | rdza wykwit, forma, rozpuszczony etykiety |
+| udar i wibracje | wysyłać ruch, obsługa, droga nogi | pianka blokowanie, zawieszenie, brak wolny przestrzeń | pęknięty odlewy, wygięty wsporniki, przetarty powierzchnie |
+| korozja | wilgoć plus goły stal, mieszany metale | VCI papier lub folia, olej, brak stal taśmowanie | zajęty łożyska, zębaty obrabiany powierzchnie |
+| układanie i obciążenie | waga powyżej, kontener rolka | oceniany kartony, krawędź płytki, obciążenie plan | zgnieciony dno warstwa, zapadnięty paleta |
 
 ### Tanie zyski i fałszywe oszczędności
 
@@ -85,20 +85,20 @@ Deski krawędziowe kosztują grosze i zapobiegają większości uszkodzeń spowo
 
 Nie ma pudełka uniwersalnego. Dopasuj opakowanie do wagi części, jej kruchości i wrażliwości powierzchni.
 
-| Tipo di Pacote | Tipico di Coût | Schutzniveau | Le meilleur wlać |
-|---|---|---|---|
-| Karta doppia | Baixo | Bazylika | Filtro, sensore, piccola forma, 15 kg-kleinteile. |
-| Caixa con schiuma lub wstaw modellato | Basso i medio | Bene | ECU, Antriebe, Beleuchtung, Präzisionskomponenten. |
-| Caja de madera contrachapada | Średni | Alt | Peças fundidas, bomby, turbosprężarki, carcaças mecanizadas. |
-| Cajón de madeira mit internem Refuerzo. | Moyen i in | molt alt | Più di 150 libbre, Leerlaufgewichte, Gewichte |
-| Tavolozza di film più estirável et cantonês | Basso na jednostkę | Średni | Cajas a Granel, Pedidos de SKU Mixtos |
+| pakować typ | typowy koszt | ochrona poziom | Najlepsze dla |
+| --- | --- | --- | --- |
+| podwójna ściana karton | Niski | Podstawowy | filtry, czujniki, mały wykończenie, części poniżej 15 kg |
+| Karton z pianką lub formowaną wkładką | Niski do średniego | Dobre | ECU, siłowniki, oświetlenie, precyzja zespoły |
+| sklejka skrzynia | Średni | Wysoki | odlewy, pompy, turbochargers, obrabiany obudowy |
+| drewno skrzynia z wewnętrzny wzmocnienie | średni do wysoki | bardzo wysoki | jednostki powyżej 150 funty, karoseria panele, osie |
+| paleta plus rozciąganie folia i krawędź płytki | niski na jednostka | Średni | Kartony zbiorcze, zamówienia mieszane SKU |
 
 ### Zasady obowiązujące w różnych kategoriach
 
 - **Wszystko o masie powyżej 150 funtów** należy umieścić w skrzyni z wewnętrznymi wzmocnieniami, a nie w kartonie na palecie.
 - **Elektronika** potrzebuje toreb antystatycznych i pianki. Goły ECU w kartonie jest dostarczany z pękniętą płytką drukowaną na skutek samych wibracji.
 - **Turbosprężarki i pompy** wymagają podparcia zespołu obrotowego, aby nie mógł opierać się o obudowę.
-- **Panele nadwozia i części z włókna węglowego** wymagają płaskiego podparcia i zabezpieczenia krawędzi i nigdy nie powinny znajdować się na dnie stosu. Nasza [notatka dotycząca pozyskiwania włókna węglowego](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-auto-parts-prepreg-wet-layup-dry-carbon/) wyjaśnia, jak te powłoki zachowują się pod obciążeniem punktowym.
+- **Panele nadwozia i części z włókna węglowego** wymagają płaskiego podparcia i zabezpieczenia krawędzi i nigdy nie powinny znajdować się na dnie stosu. Nasza [notatka dotycząca pozyskiwania włókna węglowego](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-auto-parts-prepreg-wet-layup-dry-carbon/)) wyjaśnia, jak te powłoki zachowują się pod obciążeniem punktowym.
 - **Części wypełnione cieczą** należy opróżnić i zamknąć. Nieszczelny amortyzator zanieczyszcza wszystko pod nim.
 
 ### Specyfikacja opakowania należąca do zamówienia
@@ -113,15 +113,15 @@ Leczenie jest specyficzne. Obróbka cieplna do temperatury rdzenia 56°C przez c
 
 ### Co się stanie, gdy zabraknie znaczka
 
-Kontrola miejsca docelowego stwierdza nieoznakowane lite drewno, a wszystkie opcje są drogie. Fumigacja lub reeksport na Twój koszt, zwykle od 100 do 300 dolarów za przesyłkę przed składowaniem plus opóźnienie. Niektóre porty po prostu odmawiają przyjęcia drewna i wymagają przepakowania ładunku, co jest gorsze.
+Kontrola miejsca docelowego stwierdza nieoznakowane lite drewno, a wszystkie opcje są drogie. Fumigacja lub reeksport na Państwa koszt, zwykle od 100 do 300 dolarów za przesyłkę przed składowaniem plus opóźnienie. Niektóre porty po prostu odmawiają przyjęcia drewna i wymagają przepakowania ładunku, co jest gorsze.
 
 Dowiedział się o tym kupujący wysyłający obrobione maszynowo aluminiowe wsporniki w nieoznakowanej skrzyni sosnowej przy zamówieniu za 12 000 dolarów. Skrzynia kosztowała 40 dolarów. Fumigacja i cztery dni przechowywania kosztują 460.
 
 ### Legalny sposób na drewno
 
-Drewno konstrukcyjne jest zwolnione: sklejka, płyta OSB, płyta wiórowa i MDF są traktowane jako przetworzone i nie wymagają znaku IPPC, pod warunkiem, że nie zawierają elementów z litego drewna. Zwolnione są również plastikowe skrzynki i wytrzymałe płyty o strukturze plastra miodu. Jeśli Twój dostawca buduje skrzynki ze sklejki i płozy ze sklejki, całkowicie pomijasz ISPM 15 i często otrzymujesz lżejsze, bardziej spójne pudełko.
+Drewno konstrukcyjne jest zwolnione: sklejka, płyta OSB, płyta wiórowa i MDF są traktowane jako przetworzone i nie wymagają znaku IPPC, pod warunkiem, że nie zawierają elementów z litego drewna. Zwolnione są również plastikowe skrzynki i wytrzymałe płyty o strukturze plastra miodu. Jeśli Państwa dostawca buduje skrzynki ze sklejki i płozy ze sklejki, całkowicie pomijasz ISPM 15 i często otrzymujesz lżejsze, bardziej spójne pudełko.
 
-Zapytaj, którego używają przed rozpoczęciem produkcji. „Zawsze używamy drewna” nie jest odpowiedzią. [Przewodnik po klasyfikacji HS](https://pepveri.com/pl/resources/sourcing-considerations/incoterms-landed-cost-payment/hs-code-carbon-fiber-auto-parts/) jest użytecznym przypomnieniem, że materiały opakowaniowe mogą również zmienić sposób deklarowania przesyłki, zwłaszcza gdy w ładunku dominuje drewno lub materiały kompozytowe.
+Zapytaj, którego używają przed rozpoczęciem produkcji. „Zawsze używamy drewna” nie jest odpowiedzią. [Przewodnik po klasyfikacji HS](https://pepveri.com/pl/resources/sourcing-considerations/incoterms-landed-cost-payment/hs-code-carbon-fiber-auto-parts/)) jest użytecznym przypomnieniem, że materiały opakowaniowe mogą również zmienić sposób deklarowania przesyłki, zwłaszcza gdy w ładunku dominuje drewno lub materiały kompozytowe.
 
 ## Deszcz kontenerowy: środki osuszające, bariery i VCI
 
@@ -129,11 +129,11 @@ Deszcz kontenerowy to kondensacja, a nie wyciek. Ciepłe, wilgotne powietrze wew
 
 Walczysz z tym na trzech frontach jednocześnie: usuń źródło wilgoci, spowolnij transfer i chroń metalową powierzchnię.
 
-| Ziel | Deséchant (Cloruro de Calcio) | Colocaçao | Ergänzungen |
-|---|---|---|---|
-| 20 tortin | Da 6 i 8 quilogramów | Posti di parede et sacs de laga nella parte Superiore | 2 wskaźniki umidità |
-| 40 tortillonów | Od 12 do 14 quilogramów | Postes de pared, sacs supérieurs, sacs pour le final du porta. | 3-4 karty |
-| 40 Tortas HC, Largo Viaje | 14-18 Quilogrammi | Och mon Gott, więcej un altro sur le Piso-Niveau | Barreira de Filme Sobre Paletas |
+| Kontener | środek osuszający (calcium chloride) | Placement | Add-ons |
+| --- | --- | --- | --- |
+| 20ft | 6–8 kg | ściana słupki plus na wierzchu ładunku worki | 2 wilgoć indicator karty |
+| 40ft | 12–14 kg | ściana słupki, najwyższy worki, przy drzwiach worek | 3–4 karty |
+| Kontener 40 stóp HC, długa podróż | 14–18 kg | ten sam, plus poziom podłogi jednostki | bariera folia na palety |
 
 ### Trzyczęściowy system VCI
 
@@ -202,87 +202,78 @@ Wyślij to jako dokument, a nie wiadomość. Poproś o dowód fotograficzny dla 
 
 ### Weryfikacja bez lotu do Chin
 
-Większość z nich obejmuje rozmowa wideo na żywo. Przejdź się wzdłuż linii pakowania, poproś pracownika, aby potrząsnął kartonem, zajrzał do wnętrza skrzynki przed jej zamknięciem, poproś o stempel IPPC z bliska i policz przed kamerą torebki ze środkiem pochłaniającym wilgoć. Nasz przewodnik po [wirtualnym audycie fabryki](https://pepveri.com/pl/resources/sourcing-considerations/supplier-verification-factory-audit/virtual-factory-audit-auto-parts/) zawiera pełny scenariusz, w tym pytania przedstawiające etapowy przewodnik.
+Większość z nich obejmuje rozmowa wideo na żywo. Przejdź się wzdłuż linii pakowania, poproś pracownika, aby potrząsnął kartonem, zajrzał do wnętrza skrzynki przed jej zamknięciem, poproś o stempel IPPC z bliska i policz przed kamerą torebki ze środkiem pochłaniającym wilgoć. Nasz przewodnik po [wirtualnym audycie fabryki](https://pepveri.com/pl/resources/sourcing-considerations/supplier-verification-factory-audit/virtual-factory-audit-auto-parts/)) zawiera pełny scenariusz, w tym pytania przedstawiające etapowy przewodnik.
 
-W przypadku pierwszego zamówienia dodaj kontrolę przed wysyłką ze zdjęciami każdego SKU w porównaniu z jego częścią referencyjną. Problemy z pakowaniem i problemy z produktem wyglądają tak samo po przybyciu na miejsce, a chcesz wiedzieć, który z nich występuje, zanim kontener wypłynie.
+W przypadku pierwszego zamówienia dodaj kontrolę przed wysyłką ze zdjęciami każdego SKU w porównaniu z jego częścią referencyjną. Problemy z pakowaniem i problemy z produktem wyglądają tak samo po przybyciu na miejsce, a chcą Państwo wiedzieć, który z nich występuje, zanim kontener wypłynie.
 
 ## Często zadawane pytania
 
 <details>
 <summary><strong>1. Dlaczego części samochodowe wymagają specjalnego opakowania do transportu morskiego?</strong></summary>
 
-Pojemnik wytrzymuje od 25 do 40 dni wahań temperatury, wilgotności powyżej 70%, kondensacji i ciągłych wibracji. Opakowanie, które sprawdza się w ciężarówce, często zawodzi na morzu. Tektura falista może stracić około połowę swojej wytrzymałości na ściskanie przy wysokiej wilgotności.
-
+Kontener przebywa od 25 do 40 dni w warunkach wahań temperatury, wilgotności powyżej 70%, kondensacji i ciągłych wibracji. Opakowanie, które sprawdza się w ciężarówce, często zawodzi na morzu. Tektura falista może stracić około połowę swojej wytrzymałości na ściskanie przy wysokiej wilgotności”.
 </details>
 
 <details>
 <summary><strong>2. Co to jest ISPM 15 i czy go potrzebuję?</strong></summary>
 
-Jest to międzynarodowy standard opakowań drewnianych. Skrzynie, palety i materiały sztauerskie z litego drewna należy poddawać obróbce cieplnej w temperaturze 56°C przez 30 minut i opatrzyć pieczęcią IPPC. Drewno niespełniające wymagań może zostać odrzucone lub poddane fumigacji na własny koszt.
-
+To międzynarodowy standard dotyczący opakowań drewnianych. Skrzynie, palety i materiały sztauerskie z litego drewna muszą być poddawane obróbce cieplnej w temperaturze 56°C przez 30 minut i opatrzone pieczęcią IPPC. Drewno niespełniające wymagań może zostać odrzucone lub poddane fumigacji na własny koszt.
 </details>
 
 <details>
 <summary><strong>3. Jak zapobiec rdzewieniu części samochodowych w pojemniku?</strong></summary>
 
-Użyj razem trzech warstw: papieru lub folii VCI w pobliżu metalowej powierzchni, bariery dla wilgoci wokół części i środka osuszającego wewnątrz obudowy. Sam olej nie wystarczy na długą podróż morską, a stalowe taśmy mogą wprowadzić rdzę.
-
+Użyj razem trzech warstw: papieru lub folii VCI w pobliżu metalowej powierzchni, bariery dla wilgoci wokół części i środka osuszającego wewnątrz obudowy. Sam olej nie wystarczy na długą podróż morską, a stalowe taśmy mogą wprowadzić rdzę”.
 </details>
 
 <details>
 <summary><strong>4. Co to jest deszcz kontenerowy i jak mu zapobiec?</strong></summary>
 
-Jest to kondensacja, która powstaje, gdy kontener ochładza się w nocy, a wilgoć z powietrza kapie na ładunek. Kontroluj to za pomocą środka osuszającego, suchego załadunku, barier przeciw wilgoci i kart wskaźników wilgotności. Do kontenera o długości 40 stóp często potrzeba od 12 do 14 kg środka osuszającego na bazie chlorku wapnia.
-
+To kondensacja, która powstaje, gdy kontener ochładza się w nocy, a wilgoć z powietrza kapie na ładunek. Kontroluj go za pomocą środka osuszającego, suchego ładunku, barier przeciw wilgoci i kart wskaźników wilgotności. Kontener o długości 40 stóp często potrzebuje od 12 do 14 kg środka osuszającego na bazie chlorku wapnia”.
 </details>
 
 <details>
 <summary><strong>5. Czy mogę ubiegać się o odszkodowanie w przypadku uszkodzenia opakowania?</strong></summary>
 
-Często tylko częściowo. Przewoźnicy i ubezpieczyciele wykluczają niewystarczające opakowanie, a odpowiedzialność jest zwykle ograniczona do jednej przesyłki, na przykład 666,67 SDR zgodnie z odpowiednimi przepisami. Część o wysokiej wartości uszkodzona przez złe opakowanie może spowodować większość strat.
-
+Często tylko częściowo. Przewoźnicy i ubezpieczyciele wykluczają niewystarczające opakowanie, a odpowiedzialność jest zwykle ograniczona do jednej przesyłki, na przykład do 666,67 SDR zgodnie z odpowiednimi przepisami. Część o wysokiej wartości uszkodzona przez złe opakowanie może spowodować większość strat”.
 </details>
 
 <details>
 <summary><strong>6. Pudełko, skrzynia czy paleta, czego powinienem użyć?</strong></summary>
 
-Lekkie części o masie poniżej około 15 kg można przewozić w mocnych kartonach. Delikatna elektronika wymaga pianki i ochrony antystatycznej. Jednostki ciężkie o masie powyżej około 150 funtów wymagają skrzyń ISPM 15 z wewnętrznymi wzmocnieniami. Zamówienia zbiorcze trafiają na palety owinięte folią stretch.
-
+Lekkie części o masie poniżej około 15 kg można przewozić w mocnych kartonach. Delikatna elektronika wymaga pianki i ochrony antystatycznej. Ciężkie jednostki o wadze powyżej około 150 funtów wymagają skrzyń ISPM 15 z wewnętrznymi wzmocnieniami. Zamówienia masowe są dostarczane na paletach owiniętych folią stretch”.
 </details>
 
 <details>
 <summary><strong>7. Ile środka osuszającego potrzebuję?</strong></summary>
 
-Zależy to od wielkości kontenera i długości rejsu. W kontenerze o długości 20 stóp zwykle zużywa się od 6 do 8 kg chlorku wapnia; 40 stóp zużywa od 12 do 14 kg. Umieść słupki na ścianach i torby na wierzchu ładunku, a następnie dodaj karty wilgotności do zamkniętych opakowań.
-
+To zależy od wielkości kontenera i długości rejsu. W kontenerze 20-stopowym zwykle zużywa się od 6 do 8 kg chlorku wapnia, a w kontenerze 40-stopowym od 12 do 14 kg. Umieść słupki na ścianach i torby na wierzchu ładunku, a do zapieczętowanych opakowań dodaj karty wilgotności”.
 </details>
 
 <details>
 <summary><strong>8. Co powinienem powiedzieć mojemu dostawcy o pakowaniu przed produkcją?</strong></summary>
 
-Określ metodę pakowania w zamówieniu, wymagaj drewna ISPM 15, jeśli jest używane, poproś o zdjęcia podczas pakowania i powiąż płatność końcową z kontrolą pakowania. Specyfikacja pozostawiona ustnie to specyfikacja, na którą nie można się ubiegać.
-
+Określ metodę pakowania w zamówieniu, wymagaj drewna ISPM 15, jeśli jest używane, poproś o zdjęcia podczas pakowania i powiąż końcową płatność z kontrolą pakowania. Specyfikacja pozostawiona ustnie to specyfikacja, na podstawie której nie mogą Państwo się ubiegać”.
 </details>
 
 <details>
 <summary><strong>9. Jak sprawdzić opakowanie bez wizyty w fabryce?</strong></summary>
 
-Poproś o transmisję wideo na żywo z linii pakowania, zdjęcia wnętrza skrzynek przed zamknięciem, użytego środka osuszającego i VCI oraz pieczątkę IPPC. Nasz wirtualny przewodnik po audycie pokazuje, jak przeprowadzić tę kontrolę.
-
+Poproś o transmisję wideo na żywo z linii pakowania, zdjęcia wnętrza skrzynek przed zamknięciem, użytego środka osuszającego i VCI oraz pieczątkę IPPC. Nasz wirtualny przewodnik po audycie pokazuje, jak przeprowadzić tę kontrolę”.
 </details>
 
 ## Powiązane zasoby
-- [Wysyłka części samochodowych z Chin: Opcje transportu dla importerów](https://pepveri.com/pl/resources/sourcing-considerations/incoterms-landed-cost-payment/shipping-auto-parts-from-china/) — jak wielkość opakowania wpływa na wysokość płatności.
-- [Jak obliczyć koszt dostawy części samochodowych importowanych z Chin](https://pepveri.com/pl/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/) — w przypadku gdy koszty opakowania i uszkodzeń mieszczą się w Twojej marży.
-- [Incoterms for Auto Parts Import: EXW, FOB, CIF, DAP i DDP](https://pepveri.com/pl/resources/sourcing-considerations/incoterms-landed-cost-payment/incoterms-for-auto-parts-import/) — moment, w którym ryzyko pakowania staje się Twoje.
-- [Klasyfikacja HS, cło i ukryte koszty części samochodowych wykonanych z włókna węglowego](https://pepveri.com/pl/resources/sourcing-considerations/incoterms-landed-cost-payment/hs-code-carbon-fiber-auto-parts/) — prawidłowe deklarowanie opakowań drewnianych i kompozytowych.
-- [Wirtualny audyt fabryki części samochodowych](https://pepveri.com/pl/resources/sourcing-considerations/supplier-verification-factory-audit/virtual-factory-audit-auto-parts/) — przeprowadź kontrolę opakowania za pomocą wideo.
-- [Audyt wydajności fabryki części samochodowych](https://pepveri.com/pl/resources/sourcing-considerations/supplier-verification-factory-audit/factory-capacity-audit-auto-parts/) — potwierdź, że linia może pakować zgodnie ze specyfikacją w dużych ilościach.
-- [Zatwierdzona strategia dotycząca listy dostawców dla dostawców części samochodowych](https://pepveri.com/pl/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/) — śledź wydajność pakowania jako KPI dostawcy.
-- [Oprzyrządowanie i produkcja form części samochodowych w Chinach](https://pepveri.com/pl/resources/sourcing-considerations/product-development-customization/auto-parts-tooling-mold-making-china/) — jak pakowane są części do pierwszej wysyłki.
-- [Pozyskiwanie części samochodowych do pojazdów elektrycznych z Chin](https://pepveri.com/pl/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/) — opakowania na towary niebezpieczne do akumulatorów.
-- [Przed zamówieniem zbiorczym sprawdź chińskich dostawców części samochodowych](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) — sprawdź fabrykę, zanim zaufasz jej opakowaniu.
+- [Wysyłka części samochodowych z Chin: Opcje transportu dla importerów](https://pepveri.com/pl/resources/sourcing-considerations/incoterms-landed-cost-payment/shipping-auto-parts-from-china/)) — jak wielkość opakowania wpływa na wysokość płatności.
+- [Jak obliczyć koszt dostawy części samochodowych importowanych z Chin](https://pepveri.com/pl/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/)) — w przypadku gdy koszty opakowania i uszkodzeń mieszczą się w Twojej marży.
+- [Incoterms for Auto Parts Import: EXW, FOB, CIF, DAP i DDP](https://pepveri.com/pl/resources/sourcing-considerations/incoterms-landed-cost-payment/incoterms-for-auto-parts-import/)) — moment, w którym ryzyko pakowania staje się Państwa.
+- [Klasyfikacja HS, cło i ukryte koszty części samochodowych wykonanych z włókna węglowego](https://pepveri.com/pl/resources/sourcing-considerations/incoterms-landed-cost-payment/hs-code-carbon-fiber-auto-parts/)) — prawidłowe deklarowanie opakowań drewnianych i kompozytowych.
+- [Wirtualny audyt fabryki części samochodowych](https://pepveri.com/pl/resources/sourcing-considerations/supplier-verification-factory-audit/virtual-factory-audit-auto-parts/)) — przeprowadź kontrolę opakowania za pomocą wideo.
+- [Audyt wydajności fabryki części samochodowych](https://pepveri.com/pl/resources/sourcing-considerations/supplier-verification-factory-audit/factory-capacity-audit-auto-parts/)) — potwierdź, że linia może pakować zgodnie ze specyfikacją w dużych ilościach.
+- [Zatwierdzona strategia dotycząca listy dostawców dla dostawców części samochodowych](https://pepveri.com/pl/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/)) — śledź wydajność pakowania jako KPI dostawcy.
+- [Oprzyrządowanie i produkcja form części samochodowych w Chinach](https://pepveri.com/pl/resources/sourcing-considerations/product-development-customization/auto-parts-tooling-mold-making-china/)) — jak pakowane są części do pierwszej wysyłki.
+- [Pozyskiwanie części samochodowych do pojazdów elektrycznych z Chin](https://pepveri.com/pl/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/)) — opakowania na towary niebezpieczne do akumulatorów.
+- [Przed zamówieniem zbiorczym sprawdź chińskich dostawców części samochodowych](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/)) — sprawdź fabrykę, zanim zaufasz jej opakowaniu.
 
 ## Przestań zgadywać podczas pakowania
 
-Większość roszczeń o odszkodowanie przepada przed załadowaniem kontenera: brak pisemnej specyfikacji, brak dowodów fotograficznych, brak folii barierowej, brak ilości środka osuszającego. Pepveri zapisuje specyfikację pakowania w zamówieniu, obserwuje linię pakowania, fotografuje wnętrze skrzynki i stempel IPPC oraz sprawdza podłogę kontenera przed zamknięciem drzwi. Powiedz nam, co wysyłasz, a my odeślemy plan pakowania, którego Twój dostawca może przestrzegać.
+Większość roszczeń o odszkodowanie przepada przed załadowaniem kontenera: brak pisemnej specyfikacji, brak dowodów fotograficznych, brak folii barierowej, brak ilości środka osuszającego. Pepveri zapisuje specyfikację pakowania w zamówieniu, obserwuje linię pakowania, fotografuje wnętrze skrzynki i stempel IPPC oraz sprawdza podłogę kontenera przed zamknięciem drzwi. Powiedz nam, co wysyłasz, a my odeślemy plan pakowania, którego Państwa dostawca może przestrzegać.

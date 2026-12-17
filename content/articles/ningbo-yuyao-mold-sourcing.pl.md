@@ -1,7 +1,7 @@
 ---
-title: "Pozyskiwanie form w Ningbo i Yuyao: 3-dniowa wycieczka po części samochodowe"
-description: "Trzydniowa trasa kupującego w poszukiwaniu pleśni przez Ningbo i Yuyao. Który okręg produkuje jaką formę, rzeczywiste koszty oprzyrządowania, czas T1 i sposoby uniknięcia blokady."
-lead: "Trzydniowa trasa kupującego w poszukiwaniu pleśni przez Ningbo i Yuyao. Który okręg produkuje jaką formę, rzeczywiste koszty oprzyrządowania, czas T1 i sposoby uniknięcia blokady."
+title: "Pozyskiwanie Form w Ningbo i Yuyao"
+description: "Pozyskiwanie form w Ningbo i Yuyao: jak wybrać producenta narzędzi, ocenić wycenę i sprawdzić próbkę przed produkcją."
+lead: "Yuyao to serce formowania w Chinach – ale nie każda forma jest gotowa do produkcji."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Podstawy zaopatrzenia w części samochodowe w Chinach"
@@ -28,7 +28,7 @@ faqs:
     a: "Yuyao znajduje się około 40 minut od centrum miasta Ningbo i portu Ningbo-Zhoushan. Szybka kolej łączy je z Szanghajem i Hangzhou. Większość kupujących leci do Ningbo lub Szanghaju, a następnie rezerwuje samochód na wizyty w dzielnicy."
 ---
 
-Pozyskiwanie pleśni w Ningbo i Yuyao rozpoczyna się od jednej poprawki. Ningbo nie jest jednym rynkiem pleśni. To siedem dzielnic, każda z własną specjalnością. Ninghai produkuje duże plastikowe formy. Beilun produkuje formy odlewnicze. Yuyao produkuje precyzyjne formy plastikowe. Cixi produkuje formy do urządzeń. Yinzhou produkuje formy do części samochodowych. Jeśli wyślesz jedno zapytanie ofertowe do „Ningbo”, otrzymasz wyceny z niewłaściwych sklepów. Jeśli dopasujesz formę do dzielnicy, zaoszczędzisz tygodnie. W tym przewodniku znajdziesz trzydniową trasę i liczby, na podstawie których możesz ocenić ofertę.
+Pozyskiwanie pleśni w Ningbo i Yuyao rozpoczyna się od jednej poprawki. Ningbo nie jest jednym rynkiem pleśni. To siedem dzielnic, każda z własną specjalnością. Ninghai produkuje duże plastikowe formy. Beilun produkuje formy odlewnicze. Yuyao produkuje precyzyjne formy plastikowe. Cixi produkuje formy do urządzeń. Yinzhou produkuje formy do części samochodowych. Jeśli wyślą Państwo jedno zapytanie ofertowe do „Ningbo”, otrzymasz wyceny z niewłaściwych sklepów. Jeśli dopasujesz formę do dzielnicy, zaoszczędzisz tygodnie. W tym przewodniku znajdą Państwo trzydniową trasę i liczby, na podstawie których mogą Państwo ocenić ofertę.
 
 Skalę trudno zignorować. Produkcja form Ningbo obejmuje około 21% rynku krajowego. Miasto postawiło sobie za cel regulowaną produkcję pleśni na poziomie 30 miliardów CNY do 2025 r. W 2025 r. odnotowało wartość pleśni na poziomie 43,7 miliarda CNY, co oznacza wzrost o 9,2%. Działa tam ponad 860 regulowanych firm produkujących formy. Yuyao dodaje własną warstwę. Jest to chińska stolica tworzyw sztucznych, z obrotem handlowym przekraczającym 60 miliardów CNY i rzeszą ponad 6000 producentów.
 
@@ -40,23 +40,23 @@ Tytuł został zdobyty. Ale użyteczną częścią jest mapa, a nie slogan.
 
 Oto podział pracy w regionie:
 
-| Quartiere | Specjalność mufy | Aplikacja typu tipo samochód |
-|---|---|---|
-| Ninghai | Grandi stampi z tworzywa sztucznego | Pare-chocs, pannelli di porte, interni |
-| Beilun | Moules de moulage sotto pressione | Bacchette a Battery, pezzi strutturali |
-| Yu Yao | Stampi in Plastica di Precisione | Guarnizioni, boîtiers, connettori, lenticchie |
-| Cixi | Moules pour appareils électroménagers | Boîtiers, pezzi di Plastica di Uso quotidiano |
-| Yinzhou | Moules pour pièces automobili | Outillage e assemblaggi di komponenti |
-| Xiangshan | Moules de colee | Outillage de coulée de metal |
-| Beilun i Zhenhai | Precyzja i nowa energia | Dissipatori termici, pezzi d'onduleur |
+| dzielnica | forma specialty | typowy samochodowy zastosowanie |
+| --- | --- | --- |
+| Ninghai | duży plastik formy | Zderzaki, panele drzwi, wnętrza |
+| Beilun | odlewanie ciśnieniowe formy | Tace baterii, części konstrukcyjne |
+| Yuyao | precyzja plastik formy | wykończenie, obudowy, złącza, soczewki |
+| Cixi | Formy do sprzętu AGD | obudowy, codziennego użytku plastik części |
+| Yinzhou | Formy do części samochodowych | komponent oprzyrządowanie i zespoły |
+| Xiangshan | Formy odlewnicze | metal odlewanie oprzyrządowanie |
+| Beilun i Zhenhai | precyzja i nowy energia formy | ciepło zagłębienia, falownik części |
 
 Jeden kupujący chciał narzędzie do zderzaka i małą obudowę czujnika. Wysłał oba do sklepu Yuyao. Cytat dotyczący nieruchomości był ostry. Cytat dotyczący zderzaka nie był, ponieważ ten warsztat wycina głównie formy precyzyjne. Przesunął zderzak do Ninghai. To samo województwo, właściwa dzielnica, lepsza cena.
 
 **Ogólna zasada: ** duża plastikowa część, jedź do Ninghai. Precyzyjna mała część, idź do Yuyao. Odlewanie metali, jedź do Beilun lub Xiangshan.
 
-Jeśli chodzi o kontekst krajowy, przeczytaj nasz [Przegląd klastrów przemysłowych w Chinach zajmujących się częściami samochodowymi](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-industrial-clusters/).
+Jeśli chodzi o kontekst krajowy, przeczytaj nasz [Przegląd klastrów przemysłowych w Chinach zajmujących się częściami samochodowymi](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-industrial-clusters/)).
 
-### Dlaczego ta gęstość zmienia Twoje koszty
+### Dlaczego ta gęstość zmienia Państwa koszty
 
 Produkcja form to sieć, a nie pojedynczy sklep. Narzędzie wymaga stali, obróbki cieplnej, obróbki pięcioosiowej, obróbki elektroerozyjnej, polerowania i próbnego wtrysku. W Ningbo każdy krok sąsiaduje z następnym. Uszkodzona elektroda nie powoduje zatrzymania linii przez tydzień. Przychodzi tego samego popołudnia.
 
@@ -72,7 +72,7 @@ Zacznij od rynku tworzyw sztucznych w obszarze Baixi w Yuyao. Codziennie przepł
 
 Ma to znaczenie, ponieważ eliminuje przełączenia. Każde przekazanie zwiększa koszty i ryzyko błędu. Jeden z nabywców elementu wykończenia deski rozdzielczej korzystał w przeszłości z usług pięciu dostawców. Dostarczył żywicę, formę, farbę i montaż z różnych miast. W Yuyao znalazł jedną sieć w jednym mieście. Jego czas realizacji skrócił się z dziewięciu do czterech tygodni.
 
-**Co możesz tutaj pozyskać:**
+**Co mogą Państwo tutaj pozyskać:**
 
 - Plastikowe elementy zewnętrzne i wewnętrzne
 - Obudowy lusterek, grille, zderzaki
@@ -84,18 +84,18 @@ Ma to znaczenie, ponieważ eliminuje przełączenia. Każde przekazanie zwiększ
 
 Kupujący częściej zadają jedno pytanie: ile kosztuje narzędzie? Oto typowe asortymenty Yuyao.
 
-| Tipo di utilizzo | Gamma di prezzi | Échantillon T1 | Ideale na wersecie |
-|---|---|---|---|
-| Cavité wyjątkowy, o intensywnej akcji | Od 800 do 2 000 USD | ~2 settimane | Obsługuj semplici, cappuccini |
-| Due cavità con azioni laterali | Od 2,500 do 6,000 USD | 3 i 4 settimane | Boîtier, gwarancja |
-| Kanał Complesso Chaud, 4 jaskinie | Od 8.000 do 18.000 dolarów | Dalle 5 alle 6 settimane | Pezzi o dużej objętości |
-| Grand outil pour pare-chocs samochód | Plus élevé, coté par projekt | 6+ settimane | Pannelli esterni |
+| Typ narzędzia | cena zakres | T1 próbka | Najlepsze dla |
+| --- | --- | --- | --- |
+| pojedynczy wnęka, brak strona działanie | USD 800–2,000 | ~2 tygodnie | prosty wsporniki, zaślepki |
+| dwa wnęka z strona działania | USD 2,500–6,000 | 3–4 tygodnie | obudowy, wykończenie |
+| złożony gorący kanał, 4 wnęka | USD 8,000–18,000 | 5–6 tyg. | wysokowolumowy części |
+| duży motoryzacyjny zderzak narzędzie | wyższy, zacytowany na projekt | 6+ tygodnie | wnętrze panele |
 
 Liczby te stanowią 40–60% równoważnego oprzyrządowania w Shenzhen. Są znacznie niższe od stawek europejskich i północnoamerykańskich. Praca ślusarza w Yuyao jest o 30–40% niższa niż w Shenzhen czy Szanghaju.
 
 Kupujący z Niemiec potrzebował 3000 obudów czujników rocznie. Europejska wycena narzędzia wynosiła 9 000 EUR. Sklep Yuyao podał cenę 1500 USD za narzędzie jednogwintowe. Przy 3000 jednostek narzędzie dodało 0,50 USD za część. Niemiecki nabywca założył, że niewielki wolumen uniemożliwia wykorzystanie oprzyrządowania offshore. Było odwrotnie.
 
-[Przeczytaj nasz przewodnik dotyczący MOQ i czasu realizacji](https://pepveri.com/pl/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/), aby uzyskać szerszy obraz kosztów.
+[Przeczytaj nasz przewodnik dotyczący MOQ i czasu realizacji](https://pepveri.com/pl/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/)), aby uzyskać szerszy obraz kosztów.
 
 ## Trasa 3-dniowa: Ninghai, Yuyao i Beilun
 
@@ -150,11 +150,11 @@ Kupujący, który zadał te pytania w czterech sklepach Yuyao, otrzymał cztery 
 
 Yuyao leży około 40 minut od portu Ningbo-Zhoushan, największego portu na świecie pod względem tonażu ładunku. Ta bliskość ma znaczenie dla nabywców form. Forma jest ciężka i kosztowna w transporcie. Każdy dodatkowy odcinek śródlądowy zwiększa koszty i ryzyko szkód.
 
-Gdy Twoja forma będzie gotowa w Yuyao, może zostać przeniesiona do portu w ciągu jednego dnia. Twoje pierwsze części produkcyjne mogą znajdować się w tym samym pojemniku. Niektórzy kupujący wysyłają formę i pierwszą partię razem. To ogranicza jedną dostawę i umożliwia szybsze rozpoczęcie produkcji.
+Gdy Państwa forma będzie gotowa w Yuyao, może zostać przeniesiona do portu w ciągu jednego dnia. Państwa pierwsze części produkcyjne mogą znajdować się w tym samym pojemniku. Niektórzy kupujący wysyłają formę i pierwszą partię razem. To ogranicza jedną dostawę i umożliwia szybsze rozpoczęcie produkcji.
 
 Kupujący z Meksyku zamówił formę i 10 000 części w jednym kontenerze. Pleśń przejechała ciężarówką ze sklepu Yuyao do portu w Ningbo. Całkowity czas śródlądowy wynosił jeden dzień. Jego stary dostawca z innej prowincji potrzebował trzech dni transportu ciężarowego i postoju w magazynie. Ten sam port, bardzo różne koszty.
 
-[Dowiedz się, jak działają warunki frachtu i Incoterms, z naszego przewodnika po wysyłce](https://pepveri.com/pl/resources/sourcing-considerations/incoterms-landed-cost-payment/shipping-auto-parts-from-china/).
+[Dowiedz się, jak działają warunki frachtu i Incoterms, z naszego przewodnika po wysyłce](https://pepveri.com/pl/resources/sourcing-considerations/incoterms-landed-cost-payment/shipping-auto-parts-from-china/)).
 
 ## Jak ocenić wycenę formy
 
@@ -167,7 +167,7 @@ Niska liczba nie zawsze jest dobrą wyceną. Spójrz na pięć rzeczy.
 - Zapytaj o oczekiwany czas cyklu w sekundach. Dziesięć sekund zaoszczędzonych na cykl zmienia koszt jednostkowy.
 - Zapytaj, kto jest właścicielem narzędzia. To jest ten duży.
 
-### Klauzula własności, która oszczędza Cię później
+### Klauzula własności, która oszczędza Państwo później
 
 Wpisz własność formy w swoim imieniu w umowie. Zapisz numer formy i zrób zdjęcia narzędzia z numerem części. Dodaj klauzulę umożliwiającą przeniesienie narzędzia do innej fabryki.
 
@@ -175,7 +175,7 @@ Oto prawdziwa porażka. Kupujący zapłacił za formę za 6000 USD i nigdy nie p
 
 Poproś o próbki T1, T2 i T3. T1 sprawdza kształt. T2 sprawdza dopasowanie. T3 sprawdza materiał i wykończenie. Zapłać ostateczne saldo narzędzia dopiero po zatwierdzeniu T3.
 
-[Nasza lista kontrolna weryfikacji dostawców](https://pepveri.com/pl/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/) szczegółowo opisuje stronę audytu.
+[Nasza lista kontrolna weryfikacji dostawców](https://pepveri.com/pl/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/)) szczegółowo opisuje stronę audytu.
 
 ## Stal, obróbka pięcioosiowa i kwestia precyzji
 
@@ -185,7 +185,7 @@ Tanie oprzyrządowanie jest tanie tylko wtedy, gdy narzędzie jest trwałe. Ró�
 
 W 2025 r. Chiny wyeksportowały precyzyjne formy wtryskowe o wartości 7,86 miliarda dolarów, co oznacza wzrost o 11,4%. To piąty rok z rzędu, gdy jesteśmy największym eksporterem na świecie. W tym samym czasie kraj zaimportował formy o wartości 947 mln dolarów, których nie potrafił jeszcze wykonać wystarczająco dobrze. Ponad 90% dostaw wysokiej jakości, odpornej na korozję stali do form z tworzyw sztucznych jest uzależniona od importu. Kosztuje trzy do pięciu razy więcej niż stal krajowa.
 
-Ta luka mówi, gdzie należy zachować ostrożność. Cytat wykorzystujący najtańszą stal krajową może wyglądać atrakcyjnie. Nie sprawdzi się, jeśli potrzebujesz ścisłej tolerancji na dłuższą metę.
+Ta luka mówi, gdzie należy zachować ostrożność. Cytat wykorzystujący najtańszą stal krajową może wyglądać atrakcyjnie. Nie sprawdzi się, jeśli potrzebują Państwo ścisłej tolerancji na dłuższą metę.
 
 Ningbo siedzi pośrodku tego zdjęcia. Lokalne sklepy mogą dobrze zbudować większość oprzyrządowania. W przypadku prac najwyższej klasy niektórzy nadal kupują importowaną stal i moc pięcioosiową.
 
@@ -218,12 +218,11 @@ Kupujący obudowę lampy pominął ten krok. Pierwsza próbka T1 miała widoczn�
 
 Zabierz ze sobą tłumacza technicznego. Sprawdź certyfikat stali. Zapytaj o dostawcę rozwiązań do obróbki cieplnej. Te trzy kroki eliminują większość ryzyka.
 
-Informacje na temat kontroli jakości można znaleźć w [naszym przewodniku dotyczącym jakości chińskich części samochodowych](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/).
+Informacje na temat kontroli jakości można znaleźć w [naszym przewodniku dotyczącym jakości chińskich części samochodowych](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/)).
 
 ## Często zadawane pytania
 
 **1. Dlaczego Ningbo nazywane jest chińską stolicą pleśni?**
-
 <details>
 <summary>Odpowiedź</summary>
 
@@ -231,7 +230,6 @@ Produkcja form i elementów złącznych firmy Ningbo stanowi około 21% i 20% kr
 </details>
 
 **2. Ile kosztuje forma wtryskowa w Yuyao?**
-
 <details>
 <summary>Odpowiedź</summary>
 
@@ -239,7 +237,6 @@ Proste narzędzie jednogniazdowe kosztuje od 800 do 2000 USD przy próbce T1 w c
 </details>
 
 **3. Z czego znany jest Yuyao poza pleśniami?**
-
 <details>
 <summary>Odpowiedź</summary>
 
@@ -247,7 +244,6 @@ Yuyao to chińska stolica tworzyw sztucznych. Roczny handel tworzywami sztucznym
 </details>
 
 **4. Jak długo trwa pobieranie próbki T1 w Ningbo?**
-
 <details>
 <summary>Odpowiedź</summary>
 
@@ -255,7 +251,6 @@ Proste narzędzie zapewnia T1 w ciągu około dwóch tygodni. Narzędzie z dzia�
 </details>
 
 **5. Którą dzielnicę Ningbo powinienem odwiedzić w celu zakupu form do części samochodowych?**
-
 <details>
 <summary>Odpowiedź</summary>
 
@@ -263,7 +258,6 @@ Yinzhou specjalizuje się w formach do części samochodowych, a Beilun w formac
 </details>
 
 **6. Jak uniknąć uzależnienia od formy u chińskiego dostawcy?**
-
 <details>
 <summary>Odpowiedź</summary>
 
@@ -271,7 +265,6 @@ Wpisz w umowie własność formy, zapisz numer formy i zażądaj klauzuli o prze
 </details>
 
 **7. Czy mogę wykonać formę na mniej niż 5000 sztuk?**
-
 <details>
 <summary>Odpowiedź</summary>
 
@@ -279,7 +272,6 @@ Tak. Niskie koszty oprzyrządowania Yuyao często sprawiają, że małe serie s�
 </details>
 
 **8. Jak dojechać do Yuyao z Szanghaju?**
-
 <details>
 <summary>Odpowiedź</summary>
 
@@ -287,47 +279,47 @@ Yuyao znajduje się około 40 minut od centrum miasta Ningbo i portu Ningbo-Zhou
 </details>
 
 ## Powiązane zasoby
-- [Koła kute a odlewane: różnice i pozyskiwanie z Chin](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/forged-vs-cast-wheels-sourcing-china/) — oceń konstrukcję kół.
-- [Części samochodowe z włókna węglowego a części samochodowe z włókna szklanego: różnice wizualne i jakościowe](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-vs-fiberglass-auto-parts-differences/) — odróżnij węgiel od włókna szklanego.
-- [Części samochodowe z włókna węglowego: prepreg, układanie na mokro i suchy węgiel](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-auto-parts-prepreg-wet-layup-dry-carbon/) — czym różnią się te trzy procesy węglowe.
-- [Części samochodowe obrabiane CNC: pozyskiwanie z Chin](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/cnc-machined-auto-parts-sourcing-china/) — obróbka i oprzyrządowanie podczas jednej podróży.
-- [Pozyskiwanie części samochodowych na rynek wtórny z Chin: poziomy jakości i błędy](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/) — podaj klasę przed zakupem.
-- [Co to jest numer części OE i jak go używać w przypadku zakupów w Chinach](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-part-number-sourcing-auto-parts-china/) — znajdź i użyj prawidłowego numeru referencyjnego.
-- [Opis oryginalnych części samochodowych, OEM, VIN oraz oryginalnych i nieoryginalnych części samochodowych](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-oem-vin-genuine-aftermarket-parts-difference/) — rozszyfruj etykiety, które kupujący mylą.
-- [Znajdź niezawodne fabryki kompozytów z włókna węglowego w Chinach](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/carbon-fiber-composite-factories-china/) — klasyfikuj dostawców węgla, zanim utworzysz krótką listę.
-- [Dlaczego warto współpracować z chińskim agentem zaopatrzenia w części samochodowe](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) — wartość, opłaty i części do pojazdów elektrycznych.
-- [Weryfikuj dostawców części samochodowych przed zamówieniem zbiorczym](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) — lista kontrolna szczegółowej analizy due diligence.
-- [Targi i referencje części samochodowych](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/auto-parts-trade-shows-referrals/) — pozyskuj zweryfikowanych dostawców z Chin.
-- [Pozyskiwanie części samochodowych w Alibaba i 1688](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/sourcing-auto-parts-alibaba-1688/) — praktyczne wskazówki dla nabywców na rynku wtórnym.
-- [Porównanie chińskich kanałów zaopatrzenia w części samochodowe](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-sourcing-channels/) — Alibaba, 1688, pokazy i targi.
-- [Różnice między fabryką, sprzedawcą, dystrybutorem i hurtownikiem](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/) — który typ dostawcy pasuje do Twojego zamówienia.
-- [Dane i trendy dotyczące eksportu części samochodowych z Chin w roku 2026](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-export-data-trends/) — liczby odszyfrowane dla kupujących.
-- [Jak znaleźć niezawodnych dostawców części samochodowych w Chinach](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/find-reliable-auto-parts-suppliers/) — pełny proces wyszukiwania i weryfikacji dostawców.
-- [Rynki włókien węglowych a wyspecjalizowane fabryki](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/carbon-fiber-markets-vs-factories/) — która ścieżka zaopatrzenia pasuje.
-- [Chińskie klastry części samochodowych z włókna węglowego i kompozytów](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/carbon-fiber-auto-parts-clusters/) — części z włókien, modyfikacje i elementy konstrukcyjne.
-- [OEM vs rynek wtórny vs używane części samochodowe](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/oem-aftermarket-used-auto-parts/) — trzy kategorie, trzy metody pozyskiwania.
-- [Typowe zagrożenia związane z pozyskiwaniem części samochodowych i pomoc agenta](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/) — unikaj oszustw i złych dostaw.
-- [Odwiedź chińskie rynki i fabryki części samochodowych](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) — zaplanuj osobistą wycieczkę po zakupy.
-- [Przewodnik po chińskich rynkach hurtowych części samochodowych](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-wholesale-markets-guide/) — zanim polecisz, wybierz odpowiedni rynek.
+- [Koła kute a odlewane: różnice i pozyskiwanie z Chin](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/forged-vs-cast-wheels-sourcing-china/)) — oceń konstrukcję kół.
+- [Części samochodowe z włókna węglowego a części samochodowe z włókna szklanego: różnice wizualne i jakościowe](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-vs-fiberglass-auto-parts-differences/)) — odróżnij węgiel od włókna szklanego.
+- [Części samochodowe z włókna węglowego: prepreg, układanie na mokro i suchy węgiel](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-auto-parts-prepreg-wet-layup-dry-carbon/)) — czym różnią się te trzy procesy węglowe.
+- [Części samochodowe obrabiane CNC: pozyskiwanie z Chin](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/cnc-machined-auto-parts-sourcing-china/)) — obróbka i oprzyrządowanie podczas jednej podróży.
+- [Pozyskiwanie części samochodowych na rynek wtórny z Chin: poziomy jakości i błędy](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/)) — podaj klasę przed zakupem.
+- [Co to jest numer części OE i jak go używać w przypadku zakupów w Chinach](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-part-number-sourcing-auto-parts-china/)) — znajdź i użyj prawidłowego numeru referencyjnego.
+- [Opis oryginalnych części samochodowych, OEM, VIN oraz oryginalnych i nieoryginalnych części samochodowych](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-oem-vin-genuine-aftermarket-parts-difference/)) — rozszyfruj etykiety, które kupujący mylą.
+- [Znajdź niezawodne fabryki kompozytów z włókna węglowego w Chinach](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/carbon-fiber-composite-factories-china/)) — klasyfikuj dostawców węgla, zanim utworzysz krótką listę.
+- [Dlaczego warto współpracować z chińskim agentem zaopatrzenia w części samochodowe](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/)) — wartość, opłaty i części do pojazdów elektrycznych.
+- [Weryfikuj dostawców części samochodowych przed zamówieniem zbiorczym](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/)) — lista kontrolna szczegółowej analizy due diligence.
+- [Targi i referencje części samochodowych](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/auto-parts-trade-shows-referrals/)) — pozyskuj zweryfikowanych dostawców z Chin.
+- [Pozyskiwanie części samochodowych w Alibaba i 1688](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/sourcing-auto-parts-alibaba-1688/)) — praktyczne wskazówki dla nabywców na rynku wtórnym.
+- [Porównanie chińskich kanałów zaopatrzenia w części samochodowe](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-sourcing-channels/)) — Alibaba, 1688, pokazy i targi.
+- [Różnice między fabryką, sprzedawcą, dystrybutorem i hurtownikiem](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/)) — który typ dostawcy pasuje do Twojego zamówienia.
+- [Dane i trendy dotyczące eksportu części samochodowych z Chin w roku 2026](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-export-data-trends/)) — liczby odszyfrowane dla kupujących.
+- [Jak znaleźć niezawodnych dostawców części samochodowych w Chinach](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/find-reliable-auto-parts-suppliers/)) — pełny proces wyszukiwania i weryfikacji dostawców.
+- [Rynki włókien węglowych a wyspecjalizowane fabryki](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/carbon-fiber-markets-vs-factories/)) — która ścieżka zaopatrzenia pasuje.
+- [Chińskie klastry części samochodowych z włókna węglowego i kompozytów](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/carbon-fiber-auto-parts-clusters/)) — części z włókien, modyfikacje i elementy konstrukcyjne.
+- [OEM vs rynek wtórny vs używane części samochodowe](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/oem-aftermarket-used-auto-parts/)) — trzy kategorie, trzy metody pozyskiwania.
+- [Typowe zagrożenia związane z pozyskiwaniem części samochodowych i pomoc agenta](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/)) — unikaj oszustw i złych dostaw.
+- [Odwiedź chińskie rynki i fabryki części samochodowych](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/)) — zaplanuj osobistą wycieczkę po zakupy.
+- [Przewodnik po chińskich rynkach hurtowych części samochodowych](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-wholesale-markets-guide/)) — zanim polecisz, wybierz odpowiedni rynek.
 
-- [Przegląd klastrów przemysłowych części samochodowych w Chinach](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-industrial-clusters/) — pełna mapa kraju.
-- [Panele nadwozia i centrum części powypadkowych w Changzhou](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/changzhou-auto-parts-hub/) — części karoserii klasy OEM.
-- [Wenzhou i Rui'an: kompleksowy zestaw wskaźników Zhejiang na rynku wtórnym](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) — hamulce, filtry i czujniki.
-- [Grupa części samochodowych w Taizhou](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/taizhou-auto-parts-cluster/) — silniki, motocykle i przekładnie.
-- [centra części samochodowych w Guangdong](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangdong-auto-parts-hubs/) — Kanton, Foshan i Shenzhen.
-- [Grupa części samochodowych w Syczuanie i Chongqing](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/sichuan-chongqing-auto-parts-cluster/) — silniki i części do pojazdów elektrycznych.
-- [Pozyskiwanie części samochodowych z włókna węglowego](https://pepveri.com/pl/resources/sourcing-considerations/product-development-customization/carbon-fiber-auto-parts-product-development-workflow/) — kontrola procesu i jakości.
-- [Jak weryfikować dostawców części samochodowych w Chinach](https://pepveri.com/pl/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/) — audyty i próbki.
-- [MOQ części samochodowych, terminy realizacji i ceny](https://pepveri.com/pl/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/) — jak wielkość wpływa na cenę.
-- [Jak importować części samochodowe z Chin](https://pepveri.com/pl/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/) — cały proces.
-- [Wyjaśnienie jakości chińskich części samochodowych](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/) — jak przetestować dostawcę.
-- [Wysyłka części samochodowych z Chin](https://pepveri.com/pl/resources/sourcing-considerations/incoterms-landed-cost-payment/shipping-auto-parts-from-china/) — opcje frachtu.
-- [Przewodnik po łańcuchu dostaw części samochodowych w Chinach](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/) — od surowca po eksport.
+- [Przegląd klastrów przemysłowych części samochodowych w Chinach](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-industrial-clusters/)) — pełna mapa kraju.
+- [Panele nadwozia i centrum części powypadkowych w Changzhou](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/changzhou-auto-parts-hub/)) — części karoserii klasy OEM.
+- [Wenzhou i Rui'an: kompleksowy zestaw wskaźników Zhejiang na rynku wtórnym](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/)) — hamulce, filtry i czujniki.
+- [Grupa części samochodowych w Taizhou](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/taizhou-auto-parts-cluster/)) — silniki, motocykle i przekładnie.
+- [centra części samochodowych w Guangdong](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangdong-auto-parts-hubs/)) — Kanton, Foshan i Shenzhen.
+- [Grupa części samochodowych w Syczuanie i Chongqing](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/sichuan-chongqing-auto-parts-cluster/)) — silniki i części do pojazdów elektrycznych.
+- [Pozyskiwanie części samochodowych z włókna węglowego](https://pepveri.com/pl/resources/sourcing-considerations/product-development-customization/carbon-fiber-auto-parts-product-development-workflow/)) — kontrola procesu i jakości.
+- [Jak weryfikować dostawców części samochodowych w Chinach](https://pepveri.com/pl/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/)) — audyty i próbki.
+- [MOQ części samochodowych, terminy realizacji i ceny](https://pepveri.com/pl/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/)) — jak wielkość wpływa na cenę.
+- [Jak importować części samochodowe z Chin](https://pepveri.com/pl/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/)) — cały proces.
+- [Wyjaśnienie jakości chińskich części samochodowych](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/)) — jak przetestować dostawcę.
+- [Wysyłka części samochodowych z Chin](https://pepveri.com/pl/resources/sourcing-considerations/incoterms-landed-cost-payment/shipping-auto-parts-from-china/)) — opcje frachtu.
+- [Przewodnik po łańcuchu dostaw części samochodowych w Chinach](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/)) — od surowca po eksport.
 
 ## Współpracuj z Pepveri partnerem zaopatrzeniowym
 
-Wysyłamy rysunki do właściwej dzielnicy i zapisujemy własność formy w Twoim imieniu.
+Wysyłamy rysunki do właściwej dzielnicy i zapisujemy własność formy w Państwa imieniu.
 
 Pepveri zarządza pozyskiwaniem form w Ningbo i Yuyao dla odbiorców w ponad 80 krajach. Sprawdzamy własność narzędzia, przeprowadzamy próby od T1 do T3 i konsolidujemy wysyłki.
 
-[Porozmawiaj z naszym zespołem o swoim kolejnym projekcie formy](https://pepveri.com/pl/contact/#rfq)
+[Porozmawiaj z naszym zespołem o swoim kolejnym projekcie formy](https://pepveri.com/pl/contact/#rfq))

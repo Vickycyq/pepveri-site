@@ -1,7 +1,7 @@
 ---
-title: "Hurtowe rynki części samochodowych w Kantonie: 3-dniowa trasa zaopatrzenia"
-description: "Trzydniowa trasa kupującego przez hurtowe rynki części samochodowych w Kantonie. Gdzie się udać, co sprzedaje każdy rynek, rzeczywiste poziomy MOQ i jak bezpiecznie kupować używane części."
-lead: "Trzydniowa trasa kupującego przez hurtowe rynki części samochodowych w Kantonie. Gdzie się udać, co sprzedaje każdy rynek, rzeczywiste poziomy MOQ i jak bezpiecznie kupować używane części."
+title: "Hurtownia Części Samochodowych Guangzhou"
+description: "Hurtownia części samochodowych w Guangzhou: główne rynki, godziny i zasady zakupu. Jak kupić części lokalnie i nie tracić czasu."
+lead: "Guangzhou to największy węzeł hurtowy – i najłatwiejszy do zgubienia się w nim."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Podstawy zaopatrzenia w części samochodowe w Chinach"
@@ -28,7 +28,7 @@ faqs:
     a: "Użyj jednego spedytora do konsolidacji na różnych rynkach. Poproś każde stoisko o spakowanie się zgodnie ze specyfikacją etykiety i oznaczenie każdego kartonu. Pojedynczy list przewozowy i jeden kontener pozwalają obniżyć koszty transportu."
 ---
 
-Giełdy części samochodowych w Kantonie to najszybszy sposób na zdobycie tysięcy numerów części podczas jednej podróży. Są też najłatwiejszym miejscem do zmarnowania trzech dni. W mieście znajduje się kilkanaście dzielnic hurtowych, każda o innej specjalizacji. Niektórzy sprzedają nowe części. Niektórzy sprzedają zdemontowane części z luksusowych samochodów. Niektórzy skupiają się na mikrosamochodach lub komponentach pojazdów elektrycznych. W tym przewodniku znajdziesz skuteczną trasę. Dzień pierwszy obejmuje nowe części w Baiyun. Dzień drugi obejmuje używane części w Huadu. Dzień trzeci zamienia kontakty na stoisku w prawdziwe relacje z dostawcami.
+Giełdy części samochodowych w Kantonie to najszybszy sposób na zdobycie tysięcy numerów części podczas jednej podróży. Są też najłatwiejszym miejscem do zmarnowania trzech dni. W mieście znajduje się kilkanaście dzielnic hurtowych, każda o innej specjalizacji. Niektórzy sprzedają nowe części. Niektórzy sprzedają zdemontowane części z luksusowych samochodów. Niektórzy skupiają się na mikrosamochodach lub komponentach pojazdów elektrycznych. W tym przewodniku znajdą Państwo skuteczną trasę. Dzień pierwszy obejmuje nowe części w Baiyun. Dzień drugi obejmuje używane części w Huadu. Dzień trzeci zamienia kontakty na stoisku w prawdziwe relacje z dostawcami.
 
 ## Po pierwsze, Chen Tian zniknął — przeczytaj to, zanim polecisz
 
@@ -48,11 +48,11 @@ Prawdziwy scenariusz. Właściciel warsztatu z Dubaju poleciał do Kantonu w 202
 
 **Na wynos:** zawsze potwierdzaj adres w aplikacji mapowej w tygodniu podróży. Rynki w Chinach poruszają się.
 
-Aby uzyskać szerszy obraz, przeczytaj nasz [Przewodnik po centrach części samochodowych w Guangdong](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangdong-auto-parts-hubs/).
+Aby uzyskać szerszy obraz, przeczytaj nasz [Przewodnik po centrach części samochodowych w Guangdong](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangdong-auto-parts-hubs/)).
 
 ## Dzień 1 — Nowe części i dzielnice hurtowe
 
-Zacznij od nowych części. Rynki te znajdują się blisko siebie w Baiyun i Yuexiu. Jeśli pójdziesz wcześniej, możesz je pokryć w ciągu jednego dnia.
+Zacznij od nowych części. Rynki te znajdują się blisko siebie w Baiyun i Yuexiu. Jeśli pójdziesz wcześniej, mogą Państwo je pokryć w ciągu jednego dnia.
 
 ### Rano: Anhua i gromada Baiyun
 
@@ -65,7 +65,7 @@ Najpierw przejdź się po piętrach. Nie kupuj niczego. Zwróć uwagę na numery
 - Najlepsze do: mikroczęści samochodowych, importowanych części samochodowych, części do ciężarówek, oświetlenia, akcesoriów
 - MOQ: często od 50 do 300 sztuk na SKU
 - Poziom cen: średni do niskiego
-- Wskazówka: lotnisko Baiyun znajduje się w pobliżu, więc możesz szybko wysłać próbki
+- Wskazówka: lotnisko Baiyun znajduje się w pobliżu, więc mogą Państwo szybko wysłać próbki
 
 ### Popołudnie: Sanyuanli i Yongfu Road
 
@@ -73,9 +73,9 @@ Sanyuanli to jeden z najstarszych sklepów z częściami samochodowymi w Kantoni
 
 Droga Yongfu biegnie przez dzielnicę Yuexiu. Targ Jin Yongfu to jedno ze starszych centrów hurtowych miasta. Znajduje się w pobliżu Guangyuan East Road. Miejscowi znają go z oświetlenia i żarówek HID. W pobliskim Hua Nan Auto Parts City znajduje się 180 salonów i 200 biur. Obsługuje europejskie marki luksusowe, takie jak Mercedes, BMW i Porsche.
 
-Wyobraź sobie to. Potrzebujesz 200 świateł przeciwmgłowych do Forda Rangera i 50 kompresorów klimatyzacji do Toyoty Hilux. Poranek spędzasz w Anhua dla lamp. Po lunchu jedziesz krótką taksówką na Yongfu Road po kompresory. Do 17:00 masz dwa zestawy próbek i sześć kontaktów WeChat. To produktywny dzień. Wiele rynków części samochodowych w Kantonie jest zamykanych o 18:00, więc zacznij wcześnie i zachowaj popołudniowe światło.
+Wyobraź sobie to. Potrzebujesz 200 świateł przeciwmgłowych do Forda Rangera i 50 kompresorów klimatyzacji do Toyoty Hilux. Poranek spędzasz w Anhua dla lamp. Po lunchu jedziesz krótką taksówką na Yongfu Road po kompresory. Do 17:00 mają Państwo dwa zestawy próbek i sześć kontaktów WeChat. To produktywny dzień. Wiele rynków części samochodowych w Kantonie jest zamykanych o 18:00, więc zacznij wcześnie i zachowaj popołudniowe światło.
 
-[Nasza lista zasobów dotyczących rynku hurtowego w Kantonie](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangdong-auto-parts-hubs/) obejmuje szerszą deltę Rzeki Perłowej.
+[Nasza lista zasobów dotyczących rynku hurtowego w Kantonie](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangdong-auto-parts-hubs/)) obejmuje szerszą deltę Rzeki Perłowej.
 
 ## Dzień 2 — Części używane i zdemontowane w Huadu
 
@@ -100,7 +100,7 @@ Obszar Shiling w Huadu stał się ośrodkiem sprzedaży nowych części do pojaz
 
 Powód jest prosty. W marcu 2025 r. penetracja nowych pojazdów energetycznych w Chinach przekroczyła 51%. Miliony starszych samochodów benzynowych leżą obecnie na złomowiskach. Traderzy podążają za zmianami. Jeśli pozyskujesz części do pojazdów elektrycznych w Kantonie, Shiling jest wart pół dnia.
 
-**Uważaj:** Części baterii zawierają dokumenty. Poproś o raporty z testów UN38.3 i certyfikaty pakowania towarów niebezpiecznych. Nasz [przewodnik po certyfikacji](https://pepveri.com/pl/resources/sourcing-considerations/supplier-verification-factory-audit/auto-parts-compliance-certifications/) wyjaśnia wymagania każdego rynku.
+**Uważaj:** Części baterii zawierają dokumenty. Poproś o raporty z testów UN38.3 i certyfikaty pakowania towarów niebezpiecznych. Nasz [przewodnik po certyfikacji](https://pepveri.com/pl/resources/sourcing-considerations/supplier-verification-factory-audit/auto-parts-compliance-certifications/)) wyjaśnia wymagania każdego rynku.
 
 ## Dzień 3 — Targi Kantońskie dotyczące harmonogramu i spotkań dostawców
 
@@ -126,21 +126,21 @@ Kontakt z przeciągnięciem to dopiero początek. Wielu właścicieli straganów
 
 Jeden kupujący pominął ten krok. Zamówił na straganie 500 tarcz hamulcowych. Próbki były w porządku. Pierwsza seria produkcyjna pochodziła z innego warsztatu. Dyski wyglądały dobrze, ale dopasowanie było nieodpowiednie. Dziesięciominutowa rozmowa wideo by to uchwyciła.
 
-Zanim wyślesz pieniądze, przeczytaj naszą [listę kontrolną weryfikacji dostawców](https://pepveri.com/pl/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/).
+Zanim wyślą Państwo pieniądze, przeczytaj naszą [listę kontrolną weryfikacji dostawców](https://pepveri.com/pl/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/)).
 
 ## Porównanie rynków części samochodowych w Kantonie
 
 Skorzystaj z tej tabeli, aby zaplanować swoje dni. To jest mapa, a nie ranking. Każdy rynek części samochodowych w Kantonie na liście ma jedno zadanie. Nie próbuj zakrywać ich wszystkich. Dopasuj rynek do swojej listy produktów i pomiń resztę.
 
-| Marche | Strefa | Główne produkty | Nowa okazja | Typowe MOQ | Ideale na wersecie |
-|---|---|---|---|---|---|
-| Nuovo Chen Tian (Huadu) | Huadu | Moteurs, boîtes de vitesses, pièces de carrosserie | Wykorzystaj | 1 morso w più | Pezzi smontati |
-| Centro Commerciale d'Anhua | Baiyun, 150 000 m² | Gamma kompletna, pezzi micro i camion | Nowe | Da 50 za 300 pezzi | Różne SKU |
-| Międzynarodowe Zhiyou | Jianggao, 51 000 m² | Pezzi misti | Nowe i okazjonalne | 50 pezzi | Wielka weryfikacja |
-| Anhua Sanyuanli | Baiyun | Mikrovoitury, kamizelki, lampki | Nowe | 50 pezzi | Piccoli nabyte |
-| Jina Yongfu | Yuexiu, strada di Yongfu | Oświetlenie, HID, akcesoria | Nowe | 50 pezzi | Eklera |
-| Ville de pièces samochodów w Hua Nan | Guangyuan Ost | Pezzi di lusso europei | Nowe i okazjonalne | 50 pezzi | Marchio haut de gamme |
-| Gruppo di veicoli elettrici Shiling | Huadu | Moduły baterii, sterowanie | Okazja i nowa | 1 morso w più | Pezzi per veicoli elettrici |
+| Rynek | Obszar | główny produkty | nowy lub używany | Typowe MOQ | Najlepsze dla |
+| --- | --- | --- | --- | --- | --- |
+| nowy Chen Tian (Huadu) | Huadu | silniki, skrzynie biegów, karoseria części | Używany | 1 sztuka w górę | rozmontowany części |
+| Centrum Handlowe Anhua | Baiyun, 150 000 m² | pełny zakres, mikro i ciężarówka części | Nowy | 50–300 szt. | mieszany SKU |
+| Zhiyou międzynarodowy | Jianggao, 51,000 m² | mieszany części | nowy i używany | 50 szt. i więcej | duży audyt |
+| Anhua Sanyuanli | Baiyun | mikro samochody, pickupy, lampy | Nowy | 50 szt. i więcej | mały kupujący |
+| Jin Yongfu | Yuexiu, Yongfu droga | oświetlenie, HID, akcesoria | Nowy | 50 szt. i więcej | Oświetlenie |
+| Hua Nan samochodowy części miasto | Guangyuan wschód | europejski luksusowy części | nowy i używany | 50 szt. i więcej | premium marki |
+| Shiling EV klaster | Huadu | bateria moduły, controllers | używany i nowy | 1 sztuka w górę | EV części |
 
 ### Który rynek pasuje do Twojego produktu
 
@@ -154,14 +154,14 @@ Nie odwiedzaj każdego rynku. Wybierz dwa lub trzy, które pasują do Twojej lis
 
 ## Trzydniowa trasa w skrócie
 
-| Giorno | Temp | Luogo | Tache | Sortita |
-|---|---|---|---|---|
-| Giorno 1 | 9:00-12:00 | Anhua, Baiyun | Parcourez les étages, notez les numéros de stand | Elenco Riservato di 10 stojak |
-| Giorno 1 | 14:00-17:00 | Sanyuanli/Yongfu | Confronta il prezzo, prelevi gli échantillons | 6 contatti, 2 échantillony |
-| Giorno 2 | 9:00-12:00 | Nuovo Chen Tian, Huadu | Nabyć i pezzi d'occasione da VIN | 3 devisy na pezzo |
-| Giorno 2 | 14:00-16:00 | Scellino | Controllare i pezzi e i Fogli del Veicolo elettrico | Raporty dowodowe |
-| Giorno 3 | 9:00-12:00 | Pazhou / appuntamento Riservato | Poinformuj o szczegółach i MOQ | Livelli di prezzo |
-| Giorno 3 | 14:00-17:00 | Hotel/biuro | Kontrola wideo, zaproszenie do zapytania ofertowego | 2 elenchi di fornitori |
+| dzień | czas | miejsce | zadanie | wynik |
+| --- | --- | --- | --- | --- |
+| dzień 1 | 9:00–12:00 | Anhua, Baiyun | chodzić podłogi, uwaga przystanek numery | krótka lista 10 przystanki |
+| dzień 1 | 14:00–17:00 | Sanyuanli / Yongfu | porównuj ceny, zbierać próbki | 6 kontakty, 2 próbki |
+| dzień 2 | 9:00–12:00 | nowy Chen Tian, Huadu | źródło używany części przez VIN | 3 quotes na część |
+| dzień 2 | 14:00–16:00 | Shiling | Sprawdź części EV i dokumenty | test raporty |
+| dzień 3 | 9:00–12:00 | Pazhou / zarezerwowany spotkania | potwierdzać specyfikacje i MOQ | cena poziomy |
+| dzień 3 | 14:00–17:00 | hotel / biuro | wideo audyt, wysyłać zapytania | 2 dostawca krótka lista |
 
 Wydrukuj tę tabelę. Przekaż kopię swojemu tłumaczowi. Utrzymuje podróż na właściwym torze. Większość kupujących traci czas nie na samych rynkach, ale w taksówkach między nimi. Huadu jest daleko od Baiyun. Zaplanuj wizytę w Huadu jako pojedynczą przecznicę i nie chodź tam i z powrotem po mieście. Jeden kupujący stracił cztery godziny w korku, dzieląc wizytę nowego Chen Tian na dwie podróże. Grupuj przystanki według dzielnic, a nie kategorii produktów.
 
@@ -171,10 +171,10 @@ Wydrukuj tę tabelę. Przekaż kopię swojemu tłumaczowi. Utrzymuje podróż na
 
 Nie musisz biegle posługiwać się chińskim. Potrzebujesz czterech linii.
 
-- **最低多少** — „Jaka jest najniższa cena?” Skorzystaj z niego po tym jak zobaczysz dwa inne stragany.
+- **最低多少** — „Jaka jest najniższa cena?” Skorzystaj z niego po tym jak zobaczą Państwo dwa inne stragany.
 - **最小起订量** — „Jakie jest minimalne zamówienie?” Zapytaj o to przed ceną jednostkową.
 - **50/100/500 多少钱** — „Ile za 50, 100, 500?” Poziomy wolumenu wpływają na cenę bardziej niż targowanie.
-- **能发样品吗** — „Czy możesz wysłać próbkę?” Prawdziwy dostawca może.
+- **能发样品吗** — „Czy mogą Państwo wysłać próbkę?” Prawdziwy dostawca może.
 
 Wypowiedz na głos cyfry i pokaż je na telefonie. Sprzedawcy będą pisać ceny na kalkulatorze. Zrób zdjęcie tego ekranu.
 
@@ -182,7 +182,7 @@ Kupujący z Hiszpanii korzystał tylko z tych czterech linek. Dostał 20% zniżk
 
 ### Lista kontrolna kontroli części używanych
 
-Zanim zapłacisz za zdemontowaną część, sprawdź:
+Zanim zapłacą Państwo za zdemontowaną część, sprawdź:
 
 - **Dopasowanie:** dopasuj numer VIN i numer części, a nie tylko nazwę modelu
 - **Powierzchnia:** szukaj pęknięć, rdzy, śladów spawów i świeżego malowania
@@ -191,25 +191,24 @@ Zanim zapłacisz za zdemontowaną część, sprawdź:
 - **Gwarancja:** uzyskaj warunki zwrotu na piśmie, nawet w przypadku małego zamówienia
 - **Pakowanie:** potwierdź, jak będzie zabezpieczone na czas wysyłki
 
-[Przeczytaj, jak różni się jakość u chińskich dostawców](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/), aby uzyskać więcej szczegółów.
+[Przeczytaj, jak różni się jakość u chińskich dostawców](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/)), aby uzyskać więcej szczegółów.
 
 ## Typowe błędy podczas zakupów w Kantonie
 
 - **Korzystając ze starego przewodnika.** Chen Tian się poruszył. Sprawdź każdy adres.
 - **Kupowanie na pierwszym stoisku.** Trzy wyceny dają rzeczywistą cenę.
 - **Pomijanie drugiego dostawcy.**Trzymaj kopię zapasową na tym samym rynku.
-- **Płacenie za towary, których nie można wysłać.** Potwierdź opakowanie eksportowe, zanim zapłacisz.
+- **Płacenie za towary, których nie można wysłać.** Potwierdź opakowanie eksportowe, zanim zapłacą Państwo.
 - **Korzystanie z trzech spedytorów.** Skonsoliduj wszystko w jednym kontenerze.
 - **Pogoń za najniższą ceną jednostkową.** Używana część bez gwarancji może kosztować więcej w zwrotach.
 
 Jeden importer korzystał z usług trzech spedytorów na trzech rynkach. Jego rachunek za fracht był o 35% wyższy niż w przypadku pojedynczego skonsolidowanego ładunku. Te same towary, te same porty. Zmieniła się tylko koordynacja.
 
-[Zapoznaj się z naszym przewodnikiem po wysyłce](https://pepveri.com/pl/resources/sourcing-considerations/incoterms-landed-cost-payment/shipping-auto-parts-from-china/), aby poznać opcje transportu i czas transportu.
+[Zapoznaj się z naszym przewodnikiem po wysyłce](https://pepveri.com/pl/resources/sourcing-considerations/incoterms-landed-cost-payment/shipping-auto-parts-from-china/)), aby poznać opcje transportu i czas transportu.
 
 ## Często zadawane pytania
 
 **1. Czy rynek części samochodowych Chen Tian jest nadal otwarty?**
-
 <details>
 <summary>Odpowiedź</summary>
 
@@ -217,7 +216,6 @@ Nie. Pierwotny targ Chen Tian w Baiyun został zamknięty z powodu przebudowy mi
 </details>
 
 **2. Który rynek w Kantonie jest najlepszy dla używanych części samochodowych?**
-
 <details>
 <summary>Odpowiedź</summary>
 
@@ -225,7 +223,6 @@ Nowy targ Chen Tian w Huadu jest głównym miejscem sprzedaży zdemontowanych i 
 </details>
 
 **3. Co powinienem zabrać ze sobą na rynek części samochodowych w Kantonie?**
-
 <details>
 <summary>Odpowiedź</summary>
 
@@ -233,7 +230,6 @@ Zabierz ze sobą paszport, numer VIN lub podwozia pojazdu i wyraźne zdjęcia cz
 </details>
 
 **4. Jak uzyskać dobrą cenę na rynkach części samochodowych w Kantonie?**
-
 <details>
 <summary>Odpowiedź</summary>
 
@@ -241,7 +237,6 @@ Przed zakupem porównaj co najmniej trzy stoiska. Zapytaj jak zmienia się cena 
 </details>
 
 **5. Czy mogę kupić części samochodowe w małych ilościach w Kantonie?**
-
 <details>
 <summary>Odpowiedź</summary>
 
@@ -249,7 +244,6 @@ Tak. Stragany często przyjmują pojedyncze sztuki lub małe partie, ponieważ p
 </details>
 
 **6. Kiedy jest najlepszy czas na wizytę na targu części samochodowych w Kantonie?**
-
 <details>
 <summary>Odpowiedź</summary>
 
@@ -257,7 +251,6 @@ Wiosną i jesienią obok Targów Kantońskich odbywa się wiele jarmarków. To w
 </details>
 
 **7. Czy używane części z Guangzhou są niezawodne?**
-
 <details>
 <summary>Odpowiedź</summary>
 
@@ -265,7 +258,6 @@ Stan jest różny. Zapytaj o źródło, przebieg i gwarancję. Przed zapłacenie
 </details>
 
 **8. Jak wysłać części zakupione w Kantonie?**
-
 <details>
 <summary>Odpowiedź</summary>
 
@@ -273,46 +265,46 @@ Użyj jednego spedytora do konsolidacji na różnych rynkach. Poproś każde sto
 </details>
 
 ## Powiązane zasoby
-- [Koła kute a odlewane: różnice i pozyskiwanie z Chin](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/forged-vs-cast-wheels-sourcing-china/) — oceń konstrukcję kół.
-- [Części samochodowe z włókna węglowego a części samochodowe z włókna szklanego: różnice wizualne i jakościowe](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-vs-fiberglass-auto-parts-differences/) — odróżnij węgiel od włókna szklanego.
-- [Części samochodowe z włókna węglowego: prepreg, układanie na mokro i suchy węgiel](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-auto-parts-prepreg-wet-layup-dry-carbon/) — czym różnią się te trzy procesy węglowe.
-- [Części samochodowe obrabiane CNC: pozyskiwanie z Chin](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/cnc-machined-auto-parts-sourcing-china/) — jak pozyskać niestandardowe części obrabiane.
-- [Pozyskiwanie części samochodowych na rynek wtórny z Chin: poziomy jakości i błędy](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/) — podaj klasę przed zakupem.
-- [Co to jest numer części OE i jak go używać w przypadku zakupów w Chinach](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-part-number-sourcing-auto-parts-china/) — znajdź i użyj prawidłowego numeru referencyjnego.
-- [Opis oryginalnych części samochodowych, OEM, VIN oraz oryginalnych i nieoryginalnych części samochodowych](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-oem-vin-genuine-aftermarket-parts-difference/) — rozszyfruj etykiety, które kupujący mylą.
-- [Znajdź niezawodne fabryki kompozytów z włókna węglowego w Chinach](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/carbon-fiber-composite-factories-china/) — klasyfikuj dostawców węgla, zanim utworzysz krótką listę.
-- [Dlaczego warto współpracować z chińskim agentem zaopatrzenia w części samochodowe](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) — wartość, opłaty i części do pojazdów elektrycznych.
-- [Weryfikuj dostawców części samochodowych przed zamówieniem zbiorczym](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) — lista kontrolna szczegółowej analizy due diligence.
-- [Targi i referencje części samochodowych](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/auto-parts-trade-shows-referrals/) — pozyskuj zweryfikowanych dostawców z Chin.
-- [Pozyskiwanie części samochodowych w Alibaba i 1688](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/sourcing-auto-parts-alibaba-1688/) — praktyczne wskazówki dla nabywców na rynku wtórnym.
-- [Porównanie chińskich kanałów zaopatrzenia w części samochodowe](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-sourcing-channels/) — Alibaba, 1688, pokazy i targi.
-- [Różnice między fabryką, sprzedawcą, dystrybutorem i hurtownikiem](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/) — który typ dostawcy pasuje do Twojego zamówienia.
-- [Dane i trendy dotyczące eksportu części samochodowych z Chin w roku 2026](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-export-data-trends/) — liczby odszyfrowane dla kupujących.
-- [Jak znaleźć niezawodnych dostawców części samochodowych w Chinach](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/find-reliable-auto-parts-suppliers/) — pełny proces wyszukiwania i weryfikacji dostawców.
-- [Rynki włókien węglowych a wyspecjalizowane fabryki](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/carbon-fiber-markets-vs-factories/) — która ścieżka zaopatrzenia pasuje.
-- [Chińskie klastry części samochodowych z włókna węglowego i kompozytów](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/carbon-fiber-auto-parts-clusters/) — części z włókien, modyfikacje i elementy konstrukcyjne.
-- [OEM vs rynek wtórny vs używane części samochodowe](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/oem-aftermarket-used-auto-parts/) — trzy kategorie, trzy metody pozyskiwania.
-- [Typowe zagrożenia związane z pozyskiwaniem części samochodowych i pomoc agenta](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/) — unikaj oszustw i złych dostaw.
-- [Odwiedź chińskie rynki i fabryki części samochodowych](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) — zaplanuj osobistą wycieczkę po zakupy.
-- [Przewodnik po chińskich rynkach hurtowych części samochodowych](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-wholesale-markets-guide/) — zanim polecisz, wybierz odpowiedni rynek.
+- [Koła kute a odlewane: różnice i pozyskiwanie z Chin](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/forged-vs-cast-wheels-sourcing-china/)) — oceń konstrukcję kół.
+- [Części samochodowe z włókna węglowego a części samochodowe z włókna szklanego: różnice wizualne i jakościowe](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-vs-fiberglass-auto-parts-differences/)) — odróżnij węgiel od włókna szklanego.
+- [Części samochodowe z włókna węglowego: prepreg, układanie na mokro i suchy węgiel](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-auto-parts-prepreg-wet-layup-dry-carbon/)) — czym różnią się te trzy procesy węglowe.
+- [Części samochodowe obrabiane CNC: pozyskiwanie z Chin](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/cnc-machined-auto-parts-sourcing-china/)) — jak pozyskać niestandardowe części obrabiane.
+- [Pozyskiwanie części samochodowych na rynek wtórny z Chin: poziomy jakości i błędy](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/)) — podaj klasę przed zakupem.
+- [Co to jest numer części OE i jak go używać w przypadku zakupów w Chinach](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-part-number-sourcing-auto-parts-china/)) — znajdź i użyj prawidłowego numeru referencyjnego.
+- [Opis oryginalnych części samochodowych, OEM, VIN oraz oryginalnych i nieoryginalnych części samochodowych](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-oem-vin-genuine-aftermarket-parts-difference/)) — rozszyfruj etykiety, które kupujący mylą.
+- [Znajdź niezawodne fabryki kompozytów z włókna węglowego w Chinach](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/carbon-fiber-composite-factories-china/)) — klasyfikuj dostawców węgla, zanim utworzysz krótką listę.
+- [Dlaczego warto współpracować z chińskim agentem zaopatrzenia w części samochodowe](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/)) — wartość, opłaty i części do pojazdów elektrycznych.
+- [Weryfikuj dostawców części samochodowych przed zamówieniem zbiorczym](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/)) — lista kontrolna szczegółowej analizy due diligence.
+- [Targi i referencje części samochodowych](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/auto-parts-trade-shows-referrals/)) — pozyskuj zweryfikowanych dostawców z Chin.
+- [Pozyskiwanie części samochodowych w Alibaba i 1688](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/sourcing-auto-parts-alibaba-1688/)) — praktyczne wskazówki dla nabywców na rynku wtórnym.
+- [Porównanie chińskich kanałów zaopatrzenia w części samochodowe](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-sourcing-channels/)) — Alibaba, 1688, pokazy i targi.
+- [Różnice między fabryką, sprzedawcą, dystrybutorem i hurtownikiem](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/)) — który typ dostawcy pasuje do Twojego zamówienia.
+- [Dane i trendy dotyczące eksportu części samochodowych z Chin w roku 2026](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-export-data-trends/)) — liczby odszyfrowane dla kupujących.
+- [Jak znaleźć niezawodnych dostawców części samochodowych w Chinach](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/find-reliable-auto-parts-suppliers/)) — pełny proces wyszukiwania i weryfikacji dostawców.
+- [Rynki włókien węglowych a wyspecjalizowane fabryki](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/carbon-fiber-markets-vs-factories/)) — która ścieżka zaopatrzenia pasuje.
+- [Chińskie klastry części samochodowych z włókna węglowego i kompozytów](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/carbon-fiber-auto-parts-clusters/)) — części z włókien, modyfikacje i elementy konstrukcyjne.
+- [OEM vs rynek wtórny vs używane części samochodowe](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/oem-aftermarket-used-auto-parts/)) — trzy kategorie, trzy metody pozyskiwania.
+- [Typowe zagrożenia związane z pozyskiwaniem części samochodowych i pomoc agenta](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/)) — unikaj oszustw i złych dostaw.
+- [Odwiedź chińskie rynki i fabryki części samochodowych](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/)) — zaplanuj osobistą wycieczkę po zakupy.
+- [Przewodnik po chińskich rynkach hurtowych części samochodowych](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-wholesale-markets-guide/)) — zanim polecisz, wybierz odpowiedni rynek.
 
-- [Węzły części samochodowych w Guangdong: Kanton, Foshan i Shenzhen](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangdong-auto-parts-hubs/) — mapa z trzema węzłami.
-- [Przegląd klastrów przemysłowych produkujących części samochodowe w Chinach](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-industrial-clusters/) — pełny obraz kraju.
-- [Panele nadwozia i centrum części powypadkowych w Changzhou](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/changzhou-auto-parts-hub/) — części karoserii klasy OEM.
-- [Wenzhou i Rui'an: kompleksowy zestaw wskaźników Zhejiang na rynku wtórnym](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) — hamulce, filtry i czujniki.
-- [Wycieczka narzędziowa do Ningbo i Yuyao](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/ningbo-yuyao-mold-sourcing/) — trzydniowa trasa do formowania.
-- [Przewodnik po klastrze części samochodowych w Taizhou](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/taizhou-auto-parts-cluster/) — silniki i motocykle.
-- [Klaster części samochodowych do Sichuan i Chongqing](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/sichuan-chongqing-auto-parts-cluster/) — silniki, komponenty do pojazdów ciężarowych i do pojazdów elektrycznych.
-- [Przewodnik po łańcuchu dostaw części samochodowych w Chinach](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/) — jak część przechodzi od surowca do eksportu.
-- [Jak importować części samochodowe z Chin](https://pepveri.com/pl/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/) — dokumenty, obowiązki i cały proces.
-- [Jak weryfikować dostawców części samochodowych w Chinach](https://pepveri.com/pl/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/) — audyty fabryk i kontrole próbek.
-- [MOQ części samochodowych, terminy realizacji i ceny](https://pepveri.com/pl/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/) — w jaki sposób poziomy wolumenu wpływają na cenę.
-- [Wyjaśnienie jakości chińskich części samochodowych](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/) — jak przetestować dostawcę.
-- [Certyfikaty części samochodowych: IATF 16949, ISO 9001, DOT, E-Mark](https://pepveri.com/pl/resources/sourcing-considerations/supplier-verification-factory-audit/auto-parts-compliance-certifications/) — certyfikaty według rynku.
-- [Wysyłka części samochodowych z Chin](https://pepveri.com/pl/resources/sourcing-considerations/incoterms-landed-cost-payment/shipping-auto-parts-from-china/) — rodzaje transportu i czas transportu.
-- [Kody HS części samochodowych i cła przywozowe](https://pepveri.com/pl/resources/sourcing-considerations/incoterms-landed-cost-payment/hs-code-carbon-fiber-auto-parts/) — klasyfikacja i cło według miejsca przeznaczenia.
-- [OEM a części z rynku wtórnego](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-oem-vin-genuine-aftermarket-parts-difference/) — która trasa pasuje do Twojej firmy.
-- [Części i komponenty pojazdów elektrycznych z Chin](https://pepveri.com/pl/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/) — kategorie i standardy.
+- [Węzły części samochodowych w Guangdong: Kanton, Foshan i Shenzhen](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangdong-auto-parts-hubs/)) — mapa z trzema węzłami.
+- [Przegląd klastrów przemysłowych produkujących części samochodowe w Chinach](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-industrial-clusters/)) — pełny obraz kraju.
+- [Panele nadwozia i centrum części powypadkowych w Changzhou](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/changzhou-auto-parts-hub/)) — części karoserii klasy OEM.
+- [Wenzhou i Rui'an: kompleksowy zestaw wskaźników Zhejiang na rynku wtórnym](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/)) — hamulce, filtry i czujniki.
+- [Wycieczka narzędziowa do Ningbo i Yuyao](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/ningbo-yuyao-mold-sourcing/)) — trzydniowa trasa do formowania.
+- [Przewodnik po klastrze części samochodowych w Taizhou](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/taizhou-auto-parts-cluster/)) — silniki i motocykle.
+- [Klaster części samochodowych do Sichuan i Chongqing](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/sichuan-chongqing-auto-parts-cluster/)) — silniki, komponenty do pojazdów ciężarowych i do pojazdów elektrycznych.
+- [Przewodnik po łańcuchu dostaw części samochodowych w Chinach](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/)) — jak część przechodzi od surowca do eksportu.
+- [Jak importować części samochodowe z Chin](https://pepveri.com/pl/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/)) — dokumenty, obowiązki i cały proces.
+- [Jak weryfikować dostawców części samochodowych w Chinach](https://pepveri.com/pl/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/)) — audyty fabryk i kontrole próbek.
+- [MOQ części samochodowych, terminy realizacji i ceny](https://pepveri.com/pl/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/)) — w jaki sposób poziomy wolumenu wpływają na cenę.
+- [Wyjaśnienie jakości chińskich części samochodowych](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/)) — jak przetestować dostawcę.
+- [Certyfikaty części samochodowych: IATF 16949, ISO 9001, DOT, E-Mark](https://pepveri.com/pl/resources/sourcing-considerations/supplier-verification-factory-audit/auto-parts-compliance-certifications/)) — certyfikaty według rynku.
+- [Wysyłka części samochodowych z Chin](https://pepveri.com/pl/resources/sourcing-considerations/incoterms-landed-cost-payment/shipping-auto-parts-from-china/)) — rodzaje transportu i czas transportu.
+- [Kody HS części samochodowych i cła przywozowe](https://pepveri.com/pl/resources/sourcing-considerations/incoterms-landed-cost-payment/hs-code-carbon-fiber-auto-parts/)) — klasyfikacja i cło według miejsca przeznaczenia.
+- [OEM a części z rynku wtórnego](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-oem-vin-genuine-aftermarket-parts-difference/)) — która trasa pasuje do Twojej firmy.
+- [Części i komponenty pojazdów elektrycznych z Chin](https://pepveri.com/pl/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/)) — kategorie i standardy.
 
 ## Współpracuj z Pepveri partnerem zaopatrzeniowym
 
@@ -320,4 +312,4 @@ Sprawdzamy adres przed lotem i część przed dokonaniem płatności.
 
 Pepveri zaopatruje rynki hurtowe w Kantonie i konsoliduje dostawy dla kupujących w ponad 80 krajach. Weryfikujemy dostawców, sprawdzamy próbki i zajmujemy się transportem.
 
-[Porozmawiaj z naszym zespołem o następnej przesyłce](https://pepveri.com/pl/contact/#rfq)
+[Porozmawiaj z naszym zespołem o następnej przesyłce](https://pepveri.com/pl/contact/#rfq))

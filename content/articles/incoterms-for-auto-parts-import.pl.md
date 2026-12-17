@@ -1,7 +1,7 @@
 ---
-title: "Incoterms dotyczące importu części samochodowych: EXW, FOB, CIF, DAP i DDP"
-description: "Który Incoterm dotyczy importu części samochodowych z Chin? Porównaj EXW, FOB, CIF, DAP i DDP pod kątem kosztów, ryzyka i zasad cła na rok 2026."
-lead: "Który Incoterm dotyczy importu części samochodowych z Chin? Porównaj EXW, FOB, CIF, DAP i DDP pod kątem kosztów, ryzyka i zasad cła na rok 2026."
+title: "Incoterms dla Importu Części Samochodowych"
+description: "Incoterms dla importu części samochodowych z Chin: FOB vs CIF i inne reguły. Kto płaci fracht, ubezpieczenie i cło."
+lead: "Incoterms określa, gdzie kończy się odpowiedzialność sprzedawcy – i gdzie zaczyna się Twoja."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Rozważania dotyczące zaopatrzenia"
@@ -13,17 +13,17 @@ faqs:
   - q: "Czy Incoterms określają, kto płaci cło importowe?"
     a: "Nie zawsze. W przypadku EXW, FOB, CIF i DAP kupujący płaci cło importowe i dokonuje odprawy celnej. Tylko DDP nakłada na sprzedawcę odpowiedzialność za odprawę importową i cło. Incoterm określa, kto się tym zajmuje; stawka nadal pochodzi z Twojego kodu HS."
   - q: "Który Incoterm jest najlepszy dla części samochodowych importowanych z Chin?"
-    a: "„W przypadku frachtu morskiego powszechną opcją domyślną jest FOB, ponieważ dostawca zajmuje się odprawą eksportową, a Ty kontrolujesz główny ładunek. Jeśli chcesz mieć jedną cenę z dostawą, DDP działa, ale w 2026 r. musisz sprawdzić, czy spedytor prawidłowo wycenił obecne cło”."
+    a: "W przypadku frachtu morskiego powszechną opcją domyślną jest FOB, ponieważ dostawca zajmuje się odprawą eksportową, a Ty kontrolujesz główny ładunek. Jeśli chcą Państwo mieć jedną cenę z dostawą, DDP działa, ale w 2026 r. musisz sprawdzić, czy spedytor prawidłowo wycenił obecne cło”."
   - q: "Jaka jest różnica między FOB a CIF?"
-    a: "„Obydwa ryzyka przeniesienia, gdy towary są ładowane na statek. W ramach FOB rezerwujesz i płacisz za fracht oceaniczny; w ramach CIF robi to sprzedawca. CIF obejmuje tylko minimalne ubezpieczenie ładunku, klauzule instytutu C, więc wielu kupujących nadal dodaje ochronę”."
+    a: "Obydwa ryzyka przeniesienia, gdy towary są ładowane na statek. W ramach FOB rezerwujesz i płacą Państwo za fracht oceaniczny; w ramach CIF robi to sprzedawca. CIF obejmuje tylko minimalne ubezpieczenie ładunku, klauzule instytutu C, więc wielu kupujących nadal dodaje ochronę”."
   - q: "Dlaczego dostawcy polecają EXW?"
-    a: "„EXW podaje najniższą podaną cenę produktu, ponieważ sprzedawca wyklucza całą logistykę. Problem polega na tym, że zagraniczny nabywca często nie może złożyć odprawy eksportowej w Chinach. FCA jest zwykle czystszym wyborem w przypadku przesyłek kontenerowych lub lotniczych”."
+    a: "EXW podaje najniższą podaną cenę produktu, ponieważ sprzedawca wyklucza całą logistykę. Problem polega na tym, że zagraniczny nabywca często nie może złożyć odprawy eksportowej w Chinach. FCA jest zwykle czystszym wyborem w przypadku przesyłek kontenerowych lub lotniczych”."
   - q: "Jaka jest różnica między DAP i DDP?"
-    a: "W ramach DAP sprzedawca dostarcza do miejsca przeznaczenia, ale Ty odprawiasz cło i płacisz cło. W ramach DDP sprzedawca dokonuje odprawy celnej i płaci cło. DDP brzmi prościej, ale powinieneś upewnić się, że kalkulacja cła sprzedającego jest aktualna."
+    a: "W ramach DAP sprzedawca dostarcza do miejsca przeznaczenia, ale Ty odprawiasz cło i płacą Państwo cło. W ramach DDP sprzedawca dokonuje odprawy celnej i płaci cło. DDP brzmi prościej, ale powinni Państwo upewnić się, że kalkulacja cła sprzedającego jest aktualna."
   - q: "Czy DDP jest bezpieczny dla importu części samochodowych z USA w 2026 r.?"
-    a: "„Możliwe, ale zasady się zmieniły. Zawieszono zwolnienie z cła de minimis, a 24 lipca 2026 r. weszło w życie nowe cło w wysokości 12,5% na podstawie art. 301. Zanim zaakceptujesz cenę DDP, poproś o dokładny kod HTS i wysokość cła na piśmie”."
+    a: "Możliwe, ale zasady się zmieniły. Zawieszono zwolnienie z cła de minimis, a 24 lipca 2026 r. weszło w życie nowe cło w wysokości 12,5% na podstawie art. 301. Zanim zaakceptujesz cenę DDP, poproś o dokładny kod HTS i wysokość cła na piśmie”."
   - q: "Kto jest importerem danych w ramach DDP?"
-    a: "„To zależy od sposobu skonfigurowania przesyłki. W wielu umowach DDP spedytor lub sprzedawca korzysta z własnego zabezpieczenia i importuje w Twoim imieniu. Potwierdź, kto podpisuje wpis, ponieważ ta strona ponosi odpowiedzialność za przestrzeganie przepisów”."
+    a: "To zależy od sposobu skonfigurowania przesyłki. W wielu umowach DDP spedytor lub sprzedawca korzysta z własnego zabezpieczenia i importuje w Państwa imieniu. Potwierdź, kto podpisuje wpis, ponieważ ta strona ponosi odpowiedzialność za przestrzeganie przepisów”."
   - q: "Czy powinienem dodać ubezpieczenie ładunku w ramach CIF lub DAP?"
     a: "CIF zobowiązuje sprzedającego jedynie do minimalnej ochrony. DAP nie nakłada na sprzedawcę żadnego obowiązku ubezpieczeniowego. W obu przypadkach sprawdź sam polisę. Koszt ubezpieczenia wynosi około 0,3 do 0,5% zadeklarowanej wartości."
   - q: "Co powinienem napisać w PO, aby uniknąć sporu Incoterm?"
@@ -38,7 +38,7 @@ Wybór warunków Incoterms dotyczących importu części samochodowych wyznacza 
 
 Incortems to jedenaście zasad opublikowanych przez Międzynarodową Izbę Handlową. Obecna wersja Incoterms 2020 weszła w życie 1 stycznia 2020 r. i nadal będzie obowiązywać w handlu w 2026 r. Każda reguła odpowiada na trzy pytania: kto płaci każdy koszt, kto ponosi ryzyko i kto obsługuje cła.
 
-Oto część, której brakuje wielu kupującym. Termin decyduje **kto płaci** cło importowe. Nie decyduje **ile** wynosi obowiązek. Pochodzi to z kodu HS Twojego produktu i taryfy miejsca docelowego. Sprzedawca DDP może obiecać zapłacenie cła, ale jeśli błędnie wycenił opłatę, odczujesz błąd w opóźnieniu lub poprawionej fakturze.
+Oto część, której brakuje wielu kupującym. Termin decyduje **kto płaci** cło importowe. Nie decyduje **ile** wynosi obowiązek. Pochodzi to z kodu HS Twojego produktu i taryfy miejsca docelowego. Sprzedawca DDP może obiecać zapłacenie cła, ale jeśli błędnie wycenił opłatę, odczują Państwo błąd w opóźnieniu lub poprawionej fakturze.
 
 Trzy pomysły sprawiają, że cały system jest przejrzysty.
 
@@ -48,21 +48,21 @@ Trzy pomysły sprawiają, że cały system jest przejrzysty.
 
 Importer założył kiedyś, że jego przesyłka CIF jest objęta ubezpieczeniem do momentu dotarcia do jego magazynu. Został on pokryty jedynie w standardowym minimum, z portu początkowego. Kupił własną polisę po tym, jak uszkodzony kontener nauczył go luki.
 
-Właściwe zapoznanie się z warunkami Incoterms dotyczącymi importu części samochodowych zaczyna się od zrozumienia, że ​​każda zasada ma swoją granicę. Z jednej strony sprzedawca płaci i ponosi ryzyko. Z drugiej strony tak. Twoim zadaniem jest dokładnie wiedzieć, gdzie znajduje się ta linia, zanim towary się przesuną.
+Właściwe zapoznanie się z warunkami Incoterms dotyczącymi importu części samochodowych zaczyna się od zrozumienia, że ​​każda zasada ma swoją granicę. Z jednej strony sprzedawca płaci i ponosi ryzyko. Z drugiej strony tak. Państwa zadaniem jest dokładnie wiedzieć, gdzie znajduje się ta linia, zanim towary się przesuną.
 
 ## 5 zasad dotyczących części samochodowych w skrócie
 
 Większość zamówień części samochodowych opiera się na pięciu z jedenastu zasad. Ta tabela pokazuje, kto, co i gdzie przenosi ryzyko.
 
-| Termin | Depozyt e-sportu | Direttore della Fracht | Sicurezza | Versand i Direkteinfuhr | Transfery do rischio |
-|---|---|---|---|---|---|
-| EXW | Porównanie | Porównanie | Porównanie | Porównanie | Nas-Installationen vom Verkäufer |
-| ENGAÑAR | Sprzedawca | Porównanie | Porównanie | Porównanie | Ein Bordo au Porto de Origem |
-| CIF | Sprzedawca | Sprzedawca | Anbieter, minimo | Porównanie | Ein Bordo au Porto de Origem |
-| SÓL | Sprzedawca | Sprzedawca | Pecado-Kompromis | Porównanie | Kein Ziel, Liste pour baisser. |
-| DDP | Sprzedawca | Sprzedawca | Pecado-Kompromis | Sprzedawca | Kein Ziel, Liste pour baisser. |
+| termin | eksport odprawa | główny frakcja | ubezpieczenie | import odprawa i cło | ryzyko przenosi |
+| --- | --- | --- | --- | --- | --- |
+| EXW | Kupujący | Kupujący | Kupujący | Kupujący | W siedzibie sprzedawcy |
+| FOB | Sprzedawca | Kupujący | Kupujący | Kupujący | na płyta przy pochodzenie port |
+| CIF | Sprzedawca | Sprzedawca | sprzedawca, minimum | Kupujący | na płyta przy pochodzenie port |
+| DAP | Sprzedawca | Sprzedawca | brak obowiązek | Kupujący | W miejscu docelowym, gotowe do rozładunku |
+| DDP | Sprzedawca | Sprzedawca | brak obowiązek | Sprzedawca | W miejscu docelowym, gotowe do rozładunku |
 
-Przeczytaj dwukrotnie wiersz CIF. Sprzedawca płaci za fracht do wskazanego portu docelowego, ale ryzyko przesuwa się, gdy towary przekraczają szyny statku w miejscu pochodzenia. Celem podróży nie jest miejsce, w którym zaczyna się Twoja odpowiedzialność.
+Przeczytaj dwukrotnie wiersz CIF. Sprzedawca płaci za fracht do wskazanego portu docelowego, ale ryzyko przesuwa się, gdy towary przekraczają szyny statku w miejscu pochodzenia. Celem podróży nie jest miejsce, w którym zaczyna się Państwa odpowiedzialność.
 
 ### Tam, gdzie pasują inne zasady
 
@@ -70,7 +70,7 @@ FCA lepiej pasuje do frachtu kontenerowego i lotniczego niż FOB. CPT i CIP to m
 
 ## EXW: najniższa wycena, która powoduje najwięcej problemów
 
-EXW oznacza, że ​​sprzedawca udostępnia towar w swojej fabryce lub magazynie. Wszystko potem jest Twoje: załadunek, odprawa eksportowa, transport do portu, fracht, ubezpieczenie i import.
+EXW oznacza, że ​​sprzedawca udostępnia towar w swojej fabryce lub magazynie. Wszystko potem jest Państwa: załadunek, odprawa eksportowa, transport do portu, fracht, ubezpieczenie i import.
 
 Dostawcy lubią EXW, ponieważ cena produktu wygląda czysto. Kupującym to się podoba, bo kontrolują każdego usługodawcę. Problemem jest odprawa eksportowa. W Chinach firma zagraniczna zasadniczo nie może złożyć zgłoszenia wywozowego we własnym imieniu. Dostawca lub lokalny broker i tak to robi, co oznacza, że ​​kupujący „kontroluje” krok, którego w rzeczywistości nie może wykonać.
 
@@ -94,19 +94,19 @@ Zgodnie z Incoterms 2020, CIF wymaga jedynie klauzul Institute Cargo C, czyli na
 
 Jeden z kupujących wysłał kontener z felgami aluminiowymi CIF. W ramach warunków minimalnych wykluczono szkody spowodowane przez słoną wodę. Strata nie została pokryta. Jego własna polisa All Risks kosztowałaby około 0,4% wartości ładunku.
 
-| Pergunta | ENGAÑAR | CIF |
-|---|---|---|
-| Est-ce que c'est la Barco-Reserve? | Di | Sprzedawca |
-| Est-ce que costet eine Reise nach Maritima? | Di | Sprzedawca |
-| Était-ce passé, quand vous êtes sich auf den Weg machen? | Ao carregar | Ao carregar |
-| Cichy Asegura | Di | Verkäufer, keine Mindestbestellmenge |
-| Drugie miejsce Melhora | Il s'agit d'une stacji ładowania | Quero uma tarefa a menos |
+| pytanie | FOB | CIF |
+| --- | --- | --- |
+| kto książki statek | Państwo | Sprzedawca |
+| kto płaci ocean frakcja | Państwo | Sprzedawca |
+| kiedy czy ryzyko ruszać | na załadunek | na załadunek |
+| kto ubezpiecza | Państwo | sprzedawca, minimum tylko |
+| Najlepsze gdy | Państwo have frakcja dźwignia | Państwo chcieć jeden mniej zadanie |
 
-Jeśli chcesz uzyskać szczegółowe informacje na temat tego, jak fracht pasuje do całego zamówienia, [przewodnik po danych eksportowych](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-export-data-trends/) przedstawia wysyłkę w odpowiednim kontekście.
+Jeśli chcą Państwo uzyskać szczegółowe informacje na temat tego, jak fracht pasuje do całego zamówienia, [przewodnik po danych eksportowych](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-export-data-trends/)) przedstawia wysyłkę w odpowiednim kontekście.
 
 ## DAP a DDP: kto odprawia cło i kto płaci cło
 
-DAP oznacza, że ​​sprzedawca dostarcza towar do wskazanego miejsca docelowego, nadal w przyjeżdżającym pojeździe i gotowy do rozładunku. Zajmujesz się odprawą importową i płacisz cło. DDP idzie dalej: sprzedawca odprawia import, płaci cło i podatki i dostarcza towar do miejsca przeznaczenia.
+DAP oznacza, że ​​sprzedawca dostarcza towar do wskazanego miejsca docelowego, nadal w przyjeżdżającym pojeździe i gotowy do rozładunku. Zajmujesz się odprawą importową i płacą Państwo cło. DDP idzie dalej: sprzedawca odprawia import, płaci cło i podatki i dostarcza towar do miejsca przeznaczenia.
 
 DDP jest atrakcyjny, ponieważ daje jedną cenę łączną. Przerzuca także obowiązki celne na sprzedawcę. Dla kupującego bez lokalnego brokera jest to dużo warte. Problem polega na tym, że numer celny sprzedawcy musi być prawidłowy.
 
@@ -114,7 +114,7 @@ Niemiecki dystrybutor przeszedł z FOB na DAP, aby zaprzestać przedpłat za fra
 
 ### Pytanie, którego nikt nie zadaje na temat DDP
 
-Kto jest importerem danych? W wielu konfiguracjach DDP spedytor lub sprzedawca korzysta z własnej zabezpieczenia celnego i importuje w Twoim imieniu. Strona ta podpisuje wpis. Strona ta ponosi również odpowiedzialność za przestrzeganie przepisów. Jeśli klasyfikacja jest błędna, nadal możesz spotkać się z poprawionym wpisem lub wstrzymaną przesyłką do czasu uzupełnienia dokumentów.
+Kto jest importerem danych? W wielu konfiguracjach DDP spedytor lub sprzedawca korzysta z własnej zabezpieczenia celnego i importuje w Państwa imieniu. Strona ta podpisuje wpis. Strona ta ponosi również odpowiedzialność za przestrzeganie przepisów. Jeśli klasyfikacja jest błędna, nadal mogą Państwo spotkać się z poprawionym wpisem lub wstrzymaną przesyłką do czasu uzupełnienia dokumentów.
 
 Zanim zaakceptujesz cenę DDP, poproś o trzy rzeczy na piśmie: zastosowany kod HTS, zastosowaną stawkę celną i nazwę zarejestrowanego importera. Sprzedawca, który nie może odpowiedzieć na wszystkie trzy, zgaduje.
 
@@ -137,22 +137,22 @@ Stawki nadal zależą od dokładnego kodu HS. Potwierdź swoje u licencjonowaneg
 
 Incoterms dzielą odpowiedzialność. Koszt wyładunku pokazuje wynik. Oto przykład zastosowania opublikowany w 2026 r.: 12 metrów sześciennych klocków hamulcowych, ładunek drobnicowy, Shenzhen do Los Angeles, DDP.
 
-| linia komandosów | Nom |
-|---|---|
-| Prodotto, wartość FOB | 25 000 dolarów amerykańskich |
-| Transport Vedi, LCL z 12 CBM | 1,440 dolara amerykańskiego |
-| Confezione d'origine | 350 dolarów amerykańskich |
-| Fracht des Ziels | 450 dolarów amerykańskich |
-| Arancel estadounidense, 2,5% | 625 dolarów amerykańskich |
-| Strafe aus Abschnitt 301, 25 % | 6.250 dolarów amerykańskich |
-| Tariffa di trattamento delle merci, 0,3464 % | 86,60 dolara amerykańskiego |
-| Frachtsicherheit, 0,4% | 100 dolarów amerykańskich |
-| Entrega-Finał | Kompresja DDP |
-| **Custo totale senza destinazione** | **34 301,60 $** |
+| koszt linia | Kwota |
+| --- | --- |
+| produkt, FOB wartość | $25,000 |
+| morze frakcja, LCL przy 12 m³ | $1,440 |
+| pochodzenie opłaty | $350 |
+| miejsce docelowe opłaty | $450 |
+| US cło, 2.5% | $625 |
+| sekcja 301 cło, 25% | $6,250 |
+| towary przetwarzanie opłata, 0.3464% | $86.60 |
+| Ubezpieczenie cargo, 0,4% | $100 |
+| końcowy dostawa | włączony w DDP |
+| całkowity docelowy koszt | $34,301.60 |
 
 Przeprawa przez ocean stanowiła 4,2% całości. Obowiązki były prawdziwym kierowcą. Za każdego dolara zapłaconego za towar kupujący wydał około 1,37 dolara do czasu dostarczenia kontenera.
 
-Następują dwie lekcje. Po pierwsze, wycena taniego transportu mówi niewiele. Po drugie, Twój kod HS i aktualny harmonogram taryf mają większe znaczenie niż różnica między dwiema cenami fabrycznymi. Nasz [przewodnik po ryzyku pozyskiwania](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/) obejmuje inne koszty, które są ukryte w pierwszej kolejności.
+Następują dwie lekcje. Po pierwsze, wycena taniego transportu mówi niewiele. Po drugie, Państwa kod HS i aktualny harmonogram taryf mają większe znaczenie niż różnica między dwiema cenami fabrycznymi. Nasz [przewodnik po ryzyku pozyskiwania](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/)) obejmuje inne koszty, które są ukryte w pierwszej kolejności.
 
 ### Opłaty stałe, o których ludzie zapominają
 
@@ -160,112 +160,103 @@ Opłata za przetwarzanie towarów ma dolną i górną granicę i wynosi od 32,71
 
 ## Jak wybrać odpowiedni termin dla swojego zamówienia
 
-Skorzystaj z doświadczenia kupującego, środka transportu i rodzaju ładunku do wyboru. Nie ma jednego najlepszego określenia. Właściwe reguły Incoterms dotyczące importu części samochodowych zależą od tego, co możesz kontrolować i co wolisz przekazać sprzedawcy. Nowy nabywca bez pośrednika nie powinien wybierać tego samego terminu, co importer z zespołem spedycyjnym.
+Skorzystaj z doświadczenia kupującego, środka transportu i rodzaju ładunku do wyboru. Nie ma jednego najlepszego określenia. Właściwe reguły Incoterms dotyczące importu części samochodowych zależą od tego, co mogą Państwo kontrolować i co wolisz przekazać sprzedawcy. Nowy nabywca bez pośrednika nie powinien wybierać tego samego terminu, co importer z zespołem spedycyjnym.
 
-| Twoja sytuacja | Melhor pasuje | Perche |
-|---|---|---|
-| Trasporto marittimo, importatore eksperymentale. | ENGAÑAR | Hai il controllo sui migliori organi e puoi utilizzarli. |
-| Trasporto marittimo, c'est un prix. | DDP, ausgewählt | Un peu à l'intérieur, je dois mourir en mathématiques |
-| Odpowiedz au jeu, qui n'a qu'un seul appareil chinois | FCA | Der Verkäufer autorisiert den Export; Tenere il controllo del carico |
-| C'est une tâche facile, che ti permette di Senirti Dolce | SÓL | Quando i servizi di intrattenimento con i trasporti sono migliorati, ti sarà necessario aiutarli con le attrezzature di trasporto. |
-| Primeiro pedido, mały komprador. | FOB lub DDP jako agent | Vermeiden Sie den Versand per EXW |
-| Batterie o pezzi di ricambio per auto Perigosas | MANDO lub FCA | Nous sommes au service des transportations et de la DG spécialisée |
+| Państwa sytuacja | Lepsze dopasowanie | Dlaczego |
+| --- | --- | --- |
+| morze frakcja, doświadczony importer | FOB | Państwo kontrola frakcja i może negocjować |
+| morze frakcja, chcieć jeden cena | DDP, zweryfikowany | jeden faktura, ale sprawdzenie cło math |
+| kontener lub powietrze, brak Chiny podmiot | FCA | sprzedawca przechodzi eksport; Państwo trzymać frakcja kontrola |
+| potrzeba ładunek dostarczony, będzie wyraźny samodzielnie | DAP | sprzedawca uchwyty transport, Państwo obsługiwać import |
+| pierwszy zamówienie, mały kupujący | FOB lub DDP z agent | Unikaj pułapki eksportowej EXW |
+| Baterie lub niebezpieczne części samochodowe | FOB lub FCA | specjalista frakcja i DG dokumentacja są Państwa |
 
-W przypadku baterii litowych i innych ładunków podlegających przepisom przechowuj dokumenty dotyczące ładunku i towarów niebezpiecznych pod własną kontrolą. W naszym [Przewodniku po częściach samochodowych do pojazdów elektrycznych](https://pepveri.com/pl/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/) wyjaśniamy, dlaczego takie przesyłki wymagają specjalistycznej obsługi. Jeśli potrzebujesz pomocy w podjęciu decyzji, kto powinien wykonać jakie zadanie, [przewodnik po wartościach agenta](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) zawiera zestawienie kosztów lokalnego wsparcia.
+W przypadku baterii litowych i innych ładunków podlegających przepisom przechowuj dokumenty dotyczące ładunku i towarów niebezpiecznych pod własną kontrolą. W naszym [Przewodniku po częściach samochodowych do pojazdów elektrycznych](https://pepveri.com/pl/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/)) wyjaśniamy, dlaczego takie przesyłki wymagają specjalistycznej obsługi. Jeśli potrzebują Państwo pomocy w podjęciu decyzji, kto powinien wykonać jakie zadanie, [przewodnik po wartościach agenta](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/)) zawiera zestawienie kosztów lokalnego wsparcia.
 
 ## Wpisywanie terminu do zamówienia bez dwuznaczności
 
 Sam trzyliterowy kod nie wystarczy. Incoterms wymagają nazwanego miejsca lub portu, a miejsce zmienia się, kto płaci. „FOB China” prawie nic nie mówi sprzedającemu. „FOB Ningbo, Incoterms 2020” jest jasne.
 
-### Cztery linie, które pozwolą Ci zrobić dobrze
+### Cztery linie, które pozwolą Państwu zrobić dobrze
 
 - Nazwij dokładnie regułę, bez wymyślonej hybrydy, takiej jak „miejsce docelowe FOB”.
 - Dodaj „Incoterms 2020”, aby wersja została naprawiona.
 - Nazwij miejsce: port dla FOB i CIF, nazwany punkt dla DAP i DDP.
 - W przypadku korzystania z DDP należy określić, kto jest importerem danych.
 
-Dopasuj termin do umowy i faktury. Niezgodność między zamówieniem zakupu a fakturą handlową daje brokerowi powód do zatrzymania dokumentacji. Jeśli śledzisz dostawców także po pierwszym zamówieniu, [przewodnik po liście zatwierdzonych dostawców](https://pepveri.com/pl/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/) pokazuje, jak przechowywać te wymagania.
+Dopasuj termin do umowy i faktury. Niezgodność między zamówieniem zakupu a fakturą handlową daje brokerowi powód do zatrzymania dokumentacji. Jeśli śledzisz dostawców także po pierwszym zamówieniu, [przewodnik po liście zatwierdzonych dostawców](https://pepveri.com/pl/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/)) pokazuje, jak przechowywać te wymagania.
 
 ## Często zadawane pytania
 
 <details>
 <summary><strong>1. Czy reguły Incoterms określają, kto płaci cło importowe?</strong></summary>
 
-Nie zawsze. W ramach EXW, FOB, CIF i DAP kupujący płaci cło importowe i dokonuje odprawy celnej. Tylko DDP sprawia, że ​​sprzedawca jest odpowiedzialny za odprawę importową i cło. Incoterm określa, kto się tym zajmuje; stawka nadal pochodzi z Twojego kodu HS.
-
+Nie zawsze. W przypadku EXW, FOB, CIF i DAP kupujący płaci cło importowe i dokonuje odprawy celnej. Tylko DDP nakłada na sprzedawcę odpowiedzialność za odprawę importową i cło. Incoterm określa, kto się tym zajmuje; stawka nadal pochodzi z Twojego kodu HS.
 </details>
 
 <details>
 <summary><strong>2. Który termin Incoterm jest najlepszy dla części samochodowych importowanych z Chin?</strong></summary>
 
-W przypadku frachtu morskiego powszechną opcją domyślną jest FOB, ponieważ dostawca zajmuje się odprawą eksportową, podczas gdy Ty kontrolujesz główny ładunek. Jeśli chcesz mieć jedną cenę z wyładunkiem, DDP działa, ale w 2026 roku musisz sprawdzić, czy spedytor prawidłowo wycenił aktualne cło.
-
+W przypadku frachtu morskiego powszechną opcją domyślną jest FOB, ponieważ dostawca zajmuje się odprawą eksportową, a Ty kontrolujesz główny ładunek. Jeśli chcą Państwo mieć jedną cenę z dostawą, DDP działa, ale w 2026 r. musisz sprawdzić, czy spedytor prawidłowo wycenił obecne cło”.
 </details>
 
 <details>
 <summary><strong>3. Jaka jest różnica między FOB i CIF?</strong></summary>
 
-Obydwa przenoszą ryzyko, gdy towary są ładowane na statek. W ramach FOB rezerwujesz i płacisz za fracht morski; w ramach CIF sprzedawca tak robi. CIF obejmuje jedynie minimalne ubezpieczenie ładunku, Klauzule Instytutu C, dlatego wielu kupujących nadal dodaje ubezpieczenie.
-
+Obydwa ryzyka przeniesienia, gdy towary są ładowane na statek. W ramach FOB rezerwujesz i płacą Państwo za fracht oceaniczny; w ramach CIF robi to sprzedawca. CIF obejmuje tylko minimalne ubezpieczenie ładunku, klauzule instytutu C, więc wielu kupujących nadal dodaje ochronę”.
 </details>
 
 <details>
 <summary><strong>4. Dlaczego dostawcy polecają EXW?</strong></summary>
 
-EXW podaje najniższą podaną cenę produktu, ponieważ sprzedawca wyklucza całą logistykę. Problem polega na tym, że zagraniczny nabywca często nie może złożyć odprawy eksportowej w Chinach. FCA jest zazwyczaj czystszym wyborem w przypadku przesyłek kontenerowych lub lotniczych.
-
+EXW podaje najniższą podaną cenę produktu, ponieważ sprzedawca wyklucza całą logistykę. Problem polega na tym, że zagraniczny nabywca często nie może złożyć odprawy eksportowej w Chinach. FCA jest zwykle czystszym wyborem w przypadku przesyłek kontenerowych lub lotniczych”.
 </details>
 
 <details>
 <summary><strong>5. Jaka jest różnica między DAP i DDP?</strong></summary>
 
-W ramach DAP sprzedawca dostarcza przesyłkę do miejsca przeznaczenia, a Ty odprawiasz cło i płacisz cło. W ramach DDP sprzedawca dokonuje odprawy celnej i płaci cło. DDP brzmi prościej, ale powinieneś upewnić się, że kalkulacja cła sprzedawcy jest aktualna.
-
+W ramach DAP sprzedawca dostarcza do miejsca przeznaczenia, ale Ty odprawiasz cło i płacą Państwo cło. W ramach DDP sprzedawca dokonuje odprawy celnej i płaci cło. DDP brzmi prościej, ale powinni Państwo upewnić się, że kalkulacja cła sprzedającego jest aktualna.
 </details>
 
 <details>
 <summary><strong>6. Czy DDP jest bezpieczny dla importu części samochodowych z USA w 2026 r.?</strong></summary>
 
-Może i tak, ale zasady się zmieniły. Zawieszono traktowanie bezcłowe de minimis, a 24 lipca 2026 r. weszło w życie nowe cło w wysokości 12,5% na podstawie sekcji 301. Zanim zaakceptujesz cenę DDP, poproś o dokładny kod HTS i wysokość cła na piśmie.
-
+Możliwe, ale zasady się zmieniły. Zawieszono zwolnienie z cła de minimis, a 24 lipca 2026 r. weszło w życie nowe cło w wysokości 12,5% na podstawie art. 301. Zanim zaakceptujesz cenę DDP, poproś o dokładny kod HTS i wysokość cła na piśmie”.
 </details>
 
 <details>
 <summary><strong>7. Kto jest importerem danych w ramach DDP?</strong></summary>
 
-Zależy to od sposobu skonfigurowania przesyłki. W wielu umowach DDP spedytor lub sprzedawca korzysta z własnego zabezpieczenia i importuje w Twoim imieniu. Potwierdź, kto podpisuje wpis, ponieważ na tej stronie ciąży odpowiedzialność za przestrzeganie przepisów.
-
+To zależy od sposobu skonfigurowania przesyłki. W wielu umowach DDP spedytor lub sprzedawca korzysta z własnego zabezpieczenia i importuje w Państwa imieniu. Potwierdź, kto podpisuje wpis, ponieważ ta strona ponosi odpowiedzialność za przestrzeganie przepisów”.
 </details>
 
 <details>
 <summary><strong>8. Czy powinienem dodać ubezpieczenie ładunku w ramach CIF lub DAP?</strong></summary>
 
-CIF zobowiązuje sprzedającego jedynie do minimalnego ubezpieczenia. DAP w ogóle nie nakłada na sprzedawcę żadnego obowiązku ubezpieczeniowego. W obu przypadkach sprawdź sam polisę. Koszty ubezpieczenia wynoszą około 0,3 do 0,5% zadeklarowanej wartości.
-
+CIF zobowiązuje sprzedającego jedynie do minimalnej ochrony. DAP nie nakłada na sprzedawcę żadnego obowiązku ubezpieczeniowego. W obu przypadkach sprawdź sam polisę. Koszt ubezpieczenia wynosi około 0,3 do 0,5% zadeklarowanej wartości.
 </details>
 
 <details>
 <summary><strong>9. Co powinienem napisać w zamówieniu, aby uniknąć sporu Incoterm?</strong></summary>
 
-Nazwij regułę, wersję i dokładnie nazwane miejsce: na przykład FOB Ningbo, Incoterms 2020. Termin bez podanego portu lub miejsca jest niejednoznaczny, szczególnie w przypadku DAP i DDP.
-
+Nazwij regułę, wersję i dokładnie nazwane miejsce: na przykład FOB Ningbo, Incoterms 2020. Termin bez podanego portu lub miejsca jest niejednoznaczny, zwłaszcza w przypadku DAP i DDP.
 </details>
 
 ## Powiązane zasoby
-- [Klasyfikacja HS, cło i ukryte koszty części samochodowych z włókna węglowego](https://pepveri.com/pl/resources/sourcing-considerations/incoterms-landed-cost-payment/hs-code-carbon-fiber-auto-parts/) — kto pokrywa każdy koszt dostawy.
-- [Warunki płatności dla zamówień części samochodowych w Chinach: T/T, akredytywa, depozyt i ryzyko handlowe](https://pepveri.com/pl/resources/sourcing-considerations/incoterms-landed-cost-payment/payment-terms-china-auto-parts/) — kto pokrywa każdy koszt dostawy.
-- [Jak obliczyć koszt dostawy części samochodowych importowanych z Chin](https://pepveri.com/pl/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/) — przekształcanie warunków dostawy w koszt całkowity.
+- [Klasyfikacja HS, cło i ukryte koszty części samochodowych z włókna węglowego](https://pepveri.com/pl/resources/sourcing-considerations/incoterms-landed-cost-payment/hs-code-carbon-fiber-auto-parts/)) — kto pokrywa każdy koszt dostawy.
+- [Warunki płatności dla zamówień części samochodowych w Chinach: T/T, akredytywa, depozyt i ryzyko handlowe](https://pepveri.com/pl/resources/sourcing-considerations/incoterms-landed-cost-payment/payment-terms-china-auto-parts/)) — kto pokrywa każdy koszt dostawy.
+- [Jak obliczyć koszt dostawy części samochodowych importowanych z Chin](https://pepveri.com/pl/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/)) — przekształcanie warunków dostawy w koszt całkowity.
 
-- [Pozyskiwanie części samochodowych do pojazdów elektrycznych z Chin: zgodność, wysyłka i montaż](https://pepveri.com/pl/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/) — ładunki podlegające przepisom i fracht specjalistyczny.
-- [Porównanie kanałów zaopatrzenia w części samochodowe](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-sourcing-channels/) — sposób wyceny i wysyłki poszczególnych kanałów.
-- [Dlaczego warto współpracować z chińskim agentem ds. zaopatrzenia w części samochodowe](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) — kto powinien wykonywać każde zadanie.
-- [Weryfikuj chińskich dostawców części samochodowych przed zamówieniem zbiorczym](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) — kontrola podmiotu i miejsca przed wysyłką.
-- [Wspólne ryzyko związane z pozyskiwaniem części samochodowych z rynków chińskich](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/) — szerszy zestaw zagrożeń pierwszego rzędu.
-- [Dane i trendy dotyczące eksportu części samochodowych w Chinach](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-export-data-trends/) — wielkość ładunku.
-- [Różnica między fabryką, handlowcem, dystrybutorem i hurtownikiem](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/) — który typ dostawcy podaje który termin.
-- [Strategia dotycząca listy zatwierdzonych dostawców](https://pepveri.com/pl/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/) — zapisuj warunki wysyłki.
-- [Przebieg prac nad rozwojem i dostosowywaniem części samochodowych](https://pepveri.com/pl/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/) — bramki przed pierwszą wysyłką.
-- [Wysyłka części samochodowych z Chin: Opcje transportu dla importerów](https://pepveri.com/pl/resources/sourcing-considerations/incoterms-landed-cost-payment/shipping-auto-parts-from-china/) — wybór trybu po uzgodnieniu terminu.
+- [Pozyskiwanie części samochodowych do pojazdów elektrycznych z Chin: zgodność, wysyłka i montaż](https://pepveri.com/pl/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/)) — ładunki podlegające przepisom i fracht specjalistyczny.
+- [Porównanie kanałów zaopatrzenia w części samochodowe](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-sourcing-channels/)) — sposób wyceny i wysyłki poszczególnych kanałów.
+- [Dlaczego warto współpracować z chińskim agentem ds. zaopatrzenia w części samochodowe](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/)) — kto powinien wykonywać każde zadanie.
+- [Weryfikuj chińskich dostawców części samochodowych przed zamówieniem zbiorczym](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/)) — kontrola podmiotu i miejsca przed wysyłką.
+- [Wspólne ryzyko związane z pozyskiwaniem części samochodowych z rynków chińskich](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/)) — szerszy zestaw zagrożeń pierwszego rzędu.
+- [Dane i trendy dotyczące eksportu części samochodowych w Chinach](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-export-data-trends/)) — wielkość ładunku.
+- [Różnica między fabryką, handlowcem, dystrybutorem i hurtownikiem](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/)) — który typ dostawcy podaje który termin.
+- [Strategia dotycząca listy zatwierdzonych dostawców](https://pepveri.com/pl/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/)) — zapisuj warunki wysyłki.
+- [Przebieg prac nad rozwojem i dostosowywaniem części samochodowych](https://pepveri.com/pl/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/)) — bramki przed pierwszą wysyłką.
+- [Wysyłka części samochodowych z Chin: Opcje transportu dla importerów](https://pepveri.com/pl/resources/sourcing-considerations/incoterms-landed-cost-payment/shipping-auto-parts-from-china/)) — wybór trybu po uzgodnieniu terminu.
 
 ## Współpracuj z partnerem zaopatrzeniowym
 

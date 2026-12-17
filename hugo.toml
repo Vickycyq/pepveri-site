@@ -84,7 +84,10 @@ summaryLength = 30
   languageName = "Polski"
   languageCode = "pl-PL"
   weight = 7
-  title = "Pepveri Części Samochodowe | Dostawca B2B z Chin"
+  title = "Dostawca Części Samochodowych z Chin | Pepveri"
+
+[languages.pl.params]
+  description = "Pepveri: polski dostawca części samochodowych z Chin. Dopasowanie OE, kontrola jakości i konsolidacja mieszanych partii ze sprawdzonych fabryk."
 
 [languages.ru]
   languageName = "Русский"

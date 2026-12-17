@@ -1,7 +1,7 @@
 ---
-title: "Klaster części samochodowych w Syczuanie i Chongqing: komponenty do pojazdów ciężarowych, pojazdów elektrycznych i silników"
-description: "Wewnątrz klastra części samochodowych Chengdu-Chongqing. Co produkuje każde miasto, 80% wskaźnika lokalnego zaopatrzenia, rzeczywiste dane dotyczące łańcucha dostaw oraz sposób zakupu tam części do samochodów ciężarowych i pojazdów elektrycznych."
-lead: "Wewnątrz klastra części samochodowych Chengdu-Chongqing. Co produkuje każde miasto, 80% wskaźnika lokalnego zaopatrzenia, rzeczywiste dane dotyczące łańcucha dostaw oraz sposób zakupu tam części do samochodów ciężarowych i pojazdów elektrycznych."
+title: "Syczuan i Chongqing: Klaster Części w Chinach"
+description: "Syczuan i Chongqing jako klaster części samochodowych w Chinach: produkcja pojazdów, części i logistyka śródlądowa."
+lead: "Zachodnie Chiny mają własny, duży klaster – z inną logistyką niż wybrzeże."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Podstawy zaopatrzenia w części samochodowe w Chinach"
@@ -11,13 +11,13 @@ date: "2026-12-11"
 draft: false
 faqs:
   - q: "Czy Chongqing to dobre miejsce na zaopatrzenie się w części samochodowe?"
-    a: "Tak, jeśli potrzebujesz silników, skrzyń biegów, części do pojazdów elektrycznych o dużej wytrzymałości lub komponentów do pojazdów elektrycznych. Chongqing ma 19 producentów pojazdów i ponad 1200 regulowanych dostawców części. W 2025 r. klaster odnotował 2,78 mln pojazdów."
+    a: "Tak, jeśli potrzebują Państwo silników, skrzyń biegów, części do pojazdów elektrycznych o dużej wytrzymałości lub komponentów do pojazdów elektrycznych. Chongqing ma 19 producentów pojazdów i ponad 1200 regulowanych dostawców części. W 2025 r. klaster odnotował 2,78 mln pojazdów."
   - q: "Czym klaster samochodowy Chengdu-Chongqing różni się od węzłów przybrzeżnych?"
     a: "Jest on podzielony na dwie prowincje. Chongqing buduje pojazdy i silniki. Syczuan dostarcza baterie i specjalistyczne części. Zaopatrzenie regionalne przekracza 80%, zatem jeden łańcuch dostaw obejmuje obie strony."
   - q: "Gdzie w tym klastrze produkowane są akumulatory EV?"
     a: "Głównie w Yibin w Syczuanie. Tamtejsza elektrownia CATL osiągnęła w 2025 r. moc 175,9 GWh. Jedna na dziesięć baterii wyprodukowanych na całym świecie pochodzi z Yibin. Chengdu i Yibin są także gospodarzami dużych projektów dotyczących akumulatorów i półprzewodników."
   - q: "Z jakich części samochodowych słynie Syczuan?"
-    a: "Syczuan ma silną pozycję w zakresie akumulatorów, wałów silników, obudów mechanizmów różnicowych i oprogramowania. Neijiang produkuje wały silników, Guang'an produkuje obudowy mechanizmów różnicowych, a Mianyang pracuje nad elektromagnesami skrzyni biegów."
+    a: "Syczuan ma silną pozycję w zakresie akumulatorów, wałów silników, obudów mechanizmów różnicowych i oprogramowania. Neijiang produkuje wały silników, Guang’an produkuje obudowy mechanizmów różnicowych, a Mianyang pracuje nad elektromagnesami skrzyni biegów."
   - q: "Czy mogę kupić części do samochodów ciężarowych o dużej ładowności w Chongqing?"
     a: "Tak. Chongqing ma silną bazę pojazdów użytkowych. Qingling eksportuje do 35 krajów i współpracuje z Isuzu nad modelami pojazdów elektrycznych sprzedawanymi na 28 rynkach. Region jest także ośrodkiem wymiany akumulatorów w ciężarówkach elektrycznych."
   - q: "Jak wysyłać części samochodowe z Chin śródlądowych?"
@@ -28,11 +28,11 @@ faqs:
     a: "Zacznij od partnera zaopatrzeniowego. Łańcuch dostaw obejmuje kilka miast, a wiele fabryk koncentruje się na wolumenie OEM. Partner może łączyć części z wielu miast w jedną przesyłkę."
 ---
 
-Zaopatrywanie się w części samochodowe w Syczuanie i Chongqing działa inaczej niż gdziekolwiek indziej w Chinach. Nie odwiedzasz jednego miasta. Wykorzystujesz jeden łańcuch dostaw rozciągający się na dwie prowincje. Chongqing buduje pojazdy i silniki. Sichuan produkuje akumulatory i zaskakującą gamę precyzyjnych części. Razem odnotowali ponad 2,78 miliona pojazdów w 2025 r., a wartość klastra przekroczyła 800 miliardów CNY. Jeśli kupujesz wytrzymałe części, silniki lub komponenty pojazdów elektrycznych, jest to region, którego nie możesz zignorować. W tym przewodniku dowiesz się, jak to ze sobą współgrać i jak dokonać zakupu.
+Zaopatrywanie się w części samochodowe w Syczuanie i Chongqing działa inaczej niż gdziekolwiek indziej w Chinach. Nie odwiedzasz jednego miasta. Wykorzystujesz jeden łańcuch dostaw rozciągający się na dwie prowincje. Chongqing buduje pojazdy i silniki. Sichuan produkuje akumulatory i zaskakującą gamę precyzyjnych części. Razem odnotowali ponad 2,78 miliona pojazdów w 2025 r., a wartość klastra przekroczyła 800 miliardów CNY. Jeśli kupujesz wytrzymałe części, silniki lub komponenty pojazdów elektrycznych, jest to region, którego nie mogą Państwo zignorować. W tym przewodniku dowiesz się, jak to ze sobą współgrać i jak dokonać zakupu.
 
 Większość przewodników zaopatrzeniowych zatrzymuje się na wybrzeżu. Mówią o Kantonie, Ningbo i Szanghaju. To pomija najszybciej rozwijający się region motoryzacyjny w kraju. W 2025 r. Chongqing odzyskało tytuł największego miasta produkującego pojazdy w Chinach. Produkcja nowych pojazdów napędzanych energią wzrosła o 36% do 1,296 mln sztuk. Eksport pojazdów wzrósł o 28,7% do 614 000 sztuk. Klaster śródlądowy nie nadrabia zaległości. To prowadzi.
 
-Wielu kupującym nadal kojarzy części samochodowe z Syczuanu i Chongqing ze starymi ciężarówkami i podstawowymi silnikami. To zdjęcie jest nieaktualne. Region produkuje obecnie jedne z najbardziej zaawansowanych pojazdów w Chinach. Seres i Huawei produkują tu markę Aito, a średnia cena transakcyjna wynosi około 400 000 CNY. Changan zdobył pierwszą w kraju tablicę do jazdy autonomicznej L3. Jeśli dziś pozyskujesz części samochodowe z Syczuanu i Chongqing, masz do czynienia z nowoczesnym łańcuchem dostaw, a nie z przestarzałym łańcuchem dostaw.
+Wielu kupującym nadal kojarzy części samochodowe z Syczuanu i Chongqing ze starymi ciężarówkami i podstawowymi silnikami. To zdjęcie jest nieaktualne. Region produkuje obecnie jedne z najbardziej zaawansowanych pojazdów w Chinach. Seres i Huawei produkują tu markę Aito, a średnia cena transakcyjna wynosi około 400 000 CNY. Changan zdobył pierwszą w kraju tablicę do jazdy autonomicznej L3. Jeśli dziś pozyskujesz części samochodowe z Syczuanu i Chongqing, mają Państwo do czynienia z nowoczesnym łańcuchem dostaw, a nie z przestarzałym łańcuchem dostaw.
 
 ## Jeden klaster, dwie prowincje — jak faktycznie działa Chengdu-Chongqing
 
@@ -52,9 +52,9 @@ Oto liczba, która ma znaczenie. Klaster Chengdu-Chongqing liczy ponad 1900 regu
 
 Changan kupuje około jednej trzeciej swoich części w Syczuanie. Handel ten jest wart ponad 20 miliardów CNY rocznie. Pozyskując tutaj, nie szukasz rozproszonych fabryk. Wchodzisz w łańcuch, który już wie, jak współpracować.
 
-**Co to oznacza dla Ciebie:** jeden audyt może obejmować kilka poziomów. Zapytaj swojego dostawcę, kto produkuje podzespoły. W promieniu 50 kilometrów możesz znaleźć trzy poziomy.
+**Co to oznacza dla Ciebie:** jeden audyt może obejmować kilka poziomów. Zapytaj swojego dostawcę, kto produkuje podzespoły. W promieniu 50 kilometrów mogą Państwo znaleźć trzy poziomy.
 
-Aby uzyskać pełny obraz kraju, przeczytaj nasz [Przegląd klastrów przemysłowych części samochodowych w Chinach](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-industrial-clusters/).
+Aby uzyskać pełny obraz kraju, przeczytaj nasz [Przegląd klastrów przemysłowych części samochodowych w Chinach](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-industrial-clusters/)).
 
 ## Części samochodowe Chongqing: od bloków silnika po napęd elektryczny
 
@@ -66,7 +66,7 @@ Przed boomem na pojazdy elektryczne w tym regionie budowano silniki i skrzynie b
 
 W 2009 roku Bishan stało się pierwszą bazą produkującą części samochodowe i motocyklowe w środkowych i zachodnich Chinach. Lokalne firmy produkują podwozia, skrzynie biegów, skrzynie biegów, bloki silników i światła. Know-how w zakresie odlewania i obróbki nie zniknęło wraz z pojawieniem się pojazdów elektrycznych. Przeniósł się do nowych części.
 
-Wyobraź sobie to. Zaopatrujesz łańcuch naprawczy na Bliskim Wschodzie w komponenty silnika do starszych chińskich pickupów. Fabryka w Chongqing nadal produkuje blok cylindrów i obudowę skrzyni biegów. Oprzyrządowanie istnieje. Istnieją dane dotyczące jakości. Nie masz do czynienia z warsztatem, w którym uczysz się części po raz pierwszy.
+Wyobraź sobie to. Zaopatrujesz łańcuch naprawczy na Bliskim Wschodzie w komponenty silnika do starszych chińskich pickupów. Fabryka w Chongqing nadal produkuje blok cylindrów i obudowę skrzyni biegów. Oprzyrządowanie istnieje. Istnieją dane dotyczące jakości. Nie mają Państwo do czynienia z warsztatem, w którym uczysz się części po raz pierwszy.
 
 ### Nowa baza: 624 dostawców komponentów EV
 
@@ -80,7 +80,7 @@ Model ten obniża koszty i skraca łańcuch. Informuje również, w jakim kierun
 - Nowi dostawcy części energetycznych: 624
 - Podstawowe technologie objęte badaniem: 3 systemy, 12 zespołów, 56 kategorii
 
-[Przeczytaj, jak pasuje do siebie krajowy łańcuch dostaw](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/).
+[Przeczytaj, jak pasuje do siebie krajowy łańcuch dostaw](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/)).
 
 ## Części samochodowe Syczuan: akumulatory, oprogramowanie i części precyzyjne
 
@@ -107,26 +107,26 @@ Mniejsze miasta mają ostre specjalności:
 
 Nabywca części do samochodów ciężarowych może zaopatrywać się w komponenty hamulców w jednym mieście, a odlewy w innym. Może je połączyć jeden partner. Na tym polega praktyczna wartość gęstego łańcucha regionalnego.
 
-[Nasz przewodnik po jakości wyjaśnia, jak przetestować dostawcę przed rozpoczęciem skalowania](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/).
+[Nasz przewodnik po jakości wyjaśnia, jak przetestować dostawcę przed rozpoczęciem skalowania](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/)).
 
 ## Chengdu vs Chongqing vs węzły przybrzeżne: porównanie
 
 Skorzystaj z tej tabeli, aby zdecydować, czy asortyment części samochodowych do Sichuan i Chongqing będzie dla Ciebie odpowiedni.
 
-| Region | Punto maine forte | Prodotti tipici | Zatwierdzenie lokalne | Najlepszy nabytek | Główny plan podróży |
-|---|---|---|---|---|---|
-| Chongqing | Veicoli, motory, transmisje | Blocchi motori, boîtes de vitesses, trasmissione EV, pièces lourdes | 45%+ | Acquirenti di motori e di Soldi Lourd | Rail-mer, Cina-Europa |
-| Syczuan (Yibin) | Pile di alimentation | Komórki, moduły, akumulatory | 40 % (katena di baterii) | VE e stoccaggio dell'energia | Ferrovia e rotta verso il Porto |
-| Syczuan (Chengdu) | Veicoli, logiciels, assemblaggi | Gruppo motopropulsore, telaio, interni | 42% | Dystrybutorzy VE | Rail-mer |
-| Syczuan (contee) | Komponenty precyzyjne | Arbres moteurs, différentiels, solenoïdes | Część kostiumu dla 80% regionu | Nabycie komponentów | Plan podróży do Chongqing |
-| Guangdong | Handel i modyfikacja | Pezzi misti, carbone, elettronica | Inférieur, lourd en commerçants | Piccoli nabyte, handlowe | Zajmij się mare |
-| Zhejiang/Rui'an | Pezzi d'uso, gamma completa | Freini, filtri, ammortizzatori | Località molto elevata | Grossistes | Zajmij się mare |
+| region | Główna zaleta | typowy produkty | lokalny pozyskiwanie | Najlepszy kupujący | główny trasa |
+| --- | --- | --- | --- | --- | --- |
+| Chongqing | pojazdy, silniki, skrzynie | silnik bloki, skrzynie biegów, EV napęd, ciężki części | 45%+ | silnik i ciężki kupujący | kolej-morze, Chiny-Europa |
+| Sichuan (Yibin) | moc baterie | ogniwa, moduły, bateria części | 40% (battery chain) | EV i energia magazynowanie | kolej i droga do port |
+| Sichuan (Chengdu) | pojazdy, oprogramowanie, zespoły | układ napędowy, podwozie, wnętrza | 42% | EV dystrybutorzy | kolej-morze |
+| Sichuan (counties) | precyzja komponenty | silnik wałki, dyferencjały, solenozy | część 80% region | komponent kupujący | droga do Chongqing |
+| Guangdong | handel i modyfikacja | mieszany części, węgiel, elektronika | niższy, trader-heavy | mały kupujący, handlowcy | Fracht morski |
+| Zhejiang / Rui'an | zużycie części, pełny zakres | Hamulce, filtry, amortyzatory | bardzo wysoki locally | hurtownicy | Fracht morski |
 
 ### Kiedy klaster śródlądowy ma sens
 
-Wybierz Syczuan i Chongqing, jeśli kupujesz silniki, skrzynie biegów, części do pojazdów elektrycznych o dużej wytrzymałości lub komponenty do pojazdów elektrycznych. Wybierz wybrzeże, jeśli potrzebujesz tysięcy mieszanych jednostek SKU w małych ilościach. Klaster śródlądowy jest zbudowany wokół głębokości produkcyjnej. Wybrzeże zbudowane jest wokół prędkości handlowej.
+Wybierz Syczuan i Chongqing, jeśli kupujesz silniki, skrzynie biegów, części do pojazdów elektrycznych o dużej wytrzymałości lub komponenty do pojazdów elektrycznych. Wybierz wybrzeże, jeśli potrzebują Państwo tysięcy mieszanych jednostek SKU w małych ilościach. Klaster śródlądowy jest zbudowany wokół głębokości produkcyjnej. Wybrzeże zbudowane jest wokół prędkości handlowej.
 
-Porównanie trzech węzłów komunikacyjnych w Guangdong można znaleźć w artykule [Generatory części samochodowych w Guangdong](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangdong-auto-parts-hubs/).
+Porównanie trzech węzłów komunikacyjnych w Guangdong można znaleźć w artykule [Generatory części samochodowych w Guangdong](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangdong-auto-parts-hubs/)).
 
 ## Pytanie o logistykę śródlądową i dlaczego to działa
 
@@ -144,7 +144,7 @@ Chongqing korzysta również z linii kolejowej Chiny-Europa oraz Nowego Międzyn
 
 Jeden z eksporterów powiedział nam, że jego stara trasa wymagała trzydniowej podróży ciężarówką na wybrzeże. Opcja kolei skróciła ten czas do dwóch dni i zmniejszyła liczbę roszczeń odszkodowawczych. W przypadku ciężkich części mniej transferów oznacza mniej wgnieceń.
 
-[Przeczytaj pełny przewodnik po transporcie towarowym](https://pepveri.com/pl/resources/sourcing-considerations/incoterms-landed-cost-payment/shipping-auto-parts-from-china/), aby poznać rodzaje transportu i czasy przewozu.
+[Przeczytaj pełny przewodnik po transporcie towarowym](https://pepveri.com/pl/resources/sourcing-considerations/incoterms-landed-cost-payment/shipping-auto-parts-from-china/)), aby poznać rodzaje transportu i czasy przewozu.
 
 ## Jak pozyskiwać źródła z gromady Chengdu-Chongqing
 
@@ -160,7 +160,7 @@ Nie wysyłaj jednego zapytania ofertowego na cały region. Dopasuj część do m
 - Wały silników i obudowy mechanizmów różnicowych: Neijiang i Guang'an
 - Oprogramowanie i inteligentne komponenty: Chengdu
 
-Wyślij numer OE, rysunek i roczną wielkość dostaw do dostawców w jednym mieście. Porównaj podobne z podobnymi. Pięć cytatów z Chongqing nauczy Cię ponad dwudziestu z czterech prowincji.
+Wyślij numer OE, rysunek i roczną wielkość dostaw do dostawców w jednym mieście. Porównaj podobne z podobnymi. Pięć cytatów z Chongqing nauczy Państwo ponad dwudziestu z czterech prowincji.
 
 ### Krok 2: Audyt łańcucha dostaw, a nie jednej fabryki
 
@@ -174,7 +174,7 @@ W tym klastrze ostateczny montażysta może zależeć od kilku poddostawców. Za
 
 Europejski nabywca zatwierdził kiedyś dostawcę skrzyń biegów Chongqing po audycie wideo. Próbki przeszły. Następnie pilne zamówienie nie powiodło się, ponieważ mały zakład obróbki cieplnej zmienił swój proces. Nie przeprowadził audytu u poddostawcy. W tym klastrze poziom drugi ma takie samo znaczenie jak poziom pierwszy.
 
-[Zobacz naszą listę kontrolną weryfikacji dostawców](https://pepveri.com/pl/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/) i nasz [przewodnik po certyfikacji](https://pepveri.com/pl/resources/sourcing-considerations/supplier-verification-factory-audit/auto-parts-compliance-certifications/).
+[Zobacz naszą listę kontrolną weryfikacji dostawców](https://pepveri.com/pl/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/)) i nasz [przewodnik po certyfikacji](https://pepveri.com/pl/resources/sourcing-considerations/supplier-verification-factory-audit/auto-parts-compliance-certifications/)).
 
 ### Krok 3: Wcześnie zaplanuj transport śródlądowy
 
@@ -185,7 +185,7 @@ Zanim zgodzisz się na Incoterms, podaj swojemu spedytorowi miasto pochodzenia. 
 - Porównaj kolej-morze z drogą do portu przybrzeżnego
 - Dodaj czas na formalności związane z towarami niebezpiecznymi dotyczącymi akumulatorów
 
-[Przeczytaj nasz przewodnik po procesie importu](https://pepveri.com/pl/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/) przed złożeniem pierwszego zamówienia.
+[Przeczytaj nasz przewodnik po procesie importu](https://pepveri.com/pl/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/)) przed złożeniem pierwszego zamówienia.
 
 ## Kto powinien tu czerpać, a kto nie
 
@@ -200,27 +200,25 @@ To jest uczciwa lista.
 
 **Spójrz gdzie indziej, jeśli:**
 
-- Do małego warsztatu potrzebujesz 50 mieszanych jednostek SKU
+- Do małego warsztatu potrzebują Państwo 50 mieszanych jednostek SKU
 - Chcesz chodzić po targach i kupować na miejscu
 - Potrzebujesz części modowych lub modyfikacji w małych partiach
 - Nie można wspierać dłuższego cyklu planowania
 
 Mały nabywca poprosił kiedyś fabrykę silników w Chongqing o 30 jednostek. Zakład podał opłatę za oprzyrządowanie. Kupujący uważał, że przepłacił. Nie był. Zakład wycenił serię produkcyjną. W przypadku 30 jednostek właściwym rozwiązaniem było stoisko targowe w Kantonie.
 
-Części samochodowe do Syczuanu i Chongqing nagradzają kupujących, którzy planują. Zanim skontaktujesz się z fabryką, poznaj swoją roczną wielkość produkcji. Przynieś rysunek, a nie opis. I zaakceptuj fakt, że pierwsza wycena jest punktem wyjścia, a nie ostateczną ceną. Zrób to, a ten region zapewni głębokość podaży, której rynki przybrzeżne nie mogą dorównać.
+Części samochodowe do Syczuanu i Chongqing nagradzają kupujących, którzy planują. Zanim skontaktują się Państwo się z fabryką, poznaj swoją roczną wielkość produkcji. Przynieś rysunek, a nie opis. I zaakceptuj fakt, że pierwsza wycena jest punktem wyjścia, a nie ostateczną ceną. Zrób to, a ten region zapewni głębokość podaży, której rynki przybrzeżne nie mogą dorównać.
 
 ## Często zadawane pytania
 
 **1. Czy Chongqing to dobre miejsce na zaopatrzenie się w części samochodowe?**
-
 <details>
 <summary>Odpowiedź</summary>
 
-Tak, jeśli potrzebujesz silników, skrzyń biegów, części do pojazdów elektrycznych o dużej wytrzymałości lub komponentów do pojazdów elektrycznych. Chongqing ma 19 producentów pojazdów i ponad 1200 regulowanych dostawców części. W 2025 r. klaster odnotował 2,78 mln pojazdów.
+Tak, jeśli potrzebują Państwo silników, skrzyń biegów, części do pojazdów elektrycznych o dużej wytrzymałości lub komponentów do pojazdów elektrycznych. Chongqing ma 19 producentów pojazdów i ponad 1200 regulowanych dostawców części. W 2025 r. klaster odnotował 2,78 mln pojazdów.
 </details>
 
 **2. Czym klaster samochodowy Chengdu-Chongqing różni się od węzłów przybrzeżnych?**
-
 <details>
 <summary>Odpowiedź</summary>
 
@@ -228,7 +226,6 @@ Jest on podzielony na dwie prowincje. Chongqing buduje pojazdy i silniki. Syczua
 </details>
 
 **3. Gdzie w tym klastrze produkowane są akumulatory EV?**
-
 <details>
 <summary>Odpowiedź</summary>
 
@@ -236,15 +233,13 @@ Głównie w Yibin w Syczuanie. Tamtejsza elektrownia CATL osiągnęła w 2025 r.
 </details>
 
 **4. Z jakich części samochodowych słynie Syczuan?**
-
 <details>
 <summary>Odpowiedź</summary>
 
-Syczuan ma silną pozycję w zakresie akumulatorów, wałów silników, obudów mechanizmów różnicowych i oprogramowania. Neijiang produkuje wały silników, Guang'an produkuje obudowy mechanizmów różnicowych, a Mianyang pracuje nad elektromagnesami skrzyni biegów.
+Syczuan ma silną pozycję w zakresie akumulatorów, wałów silników, obudów mechanizmów różnicowych i oprogramowania. Neijiang produkuje wały silników, Guang’an produkuje obudowy mechanizmów różnicowych, a Mianyang pracuje nad elektromagnesami skrzyni biegów.
 </details>
 
 **5. Czy mogę kupić części do samochodów ciężarowych o dużej ładowności w Chongqing?**
-
 <details>
 <summary>Odpowiedź</summary>
 
@@ -252,7 +247,6 @@ Tak. Chongqing ma silną bazę pojazdów użytkowych. Qingling eksportuje do 35 
 </details>
 
 **6. Jak wysyłać części samochodowe z Chin śródlądowych?**
-
 <details>
 <summary>Odpowiedź</summary>
 
@@ -260,7 +254,6 @@ Skorzystaj z ekspresu kolejowo-morskiego lub linii kolejowej Chiny-Europa. Poci�
 </details>
 
 **7. Jaki jest poziom lokalnego zaopatrzenia w Chengdu-Chongqing?**
-
 <details>
 <summary>Odpowiedź</summary>
 
@@ -268,7 +261,6 @@ Ponad 80% w całym regionie. W samym Chongqing wskaźnik pozyskiwania lokalnego 
 </details>
 
 **8. Czy mały nabywca powinien pozyskiwać towary z Syczuanu lub Chongqing?**
-
 <details>
 <summary>Odpowiedź</summary>
 
@@ -276,46 +268,46 @@ Zacznij od partnera zaopatrzeniowego. Łańcuch dostaw obejmuje kilka miast, a w
 </details>
 
 ## Powiązane zasoby
-- [Koła kute a odlewane: różnice i pozyskiwanie z Chin](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/forged-vs-cast-wheels-sourcing-china/) — oceń konstrukcję kół.
-- [Części samochodowe z włókna węglowego a części samochodowe z włókna szklanego: różnice wizualne i jakościowe](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-vs-fiberglass-auto-parts-differences/) — odróżnij węgiel od włókna szklanego.
-- [Części samochodowe z włókna węglowego: prepreg, układanie na mokro i suchy węgiel](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-auto-parts-prepreg-wet-layup-dry-carbon/) — czym różnią się te trzy procesy węglowe.
-- [Części samochodowe obrabiane CNC: pozyskiwanie z Chin](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/cnc-machined-auto-parts-sourcing-china/) — jak pozyskać niestandardowe części obrabiane.
-- [Pozyskiwanie części samochodowych na rynek wtórny z Chin: poziomy jakości i błędy](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/) — podaj klasę przed zakupem.
-- [Co to jest numer części OE i jak go używać w przypadku zakupów w Chinach](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-part-number-sourcing-auto-parts-china/) — znajdź i użyj prawidłowego numeru referencyjnego.
-- [Opis oryginalnych części samochodowych, OEM, VIN oraz oryginalnych i nieoryginalnych części samochodowych](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-oem-vin-genuine-aftermarket-parts-difference/) — rozszyfruj etykiety, które kupujący mylą.
-- [Znajdź niezawodne fabryki kompozytów z włókna węglowego w Chinach](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/carbon-fiber-composite-factories-china/) — klasyfikuj dostawców węgla, zanim utworzysz krótką listę.
-- [Dlaczego warto współpracować z chińskim agentem zaopatrzenia w części samochodowe](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) — wartość, opłaty i części do pojazdów elektrycznych.
-- [Weryfikuj dostawców części samochodowych przed zamówieniem zbiorczym](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) — lista kontrolna szczegółowej analizy due diligence.
-- [Targi i referencje części samochodowych](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/auto-parts-trade-shows-referrals/) — pozyskuj zweryfikowanych dostawców z Chin.
-- [Pozyskiwanie części samochodowych w Alibaba i 1688](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/sourcing-auto-parts-alibaba-1688/) — praktyczne wskazówki dla nabywców na rynku wtórnym.
-- [Porównanie chińskich kanałów zaopatrzenia w części samochodowe](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-sourcing-channels/) — Alibaba, 1688, pokazy i targi.
-- [Różnice między fabryką, sprzedawcą, dystrybutorem i hurtownikiem](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/) — który typ dostawcy pasuje do Twojego zamówienia.
-- [Dane i trendy dotyczące eksportu części samochodowych z Chin w roku 2026](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-export-data-trends/) — liczby odszyfrowane dla kupujących.
-- [Jak znaleźć niezawodnych dostawców części samochodowych w Chinach](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/find-reliable-auto-parts-suppliers/) — pełny proces wyszukiwania i weryfikacji dostawców.
-- [Rynki włókien węglowych a wyspecjalizowane fabryki](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/carbon-fiber-markets-vs-factories/) — która ścieżka zaopatrzenia pasuje.
-- [Chińskie klastry części samochodowych z włókna węglowego i kompozytów](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/carbon-fiber-auto-parts-clusters/) — części z włókien, modyfikacje i elementy konstrukcyjne.
-- [OEM vs rynek wtórny vs używane części samochodowe](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/oem-aftermarket-used-auto-parts/) — trzy kategorie, trzy metody pozyskiwania.
-- [Typowe zagrożenia związane z pozyskiwaniem części samochodowych i pomoc agenta](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/) — unikaj oszustw i złych dostaw.
-- [Odwiedź chińskie rynki i fabryki części samochodowych](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) — zaplanuj osobistą wycieczkę po zakupy.
-- [Przewodnik po chińskich rynkach hurtowych części samochodowych](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-wholesale-markets-guide/) — zanim polecisz, wybierz odpowiedni rynek.
+- [Koła kute a odlewane: różnice i pozyskiwanie z Chin](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/forged-vs-cast-wheels-sourcing-china/)) — oceń konstrukcję kół.
+- [Części samochodowe z włókna węglowego a części samochodowe z włókna szklanego: różnice wizualne i jakościowe](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-vs-fiberglass-auto-parts-differences/)) — odróżnij węgiel od włókna szklanego.
+- [Części samochodowe z włókna węglowego: prepreg, układanie na mokro i suchy węgiel](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-auto-parts-prepreg-wet-layup-dry-carbon/)) — czym różnią się te trzy procesy węglowe.
+- [Części samochodowe obrabiane CNC: pozyskiwanie z Chin](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/cnc-machined-auto-parts-sourcing-china/)) — jak pozyskać niestandardowe części obrabiane.
+- [Pozyskiwanie części samochodowych na rynek wtórny z Chin: poziomy jakości i błędy](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/)) — podaj klasę przed zakupem.
+- [Co to jest numer części OE i jak go używać w przypadku zakupów w Chinach](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-part-number-sourcing-auto-parts-china/)) — znajdź i użyj prawidłowego numeru referencyjnego.
+- [Opis oryginalnych części samochodowych, OEM, VIN oraz oryginalnych i nieoryginalnych części samochodowych](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-oem-vin-genuine-aftermarket-parts-difference/)) — rozszyfruj etykiety, które kupujący mylą.
+- [Znajdź niezawodne fabryki kompozytów z włókna węglowego w Chinach](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/carbon-fiber-composite-factories-china/)) — klasyfikuj dostawców węgla, zanim utworzysz krótką listę.
+- [Dlaczego warto współpracować z chińskim agentem zaopatrzenia w części samochodowe](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/)) — wartość, opłaty i części do pojazdów elektrycznych.
+- [Weryfikuj dostawców części samochodowych przed zamówieniem zbiorczym](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/)) — lista kontrolna szczegółowej analizy due diligence.
+- [Targi i referencje części samochodowych](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/auto-parts-trade-shows-referrals/)) — pozyskuj zweryfikowanych dostawców z Chin.
+- [Pozyskiwanie części samochodowych w Alibaba i 1688](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/sourcing-auto-parts-alibaba-1688/)) — praktyczne wskazówki dla nabywców na rynku wtórnym.
+- [Porównanie chińskich kanałów zaopatrzenia w części samochodowe](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-sourcing-channels/)) — Alibaba, 1688, pokazy i targi.
+- [Różnice między fabryką, sprzedawcą, dystrybutorem i hurtownikiem](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/)) — który typ dostawcy pasuje do Twojego zamówienia.
+- [Dane i trendy dotyczące eksportu części samochodowych z Chin w roku 2026](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-export-data-trends/)) — liczby odszyfrowane dla kupujących.
+- [Jak znaleźć niezawodnych dostawców części samochodowych w Chinach](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/find-reliable-auto-parts-suppliers/)) — pełny proces wyszukiwania i weryfikacji dostawców.
+- [Rynki włókien węglowych a wyspecjalizowane fabryki](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/carbon-fiber-markets-vs-factories/)) — która ścieżka zaopatrzenia pasuje.
+- [Chińskie klastry części samochodowych z włókna węglowego i kompozytów](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/carbon-fiber-auto-parts-clusters/)) — części z włókien, modyfikacje i elementy konstrukcyjne.
+- [OEM vs rynek wtórny vs używane części samochodowe](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/oem-aftermarket-used-auto-parts/)) — trzy kategorie, trzy metody pozyskiwania.
+- [Typowe zagrożenia związane z pozyskiwaniem części samochodowych i pomoc agenta](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/)) — unikaj oszustw i złych dostaw.
+- [Odwiedź chińskie rynki i fabryki części samochodowych](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/)) — zaplanuj osobistą wycieczkę po zakupy.
+- [Przewodnik po chińskich rynkach hurtowych części samochodowych](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-wholesale-markets-guide/)) — zanim polecisz, wybierz odpowiedni rynek.
 
-- [Przegląd klastrów przemysłowych części samochodowych w Chinach](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-industrial-clusters/) — pełna krajowa mapa ośrodków zaopatrzenia.
-- [Panele nadwozia i centrum części powypadkowych w Changzhou](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/changzhou-auto-parts-hub/) — części karoserii klasy OEM.
-- [Wenzhou i Rui'an: kompleksowy zestaw wskaźników Zhejiang na rynku wtórnym](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) — hamulce, filtry i czujniki.
-- [centra części samochodowych w Guangdong: Guangzhou, Foshan i Shenzhen](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangdong-auto-parts-hubs/) — pojazdy elektryczne, elektronika i modyfikacje.
-- [Hurtowe rynki części samochodowych w Kantonie: trasa 3-dniowa](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangzhou-wholesale-auto-parts-markets/) — dzielnica po dzielnicy.
-- [Wycieczka narzędziowa do Ningbo i Yuyao](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/ningbo-yuyao-mold-sourcing/) — trzydniowa trasa do formowania.
-- [Przewodnik po klastrze części samochodowych w Taizhou](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/taizhou-auto-parts-cluster/) — silniki i motocykle.
-- [Przewodnik po łańcuchu dostaw części samochodowych w Chinach](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/) — jak część przechodzi od surowca do eksportu.
-- [Jak importować części samochodowe z Chin](https://pepveri.com/pl/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/) — dokumenty, obowiązki i cały proces.
-- [Jak weryfikować dostawców części samochodowych w Chinach](https://pepveri.com/pl/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/) — audyty fabryk i kontrole próbek.
-- [MOQ części samochodowych, terminy realizacji i ceny](https://pepveri.com/pl/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/) — co przesuwa minimum i zegar.
-- [Wyjaśnienie jakości chińskich części samochodowych](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/) — jak przetestować dostawcę.
-- [Certyfikaty części samochodowych: IATF 16949, ISO 9001, DOT, E-Mark](https://pepveri.com/pl/resources/sourcing-considerations/supplier-verification-factory-audit/auto-parts-compliance-certifications/) — certyfikaty według rynku.
-- [Wysyłka części samochodowych z Chin](https://pepveri.com/pl/resources/sourcing-considerations/incoterms-landed-cost-payment/shipping-auto-parts-from-china/) — rodzaje transportu i czas transportu.
-- [Kody HS części samochodowych i cła przywozowe](https://pepveri.com/pl/resources/sourcing-considerations/incoterms-landed-cost-payment/hs-code-carbon-fiber-auto-parts/) — klasyfikacja i cło według miejsca przeznaczenia.
-- [Części i komponenty pojazdów elektrycznych z Chin](https://pepveri.com/pl/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/) — kategorie i standardy.
-- [OEM a części z rynku wtórnego](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-oem-vin-genuine-aftermarket-parts-difference/) — która trasa pasuje do Twojej firmy.
+- [Przegląd klastrów przemysłowych części samochodowych w Chinach](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-industrial-clusters/)) — pełna krajowa mapa ośrodków zaopatrzenia.
+- [Panele nadwozia i centrum części powypadkowych w Changzhou](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/changzhou-auto-parts-hub/)) — części karoserii klasy OEM.
+- [Wenzhou i Rui'an: kompleksowy zestaw wskaźników Zhejiang na rynku wtórnym](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/)) — hamulce, filtry i czujniki.
+- [centra części samochodowych w Guangdong: Guangzhou, Foshan i Shenzhen](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangdong-auto-parts-hubs/)) — pojazdy elektryczne, elektronika i modyfikacje.
+- [Hurtowe rynki części samochodowych w Kantonie: trasa 3-dniowa](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangzhou-wholesale-auto-parts-markets/)) — dzielnica po dzielnicy.
+- [Wycieczka narzędziowa do Ningbo i Yuyao](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/ningbo-yuyao-mold-sourcing/)) — trzydniowa trasa do formowania.
+- [Przewodnik po klastrze części samochodowych w Taizhou](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/taizhou-auto-parts-cluster/)) — silniki i motocykle.
+- [Przewodnik po łańcuchu dostaw części samochodowych w Chinach](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/)) — jak część przechodzi od surowca do eksportu.
+- [Jak importować części samochodowe z Chin](https://pepveri.com/pl/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/)) — dokumenty, obowiązki i cały proces.
+- [Jak weryfikować dostawców części samochodowych w Chinach](https://pepveri.com/pl/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/)) — audyty fabryk i kontrole próbek.
+- [MOQ części samochodowych, terminy realizacji i ceny](https://pepveri.com/pl/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/)) — co przesuwa minimum i zegar.
+- [Wyjaśnienie jakości chińskich części samochodowych](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/)) — jak przetestować dostawcę.
+- [Certyfikaty części samochodowych: IATF 16949, ISO 9001, DOT, E-Mark](https://pepveri.com/pl/resources/sourcing-considerations/supplier-verification-factory-audit/auto-parts-compliance-certifications/)) — certyfikaty według rynku.
+- [Wysyłka części samochodowych z Chin](https://pepveri.com/pl/resources/sourcing-considerations/incoterms-landed-cost-payment/shipping-auto-parts-from-china/)) — rodzaje transportu i czas transportu.
+- [Kody HS części samochodowych i cła przywozowe](https://pepveri.com/pl/resources/sourcing-considerations/incoterms-landed-cost-payment/hs-code-carbon-fiber-auto-parts/)) — klasyfikacja i cło według miejsca przeznaczenia.
+- [Części i komponenty pojazdów elektrycznych z Chin](https://pepveri.com/pl/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/)) — kategorie i standardy.
+- [OEM a części z rynku wtórnego](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-oem-vin-genuine-aftermarket-parts-difference/)) — która trasa pasuje do Twojej firmy.
 
 ## Współpracuj z Pepveri partnerem zaopatrzeniowym
 
@@ -323,4 +315,4 @@ Przed wysłaniem pojedynczego zapytania ofertowego mapujemy Twoją część do o
 
 Pepveri zaopatruje cały klaster Chengdu-Chongqing i konsoliduje dostawy dla kupujących w ponad 80 krajach. Audytujemy fabryki, sprawdzamy poddostawców, obsługujemy transport lądowy.
 
-[Porozmawiaj z naszym zespołem o następnej przesyłce](https://pepveri.com/pl/contact/#rfq)
+[Porozmawiaj z naszym zespołem o następnej przesyłce](https://pepveri.com/pl/contact/#rfq))

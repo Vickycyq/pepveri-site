@@ -1,5 +1,5 @@
 ---
-title: "Znajdź części samochodowe według numeru VIN lub Numer OE"
+title: "Dobór Części po VIN | Wyszukiwarka Numeru OE"
+description: "Dobór części po VIN i wyszukiwarka numeru OE dla importerów i warsztatów: sprawdź dopasowanie, porównaj dostawców i otrzymaj ofertę – ręcznie weryfikowane."
 layout: "vin-lookup"
-description: "Ręczny przegląd wyposażenia dla importerów, hurtowników i sieci naprawczych. Czytamy przesłane przez Ciebie dowody, pokazujemy, co jest jeszcze niejasne, i uzgadniamy kolejną kontrolę przed zamówienie"
 ---

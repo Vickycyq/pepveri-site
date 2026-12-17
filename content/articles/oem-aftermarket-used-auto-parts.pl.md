@@ -1,7 +1,7 @@
 ---
-title: "OEM a rynek wtórny a używane części samochodowe: różnice w zaopatrzeniu na rynku chińskim"
-description: "OEM, rynek wtórny i używane części samochodowe to trzy różne firmy. Dowiedz się, jak każdy z nich jest wytwarzany, wyceniany i pozyskiwany w Chinach — korzystając z rzeczywistych danych rynkowych i przewodnika po decyzjach kupującego."
-lead: "OEM, rynek wtórny i używane części samochodowe to trzy różne firmy. Dowiedz się, jak każdy z nich jest wytwarzany, wyceniany i pozyskiwany w Chinach — korzystając z rzeczywistych danych rynkowych i przewodnika po decyzjach kupującego."
+title: "Części OEM, Aftermarket i Używane z Chin"
+description: "Części OEM, aftermarket i używane z Chin: różnice, ryzyko i kiedy każda z nich ma sens. Jak wybrać właściwą drogę."
+lead: "Nowa część z rynku wtórnego i używany oryginał to dwie różne decyzje."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Podstawy zaopatrzenia w części samochodowe w Chinach"
@@ -32,7 +32,7 @@ OEM vs rynek wtórny vs używane części samochodowe – terminy są luźno rzu
 
 ## Trzy kategorie, trzy różne firmy
 
-Zanim wyślesz zapytanie, dowiedz się, jaką kategorię faktycznie kupujesz.
+Zanim wyślą Państwo zapytanie, dowiedz się, jaką kategorię faktycznie kupujesz.
 
 ### Jednowierszowa definicja każdego z nich
 
@@ -48,7 +48,7 @@ Każda kategoria nagradza inną umiejętność. Certyfikaty i relacje z nagrodam
 
 Kupujący, który traktuje wszystkie trzy jednakowo, przepłaci lub kupi niewłaściwą rzecz. Wyobraź sobie to. Właściciel warsztatu prosi na stoisku w Kantonie o „oryginalne” reflektory. Sprzedawca pokazuje mu część w opakowaniu zbiorczym z tym samym numerem OE, co część sprzedawcy. Jest to część wtórna wyprodukowana przez tę samą fabrykę kontraktową. Kupujący nie daje się oszukać, ale nie kupuje tego, co myśli. Znajomość kategorii zmienia cenę, jaką powinien zapłacić.
 
-[Przewodnik po łańcuchu dostaw części samochodowych w Chinach](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/) wyjaśnia, w jaki sposób te kanały są umiejscowione w szerszym systemie.
+[Przewodnik po łańcuchu dostaw części samochodowych w Chinach](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/)) wyjaśnia, w jaki sposób te kanały są umiejscowione w szerszym systemie.
 
 ## Części OEM: Zbudowane dla linii montażowej
 
@@ -68,7 +68,7 @@ Oto część, która wszystkich dezorientuje. Ta sama fabryka, która zaopatruje
 
 Producent filtrów powietrza w Hebei może dostarczać linię montażową niemieckiej marki, a także sprzedawać identyczny filtr w zwykłym pudełku. Część dealerska nosi etykietę producenta samochodu i wysoką cenę. Część ogólna ma własną markę fabryki kontraktowej i niską cenę. Oba mogą zejść z tej samej linii.
 
-Eksport części samochodowych z Chin wzrósł z około 75,6 miliardów dolarów w 2022 r. do 95,8 miliardów dolarów w 2025 r., co oznacza wzrost o 27%. Duża część tego wzrostu pochodzi od dostawców, którzy obsługują już linie montażowe, a obecnie prowadzą sprzedaż na całym świecie. W naszym [przewodniku po certyfikacji](https://pepveri.com/pl/resources/sourcing-considerations/supplier-verification-factory-audit/auto-parts-compliance-certifications/) wyjaśniamy standardy, na których opierają się te twierdzenia.
+Eksport części samochodowych z Chin wzrósł z około 75,6 miliardów dolarów w 2022 r. do 95,8 miliardów dolarów w 2025 r., co oznacza wzrost o 27%. Duża część tego wzrostu pochodzi od dostawców, którzy obsługują już linie montażowe, a obecnie prowadzą sprzedaż na całym świecie. W naszym [przewodniku po certyfikacji](https://pepveri.com/pl/resources/sourcing-considerations/supplier-verification-factory-audit/auto-parts-compliance-certifications/)) wyjaśniamy standardy, na których opierają się te twierdzenia.
 
 ## Części zamienne: najszersza kategoria
 
@@ -78,13 +78,13 @@ Kategoria części zamiennych to miejsce, w którym większość kupujących fak
 
 Chińscy nabywcy używają pięciu etykiet, które nie są jednoznacznie odwzorowane na język angielski. Posortowanie ich ma znaczenie:
 
-| etichetta po chińsku | Ciò oznacza abitualmente | Categoria la più vicina |
-|---|---|---|
-| 原厂件 (yuanchang jian) | Pezzo Venduto nel canale del costruttore di automobili, prawdopodobnie fabbricato da un uso sotto contratto | OEM z kanału |
-| 品牌件 (pinpai jian) | Marque connue, souvent un Fournisseur OEM vendant sous son propre nom | Pezzi di ricambio, autentyczne |
-| 副厂件 (fuchang jian) | Niezależny produkt, ampia gamma di qualità | Marchio Secondario, zmienna |
-| 同质件 (tongzhi jian) | Revendiqué „même qualité” que l'original, non verifié | Pezzi di ricambio, pezzi unici di recupero |
-| 再制造件 (zaizhizao jian) | Noyau d'occasion ricostruire selon les specifications et testé | Ricondizionato |
+| chiński etykieta | co to zwykle means | najbliższy kategoria |
+| --- | --- | --- |
+| 原厂件 (yuanchang jian) | część sprzedany w samochód producenta kanał, często wykonany przez a umowa fabryka | OEM kanał |
+| 品牌件 (pinpai jian) | znany marka, często an OEM dostawca sprzedaż w jego własny nazwa | Aftermarket, oryginalny |
+| 副厂件 (fuchang jian) | niezależny producent, szeroki jakość zakres | Aftermarket, zmienny |
+| 同质件 (tongzhi jian) | Claimed "same quality" jako oryginalny, unverified | Aftermarket, tylko roszczenie |
+| 再制造件 (zaizhizao jian) | używany podstawowy regenerowany do specyfikacja i testowany | regenerowany |
 
 Markowa część firmy Bosch, Mann lub Mahle może być identyczna z częścią sprzedawcy i kosztować znacznie mniej w opakowaniu ogólnym. Część kopiowana może wyglądać tak samo i nie działać. Sama etykieta niewiele mówi. Numer OE, specyfikacja materiałowa i raport z testów mówią więcej.
 
@@ -94,7 +94,7 @@ Skąd taka ogromna przepaść? Stosunek części do całego pojazdu w Chinach �
 
 Typowe porównanie: ten sam zderzak może kosztować 2000 CNY u dealera 4S, 800 CNY jako część markowa i poniżej 500 CNY jako część używana. Za oryginalną część można dopłacić od 300% do 800% w stosunku do opłat fabrycznych objętych umową.
 
-Jeden z kupujących w Kantonie stwierdził, że „oryginalny” reflektor i reflektor z rynku wtórnego mają ten sam kod partii. Różnica polegała na pudełku. Tak w skrócie wygląda rynek wtórny. W naszym [przewodniku po rynkach hurtowych](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-wholesale-markets-guide/) pokazujemy, gdzie sprzedawane są te części.
+Jeden z kupujących w Kantonie stwierdził, że „oryginalny” reflektor i reflektor z rynku wtórnego mają ten sam kod partii. Różnica polegała na pudełku. Tak w skrócie wygląda rynek wtórny. W naszym [przewodniku po rynkach hurtowych](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-wholesale-markets-guide/)) pokazujemy, gdzie sprzedawane są te części.
 
 ## Części używane i regenerowane: trzecia opcja
 
@@ -106,7 +106,7 @@ Używane części samochodowe pochodzą ze złomu i pojazdów powypadkowych. Spr
 
 Na rynkach takich jak nowy Chen Tian w Kantonie czy Wufangtianya w Pekinie kupujący znajdują części do samochodów, które nie są już produkowane. Jeden z konserwatorów znalazł lustro do modelu z 2014 r., którego sprzedawca nie mógł pozyskać za żadną cenę. Używana część kosztuje ułamek nowego odpowiednika. Nadal sprawdzał styk po styku, zanim je zainstalował.
 
-Stan jest różny. Zapytaj o źródło, przebieg i ewentualną gwarancję. Używane części należy sprawdzić pod kątem pęknięć, korozji i zużycia. Nasz [przewodnik po jakości](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/) opisuje kroki kontroli, które możesz zastosować.
+Stan jest różny. Zapytaj o źródło, przebieg i ewentualną gwarancję. Używane części należy sprawdzić pod kątem pęknięć, korozji i zużycia. Nasz [przewodnik po jakości](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/)) opisuje kroki kontroli, które mogą Państwo zastosować.
 
 ### Regeneracja — słabo rozwinięty błękitny ocean Chin
 
@@ -122,13 +122,13 @@ Dla kupującego części regenerowane oferują złoty środek: wydajność niema
 
 Połóż etykiety obok siebie, a obraz stanie się wyraźny.
 
-| Besoin de l'acheteur | Kategoria lepsza | Premio tipico kontra nuovo | MOQ | Zweryfikuj chiavi |
-|---|---|---|---|---|
-| Voiture neuve sous garantie | OEM z kanału | 100% (ryby) | Kanał zemsty | Fattura del koncesjonariusz |
-| Pièce d'usure courante, propre budżet | Pezzi di ricambio, marchio autentico | dal 30 al 70% | Da 50 za 500 pezzi | Numer OE + marchio |
-| Veicolo antico lub raro | Użyj / smontato | dal 30 al 50% | 1 pezzo+ | Stan i agiustamento |
-| Motore, boîte de vitesses, trascinamento EV | Ricondizionato | dal 40 al 70% | 1 pezzo+ | Rapporto di garanzia e di prova |
-| Marchio personalizzato lub private | Fabbricante di pezzi di ricambio | Zmieniaj się | Oltre 500 pezzi | Terme względne all'outillage e alla proprietà intellettuale |
+| Potrzeba kupującego | Najlepsza kategoria | typowy cena vs nowy | MOQ | klucz sprawdzenie |
+| --- | --- | --- | --- | --- |
+| nowy samochód poniżej gwarancja | OEM kanał | 100% (reference) | dealer kanał | dealer faktura |
+| rutynowy zużycie część, własny budżet | Aftermarket, oryginalna marka | 30–70% | 50–500 szt. | OE numer + marka |
+| stary lub rzadki pojazd | używany / rozmontowany | 30–50% | 1 pc+ | stan i dopasowanie |
+| silnik, skrzynia biegów, EV napęd | regenerowany | 40–70% | 1 pc+ | gwarancja i test raport |
+| na zamówienie lub prywatny etykieta | Producent aftermarket | Zależy | 500+ szt. | oprzyrządowanie i IP warunki |
 
 Wzór jest prosty. Im bardziej szczegółowa i istotna dla bezpieczeństwa jest część, tym więcej należy zainwestować w weryfikację. Pióro wycieraczki wymaga sprawdzenia dopasowania. Poduszka powietrzna wymaga certyfikatu i identyfikowalnego kanału.
 
@@ -142,11 +142,11 @@ W 2025 r. dostawy OEM stanowiły 69,3% chińskiego rynku części, podczas gdy r
 
 Jednak nadrabia zaległości. Udział Chin w rynku części zamiennych wzrósł o 4,1 punktu w ciągu czterech lat, czyli ponad trzykrotnie szybciej niż na świecie. Kierowcą jest flota pojazdów. W Chinach w 2010 r. było 78 mln samochodów, a w 2025 r. – 366 mln, co oznacza łączny wzrost o około 10,9% rocznie. Ponad połowa samochodów osobowych ma obecnie ponad siedem lat i właśnie w tym wieku wzrasta zapotrzebowanie na samochody zastępcze.
 
-| Marche | Część OEM 2025 | Parte del Mercato Secondario 2025 | Kierunek |
-|---|---|---|---|
-| Mondiale | 62,4% | 37,6% | Le marché secondaire gagne lentement |
-| chiński | 69,3% | 30,7% | Le marché secondaire gagne 3 fois plus vite |
-| Matura il Marchés occidentale | Gorszy | Więcej 40% | Ricondizionamento di oltre il 70% dell'additivo di fabbricazione |
+| Rynek | OEM udział 2025 | aftermarket udział 2025 | kierunek |
+| --- | --- | --- | --- |
+| Globalnie | 62.4% | 37.6% | aftermarket gaining slowly |
+| Chiny | 69.3% | 30.7% | aftermarket gaining 3× faster |
+| dojrzały zachodni rynki | Niższy | ponad 40% | regeneracja ponad 70% AM |
 
 Chiny również szybciej niż gdziekolwiek indziej przechodzą w kierunku nowej energii. Penetracja nowej energii przekroczyła 53% w 2025 r., a części nowej energii stanowią już 41,4% rynku krajowego. Analitycy spodziewają się, że części zasilane nowymi energią wyprzedzą części benzynowe do 2027 r., czyli o sześć do siedmiu lat przed globalną prognozą.
 
@@ -159,9 +159,9 @@ Każda kategoria ma pułapki. Znajomość ich jest częścią dobrego zaopatrzen
 - **Certyfikaty wymagają sprawdzenia.** Sprawdź IATF 16949 na stronie internetowej instytucji wydającej. Upewnij się, że adres odpowiada fabryce, w której kupujesz.
 - **Montaż przewyższa cenę.** Najpierw dopasuj numer OE, a następnie VIN. Dopasuj próbnie próbkę przed pojemnikiem.
 
-Jeden z nabywców floty zaoszczędził 200 CNY na zestawie czujników i znacznie więcej stracił na paliwie i przestojach. Tania część była najdroższa. W naszym [przewodniku po ryzyku pozyskiwania](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/) szczegółowo omawiamy oszustwa i błędy w jakości.
+Jeden z nabywców floty zaoszczędził 200 CNY na zestawie czujników i znacznie więcej stracił na paliwie i przestojach. Tania część była najdroższa. W naszym [przewodniku po ryzyku pozyskiwania](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/)) szczegółowo omawiamy oszustwa i błędy w jakości.
 
-## Z jakiej kategorii powinieneś czerpać?
+## Z jakiej kategorii powinni Państwo czerpać?
 
 Potraktuj to jako punkt wyjścia, a nie regułę.
 
@@ -171,16 +171,15 @@ Potraktuj to jako punkt wyjścia, a nie regułę.
 - **Ilość i relacje z dostawcami:** Części zgodne ze specyfikacją OEM. Potrzebujesz certyfikatu i miejsca produkcyjnego.
 - **Marka niestandardowa lub prywatna:** producent na rynku części zamiennych z posiadanym oprzyrządowaniem.
 
-Zastrzeżenie EV ma znaczenie. Naprawą elektrycznych układów napędowych zajmują się głównie producenci samochodów i autoryzowane sieci. Wykorzystują blokady OTA, zamknięte dane i zastrzeżoną diagnostykę do kontrolowania głębokich napraw. Niezależne sklepy z częściami zamiennymi mają trudności z wejściem. Pozyskuj komponenty do pojazdów elektrycznych z certyfikowanych klastrów przemysłowych, jak wyjaśnia nasz [przewodnik po częściach do pojazdów elektrycznych](https://pepveri.com/pl/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/).
+Zastrzeżenie EV ma znaczenie. Naprawą elektrycznych układów napędowych zajmują się głównie producenci samochodów i autoryzowane sieci. Wykorzystują blokady OTA, zamknięte dane i zastrzeżoną diagnostykę do kontrolowania głębokich napraw. Niezależne sklepy z częściami zamiennymi mają trudności z wejściem. Pozyskuj komponenty do pojazdów elektrycznych z certyfikowanych klastrów przemysłowych, jak wyjaśnia nasz [przewodnik po częściach do pojazdów elektrycznych](https://pepveri.com/pl/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/)).
 
-Jeśli nadal nie masz pewności, do którego koszyka należy dany dostawca, zapytaj bezpośrednio. Dobra fabryka powie Ci, jakie programy dla pojazdów dostarcza i jakim kanałem sprzedaje. Niejasna odpowiedź jest sygnałem, aby szukać dalej. Nasz [przewodnik dotyczący weryfikacji dostawców](https://pepveri.com/pl/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/) pokazuje, o co należy prosić.
+Jeśli nadal nie mają Państwo pewności, do którego koszyka należy dany dostawca, zapytaj bezpośrednio. Dobra fabryka powie Państwu, jakie programy dla pojazdów dostarcza i jakim kanałem sprzedaje. Niejasna odpowiedź jest sygnałem, aby szukać dalej. Nasz [przewodnik dotyczący weryfikacji dostawców](https://pepveri.com/pl/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/)) pokazuje, o co należy prosić.
 
-Oto scenariusz, który to łączy. Dystrybutor w Polsce potrzebował 300 sztuk klocków hamulcowych do pięcioletniego sedana. Nie potrzebował specyfikacji linii montażowej, a samochód nadal był powszechny na drogach. Zakupił oryginalne klocki z rynku wtórnego z fabryki w Wenzhou za około połowę ceny dealera, z certyfikatem IATF 16949 i referencją OE. Sześć miesięcy później potrzebował rzadkiego ECU do wycofanego modelu. Żadna fabryka nie robiła tego nowego. Znalazł przetestowane używane urządzenie za pośrednictwem firmy zajmującej się demontażem i przed zakupem obejrzał go wideo. Ten sam kupujący, dwie kategorie, dwie metody. Sztuką jest wiedzieć, który z nich pasuje do kolejności przed tobą.
+Oto scenariusz, który to łączy. Dystrybutor w Polsce potrzebował 300 sztuk klocków hamulcowych do pięcioletniego sedana. Nie potrzebował specyfikacji linii montażowej, a samochód nadal był powszechny na drogach. Zakupił oryginalne klocki z rynku wtórnego z fabryki w Wenzhou za około połowę ceny dealera, z certyfikatem IATF 16949 i referencją OE. Sześć miesięcy później potrzebował rzadkiego ECU do wycofanego modelu. Żadna fabryka nie robiła tego nowego. Znalazł przetestowane używane urządzenie za pośrednictwem firmy zajmującej się demontażem i przed zakupem obejrzał go wideo. Ten sam kupujący, dwie kategorie, dwie metody. Sztuką jest wiedzieć, który z nich pasuje do kolejności przed Państwem.
 
 ## Często zadawane pytania
 
 **1. Jaka jest różnica między częściami samochodowymi OEM i wtórnymi?**
-
 <details>
 <summary>Odpowiedź</summary>
 
@@ -188,7 +187,6 @@ Części OEM są produkowane według specyfikacji producenta pojazdu i dostarcza
 </details>
 
 **2. Czy części zamienne są gorszej jakości niż OEM?**
-
 <details>
 <summary>Odpowiedź</summary>
 
@@ -196,7 +194,6 @@ Nie zawsze. Wiele marek na rynku wtórnym jest również dostawcami OEM i sprzed
 </details>
 
 **3. Czym są używane i zdemontowane części samochodowe?**
-
 <details>
 <summary>Odpowiedź</summary>
 
@@ -204,7 +201,6 @@ Zużyte części są usuwane z pojazdów złomowanych lub powypadkowych i odsprz
 </details>
 
 **4. Czym są regenerowane części samochodowe?**
-
 <details>
 <summary>Odpowiedź</summary>
 
@@ -212,7 +208,6 @@ Regenerowane części są odbudowywane zgodnie z oryginalnymi specyfikacjami z u
 </details>
 
 **5. Jaki jest numer OE i dlaczego ma on znaczenie?**
-
 <details>
 <summary>Odpowiedź</summary>
 
@@ -220,7 +215,6 @@ Numer OE to numer oryginalnej części wyposażenia. Jest to najbardziej niezawo
 </details>
 
 **6. Dlaczego „oryginalne” części są w Chinach o wiele droższe?**
-
 <details>
 <summary>Odpowiedź</summary>
 
@@ -228,7 +222,6 @@ Częścią tej luki jest stosunek części do całego pojazdu, który w wielu mo
 </details>
 
 **7. Czy części do pojazdów elektrycznych są traktowane w ten sam sposób na rynku wtórnym?**
-
 <details>
 <summary>Odpowiedź</summary>
 
@@ -236,7 +229,6 @@ Nie. Naprawy elektrycznych układów napędowych są zdominowane przez producent
 </details>
 
 **8. Którą kategorię mały nabywca powinien pozyskiwać z Chin?**
-
 <details>
 <summary>Odpowiedź</summary>
 
@@ -244,39 +236,39 @@ Zacznij od części zużywalnych na rynku wtórnym w przypadku małych zamówie�
 </details>
 
 ## Powiązane zasoby
-- [Koła kute a odlewane: różnice i pozyskiwanie z Chin](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/forged-vs-cast-wheels-sourcing-china/) — oceń konstrukcję kół.
-- [Części samochodowe z włókna węglowego i włókna szklanego: różnice wizualne i jakościowe](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-vs-fiberglass-auto-parts-differences/) — materiał za każdym gatunkiem.
-- [Części samochodowe z włókna węglowego: prepreg, układanie na mokro i suchy węgiel](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-auto-parts-prepreg-wet-layup-dry-carbon/) — czym różnią się te trzy procesy węglowe.
-- [Części samochodowe obrabiane CNC: pozyskiwanie z Chin](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/cnc-machined-auto-parts-sourcing-china/) — jak pozyskać niestandardowe części obrabiane.
-- [Pozyskiwanie części samochodowych na rynku wtórnym z Chin: poziomy jakości i błędy](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/) — jak rozkłada się poziom części zamiennych na rynku wtórnym.
-- [Co to jest numer części OE i jak go używać w przypadku zakupów w Chinach](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-part-number-sourcing-auto-parts-china/) — użyj numeru, aby porównać oceny.
-- [Omówienie oryginalnych części samochodowych, OEM, VIN oraz oryginalnych i nieoryginalnych części samochodowych](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-oem-vin-genuine-aftermarket-parts-difference/) — bliższe spojrzenie na te dwie klasy zaopatrzenia.
-- [Znajdź niezawodne fabryki kompozytów z włókna węglowego w Chinach](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/carbon-fiber-composite-factories-china/) — klasyfikuj dostawców węgla, zanim utworzysz krótką listę.
-- [Dlaczego warto współpracować z chińskim agentem zaopatrzenia w części samochodowe](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) — wartość, opłaty i części do pojazdów elektrycznych.
-- [Weryfikuj dostawców części samochodowych przed zamówieniem zbiorczym](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) — lista kontrolna szczegółowej analizy due diligence.
-- [Targi i referencje części samochodowych](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/auto-parts-trade-shows-referrals/) — pozyskuj zweryfikowanych dostawców z Chin.
-- [Pozyskiwanie części samochodowych w Alibaba i 1688](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/sourcing-auto-parts-alibaba-1688/) — praktyczne wskazówki dla nabywców na rynku wtórnym.
-- [Porównanie chińskich kanałów zaopatrzenia w części samochodowe](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-sourcing-channels/) — Alibaba, 1688, pokazy i targi.
-- [Różnice między fabryką, sprzedawcą, dystrybutorem i hurtownikiem](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/) — który typ dostawcy pasuje do Twojego zamówienia.
-- [Dane i trendy dotyczące eksportu części samochodowych z Chin w roku 2026](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-export-data-trends/) — liczby odszyfrowane dla kupujących.
-- [Jak znaleźć niezawodnych dostawców części samochodowych w Chinach](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/find-reliable-auto-parts-suppliers/) — pełny proces wyszukiwania i weryfikacji dostawców.
-- [Rynki włókien węglowych a wyspecjalizowane fabryki](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/carbon-fiber-markets-vs-factories/) — która ścieżka zaopatrzenia pasuje.
-- [Chińskie klastry części samochodowych z włókna węglowego i kompozytów](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/carbon-fiber-auto-parts-clusters/) — części z włókien, modyfikacje i elementy konstrukcyjne.
+- [Koła kute a odlewane: różnice i pozyskiwanie z Chin](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/forged-vs-cast-wheels-sourcing-china/)) — oceń konstrukcję kół.
+- [Części samochodowe z włókna węglowego i włókna szklanego: różnice wizualne i jakościowe](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-vs-fiberglass-auto-parts-differences/)) — materiał za każdym gatunkiem.
+- [Części samochodowe z włókna węglowego: prepreg, układanie na mokro i suchy węgiel](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-auto-parts-prepreg-wet-layup-dry-carbon/)) — czym różnią się te trzy procesy węglowe.
+- [Części samochodowe obrabiane CNC: pozyskiwanie z Chin](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/cnc-machined-auto-parts-sourcing-china/)) — jak pozyskać niestandardowe części obrabiane.
+- [Pozyskiwanie części samochodowych na rynku wtórnym z Chin: poziomy jakości i błędy](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/)) — jak rozkłada się poziom części zamiennych na rynku wtórnym.
+- [Co to jest numer części OE i jak go używać w przypadku zakupów w Chinach](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-part-number-sourcing-auto-parts-china/)) — użyj numeru, aby porównać oceny.
+- [Omówienie oryginalnych części samochodowych, OEM, VIN oraz oryginalnych i nieoryginalnych części samochodowych](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-oem-vin-genuine-aftermarket-parts-difference/)) — bliższe spojrzenie na te dwie klasy zaopatrzenia.
+- [Znajdź niezawodne fabryki kompozytów z włókna węglowego w Chinach](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/carbon-fiber-composite-factories-china/)) — klasyfikuj dostawców węgla, zanim utworzysz krótką listę.
+- [Dlaczego warto współpracować z chińskim agentem zaopatrzenia w części samochodowe](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/)) — wartość, opłaty i części do pojazdów elektrycznych.
+- [Weryfikuj dostawców części samochodowych przed zamówieniem zbiorczym](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/)) — lista kontrolna szczegółowej analizy due diligence.
+- [Targi i referencje części samochodowych](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/auto-parts-trade-shows-referrals/)) — pozyskuj zweryfikowanych dostawców z Chin.
+- [Pozyskiwanie części samochodowych w Alibaba i 1688](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/sourcing-auto-parts-alibaba-1688/)) — praktyczne wskazówki dla nabywców na rynku wtórnym.
+- [Porównanie chińskich kanałów zaopatrzenia w części samochodowe](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-sourcing-channels/)) — Alibaba, 1688, pokazy i targi.
+- [Różnice między fabryką, sprzedawcą, dystrybutorem i hurtownikiem](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/)) — który typ dostawcy pasuje do Twojego zamówienia.
+- [Dane i trendy dotyczące eksportu części samochodowych z Chin w roku 2026](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-export-data-trends/)) — liczby odszyfrowane dla kupujących.
+- [Jak znaleźć niezawodnych dostawców części samochodowych w Chinach](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/find-reliable-auto-parts-suppliers/)) — pełny proces wyszukiwania i weryfikacji dostawców.
+- [Rynki włókien węglowych a wyspecjalizowane fabryki](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/carbon-fiber-markets-vs-factories/)) — która ścieżka zaopatrzenia pasuje.
+- [Chińskie klastry części samochodowych z włókna węglowego i kompozytów](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/carbon-fiber-auto-parts-clusters/)) — części z włókien, modyfikacje i elementy konstrukcyjne.
 
-- [Przewodnik po łańcuchu dostaw części samochodowych w Chinach](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/) — od materiału do eksportu.
-- [Przegląd klastrów przemysłowych części samochodowych w Chinach](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-industrial-clusters/) — mapa kraju.
-- [Przewodnik po chińskich rynkach hurtowych części samochodowych](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-wholesale-markets-guide/) — wybierz odpowiedni rynek.
-- [Typowe ryzyko związane z zaopatrzeniem i pomoc agenta](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/) — unikaj oszustw i złych dostaw.
-- [Odwiedź chińskie rynki i fabryki części samochodowych](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) — zaplanuj osobistą wycieczkę.
-- [Hurtowe rynki części samochodowych w Kantonie](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangzhou-wholesale-auto-parts-markets/) — trasa trzydniowa.
-- [Klaster rynku części zamiennych Wenzhou i Rui'an](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) — części eksploatacyjne na dużą skalę.
-- [Panele nadwozia i części zderzeniowe Changzhou](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/changzhou-auto-parts-hub/) — części karoserii klasy OEM.
-- [centra części samochodowych w Guangdong](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangdong-auto-parts-hubs/) — Kanton, Foshan i Shenzhen.
-- [Jak weryfikować dostawców części samochodowych w Chinach](https://pepveri.com/pl/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/) — audyty i próbki.
-- [MOQ części samochodowych, terminy realizacji i ceny](https://pepveri.com/pl/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/) — ilość i cena.
-- [Certyfikaty części samochodowych: IATF 16949, DOT, E-Mark](https://pepveri.com/pl/resources/sourcing-considerations/supplier-verification-factory-audit/auto-parts-compliance-certifications/) — certyfikaty według rynku.
-- [Wyjaśnienie jakości chińskich części samochodowych](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/) — przetestuj dostawcę.
-- [Części i komponenty pojazdów elektrycznych z Chin](https://pepveri.com/pl/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/) — kategorie i standardy.
+- [Przewodnik po łańcuchu dostaw części samochodowych w Chinach](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/)) — od materiału do eksportu.
+- [Przegląd klastrów przemysłowych części samochodowych w Chinach](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-industrial-clusters/)) — mapa kraju.
+- [Przewodnik po chińskich rynkach hurtowych części samochodowych](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-wholesale-markets-guide/)) — wybierz odpowiedni rynek.
+- [Typowe ryzyko związane z zaopatrzeniem i pomoc agenta](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/)) — unikaj oszustw i złych dostaw.
+- [Odwiedź chińskie rynki i fabryki części samochodowych](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/)) — zaplanuj osobistą wycieczkę.
+- [Hurtowe rynki części samochodowych w Kantonie](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangzhou-wholesale-auto-parts-markets/)) — trasa trzydniowa.
+- [Klaster rynku części zamiennych Wenzhou i Rui'an](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/)) — części eksploatacyjne na dużą skalę.
+- [Panele nadwozia i części zderzeniowe Changzhou](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/changzhou-auto-parts-hub/)) — części karoserii klasy OEM.
+- [centra części samochodowych w Guangdong](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangdong-auto-parts-hubs/)) — Kanton, Foshan i Shenzhen.
+- [Jak weryfikować dostawców części samochodowych w Chinach](https://pepveri.com/pl/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/)) — audyty i próbki.
+- [MOQ części samochodowych, terminy realizacji i ceny](https://pepveri.com/pl/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/)) — ilość i cena.
+- [Certyfikaty części samochodowych: IATF 16949, DOT, E-Mark](https://pepveri.com/pl/resources/sourcing-considerations/supplier-verification-factory-audit/auto-parts-compliance-certifications/)) — certyfikaty według rynku.
+- [Wyjaśnienie jakości chińskich części samochodowych](https://pepveri.com/pl/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/)) — przetestuj dostawcę.
+- [Części i komponenty pojazdów elektrycznych z Chin](https://pepveri.com/pl/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/)) — kategorie i standardy.
 
 ## Współpracuj z Pepveri partnerem zaopatrzeniowym
 
@@ -284,4 +276,4 @@ Właściwa kategoria pozwala zaoszczędzić pieniądze. Niewłaściwy kosztuje k
 
 Pepveri weryfikuje, jakim kanałem dostawca faktycznie sprzedaje, sprawdza numer OE i certyfikat oraz konsoliduje wysyłki dla nabywców w ponad 80 krajach. Zaopatrujemy się w kanały OEM, na rynku wtórnym i używane, zapewniając przejrzyste ceny.
 
-[Porozmawiaj z naszym zespołem na temat kolejnego zamówienia części samochodowych](https://pepveri.com/pl/contact/#rfq)
+[Porozmawiaj z naszym zespołem na temat kolejnego zamówienia części samochodowych](https://pepveri.com/pl/contact/#rfq))
