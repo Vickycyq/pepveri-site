@@ -1,7 +1,6 @@
 ---
-title: "OE, OEM, VIN, peças automotivas originais e de reposição: qual é a diferença para os compradores"
-description: "Decodifique OE, OEM, OES, peças automotivas genuínas e de reposição. Saiba como os números VIN e OE funcionam juntos, identifique falsas alegações de qualidade do equipamento original e compre a qualidade certa."
-lead: "Decodifique OE, OEM, OES, peças automotivas genuínas e de reposição. Saiba como os números VIN e OE funcionam juntos, identifique falsas alegações de qualidade do equipamento original e compre a qualidade certa."
+title: "Diferença entre Peças OE e OEM"
+lead: "OE, OEM e OES não são sinônimos. Entenda a diferença antes de comparar duas cotações de reposição."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Noções básicas de fornecimento de peças automotivas na China"
@@ -13,7 +12,7 @@ faqs:
   - q: "Qual é a diferença entre peças automotivas OE e OEM?"
     a: "OE descreve a peça instalada na fábrica ou o número de referência do fabricante. OEM significa corretamente a empresa que fez aquela peça para o fabricante do veículo. No varejo, os vendedores costumam usar OEM para se referir à caixa da marca do revendedor. Verifique o número e o fabricante, não a palavra na lista."
   - q: "As peças originais e as peças OEM são iguais?"
-    a: "“Podem ser a mesma peça física da mesma linha, mas não são o mesmo produto. As peças originais vêm na embalagem do fabricante do veículo com seu número e garantia."
+    a: "Podem ser a mesma peça física da mesma linha, mas não são o mesmo produto. As peças originais vêm na embalagem do fabricante do veículo com seu número e garantia."
   - q: "O que significa OES em peças automotivas?"
     a: "Fornecedor de Equipamento Original. Identifica uma empresa que fornece peças para uma montadora de veículos e também vende com marca própria. Uma caixa OES não é automaticamente idêntica à peça original. Verifique o número do fornecedor, a referência cruzada e a aplicação."
   - q: "Um VIN me diz qual peça cabe?"
@@ -32,7 +31,7 @@ faqs:
 
 ---
 
-Três fornecedores citam o mesmo braço de controle. Alguém chama isso de genuíno. Um diz OEM. Um diz qualidade OE. Os preços são $ 42, $ 26 e $ 11. Você não pode julgar nenhuma dessas citações até saber o que cada palavra significa.
+Três fornecedores citam o mesmo braço de controle. Alguém chama isso de genuíno. Um diz OEM. Um diz qualidade OE. Os preços são $ 42, $ 26 e $ 11. Você não pode julgar nenhuma dessas cotações até saber o que cada palavra significa.
 
 OE vs OEM vs autopeças de reposição não é um teste de vocabulário. Se errar, você enviará a peça errada, perderá uma reivindicação de garantia ou pagará por um logotipo que nunca precisou. Este guia define cada rótulo. Mostra como os números VIN e OE funcionam juntos. Termina com uma tabela de decisão que você pode usar na próxima cotação.
 
@@ -42,8 +41,8 @@ Os vendedores usam essas palavras vagamente. Cada um tem um significado restrito
 
 | Termino | quien lo hace | Marca na caixa | Canal | o que eu testei |
 |---|---|---|---|---|
-| Genuíno | Fabricante do componente, de acordo com as especificações do fabricante do veículo. | Fabricante de veículos | Red de distribuidores | Especificações de fábrica com mais garantia do fabricante. |
-| OE/OES | Fabricante de componentes fornecidos pelo fabricante do veículo. | Marca própria do provedor. | Venta ao prefeito e ao menor | Relação de fornecimento, especificações não idênticas. |
+| Genuíno | Fabricante do componente, de acordo com as especificações do fabricante do veículo. | Fabricante de veículos | Rede de distribuidores | Especificações de fábrica com mais garantia do fabricante. |
+| OE/OES | Fabricante de componentes fornecidos pelo fabricante do veículo. | Marca própria do provedor. | Venda no atacado e no varejo | Relação de fornecimento, especificações não idênticas. |
 | OEM | Estritamente de fábrica; no comércio minorista, no menu da caixa do distribuidor | Varia | Varia | Nada por si sozinho |
 | Mercado de acessórios | fabricante independente | Marca própria ou sem marca | Mercado aberto | Nada por si sozinho |
 | Usado / remanufaturado | Outro veículo ou uma plataforma de reconstrução | Nenhuma marca da loja | Desmanteladores | Condição individual |
@@ -202,75 +201,66 @@ Para uma visão mais ampla dos custos, leia nossas [notas sobre MOQ, prazo de en
 ## Perguntas frequentes
 
 **1. Qual é a diferença entre peças automotivas OE e OEM?**
-
 <details>
 <summary>Responder</summary>
 
-OE descreve a peça instalada na fábrica ou o número de referência do fabricante da mesma. OEM significa propriamente a empresa que fabricou aquela peça para o fabricante do veículo. No varejo, os vendedores costumam usar OEM para se referir à caixa da marca do revendedor. Verifique o número e o fabricante, não a palavra na listagem.
+OE descreve a peça instalada na fábrica ou o número de referência do fabricante. OEM significa corretamente a empresa que fez aquela peça para o fabricante do veículo. No varejo, os vendedores costumam usar OEM para se referir à caixa da marca do revendedor. Verifique o número e o fabricante, não a palavra na lista.
 </details>
 
 **2. As peças originais e as peças OEM são iguais?**
-
 <details>
 <summary>Responder</summary>
 
-Podem ser a mesma peça física da mesma linha, mas não são o mesmo produto. As peças originais vêm na embalagem do fabricante do veículo com número e garantia. As peças OEM carregam a marca e o número do fabricante do componente, vendidas fora do canal de revendedores. Verifique a referência exata antes de assumir a equivalência.
+Podem ser a mesma peça física da mesma linha, mas não são o mesmo produto. As peças originais vêm na embalagem do fabricante do veículo com seu número e garantia.
 </details>
 
 **3. O que significa OES em peças automotivas?**
-
 <details>
 <summary>Responder</summary>
 
-Fornecedor de equipamento original. Identifica uma empresa que fornece peças para uma montadora de veículos e também vende com marca própria. Uma caixa OES não é automaticamente idêntica à peça original. Verifique o número do fornecedor, a referência cruzada e a aplicação.
+Fornecedor de Equipamento Original. Identifica uma empresa que fornece peças para uma montadora de veículos e também vende com marca própria. Uma caixa OES não é automaticamente idêntica à peça original. Verifique o número do fornecedor, a referência cruzada e a aplicação.
 </details>
 
 **4. Um VIN me diz qual peça cabe?**
-
 <details>
 <summary>Responder</summary>
 
-Um VIN identifica o veículo exato, não a peça. Revela motor, planta, ano modelo e acabamento, o que restringe o catálogo. Você ainda precisa do número da peça OE, da data de produção e dos códigos de opção para confirmar a instalação. Uma decodificação VIN é um ponto de partida, não uma garantia.
+Um VIN identifica o veículo exato, não a peça. Ele revela o motor, a fábrica, o ano do modelo e o acabamento, o que restringe o catálogo. Você ainda precisa do número da peça OE, da data de produção e dos códigos de opção para confirmar a instalação. Uma decodificação VIN é um ponto de partida, não uma garantia.
 </details>
 
 **5. O que é um número OE e é uma prova de autenticidade?**
-
 <details>
 <summary>Responder</summary>
 
-Um número OE é a referência do fabricante do veículo para uma peça, usada para encontrar e verificar o item correto. Não é prova de que uma peça seja genuína. Os números também são substituídos, portanto, um número mais antigo pode ser resolvido para uma parte mais recente. Confirme a fonte e a referência atual.
+Um número OE é a referência do fabricante do veículo para uma peça, usada para encontrar e verificar o item correto. Não é prova de que uma peça é genuína. Os números também são substituídos, portanto, um número mais antigo pode resultar em uma peça mais recente. Confirme a fonte e a referência atual.
 </details>
 
 **6. As peças de reposição anulam minha garantia?**
-
 <details>
 <summary>Responder</summary>
 
-Nos Estados Unidos, não. De acordo com a Lei de Garantia Magnuson-Moss, o uso de peças de reposição ou recicladas não anula automaticamente a garantia. O fabricante deve demonstrar que a peça causou a falha antes de negar a reclamação. As regras diferem em outros mercados.
+Nos Estados Unidos, não. De acordo com a Lei de Garantia Magnuson-Moss, o uso de peças de reposição ou recicladas não anula automaticamente a garantia. O fabricante deve demonstrar que a peça causou a falha antes de negar uma reclamação. As regras diferem em outros mercados.
 </details>
 
 **7. O que significa qualidade OE em uma lista de peças?**
-
 <details>
 <summary>Responder</summary>
 
-É uma reivindicação de conformidade do vendedor, não uma certificação. Diz que a peça se destina a corresponder à especificação original. Solicite o número de referência, dados de teste, especificações de material e referência cruzada. Sem evidências, a frase não tem peso.
+É uma reivindicação de conformidade por parte do vendedor, não uma certificação. Diz que a peça se destina a corresponder à especificação original. Peça o número de referência, dados de teste, especificações de material e referência cruzada. Sem provas, a frase não tem peso.
 </details>
 
 **8. Por que duas listagens da mesma peça têm preços diferentes?**
-
 <details>
 <summary>Responder</summary>
 
-Normalmente, a nota, a marca, o canal e o que está incluído são diferentes. Uma cotação pode ser genuína com garantia, outra uma caixa do fornecedor original, outra uma cópia do orçamento sem buchas ou parafusos. Compare primeiro o número da peça, o lado, a quantidade, o conteúdo e os termos de devolução.
+Normalmente, a qualidade, a marca, o canal e o que está incluído são diferentes. Uma cotação pode ser original com garantia, outra, uma caixa do fornecedor original, outra, uma cópia do orçamento sem buchas ou parafusos. Compare primeiro o número da peça, o lado, a quantidade, o conteúdo e os termos de devolução.
 </details>
 
 **9. Posso confiar em uma peça porque ela chega em embalagem de marca?**
-
 <details>
 <summary>Responder</summary>
 
-Não. A embalagem é a coisa mais fácil de copiar. Verifique a identidade do fornecedor, o histórico da fatura, a consistência dos rótulos e os registros do lote. Para peças relacionadas à segurança, guarde fotografias da caixa e etiqueta junto com os documentos do pedido.
+Não. A embalagem é a coisa mais fácil de copiar. Verifique a identidade do fornecedor, o registro da fatura, a consistência da etiqueta e os registros do lote. Para peças relacionadas à segurança, guarde fotografias da caixa e da etiqueta com os documentos do pedido.
 </details>
 
 ## Recursos relacionados
@@ -297,10 +287,10 @@ Não. A embalagem é a coisa mais fácil de copiar. Verifique a identidade do fo
 - [Como encontrar fornecedores confiáveis ​​de peças automotivas na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/find-reliable-auto-parts-suppliers/) — noções básicas de descoberta e verificação.
 - [Verifique os fornecedores antes dos pedidos em grandes quantidades](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) — PPAP, Cpk e marcos de pagamento.
 - [Diferenças de fábrica, comerciante, distribuidor e atacadista](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/) — tipos de fornecedores comparados.
-- [Sourcing no Alibaba e 1688](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/sourcing-auto-parts-alibaba-1688/) — ferramentas e limites da plataforma.
+- [Fornecimento no Alibaba e 1688](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/sourcing-auto-parts-alibaba-1688/) — ferramentas e limites da plataforma.
 - [Comparação de canais de fornecimento de peças automotivas](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-sourcing-channels/) — onde cada canal funciona.
 - [Dados e tendências de exportação de peças automotivas da China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-export-data-trends/) — sinais de demanda por categoria.
-- [Por que trabalhar com um agente de sourcing](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) — verificação local e taxas.
+- [Por que trabalhar com um agente de compras](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) — verificação local e taxas.
 - [MOQ de peças automotivas, prazos de entrega e preços](https://pepveri.com/pt/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/) — direcionadores de volume e preço.
 - [Como importar peças automotivas da China](https://pepveri.com/pt/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/) — o processo completo de importação.
 - [Certificações de peças automotivas: IATF 16949, DOT e E-Mark](https://pepveri.com/pt/resources/sourcing-considerations/supplier-verification-factory-audit/auto-parts-compliance-certifications/) — certificados por mercado.

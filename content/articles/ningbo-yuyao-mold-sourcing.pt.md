@@ -1,7 +1,6 @@
 ---
-title: "Fornecimento de moldes de Ningbo e Yuyao: uma viagem de 3 dias para peças automotivas"
-description: "Rota de fornecimento de moldes de 3 dias para um comprador através de Ningbo e Yuyao. Qual distrito fabrica qual molde, custos reais de ferramentas, tempo T1 e como evitar o aprisionamento."
-lead: "Rota de fornecimento de moldes de 3 dias para um comprador através de Ningbo e Yuyao. Qual distrito fabrica qual molde, custos reais de ferramentas, tempo T1 e como evitar o aprisionamento."
+title: "Fabricação de Moldes em Ningbo e Yuyao"
+lead: "O molde é seu maior risco em um projeto personalizado. Veja como Ningbo e Yuyao trabalham e como proteger seu investimento."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Noções básicas de fornecimento de peças automotivas na China"
@@ -28,7 +27,7 @@ faqs:
     a: "Yuyao fica a cerca de 40 minutos do centro da cidade de Ningbo e do porto de Ningbo-Zhoushan. O trem de alta velocidade conecta-o com Xangai e Hangzhou. A maioria dos compradores voa para Ningbo ou Xangai e depois reserva um carro para as visitas ao distrito."
 ---
 
-A aquisição de moldes Ningbo e Yuyao começa com uma correção. Ningbo não é um mercado de moldes. São sete distritos, cada um com sua especialidade. Ninghai fabrica grandes moldes de plástico. Beilun fabrica moldes de fundição sob pressão. Yuyao fabrica moldes plásticos de precisão. Cixi fabrica moldes para eletrodomésticos. Yinzhou fabrica moldes para peças automotivas. Se você enviar uma solicitação de cotação para "Ningbo", receberá cotações das lojas erradas. Se você combinar o molde com o distrito, economizará semanas. Este guia fornece um roteiro de três dias e os números para avaliar uma cotação.
+A aquisição de moldes Ningbo e Yuyao começa com uma correção. Ningbo não é um mercado de moldes. São sete distritos, cada um com sua especialidade. Ninghai fabrica grandes moldes de plástico. Beilun fabrica moldes de fundição sob pressão. Yuyao fabrica moldes plásticos de precisão. Cixi fabrica moldes para eletrodomésticos. Yinzhou fabrica moldes para peças automotivas. Se você enviar uma solicitação de cotação para “Ningbo”, receberá cotações das lojas erradas. Se você combinar o molde com o distrito, economizará semanas. Este guia fornece um roteiro de três dias e os números para avaliar uma cotação.
 
 A escala é difícil de ignorar. A produção de moldes de Ningbo representa cerca de 21% do mercado nacional. A cidade estabeleceu uma meta de CNY 30 bilhões em produção regulamentada de moldes até 2025. Em 2025, relatou CNY 43,7 bilhões em valor de moldes, um aumento de 9,2%. Mais de 860 empresas de moldes regulamentadas operam lá. Yuyao adiciona sua própria camada. É a capital dos plásticos da China, com um comércio superior a 60 mil milhões de yuans e mais de 6.000 fabricantes.
 
@@ -46,7 +45,7 @@ Veja como a região divide o trabalho:
 | Beilun | Moldes de fundação e pressão | Bandejas de bateria, peças estruturais. |
 | Yuyao | Moldes de plástico de precisão. | Embelezadores, carcaças, conectores, lentes. |
 | Cixi | Moldes para eletrodomésticos | Carcaças, peças de plástico de uso diário. |
-| Yinzhou | Moldes para peças de automóvel. | Ferramentas e conjuntos de componentes. |
+| Yinzhou | Moldes para autopeças. | Ferramentas e conjuntos de componentes. |
 | Xiangshan | Moldes de fundação | Ferramentas de fundação de metal |
 | Beilun e Zhenhai | Moldes de precisão e novas energias | Disipadores de calor, peças de inversores. |
 
@@ -89,7 +88,7 @@ Os compradores fazem mais uma pergunta do que qualquer outra: quanto custa a fer
 | Cavidad única, sem ação lateral | 800-2000 dólares estadounidenses | ~2 semanas | Soportes simples, tapas. |
 | Duas cavidades com ações laterais. | 2.500 a 6.000 dólares estadounidenses | 3 a 4 semanas | Carcasas, molduras |
 | Complexo canal caliente, 4 cavidades. | 8.000 a 18.000 dólares estadounidenses | 5 a 6 semanas | Peças de grande volume |
-| Herramienta grande para pára-choques de automóveis | Prefeito, cotizado por projeto | 6+ semanas | Painéis externos |
+| Herramienta grande para pára-choques de automotivas | Prefeito, cotizado por projeto | 6+ semanas | Painéis externos |
 
 Esses números ficam entre 40 e 60% das ferramentas equivalentes em Shenzhen. Estão muito abaixo das taxas europeias e norte-americanas. A mão de obra dos fabricantes de ferramentas em Yuyao é 30–40% inferior à de Shenzhen ou Xangai.
 
@@ -108,7 +107,7 @@ Três dias são suficientes se você se preparar. Envie desenhos e volume alvo c
 - **Tarde:** visite uma linha de injeção e tratamento de superfície.
 - **Saída:** duas cotações de ferramentas com datas T1 e uma linha de base de custo de resina.
 
-Traga um arquivo 3D, não uma foto. As lojas de moldes não podem fazer citações precisas das fotos. Pergunte quantas cavidades eles propõem e por quê. Uma ferramenta de duas cavidades custa mais, mas pode render 20.000 unidades por ano.
+Traga um arquivo 3D, não uma foto. As lojas de moldes não podem fazer cotações precisas das fotos. Pergunte quantas cavidades eles propõem e por quê. Uma ferramenta de duas cavidades custa mais, mas pode render 20.000 unidades por ano.
 
 ### Dia 2: Ninghai, grandes peças plásticas
 
@@ -173,7 +172,7 @@ Coloque a propriedade do molde em seu nome no contrato. Registre o número do mo
 
 Aqui está um verdadeiro fracasso. Um comprador pagou por um molde de US$ 6.000 e nunca deixou a propriedade por escrito. Dois anos depois, ele queria mudar a produção. O fornecedor disse que a ferramenta pertencia a ele. O comprador pagou novamente para recuperar seu próprio molde. Isso acontece com frequência. Não deixe isso acontecer com você.
 
-Solicite amostras T1, T2 e T3. T1 verifica a forma. Verificações T2 adequadas. T3 verifica material e acabamento. Pague o saldo final da ferramenta somente após aprovação do T3.
+Solicite aamostras T1, T2 e T3. T1 verifica a forma. Verificações T2 adequadas. T3 verifica material e acabamento. Pague o saldo final da ferramenta somente após aprovação do T3.
 
 [Nossa lista de verificação de verificação de fornecedores](https://pepveri.com/pt/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/) cobre detalhadamente o lado da auditoria.
 
@@ -200,7 +199,7 @@ Um único caso mostra o valor. Um fabricante de moldes usa um sistema de control
 
 As modernas oficinas de moldes realizam análises de fluxo antes de cortar o aço. O software simula como o plástico derretido preenche a cavidade. Ele prevê linhas de solda, armadilhas de ar e deformações. Uma ferramenta chinesa, Zhuchao Cloud, executa simulação de fundição em uma plataforma de nuvem.
 
-Peça para ver o relatório da simulação. Uma loja que investe em CAE geralmente pensa na sua parte e não apenas na ferramenta. Um bom relatório mostra onde fica a comporta, como a peça esfria e onde ela pode deformar.
+Peça para ver o relatório da simulação. Uma loja que investe em CAE geralmente pensa na sua peça e não apenas na ferramenta. Um bom relatório mostra onde fica a comporta, como a peça esfria e onde ela pode deformar.
 
 Um comprador de um invólucro de lâmpada pulou esta etapa. A primeira amostra T1 tinha uma linha de solda visível na face. A loja teve que recortar o portão e adicionar um respiradouro. Duas semanas foram perdidas. Uma revisão de dez minutos do relatório de fluxo teria descoberto antes do corte do aço.
 
@@ -223,7 +222,6 @@ Para verificações de qualidade, consulte [nosso guia de qualidade de peças au
 ## Perguntas frequentes
 
 **1. Por que Ningbo é chamada de capital do molde da China?**
-
 <details>
 <summary>Responder</summary>
 
@@ -231,7 +229,6 @@ A produção de moldes e fixadores de Ningbo representa cerca de 21% e 20% do me
 </details>
 
 **2. Quanto custa um molde de injeção em Yuyao?**
-
 <details>
 <summary>Responder</summary>
 
@@ -239,7 +236,6 @@ Uma ferramenta simples de cavidade única custa US$ 800 a 2.000 com uma amostra 
 </details>
 
 **3. Pelo que Yuyao é conhecido além dos moldes?**
-
 <details>
 <summary>Responder</summary>
 
@@ -247,7 +243,6 @@ Yuyao é a capital dos plásticos da China. O comércio anual de plásticos ultr
 </details>
 
 **4. Quanto tempo leva uma amostra T1 em Ningbo?**
-
 <details>
 <summary>Responder</summary>
 
@@ -255,7 +250,6 @@ Uma ferramenta simples entrega T1 em cerca de duas semanas. Uma ferramenta com a
 </details>
 
 **5. Qual distrito de Ningbo devo visitar para moldes de peças automotivas?**
-
 <details>
 <summary>Responder</summary>
 
@@ -263,7 +257,6 @@ Yinzhou é especializada em moldes de peças automotivas e Beilun em moldes de f
 </details>
 
 **6. Como evito o aprisionamento do molde com um fornecedor chinês?**
-
 <details>
 <summary>Responder</summary>
 
@@ -271,7 +264,6 @@ Coloque a propriedade do molde em seu nome no contrato, registre o número do mo
 </details>
 
 **7. Posso fazer um molde para menos de 5.000 unidades?**
-
 <details>
 <summary>Responder</summary>
 
@@ -279,7 +271,6 @@ Sim. Os baixos custos de ferramentas da Yuyao muitas vezes tornam viáveis ​�
 </details>
 
 **8. Como faço para chegar a Yuyao saindo de Xangai?**
-
 <details>
 <summary>Responder</summary>
 
@@ -297,7 +288,7 @@ Yuyao fica a cerca de 40 minutos do centro da cidade de Ningbo e do porto de Nin
 - [Encontre fábricas confiáveis ​​de compostos de fibra de carbono na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/carbon-fiber-composite-factories-china/) — classifique os fornecedores de carbono antes de fazer uma lista restrita.
 - [Por que trabalhar com um agente de fornecimento de peças automotivas na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) — valor, taxas e peças EV.
 - [Verifique os fornecedores de peças automotivas antes dos pedidos em grandes quantidades](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) — a lista de verificação profunda de due diligence.
-- [Feiras e referências de peças de automóveis](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/auto-parts-trade-shows-referrals/) — fornecedores verificados na China.
+- [Feiras e referências de autopeças](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/auto-parts-trade-shows-referrals/) — fornecedores verificados na China.
 - [Fornecimento de peças automotivas no Alibaba e 1688](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/sourcing-auto-parts-alibaba-1688/) - dicas práticas para compradores de reposição.
 - [Comparação de canais de fornecimento de peças automotivas na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-sourcing-channels/) — Alibaba, 1688, shows e mercados.
 - [Diferenças entre fábrica, comerciante, distribuidor e atacadista](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/) — qual tipo de fornecedor se adapta ao seu pedido.
@@ -307,12 +298,12 @@ Yuyao fica a cerca de 40 minutos do centro da cidade de Ningbo e do porto de Nin
 - [Clusters de fibra de carbono e autopeças compostas da China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/carbon-fiber-auto-parts-clusters/) - fibra, modificação e peças estruturais.
 - [OEM vs pós-venda vs peças automotivas usadas](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/oem-aftermarket-used-auto-parts/) — três categorias, três métodos de fornecimento.
 - [Riscos comuns na aquisição de peças automotivas e como um agente ajuda](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/) — evite fraudes e remessas incorretas.
-- [Visite os mercados e fábricas de peças de automóveis na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) — planeje sua viagem de abastecimento pessoalmente.
+- [Visite os mercados e fábricas de autopeças na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) — planeje sua viagem de abastecimento pessoalmente.
 - [Guia do mercado atacadista de peças automotivas na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-wholesale-markets-guide/) - escolha o mercado certo antes de voar.
 
 - [Visão geral dos clusters industriais de peças automotivas na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-industrial-clusters/) - o mapa nacional completo.
 - [Painéis de carroceria e centro de peças de colisão em Changzhou](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/changzhou-auto-parts-hub/) - peças de carroceria de qualidade OEM.
-- [Wenzhou & Rui'an: cluster de reposição completo de Zhejiang](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) - freios, filtros e sensores.
+- [Wenzhou & Rui’an: cluster de reposição completo de Zhejiang](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) - freios, filtros e sensores.
 - [Cluster de peças automotivas de Taizhou](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/taizhou-auto-parts-cluster/) — motores, motocicletas e engrenagens.
 - [Centros de peças automotivas de Guangdong](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangdong-auto-parts-hubs/) — Guangzhou, Foshan e Shenzhen.
 - [Cluster de peças automotivas de Sichuan e Chongqing](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/sichuan-chongqing-auto-parts-cluster/) — motores e peças de veículos elétricos.

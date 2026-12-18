@@ -1,7 +1,6 @@
 ---
-title: "Rastreabilidade do material de fibra de carbono: do lote de fibra à peça acabada"
-description: "Verifique a rastreabilidade do material de fibra de carbono de ponta a ponta. Acompanhe o lote desde a fibra até a peça acabada, encontre as quebras, execute um teste de rastreamento do número de série e leia MTRs e CoCs."
-lead: "Verifique a rastreabilidade do material de fibra de carbono de ponta a ponta. Acompanhe o lote desde a fibra até a peça acabada, encontre as quebras, execute um teste de rastreamento do número de série e leia MTRs e CoCs."
+title: "Rastreabilidade da Fibra de Carbono"
+lead: "Sem rastreabilidade, não há reclamação que vingue. Veja os documentos que ligam o lote à peça."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Considerações sobre fornecimento"
@@ -13,7 +12,7 @@ faqs:
   - q: "O que é rastreabilidade de material de fibra de carbono?"
     a: "É a capacidade de reconstruir como uma peça acabada foi feita. Um registro rastreável liga a peça ao seu lote de fibra, lote de resina, disposição, ciclo de cura e resultado da inspeção. Sem essa cadeia, um certificado prova pouco sobre a peça específica em suas mãos."
   - q: "O que um número de lote de fibra de carbono deve lhe dizer?"
-    a: "“Um número de lote deve abrir o histórico completo desse lote. Deve revelar o carretel de fibra e o lote de resina, quando o material foi feito, seu prazo de validade e histórico do freezer, quais peças o utilizaram e os registros de cura e inspeção vinculados a essas peças."
+    a: "Um número de lote deve abrir o histórico completo desse lote. Deve revelar o carretel de fibra e o lote de resina, quando o material foi feito, seu prazo de validade e histórico do freezer, quais peças o utilizaram e os registros de cura e inspeção vinculados a essas peças."
   - q: "O que é a vida exterior e por que isso importa?"
     a: "A vida útil é o tempo que o pré-impregnado pode passar fora do freezer antes de ser usado ou descartado. Um rolo que ficou na bancada por muito tempo não curará de acordo com as especificações. A rastreabilidade deve mostrar o freezer e o registro do tempo de expiração de cada rolo, não apenas sua data de chegada."
   - q: "Qual é a diferença entre um MTR e um CoC?"
@@ -21,7 +20,7 @@ faqs:
   - q: "Como faço um teste de rastreabilidade em um fornecedor?"
     a: "Escolha um número de série de uma peça acabada e peça ao fornecedor para obter seu registro completo dentro de um dia. A resposta deve nomear o lote de material, molde, execução de cura e resultado de inspeção para aquela unidade. Uma resposta lenta ou genérica significa que os registros não estão ativos."
   - q: "Onde a rastreabilidade da fibra de carbono geralmente falha?"
-    a: "“Ele quebra quando um rolo é dividido sem manter o lote original, quando um kit de corte é reetiquetado, quando sobras de material retornam ao armazenamento sem identificação ou quando uma etapa como cura ou pintura é enviada para outra oficina. Cada transferência deve preservar a identidade original."
+    a: "Ele quebra quando um rolo é dividido sem manter o lote original, quando um kit de corte é reetiquetado, quando sobras de material retornam ao armazenamento sem identificação ou quando uma etapa como cura ou pintura é enviada para outra oficina. Cada transferência deve preservar a identidade original."
   - q: "Preciso de rastreabilidade total para cada peça automotiva de carbono?"
     a: "Não. Uma peça decorativa precisa de menos profundidade do que uma peça estrutural ou de segurança. Os programas automotivos, aeroespaciais e médicos exigem os registros mais profundos. Para peças cosméticas, a identidade do material, as principais verificações do processo e a aceitação final geralmente são suficientes. Combine a profundidade com o risco."
   - q: "Quais padrões cobrem a rastreabilidade de materiais?"
@@ -90,7 +89,7 @@ A moldagem por compressão precisa da mesma disciplina. Registre a ID do molde, 
 
 A peça acabada traz um número de série ou uma marca de lote. Essa marca é a chave que deve abrir toda a história. Não é um adesivo de garantia.
 
-A pergunta útil não é "você tem números de série?" A maioria dos fornecedores faz isso. Pergunte "o que você pode recuperar com um?" Um sistema forte responde para qualquer unidade:
+A pergunta útil não é “você tem números de série?” A maioria dos fornecedores faz isso. Pergunte “o que você pode recuperar com um?” Um sistema forte responde para qualquer unidade:
 
 - quais lotes de pré-impregnado entraram na disposição, com status de prazo de validade;
 - por qual ciclo de moldagem e cura a unidade passou;
@@ -109,7 +108,7 @@ Os fornecedores enviam documentos com nomes confiáveis. Aprenda a diferença, p
 
 | Documento | que contém | Lo que no experimentá |
 |---|---|---|
-| MTR — Relatório de verificação de materiais | Propriedades medidas: grado, resistência, módulo, Tg, métodos de teste | Que esta tanda foi para sua parte |
+| MTR — Relatório de verificação de materiais | Propriedades medidas: grado, resistência, módulo, Tg, métodos de teste | Que esta tanda foi para sua peça |
 | CoC: Certificado de conformidade | Uma declaração de que o material cumpre uma especificação nomeada. | Valores medidos ou identidade do lote por si só |
 | COA — Certificado de análise | Resultados de testes específicos para um lote específico | O histórico de cura e manipulação da peça. |
 | Registro de cura | Temperatura, pressão e vácuo reais para uma execução | Que foi colocado o material adequado |
@@ -149,84 +148,66 @@ Escreva a profundidade necessária no pedido de compra. Diga quais identificador
 ## Perguntas frequentes
 
 **1. O que é rastreabilidade de material de fibra de carbono?**
-
 <details>
 <summary>Responder</summary>
 
-É a capacidade de reconstruir como uma peça acabada foi feita. Um registro rastreável vincula a peça ao lote de fibra, lote de resina, disposição, ciclo de cura e resultado da inspeção. Sem essa corrente, um certificado prova pouco sobre a peça específica que você tem em mãos.
-
+É a capacidade de reconstruir como uma peça acabada foi feita. Um registro rastreável liga a peça ao seu lote de fibra, lote de resina, disposição, ciclo de cura e resultado da inspeção. Sem essa cadeia, um certificado prova pouco sobre a peça específica em suas mãos.
 </details>
 
 **2. O que um número de lote de fibra de carbono deve lhe dizer?**
-
 <details>
 <summary>Responder</summary>
 
-Um número de lote deve abrir o histórico completo desse lote. Deve revelar o carretel de fibra e o lote de resina, quando o material foi feito, seu prazo de validade e histórico de freezer, quais peças o utilizaram e os registros de cura e inspeção vinculados a essas peças.
-
+Um número de lote deve abrir o histórico completo desse lote. Deve revelar o carretel de fibra e o lote de resina, quando o material foi feito, seu prazo de validade e histórico do freezer, quais peças o utilizaram e os registros de cura e inspeção vinculados a essas peças.
 </details>
 
 **3. O que é a vida exterior e por que isso importa?**
-
 <details>
 <summary>Responder</summary>
 
-A vida útil é o tempo que o pré-impregnado pode passar fora do freezer antes de ser usado ou descartado. Um rolo que ficou em uma bancada por muito tempo não curará de acordo com as especificações. A rastreabilidade deve mostrar o freezer e o registro de tempo de espera de cada rolo, e não apenas a data de chegada.
-
+A vida útil é o tempo que o pré-impregnado pode passar fora do freezer antes de ser usado ou descartado. Um rolo que ficou na bancada por muito tempo não curará de acordo com as especificações. A rastreabilidade deve mostrar o freezer e o registro do tempo de expiração de cada rolo, não apenas sua data de chegada.
 </details>
 
 **4. Qual é a diferença entre um MTR e um CoC?**
-
 <details>
 <summary>Responder</summary>
 
-Um relatório de teste de material lista propriedades medidas, como grau de fibra, resistência à tração e módulo, em relação a métodos de teste nomeados. Um Certificado de Conformidade afirma que o material atende a uma especificação. O MTR mostra dados de teste; o CoC é uma declaração de conformidade.
-
+Um relatório de teste de material lista propriedades medidas, como grau de fibra, resistência à tração e módulo em relação aos métodos de teste nomeados. Um certificado de conformidade afirma que o material atende a uma especificação. O MTR mostra dados de teste; o CoC é uma declaração de conformidade.
 </details>
 
 **5. Como faço um teste de rastreabilidade em um fornecedor?**
-
 <details>
 <summary>Responder</summary>
 
-Escolha um número de série de uma peça acabada e peça ao fornecedor para obter seu registro completo em um dia. A resposta deve indicar o lote de material, molde, execução de cura e resultado da inspeção dessa unidade. Uma resposta lenta ou genérica significa que os registros não estão ativos.
-
+Escolha um número de série de uma peça acabada e peça ao fornecedor para obter seu registro completo dentro de um dia. A resposta deve nomear o lote de material, molde, execução de cura e resultado de inspeção para aquela unidade. Uma resposta lenta ou genérica significa que os registros não estão ativos.
 </details>
 
 **6. Onde a rastreabilidade da fibra de carbono geralmente falha?**
-
 <details>
 <summary>Responder</summary>
 
 Ele quebra quando um rolo é dividido sem manter o lote original, quando um kit de corte é reetiquetado, quando sobras de material retornam ao armazenamento sem identificação ou quando uma etapa como cura ou pintura é enviada para outra oficina. Cada transferência deve preservar a identidade original.
-
 </details>
 
 **7. Preciso de rastreabilidade total para cada peça automotiva de carbono?**
-
 <details>
 <summary>Responder</summary>
 
-Não. Uma peça de acabamento decorativo precisa de menos profundidade do que uma peça estrutural ou de segurança. Os programas automotivos, aeroespaciais e médicos exigem os registros mais profundos. Para peças cosméticas, a identidade do material, as principais verificações do processo e a aceitação final geralmente são suficientes. Combine a profundidade com o risco.
-
+Não. Uma peça decorativa precisa de menos profundidade do que uma peça estrutural ou de segurança. Os programas automotivos, aeroespaciais e médicos exigem os registros mais profundos. Para peças cosméticas, a identidade do material, as principais verificações do processo e a aceitação final geralmente são suficientes. Combine a profundidade com o risco.
 </details>
 
 **8. Quais padrões cobrem a rastreabilidade de materiais?**
-
 <details>
 <summary>Responder</summary>
 
-A cláusula 8.5.2 da ISO 9001 cobre identificação e rastreabilidade na produção. Os programas automotivos acrescentam IATF 16949, e o trabalho aeroespacial geralmente acrescenta expectativas AS9100D e NADCAP. O padrão importa menos do que se o fornecedor pode mostrar um registro completo da sua peça.
-
+A cláusula 8.5.2 da ISO 9001 cobre identificação e rastreabilidade na produção. Os programas automotivos adicionam a IATF 16949, e o trabalho aeroespacial geralmente adiciona as expectativas AS9100D e NADCAP. O padrão importa menos do que se o fornecedor pode mostrar um registro completo para sua peça.
 </details>
 
 **9. Uma empresa comercial pode fornecer rastreabilidade real?**
-
 <details>
 <summary>Responder</summary>
 
-Raramente. A rastreabilidade reside na planta que corta, acondiciona e cura a peça. Um comerciante pode encaminhar certificados, mas não pode reconstruir uma operação de cura ou identificar qual rolo entrou no laminado. Compre da fábrica que possui os registros.
-
+Raramente. A rastreabilidade reside na fábrica que corta, armazena e cura a peça. Um comerciante pode encaminhar certificados, mas não pode reconstruir uma operação de cura ou identificar qual rolo entrou no laminado. Compre da fábrica que possui os registros.
 </details>
 
 ## Recursos relacionados

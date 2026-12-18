@@ -1,9 +1,9 @@
 ---
-title: "Nossos serviços de sourcing"
+title: "Serviços de Fornecimento de Autopeças"
+lead: "Cotação, inspeção, consolidação e agente de compras: o que cada serviço entrega em um pedido de autopeças."
 layout: "hub"
 cat: "auto-parts-sourcing-services"
-accent: "sourcing"
-lead: "O que cuidamos por você: da pré-seleção de fábricas a um embarque consolidado e inspecionado."
+accent: "fornecimento"
 url: "/pt/resources/auto-parts-sourcing-services/auto-parts-sourcing-services/"
 weight: 11
 ---

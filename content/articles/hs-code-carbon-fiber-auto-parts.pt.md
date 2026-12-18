@@ -1,7 +1,6 @@
 ---
-title: "Classificação HS, taxas e custos ocultos para peças automotivas compostas de fibra de carbono"
-description: "Qual código HS se aplica a peças automotivas de fibra de carbono, 6815 ou 8708? Compare as taxas de direitos, os custos da Seção 301 e as despesas ocultas nas importações compostas."
-lead: "Qual código HS se aplica a peças automotivas de fibra de carbono, 6815 ou 8708? Compare as taxas de direitos, os custos da Seção 301 e as despesas ocultas nas importações compostas."
+title: "Código HS de Autopeças de Fibra de Carbono"
+lead: "Classificar errado custa caro. Veja como chegar ao código HS correto e registrar a decisão."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Considerações sobre fornecimento"
@@ -13,7 +12,7 @@ faqs:
   - q: "Qual código HS é usado para peças automotivas de fibra de carbono?"
     a: "Duas posições geralmente se aplicam. Artigos de fibra de carbono para uso não elétrico se enquadram em 6815.11 a 6815.13. Peças especialmente projetadas para veículos motorizados podem se enquadrar em 8708. O código correto depende da função e da construção da peça, não apenas de seu material."
   - q: "A fibra de carbono é isenta de impostos nos Estados Unidos?"
-    a: "“A taxa MFN abaixo de 6815,11 é gratuita e 8708 acarreta 2,5%. Mas os produtos de origem chinesa podem acarretar taxas adicionais da Seção 301, e uma sobretaxa de 10% ou 12,5% foi aplicada a muitas origens desde julho de 2026. Verifique o valor atual antes de definir o preço."
+    a: "A taxa MFN abaixo de 6815,11 é gratuita e 8708 acarreta 2,5%. Mas os produtos de origem chinesa podem acarretar taxas adicionais da Seção 301, e uma sobretaxa de 10% ou 12,5% foi aplicada a muitas origens desde julho de 2026. Verifique o valor atual antes de definir o preço."
   - q: "Devo classificar um spoiler de fibra de carbono como 6815 ou 8708?"
     a: "Depende se a peça foi especialmente projetada para uma linha específica de veículo. Um componente de carroceria específico do modelo geralmente pertence ao 8708; um artigo genérico de carbono pode permanecer no 6815. Em caso de dúvida, peça uma decisão vinculativa."
   - q: "Qual é a base tributária para peças de fibra de carbono na UE?"
@@ -36,12 +35,12 @@ Encontrar o código HS correto para peças automotivas de fibra de carbono não 
 
 ## Por que as peças de fibra de carbono quebram o atalho usual
 
-A maioria dos compradores usa um atalho mental para peças de automóveis: é uma peça de carro, por isso vai em 8708. As peças compostas quebram esse atalho porque a fibra de carbono tem seu próprio título no Capítulo 68. Dois caminhos de classificação estão abertos e carregam taxas básicas diferentes.
+A maioria dos compradores usa um atalho mental para autopeças: é uma peça de carro, por isso vai em 8708. As peças compostas quebram esse atalho porque a fibra de carbono tem seu próprio título no Capítulo 68. Dois caminhos de classificação estão abertos e carregam taxas básicas diferentes.
 
 - **Por material:** os artigos de fibra de carbono para uso não elétrico estão incluídos na posição 6815.
 - **Por função:** peças especialmente projetadas para veículos motorizados ficam em 8708.
 
-Qual ganha depende da construção e uso da peça, e não de como a página de marketing a chama. "Peça automotiva de fibra de carbono" é uma descrição do produto, não uma resposta alfandegária. É por isso que o código HS para peças automotivas de fibra de carbono não pode ser escolhido apenas a partir do nome do material. Você tem que estabelecer o que a peça faz e para que foi projetada.
+Qual ganha depende da construção e uso da peça, e não de como a página de marketing a chama. “Peça automotiva de fibra de carbono” é uma descrição do produto, não uma resposta alfandegária. É por isso que o código HS para peças automotivas de fibra de carbono não pode ser escolhido apenas a partir do nome do material. Você tem que estabelecer o que a peça faz e para que foi projetada.
 
 Uma marca de tuning importou tampas de espelho de carbono e as declarou como artigos de carbono. A Alfândega perguntou por que um componente fabricado para uma plataforma de veículo não era uma peça de veículo. O comprador não conseguiu demonstrar a intenção do projeto. A remessa foi retida enquanto a classificação era revisada.
 
@@ -66,7 +65,7 @@ A posição 8708 é a maior classe automotiva. Abrange pára-choques, painéis d
 
 ### As notas do capítulo decidem mais do que o nome
 
-A classificação segue as posições tarifárias e suas notas legais, e não um título de produto. A secção XVII exclui certos produtos da posição 8708, mesmo quando montados num automóvel. Pneus vão para 4011, vidros de segurança para 7007, baterias para 8507, lâmpadas para 8512 e motores para 8407 ou 8408. Parafusos e molas de uso geral são classificados por material.
+A classificação segue as posições tarifárias e suas notas legais, e não um título de produto. A secção XVII exclui certos produtos da posição 8708, mesmo quando montados num automotivo. Pneus vão para 4011, vidros de segurança para 7007, baterias para 8507, lâmpadas para 8512 e motores para 8407 ou 8408. Parafusos e molas de uso geral são classificados por material.
 
 Essa lista é importante para compostos. Um painel de carbono projetado para um modelo específico é um forte candidato ao 8708. Uma folha de carbono, tubo ou acessório genérico pode permanecer em 6815. Duas peças que parecem semelhantes em uma prateleira podem ficar em títulos diferentes.
 
@@ -101,7 +100,7 @@ Este artigo fornece uma estrutura, não uma conclusão jurídica. Apenas um desp
 
 ## Taxas de impostos que você realmente paga em 2026
 
-A taxa básica é apenas a primeira linha. Desde 2025, medidas adicionais alteraram drasticamente o total. Esses números são referências de planejamento e não citações. As taxas variam de acordo com o aviso e seu código de dez dígitos controla o resultado. O código HS para peças automotivas de fibra de carbono determina quais dessas linhas se aplicam, portanto, estabeleça a classificação antes de modelar o custo.
+A taxa básica é apenas a primeira linha. Desde 2025, medidas adicionais alteraram drasticamente o total. Esses números são referências de planejamento e não cotações. As taxas variam de acordo com o aviso e seu código de dez dígitos controla o resultado. O código HS para peças automotivas de fibra de carbono determina quais dessas linhas se aplicam, portanto, estabeleça a classificação antes de modelar o custo.
 
 | Cargar | Base | Figura de planejamento | Se aplicar a |
 |---|---|---|---|
@@ -118,7 +117,7 @@ Nos Estados Unidos, uma sobretaxa de 10% substituiu a medida anterior da Secçã
 
 Os EUA avaliam as importações com base no valor da transação, geralmente o valor FOB no porto estrangeiro. Frete e seguro estão excluídos. A UE utiliza CIF, acrescentando frete e seguro antes de aplicar impostos. O IVA aplica-se então ao valor pago.
 
-Uma remessa de peças de automóvel no valor de 10.000 euros com frete e seguro de 900 euros tem uma base CIF de 10.900 euros na UE. Com 2,7%, o imposto é de cerca de 294 euros. O IVA a 20% acrescenta cerca de 2.239€. Para uma empresa registada, o IVA é normalmente recuperado. O dever é o custo que fica.
+Uma remessa de autopeças no valor de 10.000 euros com frete e seguro de 900 euros tem uma base CIF de 10.900 euros na UE. Com 2,7%, o imposto é de cerca de 294 euros. O IVA a 20% acrescenta cerca de 2.239€. Para uma empresa registada, o IVA é normalmente recuperado. O dever é o custo que fica.
 
 ## Os custos ocultos além da linha de serviço
 
@@ -186,64 +185,55 @@ Agora adicione as outras linhas. Frete, seguro, MPF, HMF, taxas de corretagem e 
 <details>
 <summary><strong>1. Qual código HS é usado para peças automotivas de fibra de carbono?</strong></summary>
 
-Dois títulos geralmente se aplicam. Os artigos de fibra de carbono para uso não elétrico se enquadram nos itens 6815.11 a 6815.13. Peças especialmente projetadas para veículos motorizados podem ser abrangidas por 8708. O código correto depende da função e da construção da peça, não apenas do seu material.
-
+Duas posições geralmente se aplicam. Artigos de fibra de carbono para uso não elétrico se enquadram em 6815.11 a 6815.13. Peças especialmente projetadas para veículos motorizados podem se enquadrar em 8708. O código correto depende da função e da construção da peça, não apenas de seu material.
 </details>
 
 <details>
 <summary><strong>2. A fibra de carbono é isenta de impostos nos Estados Unidos?</strong></summary>
 
-A taxa MFN abaixo de 6815,11 é gratuita e 8708 carrega 2,5%. Mas os produtos de origem chinesa podem acarretar taxas adicionais da Seção 301, e uma sobretaxa de 10% ou 12,5% foi aplicada a muitas origens desde julho de 2026. Verifique o valor atual antes de definir o preço.
-
+A taxa MFN abaixo de 6815,11 é gratuita e 8708 acarreta 2,5%. Mas os produtos de origem chinesa podem acarretar taxas adicionais da Seção 301, e uma sobretaxa de 10% ou 12,5% foi aplicada a muitas origens desde julho de 2026. Verifique o valor atual antes de definir o preço.
 </details>
 
 <details>
 <summary><strong>3. Devo classificar um spoiler de fibra de carbono como 6815 ou 8708?</strong></summary>
 
-Depende se a peça foi especialmente concebida para uma gama específica de veículos. Um componente de carroceria específico do modelo geralmente pertence ao 8708; um artigo genérico de carbono pode permanecer em 6815. Em caso de dúvida, peça uma decisão vinculativa.
-
+Depende se a peça foi especialmente projetada para uma linha específica de veículo. Um componente de carroceria específico do modelo geralmente pertence ao 8708; um artigo genérico de carbono pode permanecer no 6815. Em caso de dúvida, peça uma decisão vinculativa.
 </details>
 
 <details>
 <summary><strong>4. Qual é a base tributária para peças de fibra de carbono na UE?</strong></summary>
 
-A UE utiliza o valor CIF, que inclui mercadorias, frete e seguros. As peças HS 8708 têm em média cerca de 2,7% de imposto e o IVA de importação de 17 a 27% é cobrado sobre o valor pago. O IVA é normalmente recuperável para empresas registadas.
-
+A UE utiliza o valor CIF, que inclui mercadorias, frete e seguro. As peças HS 8708 têm em média cerca de 2,7% de impostos, e o IVA de importação de 17 a 27% é cobrado sobre o valor pago. O IVA é geralmente recuperável para empresas registradas.
 </details>
 
 <details>
 <summary><strong>5. Por que a alfândega rejeitou minha classificação de fibra de carbono?</strong></summary>
 
-Os motivos comuns incluem a falta de detalhes do material, a descrição de uma peça dedicada do veículo como um artigo genérico de carbono ou a omissão do teor de carbono e do módulo específico. Elementos de declaração como composição e uso devem dar suporte ao código.
-
+Os motivos comuns incluem a falta de detalhes do material, a descrição de uma peça dedicada do veículo como um artigo genérico de carbono ou a omissão do conteúdo de carbono e do módulo específico. Elementos da declaração, como composição e uso, devem apoiar o código.
 </details>
 
 <details>
 <summary><strong>6. A Seção 301 se aplica a peças de fibra de carbono da China?</strong></summary>
 
-Pode. Bens de origem chinesa sob 6815 e 8708 podem atrair um imposto adicional da Seção 301. A taxa exata depende do subtítulo e dos avisos atuais, portanto verifique com um corretor em vez de presumir que o código do material a evita.
-
+Pode. Produtos de origem chinesa sob 6815 e 8708 podem atrair uma taxa adicional da Seção 301. A taxa exata depende do subtítulo e dos avisos atuais, portanto, verifique com um corretor em vez de presumir que o código do material a evita.
 </details>
 
 <details>
 <summary><strong>7. Quais documentos suportam uma classificação de peças compostas?</strong></summary>
 
 Uma fatura comercial com material e uso, uma lista de embalagem, o conhecimento de embarque, um certificado de origem, certificados de material que nomeiam a fibra e a resina e, quando relevante, o desenho aprovado ou relatório de desvio.
-
 </details>
 
 <details>
 <summary><strong>8. Posso usar uma decisão vinculativa para reduzir o risco?</strong></summary>
 
-Sim. Uma decisão de informação tarifária vinculativa fornece uma posição alfandegária por escrito para um produto definido. Leva tempo, mas é mais barato do que reclassificações repetidas e penalidades em cada remessa.
-
+Sim. Uma decisão de informação tarifária vinculativa fornece uma posição alfandegária por escrito para um produto definido. Leva tempo, mas é mais barato do que uma reclassificação repetida e penalidade em cada remessa.
 </details>
 
 <details>
 <summary><strong>9. Como evito custos inesperados em um pedido de fibra de carbono?</strong></summary>
 
-Classifique antes de cotar, modele todas as tarefas acumuladas, confirme a base de tarefas para o seu mercado e adicione uma linha de contingência. Nosso guia de custos no destino mostra como construir a planilha completa.
-
+Classifique antes de fazer a cotação, modele todas as taxas acumuladas, confirme a base de taxas para o seu mercado e adicione uma linha de contingência. Nosso guia de custos no destino mostra como construir a planilha completa.
 </details>
 
 ## Recursos relacionados

@@ -1,9 +1,9 @@
 ---
-title: "Logística e embarques"
+title: "Logística e Envio de Autopeças"
+lead: "Frete marítimo, embalagem e consolidação: como levar peças de várias fábricas em um único embarque."
 layout: "hub"
 cat: "sourcing-considerations"
 accent: "embarques"
-lead: "LCL versus FCL, consolidação, padrões de embalagem e os documentos que resistem na alfândega de destino."
 url: "/pt/resources/sourcing-considerations/auto-parts-logistics-shipping/"
 weight: 9
 ---

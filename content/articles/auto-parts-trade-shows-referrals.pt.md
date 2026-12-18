@@ -1,7 +1,6 @@
 ---
-title: "Feiras e referências de peças de automóveis: como obter fornecedores verificados na China"
-description: "Use o diretório de expositores como uma pré-seleção gratuita, registre os campos corretos em cada estande e verifique cada lead em 48 horas - um guia do comprador para feiras comerciais e referências."
-lead: "Use o diretório de expositores como uma pré-seleção gratuita, registre os campos corretos em cada estande e verifique cada lead em 48 horas - um guia do comprador para feiras comerciais e referências."
+title: "Feiras e Indicações de Fornecedores"
+lead: "Uma feira entrega centenas de cartões. O trabalho real começa quando você decide quais merecem um pedido."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Noções básicas de fornecimento de peças automotivas na China"
@@ -10,7 +9,7 @@ weight: 70
 date: "2026-12-11"
 draft: false
 faqs:
-  - q: "As feiras ainda valem a pena para adquirir peças de automóveis?"
+  - q: "As feiras ainda valem a pena para adquirir autopeças?"
     a: "Sim, para construir rapidamente uma lista restrita verificada. A Automechanika Shanghai 2025 atraiu 7.465 expositores de 44 países em 383.000 metros quadrados. Você pode inspecionar amostras físicas, avaliar a profundidade técnica e conhecer vários fornecedores em um só lugar. Escolha uma lista restrita, não apenas um passaporte."
   - q: "Posso usar um diretório de feiras sem comparecer?"
     a: "Sim. As listas de expositores são públicas. Baixe o diretório, filtre por categoria e país e, em seguida, envie um e-mail às empresas correspondentes com a mesma pergunta técnica que você faria em uma plataforma. Pergunte quais feiras eles participam e o número do estande. Você pode verificar a resposta no diretório oficial - uma resposta vaga é um sinal."
@@ -21,14 +20,14 @@ faqs:
   - q: "Um estande grande significa que um fornecedor é uma fábrica real?"
     a: "Não. Um estande mostra que o expositor pagou pelo espaço e pelas mercadorias enviadas, o que é um filtro útil de baixo custo, não uma prova de propriedade. Pergunte onde fica a fábrica, solicite um vídeo da oficina ao vivo e conhecimentos de embarque recentes. Um fabricante genuíno recebe uma visita à fábrica após a feira; um intermediário comercial fica em barracas."
   - q: "As referências são confiáveis ​​para encontrar fornecedores?"
-    a: "Eles geralmente são os melhores leads. Uma recomendação de alguém que já fez três pedidos a um fornecedor é melhor do que um selo de plataforma. Mas faça uma pergunta específica - uma categoria de peça, um MOQ e um mercado de destino - e não \"você conhece um bom fornecedor\". E verifique a indicação por meio da mesma lista de verificação."
+    a: "Eles geralmente são os melhores leads. Uma recomendação de alguém que já fez três pedidos a um fornecedor é melhor do que um selo de plataforma. Mas faça uma pergunta específica - uma categoria de peça, um MOQ e um mercado de destino - e não “você conhece um bom fornecedor”. E verifique a indicação por meio da mesma lista de verificação."
   - q: "Posso encontrar o fornecedor de um concorrente?"
     a: "Nos EUA, os registros de importação são públicos. Serviços como ImportGenius, Panjiva e ImportYeti mostram quais fábricas no exterior fornecem uma marca. O Reino Unido e a UE não publicam os mesmos dados em nível de remessa. Use-os para criar uma lista restrita e depois verifique de forma independente."
   - q: "Devo fazer um pedido no show?"
     a: "Normalmente não. Colete cotações e amostras, obtenha respostas por escrito às suas perguntas e compare antes de se comprometer. Um fornecedor que demora a responder antes do pedido raramente acelera depois. Envie amostras para casa por correio e avalie-as de acordo com suas especificações antes de um pedido piloto."
 ---
 
-Feiras de peças de automóveis e referências produzem melhores leads de fornecedores do que pesquisas frias em plataformas, mas apenas se você trabalhar com elas com um sistema. Um programa fornece amostras físicas e respostas cara a cara. Uma indicação oferece a experiência testada de outra pessoa. Ambos ainda terminam com uma pergunta difícil: esta é uma fábrica real que posso pagar com segurança? Este guia cobre todo o caminho – usando o diretório público de expositores como um primeiro filtro gratuito, registrando os campos corretos em cada estande, verificando cada lead em 48 horas e transformando cartões de visita em um pedido piloto.
+Feiras de autopeças e referências produzem melhores leads de fornecedores do que pesquisas frias em plataformas, mas apenas se você trabalhar com elas com um sistema. Um programa fornece amostras físicas e respostas cara a cara. Uma indicação oferece a experiência testada de outra pessoa. Ambos ainda terminam com uma pergunta difícil: esta é uma fábrica real que posso pagar com segurança? Este guia cobre todo o caminho – usando o diretório público de expositores como um primeiro filtro gratuito, registrando os campos corretos em cada estande, verificando cada lead em 48 horas e transformando cartões de visita em um pedido piloto.
 
 ## Por que feiras comerciais e referências produzem leads melhores
 
@@ -64,7 +63,7 @@ Uma estrutura viável de quatro dias é assim.
 
 ### Combine sua categoria com o salão
 
-Não tente cobrir todo o show. Escolha uma ou duas famílias de produtos antes de chegar. Freios, suspensão, rodas e componentes eletrônicos ficam em seções diferentes, com diferentes expectativas de certificação. Um comprador que chega com “peças automotivas” como briefing irá coletar catálogos. Um comprador que chegar com "cilindros mestres de freio, números OE anexados" receberá cotações.
+Não tente cobrir todo o show. Escolha uma ou duas famílias de produtos antes de chegar. Freios, suspensão, rodas e componentes eletrônicos ficam em seções diferentes, com diferentes expectativas de certificação. Um comprador que chega com “peças automotivas” como briefing irá coletar catálogos. Um comprador que chegar com “cilindros mestres de freio, números OE anexados” receberá cotações.
 
 Prepare um pequeno pacote de compras antes da viagem. Inclua as referências exatas do equipamento original, a aplicação do veículo, a quantidade pretendida, o mercado de destino e os requisitos de embalagem. Um exportador pede aos compradores que enviem essa folha com antecedência para que a reunião comece na especificação e não na apresentação da empresa. As reuniões funcionam melhor quando o outro lado pode se preparar.
 
@@ -78,7 +77,7 @@ Depois de quarenta estandes, tudo parece igual. Escreva no cartão de visita no 
 | Cartão do contato nomeado | Você precisa da pessoa que cuidará do pedido, não do recepcionista do estande |
 | Price tied to a quantity | Um preço sem quantidade não é uma cotação |
 | Quantidade mínima | Decide se o fornecedor atende ao seu primeiro pedido |
-| Lead time | Revela se eles mantêm estoque ou fazem sob encomenda |
+| Prazo de entrega | Revela se eles mantêm estoque ou fazem sob encomenda |
 | Your impression | Fábrica ou comerciante, rápido ou lento, vale a pena visitar ou não |
 
 Procure ter três candidatos credíveis por parte. Envie a cada um um pedido de amostra e um pedido de orçamento formal. Observe quem responde primeiro. Um fornecedor que é lento antes do pedido raramente se torna rápido depois dele. O melhor candidato geralmente é aquele que envia uma cotação real e detalhada antes que alguém o persiga.
@@ -102,7 +101,7 @@ Certa vez, um comprador recebeu um catálogo sofisticado, um vendedor fluente em
 
 O tamanho do estande mede o orçamento, não a produção. Uma empresa comercial pode comprar uma localização privilegiada e contratar funcionários fluentes. O teste é o que acontece depois do show.
 
-Pergunte onde fica fisicamente a fábrica. Solicite um vídeo ao vivo do workshop com sua parte em jogo. Peça conhecimentos de embarque recentes. Um fabricante de componentes genuíno geralmente recebe bem uma visita à fábrica após a feira, especialmente no Delta do Rio Yangtze, onde muitos deles ficam a uma curta viagem de trem de Xangai. Um intermediário puro protela, alega confidencialidade ou oferece outro encontro no próximo ano.
+Pergunte onde fica fisicamente a fábrica. Solicite um vídeo ao vivo do oficina com sua peça em jogo. Peça conhecimentos de embarque recentes. Um fabricante de componentes genuíno geralmente recebe bem uma visita à fábrica após a feira, especialmente no Delta do Rio Yangtze, onde muitos deles ficam a uma curta viagem de trem de Xangai. Um intermediário puro protela, alega confidencialidade ou oferece outro encontro no próximo ano.
 
 Se o pedido for grande o suficiente, contrate um auditor independente como SGS, Bureau Veritas ou Intertek para confirmar capacidade, equipamentos e sistemas de qualidade. Compare o custo da auditoria com o valor do pedido, não com zero. Nosso [guia de verificação de fornecedores](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/find-reliable-auto-parts-suppliers/) aborda as verificações de documentos com mais detalhes.
 
@@ -112,11 +111,11 @@ Uma indicação de alguém que fez três pedidos ao mesmo fornecedor vale mais d
 
 ### Faça uma pergunta específica
 
-As referências falham quando a pergunta é preguiçosa. "Você conhece um bom fornecedor?" produz silêncio, porque ninguém quer recomendar a pessoa errada. Dê à rede algo restrito para trabalhar.
+As referências falham quando a pergunta é preguiçosa. “Você conhece um bom fornecedor?” produz silêncio, porque ninguém quer recomendar a pessoa errada. Dê à rede algo restrito para trabalhar.
 
 Uma pergunta melhor nomeia a categoria, a restrição e o mercado: “Quem fabrica pastilhas de freio com quantidade mínima de 500 e envia para um armazém nos EUA?” Alguém pode responder isso. Fóruns da indústria, grupos de importadores, associações comerciais e comunidades de compradores privados comercializam este tipo de informação todas as semanas. As pessoas que respondem melhor geralmente são outros compradores, não vendedores.
 
-Trate uma indicação como uma introdução calorosa, não como uma decisão finalizada. Execute as mesmas quatro verificações. Um fornecedor pode ser honesto e ainda assim estar errado quanto à sua parte, ao seu volume ou ao seu mercado de destino. A experiência do amigo lhe diz por onde começar a procurar. Isso não remove sua devida diligência.
+Trate uma indicação como uma introdução calorosa, não como uma decisão finalizada. Execute as mesmas quatro verificações. Um fornecedor pode ser honesto e ainda assim estar errado quanto à sua peça, ao seu volume ou ao seu mercado de destino. A experiência do amigo lhe diz por onde começar a procurar. Isso não remove sua devida diligência.
 
 ### Faça engenharia reversa na cadeia de suprimentos de um concorrente
 
@@ -151,24 +150,21 @@ Feiras comerciais e referências oferecem melhores pontos de partida do que uma 
 
 ## Perguntas frequentes
 
-**1. As feiras ainda valem a pena para adquirir peças de automóveis?**
-
+**1. As feiras ainda valem a pena para adquirir autopeças?**
 <details>
 <summary>Responder</summary>
 
-Sim, para construir rapidamente uma lista verificada. A Automechanika Shanghai 2025 atraiu 7.465 expositores de 44 países em 383.000 metros quadrados. Você pode inspecionar amostras físicas, avaliar a profundidade técnica e conhecer diversos fornecedores em um só lugar. Escolha uma lista restrita, não apenas um passaporte.
+Sim, para construir rapidamente uma lista restrita verificada. A Automechanika Shanghai 2025 atraiu 7.465 expositores de 44 países em 383.000 metros quadrados. Você pode inspecionar amostras físicas, avaliar a profundidade técnica e conhecer vários fornecedores em um só lugar. Escolha uma lista restrita, não apenas um passaporte.
 </details>
 
 **2. Posso usar um diretório de feiras sem comparecer?**
-
 <details>
 <summary>Responder</summary>
 
-Sim. As listas de expositores são públicas. Baixe o diretório, filtre por categoria e país e, em seguida, envie um e-mail para as empresas correspondentes com a mesma pergunta técnica que você faria em uma plataforma. Pergunte quais shows eles frequentam e o número do estande. Você pode verificar a resposta no diretório oficial – uma resposta vaga é um sinal.
+Sim. As listas de expositores são públicas. Baixe o diretório, filtre por categoria e país e, em seguida, envie um e-mail às empresas correspondentes com a mesma pergunta técnica que você faria em uma plataforma. Pergunte quais feiras eles participam e o número do estande. Você pode verificar a resposta no diretório oficial - uma resposta vaga é um sinal.
 </details>
 
 **3. O que devo gravar em cada estande?**
-
 <details>
 <summary>Responder</summary>
 
@@ -176,7 +172,6 @@ Capture seis campos: foto do produto, cartão de visita da pessoa com quem você
 </details>
 
 **4. Como faço para verificar um fornecedor que conheci em uma feira?**
-
 <details>
 <summary>Responder</summary>
 
@@ -184,35 +179,31 @@ Dentro de 24 a 48 horas, obtenha o nome legal chinês exato e o USCC de 18 dígi
 </details>
 
 **5. Um estande grande significa que um fornecedor é uma fábrica real?**
-
 <details>
 <summary>Responder</summary>
 
-Não. Um estande mostra que o expositor pagou pelo espaço e pelas mercadorias enviadas, o que é um filtro útil de baixo custo, não uma prova de propriedade. Pergunte onde fica a fábrica, solicite um vídeo do workshop ao vivo e conhecimentos de embarque recentes. Um fabricante genuíno recebe com satisfação uma visita à fábrica pós-feira; um intermediário comercial para.
+Não. Um estande mostra que o expositor pagou pelo espaço e pelas mercadorias enviadas, o que é um filtro útil de baixo custo, não uma prova de propriedade. Pergunte onde fica a fábrica, solicite um vídeo da oficina ao vivo e conhecimentos de embarque recentes. Um fabricante genuíno recebe uma visita à fábrica após a feira; um intermediário comercial fica em barracas.
 </details>
 
 **6. As referências são confiáveis ​​para encontrar fornecedores?**
-
 <details>
 <summary>Responder</summary>
 
-Muitas vezes são os melhores leads. Uma recomendação de alguém que já fez três pedidos a um fornecedor supera o selo da plataforma. Mas faça uma pergunta específica – uma categoria de peça, um MOQ e um mercado de destino – e não “você conhece um bom fornecedor”. E verifique o encaminhamento através do mesmo checklist.
+Eles geralmente são os melhores leads. Uma recomendação de alguém que já fez três pedidos a um fornecedor é melhor do que um selo de plataforma. Mas faça uma pergunta específica - uma categoria de peça, um MOQ e um mercado de destino - e não “você conhece um bom fornecedor”. E verifique a indicação por meio da mesma lista de verificação.
 </details>
 
 **7. Posso encontrar o fornecedor de um concorrente?**
-
 <details>
 <summary>Responder</summary>
 
-Nos EUA, os registros de importação são públicos. Serviços como ImportGenius, Panjiva e ImportYeti mostram qual fábrica no exterior fornece uma marca. O Reino Unido e a UE não publicam os mesmos dados ao nível das remessas. Use-o para criar uma lista restrita e, em seguida, verifique de forma independente.
+Nos EUA, os registros de importação são públicos. Serviços como ImportGenius, Panjiva e ImportYeti mostram quais fábricas no exterior fornecem uma marca. O Reino Unido e a UE não publicam os mesmos dados em nível de remessa. Use-os para criar uma lista restrita e depois verifique de forma independente.
 </details>
 
 **8. Devo fazer um pedido no show?**
-
 <details>
 <summary>Responder</summary>
 
-Geralmente não. Colete citações e amostras, obtenha respostas por escrito às suas perguntas e compare antes de se comprometer. Um fornecedor que demora a responder antes do pedido raramente acelera depois. Envie amostras para casa por correio e avalie-as de acordo com suas especificações antes de um pedido piloto.
+Normalmente não. Colete cotações e amostras, obtenha respostas por escrito às suas perguntas e compare antes de se comprometer. Um fornecedor que demora a responder antes do pedido raramente acelera depois. Envie amostras para casa por correio e avalie-as de acordo com suas especificações antes de um pedido piloto.
 </details>
 
 ## Recursos relacionados
@@ -243,7 +234,7 @@ Geralmente não. Colete citações e amostras, obtenha respostas por escrito às
 - [Comparação de canais de fornecimento de peças automotivas na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-sourcing-channels/) — Alibaba, 1688, shows e mercados.
 - [Fornecimento de peças automotivas no Alibaba e 1688](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/sourcing-auto-parts-alibaba-1688/) - dicas práticas de plataforma.
 - [Diferenças entre fábrica, comerciante, distribuidor e atacadista](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/) — qual tipo de fornecedor se adapta ao seu pedido.
-- [Visite os mercados e fábricas de peças de automóveis na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) — planeje uma viagem pessoalmente.
+- [Visite os mercados e fábricas de autopeças na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) — planeje uma viagem pessoalmente.
 - [Riscos comuns de fornecimento e como um agente ajuda](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/) — evite fraudes e remessas ruins.
 - [Guia do mercado atacadista de peças automotivas na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-wholesale-markets-guide/) - escolha o mercado certo.
 - [MOQ de peças automotivas, prazos de entrega e preços](https://pepveri.com/pt/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/) - volume e preço.

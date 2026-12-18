@@ -9,8 +9,8 @@ categories:
         title: "Fundamentos del abastecimiento de autopartes en China"
         desc: "Empiece aquí si es nuevo en la importación de autopartes desde China: cómo funcionan los clústeres industriales, cómo es el flujo de abastecimiento y el vocabulario que usan los compradores."
       pt:
-        title: "Fundamentos do sourcing de autopeças na China"
-        desc: "Comece aqui se você é novo na importação de autopeças da China: como funcionam os clusters industriais, como é o fluxo de sourcing e o vocabulário que os compradores usam."
+        title: "Fundamentos do fornecimento de autopeças na China"
+        desc: "Comece aqui se você é novo na importação de autopeças da China: como funcionam os clusters industriais, como é o fluxo de fornecimento e o vocabulário que os compradores usam."
       de:
         title: "Grundlagen der Autoteile-Beschaffung in China"
         desc: "Hier starten, wenn Sie neu im Import von Autoteilen aus China sind: wie die Industriecluster funktionieren, wie der Beschaffungsprozess abläuft und welche Begriffe Einkäufer täglich nutzen."
@@ -31,8 +31,8 @@ categories:
         title: "Decisiones de abastecimiento"
         desc: "Las decisiones que separan un pedido fluido de uno costoso: de qué canal comprar, cómo auditar una fábrica, cuándo conviene personalizar y cómo se forma realmente el costo landed."
       pt:
-        title: "Decisões de sourcing"
-        desc: "As decisões que separam um pedido tranquilo de um caro: de qual canal comprar, como auditar uma fábrica, quando a personalização compensa e como o custo landed realmente se forma."
+        title: "Decisões de fornecimento"
+        desc: "As decisões que separam um pedido tranquilo de um caro: de qual canal comprar, como auditar uma fábrica, quando a personalização compensa e como o custo final de importação realmente se forma."
       de:
         title: "Beschaffungsentscheidungen"
         desc: "Die Entscheidungen, die eine reibungslose Bestellung von einer teuren trennen: welcher Kanal, wie eine Fabrik geprüft wird, wann Anpassung sich lohnt und wie Landed Costs wirklich entstehen."
@@ -62,8 +62,8 @@ categories:
         title: "Servicios de abastecimiento"
         desc: "Cómo trabaja realmente un socio de abastecimiento: qué gestionamos por usted, cómo son el proceso y la cotización, y los requisitos de importación por país de destino."
       pt:
-        title: "Serviços de sourcing"
-        desc: "Como um parceiro de sourcing realmente trabalha: o que cuidamos por você, como são o processo e a cotação, e os requisitos de importação por país de destino."
+        title: "Serviços de fornecimento"
+        desc: "Como um parceiro de fornecimento realmente trabalha: o que cuidamos por você, como são o processo e a cotação, e os requisitos de importação por país de destino."
       de:
         title: "Beschaffungsleistungen"
         desc: "Wie ein Beschaffungspartner wirklich arbeitet: was wir für Sie übernehmen, wie Prozess und Angebot aussehen und welche Importanforderungen je Zielland gelten."

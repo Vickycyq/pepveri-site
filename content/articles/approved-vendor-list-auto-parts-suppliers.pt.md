@@ -1,7 +1,6 @@
 ---
-title: "Classificação e gerenciamento de fornecedores de peças automotivas após auditoria: estratégia de lista de fornecedores aprovada"
-description: "Transforme uma auditoria aprovada em controle contínuo. Crie uma lista de fornecedores aprovados, avalie fornecedores, defina gatilhos de KPI, execute loops CAPA e mantenha uma fonte de backup aquecida."
-lead: "Transforme uma auditoria aprovada em controle contínuo. Crie uma lista de fornecedores aprovados, avalie fornecedores, defina gatilhos de KPI, execute loops CAPA e mantenha uma fonte de backup aquecida."
+title: "Lista de Fornecedores Aprovados"
+lead: "Aprovar um fornecedor é só o começo. Veja como manter a lista confiável mês após mês."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Considerações sobre fornecimento"
@@ -36,7 +35,7 @@ Um importador alemão auditou uma fábrica de peças de suspensão. As amostras 
 
 Uma auditoria é uma fotografia. Mostra ao fornecedor em um dia, em preparação, os documentos que ele escolheu para lhe mostrar. Os negócios continuam depois que você volta para casa. Mudança de pessoal. As máquinas são substituídas. Um cliente maior segue a linha que você estava usando.
 
-A maioria dos guias de sourcing para na auditoria. Eles orientam você durante a visita, a verificação do certificado e a aprovação da amostra e, em seguida, deixam você com um fornecedor aprovado uma vez. É aí que começa uma lista de fornecedores aprovados. É a diferença entre qualificar uma fábrica e gerenciá-la.
+A maioria dos guias de fornecimento para na auditoria. Eles orientam você durante a visita, a verificação do certificado e a aprovação da amostra e, em seguida, deixam você com um fornecedor aprovado uma vez. É aí que começa uma lista de fornecedores aprovados. É a diferença entre qualificar uma fábrica e gerenciá-la.
 
 Os compradores muitas vezes tratam a qualificação como um evento binário. O fornecedor passou, então o fornecedor é bom. Essa suposição é onde começam os problemas de abastecimento. Uma fábrica que produziu peças excelentes em março pode fabricar peças de baixa qualidade em setembro se ninguém estiver observando as medições.
 
@@ -116,7 +115,7 @@ Quando um fornecedor falha, a resposta geralmente é uma cadeia de e-mails. Algu
 
 1. **Descreva o defeito.** Peça, lote, quantidade, fotos e o requisito exato em que falhou.
 2. **Contenha-o.** Pergunte o que o fornecedor fez para impedir que peças ruins saíssem de sua fábrica.
-3. **Encontre a causa raiz.** Não é "erro do operador". Pergunte qual processo permitiu que o erro se tornasse um defeito.
+3. **Encontre a causa raiz.** Não é “erro do operador”. Pergunte qual processo permitiu que o erro se tornasse um defeito.
 4. **Aplique uma correção permanente.** Uma mudança de processo ou ferramenta, não apenas uma nota de retreinamento.
 5. **Atribua um proprietário e uma data.** Um nome e um prazo, não um departamento.
 6. **Verifique o resultado.** Inspecione os próximos dois lotes em relação ao mesmo requisito.
@@ -142,7 +141,7 @@ Mantenha os registros. Um arquivo mostrando doze meses de pontuações é útil 
 
 Todo fornecedor tem um trimestre ruim. Uma fábrica fica lotada com um cliente maior, perde um operador-chave ou apresenta uma falha nas ferramentas. A fonte única economiza esforço até o dia em que termina.
 
-Nomeie um backup para cada parte crítica. Dê ao backup trabalho suficiente para manter a linha atualizada e o desenho familiar. Pequenas encomendas recorrentes, mesmo algumas centenas de peças por trimestre, são mais baratas do que uma qualificação de emergência durante uma paralisação.
+Nomeie um backup para cada peça crítica. Dê ao backup trabalho suficiente para manter a linha atualizada e o desenho familiar. Pequenas encomendas recorrentes, mesmo algumas centenas de peças por trimestre, são mais baratas do que uma qualificação de emergência durante uma paralisação.
 
 O fornecedor principal deve saber que existe um backup. Esse conhecimento melhora a atenção sem dizer uma palavra. O backup deve saber que está em segundo lugar, portanto não espera o volume principal. O enquadramento honesto mantém ambos os relacionamentos estáveis.
 
@@ -161,84 +160,66 @@ Um comprador holandês retirou uma fábrica da lista após dois defeitos escapad
 ## Perguntas frequentes
 
 **1. O que é uma lista de fornecedores aprovados?**
-
 <details>
 <summary>Responder</summary>
 
-É um registro classificado de fornecedores dos quais você se qualificou para comprar. Uma boa lista de fornecedores aprovados não é uma lista simples. Classifica cada fornecedor por desempenho e define limites de pedidos, datas de revisão e condições para permanência na lista. Transforma uma auditoria única em controle contínuo.
-
+É um registro classificado de fornecedores dos quais você está qualificado para comprar. Uma boa lista de fornecedores aprovados não é uma lista simples. Ela classifica cada fornecedor por desempenho e define limites de pedidos, datas de revisão e condições para permanecer na lista. Ela transforma uma auditoria única em controle contínuo.
 </details>
 
 **2. Quando um fornecedor deve ser adicionado a uma lista de fornecedores aprovados?**
-
 <details>
 <summary>Responder</summary>
 
-Após os documentos, uma amostra paga, um lote de teste e uma verificação de capacidade são aprovados. Uma auditoria por si só não é suficiente. Registre o escopo para o qual eles foram aprovados, pois um fornecedor qualificado para suportes pode não ser qualificado para peças de segurança.
-
+Depois que os documentos, uma amostra paga, um lote experimental e uma verificação de capacidade forem aprovados. Uma auditoria por si só não é suficiente. Registre o escopo para o qual foram aprovados, porque um fornecedor qualificado para suportes pode não ser qualificado para peças de segurança.
 </details>
 
 **3. O que um scorecard de fornecedor de autopeças deve medir?**
-
 <details>
 <summary>Responder</summary>
 
-Qualidade, entrega, custo, capacidade de resposta, conformidade e capacidade. Qualidade geralmente significa PPM ou taxa de retorno; entrega significa pontualidade completa. Dê um peso a cada categoria, extraia números de registros reais e pontue no mesmo cronograma todos os meses.
-
+Qualidade, entrega, custo, capacidade de resposta, conformidade e capacidade. Qualidade geralmente significa PPM ou taxa de devolução; entrega significa pontualidade total. Dê um peso a cada categoria, extraia números de registros reais e pontue no mesmo cronograma todos os meses.
 </details>
 
 **4. Quais limites de KPI os importadores devem definir?**
-
 <details>
 <summary>Responder</summary>
 
 Trate os números como guias, não como regras. Muitos compradores observam o PPM, a entrega no prazo acima de um nível definido e uma pontuação composta que aciona a revisão quando cai. Defina seus próprios números de sua categoria e histórico e escreva os pontos de gatilho no contrato do fornecedor.
-
 </details>
 
 **5. Com que frequência devo avaliar o desempenho do fornecedor?**
-
 <details>
 <summary>Responder</summary>
 
-Colete dados mensalmente e faça uma revisão formal trimestralmente. Audite novamente anualmente ou logo após um defeito grave. Um fornecedor que só recebe notícias suas quando algo quebra não irá melhorar por conta própria.
-
+Colete dados mensalmente e faça uma revisão formal trimestralmente. Audite novamente anualmente ou logo após um defeito grave. Um fornecedor que só recebe notícias suas quando algo quebra não melhorará por conta própria.
 </details>
 
 **6. O que é um relatório CAPA ou 8D?**
-
 <details>
 <summary>Responder</summary>
 
-Ação corretiva e preventiva. Após um defeito, o fornecedor documenta o problema, a causa raiz, a contenção, a solução permanente, o proprietário e a data. O loop fecha somente quando você verifica se a correção funcionou em lotes posteriores. Um relatório por si só não o encerra.
-
+Ação corretiva e preventiva. Após um defeito, o fornecedor documenta o problema, a causa raiz, a contenção, a solução permanente, o proprietário e a data. O ciclo só se fecha quando você verifica se a correção funcionou nos lotes posteriores. Um relatório por si só não o fecha.
 </details>
 
 **7. Por que preciso de uma segunda fonte para a mesma peça?**
-
 <details>
 <summary>Responder</summary>
 
-Todo fornecedor tem um trimestre ruim. Um backup nomeado protege você de uma fábrica que fica lotada com um cliente maior, perde um operador principal ou apresenta uma falha nas ferramentas. Mantenha o backup aquecido com pedidos pequenos para que a linha e o desenho permaneçam atualizados.
-
+Todo fornecedor tem um trimestre ruim. Um backup nomeado protege você de uma fábrica que fica lotada com um cliente maior, perde um operador principal ou tem uma falha de ferramenta. Mantenha o backup aquecido com pedidos pequenos para que sua linha e seu desenho permaneçam atualizados.
 </details>
 
 **8. O que deve desencadear um rebaixamento de fornecedor?**
-
 <details>
 <summary>Responder</summary>
 
-Erros repetidos após um aviso documentado, um defeito que chega ao seu cliente, um certificado que caduca ou uma mudança não aprovada de subcontratado. Dê uma janela de melhoria clara. Mova os novos pedidos para uma nota mais alta enquanto eles são corrigidos.
-
+Falha repetida após um aviso documentado, um defeito que chega ao seu cliente, um certificado caducado ou uma mudança não aprovada de subcontratado. Forneça uma janela de melhoria clara. Mova os novos pedidos para um nível mais alto enquanto eles são corrigidos.
 </details>
 
 **9. Como faço para remover um fornecedor sem interromper o fornecimento?**
-
 <details>
 <summary>Responder</summary>
 
-Qualifique primeiro a alternativa e depois mude o volume em etapas, em vez de tudo de uma vez. Mantenha o fornecedor de saída ativo até que a substituição passe no primeiro lote. Documente o motivo. Uma saída limpa protege tanto o seu fornecimento quanto a sua vantagem com os fornecedores restantes.
-
+Qualifique a alternativa primeiro e depois mude o volume em etapas, em vez de tudo de uma vez. Mantenha o fornecedor de saída ativo até que a substituição passe no primeiro lote. Documente o motivo. Uma saída limpa protege seu fornecimento e sua influência com os fornecedores restantes.
 </details>
 
 ## Recursos relacionados
@@ -254,7 +235,7 @@ Qualifique primeiro a alternativa e depois mude o volume em etapas, em vez de tu
 
 - [Auditoria Virtual de Fábrica para Autopeças](https://pepveri.com/pt/resources/sourcing-considerations/supplier-verification-factory-audit/virtual-factory-audit-auto-parts/) — a verificação que vem antes da lista.
 - [Auditoria de capacidade da fábrica de peças automotivas](https://pepveri.com/pt/resources/sourcing-considerations/supplier-verification-factory-audit/factory-capacity-audit-auto-parts/) — estabeleça a linha de base de capacidade para seu scorecard.
-- [Como visitar os mercados e fábricas de peças de automóveis na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) — inclui o plano de integração em quatro etapas.
+- [Como visitar os mercados e fábricas de autopeças na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) — inclui o plano de integração em quatro etapas.
 - [Como verificar fornecedores chineses de peças automotivas antes de pedidos em massa](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) — o documento é verificado após a aprovação.
 - [Fornecimento de peças automotivas pós-venda: níveis e erros de qualidade](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/) — alinhe a classificação do fornecedor com a classificação da peça.
 

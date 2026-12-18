@@ -1,9 +1,9 @@
 ---
-title: "Custo, condições e pagamento"
+title: "Incoterms, Custo Final e Pagamento"
+lead: "FOB, CIF, custo de importação e condições de pagamento explicados com exemplos para compradores de autopeças."
 layout: "hub"
 cat: "sourcing-considerations"
 accent: "pagamento"
-lead: "Como o custo landed é formado, qual Incoterm protege você e quais estruturas de pagamento limitam a exposição."
 url: "/pt/resources/sourcing-considerations/incoterms-landed-cost-payment/"
 weight: 8
 ---

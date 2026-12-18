@@ -1,7 +1,6 @@
 ---
-title: "Como visitar os mercados e fábricas de peças de automóveis na China para compras pessoais"
-description: "Um guia de 2026 para visitar os mercados e fábricas de peças automotivas na China. Regras de visto, um cronograma da Feira de Cantão, uma auditoria de fábrica de 30 minutos e os sinais de alerta que significam ir embora."
-lead: "Um guia de 2026 para visitar os mercados e fábricas de peças automotivas na China. Regras de visto, um cronograma da Feira de Cantão, uma auditoria de fábrica de 30 minutos e os sinais de alerta que significam ir embora."
+title: "Como Visitar Fábricas de Autopeças na China"
+lead: "Uma visita bem planejada responde em dois dias o que meses de e-mails não respondem. Veja como preparar a sua."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Noções básicas de fornecimento de peças automotivas na China"
@@ -10,13 +9,13 @@ weight: 130
 date: "2026-12-11"
 draft: false
 faqs:
-  - q: "Posso visitar a China para adquirir peças de automóveis sem visto?"
+  - q: "Posso visitar a China para adquirir autopeças sem visto?"
     a: "Cidadãos de 57 países podem usar a política de trânsito sem visto de 240 horas. Você deve viajar para um terceiro país ou região e entrar por um dos 65 portos em 24 províncias. Visitas de negócios são permitidas, mas trabalho, estudo e jornalismo ainda precisam de visto."
   - q: "Quanto tempo dura a estadia de 240 horas sem visto?"
     a: "Dez dias. O relógio começa às 00:00 do dia seguinte à sua entrada, e não no momento em que você pousa. Reserve sua passagem para um terceiro país dentro dessa janela e confirme as regras antes de voar."
   - q: "Preciso de uma carta-convite para um visto de negócios na China?"
     a: "Para um visto M, sim. Você pode obter um através do sistema de compradores da Canton Fair ou de um parceiro comercial chinês. Inscreva-se quatro a oito semanas antes da sua viagem. Um crachá de comprador não é um visto."
-  - q: "Qual é a melhor época para visitar peças de automóveis?"
+  - q: "Qual é a melhor época para visitar autopeças?"
     a: "A sessão de outono da Feira de Cantão acontece de 15 de outubro a 4 de novembro de 2026. Peças automotivas e veículos estão na fase um, de 15 a 19 de outubro. Os hotéis perto de Pazhou lotam cedo, então reserve com antecedência."
   - q: "Como posso saber se um fornecedor é uma fábrica real e não um comerciante?"
     a: "Verifique o escopo da licença comercial para fabricação, verifique o certificado IATF 16949 no site do órgão emissor e execute um teste de rastreabilidade: escolha uma peça acabada e peça que retirem o registro do lote no local."
@@ -28,7 +27,7 @@ faqs:
     a: "Sim, mas ajuste o plano. As bancas do mercado são adequadas para pequenos lotes mistos. A maioria das fábricas quer volume. Para pedidos pequenos, use o mercado para encontrar peças em estoque e, em seguida, crie um pedido experimental antes de falar sobre ferramentas."
 ---
 
-Planejando visitar os mercados e fábricas de peças de automóveis na China para obter compras pessoalmente? Isso muda o jogo. Você para de confiar nas fotos. Você toca a peça, vê a linha e olha o fornecedor nos olhos. Mas uma má viagem de abastecimento à China desperdiça uma semana e muito dinheiro. Este guia mostra como planejar toda a visita – desde o visto no passaporte até a auditoria de 30 minutos na loja.
+Planejando visitar os mercados e fábricas de autopeças na China para obter compras pessoalmente? Isso muda o jogo. Você para de confiar nas fotos. Você toca a peça, vê a linha e olha o fornecedor nos olhos. Mas uma má viagem de abastecimento à China desperdiça uma semana e muito dinheiro. Este guia mostra como planejar toda a visita – desde o visto no passaporte até a auditoria de 30 minutos na loja.
 
 ## Visa First: as regras de 2026 que mudam a viagem
 
@@ -51,7 +50,7 @@ As regras do visto mudam. Confirme a lista atual com a Administração Nacional 
 
 ### Quando você ainda precisa de um visto M e uma carta convite
 
-Se você não for de um país elegível ou se sua rota não incluir um terceiro país, você precisará de um visto M para negócios. O visto M cobre atividades comerciais e comerciais – sourcing, negociação, encontro com fornecedores.
+Se você não for de um país elegível ou se sua rota não incluir um terceiro país, você precisará de um visto M para negócios. O visto M cobre atividades comerciais e comerciais – fornecimento, negociação, encontro com fornecedores.
 
 A carta-convite é o documento chave. Você pode obter um através do sistema de registro de compradores da Canton Fair ou de um parceiro comercial ou fornecedor chinês. Inscreva-se quatro a oito semanas antes da sua viagem. Um crachá de comprador ou um registro de exposição não é um visto. Isso só faz você passar pela porta da feira.
 
@@ -59,7 +58,7 @@ Um comprador presumiu que seu registro justo era suficiente e apareceu no consul
 
 ## Construa a viagem em torno de um objetivo, não de uma cidade
 
-Um erro comum quando você visita a China é planejar por cidade. "Vou para Guangzhou e depois para Shenzhen." Esse é um caminho, não um objetivo. Boas viagens de sourcing presenciais começam com uma pergunta: preciso de amplitude ou profundidade?
+Um erro comum quando você visita a China é planejar por cidade. “Vou para Guangzhou e depois para Shenzhen.” Esse é um caminho, não um objetivo. Boas viagens de fornecimento presenciais começam com uma pergunta: preciso de amplitude ou profundidade?
 
 ### Viagem ao mercado vs viagem à fábrica: dois trabalhos diferentes
 
@@ -85,7 +84,7 @@ Reserve com antecedência. Os hotéis perto de Pazhou ficam lotados e os preços
 
 Um comprador chegou no primeiro dia sem compromissos e com uma pilha de cartões de visita. Ele passou três horas esperando nas cabines. Um comprador que agendou dez reuniões com antecedência fechou dois fornecedores ao mesmo tempo. A feira recompensa a preparação, não a esperança.
 
-Se quiser visitar as fábricas depois da feira, acrescente dois ou três dias. A maioria dos fornecedores irá recebê-lo na fábrica assim que o estande fechar. É aí que começa a verdadeira conversa sobre sourcing na China.
+Se quiser visitar as fábricas depois da feira, acrescente dois ou três dias. A maioria dos fornecedores irá recebê-lo na fábrica assim que o estande fechar. É aí que começa a verdadeira conversa sobre fornecimento na China.
 
 ## Trabalhando nos mercados: o que fazer no pregão
 
@@ -99,7 +98,7 @@ Em uma barraca de peças desmontadas, o vendedor pode não ter o número na etiq
 
 ### Pergunte o preço em níveis
 
-Nunca faça a primeira citação. Os preços dentro de um edifício podem variar de 20% a 40%. Faça a mesma pergunta em três barracas: "Qual é o preço de 50, 100 e 500 peças?" Escreva as respostas.
+Nunca faça a primeira cotação. Os preços dentro de um edifício podem variar de 20% a 40%. Faça a mesma pergunta em três barracas: “Qual é o preço de 50, 100 e 500 peças?” Escreva as respostas.
 
 As camadas dizem mais do que o número. Uma barraca que mantém estoque reduzirá o preço à medida que o volume aumentar. Um trader sem ações lhe dará um número fixo. A forma da resposta indica com quem você está lidando.
 
@@ -126,7 +125,7 @@ Um comprador realizou o teste de rastreamento em uma fábrica de freios em Zheji
 Peça dados, não adjetivos. Três números são mais importantes:
 
 - **Cpk acima de 1,33.** Este índice de capacidade do processo indica que um processo permanece dentro da tolerância. Abaixo de 1,33, a variação está consumindo sua margem.
-- **Inspeção do primeiro artigo (FAI).** Solicite o relatório de sua parte, não uma amostra genérica. Mostra as dimensões medidas da primeira peça boa.
+- **Inspeção do primeiro artigo (FAI).** Solicite o relatório de sua peça, não uma amostra genérica. Mostra as dimensões medidas da primeira peça boa.
 - **IATF 16949 ou ISO 9001.** Verifique o número do certificado no site do órgão emissor. Um certificado falso ou emprestado leva alguns minutos para ser detectado.
 
 Adicione o plano de controle e os gráficos SPC. Um fornecedor que mantém registros por hora está executando um processo. Aquele que mantém uma pasta de folhetos está administrando um escritório de vendas. Nosso [guia de verificação de fornecedores](https://pepveri.com/pt/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/) cobre a documentação que você deve solicitar antes de voar.
@@ -135,9 +134,9 @@ Adicione o plano de controle e os gráficos SPC. Um fornecedor que mantém regis
 
 Alguns sinais dizem para você parar para visitar a fábrica. Pode-se ter uma explicação inofensiva. Dois juntos geralmente significam que você não está conversando com um fabricante.
 
-| Bandera vermelha | o que você pode significar | o que fazer |
+| Bandeira vermelha | o que você pode significar | o que fazer |
 |---|---|---|
-| Precio 30% por baixo do mercado, sem desglose de custos | Cotização de cebo ou material de qualidade inferior. | Solicite as especificações do material por escrito. |
+| Preço 30% por baixo do mercado, sem desglose de custos | Cotização de cebo ou material de qualidade inferior. | Solicite as especificações do material por escrito. |
 | Sem direção de fábrica, apenas um escritório comercial | Intermediário feito pelo criador | Solicite um vídeo ao vivo do mais alto |
 | A direção do certificado difere da planta. | Certificado de empresa prestada ou hermana | Verifique no local do emissor do organismo |
 | Não é possível fornecer um número de lote ou calor | Sem trazabilidade real | Detenerse antes das demonstrações |
@@ -153,7 +152,7 @@ Afastar-se de um fornecedor parece lento. É mais rápido que um contêiner de l
 Sua visita à fábrica na China não é a linha de chegada. É o estágio dois de quatro. Trate um novo fornecedor como um processo, não como um evento.
 
 - **Etapa 1 — Documentos.** Verifique a licença, certificados, lista de clientes e plano de controle. Não faça nenhum pedido.
-- **Etapa 2 — Amostras.** Pague por uma pequena amostra e envie-a para um laboratório terceirizado para os principais testes.
+- **Etapa 2 — Amostras.** Pague por uma pequena amostra e envie-a para um laboratório independente para os principais testes.
 - **Etapa 3 — Pedido experimental.** Solicite uma quantia que você pode perder. Inspecione o primeiro lote completamente.
 - **Etapa 4 — Produção.** Passe para verificações de rotina e auditorias periódicas.
 
@@ -167,7 +166,7 @@ Voar para buscar pessoalmente nem sempre é a resposta. Conheça os limites ante
 
 - **Custa dinheiro de verdade.** Voos, hotéis e um intérprete podem custar milhares antes de você comprar uma peça. Para um pequeno teste, uma videochamada e uma amostra paga podem ser suficientes.
 - **Você vê um turno, um dia.** Um piso limpo na terça-feira não é prova de hábitos de limpeza no sábado à noite.
-- **O idioma ainda atrapalha.** Traga um intérprete que conheça as partes, não apenas a conversa. A diferença entre uma bomba d'água e uma carcaça de bomba d'água é importante.
+- **O idioma ainda atrapalha.** Traga um intérprete que conheça as partes, não apenas a conversa. A diferença entre uma bomba d’água e uma carcaça de bomba d’água é importante.
 - **As melhores fábricas podem dizer não.** Grandes fábricas OEM geralmente ignoram os pequenos compradores. Uma visita não altera o seu plano de capacidade.
 - **O acompanhamento é mais importante do que a viagem.** Os contactos que faz não valem nada a não ser que envie a amostra, a especificação e a encomenda no prazo de uma semana.
 
@@ -175,8 +174,7 @@ Um comprador passou nove dias visitando fábricas na China, preencheu um caderno
 
 ## Perguntas frequentes
 
-**1. Posso visitar a China para adquirir peças de automóveis sem visto?**
-
+**1. Posso visitar a China para adquirir autopeças sem visto?**
 <details>
 <summary>Responder</summary>
 
@@ -184,7 +182,6 @@ Cidadãos de 57 países podem usar a política de trânsito sem visto de 240 hor
 </details>
 
 **2. Quanto tempo dura a estadia de 240 horas sem visto?**
-
 <details>
 <summary>Responder</summary>
 
@@ -192,15 +189,13 @@ Dez dias. O relógio começa às 00:00 do dia seguinte à sua entrada, e não no
 </details>
 
 **3. Preciso de uma carta-convite para um visto de negócios na China?**
-
 <details>
 <summary>Responder</summary>
 
 Para um visto M, sim. Você pode obter um através do sistema de compradores da Canton Fair ou de um parceiro comercial chinês. Inscreva-se quatro a oito semanas antes da sua viagem. Um crachá de comprador não é um visto.
 </details>
 
-**4. Qual é a melhor época para visitar peças de automóveis?**
-
+**4. Qual é a melhor época para visitar autopeças?**
 <details>
 <summary>Responder</summary>
 
@@ -208,7 +203,6 @@ A sessão de outono da Feira de Cantão acontece de 15 de outubro a 4 de novembr
 </details>
 
 **5. Como posso saber se um fornecedor é uma fábrica real e não um comerciante?**
-
 <details>
 <summary>Responder</summary>
 
@@ -216,7 +210,6 @@ Verifique o escopo da licença comercial para fabricação, verifique o certific
 </details>
 
 **6. O que devo verificar em uma visita à fábrica de 30 minutos?**
-
 <details>
 <summary>Responder</summary>
 
@@ -224,7 +217,6 @@ Cinco coisas: combinar o endereço do certificado com o local, verificar as etiq
 </details>
 
 **7. O que é Cpk e por que isso é importante?**
-
 <details>
 <summary>Responder</summary>
 
@@ -232,7 +224,6 @@ Cpk mede se um processo permanece dentro da tolerância. Um valor acima de 1,33 
 </details>
 
 **8. Posso adquirir pessoalmente se encomendar pequenas quantidades?**
-
 <details>
 <summary>Responder</summary>
 
@@ -250,7 +241,7 @@ Sim, mas ajuste o plano. As bancas do mercado são adequadas para pequenos lotes
 - [Encontre fábricas confiáveis ​​de compostos de fibra de carbono na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/carbon-fiber-composite-factories-china/) — classifique os fornecedores de carbono antes de fazer uma lista restrita.
 - [Por que trabalhar com um agente de fornecimento de peças automotivas na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) — valor, taxas e peças EV.
 - [Verifique os fornecedores de peças automotivas antes dos pedidos em grandes quantidades](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) — a lista de verificação profunda de due diligence.
-- [Feiras e referências de peças de automóveis](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/auto-parts-trade-shows-referrals/) — fornecedores verificados na China.
+- [Feiras e referências de autopeças](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/auto-parts-trade-shows-referrals/) — fornecedores verificados na China.
 - [Fornecimento de peças automotivas no Alibaba e 1688](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/sourcing-auto-parts-alibaba-1688/) - dicas práticas para compradores de reposição.
 - [Comparação de canais de fornecimento de peças automotivas na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-sourcing-channels/) — Alibaba, 1688, shows e mercados.
 - [Diferenças entre fábrica, comerciante, distribuidor e atacadista](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/) — qual tipo de fornecedor se adapta ao seu pedido.
@@ -265,7 +256,7 @@ Sim, mas ajuste o plano. As bancas do mercado são adequadas para pequenos lotes
 - [Guia do mercado atacadista de peças automotivas na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-wholesale-markets-guide/) - escolha primeiro o mercado certo.
 - [Mercado atacadista de peças automotivas em Guangzhou](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangzhou-wholesale-auto-parts-markets/) — uma rota de compra de três dias.
 - [Centros de peças automotivas de Guangdong](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangdong-auto-parts-hubs/) — Guangzhou, Foshan e Shenzhen.
-- [Cluster de pós-venda de Wenzhou e Rui'an](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) — peças de desgaste em grande escala.
+- [Cluster de pós-venda de Wenzhou e Rui’an](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) — peças de desgaste em grande escala.
 - [Painéis de carroceria e peças de colisão de Changzhou](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/changzhou-auto-parts-hub/) - peças de carroceria de qualidade OEM.
 - [Fornecimento de moldes Ningbo & Yuyao](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/ningbo-yuyao-mold-sourcing/) - a rota de ferramentas.
 - [Cluster de peças automotivas de Taizhou](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/taizhou-auto-parts-cluster/) — motores e motocicletas.

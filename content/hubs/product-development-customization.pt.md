@@ -1,9 +1,9 @@
 ---
-title: "Personalização de produto"
+title: "Desenvolvimento e Personalização de Peças"
+lead: "Do desenho ao PPAP: molde, amostra, piloto e marca própria para autopeças personalizadas na China."
 layout: "hub"
 cat: "sourcing-considerations"
 accent: "Personalização"
-lead: "Marca própria, embalagem e desenvolvimento OEM: o que é realista em cada volume e onde ficam os custos ocultos."
 url: "/pt/resources/sourcing-considerations/product-development-customization/"
 weight: 6
 ---

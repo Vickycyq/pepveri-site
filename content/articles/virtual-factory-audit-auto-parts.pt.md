@@ -1,7 +1,6 @@
 ---
-title: "Auditoria virtual de fábrica para peças automotivas: o que verificar sem visitar a China"
-description: "Audite um fornecedor de peças automotivas sem voar para a China. Um script de caminhada ao vivo, verificações cruzadas de documentos, sinais de alerta e quando adicionar um inspetor terceirizado."
-lead: "Audite um fornecedor de peças automotivas sem voar para a China. Um script de caminhada ao vivo, verificações cruzadas de documentos, sinais de alerta e quando adicionar um inspetor terceirizado."
+title: "Auditoria Virtual de Fábrica de Autopeças"
+lead: "Nem toda auditoria exige viagem. Saiba o que uma inspeção por vídeo consegue — e o que ela não consegue — provar."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Considerações sobre fornecimento"
@@ -27,7 +26,7 @@ faqs:
   - q: "Quais documentos devo verificar durante uma videochamada?"
     a: "A licença comercial e seu código de 18 dígitos, o escopo de qualquer certificado IATF 16949 ou ISO, um certificado de material recente e o nome do beneficiário do banco. Cada um deve corresponder ao nome e ao site que você está vendo na câmera."
   - q: "Quais são os sinais de alerta em uma auditoria de fábrica virtual?"
-    a: "“Recusar uma chamada ao vivo, o sinal cai em momentos importantes, mostrando apenas peças acabadas, uma placa que não corresponde à licença, uma cotação que não se ajusta ao tamanho da planta e amostras que chegam de um endereço diferente."
+    a: "Recusar uma chamada ao vivo, o sinal cai em momentos importantes, mostrando apenas peças acabadas, uma placa que não corresponde à licença, uma cotação que não se ajusta ao tamanho da planta e amostras que chegam de um endereço diferente."
 ---
 
 Um comprador na Polónia precisava de qualificar um fornecedor de peças de travões. Os voos eram caros e seu visto estava pendente. O fornecedor enviou um vídeo polido e amostras perfeitas. Ele pulou a chamada ao vivo. A primeira produção veio de uma oficina menor e mais barata, e o ajuste estava um milímetro errado. Uma caminhada ao vivo de dez minutos teria descoberto.
@@ -63,10 +62,10 @@ Uma chamada ao vivo tem um custo para o fornecedor. Eles devem estar na fábrica
 Peça pequenas surpresas durante a caminhada. A reação importa mais do que a resposta.
 
 - “Volte para a loja de matéria-prima e abra um saco de lote.”
-- "Pergunte a um operador qual peça ele está executando e mostre-me a ordem de serviço."
-- "Segure o telefone contra a placa da parede e a licença de uma só vez."
-- "Pare na bancada de inspeção e mostre-me o primeiro relatório de hoje."
-- "Caminhe até a área de carregamento. O que está embalado para envio agora?"
+- “Pergunte a um operador qual peça ele está executando e mostre-me a ordem de serviço.”
+- “Segure o telefone contra a placa da parede e a licença de uma só vez.”
+- “Pare na bancada de inspeção e mostre-me o primeiro relatório de hoje.”
+- “Caminhe até a área de carregamento. O que está embalado para envio agora?”
 
 Um fornecedor que administra uma linha real lida com isso facilmente. Quem pede uma oficina emprestada começa a dar desculpas. Um comprador em Guangdong pediu a uma “fábrica” que mostrasse a máquina que fez a sua amostra. A ligação terminou. Dois dias depois, o mesmo vendedor citou-o com um nome de empresa diferente.
 
@@ -77,7 +76,7 @@ Um tour de vídeo aleatório é uma perda de tempo. Execute uma agenda fixa e co
 | Tempo | Segmento | O que confirmar |
 |---|---|---|
 | 0-5 minutos | Introdução e identidade | Licença de câmera, nome coincidente com contato |
-| 5 a 15 minutos | almacén de materia prima | Grados, etiquetas de lotes, condições de armazenamento. |
+| 5 a 15 minutos | armazém de materia prima | Grados, etiquetas de lotes, condições de armazenamento. |
 | 15 a 30 minutos | Linha de montagem | Máquinas em funcionamento, placas de identificação, ordens de trabalho. |
 | 30 a 40 minutos | Trabalho em progresso | Peças em etapas, não apenas produtos terminados. |
 | 40-50 minutos | Inspeção e laboratório | Medidores, etiquetas de calibração, configurações de testes, registros |
@@ -96,7 +95,7 @@ Um vídeo e um documento significam mais juntos do que separados. O truque é fa
 
 Comece com a licença comercial. Peça o Código Único de Crédito Social de 18 dígitos e confira no cadastro nacional. Confirme se o nome da empresa corresponde à pessoa na chamada e ao nome na placa da fábrica. Verifique se o escopo inclui a fabricação e não apenas as vendas. Um escritório de vendas com escopo comercial não pode ser a planta que você está observando, seja lá o que o vídeo mostre.
 
-Em seguida, verifique os certificados. Um certificado IATF 16949 ou ISO 9001 nomeia um site e um escopo. Confirme se o site é o edifício na sua tela e se o escopo cobre sua parte. Um certificado mantido por uma agência comercial não cobre uma oficina futura. Para uma leitura detalhada sobre o escopo do certificado, consulte [como verificar fornecedores antes de pedidos em grandes quantidades](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/).
+Em seguida, verifique os certificados. Um certificado IATF 16949 ou ISO 9001 nomeia um site e um escopo. Confirme se o site é o edifício na sua tela e se o escopo cobre sua peça. Um certificado mantido por uma agência comercial não cobre uma oficina futura. Para uma leitura detalhada sobre o escopo do certificado, consulte [como verificar fornecedores antes de pedidos em grandes quantidades](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/).
 
 Combine o dinheiro por último. O banco beneficiário do pró-forma deve ter o mesmo nome da licença. Uma incompatibilidade precisa de uma explicação por escrito antes de qualquer movimento de depósito.
 
@@ -121,7 +120,7 @@ Alguns sinais são inofensivos. Outros deveriam interromper a ordem. Uma auditor
 
 Uma única bandeira merece uma pergunta clara. Dois merecem uma pausa. Um fornecedor legítimo pode explicar uma série de pequenos problemas. Um fornecedor que não o seja continuará mudando a história.
 
-## Quando adicionar um inspetor terceirizado
+## Quando adicionar um inspetor externo
 
 Uma auditoria virtual de fábrica é uma ferramenta de triagem. Em algum momento, a triagem não é suficiente.
 
@@ -174,84 +173,66 @@ Um fornecedor que se prepara para esta lista não é mau sinal. Um fornecedor qu
 ## Perguntas frequentes
 
 **1. Posso verificar um fornecedor chinês de peças automotivas sem visitá-lo pessoalmente?**
-
 <details>
 <summary>Responder</summary>
 
-Sim, mas com limites. Uma auditoria de vídeo ao vivo e verificações de documentos podem confirmar que o site existe, as máquinas funcionam e as pessoas conhecem seu processo. Não pode provar a rastreabilidade do lote ou que a fábrica fez o seu pedido exato. Adicione inspeção de terceiros quando os riscos forem altos.
-
+Sim, mas com limites. Uma auditoria de vídeo ao vivo e verificações de documentos podem confirmar que o local existe, que as máquinas funcionam e que as pessoas conhecem seu processo. Não pode provar a rastreabilidade do lote ou que a fábrica fez seu pedido exato. Adicione a inspeção de terceiros quando os riscos são altos.
 </details>
 
 **2. Por que eu deveria recusar um vídeo gravado de fábrica?**
-
 <details>
 <summary>Responder</summary>
 
-Os clipes são reutilizados entre os vendedores. Um tour gravado mostra o que alguém quer que você veja, filmado quando lhe convém. Solicite uma ligação ao vivo onde você direciona a caminhada, solicite uma parada não programada no armazém e observe como o fornecedor reage a perguntas inesperadas.
-
+Os clipes são reutilizados entre os vendedores. Um tour gravado mostra o que alguém quer que você veja, filmado quando lhe convém. Peça uma ligação ao vivo onde você direciona a caminhada, solicite uma parada não programada no armazém e observe como o fornecedor reage a perguntas inesperadas.
 </details>
 
 **3. O que devo procurar em uma caminhada ao vivo pela fábrica?**
-
 <details>
 <summary>Responder</summary>
 
-Acompanhe o percurso desde o portão até o armazenamento de matéria-prima, a linha de produção, o trabalho em andamento, a inspeção e a área de embalagem. Procure placas de identificação da máquina, cartões de lote, etiquetas de calibração e trabalho ativo. Uma parede de produtos acabados por si só prova muito pouco.
-
+Observe a rota desde o portão até o armazenamento de matéria-prima, a linha de produção, o trabalho em andamento, a inspeção e a área de embalagem. Procure placas de identificação de máquinas, cartões de lote, etiquetas de calibração e trabalho ativo. Uma parede de produtos acabados por si só prova muito pouco.
 </details>
 
 **4. Como posso saber se o vídeo é realmente a fábrica deles?**
-
 <details>
 <summary>Responder</summary>
 
-Peça-lhes que mostrem a licença comercial e a placa da fábrica na mesma cena, com a data de hoje escrita em papel. Verifique o nome em relação ao registro do USCC. Pergunte aos trabalhadores o que eles estão fazendo. Verifique o endereço em um mapa. Várias pequenas confirmações superaram um vídeo polido.
-
+Peça-lhes que mostrem a licença comercial e a placa da fábrica na mesma cena, com a data de hoje escrita no papel. Compare o nome com o registro do USCC. Pergunte aos trabalhadores o que eles estão ganhando. Verifique o endereço em um mapa. Várias pequenas confirmações superam um vídeo polido.
 </details>
 
 **5. O que uma auditoria virtual não pode verificar?**
-
 <details>
 <summary>Responder</summary>
 
-Não pode comprovar quem efetivamente fez o seu lote, a real capacidade mensal, se os certificados cobrem aquela linha, ou se o fornecedor subcontrata. Para isso, você precisa de registros de lote, relatórios de teste, inspeção de terceiros ou uma visita ao local antes de um pedido grande.
-
+Não é possível provar quem realmente fez o seu lote, a capacidade mensal real, se os certificados cobrem essa linha ou se o fornecedor subcontrata. Para isso, você precisa de registros de lote, relatórios de testes, inspeção de terceiros ou uma visita ao local antes de um pedido grande.
 </details>
 
 **6. Quando devo pagar por uma inspeção de fábrica terceirizada?**
-
 <details>
 <summary>Responder</summary>
 
-Quando o primeiro pedido é grande, a peça é de segurança, você não tem histórico anterior com o fornecedor ou o vídeo gerou dúvidas. Um inspetor pode verificar a linha, testemunhar amostras e confirmar documentos no local por uma fração de uma perda potencial.
-
+Quando o primeiro pedido é grande, a peça é relacionada à segurança, você não tem histórico anterior com o fornecedor ou o vídeo levantou dúvidas. Um inspetor pode verificar a linha, testemunhar amostras e confirmar documentos no local por uma fração de uma perda potencial.
 </details>
 
 **7. Qual é a diferença entre uma auditoria virtual e uma auditoria presencial?**
-
 <details>
 <summary>Responder</summary>
 
-Uma auditoria virtual é rápida, barata e boa para triagem. Uma auditoria no local permite tocar peças, abrir máquinas, verificar calibrações e ler registros de lote sem filtros. Use o ambiente virtual para selecionar e no local antes de se comprometer com o volume.
-
+Uma auditoria virtual é rápida, barata e boa para triagem. Uma auditoria no local permite que você toque em peças, abra máquinas, verifique a calibração e leia registros de lote sem filtros. Use o virtual para selecionar e no local antes de se comprometer com o volume.
 </details>
 
 **8. Quais documentos devo verificar durante uma videochamada?**
-
 <details>
 <summary>Responder</summary>
 
 A licença comercial e seu código de 18 dígitos, o escopo de qualquer certificado IATF 16949 ou ISO, um certificado de material recente e o nome do beneficiário do banco. Cada um deve corresponder ao nome e ao site que você está vendo na câmera.
-
 </details>
 
 **9. Quais são os sinais de alerta em uma auditoria de fábrica virtual?**
-
 <details>
 <summary>Responder</summary>
 
-Recusando uma chamada ao vivo, o sinal cai em momentos importantes, mostrando apenas peças acabadas, uma placa que não corresponde à licença, um orçamento que não se ajusta ao tamanho da planta e amostras que chegam de um endereço diferente. Quaisquer dois deles devem interromper o pedido.
-
+Recusar uma chamada ao vivo, o sinal cai em momentos importantes, mostrando apenas peças acabadas, uma placa que não corresponde à licença, uma cotação que não se ajusta ao tamanho da planta e amostras que chegam de um endereço diferente.
 </details>
 
 ## Recursos relacionados
@@ -270,7 +251,7 @@ Recusando uma chamada ao vivo, o sinal cai em momentos importantes, mostrando ap
 - [Como verificar fornecedores chineses de peças automotivas antes de pedidos em massa](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) — a camada de verificação do documento.
 - [Como encontrar fornecedores confiáveis ​​de peças automotivas na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/find-reliable-auto-parts-suppliers/) — crie a lista antes de auditar.
 - [Fábrica, Comerciante, Distribuidor e Atacadista](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/) — saiba quem está do outro lado da chamada.
-- [Como visitar os mercados e fábricas de peças de automóveis na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) — a versão local desta auditoria.
+- [Como visitar os mercados e fábricas de autopeças na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) — a versão local desta auditoria.
 - [Como encontrar fábricas confiáveis ​​de compostos de fibra de carbono na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/carbon-fiber-composite-factories-china/) — um exemplo de caminhada ao vivo para uma categoria.
 - [O que é um número de peça OE e como usá-lo](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-part-number-sourcing-auto-parts-china/) — coloque o número correto na solicitação de auditoria.
 - [Embalagem de peças automotivas para frete marítimo](https://pepveri.com/pt/resources/sourcing-considerations/incoterms-landed-cost-payment/packing-auto-parts-sea-freight/) — executando a verificação da embalagem em uma videochamada ao vivo.

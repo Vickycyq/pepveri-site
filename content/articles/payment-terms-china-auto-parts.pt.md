@@ -1,7 +1,6 @@
 ---
-title: "Condições de pagamento para pedidos de peças automotivas na China: T/T, L/C, compromisso e riscos comerciais"
-description: "T/T, L/C ou depósito para pedidos de peças de automóveis na China? Compare custo, velocidade e proteção ao comprador e saiba como evitar fraudes de pagamento e BEC."
-lead: "T/T, L/C ou depósito para pedidos de peças de automóveis na China? Compare custo, velocidade e proteção ao comprador e saiba como evitar fraudes de pagamento e BEC."
+title: "Condições de Pagamento de Fornecedores Chineses"
+lead: "Pagamento mal combinado é a forma mais rápida de perder um pedido. Veja quais condições fazem sentido por tamanho de compra."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Considerações sobre fornecimento"
@@ -15,7 +14,7 @@ faqs:
   - q: "O T/T é seguro para pagar um fornecedor chinês?"
     a: "O T/T em si é confiável; a estrutura é o risco. Uma transferência não pode ser recuperada facilmente. Proteja-se com pagamentos parcelados, um marco de inspeção e dados bancários verificados, em vez de confiar apenas no método."
   - q: "Quando devo usar uma carta de crédito?"
-    a: "“Para pedidos grandes, normalmente acima de US$ 50.000, ou quando você ainda não confia no fornecedor. Uma L/C custa cerca de 0,5% a 3% mais taxas bancárias."
+    a: "Para pedidos grandes, normalmente acima de US$ 50.000, ou quando você ainda não confia no fornecedor. Uma L/C custa cerca de 0,5% a 3% mais taxas bancárias."
   - q: "O que é Trade Assurance e o que ele não cobre?"
     a: "É o serviço de garantia do Alibaba. Ele cobre qualidade abaixo da especificação acordada, atraso no envio e fraude de pagamento em pedidos de plataforma. Não cobre qualidade subjetiva, atrasos alfandegários ou pagamentos fora da plataforma, e as reclamações devem ser apresentadas dentro de cerca de 30 dias."
   - q: "Por que minha transferência bancária chegou em atraso?"
@@ -32,7 +31,7 @@ faqs:
 
 Um comprador recebeu um e-mail no meio de um pedido de peças automotivas. Veio do endereço do seu fornecedor, no mesmo tópico, com a mesma assinatura. A mensagem dizia que a fábrica havia mudado de banco e pedia que ele pagasse o saldo em uma nova conta. Ele transferiu $ 34.000. Na data da entrega, o verdadeiro fornecedor perguntou onde estava o dinheiro.
 
-A escolha entre as condições de pagamento para pedidos de peças automotivas na China é uma decisão de alavancagem, não uma etapa burocrática. O termo decide quanto controle você mantém quando algo dá errado. Este artigo da nossa série sobre sourcing cobre uma parte da transação. Nosso [guia Incoterms](https://pepveri.com/pt/resources/sourcing-considerations/incoterms-landed-cost-payment/incoterms-for-auto-parts-import/) cobre quem paga cada custo de entrega, e o [guia de custos no destino](https://pepveri.com/pt/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/) mostra como totalizá-los. Este cobre o dinheiro em si.
+A escolha entre as condições de pagamento para pedidos de peças automotivas na China é uma decisão de alavancagem, não uma etapa burocrática. O termo decide quanto controle você mantém quando algo dá errado. Este artigo da nossa série sobre fornecimento cobre uma parte da transação. Nosso [guia Incoterms](https://pepveri.com/pt/resources/sourcing-considerations/incoterms-landed-cost-payment/incoterms-for-auto-parts-import/) cobre quem paga cada custo de entrega, e o [guia de custos no destino](https://pepveri.com/pt/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/) mostra como totalizá-los. Este cobre o dinheiro em si.
 
 ## As condições de pagamento são uma decisão de alavancagem
 
@@ -111,7 +110,7 @@ O custo é real. Os bancos geralmente cobram de 0,5% a 3% do valor do pedido, co
 
 ### Por que uma L/C ainda pode falhar com você
 
-Um L/C verifica documentos, não mercadorias. O fornecedor pode apresentar documentação perfeita para uma peça ruim. Pior ainda, uma pequena incompatibilidade pode impedir um pagamento legítimo. Um exportador enviou de Xangai enquanto o L/C exigia "Porto de Xangai". O banco recusou os documentos. A mercadoria chegou, mas o pagamento parou.
+Um L/C verifica documentos, não mercadorias. O fornecedor pode apresentar documentação perfeita para uma peça ruim. Pior ainda, uma pequena incompatibilidade pode impedir um pagamento legítimo. Um exportador enviou de Xangai enquanto o L/C exigia “Porto de Xangai”. O banco recusou os documentos. A mercadoria chegou, mas o pagamento parou.
 
 Antes de abrir uma L/C, peça a um especialista em documentos que revise o texto. Cite os documentos exatos, a última data de envio e a descrição das mercadorias. Se o fornecedor não conseguir corresponder a esses campos, o banco não protegerá nenhuma das partes.
 
@@ -143,7 +142,7 @@ A escala é difícil de ignorar. O Centro de Queixas de Crimes na Internet do FB
 - Uma mensagem chega no tópico real com “dados bancários atualizados”.
 - A transferência vai para uma conta controlada pelo fraudador.
 
-Uma trading japonesa perdeu US$ 78 mil em 2025 depois que um fornecedor ofereceu motocicletas bem abaixo do mercado e pediu a Western Union. Em outro caso, uma equipe financeira transferiu US$ 340 mil para uma nova conta que apareceu em uma sequência de fatura genuína. Mensagens escritas por IA e vozes clonadas agora tornam essas solicitações mais difíceis de detectar.
+Uma empresa comercial japonesa perdeu US$ 78 mil em 2025 depois que um fornecedor ofereceu motocicletas bem abaixo do mercado e pediu a Western Union. Em outro caso, uma equipe financeira transferiu US$ 340 mil para uma nova conta que apareceu em uma sequência de fatura genuína. Mensagens escritas por IA e vozes clonadas agora tornam essas solicitações mais difíceis de detectar.
 
 ### O controle que realmente funciona
 
@@ -166,7 +165,7 @@ Uma condição de pagamento torna-se exequível quando é escrita na fatura pró
 - Vincule o saldo a um evento definido: uma inspeção aprovada ou uma cópia do conhecimento de embarque.
 - Rejeite solicitações de contas pessoais, Western Union ou criptomoeda.
 
-Um fornecedor que pede que você pague uma afiliada de Hong Kong quando a licença nomeia uma fábrica em Shenzhen está criando uma lacuna em suas evidências. Se ocorrer uma disputa, você poderá não ter uma contraparte clara. Nosso [guia de risco de sourcing](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/) cobre o conjunto mais amplo de problemas.
+Um fornecedor que pede que você pague uma afiliada de Hong Kong quando a licença nomeia uma fábrica em Shenzhen está criando uma lacuna em suas evidências. Se ocorrer uma disputa, você poderá não ter uma contraparte clara. Nosso [guia de risco de fornecimento](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/) cobre o conjunto mais amplo de problemas.
 
 ## Escolha por tamanho e estágio do pedido
 
@@ -174,7 +173,7 @@ Combine o método com o tamanho do pedido e o estágio do relacionamento. Não e
 
 | Situação | Método recomendado | Razão |
 |---|---|---|
-| Mostras por menos de US$ 5.000 | depósito de garantia ou tarjeta | Direitos de disputa, pequena exposição |
+| Amostras por menos de US$ 5.000 | depósito de garantia ou tarjeta | Direitos de disputa, pequena exposição |
 | Primeiro pedido, entre 5.000 e 20.000 dólares | Fideicomiso 30/40/30 T/T | Proteção contra tarifas baixas |
 | Repetir pedido, tamanho médio | Contracópia 30/70 T/T B/L | Barato e viável com confiança. |
 | Encomende mais de US$ 50.000 | L/C à la vista | A disciplina bancária justifica as comissões |
@@ -188,64 +187,55 @@ Para o típico pedido misto de peças automotivas, um T/T bem estruturado com di
 <details>
 <summary><strong>1. Quais são as condições de pagamento padrão para pedidos de peças automotivas na China?</strong></summary>
 
-Um depósito de 30% com 70% antes do envio é o padrão comum. Uma variante mais segura é 30/40/30: depósito, pagamento após inspeção e saldo final antes do envio. Nunca pague 100% adiantado em um primeiro pedido.
-
+Um depósito de 30% com 70% antes do envio é o padrão comum. Uma variante mais segura é 30/40/30: depósito, pagamento após inspeção e depois o saldo final antes do envio. Nunca pague 100% adiantado no primeiro pedido.
 </details>
 
 <details>
 <summary><strong>2. O T/T é seguro para pagar um fornecedor chinês?</strong></summary>
 
-O próprio T/T é confiável; a estrutura é o risco. Um fio não pode ser recuperado facilmente. Proteja-se com pagamentos parcelados, um marco de inspeção e dados bancários verificados, em vez de confiar apenas no método.
-
+O T/T em si é confiável; a estrutura é o risco. Uma transferência não pode ser recuperada facilmente. Proteja-se com pagamentos parcelados, um marco de inspeção e dados bancários verificados, em vez de confiar apenas no método.
 </details>
 
 <details>
 <summary><strong>3. Quando devo usar uma carta de crédito?</strong></summary>
 
-Para pedidos grandes, normalmente acima de US$ 50.000, ou quando você ainda não confia no fornecedor. Uma L/C custa cerca de 0,5% a 3% mais taxas bancárias. Paga por documentos conformes e não por boa qualidade.
-
+Para pedidos grandes, normalmente acima de US$ 50.000, ou quando você ainda não confia no fornecedor. Uma L/C custa cerca de 0,5% a 3% mais taxas bancárias.
 </details>
 
 <details>
 <summary><strong>4. O que é Trade Assurance e o que ele não cobre?</strong></summary>
 
-É o serviço de garantia do Alibaba. Abrange qualidade abaixo da especificação acordada, atraso no envio e fraude de pagamento em pedidos de plataforma. Não cobre qualidade subjetiva, atrasos alfandegários ou pagamentos fora da plataforma, e as reclamações devem ser apresentadas no prazo de cerca de 30 dias.
-
+É o serviço de garantia do Alibaba. Ele cobre qualidade abaixo da especificação acordada, atraso no envio e fraude de pagamento em pedidos de plataforma. Não cobre qualidade subjetiva, atrasos alfandegários ou pagamentos fora da plataforma, e as reclamações devem ser apresentadas dentro de cerca de 30 dias.
 </details>
 
 <details>
-<summary><strong>5. Por que minha transferência bancária chegou antes?</strong></summary>
+<summary><strong>5. Por que minha transferência bancária chegou em atraso?</strong></summary>
 
 As transferências SWIFT podem passar por bancos intermediários, cada um deduzindo uma taxa, geralmente de US$ 15 a US$ 50. Pergunte se a transferência é NOSSA, BEN ou SHA, porque isso decide quem absorve essas deduções.
-
 </details>
 
 <details>
 <summary><strong>6. O que devo fazer se um fornecedor enviar por e-mail novos dados bancários?</strong></summary>
 
 Trate isso como fraude até ser verificado. Ligue para o fornecedor em um número de telefone que você já possui no contrato ou em uma fatura anterior. Nunca use um número no e-mail e nunca aprove uma alteração apenas no e-mail.
-
 </details>
 
 <details>
 <summary><strong>7. Devo pagar por Western Union ou criptomoeda?</strong></summary>
 
 Não. Eles não oferecem proteção ao comprador e são comuns em casos de fraude. Um caso de 2025 perdeu US$ 78.000 em um pagamento da Western Union por motocicletas que nunca chegaram. A criptografia também não é uma rota de liquidação legal na China.
-
 </details>
 
 <details>
 <summary><strong>8. Quem deve pagar as taxas bancárias em um T/T?</strong></summary>
 
-Normalmente, o comprador paga as despesas do seu próprio banco e o beneficiário paga as suas. Esse arranjo é chamado SHA e é o padrão comum. Esclareça no contrato para que o fornecedor não reivindique um pagamento a descoberto.
-
+Normalmente o comprador paga as despesas do seu próprio banco e o beneficiário paga as suas. Esse acordo é chamado SHA e é o padrão comum. Esclareça no contrato para que o fornecedor não reivindique um pagamento a descoberto.
 </details>
 
 <details>
 <summary><strong>9. Como posso tornar o prazo de pagamento executável?</strong></summary>
 
 Escreva a estrutura exata na fatura pró-forma: depósito, marco para cada saldo, nome do beneficiário correspondente à licença comercial e o número PI no memorando de transferência. Vincule o pagamento final a uma inspeção ou cópia do conhecimento de embarque.
-
 </details>
 
 ## Recursos relacionados

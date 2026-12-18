@@ -1,7 +1,6 @@
 ---
-title: "Centros de peças automotivas de Guangdong: Guangzhou, Foshan e Shenzhen"
-description: "Guangzhou, Foshan e Shenzhen são três mercados diferentes de autopeças. Aprenda o que cada hub faz, faixas MOQ reais e como obter EV, eletrônicos e peças de modificação."
-lead: "Guangzhou, Foshan e Shenzhen são três mercados diferentes de autopeças. Aprenda o que cada hub faz, faixas MOQ reais e como obter EV, eletrônicos e peças de modificação."
+title: "Fornecedores de Autopeças em Guangdong"
+lead: "Guangdong reúne milhares de fábricas. Saber qual cidade faz o quê encurta bastante a busca por fornecedores."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Noções básicas de fornecimento de peças automotivas na China"
@@ -19,7 +18,7 @@ faqs:
   - q: "Qual é o MOQ para peças automotivas em Guangzhou?"
     a: "As bancas do mercado geralmente aceitam de 50 a 300 peças por SKU porque possuem estoque. Pedidos personalizados ou diretos da fábrica geralmente começam em valores mais altos, em torno de 500 a 1.000 peças."
   - q: "Os fornecedores de peças automotivas de Guangzhou são fábricas reais?"
-    a: "Muitas são empresas comerciais. Peça um vídeo ao vivo do workshop, verifique a licença comercial e combine o nome da conta bancária. Uma fábrica real pode mostrar as máquinas que fizeram a sua peça."
+    a: "Muitas são empresas comerciais. Peça um vídeo ao vivo do oficina, verifique a licença comercial e combine o nome da conta bancária. Uma fábrica real pode mostrar as máquinas que fizeram a sua peça."
   - q: "De quais certificações os fornecedores de Shenzhen EV precisam?"
     a: "Solicite IATF 16949 e ISO 9001. Para baterias, conte com certificados UN38.3 e de embalagem de mercadorias perigosas. Para a Europa, verifique E-Mark e REACH; para os EUA, DOT e SAE."
   - q: "Posso visitar as três cidades em uma viagem?"
@@ -34,17 +33,17 @@ Os números explicam por que os compradores continuam chegando. Guangzhou export
 
 ## Os centros de peças automotivas de Guangdong são três mercados, não um
 
-A maioria dos guias de sourcing agrupa o Delta do Rio das Pérolas. Isso esconde o que os compradores mais precisam: uma escolha clara.
+A maioria dos guias de fornecimento agrupa o Delta do Rio das Pérolas. Isso esconde o que os compradores mais precisam: uma escolha clara.
 
 ### Comércio, modificação, eletrônica: escolha primeiro o seu modelo
 
 Pense nas três cidades como três respostas para uma pergunta.
 
-- **Guangzhou responde "o que posso conseguir rápido?"** Os estoques ficam em depósitos. SKUs mistos são normais. Pedidos pequenos funcionam.
-- **Foshan responde "você pode construir do meu jeito?"** As fábricas fazem ferramentas personalizadas, disposição de carbono e kits de carroceria.
-- **Shenzhen responde "ele atende às especificações?"** Os fornecedores trabalham com circuitos, baterias, sensores e certificados.
+- **Guangzhou responde “o que posso conseguir rápido?”** Os estoques ficam em depósitos. SKUs mistos são normais. Pedidos pequenos funcionam.
+- **Foshan responde “você pode construir do meu jeito?”** As fábricas fazem ferramentas personalizadas, disposição de carbono e kits de carroceria.
+- **Shenzhen responde “ele atende às especificações?”** Os fornecedores trabalham com circuitos, baterias, sensores e certificados.
 
-Um comprador do México queria 400 faróis e 60 spoilers de carbono. Ele enviou uma RFQ para Guangzhou. A citação do farol era nítida. A citação de spoiler não foi, porque o comerciante teve que subcontratá-la. Ele dividiu o pedido. Dois hubs, duas cotações, um encaminhador. É assim que o sourcing de Guangdong deve funcionar.
+Um comprador do México queria 400 faróis e 60 spoilers de carbono. Ele enviou uma RFQ para Guangzhou. A cotação do farol era nítida. A cotação de spoiler não foi, porque o comerciante teve que subcontratá-la. Ele dividiu o pedido. Dois hubs, duas cotações, um encaminhador. É assim que o fornecimento de Guangdong deve funcionar.
 
 Para obter uma visão nacional, leia nossa [visão geral dos clusters industriais de peças automotivas na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-industrial-clusters/).
 
@@ -71,7 +70,7 @@ O fornecimento de peças automotivas em Guangzhou é adequado para atacadistas, 
 
 Não é adequado para você se você precisar de um trabalho personalizado profundo ou de um suporte de engenharia rígido. Muitas barracas são empresas comerciais. Eles não possuem o molde. Eles não podem alterar o desenho.
 
-Um comprador de Dubai precisava de 300 peças mistas de carroceria para uma cadeia de reparos. Ele caminhou por um prédio durante uma manhã e coletou onze citações. Ele escolheu três fornecedores e despachou um contêiner. Outro comprador queria um suporte de alumínio personalizado com uma nova ferramenta. Em vez disso, ele foi para Foshan. Mesma província, cidade certa.
+Um comprador de Dubai precisava de 300 peças mistas de carroceria para uma cadeia de reparos. Ele caminhou por um prédio durante uma manhã e coletou onze cotações. Ele escolheu três fornecedores e despachou um contêiner. Outro comprador queria um suporte de alumínio personalizado com uma nova ferramenta. Em vez disso, ele foi para Foshan. Mesma província, cidade certa.
 
 Mais uma coisa sobre o comércio de peças automotivas em Guangzhou. A cidade realiza duas feiras por ano juntamente com a Feira de Cantão. Os compradores que agendam sua visita para essas datas encontram mais fornecedores em três dias do que em duas semanas de e-mails. Se você deseja peças automotivas de Guangzhou com o melhor preço, reserve sua viagem na sessão de primavera ou outono. Traga uma especificação escrita, não apenas uma foto do produto. Os vendedores agem mais rapidamente quando podem fazer uma cotação com base em um número de peça real.
 
@@ -87,7 +86,7 @@ Dois processos dominam a produção de fibra de carbono. A diferença aparece no
 
 | Processo | como se faz | Mira e peso | Nível de preços | O melhor para |
 |---|---|---|---|---|
-| pré-impregnado | Hoja de carbono curada com baixo calor e pressão. | Tejido limpo, consistente, mais leve. | alto | Marcas premium, automóveis de exposição. |
+| pré-impregnado | Hoja de carbono curada com baixo calor e pressão. | Tejido limpo, consistente, mais leve. | alto | Marcas premium, automotivas de exposição. |
 | bandeja mojada | Resina aplicada à mão sobre tela seca. | Bom aspecto, um pouco mais pesado. | Médio | Modificação de chamadas, volume. |
 | Alumínio | Chapa cortada e formada | Material diferente, resistente | Baixo médio | Peças funcionais, abordagem em custos. |
 
@@ -129,7 +128,7 @@ Use esta tabela como primeiro filtro. É um mapa, não uma classificação.
 
 | Centro | Produtos principais | Quantidade mínima de pedido típico | Nível de preços | Melhor comprador | Diretor de Fortaleza |
 |---|---|---|---|---|---|
-| Cantão | Peças misturadas, iluminação, molduras, peças de desgaste. | 50–300 unidades | Médio-baixo | Mayoristas, comércio eletrônico | Velocidade e estoque |
+| Cantão | Peças misturadas, iluminação, molduras, peças de desgaste. | 50–300 unidades | Médio-baixo | Atacadistas, comércio eletrônico | Velocidade e estoque |
 | Foshan | Fibra de carbono, kits de carroceria, peças personalizadas. | 100–1000 unidades | Médio-alto | Sintonizadores, marcas | Trabalho personalizado |
 | Shenzhen | Peças para veículos elétricos, sensores, baterias e eletrônicos. | 200–1000 unidades | Médio-alto | Distribuidores de veículos elétricos, OEM | Especificações e certificados |
 
@@ -148,10 +147,10 @@ Um erro comum é perseguir preços entre cidades. Um sensor de Shenzhen nunca co
 
 A tabela acima mostrou os processos. Veja como escolher entre eles.
 
-| Seu objetivo | Elegir | Por que |
+| Seu objetivo | Critério | Por que |
 |---|---|---|
 | Imagem de marca premium | Carbono pré-impregnado | Tejido consistente, menor peso |
-| Construção de chamadas, pressuposto médio | bandeja mojada | Buen terminou a mitad de precio. |
+| Construção de chamadas, pressuposto médio | bandeja mojada | Buen terminou a mitad de preço. |
 | Parte funcional que prioriza o custo | Alumínio | Mais barato, mais fácil de reparar |
 | Mostrar carro, sem limite de presunção | Pré-impregnado mais ferramentas personalizadas | Melhor ajuste e acabamento |
 
@@ -196,7 +195,6 @@ Cuide disso com um parceiro de fornecimento que possa auditar fábricas, verific
 ## Perguntas frequentes
 
 **1. Guangzhou ou Foshan são melhores para peças automotivas?**
-
 <details>
 <summary>Responder</summary>
 
@@ -204,7 +202,6 @@ Guangzhou é melhor para SKUs mistos e pedidos pequenos. Seus mercados mantêm e
 </details>
 
 **2. Por quais peças automotivas Shenzhen é conhecida?**
-
 <details>
 <summary>Responder</summary>
 
@@ -212,7 +209,6 @@ Shenzhen é forte em componentes e eletrônicos para veículos elétricos. A cid
 </details>
 
 **3. Posso comprar peças automotivas de fibra de carbono em Foshan?**
-
 <details>
 <summary>Responder</summary>
 
@@ -220,7 +216,6 @@ Sim. Foshan tem muitas fábricas que fabricam capôs, spoilers, divisores e inte
 </details>
 
 **4. Qual é o MOQ para peças automotivas em Guangzhou?**
-
 <details>
 <summary>Responder</summary>
 
@@ -228,15 +223,13 @@ As bancas do mercado geralmente aceitam de 50 a 300 peças por SKU porque possue
 </details>
 
 **5. Os fornecedores de peças automotivas de Guangzhou são fábricas reais?**
-
 <details>
 <summary>Responder</summary>
 
-Muitas são empresas comerciais. Peça um vídeo ao vivo do workshop, verifique a licença comercial e combine o nome da conta bancária. Uma fábrica real pode mostrar as máquinas que fizeram a sua peça.
+Muitas são empresas comerciais. Peça um vídeo ao vivo do oficina, verifique a licença comercial e combine o nome da conta bancária. Uma fábrica real pode mostrar as máquinas que fizeram a sua peça.
 </details>
 
 **6. De quais certificações os fornecedores de Shenzhen EV precisam?**
-
 <details>
 <summary>Responder</summary>
 
@@ -244,7 +237,6 @@ Solicite IATF 16949 e ISO 9001. Para baterias, conte com certificados UN38.3 e d
 </details>
 
 **7. Posso visitar as três cidades em uma viagem?**
-
 <details>
 <summary>Responder</summary>
 
@@ -252,7 +244,6 @@ Sim. Guangzhou, Foshan e Shenzhen ficam a cerca de uma hora de distância uma da
 </details>
 
 **8. Como envio peças dos três hubs juntos?**
-
 <details>
 <summary>Responder</summary>
 
@@ -270,7 +261,7 @@ Use um encaminhador para consolidar. A carga de Guangzhou e Foshan pode ser tran
 - [Encontre fábricas confiáveis ​​de compostos de fibra de carbono na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/carbon-fiber-composite-factories-china/) — classifique os fornecedores de carbono antes de fazer uma lista restrita.
 - [Por que trabalhar com um agente de fornecimento de peças automotivas na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) — valor, taxas e peças EV.
 - [Verifique os fornecedores de peças automotivas antes dos pedidos em grandes quantidades](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) — a lista de verificação profunda de due diligence.
-- [Feiras e referências de peças de automóveis](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/auto-parts-trade-shows-referrals/) — fornecedores verificados na China.
+- [Feiras e referências de autopeças](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/auto-parts-trade-shows-referrals/) — fornecedores verificados na China.
 - [Fornecimento de peças automotivas no Alibaba e 1688](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/sourcing-auto-parts-alibaba-1688/) - dicas práticas para compradores de reposição.
 - [Comparação de canais de fornecimento de peças automotivas na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-sourcing-channels/) — Alibaba, 1688, shows e mercados.
 - [Diferenças entre fábrica, comerciante, distribuidor e atacadista](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/) — qual tipo de fornecedor se adapta ao seu pedido.
@@ -280,13 +271,13 @@ Use um encaminhador para consolidar. A carga de Guangzhou e Foshan pode ser tran
 - [Clusters de fibra de carbono e autopeças compostas da China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/carbon-fiber-auto-parts-clusters/) - fibra, modificação e peças estruturais.
 - [OEM vs pós-venda vs peças automotivas usadas](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/oem-aftermarket-used-auto-parts/) — três categorias, três métodos de fornecimento.
 - [Riscos comuns na aquisição de peças automotivas e como um agente ajuda](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/) — evite fraudes e remessas incorretas.
-- [Visite os mercados e fábricas de peças de automóveis na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) — planeje sua viagem de abastecimento pessoalmente.
+- [Visite os mercados e fábricas de autopeças na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) — planeje sua viagem de abastecimento pessoalmente.
 - [Guia do mercado atacadista de peças automotivas na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-wholesale-markets-guide/) - escolha o mercado certo antes de voar.
 
 - [Visão geral dos clusters industriais de peças automotivas na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-industrial-clusters/) — o mapa nacional completo dos centros de fornecimento.
 - [Painéis de carroceria e centro de peças de colisão em Changzhou](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/changzhou-auto-parts-hub/) - peças de carroceria de qualidade OEM.
-- [Wenzhou & Rui'an: cluster de reposição completo de Zhejiang](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) - freios, filtros e sensores.
-- [Mercado atacadista de peças de automóveis em Guangzhou: uma rota de 3 dias](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangzhou-wholesale-auto-parts-markets/) — distrito por distrito, com um plano diário.
+- [Wenzhou & Rui’an: cluster de reposição completo de Zhejiang](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) - freios, filtros e sensores.
+- [Mercado atacadista de autopeças em Guangzhou: uma rota de 3 dias](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangzhou-wholesale-auto-parts-markets/) — distrito por distrito, com um plano diário.
 - [Viagem de ferramentas de Ningbo e Yuyao](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/ningbo-yuyao-mold-sourcing/) — a rota do molde de três dias.
 - [Guia do cluster de peças automotivas de Taizhou](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/taizhou-auto-parts-cluster/) - motores e motocicletas.
 - [Cluster de peças automotivas de Sichuan e Chongqing](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/sichuan-chongqing-auto-parts-cluster/) — motores, componentes pesados ​​e EV.

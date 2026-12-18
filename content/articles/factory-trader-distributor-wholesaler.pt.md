@@ -1,7 +1,6 @@
 ---
-title: "Peças automotivas na China: diferença entre fábrica, comerciante, distribuidor e atacadista"
-description: "Fábrica, trading, distribuidor ou atacadista? Quatro tipos de fornecedores explicados com exemplos de custos reais, a realidade do pedido de 30 peças e uma matriz para escolher o fornecedor certo."
-lead: "Fábrica, trading, distribuidor ou atacadista? Quatro tipos de fornecedores explicados com exemplos de custos reais, a realidade do pedido de 30 peças e uma matriz para escolher o fornecedor certo."
+title: "Fábrica ou Comerciante de Autopeças?"
+lead: "O rótulo do fornecedor muda quem assina o contrato e para onde vai sua reclamação de qualidade. Veja a diferença antes de cotar."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Noções básicas de fornecimento de peças automotivas na China"
@@ -20,7 +19,7 @@ faqs:
     a: "Verifique a licença comercial. A fabricação no âmbito comercial sugere uma fábrica; as vendas e a importação-exportação sugerem um comerciante. Faça uma pergunta técnica que só um produtor conhece, como a tonelagem da máquina. Um vídeo ao vivo da linha de produção é a prova mais forte."
   - q: "O que é um atacadista de ações?"
     a: "Uma empresa que compra peças acabadas em grande volume e vende em estoque. Oferece disponibilidade imediata, pequenas quantidades e peças originais de marca. O preço unitário é mais alto - muitas vezes cerca de 20% acima do custo de importação - e não há customização."
-  - q: "Quando devo usar um agente de sourcing em vez de comprar diretamente?"
+  - q: "Quando devo usar um agente de compras em vez de comprar diretamente?"
     a: "Quando você não tem presença local, idioma ou capacidade de controle de qualidade. Um agente encontra fornecedores, verifica-os, inspeciona mercadorias e consolida remessas por uma comissão, geralmente de 2% a 10%. Para um primeiro pedido ou uma equipe pequena, um erro evitado pode exceder a taxa."
   - q: "A margem de lucro de um intermediário realmente custa mais do que parece?"
     a: "Sim, quando se aplicam taxas. As taxas são cobradas sobre o valor da fatura. Em uma linha de taxas de 25%, uma margem comercial de 15% se torna cerca de 18,75% de custo final extra. Sempre modele o custo final, não apenas o preço ex-works."
@@ -47,7 +46,7 @@ A maioria dos guias discute fábricas e empresas comerciais. O mercado real tem 
 
 Nada disso é ruim. O problema é a deturpação. Um comerciante que afirma ser uma fábrica, ou um agente que esconde uma margem, leva você a expectativas erradas. Uma boa empresa comercial pode ser a melhor escolha para um pequeno comprador. Uma fábrica ruim pode desperdiçar um contêiner.
 
-Nosso [guia de riscos de sourcing](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/) cobre o que acontece quando o tipo está oculto.
+Nosso [guia de riscos de fornecimento](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/) cobre o que acontece quando o tipo está oculto.
 
 ## Os dados que explicam por que existem intermediários
 
@@ -61,9 +60,9 @@ A maioria das fábricas não abre uma produção para isso. Uma impressora preci
 
 É por isso que existe a camada intermediária. Uma empresa comercial agrega pedidos de muitos pequenos compradores e atende ao mínimo da fábrica. Um atacadista já possui o estoque. Eles não são parasitas por padrão. Eles resolvem um problema de quantidade.
 
-Imagine isso. Um pequeno distribuidor no Chile queria 40 alternadores, 25 bombas de água e 30 sensores para três modelos de automóveis diferentes. Nenhuma fábrica fabrica todos os três. Uma empresa comercial com os relacionamentos certos os coloca em um contêiner, com uma fatura e um conjunto de documentos. O distribuidor pagou mais por peça. Ele ainda concluiu o pedido em uma semana. Ir direto para a fábrica significaria três países, três mínimos e três remessas.
+Imagine isso. Um pequeno distribuidor no Chile queria 40 alternadores, 25 bombas de água e 30 sensores para três modelos de automotivas diferentes. Nenhuma fábrica fabrica todos os três. Uma empresa comercial com os relacionamentos certos os coloca em um contêiner, com uma fatura e um conjunto de documentos. O distribuidor pagou mais por peça. Ele ainda concluiu o pedido em uma semana. Ir direto para a fábrica significaria três países, três mínimos e três remessas.
 
-A pergunta honesta não é "esta é uma empresa comercial?" É "esse intermediário me dá mais valor do que a margem me custa?"
+A pergunta honesta não é “esta é uma empresa comercial?” É “esse intermediário me dá mais valor do que a margem me custa?”
 
 ### Quando uma empresa comercial é a resposta certa
 
@@ -74,13 +73,13 @@ As empresas comerciais têm má reputação, mas resolvem problemas reais. Use u
 - **Sem balcão de exportação.** Se sua equipe não consegue lidar com documentos, alfândega e negociação em inglês, um comerciante lhe vende essa capacidade.
 - **Necessidade de velocidade.** Um comerciante com estoque ou vínculos estreitos com a fábrica pode enviar em dias, enquanto uma fábrica programa a produção em semanas.
 
-Um vendedor de equipamento agrícola precisava de 60 peças de cinco categorias para um contrato de serviços em África. Três fábricas em duas províncias estiveram envolvidas. Um comerciante administrou todo o pedido com uma fatura. Gerenciar essas fábricas diretamente teria custado mais tempo de equipe do que margem. Bons intermediários ganham seu sustento. O [guia de riscos de sourcing](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/) mostra como diferenciar um bom de um ruim.
+Um vendedor de equipamento agrícola precisava de 60 peças de cinco categorias para um contrato de serviços em África. Três fábricas em duas províncias estiveram envolvidas. Um comerciante administrou todo o pedido com uma fatura. Gerenciar essas fábricas diretamente teria custado mais tempo de equipe do que margem. Bons intermediários ganham seu sustento. O [guia de riscos de fornecimento](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/) mostra como diferenciar um bom de um ruim.
 
 ## O que cada tipo acrescenta – e quanto custa
 
 O preço é o argumento mais alto. O detalhe está no custo total.
 
-As tradings normalmente acrescentam de 5% a 30% sobre o preço de fábrica, sendo 10% a 25% a faixa comum. Os atacadistas acionistas acrescentam cerca de 20% pela comodidade do estoque. Os agentes de sourcing cobram cerca de 2% a 10% de comissão. Essas faixas são amplas porque os níveis de serviço variam.
+As empresas comerciais normalmente acrescentam de 5% a 30% sobre o preço de fábrica, sendo 10% a 25% a faixa comum. Os atacadistas acionistas acrescentam cerca de 20% pela comodidade do estoque. Os agentes de fornecimento cobram cerca de 2% a 10% de comissão. Essas faixas são amplas porque os níveis de serviço variam.
 
 ### O exemplo do custo trabalhado
 
@@ -106,7 +105,7 @@ Os compradores usam “distribuidor” e “atacadista” como se significassem 
 
 Um atacadista de estoque compra produtos acabados e vende do estoque. Geralmente não possui um território exclusivo ou um acordo formal de marca. Seu valor é a disponibilidade: você faz o pedido hoje e a mercadoria sai amanhã. Um distribuidor geralmente tem um relacionamento autorizado com uma marca ou região. Pode também manter estoque, mas também carrega o relacionamento comercial – tratamento de garantia, descontos e uma base de clientes definida.
 
-Para um comprador estrangeiro, a diferença prática é pequena. Ambos vendem o estoque existente com margem. Ambos oferecem pequenas quantidades e nenhuma personalização. O que importa mais do que a etiqueta é se a empresa é proprietária dos produtos que vende e pode despachá-los agora. Faça duas perguntas: "Isso está em estoque?" e "Quem é o vendedor legal da fatura?" As respostas dizem o que você precisa saber.
+Para um comprador estrangeiro, a diferença prática é pequena. Ambos vendem o estoque existente com margem. Ambos oferecem pequenas quantidades e nenhuma personalização. O que importa mais do que a etiqueta é se a empresa é proprietária dos produtos que vende e pode despachá-los agora. Faça duas perguntas: “Isso está em estoque?” e “Quem é o vendedor legal da fatura?” As respostas dizem o que você precisa saber.
 
 Dentro da China, esta camada é enorme. Mais de 180.000 empresas estavam envolvidas na distribuição de peças no final de 2024. A maioria opera com margens estreitas e rotatividade rápida. O dono de uma loja compara preços em um telefone, então o antigo modelo de assimetria de informação está desaparecendo. Para um comprador estrangeiro, isso significa um melhor serviço por parte dos sobreviventes e mais riscos por parte dos mais fracos.
 
@@ -120,7 +119,7 @@ Use esta matriz como primeiro filtro.
 | Alguns números de peça, centenas ou milhares cada | Fabricante | O volume justifica o preço direto |
 | Sua própria marca e embalagem | Fabricante ou comerciante com registro de marca própria | Você precisa de controle sobre as especificações |
 | Peças originais para uma marca de veículo | Atacadista de estoque | As fábricas de reposição não vendem peças originais |
-| Pedido misto pequeno, preciso rápido | Atacadista ou empresa comercial | Estoque e consolidação superaram o lead time de produção |
+| Pedido misto pequeno, preciso rápido | Atacadista ou empresa comercial | Estoque e consolidação superaram o prazo de entrega de produção |
 | Sem equipe local, sem capacidade de controle de qualidade | Agente de fornecimento | Eles verificam, inspecionam e consolidam para você |
 | Ferramentas personalizadas ou um novo design | Fabricante | Somente a fábrica controla moldes e P&D |
 
@@ -146,9 +145,9 @@ Um comprador perguntou a uma “fábrica” sobre o perfil de temperatura do for
 
 Os compradores mais eficazes usam ambos. Eles começam com uma empresa comercial ou atacadista para testar vários SKUs em pequenas quantidades. Eles observam quais números de peças se repetem. Quando se comprova que vende em volume, aborda-se diretamente a fábrica. Nesse ponto, eles têm dados e alavancagem.
 
-Isto não é deslealdade. É assim que funciona o sourcing maduro. Um trader ganha a ordem de teste. Uma fábrica recebe a ordem de produção. Ambos têm um lugar.
+Isto não é deslealdade. É assim que funciona o fornecimento maduro. Um trader ganha a ordem de teste. Uma fábrica recebe a ordem de produção. Ambos têm um lugar.
 
-Aqui está o padrão na prática. Um distribuidor na Espanha testou doze SKUs de filtros por meio de uma empresa comercial, comprando 30 de cada. Cinco foram vendidos de forma constante. Ele levou esses cinco para a fábrica atrás do comerciante, mostrou os dados de vendas e negociou um preço direto de no mínimo 2.000 peças. Seu custo unitário caiu 14%. Os sete SKUs lentos permaneceram com o trader, onde o volume baixo era bom. Ele não abandonou ninguém. Ele combinou cada parte com o canal certo.
+Aqui está o padrão na prática. Um distribuidor na Espanha testou doze SKUs de filtros por meio de uma empresa comercial, comprando 30 de cada. Cinco foram vendidos de forma constante. Ele levou esses cinco para a fábrica atrás do comerciante, mostrou os dados de vendas e negociou um preço direto de no mínimo 2.000 peças. Seu custo unitário caiu 14%. Os sete SKUs lentos permaneceram com o trader, onde o volume baixo era bom. Ele não abandonou ninguém. Ele combinou cada peça com o canal certo.
 
 O padrão também protege você. Uma peça que falha em um teste de 30 peças custa pouco. A mesma peça que falha em uma fábrica de 3.000 peças custa um contêiner. Deixe o pedido pequeno encontrar o problema primeiro.
 
@@ -165,67 +164,59 @@ O que isso significa para um comprador estrangeiro? Duas coisas. Primeiro, os bo
 ## Perguntas frequentes
 
 **1. Qual a diferença entre uma fábrica, um comerciante e um atacadista?**
-
 <details>
 <summary>Responder</summary>
 
-Uma fábrica fabrica a peça em sua própria fábrica. Uma empresa comercial compra de várias fábricas e revende sob um único contrato. Um atacadista de estoque possui estoque e envia do estoque. Um agente de sourcing trabalha para o comprador e cobra uma taxa. Cada um resolve um problema diferente.
+Uma fábrica fabrica a peça em sua própria fábrica. Uma empresa comercial compra de várias fábricas e revende sob um único contrato. Um atacadista possui estoque e envia do estoque. Um agente de fornecimento trabalha para o comprador e cobra uma taxa. Cada um resolve um problema diferente.
 </details>
 
 **2. Uma empresa comercial é sempre mais cara que uma fábrica?**
-
 <details>
 <summary>Responder</summary>
 
-No preço unitário, geralmente sim – um trader adiciona cerca de 5% a 30%. Mas o percurso fabril exige volume e mais trabalho. Numa encomenda pequena ou mista, o comerciante pode ser mais barato no geral porque não consegue obter o preço de fábrica nessa quantidade.
+No preço unitário, geralmente sim - um comerciante acrescenta cerca de 5% a 30%. Mas a rota da fábrica requer volume e mais trabalho. Em um pedido pequeno ou misto, o comerciante pode ser mais barato no geral porque não é possível obter o preço de fábrica nessa quantidade.
 </details>
 
 **3. Por que a maioria dos fornecedores do Alibaba se autodenominam fabricantes?**
-
 <details>
 <summary>Responder</summary>
 
-Porque a “fábrica” atrai compradores. Muitas são empresas comerciais com bons relacionamentos de fábrica. Isso não é automaticamente ruim. O problema é a deturpação – pagar uma expectativa de preço de fábrica a um intermediário ou nunca saber quem controla a qualidade.
+Porque a 'fábrica' atrai compradores. Muitas são empresas comerciais com bons relacionamentos de fábrica. Isso não é automaticamente ruim. O problema é a deturpação - pagar uma expectativa de preço de fábrica a um intermediário ou nunca saber quem controla a qualidade.
 </details>
 
 **4. Como posso diferenciar uma fábrica real de uma empresa comercial?**
-
 <details>
 <summary>Responder</summary>
 
-Verifique a licença comercial. A manufatura no âmbito empresarial sugere uma fábrica; vendas e importação-exportação sugerem um comerciante. Faça uma pergunta técnica que só um produtor conhece, como a tonelagem da máquina. Um vídeo ao vivo da linha de produção é a prova mais forte.
+Verifique a licença comercial. A fabricação no âmbito comercial sugere uma fábrica; as vendas e a importação-exportação sugerem um comerciante. Faça uma pergunta técnica que só um produtor conhece, como a tonelagem da máquina. Um vídeo ao vivo da linha de produção é a prova mais forte.
 </details>
 
 **5. O que é um atacadista de ações?**
-
 <details>
 <summary>Responder</summary>
 
-Uma empresa que compra peças acabadas em grande volume e vende a partir do estoque. Oferece disponibilidade imediata, pequenas quantidades e peças originais de marca. O preço unitário é mais elevado – muitas vezes cerca de 20% acima do custo de importação – e não há customização.
+Uma empresa que compra peças acabadas em grande volume e vende em estoque. Oferece disponibilidade imediata, pequenas quantidades e peças originais de marca. O preço unitário é mais alto - muitas vezes cerca de 20% acima do custo de importação - e não há customização.
 </details>
 
-**6. Quando devo usar um agente de sourcing em vez de comprar diretamente?**
-
+**6. Quando devo usar um agente de compras em vez de comprar diretamente?**
 <details>
 <summary>Responder</summary>
 
-Quando você não tem presença local, idioma ou capacidade de controle de qualidade. Um agente encontra fornecedores, verifica-os, inspeciona mercadorias e consolida remessas recebendo uma comissão, geralmente de 2% a 10%. Para um primeiro pedido ou uma equipe pequena, um erro evitado pode ultrapassar a taxa.
+Quando você não tem presença local, idioma ou capacidade de controle de qualidade. Um agente encontra fornecedores, verifica-os, inspeciona mercadorias e consolida remessas por uma comissão, geralmente de 2% a 10%. Para um primeiro pedido ou uma equipe pequena, um erro evitado pode exceder a taxa.
 </details>
 
 **7. A margem de lucro de um intermediário realmente custa mais do que parece?**
-
 <details>
 <summary>Responder</summary>
 
-Sim, quando se aplicam direitos. Os impostos são cobrados sobre o valor da fatura. Em uma linha de imposto de 25%, uma margem comercial de 15% se torna cerca de 18,75% de custo extra no destino. Sempre modele o custo final, não apenas o preço ex-works.
+Sim, quando se aplicam taxas. As taxas são cobradas sobre o valor da fatura. Em uma linha de taxas de 25%, uma margem comercial de 15% se torna cerca de 18,75% de custo final extra. Sempre modele o custo final, não apenas o preço ex-works.
 </details>
 
 **8. Posso começar com uma empresa comercial e depois mudar para a fábrica?**
-
 <details>
 <summary>Responder</summary>
 
-Sim, e muitos compradores o fazem. Use um trader para testar vários SKUs em pequenas quantidades. Quando um número de peça provar que é vendido em volume, entre em contato diretamente com a fábrica. Você terá então os dados e a vantagem para justificar um relacionamento direto.
+Sim, e muitos compradores fazem isso. Use um comerciante para testar vários SKUs em pequenas quantidades. Quando um número de peça provar que vende em volume, entre em contato diretamente com a fábrica. Você terá então os dados e a vantagem para justificar um relacionamento direto.
 </details>
 
 ## Recursos relacionados
@@ -251,7 +242,7 @@ Sim, e muitos compradores o fazem. Use um trader para testar vários SKUs em peq
 - [Encontre fábricas confiáveis ​​de compostos de fibra de carbono na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/carbon-fiber-composite-factories-china/) — os três tipos de fornecedores em uma categoria.
 - [Por que trabalhar com um agente de fornecimento de peças automotivas na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) — valor, taxas e peças EV.
 - [Verifique os fornecedores de peças automotivas antes dos pedidos em grandes quantidades](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) — a lista de verificação profunda de due diligence.
-- [Feiras e referências de peças de automóveis](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/auto-parts-trade-shows-referrals/) — fornecedores verificados na China.
+- [Feiras e referências de autopeças](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/auto-parts-trade-shows-referrals/) — fornecedores verificados na China.
 - [Fornecimento de peças automotivas no Alibaba e 1688](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/sourcing-auto-parts-alibaba-1688/) - dicas práticas para compradores de reposição.
 - [Comparação de canais de fornecimento de peças automotivas na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-sourcing-channels/) — Alibaba, 1688, shows e mercados.
 
@@ -265,7 +256,7 @@ Sim, e muitos compradores o fazem. Use um trader para testar vários SKUs em peq
 - [Como importar peças automotivas da China](https://pepveri.com/pt/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/) — o processo completo.
 - [Certificações de peças automotivas: IATF 16949, DOT, E-Mark](https://pepveri.com/pt/resources/sourcing-considerations/supplier-verification-factory-audit/auto-parts-compliance-certifications/) — certificados por mercado.
 - [Explicação da qualidade das peças automotivas chinesas](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/) - teste um fornecedor.
-- [Visite os mercados e fábricas de peças de automóveis na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) — planeje uma viagem pessoalmente.
+- [Visite os mercados e fábricas de autopeças na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) — planeje uma viagem pessoalmente.
 - [Guia da cadeia de fornecimento de peças automotivas na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/) - do material à exportação.
 
 ## Trabalhe com um parceiro de fornecimento Pepveri

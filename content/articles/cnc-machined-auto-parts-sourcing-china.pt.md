@@ -1,7 +1,6 @@
 ---
-title: "Peças automotivas usinadas CNC: o que são e como obter peças CNC personalizadas na China"
-description: "Aprenda o que são peças automotivas usinadas CNC, qual processo se adapta ao seu projeto, como enviar desenhos, avaliar um fornecedor chinês e verificar a qualidade com relatórios FAI e CMM."
-lead: "Aprenda o que são peças automotivas usinadas CNC, qual processo se adapta ao seu projeto, como enviar desenhos, avaliar um fornecedor chinês e verificar a qualidade com relatórios FAI e CMM."
+title: "Peças Automotivas Usinadas CNC na China"
+lead: "Usinagem CNC exige mais do que um desenho. Saiba que evidências pedir ao fornecedor chinês."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Noções básicas de fornecimento de peças automotivas na China"
@@ -57,7 +56,7 @@ A maioria dos compradores diz “CNC” como se fosse um processo. É uma famíl
 | fresado de 5 ejes | A ferramenta alcança ângulos complexos em uma única configuração | Superfícies de forma livre, geometria ajustada | Impulsores, peças aeronáuticas, moldes. |
 | Torneado CNC | La pieza de trabajo gira, la herramienta permanece fija | Características redondas e cilíndricas. | Ejes, pasadores, casquilhos, conectores. |
 | Torneado tipo suíço | Apoie-se no ponto de corte. | Peças largas, delgadas e de pequeno diâmetro. | Exemplos em miniatura, pasadores de precisão. |
-| Eletroerosão por hilo | A descarga elétrica corta o material resistente. | Metais duros, perfis finos. | Engranajes, matrizes, ranuras intrincadas |
+| Eletroerosão por arame | A descarga elétrica corta o material resistente. | Metais duros, perfis finos. | Engranajes, matrizes, ranuras intrincadas |
 
 ### Fresamento e torneamento resolvem diferentes problemas
 
@@ -95,7 +94,7 @@ Uma marca de iluminação encomendou 1.500 caixas anodizadas. Metade das peças 
 
 ## Como preparar desenhos e arquivos para uma oficina CNC na China
 
-Seu desenho é o contrato. Um desenho vago convida a uma citação vaga e a uma parte que não cabe. Envie um arquivo 3D STEP ou IGES junto com um desenho 2D em PDF ou DWG. A qualidade das peças automotivas usinadas em CNC começa aqui, muito antes de a máquina funcionar.
+Seu desenho é o contrato. Um desenho vago convida a uma cotação vaga e a uma parte que não cabe. Envie um arquivo 3D STEP ou IGES junto com um desenho 2D em PDF ou DWG. A qualidade das peças automotivas usinadas em CNC começa aqui, muito antes de a máquina funcionar.
 
 Marque estes itens claramente:
 
@@ -117,7 +116,7 @@ Se precisar de ajuda para organizar a comunicação com os fornecedores, nosso [
 
 ## Como adquirir peças CNC personalizadas na China
 
-O fornecimento de peças automotivas usinadas CNC da China recompensa um pedido de triagem fixo. A China tem milhares de oficinas CNC. Eles variam desde fábricas certificadas pela IATF 16949 que atendem fabricantes de automóveis até pequenas oficinas com máquinas antigas de 3 eixos. O rótulo “fornecedor CNC” não diz quase nada. Use uma ordem de triagem fixa.
+O fornecimento de peças automotivas usinadas CNC da China recompensa um pedido de triagem fixo. A China tem milhares de oficinas CNC. Eles variam desde fábricas certificadas pela IATF 16949 que atendem fabricantes de automotivas até pequenas oficinas com máquinas antigas de 3 eixos. O rótulo “fornecedor CNC” não diz quase nada. Use uma ordem de triagem fixa.
 
 1. **Verifique a pessoa jurídica.** Solicite o alvará de funcionamento e o Código Unificado de Crédito Social de 18 dígitos. Verifique no Sistema Nacional de Publicidade de Informações de Crédito Empresarial. Verifique se o escopo inclui a fabricação e não apenas o comércio.
 2. **Leia o escopo do certificado.** ISO 9001 é a linha de base. A IATF 16949 é importante para a produção automotiva em série. O escopo deve abranger a usinagem CNC no local que fará sua peça. Um certificado da sede não conta.
@@ -165,7 +164,7 @@ Um comprador pagou US$ 40 por peça por cinco protótipos e US$ 4,20 cada por 5.
 ## Erros comuns de fornecimento
 
 - **Buscar a cotação mais baixa.** Muito abaixo do mercado geralmente significa material mais barato, menos cheques ou um intermediário.
-- **Aceitando "temos rigoroso controle de qualidade."** Solicite documentos. Fotos e palavras não são evidências.
+- **Aceitando “temos rigoroso controle de qualidade.”** Solicite documentos. Fotos e palavras não são evidências.
 - **Skipping FAI.** Este é o seguro mais barato em fornecimento de CNC.
 - **Envio de desenho incompleto.** Falta de tolerância ou notas de acabamento tornam-se disputas após o pagamento.
 - **Ignorando IP.** Sem NDA, sem controle de acesso, sem cláusula sobre quem possui as ferramentas.
@@ -177,23 +176,20 @@ Certa vez, um comprador alemão ignorou a FAI para economizar uma semana no lan�
 ## Perguntas frequentes
 
 **1. O que são peças automotivas usinadas em CNC?**
-
 <details>
 <summary>Responder</summary>
 
-São componentes cortados de um bloco sólido de metal ou plástico por ferramentas controladas por computador. Um programa digital orienta a fresa, de modo que a forma, a tolerância e o acabamento superficial vêm do desenho e não de um molde. O CNC atende a tolerâncias restritas, geometria complexa e volumes baixos a médios.
+São componentes cortados de um bloco sólido de metal ou plástico por ferramentas controladas por computador. Um programa digital orienta o cortador, de modo que a forma, a tolerância e o acabamento superficial vêm do desenho e não de um molde. O CNC atende a tolerâncias restritas, geometria complexa e volumes baixos a médios.
 </details>
 
 **2. Quando devo usar CNC em vez de fundição ou estampagem?**
-
 <details>
 <summary>Responder</summary>
 
-Use CNC para protótipos, volumes baixos, tolerâncias restritas e peças que mudam frequentemente. A fundição ou estampagem vence em formas simples de alto volume, uma vez que o ferramental é pago. Um ponto de equilíbrio comum varia de centenas a milhares de peças, dependendo da ferramenta.
+Use CNC para protótipos, volumes baixos, tolerâncias restritas e peças que mudam frequentemente. A fundição ou estampagem vence em formas simples de alto volume, uma vez que o ferramental é pago. Um ponto de equilíbrio comum fica entre centenas e milhares de peças, dependendo da ferramenta.
 </details>
 
 **3. Qual é a diferença entre fresamento CNC e torneamento CNC?**
-
 <details>
 <summary>Responder</summary>
 
@@ -201,51 +197,45 @@ O fresamento gira a ferramenta em torno de uma peça fixa e cria faces planas, r
 </details>
 
 **4. Preciso de CNC de 5 eixos para minha peça?**
-
 <details>
 <summary>Responder</summary>
 
-Somente se a geometria precisar. A usinagem de cinco eixos atinge superfícies complexas em uma configuração e reduz erros de manuseio, mas a taxa horária é maior. Um suporte simples em uma máquina de 3 eixos é mais barato. Peça ao fornecedor para justificar a contagem de eixos no seu desenho.
+Somente se a geometria precisar. A usinagem de cinco eixos atinge superfícies complexas em uma configuração e reduz erros de manuseio, mas a taxa horária é maior. Um suporte simples em uma máquina de 3 eixos é mais barato. Peça ao fornecedor para justificar a contagem de eixos em seu desenho.
 </details>
 
 **5. Que tolerância uma oficina CNC chinesa pode ter?**
-
 <details>
 <summary>Responder</summary>
 
-Muitas lojas citam mais ou menos 0,01 mm como capacidade de produção padrão. As características selecionadas podem atingir 0,005 mm e a retificação pode atingir 0,002 mm. Pergunte quais características mantêm a tolerância, em qual material, como ela é medida e se a temperatura é controlada.
+Muitas oficinas citam mais ou menos 0,01 mm como capacidade de produção padrão. As características selecionadas podem chegar a 0,005 mm e a retificação pode chegar a 0,002 mm. Pergunte quais características mantêm a tolerância, em qual material, como ela é medida e se a temperatura é controlada.
 </details>
 
 **6. O que é a inspeção do primeiro artigo e por que isso é importante?**
-
 <details>
 <summary>Responder</summary>
 
-FAI é uma verificação dimensional completa da primeira peça ou lote pequeno, mapeada para cada chamada do seu desenho. Ele detecta erros antes da produção em volume. Exija um relatório FAI com dados do CMM e aprove a amostra antes que o fornecedor continue.
+FAI é uma verificação dimensional completa da primeira peça ou lote pequeno, mapeada para cada chamada do seu desenho. Ela detecta erros antes da produção em volume. Exija um relatório FAI com dados CMM e aprove a amostra antes que o fornecedor continue.
 </details>
 
 **7. Como posso verificar um fornecedor de usinagem CNC na China?**
-
 <details>
 <summary>Responder</summary>
 
-Verifique o alvará de funcionamento e o Código Unificado do Crédito Social no cadastro nacional. Verifique se o escopo do certificado cobre a usinagem CNC no local de fabricação de sua peça. Solicite uma lista de máquinas, um relatório CMM e feedback do DFM antes de colocar o volume.
+Verifique a licença comercial e o Código de Crédito Social Unificado no registro nacional. Verifique se o escopo do certificado cobre a usinagem CNC no local de fabricação de sua peça. Solicite uma lista de máquinas, um relatório CMM e feedback do DFM antes de colocar o volume.
 </details>
 
 **8. Por que duas cotações CNC diferem tanto?**
-
 <details>
 <summary>Responder</summary>
 
-A cotação pode ocultar diferentes materiais, horas de máquina, custos de configuração, acabamentos e escopo de inspeção. Um preço muito abaixo do campo geralmente significa uma nota mais barata, operações ignoradas ou menos verificações. Peça um detalhamento dos itens de linha antes de comparar.
+A cotação pode ocultar diferentes materiais, horas de máquina, custos de configuração, acabamentos e escopo de inspeção. Um preço muito abaixo do campo geralmente significa uma qualidade mais barata, operações ignoradas ou menos verificações. Peça um detalhamento dos itens de linha antes de comparar.
 </details>
 
 **9. Quais arquivos devo enviar para um orçamento CNC?**
-
 <details>
 <summary>Responder</summary>
 
-Envie um arquivo 3D STEP ou IGES mais um desenho 2D em PDF ou DWG. Marque tolerâncias, material, acabamento superficial, pontos de referência e qualquer orientação esquerda ou direita. Um fornecedor que tira dúvidas sobre o sorteio costuma ser mais seguro do que aquele que faz a cotação em uma hora.
+Envie um arquivo 3D STEP ou IGES mais um desenho 2D em PDF ou DWG. Marque tolerâncias, material, acabamento superficial, pontos de referência e qualquer orientação esquerda ou direita. Um fornecedor que faz perguntas sobre o desenho geralmente é mais seguro do que aquele que faz uma cotação em uma hora.
 </details>
 
 ## Recursos relacionados

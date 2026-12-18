@@ -1,7 +1,6 @@
 ---
-title: "Fluxo de trabalho de desenvolvimento de produtos de peças automotivas de fibra de carbono: digitalização 3D, molde, disposição, cura"
-description: "Siga uma peça automotiva personalizada de fibra de carbono, desde digitalização 3D até CAD, moldagem, disposição, cura em autoclave e acabamento. Saiba quais evidências verificar em cada etapa."
-lead: "Siga uma peça automotiva personalizada de fibra de carbono, desde digitalização 3D até CAD, moldagem, disposição, cura em autoclave e acabamento. Saiba quais evidências verificar em cada etapa."
+title: "Como Desenvolver Peças de Fibra de Carbono"
+lead: "Cada etapa do carbono deixa uma evidência. Veja o que verificar da digitalização ao acabamento."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Considerações sobre fornecimento"
@@ -109,7 +108,7 @@ Esta etapa resiste à automação. Uma pessoa decide se cada camada fica plana e
 
 O livro de camadas é a instrução de disposição. Ele lista o material de cada camada, a orientação das fibras e a posição na pilha. Uma sequência típica pode colocar primeiro um véu superficial para aparência, depois camadas estruturais em 0 e 90 graus, depois um núcleo e depois as camadas de suporte. A ordem decide onde está a força.
 
-Se um suporte foi projetado para cargas ao longo de seu comprimento e as camadas foram colocadas sobre ele, a peça pode parecer perfeita e falhar precocemente. Peça o livro de folhas para sua parte. Você não precisa ler todas as linhas. Você precisa saber que existe um e que a fábrica o segue.
+Se um suporte foi projetado para cargas ao longo de seu comprimento e as camadas foram colocadas sobre ele, a peça pode parecer perfeita e falhar precocemente. Peça o livro de folhas para sua peça. Você não precisa ler todas as linhas. Você precisa saber que existe um e que a fábrica o segue.
 
 - Material e peso da camada.
 - Ângulo de fibra para cada camada.
@@ -126,7 +125,7 @@ Para pré-impregnado, uma autoclave normalmente funciona em torno de 120°C e 6 
 
 ### Por que o registro de cura é mais importante que o certificado
 
-Um certificado diz que a fábrica possui equipamentos. Um registro de cura diz o que aconteceu com sua parte. Peça o gráfico do ciclo: aceleração, retenção, pressão e resfriamento.
+Um certificado diz que a fábrica possui equipamentos. Um registro de cura diz o que aconteceu com sua peça. Peça o gráfico do ciclo: aceleração, retenção, pressão e resfriamento.
 
 A cura no forno apenas com vácuo é mais barata e pode ser adequada para uma capa cosmética ou peça de acabamento de baixa carga. Não atingirá o mesmo volume de fibra ou conteúdo de vazios que uma autoclave. Isso é uma compensação, e não uma fraude, se o processo corresponder ao trabalho da peça. O problema começa quando um comprador paga pela cura em autoclave e recebe peças curadas em forno sem registro.
 
@@ -169,7 +168,7 @@ Você não precisa ser um engenheiro composto. Você precisa de uma lista do que
 - **Na digitalização:** como a peça foi digitalizada, qual precisão foi usada e o mapa de desvio.
 - **No CAD:** o arquivo STEP ou IGES e a espessura da parede acordada.
 - **Na ferramenta:** fotos do mestre acabado e do teste do molde de produção.
-- **Na disposição:** o livro de camadas de sua parte.
+- **Na disposição:** o livro de camadas de sua peça.
 - **Na cura:** o registro de tempo-pressão-temperatura.
 - **No acabamento:** dimensões, peso, ajuste no carro real e padrão de acabamento.
 
@@ -190,64 +189,55 @@ Em um fluxo de trabalho de desenvolvimento de produtos de peças automotivas de 
 <details>
 <summary><strong>1. Qual é o fluxo de trabalho para desenvolver uma peça automotiva personalizada de fibra de carbono?</strong></summary>
 
-Ele funciona desde a digitalização 3D de um veículo real, passando pela engenharia reversa de digitalização para CAD, molde de trabalho e molde de produção, corte e disposição de pré-impregnado, ensacamento a vácuo e cura em autoclave, depois corte, acabamento e inspeção CNC. Cada estágio produz evidências que você pode verificar antes do início do próximo.
-
+Ele funciona desde a digitalização 3D de um veículo real, passando por engenharia reversa de digitalização para CAD, molde de trabalho e molde de produção, corte e disposição de pré-impregnado, ensacamento a vácuo e cura em autoclave, depois corte, acabamento e inspeção CNC. Cada estágio produz evidências que você pode verificar antes do início do próximo.
 </details>
 
 <details>
 <summary><strong>2. Por que as peças de fibra de carbono começam com uma digitalização 3D?</strong></summary>
 
-Porque uma peça que deve seguir a linha da carroceria de um carro não pode ser desenhada a partir de fotos ou amostra de outra marca. Uma varredura a laser captura a superfície real sem remover ou perfurar nada. Para trabalhos de montagem externa, uma precisão de digitalização em torno de 0,1 a 0,5 mm é geralmente a faixa de trabalho.
-
+Porque uma peça que deve seguir a linha da carroceria de um carro não pode ser projetada a partir de fotos ou amostras de outra marca. Uma varredura a laser captura a superfície real sem remover ou perfurar nada. Para trabalhos de montagem externa, uma precisão de varredura em torno de 0,1 a 0,5 mm é geralmente a faixa de trabalho.
 </details>
 
 <details>
 <summary><strong>3. Qual é a diferença entre um molde de trabalho e um molde de produção?</strong></summary>
 
-O molde de trabalho é o mestre, usinado a partir do CAD aprovado e finalizado manualmente. O molde de produção é feito a partir desse mestre, muitas vezes em fibra de carbono ou alumínio, e é o que realmente forma suas peças. Qualquer falha na superfície do molde de trabalho é copiada no molde de produção e depois em cada peça que ele fabrica.
-
+O molde de trabalho é o mestre, usinado a partir do CAD aprovado e finalizado à mão. O molde de produção é feito a partir desse mestre, geralmente em fibra de carbono ou alumínio, e é o que realmente forma suas peças. Qualquer falha na superfície do molde de trabalho é copiada no molde de produção e depois em cada peça que ele fabrica.
 </details>
 
 <details>
 <summary><strong>4. O que é um livro de folhas e por que devo pedir um?</strong></summary>
 
-Um livro de camadas é a instrução de disposição. Ele lista o material de cada camada, a orientação das fibras e a posição na pilha. A direção da fibra é de onde vem a resistência, portanto, duas peças que parecem idênticas podem se comportar de maneira muito diferente se as camadas forem colocadas na ordem errada. Peça para ver o livro de folhas de sua parte.
-
+Um livro de camadas é a instrução de disposição. Ele lista o material de cada camada, a orientação da fibra e a posição na pilha. A direção da fibra é de onde vem a resistência, portanto, duas peças que parecem idênticas podem se comportar de maneira muito diferente se as camadas forem colocadas na ordem errada. Peça para ver o livro de camadas da sua peça.
 </details>
 
 <details>
 <summary><strong>5. O que acontece durante a cura em autoclave?</strong></summary>
 
-A parte colocada é selada sob vácuo e colocada em autoclave, normalmente em torno de 120°C e 6 bar para pré-impregnado. O calor e a pressão unem as camadas, removem vazios e definem a forma e as propriedades finais. Um ciclo típico é registrado e entregue com as peças.
-
+A peça colocada é selada sob vácuo e colocada em uma autoclave, normalmente em torno de 120°C e 6 bar para pré-impregnado. O calor e a pressão unem as camadas, removem vazios e definem a forma e as propriedades finais. Um ciclo típico é registrado e entregue com as peças.
 </details>
 
 <details>
-<summary><strong>6. A cura em forno é igual à cura em autoclave?</strong></summary>
+<summary><strong>6. A cura em forno é o mesmo que cura em autoclave?</strong></summary>
 
-Não. Uma autoclave aplica pressão e também calor, o que consolida o laminado e reduz vazios. A cura em forno apenas com vácuo é mais barata e pode ser adequada para peças cosméticas ou de baixa carga, mas não atingirá o mesmo volume de fibra ou conteúdo de vazios. Combine o processo com o trabalho da peça.
-
+Não. Uma autoclave aplica pressão e também calor, o que consolida o laminado e reduz os vazios. A cura em forno apenas com vácuo é mais barata e pode ser adequada para peças cosméticas ou de baixa carga, mas não atingirá o mesmo volume de fibra ou conteúdo de vazios. Combine o processo com o trabalho da peça.
 </details>
 
 <details>
 <summary><strong>7. Qual é a precisão da digitalização para CAD de uma peça de fibra de carbono?</strong></summary>
 
-Depende do scanner, do tamanho e da superfície da peça e do uso. A digitalização portátil em torno de 0,1 mm é comum para trabalhos externos de reposição; a engenharia reversa geralmente precisa de 0,05 a 0,1 mm. O número que importa é o desvio nos recursos que devem caber, mostrados em um mapa de desvio, e não nas especificações do scanner de título.
-
+Depende do scanner, do tamanho e da superfície da peça e do uso. A digitalização portátil em torno de 0,1 mm é comum para trabalhos externos de reposição; a engenharia reversa geralmente precisa de 0,05 a 0,1 mm. O número que importa é o desvio nas características que devem caber, mostradas em um mapa de desvio, e não nas especificações principais do scanner.
 </details>
 
 <details>
 <summary><strong>8. Quanto tempo leva o desenvolvimento de peças personalizadas de fibra de carbono?</strong></summary>
 
-Uma simples peça cosmética pode mudar em poucas semanas. Uma peça que necessita de um novo molde de trabalho, vários testes de disposição e um ciclo de cura registrado geralmente leva mais tempo. O ferramental é o maior bloco de tempo. Solicite um cronograma passo a passo com uma data de amostra em cada portão.
-
+Uma peça cosmética simples pode ser movida em poucas semanas. Uma peça que precisa de um novo molde de trabalho, vários testes de disposição e um ciclo de cura registrado geralmente leva mais tempo. O ferramental é o maior bloco de tempo. Solicite um cronograma etapa por etapa com uma data de amostra em cada portão.
 </details>
 
 <details>
-<summary><strong>9. Como verifico a qualidade da peça acabada de fibra de carbono?</strong></summary>
+<summary><strong>9. Como posso verificar a qualidade da peça acabada de fibra de carbono?</strong></summary>
 
-Verifique as dimensões em relação ao CAD aprovado, o peso em relação ao alvo, o acabamento superficial em relação a um padrão acordado e ajuste no veículo real. Para peças estruturais, solicite o registro de cura e um teste de seção ou cupom. A trama visual por si só diz muito pouco sobre o laminado por baixo.
-
+Verifique as dimensões em relação ao CAD aprovado, o peso em relação ao alvo, o acabamento superficial em relação a um padrão acordado e o encaixe no veículo real. Para peças estruturais, solicite o registro de cura e um teste de seção ou cupom. A trama visual por si só diz muito pouco sobre o laminado abaixo.
 </details>
 
 ## Recursos relacionados

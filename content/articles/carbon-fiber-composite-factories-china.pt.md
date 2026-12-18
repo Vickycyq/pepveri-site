@@ -1,7 +1,6 @@
 ---
-title: "Como encontrar fábricas confiáveis ​​de compostos de fibra de carbono para peças automotivas na China"
-description: "Compare comerciantes de tecidos de carbono, oficinas de colocação manual e fábricas de autoclaves na China. Saiba qual processo se adapta à sua parte, quais registros solicitar e como verificar a capacidade real."
-lead: "Compare comerciantes de tecidos de carbono, oficinas de colocação manual e fábricas de autoclaves na China. Saiba qual processo se adapta à sua parte, quais registros solicitar e como verificar a capacidade real."
+title: "Fábricas de Compósitos de Fibra de Carbono na China"
+lead: "Nem todo fornecedor de carbono tem autoclave. Aprenda a distinguir oficina de fábrica antes de assinar."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Noções básicas de fornecimento de peças automotivas na China"
@@ -98,7 +97,7 @@ Solicite o alvará de funcionamento e seu código de 18 dígitos. Verifique em g
 
 Para a verificação completa, leia [como verificar fornecedores antes de pedidos em grandes quantidades](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/).
 
-## Quando um workshop Hand-Layup é a escolha certa
+## Quando um oficina de laminação manual é a escolha certa
 
 Não pague por recursos que você não usará.
 
@@ -146,7 +145,7 @@ Cenário: um comprador recebeu 200 barras de carbono. Dez quebraram no mesmo bur
 
 Uma boa fábrica questiona seu desenho. Ele sinaliza um raio interno agudo que retém resina ou uma pastilha que precisa de uma saliência moldada.
 
-Um vendedor que responde a todas as perguntas "sem problemas" está aceitando um pedido, e não projetando sua peça. Nosso [guia de dados de sourcing](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-export-data-trends/) adiciona contexto de mercado.
+Um vendedor que responde a todas as perguntas “sem problemas” está aceitando um pedido, e não projetando sua peça. Nosso [guia de dados de fornecimento](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-export-data-trends/) adiciona contexto de mercado.
 
 ## Documentos a serem solicitados antes de pagar
 
@@ -181,13 +180,13 @@ Fique atento aos números de fibra seca vendidos como números laminados. Um for
 
 ### Use um cenário de falha para testar a resposta
 
-Pergunte isto na RFQ: "Um exaustor delamina após seis meses em um clima quente. Qual registro você puxaria primeiro?"
+Pergunte isto na RFQ: “Um exaustor delamina após seis meses em um clima quente. Qual registro você puxaria primeiro?”
 
 Uma fábrica forte nomeia o lote do material, o gráfico de cura e o registro de preparação da superfície. Um fraco oferece outro capuz. A resposta diz como eles lidam com uma reclamação. Consulte [explicação da qualidade das peças automotivas chinesas](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/).
 
 ## Bandeiras vermelhas em cotações de fibra de carbono
 
-Uma citação ruim tem uma forma. Aprenda a ler.
+Uma cotação ruim tem uma forma. Aprenda a ler.
 
 Boas fábricas de compostos de fibra de carbono na China definem o preço do processo, não da promessa.
 
@@ -200,7 +199,7 @@ Boas fábricas de compostos de fibra de carbono na China definem o preço do pro
 - **Preço muito abaixo do campo** — geralmente camada mais fina ou menos camadas
 - **Pressão para pagar uma conta pessoal** — encerrar a conversa
 
-Um comprador comparou cinco orçamentos para uma tampa de porta-malas de carbono. Quatro ficaram entre US$ 260 e US$ 340. O quinto custou US$ 120. Essa citação usava uma pele de fibra de vidro com impressão em carbono. A borda posterior o denunciou. Diferenças de preços tão grandes têm uma razão.
+Um comprador comparou cinco orçamentos para uma tampa de porta-malas de carbono. Quatro ficaram entre US$ 260 e US$ 340. O quinto custou US$ 120. Essa cotação usava uma pele de fibra de vidro com impressão em carbono. A borda posterior o denunciou. Diferenças de preços tão grandes têm uma razão.
 
 ## Custo, MOQ e prazo de entrega por tipo de fornecedor
 
@@ -224,7 +223,7 @@ Siga a mesma ordem para todos os candidatos. Pule uma etapa e a comparação ser
 4. **Execute a auditoria ao vivo.** Caminhe pela planta, observe o navio, verifique o armazenamento de pré-impregnado, veja a bancada de inspeção.
 5. **Teste antes da escala.** Pague pelas amostras. Teste-os você mesmo. Em seguida, coloque 20 a 50 peças antes de um recipiente.
 
-Um comprador executou isso em um programa de ingestão de carbono. Três dos cinco candidatos falharam na verificação documental. Um deles falhou na caminhada porque a autoclave pertencia a um vizinho. O último fez 20 peças e duas falharam na montagem. Ele corrigiu o desenho antes de pedir 500. Um agente pode executar as etapas três e quatro. Veja [por que trabalhar com um agente de sourcing](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/).
+Um comprador executou isso em um programa de ingestão de carbono. Três dos cinco candidatos falharam na verificação documental. Um deles falhou na caminhada porque a autoclave pertencia a um vizinho. O último fez 20 peças e duas falharam na montagem. Ele corrigiu o desenho antes de pedir 500. Um agente pode executar as etapas três e quatro. Veja [por que trabalhar com um agente de compras](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/).
 
 ## Onde encontrar fábricas de peças automotivas de fibra de carbono
 
@@ -241,67 +240,59 @@ Encontrar nomes é fácil. Provar capacidade é mais difícil.
 ## Perguntas frequentes
 
 **1. Qual é a diferença entre um fornecedor de tecidos de carbono e uma fábrica de compostos de fibra de carbono?**
-
 <details>
 <summary>Responder</summary>
 
-Um fornecedor de tecido de carbono vende tecido ou pré-impregnado por metro. Não possui equipe de laminação, moldes e equipamentos de cura. Uma fábrica de compósitos pega seu desenho, constrói ou possui o molde, dispõe o material, cura-o e inspeciona a peça. Você pode comprar tecido de um comerciante, mas não pode encomendar um capuz acabado.
+Um fornecedor de tecido de carbono vende tecido ou pré-impregnado por metro. Não tem equipe de disposição, moldes e equipamento de cura. Uma fábrica de compósitos pega seu desenho, constrói ou possui o molde, armazena o material, cura-o e inspeciona a peça. Você pode comprar tecido de um comerciante, mas não pode encomendar um capuz acabado de um.
 </details>
 
 **2. Como posso saber se um fornecedor opera uma autoclave?**
-
 <details>
 <summary>Responder</summary>
 
-Solicite um vídeo do recipiente com a porta aberta, o gráfico de cura do seu lote e a placa de identificação da máquina. Uma autoclave precisa de um recipiente de pressão, um sistema de vácuo e um circuito de resfriamento controlado. Uma oficina que possui apenas forno ou saco a vácuo não pode produzir peças pré-impregnadas curadas em autoclave.
+Peça um vídeo do recipiente com a porta aberta, o gráfico de cura do seu lote e a placa de identificação da máquina. Uma autoclave precisa de um recipiente de pressão, um sistema de vácuo e um circuito de resfriamento controlado. Uma oficina que tenha apenas um forno ou um saco de vácuo não pode produzir peças pré-impregnadas curadas em autoclave.
 </details>
 
 **3. Preciso de fibra de carbono para autoclave para peças automotivas de reposição?**
-
 <details>
 <summary>Responder</summary>
 
-Não para todas as partes. Uma tampa de espelho ou um painel de acabamento interno pode vir de um bom processo de disposição úmida em saco a vácuo. Use pré-impregnado de autoclave para peças de suporte de carga, rodas, elos de suspensão e qualquer coisa que carregue cargas de colisão ou fadiga. Combine o processo com o trabalho e você deixará de pagar pela força que nunca usa.
+Não para todas as peças. Uma tampa de espelho ou um painel de acabamento interno pode vir de um bom processo de disposição úmida em saco a vácuo. Use pré-impregnado de autoclave para peças de suporte de carga, rodas, elos de suspensão e qualquer coisa que carregue cargas de colisão ou fadiga. Combine o processo com o trabalho e você parará de pagar pela força que nunca usa.
 </details>
 
 **4. Quais certificados uma fábrica de peças automotivas de fibra de carbono deve ter?**
-
 <details>
 <summary>Responder</summary>
 
-A ISO 9001 é a linha de base. A IATF 16949 é importante para peças fornecidas para programas de veículos. Solicite o escopo do certificado e verifique no site do órgão emissor. Solicite também certificados de materiais, registros de cura e relatórios de testes. Um certificado na parede nunca prova que a peça foi feita de acordo com as especificações.
+A ISO 9001 é a linha de base. A IATF 16949 é importante para peças fornecidas para programas de veículos. Solicite o escopo do certificado e verifique-o no site do órgão emissor. Solicite também certificados de materiais, registros de cura e relatórios de testes. Um certificado na parede nunca prova que a peça foi feita de acordo com as especificações.
 </details>
 
 **5. Quais relatórios de teste devo pedir?**
-
 <details>
 <summary>Responder</summary>
 
-Solicite dados de tração ASTM D3039, dados de flexão ASTM D7264 ou ISO 14125, cisalhamento interlaminar ASTM D2344 e ASTM D3171 para conteúdo de volume de fibra. Exija o método, a contagem de amostras e os valores brutos. Um único número sem método é marketing, não evidência.
+Peça dados de tração ASTM D3039, dados de flexão ASTM D7264 ou ISO 14125, cisalhamento interlaminar ASTM D2344 e ASTM D3171 para conteúdo de volume de fibra. Exija o método, contagem de amostras e valores brutos. Um único número sem método é marketing, não evidência.
 </details>
 
 **6. Por que duas cotações para a mesma parte de carbono diferem tanto?**
-
 <details>
 <summary>Responder</summary>
 
-Normalmente, o processo, o sistema de resina, o número de camadas, a propriedade do molde e o escopo da inspeção são diferentes. Uma cotação pode ser uma aplicação úmida em um molde copiado sem teste. Outro pode ser pré-impregnado em uma ferramenta digitalizada em 3D com um registro de cura. Compare essas cinco linhas antes de comparar o preço.
+Normalmente, o processo, o sistema de resina, o número de camadas, a propriedade do molde e o escopo da inspeção são diferentes. Uma cotação pode ser uma aplicação úmida em um molde copiado sem nenhum teste. Outra pode ser pré-impregnada em uma ferramenta digitalizada em 3D com um registro de cura. Compare essas cinco linhas antes de comparar o preço.
 </details>
 
 **7. Como faço para identificar uma empresa comercial se passando por uma fábrica?**
-
 <details>
 <summary>Responder</summary>
 
-Verifique a licença comercial em gsxt.gov.cn e procure fabricação no escopo. Peça uma caminhada ao vivo do portão até a sala de preparação. Pergunte quais etapas eles executam internamente. Um comerciante geralmente responde com um catálogo e uma lista de preços em vez de nomes de máquinas e registros de lotes.
+Verifique a licença comercial em gsxt.gov.cn e procure fabricação no escopo. Peça uma caminhada ao vivo do portão até a sala de preparação. Pergunte quais etapas eles realizam internamente. Um comerciante geralmente responde com um catálogo e uma lista de preços em vez de nomes de máquinas e registros de lote.
 </details>
 
 **8. O que é um MOQ realista e um prazo de entrega para peças automotivas de carbono personalizadas?**
-
 <details>
 <summary>Responder</summary>
 
-Para uma peça com molde existente, são comuns de 10 a 50 peças e as amostras podem ser enviadas em uma a três semanas. Uma nova ferramenta acrescenta cerca de três a seis semanas e uma taxa de ferramenta. A produção de 100 a 500 peças geralmente leva de quatro a oito semanas após a aprovação da amostra. Trate-os como intervalos de planejamento, não como promessas.
+Para uma peça com um molde existente, 10 a 50 peças são comuns e as amostras podem ser enviadas em uma a três semanas. Uma nova ferramenta acrescenta cerca de três a seis semanas e uma taxa de ferramental. Produção de 100 a 500 peças geralmente leva de quatro a oito semanas após a aprovação da amostra. Trate-os como intervalos de planejamento, não como promessas.
 </details>
 
 ## Recursos relacionados
@@ -330,7 +321,7 @@ Para uma peça com molde existente, são comuns de 10 a 50 peças e as amostras 
 - [Diferenças entre fábrica, comerciante, distribuidor e atacadista](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/) — qual tipo de fornecedor se adapta ao seu pedido.
 - [Comparação dos canais de fornecimento de peças automotivas na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-sourcing-channels/) — onde cada canal funciona melhor.
 - [Fornecimento de peças automotivas no Alibaba e 1688](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/sourcing-auto-parts-alibaba-1688/) - ferramentas e limites da plataforma.
-- [Feiras e referências de peças de automóveis](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/auto-parts-trade-shows-referrals/) — a verificação de leads de 24 a 48 horas.
+- [Feiras e referências de autopeças](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/auto-parts-trade-shows-referrals/) — a verificação de leads de 24 a 48 horas.
 - [Por que trabalhar com um agente de fornecimento de peças automotivas na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) — verificação local e taxas.
 - [Dados e tendências de exportação de peças automotivas da China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-export-data-trends/) — sinais de demanda por categoria.
 - [Certificações de peças automotivas: IATF 16949, DOT e E-Mark](https://pepveri.com/pt/resources/sourcing-considerations/supplier-verification-factory-audit/auto-parts-compliance-certifications/) — certificados por mercado.

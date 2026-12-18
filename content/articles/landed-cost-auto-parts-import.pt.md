@@ -1,7 +1,6 @@
 ---
-title: "Como calcular o custo final para peças automotivas importadas da China"
-description: "Uma fórmula passo a passo do custo final para autopeças da China: taxas, Seção 301, MPF, HMF, taxas de corretagem, exemplos trabalhados e os custos ocultos que os compradores não percebem."
-lead: "Uma fórmula passo a passo do custo final para autopeças da China: taxas, Seção 301, MPF, HMF, taxas de corretagem, exemplos trabalhados e os custos ocultos que os compradores não percebem."
+title: "Como Calcular o Custo de Importação"
+lead: "O preço da peça é só parte da conta. Some frete, imposto e custos de desembaraço antes de decidir."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Considerações sobre fornecimento"
@@ -21,7 +20,7 @@ faqs:
   - q: "Como a Seção 301 afeta o custo final de peças automotivas?"
     a: "Muitas peças automotivas de origem chinesa têm uma taxa adicional da Seção 301 além da taxa HTS normal. A taxa depende da classificação do produto. Sempre confirme o valor atual para seu código de 10 dígitos antes de definir o preço."
   - q: "Que custos ocultos os importadores esquecem?"
-    a: "Spreads de conversão de moeda, taxas de transferência, exames alfandegários, sobreestadia e detenção, testes de produtos, sobretaxas de alta temporada, entrega em áreas remotas e impostos pagos sobre mercadorias devolvidas que não podem ser recuperadas."
+    a: "Spreads de conversão de moeda, taxas de transferência, exames alfandegários, sobrestadia e detenção, testes de produtos, sobretaxas de alta temporada, entrega em áreas remotas e impostos pagos sobre mercadorias devolvidas que não podem ser recuperadas."
   - q: "Por que meu custo final por unidade cai quando eu peço mais?"
     a: "Custos fixos, como taxas de corretagem, títulos e MPF mínimo, são distribuídos por mais unidades. O frete também melhora com o volume. É por isso que um pequeno pedido experimental pode parecer caro por peça."
   - q: "Preciso de um despachante aduaneiro para calcular isso?"
@@ -118,7 +117,7 @@ O dever começa com a classificação HS da sua peça. O Sistema Harmonizado uti
 
 Para uma peça originária da China, a linha de imposto pode ter duas camadas. A primeira é a taxa normal de HTS. A segunda é qualquer obrigação adicional da Seção 301 que se aplique a esse código. Estes empilham; eles não se substituem.
 
-As taxas e listas mudaram repetidamente. Trate qualquer figura em um artigo como um exemplo de planejamento, não como uma citação. Confirme a taxa atual para o seu código exato de 10 dígitos com o CBP ou um corretor licenciado antes de definir um preço.
+As taxas e listas mudaram repetidamente. Trate qualquer figura em um artigo como um exemplo de planejamento, não como uma cotação. Confirme a taxa atual para o seu código exato de 10 dígitos com o CBP ou um corretor licenciado antes de definir um preço.
 
 Erros de classificação são caros. Um erro de um dígito pode alterar a taxa em dois dígitos e expô-lo a penalidades. Quando uma parte puder razoavelmente enquadrar-se em dois códigos, solicite uma decisão vinculativa. O [guia de dados de exportação](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-export-data-trends/) mostra como as categorias são definidas nas estatísticas comerciais, o que ajuda a enquadrar a questão.
 
@@ -181,7 +180,7 @@ A fórmula cobre as linhas padrão. Vários outros custos aparecem posteriorment
 | Exame e armazenamento adicional. | US$ 100–300 por dia | Quando um envio foi retido |
 | Testes e certificação de produtos. | US$ 500–5.000 por SKU | Antes de poder importar |
 | Recarga por temporada alta | 20-40% por cima da cozedura | agosto a outubro |
-| Entrega em áreas remotas | US$ 200–800 por frete | Quando seu almacén está no interior |
+| Entrega em áreas remotas | US$ 200–800 por frete | Quando seu armazém está no interior |
 | Imposto sobre as devoluções | Totalmente pago, não reembolsado | Quando os clientes devolvem produtos |
 
 Um contêiner retido em Long Beach por questão de documentação custou a um importador US$ 275 por dia durante quatro dias. Foram US$ 1.100 em uma remessa de US$ 6.000, dinheiro que ele nunca havia modelado. Uma retenção de três dias em outro pedido adicionou US$ 3 por unidade.
@@ -195,66 +194,57 @@ Crie colunas para SKU do fornecedor, preço unitário, quantidade, código HTS, 
 ## Perguntas frequentes
 
 <details>
-<summary><strong>1. Qual é o custo final na importação de peças automotivas?</strong></summary>
+<summary><strong>1. Qual é o custo final na importação de autopeças?</strong></summary>
 
 É o custo total de uma peça no momento em que ela chega ao seu armazém: preço do produto, frete, seguro, impostos, tarifas, taxas alfandegárias, taxas de corretagem e entrega local. A fatura do fornecedor é apenas a primeira linha.
-
 </details>
 
 <details>
 <summary><strong>2. Como calculo o custo final por unidade?</strong></summary>
 
-Adicione todas as linhas de custo da remessa e divida pelo número de unidades. Mantenha as cobranças fixas, como taxas de corretagem e MPF, em linhas separadas para que você possa ver como elas mudam com o tamanho do pedido.
-
+Adicione todas as linhas de custo da remessa e divida pelo número de unidades. Mantenha as cobranças fixas, como taxas de corretagem e MPF, como linhas separadas para que você possa ver como elas mudam com o tamanho do pedido.
 </details>
 
 <details>
 <summary><strong>3. O imposto é calculado sobre o valor FOB ou CIF?</strong></summary>
 
-Nos Estados Unidos, o imposto é baseado no valor da transação, geralmente o valor FOB no porto estrangeiro; frete e seguro estão excluídos. A UE e a maioria dos países avaliados pela OMC utilizam uma base CIF, pelo que o valor tributável inclui frete e seguro.
-
+Nos Estados Unidos, o imposto é baseado no valor da transação, geralmente o valor FOB no porto estrangeiro; frete e seguro estão excluídos. A UE e a maioria dos países avaliados pela OMC usam uma base CIF, portanto o valor tributável inclui frete e seguro.
 </details>
 
 <details>
 <summary><strong>4. O que são MPF e HMF?</strong></summary>
 
-MPF é a Taxa de Processamento de Mercadorias, 0,3464% do valor inserido dentro dos mínimos e máximos legais. HMF é a Taxa de Manutenção Portuária, de 0,125%, aplicada apenas aos embarques marítimos. Ambas são taxas federais dos EUA.
-
+MPF é a Taxa de Processamento de Mercadorias, 0,3464% do valor inserido dentro de um mínimo e máximo legal. HMF é a Taxa de Manutenção Portuária, 0,125%, aplicada apenas a remessas marítimas. Ambas são taxas federais dos EUA.
 </details>
 
 <details>
 <summary><strong>5. Como a Seção 301 afeta o custo final de peças automotivas?</strong></summary>
 
-Muitas peças automotivas de origem chinesa têm uma taxa adicional da Seção 301 além da taxa HTS normal. A tarifa depende da classificação do produto. Sempre confirme o valor atual do seu código de 10 dígitos antes de definir o preço.
-
+Muitas peças automotivas de origem chinesa têm uma taxa adicional da Seção 301 além da taxa HTS normal. A taxa depende da classificação do produto. Sempre confirme o valor atual para seu código de 10 dígitos antes de definir o preço.
 </details>
 
 <details>
 <summary><strong>6. Que custos ocultos os importadores esquecem?</strong></summary>
 
-Spreads de conversão de moeda, taxas de transferência, exames alfandegários, sobreestadia e detenção, testes de produtos, sobretaxas de alta temporada, entrega em áreas remotas e taxas pagas sobre mercadorias devolvidas que não podem ser recuperadas.
-
+Spreads de conversão de moeda, taxas de transferência, exames alfandegários, sobrestadia e detenção, testes de produtos, sobretaxas de alta temporada, entrega em áreas remotas e impostos pagos sobre mercadorias devolvidas que não podem ser recuperadas.
 </details>
 
 <details>
 <summary><strong>7. Por que meu custo final por unidade cai quando eu peço mais?</strong></summary>
 
-Custos fixos, como taxas de corretagem, títulos e mínimo de MPF, são distribuídos por mais unidades. O frete também melhora com o volume. É por isso que um pequeno pedido experimental pode parecer caro por peça.
-
+Custos fixos, como taxas de corretagem, títulos e MPF mínimo, são distribuídos por mais unidades. O frete também melhora com o volume. É por isso que um pequeno pedido experimental pode parecer caro por peça.
 </details>
 
 <details>
 <summary><strong>8. Preciso de um despachante aduaneiro para calcular isso?</strong></summary>
 
-Para uma remessa com tarifas elevadas ou com valor acima do limite de entrada informal, um corretor licenciado vale a taxa. Eles também podem confirmar seu código HTS e a taxa atual.
-
+Para uma remessa com tarifas empilhadas ou com valor acima do limite de entrada informal, um corretor licenciado vale a pena. Eles também podem confirmar seu código HTS e a taxa atual.
 </details>
 
 <details>
-<summary><strong>9. Qual é o erro de custo de entrega mais comum?</strong></summary>
+<summary><strong>9. Qual é o erro de custo final mais comum?</strong></summary>
 
-Usando o preço da fatura do fornecedor como custo das mercadorias. Precificar uma peça antes de adicionar impostos, taxas e entrega pode transformar uma margem saudável em perda sem qualquer aviso em seus dados de vendas.
-
+Usar o preço da fatura do fornecedor como custo das mercadorias. Precificar uma peça antes de adicionar impostos, taxas e entrega pode transformar uma margem saudável em perda sem qualquer aviso em seus dados de vendas.
 </details>
 
 ## Recursos relacionados

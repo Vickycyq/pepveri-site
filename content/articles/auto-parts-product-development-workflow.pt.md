@@ -1,7 +1,6 @@
 ---
-title: "Desenvolvimento e personalização de produtos de peças automotivas na China: fluxo de trabalho completo"
-description: "Um guia do comprador para o desenvolvimento de peças automotivas personalizadas na China. Sete etapas do conceito à produção, DFM, amostras, ferramentas, execuções piloto, PPAP e proteção do seu projeto."
-lead: "Um guia do comprador para o desenvolvimento de peças automotivas personalizadas na China. Sete etapas do conceito à produção, DFM, amostras, ferramentas, execuções piloto, PPAP e proteção do seu projeto."
+title: "Desenvolvimento de Autopeças na China"
+lead: "Personalizar uma peça envolve etapas que o comprador não vê. Saiba quais evidências pedir antes de pagar a próxima."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Considerações sobre fornecimento"
@@ -174,84 +173,66 @@ Rastreie defeitos, devoluções, refugos e ações corretivas em relação à ap
 ## Perguntas frequentes
 
 **1. Qual é o fluxo de trabalho para desenvolver uma peça automotiva personalizada na China?**
-
 <details>
 <summary>Responder</summary>
 
-Sete portas: validação de conceito, design e DFM, seleção de fábrica, prototipagem, ferramentas, execução piloto e produção em massa. As durações são indicativas, geralmente de quatro a doze meses para uma parte moderadamente complexa. Cada portão deve produzir evidências antes de você investir dinheiro no próximo.
-
+Sete portas: validação de conceito, design e DFM, seleção de fábrica, prototipagem, ferramentas, execução piloto e produção em massa. As durações são indicativas, geralmente de quatro a doze meses para uma peça moderadamente complexa. Cada porta deve produzir evidências antes de você comprometer dinheiro com a próxima.
 </details>
 
 **2. O que é DFM e por que isso é importante antes da ferramentaria?**
-
 <details>
 <summary>Responder</summary>
 
-Design for Manufacturing é uma revisão do seu CAD pela fábrica antes do molde ser cortado. Ele sinaliza paredes finas, cortes inferiores, tolerâncias estreitas e cantos agudos. Uma mudança na fase de desenho pode custar cinquenta dólares; a mesma mudança após o corte do aço pode custar milhares e semanas.
-
+Design for Manufacturing é uma revisão do seu CAD pela fábrica antes do molde ser cortado. Ele sinaliza paredes finas, cortes inferiores, tolerâncias apertadas e cantos afiados. Uma alteração na fase de desenho pode custar cinquenta dólares; a mesma alteração após o corte do aço pode custar milhares e semanas.
 </details>
 
 **3. Qual é a diferença entre um protótipo e um piloto?**
-
 <details>
 <summary>Responder</summary>
 
-Um protótipo comprova uma questão como forma ou ajuste, geralmente com impressão 3D ou CNC. Uma execução piloto utiliza o molde final, o material, os operadores e a linha para comprovar a repetência da produção. Um protótipo impresso não pode provar como uma peça moldada por injeção se comportará.
-
+Um protótipo comprova uma questão como forma ou ajuste, muitas vezes com impressão 3D ou CNC. Uma execução piloto utiliza o molde final, o material, os operadores e a linha para comprovar a produção repetível. Um protótipo impresso não pode provar como uma peça moldada por injeção se comportará.
 </details>
 
 **4. O que são amostras A, B, C e D no desenvolvimento de peças automotivas?**
-
 <details>
 <summary>Responder</summary>
 
-Uma função de verificação de amostras e ajuste. Amostras B validam o projeto em uma bancada ou bancada de teste. As amostras C vêm de ferramentas de intenção de produção. As amostras D são feitas na taxa de produção e suportam PPAP. A sequência passa da prova de projeto para a prova de processo.
-
+As amostras A verificam a função e o ajuste. As amostras B validam o projeto em uma bancada ou equipamento de teste. As amostras C vêm de ferramentas de intenção de produção. As amostras D são feitas na taxa de produção e suportam PPAP. ​​A sequência passa da prova do projeto para a prova do processo.
 </details>
 
 **5. O que são T0 e T1 no desenvolvimento de moldes?**
-
 <details>
 <summary>Responder</summary>
 
-T0 é o primeiro teste de uma nova ferramenta. T1 é a primeira amostra corrigida após alterações. Vários testes podem ser necessários antes que uma peça seja aceita. A unidade final aprovada torna-se a amostra dourada usada para julgar a produção posterior.
-
+T0 é o primeiro teste de uma nova ferramenta. T1 é a primeira amostra corrigida após as alterações. Vários testes podem ser necessários antes que uma peça seja aceita. A unidade final aprovada torna-se a amostra de ouro usada para avaliar a produção posterior.
 </details>
 
 **6. Preciso de PPAP para peças automotivas de reposição?**
-
 <details>
 <summary>Responder</summary>
 
-Para um programa de equipamento original ou de segurança, sim. Para muitas peças de reposição, uma inspeção do primeiro artigo e um plano de controle podem ser suficientes. Pergunte o que seu mercado e cliente exigem, em vez de pagar por documentos que ninguém lê.
-
+Para um programa de equipamento original ou de segurança, sim. Para muitas peças de reposição, uma inspeção do primeiro artigo mais um plano de controle podem ser suficientes. Pergunte o que seu mercado e cliente exigem em vez de pagar por documentos que ninguém lê.
 </details>
 
 **7. Como posso proteger meu projeto e ferramentas na China?**
-
 <details>
 <summary>Responder</summary>
 
-Assine um NDA antes de compartilhar o CAD, divulgue em etapas e indique por escrito quem é o proprietário dos desenhos, CAD, moldes e melhorias. Marque a ferramenta, registre sua localização e contagem de cavidades e solicite aprovação por escrito antes de movê-la ou copiá-la.
-
+Assine um NDA antes de compartilhar CAD, divulgue em etapas e declare por escrito quem possui desenhos, CAD, moldes e melhorias. Marque a ferramenta, registre sua localização e contagem de cavidades e exija aprovação por escrito antes de movê-la ou copiá-la.
 </details>
 
 **8. Quanto custa o desenvolvimento de peças automotivas personalizadas?**
-
 <details>
 <summary>Responder</summary>
 
-Os custos variam amplamente. Protótipos simples podem custar cerca de cinquenta dólares; as ferramentas variam de alguns milhares a dezenas de milhares, dependendo do tamanho, complexidade e cavidades. Uma cotação de molde baixa geralmente significa aço mais barato e uma vida útil mais curta da ferramenta. Trate os números como intervalos de planejamento.
-
+Os custos variam muito. Protótipos simples podem custar cerca de cinquenta dólares; ferramentas variam de alguns milhares a dezenas de milhares, dependendo do tamanho, complexidade e cavidades. Uma cotação baixa de molde geralmente significa aço mais barato e uma vida útil mais curta da ferramenta. Trate os números como faixas de planejamento.
 </details>
 
 **9. O que devo controlar após o início da produção?**
-
 <details>
 <summary>Responder</summary>
 
-Congele o desenho aprovado e a lista técnica com números de revisão. Exigir notificação e aprovação antes de qualquer alteração em material, componente, subcontratado, fábrica, ferramenta, processo ou embalagem. Rastreie defeitos, devoluções, refugos e ações corretivas em relação à aprovação original.
-
+Congele o desenho e a lista técnica aprovados com números de revisão. Exija notificação e aprovação antes de qualquer alteração no material, componente, subcontratado, fábrica, ferramenta, processo ou embalagem. Rastreie defeitos, devoluções, sucata e ações corretivas em relação à aprovação original.
 </details>
 
 ## Recursos relacionados

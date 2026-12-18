@@ -1,7 +1,6 @@
 ---
-title: "Guia de conformidade de peças automotivas: IATF 16949, ECE, CCC e regras de importação"
-description: "Um guia do comprador para conformidade de peças automotivas: IATF 16949, ISO 9001, ECE R90, E-mark, CCC e DOT. Saiba qual certificado se adapta a qual mercado."
-lead: "Um guia do comprador para conformidade de peças automotivas: IATF 16949, ISO 9001, ECE R90, E-mark, CCC e DOT. Saiba qual certificado se adapta a qual mercado."
+title: "Certificações de Autopeças: IATF e ECE"
+lead: "Um certificado na parede não prova que cobre a sua peça. Aprenda a ler o escopo e o número."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Considerações sobre fornecimento"
@@ -56,12 +55,12 @@ ISO 9001 é o padrão geral de gestão da qualidade. Qualquer indústria pode se
 
 | | Norma ISO 9001 | IATF16949 |
 |---|---|---|
-| Alcance | Qualquer indústria | Peças de serviço e produção de automóveis. |
+| Alcance | Qualquer indústria | Peças de serviço e produção de automotivas. |
 | Requisito básico | Ninguno | A norma ISO 9001 deve ser vigente. |
 | Histórico de desenvolvimento | Não é necessário | 12 meses de dados de qualidade, ou uma carta de conformidade se for mais recente |
 | ciclo de auditoria | 3 anos mais vigilância | 3 anos mais vigilância anual |
 | Expedido por | Qualquer organismo acreditado | Somente organismos de certificação contratados pela IATF |
-| Cubiertas | Sistema de gerenciamento | Sistema mais requisitos específicos de automoção |
+| Cobertura | Sistema de gerenciamento | Sistema mais requisitos específicos de automoção |
 
 ### A regra dos 12 meses que atrapalha novas fábricas
 
@@ -94,11 +93,11 @@ Isso não indica que a fábrica tem capacidade ociosa para seu pedido, que as fe
 
 A aprovação do produto é específica do mercado e é aqui que ocorre a maioria das falhas de conformidade de peças automotivas. A mesma pastilha de freio necessita de evidências diferentes em Munique, Detroit e Xangai.
 
-| Mercado | Estrutura | Peças típicas cubiertas | Naturaleza |
+| Mercado | Estrutura | Peças típicas cobertas | Natureza |
 |---|---|---|---|
 | União Europeia | Regulamentos ECE da ONU, marca E | Fricção do freio (R90), iluminação (R112, R148), espelhos, cristais | Homologação de tipo por um serviço técnico |
-| Estados Unidos | FMVSS, autocertificação | Iluminação, freios, neumáticos, vidros, asientos. | El fabricante certifica, la agencia hace cumplir |
-| Porcelana | CCC | Cristales de segurança, cintos de segurança, iluminação, espelhos, reposacabezas, tacógrafos, sinalização refletiva | Certificação de terceros, baseada em catálogo |
+| Estados Unidos | FMVSS, autocertificação | Iluminação, freios, pneus, vidros, assentos. | O fabricante certifica, a agência fiscaliza |
+| China | CCC | Cristales de segurança, cintos de segurança, iluminação, espelhos, reposacabezas, tacógrafos, sinalização refletiva | Certificação por terceiros, baseada em catálogo |
 | Golfo, Rússia, Brasil | OSG, CAO, INMETRO | Amplias categorias de veículos | Homologação de tipo regional |
 
 ### A regra que decide tudo
@@ -118,11 +117,11 @@ Esses dois são usados ​​​​como sinônimos. Eles não são.
 | | CEPE R90 | Marca E (outras regulamentações) |
 |---|---|---|
 | Se aplicar a | Pastilhas e forros de freio | Iluminação, espelhos, vidros, cinturões e muito mais. |
-| Rota de otorgamiento | Testes de assistência técnica contra a peça OE. | Homologação de tipo por parte de uma autoridade nacional |
+| Rota de concessão | Testes de assistência técnica contra a peça OE. | Homologação de tipo por parte de uma autoridade nacional |
 | Classificação | Número de aprovação no produto ou embalagem. | E e um número em um círculo, além do regulamento. |
 | ¿Transferível a outras partes? | Não, ligado às variantes aprovadas | Não, ligado ao tipo homologado |
 
-### O certificado que é real, mas não cobre a sua parte
+### O certificado que é real, mas não cobre a sua peça
 
 Um fornecedor pode possuir uma aprovação R90 genuína para um formato de almofada popular e cotá-lo em um formato diferente. O documento é autêntico, o número da peça na sua ordem de compra não está nele. A alfândega pode não perceber isso. O gerente de qualidade de um distribuidor o fará.
 
@@ -159,11 +158,11 @@ Isso transfere o trabalho para você. Uma lâmpada vendida como compatível deve
 
 ### Três suposições que falham
 
-- **"Tem uma marca E, portanto atende às leis dos EUA."** Não. Padrão diferente, teste diferente, marcação diferente.
-- **"A fábrica disse que é aprovado pelo DOT."** Não há certificado de aprovação para manter. Existe uma autocertificação e uma marcação. Peça o relatório de teste por trás dele.
-- **"A Amazon ou um mercado aceitou a listagem, portanto ela é compatível."** Listagens não são aprovações.
+- **“Tem uma marca E, portanto atende às leis dos EUA.”** Não. Padrão diferente, teste diferente, marcação diferente.
+- **“A fábrica disse que é aprovado pelo DOT.”** Não há certificado de aprovação para manter. Existe uma autocertificação e uma marcação. Peça o relatório de teste por trás dele.
+- **“A Amazon ou um mercado aceitou a listagem, portanto ela é compatível.”** Listagens não são aprovações.
 
-Para um pedido com destino aos EUA, faça uma pergunta direta: qual padrão FMVSS esta peça afirma atender e quem assinou o relatório de teste. Um fornecedor que não consegue responder não fez o trabalho e a responsabilidade recai sobre o importador registrado. Nossa observação sobre [diferenças de peças originais, OEM e pós-venda](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-oem-vin-genuine-aftermarket-parts-difference/) é útil aqui, porque "qualidade OEM" é uma frase de marketing, não um status de conformidade.
+Para um pedido com destino aos EUA, faça uma pergunta direta: qual padrão FMVSS esta peça afirma atender e quem assinou o relatório de teste. Um fornecedor que não consegue responder não fez o trabalho e a responsabilidade recai sobre o importador registrado. Nossa observação sobre [diferenças de peças originais, OEM e pós-venda](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-oem-vin-genuine-aftermarket-parts-difference/) é útil aqui, porque “qualidade OEM” é uma frase de marketing, não um status de conformidade.
 
 ## Certificação não é aprovação: PPAP, auditoria e instalação de segunda parte
 
@@ -173,7 +172,7 @@ Mesmo uma peça totalmente certificada pode falhar na linha. A certificação é
 
 **Auditorias de segunda parte**, como VDA 6.3, avaliam o processo no chão de fábrica, não a papelada. É assim que os OEMs decidem se uma planta certificada pode realmente manter tolerância em uma peça nova.
 
-**Fitment** é o último portão e aquele que os compradores do mercado de reposição pulam. A conformidade nunca prova que uma peça se ajusta a um veículo. Isso vem do número OE, da variante e da verificação dimensional. Comece com nosso guia para [fornecimento por número de peça OE](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-part-number-sourcing-auto-parts-china/).
+**Aplicação** é o último portão e aquele que os compradores do mercado de reposição pulam. A conformidade nunca prova que uma peça se ajusta a um veículo. Isso vem do número OE, da variante e da verificação dimensional. Comece com nosso guia para [fornecimento por número de peça OE](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-part-number-sourcing-auto-parts-china/).
 
 ### Onde a conformidade documental quebra silenciosamente
 
@@ -188,8 +187,8 @@ Trabalhe nas colunas. A coluna da direita é a única que encerra uma discussão
 | Pastilhas de freio, UE | CEPE R90 | Número de aprovação que indica as variantes de sua peça, impressa na caixa |
 | Iluminação, UE | Marca E baixo R112 ou R148 | Aprovação com o número de regulamento e país otorgante |
 | Iluminação ou vidro de segurança, China | CCC | Certificado no catálogo CCC, válido desde 2027. |
-| Iluminação ou neumáticos, EE. UU. | Autocertificação FMVSS | Informe-se para testar mais a marca DOT ou AS requerido |
-| Qualquer parte, qualquer mercado | ISO 9001 ou IATF 16949 | Entrada da base de dados da IATF que nomeia o local de fabricação |
+| Iluminação ou pneus, EE. UU. | Autocertificação FMVSS | Informe-se para testar mais a marca DOT ou AS requerido |
+| Qualquer peça, qualquer mercado | ISO 9001 ou IATF 16949 | Entrada da base de dados da IATF que nomeia o local de fabricação |
 | Pieza nueva, qualquer mercado. | PPAP ou primeiro artigo | Ordem de apresentação firmada com mais informações dimensionais. |
 | repetir pedido | Auditoria de processos | Último VDA 6.3 o relatório de auditoria da segunda parte |
 
@@ -212,64 +211,55 @@ Mantenha uma pasta de conformidade por peça: certificado, aprovação, relatór
 <details>
 <summary><strong>1. Qual é a diferença entre IATF 16949 e ISO 9001?</strong></summary>
 
-ISO 9001 é um padrão geral de gestão da qualidade para qualquer setor. A IATF 16949 baseia-se nele com requisitos específicos do setor automotivo. Nenhum deles certifica um produto; ambos descrevem como uma fábrica gerencia a qualidade.
-
+A ISO 9001 é um padrão geral de gestão de qualidade para qualquer indústria. A IATF 16949 baseia-se nela com requisitos específicos do setor automotivo. Nenhum deles certifica um produto; ambos descrevem como uma fábrica gerencia a qualidade.
 </details>
 
 <details>
 <summary><strong>2. A IATF 16949 é obrigatória para peças automotivas de reposição?</strong></summary>
 
-Geralmente não. É efetivamente exigido para fornecedores de nível 1 de fabricantes de veículos. Para peças puras de reposição, é voluntário, embora alguns compradores exijam isso. Os contratos do cliente e os manuais do fornecedor decidem.
-
+Normalmente não. É efetivamente exigido para fornecedores de nível 1 para fabricantes de veículos. Para peças de reposição puras, é voluntário, embora alguns compradores exijam isso. Os contratos do cliente e os manuais do fornecedor decidem.
 </details>
 
 <details>
-<summary><strong>3. Um certificado IATF 16949 significa que as peças são boas?</strong></summary>
+<summary><strong>3. Um certificado IATF 16949 significa que as peças estão boas?</strong></summary>
 
-Não. Significa que a fábrica possui um sistema de qualidade automotiva documentado. Você ainda precisa de evidências em nível de produto, como ECE R90 para pastilhas de freio, um relatório dimensional ou PPAP para uma peça específica.
-
+Não. Isso significa que a fábrica possui um sistema de qualidade automotiva documentado. Você ainda precisa de evidências em nível de produto, como ECE R90 para pastilhas de freio, um relatório dimensional ou PPAP para uma peça específica.
 </details>
 
 <details>
 <summary><strong>4. Como verifico um certificado IATF 16949?</strong></summary>
 
-Use a Verificação de Validade do Certificado da IATF, confirme se o órgão emissor é contratado pela IATF e verifique se o escopo cobre o local de fabricação real. Um certificado na sede não cobre uma fábrica de uma cidade diferente.
-
+Use a Verificação de Validade do Certificado IATF, confirme se o órgão emissor é contratado pela IATF e verifique se o escopo cobre o local de fabricação real. Um certificado em uma sede não cobre uma fábrica de uma cidade diferente.
 </details>
 
 <details>
 <summary><strong>5. O que é ECE R90 e quais peças precisam dele?</strong></summary>
 
 ECE R90 é um regulamento da ONU para peças de reposição de fricção de freio vendidas na Europa. Os testes comparam o desempenho com a peça original, incluindo desempenho a frio, sensibilidade à velocidade, desbotamento e recuperação, compressibilidade e resistência ao cisalhamento.
-
 </details>
 
 <details>
 <summary><strong>6. Qual é a diferença entre ECE R90 e E-mark?</strong></summary>
 
-R90 se aplica a peças de fricção de freio. Uma marca E ao abrigo de um regulamento da ONU aplica-se a outras categorias, como a iluminação. O número do regulamento é importante; uma marca para uma categoria não é transferida para outra.
-
+O R90 se aplica a peças de fricção de freio. Uma marca E sob um regulamento da ONU se aplica a outras categorias, como iluminação. O número do regulamento é importante; uma marca para uma categoria não é transferida para outra.
 </details>
 
 <details>
 <summary><strong>7. O que mudou com a certificação CCC em 2026?</strong></summary>
 
-O Anúncio SAMR 57 transferiu sete categorias de peças automotivas de autodeclaração para certificação de terceiros. As candidaturas foram abertas a 1 de julho de 2026, a conversão vence até 31 de dezembro de 2026 e o ​​certificado e a marca tornam-se obrigatórios a 1 de janeiro de 2027.
-
+O Anúncio SAMR 57 mudou sete categorias de peças automotivas de autodeclaração para certificação de terceiros. As inscrições foram abertas em 1º de julho de 2026, a conversão está prevista para 31 de dezembro de 2026, e o certificado e a marca tornam-se obrigatórios em 1º de janeiro de 2027.
 </details>
 
 <details>
-<summary><strong>8. As peças automotivas precisam de aprovação DOT nos Estados Unidos?</strong></summary>
+<summary><strong>8. As peças automotivas precisam de aprovação do DOT nos Estados Unidos?</strong></summary>
 
-Os EUA geralmente usam a autocertificação do fabricante em relação ao FMVSS, em vez de um sistema de aprovação de tipo. Uma peça com marca E não é automaticamente compatível nos EUA. Pergunte qual padrão o fornecedor certifica.
-
+Os EUA geralmente usam a autocertificação do fabricante contra FMVSS em vez de um sistema de aprovação de tipo. Uma peça com marca E não é automaticamente compatível nos EUA. Pergunte qual padrão o fornecedor certifica.
 </details>
 
 <details>
-<summary><strong>9. Quais certificações devo solicitar em um primeiro pedido de pós-venda?</strong></summary>
+<summary><strong>9. Quais certificações devo solicitar em um primeiro pedido de reposição?</strong></summary>
 
-Comece com as regras de mercado para a parte específica. Solicite IATF 16949 ou ISO 9001 como sinal do sistema, o certificado do produto relevante para o destino e um exemplo de relatório de teste. Verifique todos os documentos antes do pagamento.
-
+Comece com as regras de mercado para a peça específica. Solicite IATF 16949 ou ISO 9001 como sinal do sistema, o certificado do produto relevante para o destino e um relatório de teste de amostra. Verifique todos os documentos antes do pagamento.
 </details>
 
 ## Recursos relacionados
@@ -279,7 +269,7 @@ Comece com as regras de mercado para a parte específica. Solicite IATF 16949 ou
 - [Estratégia de lista de fornecedores aprovada para fornecedores de peças automotivas](https://pepveri.com/pt/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/) — rastreie a expiração do certificado como um KPI do fornecedor.
 - [Rastreabilidade de materiais de fibra de carbono](https://pepveri.com/pt/resources/sourcing-considerations/supplier-verification-factory-audit/carbon-fiber-material-traceability/) — como as evidências de lote a peça são construídas.
 - [Níveis de qualidade de peças automotivas pós-venda](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/) — o que o status de aprovação diz sobre o nível que você está comprando.
-- [OE, OEM, VIN e peças originais versus peças de reposição](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-oem-vin-genuine-aftermarket-parts-difference/) — por que "qualidade OEM" não é uma reivindicação de conformidade.
+- [OE, OEM, VIN e peças originais versus peças de reposição](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-oem-vin-genuine-aftermarket-parts-difference/) — por que “qualidade OEM” não é uma reivindicação de conformidade.
 - [Fornecimento de peças automotivas por número de peça original](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-part-number-sourcing-auto-parts-china/) — evidência de instalação que a certificação não pode fornecer.
 - [Classificação HS, taxas e custos ocultos para peças automotivas compostas de fibra de carbono](https://pepveri.com/pt/resources/sourcing-considerations/incoterms-landed-cost-payment/hs-code-carbon-fiber-auto-parts/) - o lado alfandegário do mesmo arquivo.
 - [Envio de peças automotivas da China: opções de frete para importadores](https://pepveri.com/pt/resources/sourcing-considerations/incoterms-landed-cost-payment/shipping-auto-parts-from-china/) - movimentos que dependem da documentação estar correta.

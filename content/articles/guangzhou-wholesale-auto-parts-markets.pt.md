@@ -1,7 +1,6 @@
 ---
-title: "Mercados atacadistas de peças automotivas de Guangzhou: uma rota de fornecimento de 3 dias"
-description: "Uma rota de 3 dias para um comprador pelos mercados atacadistas de peças automotivas de Guangzhou. Aonde ir, o que cada mercado vende, níveis reais de MOQ e como comprar peças usadas com segurança."
-lead: "Uma rota de 3 dias para um comprador pelos mercados atacadistas de peças automotivas de Guangzhou. Aonde ir, o que cada mercado vende, níveis reais de MOQ e como comprar peças usadas com segurança."
+title: "Mercado Atacadista de Autopeças em Guangzhou"
+lead: "Guangzhou continua sendo um dos principais pontos de compra de autopeças. Veja como circular pelos mercados com um objetivo claro."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Noções básicas de fornecimento de peças automotivas na China"
@@ -60,9 +59,9 @@ O Anhua Auto Parts Trading Center fica na No. 999 Cao Zhuang Middle Road, distri
 
 Em abril de 2025, o local sediou a Feira Internacional de Primavera de Peças Automotivas de Guangzhou. Mais de 500 expositores mostraram produtos. Os organizadores esperavam 5.000 compradores. A feira ocorreu paralelamente à Feira de Cantão, com ônibus para o local de Pazhou.
 
-Ande primeiro pelo chão. Não compre nada. Observe os números das barracas que correspondem à sua categoria. Depois volte e compare os preços em três barracas. Faça esta pergunta em chinês: 最低多少, ou "qual é o preço mais baixo?" Fotografe a placa da barraca com a etiqueta de preço no quadro. Você esquecerá os números na hora do almoço.
+Ande primeiro pelo chão. Não compre nada. Observe os números das barracas que correspondem à sua categoria. Depois volte e compare os preços em três barracas. Faça esta pergunta em chinês: 最低多少, ou “qual é o preço mais baixo?” Fotografe a placa da barraca com a etiqueta de preço no quadro. Você esquecerá os números na hora do almoço.
 
-- Melhor para: micro peças de automóveis, peças de automóveis importadas, peças de caminhões, iluminação, acessórios
+- Melhor para: micro autopeças, autopeças importadas, peças de caminhões, iluminação, acessórios
 - MOQ: geralmente 50 a 300 peças por SKU
 - Nível de preço: médio a baixo
 - Dica: o aeroporto de Baiyun fica próximo, então você pode enviar amostras rapidamente
@@ -118,7 +117,7 @@ Um distribuidor do Chile planejou sua viagem para a feira de abril. Ele tinha 12
 
 Um contato de travamento é apenas um começo. Muitos donos de barracas são comerciantes, não fábricas. Veja como descobrir.
 
-- Peça um passeio em vídeo ao vivo pelo workshop.
+- Peça um passeio em vídeo ao vivo pelo oficina.
 - Solicite a licença comercial. Combine o nome com a conta bancária.
 - Pergunte quais máquinas fizeram sua peça e quantos turnos são executados.
 - Solicite amostras de dois fornecedores, não de um.
@@ -135,11 +134,11 @@ Use esta tabela para planejar seus dias. É um mapa, não uma classificação. C
 | Mercado | Área | Produtos principais | Novo ou usado | Quantidade mínima de pedido típico | O melhor para |
 |---|---|---|---|---|---|
 | Novo Chen Tian (Huadu) | Huadu | Motores, caixas de câmbio, peças de carroceria. | Usado | 1 peça arriba | Peças desmontadas |
-| Centro comercial Anhua | Baiyun, 150.000 m² | Gama completa, micro e repuestos para caminhões. | Novo | 50–300 unidades | SKU mixtos |
+| Centro comercial Anhua | Baiyun, 150.000 m² | Gama completa, micro e repuestos para caminhões. | Novo | 50–300 unidades | SKUs mistos |
 | Zhiyou Internacional | Jianggao, 51.000 m2 | Partes mistas | Novos e usados | 50 peças arriba | Grande auditório |
 | Anhua Sanyuanli | Bai Yun | Microcoches, camionetas, lâmpadas. | Novo | 50 peças arriba | Pequenos compradores |
 | Jin Yong Fu | Yuexiu, rua Yongfu | Iluminação, HID, acessórios. | Novo | 50 peças arriba | Iluminação |
-| Cidade de repuestos de automóveis de Hua Nan | Este de Guangyuan | peças de luxo europeias | Novos e usados | 50 peças arriba | Marcas premium |
+| Cidade de repuestos de automotivas de Hua Nan | Este de Guangyuan | peças de luxo europeias | Novos e usados | 50 peças arriba | Marcas premium |
 | Conjunto de veículos elétricos Shiling | Huadu | Módulos de bateria, drivers. | Usado e novo | 1 peça arriba | peças de veículos elétricos |
 
 ### Qual mercado se adapta ao seu produto
@@ -171,10 +170,10 @@ Imprima esta tabela. Dê uma cópia ao seu intérprete. Isso mantém a viagem no
 
 Você não precisa de chinês fluente. Você precisa de quatro linhas.
 
-- **最低多少** — "Qual é o preço mais baixo?" Use-o depois de ver duas outras barracas.
-- **最小起订量** — "Qual é o pedido mínimo?" Pergunte isso antes do preço unitário.
-- **50/100/500 多少钱** — "Quanto custa 50, 100, 500?" Os níveis de volume movimentam o preço mais do que pechinchar.
-- **能发样品吗** — "Você pode enviar uma amostra?" Um verdadeiro fornecedor pode.
+- **最低多少** — “Qual é o preço mais baixo?” Use-o depois de ver duas outras barracas.
+- **最小起订量** — “Qual é o pedido mínimo?” Pergunte isso antes do preço unitário.
+- **50/100/500 多少钱** — “Quanto custa 50, 100, 500?” Os níveis de volume movimentam o preço mais do que pechinchar.
+- **能发样品吗** — “Você pode enviar uma amostra?” Um verdadeiro fornecedor pode.
 
 Diga os números em voz alta e mostre-os no seu telefone. Os vendedores escreverão os preços em uma calculadora. Tire uma foto dessa tela.
 
@@ -209,7 +208,6 @@ Um importador utilizou três transitários para três mercados. Sua fatura de fr
 ## Perguntas frequentes
 
 **1. O mercado de peças automotivas Chen Tian ainda está aberto?**
-
 <details>
 <summary>Responder</summary>
 
@@ -217,7 +215,6 @@ Não. O mercado original de Chen Tian em Baiyun fechou durante a reconstrução 
 </details>
 
 **2. Qual mercado de Guangzhou é melhor para peças automotivas usadas?**
-
 <details>
 <summary>Responder</summary>
 
@@ -225,7 +222,6 @@ O novo mercado Chen Tian em Huadu é o principal centro de peças desmontadas e 
 </details>
 
 **3. O que devo levar para um mercado de peças automotivas em Guangzhou?**
-
 <details>
 <summary>Responder</summary>
 
@@ -233,7 +229,6 @@ Traga seu passaporte, o VIN do veículo ou número do chassi e fotos nítidas da
 </details>
 
 **4. Como consigo um bom preço nos mercados de peças automotivas de Guangzhou?**
-
 <details>
 <summary>Responder</summary>
 
@@ -241,7 +236,6 @@ Compare pelo menos três barracas antes de comprar. Pergunte como o preço muda 
 </details>
 
 **5. Posso comprar peças automotivas em pequenas quantidades em Guangzhou?**
-
 <details>
 <summary>Responder</summary>
 
@@ -249,7 +243,6 @@ Sim. As bancas do mercado geralmente aceitam peças únicas ou pequenos lotes po
 </details>
 
 **6. Qual é a melhor época para visitar os mercados de peças automotivas de Guangzhou?**
-
 <details>
 <summary>Responder</summary>
 
@@ -257,7 +250,6 @@ Muitas feiras acontecem paralelamente à Feira de Cantão na primavera e no outo
 </details>
 
 **7. As peças usadas de Guangzhou são confiáveis?**
-
 <details>
 <summary>Responder</summary>
 
@@ -265,7 +257,6 @@ A condição varia. Pergunte sobre a origem, quilometragem e garantia. Verifique
 </details>
 
 **8. Como envio peças compradas em Guangzhou?**
-
 <details>
 <summary>Responder</summary>
 
@@ -283,7 +274,7 @@ Use um encaminhador para consolidar entre mercados. Peça a cada barraca para em
 - [Encontre fábricas confiáveis ​​de compostos de fibra de carbono na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/carbon-fiber-composite-factories-china/) — classifique os fornecedores de carbono antes de fazer uma lista restrita.
 - [Por que trabalhar com um agente de fornecimento de peças automotivas na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) — valor, taxas e peças EV.
 - [Verifique os fornecedores de peças automotivas antes dos pedidos em grandes quantidades](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) — a lista de verificação profunda de due diligence.
-- [Feiras e referências de peças de automóveis](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/auto-parts-trade-shows-referrals/) — fornecedores verificados na China.
+- [Feiras e referências de autopeças](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/auto-parts-trade-shows-referrals/) — fornecedores verificados na China.
 - [Fornecimento de peças automotivas no Alibaba e 1688](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/sourcing-auto-parts-alibaba-1688/) - dicas práticas para compradores de reposição.
 - [Comparação de canais de fornecimento de peças automotivas na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-sourcing-channels/) — Alibaba, 1688, shows e mercados.
 - [Diferenças entre fábrica, comerciante, distribuidor e atacadista](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/) — qual tipo de fornecedor se adapta ao seu pedido.
@@ -293,13 +284,13 @@ Use um encaminhador para consolidar entre mercados. Peça a cada barraca para em
 - [Clusters de fibra de carbono e autopeças compostas da China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/carbon-fiber-auto-parts-clusters/) - fibra, modificação e peças estruturais.
 - [OEM vs pós-venda vs peças automotivas usadas](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/oem-aftermarket-used-auto-parts/) — três categorias, três métodos de fornecimento.
 - [Riscos comuns na aquisição de peças automotivas e como um agente ajuda](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/) — evite fraudes e remessas incorretas.
-- [Visite os mercados e fábricas de peças de automóveis na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) — planeje sua viagem de abastecimento pessoalmente.
+- [Visite os mercados e fábricas de autopeças na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) — planeje sua viagem de abastecimento pessoalmente.
 - [Guia do mercado atacadista de peças automotivas na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-wholesale-markets-guide/) - escolha o mercado certo antes de voar.
 
 - [Centros de peças automotivas de Guangdong: Guangzhou, Foshan e Shenzhen](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangdong-auto-parts-hubs/) — o mapa de três centros.
 - [Visão geral dos clusters industriais de peças automotivas na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-industrial-clusters/) - o quadro nacional completo.
 - [Painéis de carroceria e centro de peças de colisão em Changzhou](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/changzhou-auto-parts-hub/) - peças de carroceria de qualidade OEM.
-- [Wenzhou & Rui'an: cluster de reposição completo de Zhejiang](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) - freios, filtros e sensores.
+- [Wenzhou & Rui’an: cluster de reposição completo de Zhejiang](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) - freios, filtros e sensores.
 - [Viagem de ferramentas de Ningbo e Yuyao](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/ningbo-yuyao-mold-sourcing/) — a rota do molde de três dias.
 - [Guia do cluster de peças automotivas de Taizhou](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/taizhou-auto-parts-cluster/) - motores e motocicletas.
 - [Cluster de peças automotivas de Sichuan e Chongqing](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/sichuan-chongqing-auto-parts-cluster/) — motores, componentes pesados ​​e EV.

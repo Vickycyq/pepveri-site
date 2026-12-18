@@ -1,7 +1,6 @@
 ---
-title: "Fornecimento de peças automotivas EV da China: conformidade, remessa e instalação"
-description: "Um guia do comprador para fornecimento de peças automotivas EV na China. As quatro famílias de peças, remessa UN38.3 e Classe 9, correspondência de software e risco de garantia."
-lead: "Um guia do comprador para fornecimento de peças automotivas EV na China. As quatro famílias de peças, remessa UN38.3 e Classe 9, correspondência de software e risco de garantia."
+title: "Autopeças para Veículos Elétricos da China"
+lead: "Peças EV têm uma camada extra de certificação. Veja o que conferir antes de comprar baterias e componentes na China."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Considerações sobre fornecimento"
@@ -15,7 +14,7 @@ faqs:
   - q: "Por que uma oficina não pode simplesmente substituir uma célula defeituosa em uma bateria de EV chinesa?"
     a: "A maioria dos packs modernos usam construção célula a pack com adesivos estruturais que são difíceis de remover sem danificar as células próximas. Mesmo após um reparo físico, você precisa do software OEM para reequilibrar o pack e limpar os códigos de falha do BMS, ou o carro permanecerá imobilizado."
   - q: "Quais são as três partes elétricas de um EV?"
-    a: "“Eles são a bateria, o motor de tração e a unidade de controle elétrico, que inclui o inversor. Em muitos veículos elétricos chineses, uma falha em um deles significa que todo o conjunto é substituído em vez de reparado."
+    a: "Eles são a bateria, o motor de tração e a unidade de controle elétrico, que inclui o inversor. Em muitos veículos elétricos chineses, uma falha em um deles significa que todo o conjunto é substituído em vez de reparado."
   - q: "O que é o ONU 38.3 e quem deve fornecê-lo?"
     a: "É um conjunto de oito testes de transporte para células e baterias de lítio, numerados de T1 a T8. Peça ao fabricante das células o relatório completo, não um resumo do vendedor. A alfândega pode apreender uma remessa que chegue sem ele."
   - q: "As peças EV da China vêm com garantia?"
@@ -58,7 +57,7 @@ Para a base geral de fornecimento, comece com nosso [guia de verificação de fo
 
 Nem toda peça EV é uma bateria. Nas peças automotivas EV fornecidas pela China, a categoria se divide em quatro famílias com necessidades de remessa e conformidade muito diferentes. Misturá-los em um plano é o erro de primeira ordem mais comum.
 
-| parte da família | Exemplos | Envio e cumprimento | Sensibilidade ao custo |
+| peça da família | Exemplos | Envio e cumprimento | Sensibilidade ao custo |
 |---|---|---|---|
 | Energia e bateria | Pacotes, módulos, celdas, BMS | Mercadorias perigosas de classe 9, ONU 38.3 completa | muito alto |
 | Sistemas de carga | Wallboxes, carregadores rápidos CC, cabos | Certificados de conformidade, testes EMC | Médio a alto |
@@ -71,7 +70,7 @@ Um importador do Golfo construiu um primeiro pedido de filtros e suspensão para
 
 O grupo geral elétrico e corporal é o ponto de entrada mais fácil. Um sensor ou display é enviado como qualquer outra peça e falha como qualquer outra peça. Ele ensina como um fornecedor cota, embala e reage a um defeito. Só então você deve adicionar hardware de carregamento ou baterias.
 
-O volume por trás disso é real. O Golfo importou cerca de 7,4 mil milhões de dólares em veículos elétricos chineses em 2025, um aumento de 92%. As marcas chinesas detinham mais de 20% das vendas de automóveis novos em todo o GCC, e a BYD sozinha detinha cerca de 60% do mercado de veículos elétricos do Médio Oriente. As vendas de veículos elétricos sauditas cresceram 78% em 2025, para cerca de 44.800 unidades, e as vendas da BYD aumentaram 277% no primeiro semestre de 2026. As peças sobressalentes seguem a frota vendida, não o ciclo de notícias. Nosso [guia de exportação de dados](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-export-data-trends/) coloca esses números em contexto.
+O volume por trás disso é real. O Golfo importou cerca de 7,4 mil milhões de dólares em veículos elétricos chineses em 2025, um aumento de 92%. As marcas chinesas detinham mais de 20% das vendas de automotivas novos em todo o GCC, e a BYD sozinha detinha cerca de 60% do mercado de veículos elétricos do Médio Oriente. As vendas de veículos elétricos sauditas cresceram 78% em 2025, para cerca de 44.800 unidades, e as vendas da BYD aumentaram 277% no primeiro semestre de 2026. As peças sobressalentes seguem a frota vendida, não o ciclo de notícias. Nosso [guia de exportação de dados](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-export-data-trends/) coloca esses números em contexto.
 
 ## A regra somente substituição para componentes EV chineses
 
@@ -130,11 +129,11 @@ Para sistemas de 540 V a 800 V, pergunte também sobre monitoramento de isolamen
 
 ## Onde adquirir peças automotivas EV: três rotas comparadas
 
-Não existe um único canal bom para cada parte do EV. O caminho certo depende se a peça é um conjunto regulamentado ou um componente eletrônico comercial.
+Não existe um único canal bom para cada peça do EV. O caminho certo depende se a peça é um conjunto regulamentado ou um componente eletrônico comercial.
 
 | Ruta | O melhor para | Fortaleza | Limitar |
 |---|---|---|---|
-| Direto do fabricante de nível 1 | Motores, inversores, OBC | Trazabilidad a nivel de fabricante, preços a escala | Compromissos de volume, sem marca de automóvel |
+| Direto do fabricante de nível 1 | Motores, inversores, OBC | Trazabilidad a nivel de fabricante, preços a escala | Compromissos de volume, sem marca de automotivo |
 | Serviço social autorizado na China | Pacotes de baterias, conjuntos OEM | Compra legal, faturas rastreáveis, documentos de exportação. | Necessita de uma parada de marcha documentada no estrangeiro |
 | Distribuidor de componentes de nível 2 | Contatores, relés, pequenos aparelhos eletrônicos. | Baixo custo, rápido para peças pequenas | Sem garantia de nível de ensamblaje |
 
@@ -187,71 +186,62 @@ Execute esta lista antes de transferir um depósito. Cada linha remove uma falha
 - Reserve um despachante certificado para a carga relevante.
 - Inspecione um primeiro artigo antes de liberar o pagamento do saldo.
 
-Há mais margem disponível em peças EV do que em muitas categorias convencionais. Perde-se nos detalhes: um relatório perdido, um módulo bloqueado, uma garantia que ninguém honra. Nosso [guia de risco de sourcing](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/) cobre o conjunto mais amplo de problemas, e o [guia de valor do agente](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) explica quando a ajuda local se paga.
+Há mais margem disponível em peças EV do que em muitas categorias convencionais. Perde-se nos detalhes: um relatório perdido, um módulo bloqueado, uma garantia que ninguém honra. Nosso [guia de risco de fornecimento](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/) cobre o conjunto mais amplo de problemas, e o [guia de valor do agente](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) explica quando a ajuda local se paga.
 
 ## Perguntas frequentes
 
 <details>
 <summary><strong>1. Posso importar baterias EV da China?</strong></summary>
 
-Sim, mas são enviados como mercadorias perigosas Classe 9. Você precisa de um relatório de teste completo da ONU 38.3, uma declaração correta de mercadorias perigosas, uma embalagem compatível e um despachante certificado para conjuntos de lítio. Nunca reserve uma bateria como carga normal.
-
+Sim, mas eles são enviados como mercadorias perigosas Classe 9. Você precisa de um relatório de teste completo da ONU 38.3, uma declaração correta de mercadorias perigosas, embalagem compatível e um despachante certificado para conjuntos de lítio. Nunca reserve uma bateria como carga comum.
 </details>
 
 <details>
-<summary><strong>2. Por que uma oficina não pode simplesmente substituir uma célula ruim em uma bateria EV chinesa?</strong></summary>
+<summary><strong>2. Por que uma oficina não pode simplesmente substituir uma célula defeituosa em uma bateria de EV chinesa?</strong></summary>
 
-A maioria das embalagens modernas usa construção célula a embalagem com adesivos estruturais que são difíceis de remover sem danificar as células próximas. Mesmo após um reparo físico, você precisa do software OEM para reequilibrar o pacote e limpar os códigos de falha do BMS, ou o carro permanecerá imobilizado.
-
+A maioria dos packs modernos usam construção célula a pack com adesivos estruturais que são difíceis de remover sem danificar as células próximas. Mesmo após um reparo físico, você precisa do software OEM para reequilibrar o pack e limpar os códigos de falha do BMS, ou o carro permanecerá imobilizado.
 </details>
 
 <details>
 <summary><strong>3. Quais são as três partes elétricas de um EV?</strong></summary>
 
-São eles a bateria, o motor de tração e a unidade de controle elétrico, que inclui o inversor. Em muitos veículos elétricos chineses, uma falha num destes significa que todo o conjunto é substituído em vez de reparado. Isso determina tanto o custo quanto a rota de fornecimento.
-
+Eles são a bateria, o motor de tração e a unidade de controle elétrico, que inclui o inversor. Em muitos veículos elétricos chineses, uma falha em um deles significa que todo o conjunto é substituído em vez de reparado.
 </details>
 
 <details>
 <summary><strong>4. O que é o ONU 38.3 e quem deve fornecê-lo?</strong></summary>
 
-É um conjunto de oito testes de transporte para células e baterias de lítio, numerados de T1 a T8. Peça ao fabricante do celular o relatório completo, não um resumo do vendedor. A alfândega pode apreender uma remessa que chegue sem ela.
-
+É um conjunto de oito testes de transporte para células e baterias de lítio, numerados de T1 a T8. Peça ao fabricante das células o relatório completo, não um resumo do vendedor. A alfândega pode apreender uma remessa que chegue sem ele.
 </details>
 
 <details>
 <summary><strong>5. As peças EV da China vêm com garantia?</strong></summary>
 
-Não presuma isso. Os veículos de exportação paralela muitas vezes ficam fora da garantia oficial no mercado de destino. Obtenha os termos por escrito do vendedor para seu VIN e país. Muitos importadores fixam o preço de uma reserva de garantia ou compram cobertura de terceiros.
-
+Não presuma isso. Os veículos de exportação paralela geralmente ficam fora da garantia oficial no mercado de destino. Obtenha os termos por escrito do vendedor para seu VIN e país. Muitos importadores definem o preço de uma reserva de garantia ou compram cobertura de terceiros.
 </details>
 
 <details>
-<summary><strong>6. Posso adquirir motores EV e inversores diretamente de fornecedores de Nível 1?</strong></summary>
+<summary><strong>6. Posso adquirir motores e inversores EV diretamente de fornecedores de nível 1?</strong></summary>
 
 Muitas vezes sim, para montagens funcionalmente equivalentes. Confirme o número da peça, o caminho de inicialização do software, o limite da garantia e a conformidade do mercado de destino por escrito antes de fazer o pedido. Normalmente você não pode comprar uma unidade da marca do carro, mas pode comprar a montagem do fabricante.
-
 </details>
 
 <details>
 <summary><strong>7. O que é um OBC e o que devo verificar antes de comprar um?</strong></summary>
 
-O carregador integrado converte a entrada CA em CC para a bateria. Verifique a tensão de entrada, a potência nominal, o tipo de conector e a compatibilidade do protocolo com o seu veículo. Para a Europa e os EUA, confirme os certificados EMC e de conformidade do seu mercado.
-
+O carregador integrado converte a entrada CA em CC para a bateria. Verifique a tensão de entrada, a potência nominal, o tipo de conector e a compatibilidade do protocolo com o seu veículo. Para a Europa e os EUA, confirme a EMC e os certificados de conformidade para o seu mercado.
 </details>
 
 <details>
 <summary><strong>8. Como posso verificar um fornecedor chinês de peças para veículos elétricos?</strong></summary>
 
-Mapeie quem realmente fabrica a peça, confirme se a IATF 16949 cobre o local de fabricação e verifique o acesso para diagnóstico e comissionamento. Para conjuntos de baterias, trabalhe com um parceiro de serviços licenciado na China que possa emitir faturas rastreáveis ​​e documentos de exportação.
-
+Mapeie quem realmente fabrica a peça, confirme que a IATF 16949 cobre o local de fabricação e verifique o acesso de diagnóstico e comissionamento. Para conjuntos de baterias, trabalhe com um parceiro de serviços licenciado na China que possa emitir faturas rastreáveis ​​e documentos de exportação.
 </details>
 
 <details>
-<summary><strong>9. As peças sobressalentes de EV da China são mais baratas do que OEM?</strong></summary>
+<summary><strong>9. As peças sobressalentes para veículos elétricos da China são mais baratas do que as OEM?</strong></summary>
 
-Normalmente, mas o preço unitário é apenas um bloco do custo final. Adicione frete de mercadorias perigosas, testes de conformidade, reserva de garantia e possível retrabalho para correspondência de software. Modele tudo isso antes de comparar uma cotação com um preço OEM.
-
+Normalmente, mas o preço unitário é apenas um bloco do custo final. Adicione frete de mercadorias perigosas, testes de conformidade, uma reserva de garantia e possível retrabalho para correspondência de software. Modele tudo isso antes de comparar uma cotação com um preço OEM.
 </details>
 
 ## Recursos relacionados

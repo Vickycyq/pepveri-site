@@ -1,7 +1,6 @@
 ---
-title: "Fornecimento de peças automotivas de reposição na China: níveis de qualidade e erros comuns"
-description: "Entenda os quatro níveis de qualidade das peças automotivas de reposição na China, como verificar cada um deles com evidências reais, qual nível se adapta a cada peça e os erros que custam dinheiro aos compradores."
-lead: "Entenda os quatro níveis de qualidade das peças automotivas de reposição na China, como verificar cada um deles com evidências reais, qual nível se adapta a cada peça e os erros que custam dinheiro aos compradores."
+title: "Níveis de Qualidade das Autopeças de Reposição"
+lead: "Quatro preços para a mesma peça significam quatro níveis de qualidade. Aprenda a ler o que cada fornecedor está vendendo."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Noções básicas de fornecimento de peças automotivas na China"
@@ -52,9 +51,9 @@ Uma economia de US$ 0,50 em um rotor parece pequena. Com 10.000 unidades, é din
 
 ## Os quatro níveis de qualidade das peças automotivas de reposição
 
-Use esta tabela para fazer uma cotação antes de julgar seu preço. O índice usa a parte do revendedor como 100.
+Use esta tabela para fazer uma cotação antes de julgar seu preço. O índice usa a peça do revendedor como 100.
 
-| Nível | o que é | índice de preços | Tente solicitar | O melhor para | Diretor Riesgo |
+| Nível | o que é | índice de preços | Tente solicitar | O melhor para | Direto |
 |---|---|---|---|---|---|
 | 1. Equivalente a OEM/OES | Fabricado por um fornecedor OE de acordo com as especificações originais, marca própria. | 45–70 | Código de provedor, publicado, IATF 16949 no site | Peças de segurança eletrônica. | O fornecedor pode criar uma linha de possibilidade diferente |
 | 2. Mercado de repuestos premium | Marca independente que cumpra ou supere as especificações OE | 25–50 | Dados de marca, relatório de teste, garantia. | Suspensão, bombas, peças de desgaste. | Qualidade ideal em todas as linhas de produtos |
@@ -96,7 +95,7 @@ Palavras não custam nada. As evidências separam uma reivindicação de Nível 
 - **Classe do material e MTC.** Um certificado de teste de usinagem vincula o metal ao lote. Sem ele, você não pode rejeitar uma substituição.
 - **dados de pulverização de sal.** ASTM B117 cobre a vida útil do revestimento. As peças para exportação geralmente duram 240 horas ou mais.
 
-Um comprador de bombas d'água aprendeu isso da maneira mais difícil. O projeto original usava um impulsor de plástico que falhou. Existiam três versões de reposição: plástico, composto e metal. Ele estocou o compósito e o metal como dois SKUs separados. Um cobria o cliente com orçamento limitado. A outra cobria o cliente que desejava uma solução permanente. Armazenar apenas a versão barata teria perdido metade do mercado.
+Um comprador de bombas d’água aprendeu isso da maneira mais difícil. O projeto original usava um impulsor de plástico que falhou. Existiam três versões de reposição: plástico, composto e metal. Ele estocou o compósito e o metal como dois SKUs separados. Um cobria o cliente com orçamento limitado. A outra cobria o cliente que desejava uma solução permanente. Armazenar apenas a versão barata teria perdido metade do mercado.
 
 Para verificações mais amplas sobre o fornecedor por trás da reclamação, leia [verificar fornecedores antes de pedidos em grandes quantidades](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/).
 
@@ -104,9 +103,9 @@ Para verificações mais amplas sobre o fornecedor por trás da reclamação, le
 
 Nunca defina uma camada para todo o catálogo. Defina uma regra por família de peças.
 
-| parte da família | nível sensato | Razão |
+| peça da família | nível sensato | Razão |
 |---|---|---|
-| Frenos, direção, airbags. | Nível 1 | O custo do fracasso supera com o crescimento do horror |
+| Freios, direção, airbags. | Nível 1 | O custo do fracasso supera com o crescimento do horror |
 | Sensores de motor, bobinas, módulos. | Nível 1 | Problemas de derivação e conectores ao usar o carro |
 | Braços de controle, bombas de água, arrancadores. | Nível 2 | Las buenas marcas iguais ou superan aos equipamentos originais |
 | Filtros, limpiaparabrisas, bombillas. | Nível 2 ou 3 | Artigos de curta duração, pouco em jogo |
@@ -121,7 +120,7 @@ Cluster de camadas por região. Conhecer o mapa economiza viagens.
 
 - **Guangzhou e Foshan** — a gama mais ampla, desde fábricas de exportação de nível 1 até bancas de mercado. Bom para aplicações japonesas e recipientes mistos.
 - **Xangai e Ningbo** — mais fortes em peças de passageiros de alto padrão e componentes de novas energias. Melhor para programas de Nível 1 e Nível 2.
-- **Wenzhou e Rui'an** — profundos em chassis, freios e peças elétricas. Fábricas fortes ficam ao lado de pequenas oficinas. Verifique com atenção.
+- **Wenzhou e Rui’an** — profundos em chassis, freios e peças elétricas. Fábricas fortes ficam ao lado de pequenas oficinas. Verifique com atenção.
 - **Changzhou e o delta do Yangtze** — painéis da carroceria, peças de colisão e ferramentas.
 - **Chongqing e Sichuan** — componentes para serviços pesados, motores e veículos elétricos.
 
@@ -134,11 +133,11 @@ Esses erros aparecem repetidamente. Cada um deles é evitável.
 1. **Perseguir o preço mais baixo.** Uma cotação 30% abaixo do mercado geralmente significa material inferior, testes ignorados ou um comerciante se passando por uma fábrica. Pergunte de onde vem a economia.
 2. **Tratando um certificado como prova da peça.** IATF 16949 cobre um local e um escopo. Não aprova uma pastilha de freio. Confira o site e o produto.
 3. **Uso incorreto da ECE R90.** A regra se aplica a peças de freio de reposição específicas em mercados específicos. Confirme o componente exato antes de exigi-lo ou aceitá-lo.
-4. **Ordenação por nome da peça.** Dois "braços de controle dianteiros" podem diferir por geração, motor e eixo. Envie o número OE, mercado e fotos.
+4. **Ordenação por nome da peça.** Dois “braços de controle dianteiros” podem diferir por geração, motor e eixo. Envie o número OE, mercado e fotos.
 5. **Ignorando amostras.** Uma remessa a granel que não cabe não pode ser devolvida economicamente. Instale primeiro uma amostra no carro real.
 6. **Ignorar embalagens.** Caixas fracas e códigos de barras errados causam danos e rejeição no varejo. Combine as especificações e os rótulos da caixa antes da produção.
 7. **Esquecendo o custo de desembarque.** Frete, impostos, taxas portuárias e transporte terrestre acrescentam 15–25% ao preço FOB. Calcule o custo total antes de comparar as cotações.
-8. **Aceitando "igual à amostra" apenas por escrito.** Desvios de produção. A quinta operação de uma fábrica pode ser diferente da primeira. Exigir registros de lote e uma inspeção final.
+8. **Aceitando “igual à amostra” apenas por escrito.** Desvios de produção. A quinta operação de uma fábrica pode ser diferente da primeira. Exigir registros de lote e uma inspeção final.
 
 Uma loja independente no meio-oeste administrou um Camry 2020 com alternador com defeito, pastilhas gastas e compressor barulhento. O revendedor queria US$ 485 pelo alternador. Uma unidade de reposição Denso custa US$ 265. Uma unidade remanufaturada avaliada custa US $ 175 com garantia de 24 meses. O dono da loja escolheu a unidade remanufaturada. Ele não escolheu a caixa mais barata da prateleira. Ele escolheu um fornecedor conhecido com histórico de testes.
 
@@ -146,7 +145,7 @@ Uma loja independente no meio-oeste administrou um Camry 2020 com alternador com
 
 Uma RFQ precisa faz com que vendedores vagos se revelem. Copie esta estrutura.
 
-- **Parte e nível:** "Conjunto de pastilhas de freio dianteiro, nível equivalente ao OEM, ECE R90 necessário"
+- **Parte e nível:** “Conjunto de pastilhas de freio dianteiro, nível equivalente ao OEM, ECE R90 necessário”
 - **Dados do veículo:** marca, modelo, ano, código do motor, mercado, data de produção
 - **Referência:** número completo do equipamento original e qualquer referência cruzada
 - **Posição:** dianteiro ou traseiro, esquerdo ou direito, configuração do eixo
@@ -159,63 +158,55 @@ Uma fábrica responde com números e uma pergunta. Um comerciante responde com u
 ## Perguntas frequentes
 
 **1. Quais são os níveis de qualidade das peças automotivas de reposição?**
-
 <details>
 <summary>Responder</summary>
 
-A maior parte do mercado é classificada em quatro níveis: equivalente a OEM ou OES, pós-venda premium, padrão ou econômico e cópias de marca branca. Eles podem parecer idênticos em um catálogo. Eles diferem em materiais, testes, rastreabilidade e preço. Pergunte qual nível uma cotação cobre antes de comparar os números.
+A maior parte do mercado é classificada em quatro níveis: equivalente a OEM ou OES, pós-venda premium, padrão ou econômico e cópias de marca branca. Eles podem parecer idênticos em um catálogo. Eles diferem em materiais, testes, rastreabilidade e preço. Pergunte qual nível uma cotação cobre antes de comparar números.
 </details>
 
 **2. O pós-venda é igual à qualidade OEM?**
-
 <details>
 <summary>Responder</summary>
 
-Não. O pós-venda é um canal, não uma categoria. Inclui antigos fornecedores Tier 1 e pequenas oficinas sem certificação. Algumas peças de reposição combinam ou superam as originais. Outros falham cedo. O nível e o fornecedor decidem, não a palavra pós-venda.
+Não. O pós-venda é um canal, não uma categoria. Inclui antigos fornecedores de nível 1 e pequenas oficinas sem certificação. Algumas peças de reposição correspondem ou superam as originais. Outras falham precocemente. O nível e o fornecedor decidem, não a palavra pós-venda.
 </details>
 
 **3. O que significa equivalente OEM?**
-
 <details>
 <summary>Responder</summary>
 
-Significa uma peça fabricada de acordo com as especificações originais, muitas vezes pelo mesmo fornecedor, mas vendida sem a marca do fabricante do veículo. Geralmente custa de 30 a 60% menos que a peça do revendedor. Verifique o número de referência e os dados do teste em vez de confiar no rótulo.
+Significa uma peça fabricada de acordo com a especificação original, muitas vezes pelo mesmo fornecedor, mas vendida sem a marca do fabricante do veículo. Geralmente custa 30-60% menos do que a peça do revendedor. Verifique o número de referência e os dados de teste em vez de confiar na etiqueta.
 </details>
 
 **4. Que certificação as pastilhas de freio de reposição devem ter?**
-
 <details>
 <summary>Responder</summary>
 
-Na Europa e em muitos mercados do CCG, a ECE R90 aplica-se à substituição de lonas de freio. A marcação deve estar na placa de apoio e não apenas na caixa. Solicite o coeficiente de atrito e um relatório de teste de base. Um certificado na parede não é prova de uma peça específica.
+Na Europa e em muitos mercados do GCC, a ECE R90 se aplica às lonas de freio de reposição. A marcação deve estar na placa traseira, não apenas na caixa. Solicite o coeficiente de atrito e um relatório de teste na base. Um certificado na parede não é prova para uma peça específica.
 </details>
 
 **5. Como verifico a qualidade das peças de reposição na China?**
-
 <details>
 <summary>Responder</summary>
 
-Solicite o local de produção, a qualidade do material, o plano de inspeção e os registros do lote. Para freios, solicite R90 e relatório do dinamômetro. Para braços de controle, solicite o composto da bucha e a dureza. Em seguida, teste uma amostra paga antes de aprovar a produção.
+Peça o local de produção, a classe do material, o plano de inspeção e os registros do lote. Para freios, solicite o R90 e um relatório do dinamômetro. Para braços de controle, peça o composto da bucha e a dureza. Em seguida, teste uma amostra paga antes de aprovar a produção.
 </details>
 
 **6. Por que dois fornecedores cotam preços muito diferentes para a mesma peça?**
-
 <details>
 <summary>Responder</summary>
 
-Freqüentemente, eles citam níveis diferentes. Um preço pode cobrir uma peça do fornecedor original com testes e garantia. Outra pode ser uma cópia sem marca e sem relatório de teste. Compare o material, escopo de inspeção, embalagem, garantia e prazo de entrega na mesma especificação.
+Eles costumam citar níveis diferentes. Um preço pode cobrir uma peça do fornecedor original com testes e garantia. Outro pode ser uma cópia sem marca e sem relatório de teste. Compare o material, o escopo da inspeção, a embalagem, a garantia e o prazo de entrega na mesma especificação.
 </details>
 
 **7. As peças automotivas com marca branca são seguras?**
-
 <details>
 <summary>Responder</summary>
 
-Eles podem ser adequados para acabamentos não críticos ou itens internos. Evite-os em freios, direção, airbags e peças de gerenciamento do motor. Sem um fabricante nomeado e registros de lote, não há ninguém para responsabilizar quando uma peça falha.
+Eles podem servir para acabamentos não críticos ou itens internos. Evite-os para freios, direção, airbags e peças de gerenciamento do motor. Sem um fabricante nomeado e registros de lote, não há ninguém para responsabilizar quando uma peça falha.
 </details>
 
 **8. Qual nível de pós-venda é adequado para uma frota ou oficina?**
-
 <details>
 <summary>Responder</summary>
 
@@ -223,11 +214,10 @@ A maioria das oficinas usa pós-venda premium para itens de desgaste e equivalen
 </details>
 
 **9. Um certificado IATF 16949 prova que uma peça de reposição é boa?**
-
 <details>
 <summary>Responder</summary>
 
-Não. Certifica um sistema de gestão da qualidade em um local e escopo definidos. Verifique se o site é quem faz a sua parte e se o escopo a cobre. Em seguida, solicite os relatórios de teste e registros de lote específicos para seu pedido.
+Não. Ele certifica um sistema de gestão de qualidade em um local e escopo definidos. Verifique se o local é quem faz a sua peça e se o escopo a cobre. Em seguida, solicite os relatórios de teste e registros de lote específicos para o seu pedido.
 </details>
 
 ## Recursos relacionados
@@ -254,7 +244,7 @@ Não. Certifica um sistema de gestão da qualidade em um local e escopo definido
 - [Verifique os fornecedores antes dos pedidos em grandes quantidades](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) — PPAP, Cpk e marcos de pagamento.
 - [Encontre fornecedores confiáveis ​​de peças automotivas na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/find-reliable-auto-parts-suppliers/) — noções básicas de descoberta e verificação.
 - [Diferenças entre fábrica, comerciante, distribuidor e atacadista](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/) — quem realmente faz a peça.
-- [Sourcing no Alibaba e 1688](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/sourcing-auto-parts-alibaba-1688/) — ferramentas e limites da plataforma.
+- [Fornecimento no Alibaba e 1688](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/sourcing-auto-parts-alibaba-1688/) — ferramentas e limites da plataforma.
 - [Comparação de canais de fornecimento de peças automotivas](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-sourcing-channels/) — onde cada canal funciona.
 - [Clusters industriais de autopeças na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-industrial-clusters/) — qual região produz o quê.
 - [Explicação da qualidade das peças automotivas chinesas](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/) - como testar um fornecedor.
@@ -266,4 +256,4 @@ Não. Certifica um sistema de gestão da qualidade em um local e escopo definido
 
 As camadas são fáceis de descrever e difíceis de verificar em uma mesa. Alguém tem que ler o escopo do certificado, solicitar a classificação do material, verificar o relatório do teste e inspecionar a amostra do carro real.
 
-Pepveri faz isso funcionar na China. Separamos as fábricas dos comerciantes, combinamos o nível com a família das peças e coletamos as evidências antes de você liberar o pagamento. Se todas as suas citações disserem "boa qualidade" e nada mais, fale conosco.
+Pepveri faz isso funcionar na China. Separamos as fábricas dos comerciantes, combinamos o nível com a família das peças e coletamos as evidências antes de você liberar o pagamento. Se todas as suas cotações disserem “boa qualidade” e nada mais, fale conosco.

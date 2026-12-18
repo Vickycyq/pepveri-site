@@ -1,7 +1,6 @@
 ---
-title: "Como verificar fornecedores chineses de peças automotivas antes de fazer pedidos em grandes quantidades"
-description: "Uma lista de verificação de pedidos em massa: verifique a pessoa jurídica, leia o escopo da IATF 16949, exija evidências de PPAP e Cpk, rastreie o material e estruture o pagamento como controle de risco."
-lead: "Uma lista de verificação de pedidos em massa: verifique a pessoa jurídica, leia o escopo da IATF 16949, exija evidências de PPAP e Cpk, rastreie o material e estruture o pagamento como controle de risco."
+title: "Verificar Fornecedores em Pedidos Grandes"
+lead: "Antes de aumentar o volume, confirme se o fornecedor aguenta o pedido — e se você tem provas para cobrar."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Noções básicas de fornecimento de peças automotivas na China"
@@ -24,7 +23,7 @@ faqs:
     a: "Compromisso de e-mail comercial. O e-mail de um fornecedor está comprometido e uma mensagem que chega no dia do pagamento redireciona o depósito para uma nova conta. As perdas com esse golpe ultrapassaram US$ 3 bilhões globalmente em 2025. Confirme qualquer alteração bancária por telefone ou vídeo usando um número que você já tinha, nunca um no e-mail."
   - q: "Preciso de uma inspeção terceirizada para peças automotivas?"
     a: "Sim. Para um primeiro pedido em grandes quantidades, use a inspeção pré-embarque AQL 2.5 quando a produção estiver 80% a 100% concluída. Um inspetor qualificado custa cerca de US$ 300 a US$ 420 por homem-dia e entrega um relatório fotográfico em um ou dois dias. Combine-o com uma amostra assinada como padrão de referência."
-  - q: "Um certificado pode ser falsificado?"
+  - q: "Um certificado pode ser falso?"
     a: "O documento pode ser copiado, mas o sistema não pode ser mantido. A IATF 16949 exige auditorias de vigilância anuais e 12 meses de registros de desempenho. Verifique o número do certificado com o órgão emissor e confirme o escopo e o local. Um fornecedor que recusa a verificação ou mostra um escopo que exclui a sua peça é um problema."
 ---
 
@@ -73,7 +72,7 @@ Para peças automotivas, a IATF 16949 é o sistema de qualidade básico. A maior
 
 A IATF 16949 certifica um local de fabricação, não um grupo de empresas. Duas fábricas na mesma cidade não podem compartilhar um certificado. O certificado é válido por três anos com auditorias de supervisão anuais e requer doze meses de registros de desempenho. Uma fábrica legítima pode produzir o número do certificado, a linha do escopo, a data de validade e a última data de vigilância mediante solicitação.
 
-É por isso que “tem certificado” é uma afirmação fraca. Uma fábrica de peças de freio pode possuir IATF 16949 para usinagem, enquanto a peça necessária é uma peça fundida produzida por um subcontratado não certificado. O certificado é real. Simplesmente não cobre a sua parte.
+É por isso que “tem certificado” é uma afirmação fraca. Uma fábrica de peças de freio pode possuir IATF 16949 para usinagem, enquanto a peça necessária é uma peça fundida produzida por um subcontratado não certificado. O certificado é real. Simplesmente não cobre a sua peça.
 
 Para comprovação específica da categoria, solicite o documento correto. Nas pastilhas de freio, apenas cerca de 38% dos fabricantes chineses possuem simultaneamente IATF 16949, ISO 9001 e ECE R90. Solicite o número de aprovação ECE R90 que corresponde exatamente à sua peça, o código de fricção SAE J866, teor de cobre abaixo de 5% e registros de resistência ao calor de até 650°C. Uma fábrica que não consegue produzir o número de aprovação imediatamente está provavelmente vendendo produtos não conformes. As buchas de borracha precisam de um conjunto diferente: mistura interna com registros de lote, resistência de ligação borracha-metal de pelo menos 3 MPa, dados de rigidez estática e dinâmica e testes de fadiga acima de 500.000 ciclos. Um fornecedor sem equipamento de fadiga não tem durabilidade comprovada.
 
@@ -135,7 +134,7 @@ Alguns sinais devem interromper o processo.
 - Uma cotação muito abaixo de qualquer outra oferta, sem explicação
 - Uma data de registro dentro do último ano
 - Um escopo de negócios limitado ao comércio, vendido como manufatura
-- Um escopo de certificado que exclui sua parte
+- Um escopo de certificado que exclui sua peça
 - Recusa de uma videochamada ao vivo ou de uma visita à fábrica
 - Fotos de produtos que fazem pesquisa reversa em uma biblioteca de estoque
 - Pressão para pagar rapidamente ou exigência de uma conta pessoal
@@ -150,31 +149,27 @@ A verificação também tem um lado positivo. Um fornecedor que responde às que
 ## Perguntas frequentes
 
 **1. Qual é a verificação mais importante antes de um pedido em grandes quantidades?**
-
 <details>
 <summary>Responder</summary>
 
-Verifique a entidade legal e o local de fabricação e, em seguida, leia o certificado de qualidade quanto ao escopo e validade. Um certificado que cobre a usinagem, mas não a sua família de peças, não vale nada. Verifique o USCC em gsxt.gov.cn, confirme se o beneficiário corresponde à empresa licenciada e inspecione o site antes de liberar um grande depósito.
+Verifique a entidade legal e o local de fabricação e, em seguida, leia o certificado de qualidade quanto ao escopo e validade. Um certificado que cobre a usinagem, mas não sua família de peças, não tem valor. Verifique o USCC em gsxt.gov.cn, confirme se o beneficiário corresponde à empresa licenciada e inspecione o local antes de liberar um grande depósito.
 </details>
 
 **2. Como verifico um certificado IATF 16949?**
-
 <details>
 <summary>Responder</summary>
 
-Verifique três coisas: o órgão emissor está na lista reconhecida pela IATF, o escopo abrange sua família de peças e o endereço do local corresponde à fábrica com uma auditoria de vigilância atual. A IATF 16949 certifica um local de fabricação, não uma sede – duas fábricas na mesma cidade não podem compartilhar um certificado. O certificado é válido por três anos com vigilância anual.
+Verifique três coisas: o órgão emissor está na lista reconhecida pela IATF, o escopo abrange sua família de peças e o endereço do local corresponde à fábrica com uma auditoria de vigilância atual. A IATF 16949 certifica um local de fabricação, não uma sede - duas fábricas na mesma cidade não podem compartilhar um certificado. O certificado é válido por três anos com vigilância anual.
 </details>
 
 **3. O que é PPAP e por que isso é importante para pedidos em grandes quantidades?**
-
 <details>
 <summary>Responder</summary>
 
-PPAP é o processo de aprovação de peças de produção. No Nível 3, solicite capacidade de processo do elemento 11 com Cpk igual ou superior a 1,67 da produção, análise do sistema de medição do elemento 8, elemento 9 um layout de nove peças e material do elemento 17 do lote real. Os dados de capacidade de um teste não são aceitáveis.
+PPAP é o Processo de Aprovação de Peças de Produção. No Nível 3, solicite capacidade de processo do elemento 11 com Cpk igual ou superior a 1,67 da produção, análise do sistema de medição do elemento 8, elemento 9 um layout de nove peças e material do elemento 17 do lote real. Os dados de capacidade de um teste não são aceitáveis.
 </details>
 
 **4. Como devo estruturar o pagamento para um pedido grande?**
-
 <details>
 <summary>Responder</summary>
 
@@ -182,35 +177,31 @@ Use marcos. Uma estrutura comum é o depósito de 30%, 60% após uma inspeção 
 </details>
 
 **5. Quão comum é a fraude de fornecedores e posso recuperar o dinheiro?**
-
 <details>
 <summary>Responder</summary>
 
-Os dados da indústria para 2025 estimam as perdas globais por fraude de fornecedores em 47 mil milhões de dólares, com 73% dos casos ligados a verificação e recuperação fracas abaixo de 15%. A prevenção é a única estratégia realista. Use um método de pagamento com caminho de reclamação, mantenha as mensagens e especificações por escrito e verifique as alterações bancárias por telefone usando um número conhecido.
+Os dados da indústria para 2025 estimam as perdas globais por fraude de fornecedores em US$ 47 bilhões, com 73% dos casos ligados a verificação e recuperação fracas abaixo de 15%. A prevenção é a única estratégia realista. Use um método de pagamento com um caminho de sinistros, mantenha as mensagens e especificações por escrito e verifique as alterações bancárias por telefone usando um número conhecido.
 </details>
 
 **6. O que é um golpe de conta bancária BEC?**
-
 <details>
 <summary>Responder</summary>
 
-Compromisso de e-mail comercial. O e-mail de um fornecedor fica comprometido e uma mensagem que chega no dia do pagamento redireciona o depósito para uma nova conta. As perdas com esse golpe ultrapassaram US$ 3 bilhões globalmente em 2025. Confirme qualquer alteração bancária por telefone ou vídeo usando um número que você já tinha, nunca um no e-mail.
+Compromisso de e-mail comercial. O e-mail de um fornecedor está comprometido e uma mensagem que chega no dia do pagamento redireciona o depósito para uma nova conta. As perdas com esse golpe ultrapassaram US$ 3 bilhões globalmente em 2025. Confirme qualquer alteração bancária por telefone ou vídeo usando um número que você já tinha, nunca um no e-mail.
 </details>
 
 **7. Preciso de uma inspeção terceirizada para peças automotivas?**
-
 <details>
 <summary>Responder</summary>
 
 Sim. Para um primeiro pedido em grandes quantidades, use a inspeção pré-embarque AQL 2.5 quando a produção estiver 80% a 100% concluída. Um inspetor qualificado custa cerca de US$ 300 a US$ 420 por homem-dia e entrega um relatório fotográfico em um ou dois dias. Combine-o com uma amostra assinada como padrão de referência.
 </details>
 
-**8. Um certificado pode ser falsificado?**
-
+**8. Um certificado pode ser falso?**
 <details>
 <summary>Responder</summary>
 
-O documento pode ser copiado, mas o sistema não pode ser atualizado. A IATF 16949 exige auditorias de supervisão anuais e 12 meses de registros de desempenho. Verifique o número do certificado com o órgão emissor e confirme o escopo e o local. Um fornecedor que recusa a verificação ou mostra um escopo que exclui a sua peça é um problema.
+O documento pode ser copiado, mas o sistema não pode ser mantido. A IATF 16949 exige auditorias de vigilância anuais e 12 meses de registros de desempenho. Verifique o número do certificado com o órgão emissor e confirme o escopo e o local. Um fornecedor que recusa a verificação ou mostra um escopo que exclui a sua peça é um problema.
 </details>
 
 ## Recursos relacionados
@@ -237,11 +228,11 @@ O documento pode ser copiado, mas o sistema não pode ser atualizado. A IATF 169
 - [Por que trabalhar com um agente de fornecimento de peças automotivas na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) — valor, taxas e peças EV.
 
 - [Como encontrar fornecedores confiáveis ​​de peças automotivas na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/find-reliable-auto-parts-suppliers/) — noções básicas de descoberta e verificação.
-- [Feiras e referências de peças de automóveis](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/auto-parts-trade-shows-referrals/) — a verificação de leads de 24 a 48 horas.
+- [Feiras e referências de autopeças](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/auto-parts-trade-shows-referrals/) — a verificação de leads de 24 a 48 horas.
 - [Fornecimento de peças automotivas no Alibaba e 1688](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/sourcing-auto-parts-alibaba-1688/) — ferramentas de verificação de plataforma.
 - [Diferenças entre fábrica, comerciante, distribuidor e atacadista](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/) — qual tipo de fornecedor se adapta ao seu pedido.
 - [Riscos comuns de fornecimento e como um agente ajuda](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/) — golpes e remessas ruins.
-- [Visite os mercados e fábricas de peças de automóveis na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) — a auditoria de fábrica de 30 minutos.
+- [Visite os mercados e fábricas de autopeças na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) — a auditoria de fábrica de 30 minutos.
 - [Certificações de peças automotivas: IATF 16949, DOT, E-Mark](https://pepveri.com/pt/resources/sourcing-considerations/supplier-verification-factory-audit/auto-parts-compliance-certifications/) — certificados por mercado.
 - [Explicação da qualidade das peças automotivas chinesas](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/) - teste um fornecedor.
 - [MOQ de peças automotivas, prazos de entrega e preços](https://pepveri.com/pt/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/) - volume e preço.

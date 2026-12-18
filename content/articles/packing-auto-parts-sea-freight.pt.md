@@ -1,7 +1,6 @@
 ---
-title: "Embalagem de peças automotivas para frete marítimo: como evitar danos durante o transporte"
-description: "Como embalar autopeças para frete marítimo: caixas ISPM 15, prevenção de ferrugem VCI, dessecantes e regras de reclamação que decidem quem paga quando a embalagem falha."
-lead: "Como embalar autopeças para frete marítimo: caixas ISPM 15, prevenção de ferrugem VCI, dessecantes e regras de reclamação que decidem quem paga quando a embalagem falha."
+title: "Embalagem de Autopeças para Transporte Marítimo"
+lead: "Boa embalagem evita avaria e retenção. Veja o que exigir antes de fechar o contêiner."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Considerações sobre fornecimento"
@@ -14,7 +13,7 @@ faqs:
     a: "Um contêiner passa de 25 a 40 dias com oscilações de temperatura, umidade acima de 70%, condensação e vibração constante. Embalagens que funcionam em caminhão muitas vezes falham no mar. O papelão ondulado pode perder cerca de metade de sua resistência à compressão em alta umidade."
   - q: "O que é a ISPM 15 e eu preciso dela?"
     a: "É o padrão internacional para embalagens de madeira. Caixas, paletes e materiais de madeira maciça devem ser tratados termicamente a 56°C por 30 minutos e levar o selo IPPC. Madeira não conforme pode ser rejeitada ou fumigada às suas custas."
-  - q: "Como faço para evitar que peças de automóveis enferrujem em um contêiner?"
+  - q: "Como faço para evitar que autopeças enferrujem em um contêiner?"
     a: "Use três camadas juntas: papel ou filme VCI próximo à superfície do metal, uma barreira contra umidade ao redor da peça e dessecante dentro do gabinete. O óleo por si só não é suficiente em uma longa viagem marítima e as cintas de aço podem causar ferrugem."
   - q: "O que é chuva em contêineres e como posso evitá-la?"
     a: "É a condensação que se forma quando um contêiner esfria à noite e a umidade do ar pinga sobre a carga. Controle-a com dessecante, carregamento a seco, barreiras contra umidade e cartões indicadores de umidade. Um contêiner de 40 pés geralmente precisa de 12 a 14 kg de dessecante de cloreto de cálcio."
@@ -74,7 +73,7 @@ Uma boa embalagem de exportação para autopeças lida com quatro riscos ao mesm
 |---|---|---|---|
 | Humedad | 70–95% HR, fluxo de conteúdo, carga úmida | Película barrera, seca, contendo seco. | Floração de óxido, moho, etiquetas disueltas. |
 | Choque e vibração | Movimento do barco, manejo, bondes por carretera. | Bloqueio de espuma, suspensão, sem espaço livre. | Peças de fundação agrietadas, suportes dobrados, superfícies irritadas |
-| Corrosão | Humedad mais acero desnudo, metais mixtos | Papel ou filme VCI, óleo, sem folhas de aço. | Cojinetes agarrotados, caras mecanizadas picadas |
+| Corrosão | Humedad mais aço desnudo, metais mixtos | Papel ou filme VCI, óleo, sem folhas de aço. | Cojinetes agarrotados, caras mecanizadas picadas |
 | Apilado e carregado | Peso arriba, rolo de conteúdo | Caixas de cartão, mesas de borda, plano de carga classificado | Capa inferior aplastada, paleta colapsada |
 
 ### As vitórias baratas e as falsas economias
@@ -91,7 +90,7 @@ Não existe uma caixa universal. Combine o pacote com o peso, fragilidade e sens
 | Caixa com espuma ou inserto moldado | Baixo a médio | Bem | ECU, atuadores, iluminação, conjuntos de precisão. |
 | Caja de madera contrachapada | Médio | alto | Peças fundidas, bombas, turbocompressores, carcaças mecanizadas. |
 | Cajón de madeira com refuerzo interno. | Médio a alto | muito alto | Unidades de mais de 150 lbs, painéis de carroceria, ejes |
-| Paleta mais filme estirável e cantonês | Baixo por unidade | Médio | Cajas a granel, pedidos de SKU mixtos |
+| Paleta mais filme estirável e cantonês | Baixo por unidade | Médio | Cajas a granel, pedidos de SKUs mistos |
 
 ### Regras que se aplicam a todas as categorias
 
@@ -153,7 +152,7 @@ As faixas de aço ao redor de uma peça usinada criam um par galvânico no momen
 
 Paletes carregados na chuva, ou piso de contêiner lavado e não seco, introduzem litros de água que nenhum dessecante consegue absorver. Peça fotos do piso do contêiner e do carregamento e rejeite uma carga úmida. O orçamento dessecante para 40 pés é de 14 kg. Um piso molhado acrescenta centenas.
 
-## Bloqueio, fixação e paletização de peças de automóveis para envio
+## Bloqueio, fixação e paletização de autopeças para envio
 
 A restrição interna é o que separa uma caixa que sobrevive daquela que chega como lenha. É aqui que a embalagem de peças automotivas para frete marítimo se transforma em carpintaria. A peça não deve se mover em nenhuma direção e a caixa não deve ficar em rack.
 
@@ -211,64 +210,55 @@ Para um primeiro pedido, adicione uma inspeção pré-embarque com fotos de cada
 <details>
 <summary><strong>1. Por que as peças automotivas precisam de embalagens especiais para frete marítimo?</strong></summary>
 
-Um contêiner atravessa de 25 a 40 dias de oscilações de temperatura, umidade acima de 70%, condensação e vibração constante. As embalagens que funcionam em um caminhão geralmente falham no mar. O papelão ondulado pode perder cerca de metade de sua resistência à compressão em alta umidade.
-
+Um contêiner passa de 25 a 40 dias com oscilações de temperatura, umidade acima de 70%, condensação e vibração constante. Embalagens que funcionam em caminhão muitas vezes falham no mar. O papelão ondulado pode perder cerca de metade de sua resistência à compressão em alta umidade.
 </details>
 
 <details>
 <summary><strong>2. O que é a ISPM 15 e eu preciso dela?</strong></summary>
 
-É o padrão internacional para embalagens de madeira. Caixas, paletes e esteiras de madeira maciça devem ser tratadas termicamente a 56°C por 30 minutos e ostentar o selo IPPC. A madeira não conforme pode ser rejeitada ou fumigada às suas custas.
-
+É o padrão internacional para embalagens de madeira. Caixas, paletes e materiais de madeira maciça devem ser tratados termicamente a 56°C por 30 minutos e levar o selo IPPC. Madeira não conforme pode ser rejeitada ou fumigada às suas custas.
 </details>
 
 <details>
-<summary><strong>3. Como faço para evitar que peças automotivas enferrujem em um contêiner?</strong></summary>
+<summary><strong>3. Como faço para evitar que autopeças enferrujem em um contêiner?</strong></summary>
 
-Use três camadas juntas: papel ou filme VCI próximo à superfície do metal, uma barreira contra umidade ao redor da peça e dessecante dentro do gabinete. O petróleo por si só não é suficiente em uma longa viagem marítima, e as cintas de aço podem causar ferrugem.
-
+Use três camadas juntas: papel ou filme VCI próximo à superfície do metal, uma barreira contra umidade ao redor da peça e dessecante dentro do gabinete. O óleo por si só não é suficiente em uma longa viagem marítima e as cintas de aço podem causar ferrugem.
 </details>
 
 <details>
 <summary><strong>4. O que é chuva em contêineres e como posso evitá-la?</strong></summary>
 
-É a condensação que se forma quando um contêiner esfria à noite e a umidade do ar pinga sobre a carga. Controle-o com dessecante, carga seca, barreiras contra umidade e cartões indicadores de umidade. Um contêiner de 40 pés geralmente precisa de 12 a 14 kg de dessecante de cloreto de cálcio.
-
+É a condensação que se forma quando um contêiner esfria à noite e a umidade do ar pinga sobre a carga. Controle-a com dessecante, carregamento a seco, barreiras contra umidade e cartões indicadores de umidade. Um contêiner de 40 pés geralmente precisa de 12 a 14 kg de dessecante de cloreto de cálcio.
 </details>
 
 <details>
 <summary><strong>5. Posso reclamar uma indemnização se ocorrerem danos na embalagem?</strong></summary>
 
-Muitas vezes apenas parcialmente. As transportadoras e as seguradoras excluem a embalagem insuficiente, e a responsabilidade é geralmente limitada por pacote, por exemplo, 666,67 DSE, de acordo com as regras relevantes. Uma peça de alto valor danificada por embalagem inadequada pode causar a maior parte da perda.
-
+Muitas vezes, apenas parcialmente. As transportadoras e seguradoras excluem embalagem insuficiente, e a responsabilidade é geralmente limitada por pacote, por exemplo, 666,67 SDR de acordo com as regras relevantes. Uma peça de alto valor danificada por embalagem inadequada pode deixar você com a maior parte da perda.
 </details>
 
 <details>
-<summary><strong>6. Caixa, engradado ou palete, o que devo usar?</strong></summary>
+<summary><strong>6. Caixa, engradado ou palete, qual devo usar?</strong></summary>
 
-Peças leves com menos de 15 kg podem viajar em caixas resistentes. Eletrônicos frágeis precisam de espuma e proteção antiestática. Unidades pesadas acima de aproximadamente 150 libras precisam de caixas ISPM 15 com reforço interno. Os pedidos em grandes quantidades vão em paletes com embalagem extensível.
-
+Peças leves com menos de 15 kg podem viajar em caixas resistentes. Eletrônicos frágeis precisam de espuma e proteção antiestática. Unidades pesadas acima de aproximadamente 150 libras precisam de caixas ISPM 15 com reforço interno. Pedidos em grandes quantidades vão em paletes com embalagem extensível.
 </details>
 
 <details>
 <summary><strong>7. Quanto dessecante eu preciso?</strong></summary>
 
-Depende do tamanho do contêiner e da duração da viagem. Um contêiner de 20 pés normalmente usa de 6 a 8 kg de cloreto de cálcio; um 40 pés consome 12 a 14 kg. Coloque postes nas paredes e sacos em cima da carga, e adicione cartões de umidade dentro de embalagens lacradas.
-
+Depende do tamanho do contêiner e da duração da viagem. Um contêiner de 20 pés geralmente usa de 6 a 8 kg de cloreto de cálcio; um de 40 pés usa de 12 a 14 kg. Coloque postes nas paredes e sacos em cima da carga e adicione cartões de umidade dentro de embalagens seladas.
 </details>
 
 <details>
 <summary><strong>8. O que devo dizer ao meu fornecedor sobre a embalagem antes da produção?</strong></summary>
 
-Especifique o método de embalagem no pedido de compra, exija madeira ISPM 15 onde for utilizada, solicite fotos na embalagem e vincule o pagamento final a uma inspeção de embalagem. Uma especificação deixada verbal é uma especificação que você não pode reivindicar.
-
+Especifique o método de embalagem no pedido de compra, exija madeira ISPM 15 onde for usada, peça fotos na embalagem e vincule o pagamento final a uma inspeção de embalagem. Uma especificação deixada verbal é uma especificação que você não pode reivindicar.
 </details>
 
 <details>
-<summary><strong>9. Como verifico a embalagem sem visitar a fábrica?</strong></summary>
+<summary><strong>9. Como posso verificar a embalagem sem visitar a fábrica?</strong></summary>
 
-Solicite um vídeo ao vivo da linha de embalagem, fotos do interior da caixa antes do fechamento, o dessecante e o VCI utilizados e o selo IPPC. Nosso guia de auditoria virtual mostra como executar essa verificação.
-
+Peça um vídeo ao vivo da linha de embalagem, fotos do interior da caixa antes do fechamento, o dessecante e o VCI usados ​​e o selo IPPC. Nosso guia de auditoria virtual mostra como realizar essa verificação.
 </details>
 
 ## Recursos relacionados

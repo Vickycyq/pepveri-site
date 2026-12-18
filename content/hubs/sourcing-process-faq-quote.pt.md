@@ -1,9 +1,9 @@
 ---
-title: "Guia de processo e cotação"
+title: "Processo de Cotação e Perguntas Frequentes"
+lead: "Como solicitar uma cotação de autopeças e quais perguntas fazer antes de aprovar fornecedor ou pagar depósito."
 layout: "hub"
 cat: "auto-parts-sourcing-services"
 accent: "cotação"
-lead: "Como uma cotação é montada, que informação a acelera e quanto tempo cada etapa leva."
 url: "/pt/resources/auto-parts-sourcing-services/sourcing-process-faq-quote/"
 weight: 12
 ---

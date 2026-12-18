@@ -1,7 +1,6 @@
 ---
-title: "Ferramentas de peças automotivas e fabricação de moldes na China: riscos, prazo de entrega e propriedade"
-description: "Quem é o dono do molde pelo qual você pagou na China? Prazos reais de entrega de ferramentas, cláusulas de propriedade, armadilhas de pagamento e como evitar situações de reféns de ferramentas."
-lead: "Quem é o dono do molde pelo qual você pagou na China? Prazos reais de entrega de ferramentas, cláusulas de propriedade, armadilhas de pagamento e como evitar situações de reféns de ferramentas."
+title: "Fabricação de Moldes de Autopeças na China"
+lead: "Quem paga pelo molde nem sempre é quem manda nele. Veja como proteger seu investimento desde a cotação."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Considerações sobre fornecimento"
@@ -17,9 +16,9 @@ faqs:
   - q: "O que é uma amostra T1 e como ela difere de T0?"
     a: "T0 é o primeiro teste interno da fábrica, executado sem você, muitas vezes com marcas visíveis de afundamento e flash. T1 é a primeira amostra tirada na resina especificada e enviada a você com um relatório dimensional. T2 é uma execução de correção se T1 perder a impressão. Assine a amostra dourada somente após as dimensões T1 ou T2 e a função passarem."
   - q: "O que é usar ferramentas como refém e como posso evitá-lo?"
-    a: "“É quando um fornecedor se recusa a liberar seu molde durante uma disputa de preço ou qualidade. Evite isso com uma cláusula de propriedade explícita, uma etiqueta de ativo físico com o nome da sua empresa, um direito incondicional de remoção dentro de um determinado número de dias e uma cláusula de fiança declarando que a fábrica detém a ferramenta apenas para seus pedidos."
+    a: "É quando um fornecedor se recusa a liberar seu molde durante uma disputa de preço ou qualidade. Evite isso com uma cláusula de propriedade explícita, uma etiqueta de ativo físico com o nome da sua empresa, um direito incondicional de remoção dentro de um determinado número de dias e uma cláusula de fiança declarando que a fábrica detém a ferramenta apenas para seus pedidos."
   - q: "Devo pagar 100% adiantado pelas ferramentas?"
-    a: "Não. O pagamento integral elimina sua alavancagem durante a amostragem. Uma estrutura comum é o depósito de 50% no pedido de ferramentas, 30% nas amostras T1 aprovadas e 20% após a amostra dourada e uma execução piloto. Vincule cada pagamento a um documento objetivo, como um relatório CMM, não a uma promessa verbal."
+    a: "Não. O pagamento integral elimina sua alavancagem durante a amostragem. Uma estrutura comum é o depósito de 50% no pedido de ferramentas, 30% nas aamostras T1 aprovadas e 20% após a amostra dourada e uma execução piloto. Vincule cada pagamento a um documento objetivo, como um relatório CMM, não a uma promessa verbal."
   - q: "Ferramentas gratuitas são sempre um bom negócio?"
     a: "Às vezes, mas leia as letras miúdas. Em um esquema amortizado, a fábrica geralmente mantém a propriedade legal e distribui o custo do molde por um volume definido, como 50.000 peças. Se o preço da peça permanecer alto após esse volume, ou se você quiser mover o molde, você terá pouca vantagem. Os moldes gratuitos também costumam ser construídos em aço macio com uma vida útil muito mais curta."
   - q: "Que tipo de aço meu molde de peças automotivas deve usar?"
@@ -66,8 +65,8 @@ O padrão de mercado é uma divulgação encenada vinculada a evidências físic
 
 | Estrutura | quando pagas | Apalancamento do comprador | onde cabe |
 |---|---|---|---|
-| até 50/30/20 | Depósito/mostras T1/mostra dorada mais piloto | alto | Ferramentas personalizadas, na maioria dos casos |
-| até 40/30/30 | Pedido / mostras T1 / aprovação final | Médio | Compradores habituais com histórico. |
+| até 50/30/20 | Depósito/amostras T1/amostra dourada mais piloto | alto | Ferramentas personalizadas, na maioria dos casos |
+| até 40/30/30 | Pedido / amostras T1 / aprovação final | Médio | Compradores habituais com histórico. |
 | 100% por adelantado | na ordem de compra | Ninguno | Evitar para trabalhos personalizados |
 
 Vincule cada etapa a um documento, não a uma promessa. Solicite um relatório da máquina de medição por coordenadas no T1. Solicite um relatório de aceitação assinado no pagamento final. Um fornecedor que aceita isso está acostumado com compradores sérios.
@@ -78,7 +77,7 @@ Uma oferta amortizada parece generosa. Uma fábrica afirma que construirá o mol
 
 Primeiro, a fábrica geralmente mantém a propriedade legal. Você não pode mover a ferramenta se o preço da peça permanecer alto após 50.000 peças. Um comprador polonês descobriu isso depois que seu preço unitário se manteve em US$ 4,10 por meio de 70.000 peças. O molde estava “livre”, então ele não tinha nenhum bem para mover.
 
-Em segundo lugar, os moldes gratuitos geralmente usam aço macio barato. A ferramenta “gratuita” de um comprador morreu com 20.000 tiros. Uma ferramenta endurecida com aproximadamente o mesmo custo por peça custaria meio milhão. Consulte nosso [guia de valor do agente de sourcing](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) para saber como um agente avalia essas compensações.
+Em segundo lugar, os moldes gratuitos geralmente usam aço macio barato. A ferramenta “gratuita” de um comprador morreu com 20.000 tiros. Uma ferramenta endurecida com aproximadamente o mesmo custo por peça custaria meio milhão. Consulte nosso [guia de valor do agente de compras](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) para saber como um agente avalia essas compensações.
 
 ## Prazo de entrega de ferramentas na China, dividido por estágio
 
@@ -100,7 +99,7 @@ O tipo de ferramenta altera o número drasticamente.
 | Tipo de ferramenta | mostra T1 | Ciclo completo de ferramentas | Uso típico |
 |---|---|---|---|
 | Protótipo de alumínio | 7 às 15 dias | 3 a 5 semanas | Controles de ajuste, volume baixo |
-| Acero de uma só cávida | 4 a 8 semanas | 6 a 8 semanas | 10.000 a 100.000 peças |
+| Aço de uma só cávida | 4 a 8 semanas | 6 a 8 semanas | 10.000 a 100.000 peças |
 | Multicavidad ou familiar | 5 a 9 semanas | 8 a 10 semanas | Mais de 100.000 peças |
 | Molde automotriz grande | 10 a 14 semanas | 10 a 14 semanas | Parachoques, tableros |
 | Troquel progressivo simples | 4 a 6 semanas | 4 a 6 semanas | Suportes, clipes |
@@ -127,7 +126,7 @@ Certa vez, um comprador assinou uma amostra T1 porque “parecia certa”. As di
 
 Nem todas as correções custam o mesmo. Mudanças seguras para aço removem material do molde, de modo que a peça ganha material. Muitas vezes são gratuitos. As alterações de adição de aço colocam o material de volta no molde, de modo que a peça perde material. Eles podem custar de US $ 500 a US $ 3.000, dependendo do trabalho.
 
-Pergunte em qual categoria um defeito se enquadra antes de aprovar o reparo. Critérios cosméticos escritos também ajudam. "Nenhuma marca visível de afundamento na face A" é um padrão. “Boa aparência” é uma discussão esperando para acontecer.
+Pergunte em qual categoria um defeito se enquadra antes de aprovar o reparo. Critérios cosméticos escritos também ajudam. “Nenhuma marca visível de afundamento na face A” é um padrão. “Boa aparência” é uma discussão esperando para acontecer.
 
 Se a sua peça precisar corresponder a uma referência original, nosso [guia do número da peça original](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-part-number-sourcing-auto-parts-china/) explica como escrever essa referência na solicitação.
 
@@ -141,13 +140,13 @@ O tipo de aço é onde uma cotação baixa geralmente esconde sua economia. Comb
 | 718H/NAK80 | 30–40 HRC | 300.000 a 500.000 disparos | Peças cosméticas de alto brilho | um pouco mais largo |
 | H13/8407 | 46–52 CDH | 500.000–1 milhão+ de disparos | Troqueles de produção, rellenos de nailon. | +15–20% |
 | S136 inoxidável | 48–52 CDH | 500.000–1 milhão+ de disparos | Resinas corrosivas, médicas. | +15–20% |
-| S50C suave | Menos de 25 HRC | Alrededor de 20.000 disparos | Moldes promocionais "gratuitos" | Vida rápida e curta |
+| S50C suave | Menos de 25 HRC | Alrededor de 20.000 disparos | Moldes promocionais “gratuitos” | Vida rápida e curta |
 
 ### Como os fornecedores rebaixam o aço sem mentir
 
 Uma cotação pode nomear uma nota e ainda entregar algo mais suave. Solicite um certificado de fábrica para os blocos reais. Peça uma leitura de dureza na pastilha acabada. Coloque a vida do alvo em ordem em tiros, não em anos.
 
-Um comprador de Dubai especificou o H13 para uma caixa cheia de vidro. A ferramenta foi citada corretamente, mas esquentou com 30.000 disparos. Um teste de dureza mostrou 34 HRC, e não os 48 pelos quais ele havia pago. O fornecedor substituiu as pastilhas, mas somente depois que a cláusula contratual o obrigou.
+Um comprador de Dubai especificou o H13 para uma caixa cheia de vidro. A ferramenta foi cotada corretamente, mas esquentou com 30.000 disparos. Um teste de dureza mostrou 34 HRC, e não os 48 pelos quais ele havia pago. O fornecedor substituiu as pastilhas, mas somente depois que a cláusula contratual o obrigou.
 
 O processo é tão importante quanto a nota. Um fabricante de moldes com CNC e EDM internos controla o cronograma. Quem envia exercícios adiciona uma fila que você não consegue ver. Nosso [guia de fornecimento de CNC](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/auto-parts-terms/cnc-machined-auto-parts-sourcing-china/) mostra como é a capacidade interna.
 
@@ -195,7 +194,7 @@ Possuir o molde nem sempre é o resultado certo. Seja honesto sobre os limites.
 - Moldes estrangeiros são difíceis de reparar rapidamente. Uma ferramenta local oferece um técnico a uma hora de distância.
 - A transferência custa dinheiro e tempo. Num programa de baixo volume, as poupanças podem não cobrir a mudança.
 
-Se o seu verdadeiro problema for um fornecedor em quem você não pode confiar, mover o molde trata o sintoma. Nosso [guia de risco de sourcing](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/) cobre um conjunto mais amplo de problemas, e uma [verificação no local](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) pode mostrar onde a ferramenta realmente está. Para escolhas regionais, o [guia de moldes Ningbo e Yuyao](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/ningbo-yuyao-mold-sourcing/) mapeia os distritos.
+Se o seu verdadeiro problema for um fornecedor em quem você não pode confiar, mover o molde trata o sintoma. Nosso [guia de risco de fornecimento](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/) cobre um conjunto mais amplo de problemas, e uma [verificação no local](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) pode mostrar onde a ferramenta realmente está. Para escolhas regionais, o [guia de moldes Ningbo e Yuyao](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/ningbo-yuyao-mold-sourcing/) mapeia os distritos.
 
 ## Uma lista de verificação de ferramentas antes do corte do aço
 
@@ -229,66 +228,57 @@ Faça o trabalho em ferramentas de peças automotivas e fabricação de moldes n
 ## Perguntas frequentes
 
 <details>
-<summary><strong>1. Quem possui um molde de injeção fabricado na China?</strong></summary>
+<summary><strong>1. Quem é o dono de um molde de injeção fabricado na China?</strong></summary>
 
-O comprador, mas somente se um contrato de ferramental assinado pela empresa detentora do molde nomear o comprador como proprietário e o preço do ferramental for pago. Nos termos do artigo 783.º do Código Civil Chinês, um fabricante de moldes a quem seja devido pagamento pode manter o molde acabado, a menos que o contrato exclua esta possibilidade. Coloque a cláusula em vigor antes do primeiro depósito.
-
+O comprador, mas apenas se um contrato de ferramentas assinado pela empresa que detém o molde nomear o comprador como proprietário e o preço do ferramental for pago. De acordo com o artigo 783 do Código Civil Chinês, um fabricante de moldes ao qual é devido pagamento pode manter o molde acabado, a menos que o contrato exclua isso. Coloque a cláusula em vigor antes do primeiro depósito.
 </details>
 
 <details>
 <summary><strong>2. Quanto tempo leva o ferramental de peças automotivas na China?</strong></summary>
 
-Planeje de 10 a 16 semanas de ponta a ponta. Isso equivale a cerca de uma semana para cotações, uma para avaliação, 6 a 10 semanas para construir a ferramenta, 1 a 2 semanas para amostras e revisões e 1 a 6 semanas para envio. As amostras de alumínio T1 podem chegar em 7 a 15 dias; um molde de aço de cavidade única leva de 4 a 8 semanas; um grande molde automotivo de 10 a 14 semanas. Adicione duas semanas se o seu projeto cruzar o Ano Novo Chinês.
-
+Planeje de 10 a 16 semanas de ponta a ponta. Isso é cerca de uma semana para cotações, uma para avaliação, 6 a 10 semanas para construir a ferramenta, 1 a 2 semanas para amostras e revisões e 1 a 6 semanas para envio. Amostras de alumínio T1 podem chegar em 7 a 15 dias; um molde de aço de cavidade única leva de 4 a 8 semanas; um molde automotivo grande de 10 a 14 semanas. Adicione duas semanas se seu projeto cruzar o Ano Novo Chinês.
 </details>
 
 <details>
 <summary><strong>3. O que é uma amostra T1 e como ela difere de T0?</strong></summary>
 
-T0 é o primeiro teste interno da fábrica, executado sem você, geralmente com marcas visíveis de afundamento e flashes. T1 é a primeira amostra tirada na resina especificada e enviada a você com um relatório dimensional. T2 é uma execução de correção se T1 perder a impressão. Assine a amostra dourada somente após aprovação nas dimensões e função T1 ou T2.
-
+T0 é o primeiro teste interno da fábrica, executado sem você, muitas vezes com marcas visíveis de afundamento e flash. T1 é a primeira amostra tirada na resina especificada e enviada a você com um relatório dimensional. T2 é uma execução de correção se T1 perder a impressão. Assine a amostra dourada somente após as dimensões T1 ou T2 e a função passarem.
 </details>
 
 <details>
-<summary><strong>4. O que é ferramental como refém e como posso evitá-lo?</strong></summary>
+<summary><strong>4. O que é usar ferramentas como refém e como posso evitá-lo?</strong></summary>
 
 É quando um fornecedor se recusa a liberar seu molde durante uma disputa de preço ou qualidade. Evite isso com uma cláusula de propriedade explícita, uma etiqueta de ativo físico com o nome da sua empresa, um direito incondicional de remoção dentro de um determinado número de dias e uma cláusula de fiança declarando que a fábrica detém a ferramenta apenas para seus pedidos.
-
 </details>
 
 <details>
 <summary><strong>5. Devo pagar 100% adiantado pelas ferramentas?</strong></summary>
 
-Não. Pagar integralmente elimina sua influência durante a amostragem. Uma estrutura comum é o depósito de 50% no pedido de ferramentas, 30% nas amostras T1 aprovadas e 20% após a amostra dourada e uma execução piloto. Vincule cada pagamento a um documento objetivo, como um relatório CMM, e não a uma promessa verbal.
-
+Não. O pagamento integral elimina sua alavancagem durante a amostragem. Uma estrutura comum é o depósito de 50% no pedido de ferramentas, 30% nas aamostras T1 aprovadas e 20% após a amostra dourada e uma execução piloto. Vincule cada pagamento a um documento objetivo, como um relatório CMM, não a uma promessa verbal.
 </details>
 
 <details>
 <summary><strong>6. Ferramentas gratuitas são sempre um bom negócio?</strong></summary>
 
-Às vezes, mas leia as letras miúdas. Num esquema amortizado, a fábrica geralmente mantém a propriedade legal e distribui o custo do molde por um volume definido, como 50.000 peças. Se o preço da peça continuar alto depois desse volume, ou se você quiser movimentar o molde, você tem pouca alavancagem. Os moldes livres também são frequentemente construídos em aço macio com uma vida útil muito mais curta.
-
+Às vezes, mas leia as letras miúdas. Em um esquema amortizado, a fábrica geralmente mantém a propriedade legal e distribui o custo do molde por um volume definido, como 50.000 peças. Se o preço da peça permanecer alto após esse volume, ou se você quiser mover o molde, você terá pouca vantagem. Os moldes gratuitos também costumam ser construídos em aço macio com uma vida útil muito mais curta.
 </details>
 
 <details>
 <summary><strong>7. Que tipo de aço meu molde de peças automotivas deve usar?</strong></summary>
 
-Combine o aço com o volume e a resina. P20 ou 718 atende cerca de 100.000 a 300.000 fotos; 718H ou NAK80 atende de 300.000 a 500.000; S136 ou H13 endurecido atende 500.000 a 1.000.000 ou mais. Solicite o certificado da usina e a leitura da dureza, pois a nota da cotação não comprova o aço do bloco.
-
+Combine o aço com o volume e a resina. P20 ou 718 atende aproximadamente 100.000 a 300.000 tiros; 718H ou NAK80 atende 300.000 a 500.000; S136 ou H13 endurecido atende 500.000 a 1.000.000 ou mais. Peça o certificado do moinho e uma leitura de dureza, porque o grau no cotação não é prova do aço no bloco.
 </details>
 
 <details>
 <summary><strong>8. Posso enviar meu molde para outra fábrica?</strong></summary>
 
-Sim. Os moldes são declarados sob HS 8480.71 e as caixas de madeira maciça precisam de tratamento ISPM 15. Envie os arquivos de projeto, certificados de aço, documentos de câmara quente, layout de refrigeração, peças de reposição, relatório dimensional final e amostras aprovadas com a ferramenta. Seu novo moldador realizará seu primeiro teste com base nessas referências.
-
+Sim. Os moldes são declarados sob HS 8480.71 e as caixas de madeira maciça precisam de tratamento ISPM 15. Envie os arquivos de projeto, certificados de aço, documentos de câmara quente, layout de resfriamento, peças sobressalentes, relatório dimensional final e amostras aprovadas com a ferramenta. Seu novo moldador executará seu próprio primeiro teste com base nessas referências.
 </details>
 
 <details>
 <summary><strong>9. O que devo verificar antes do primeiro pagamento do ferramental?</strong></summary>
 
-Um contrato de ferramentas assinado pela empresa que realmente detém o molde, sua licença comercial, o tipo de aço e a contagem de cavidades escritas no pedido, um DFM aprovado e uma simulação de enchimento, e uma placa de identificação clara e um plano de número de ativo. Se o fornecedor resistir a alguma dessas opções, trate isso como um sinal de alerta.
-
+Um contrato de ferramentas assinado pela empresa que realmente detém o molde, sua licença comercial, o tipo de aço e a contagem de cavidades escritas no pedido, um DFM aprovado e uma simulação de enchimento, e uma placa de identificação clara e um plano de número de ativo. Se o fornecedor resistir a qualquer um deles, trate isso como uma bandeira vermelha.
 </details>
 
 ## Recursos relacionados
@@ -304,7 +294,7 @@ Um contrato de ferramentas assinado pela empresa que realmente detém o molde, s
 - [Peças automotivas usinadas CNC: fornecimento da China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/auto-parts-terms/cnc-machined-auto-parts-sourcing-china/) — capacidade interna e verificações FAI.
 - [Verifique os fornecedores de peças automotivas antes dos pedidos em massa](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) — verificações antes do primeiro depósito.
 - [Riscos de fornecimento de peças automotivas e como um agente os reduz](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/) — o conjunto mais amplo de riscos.
-- [Por que trabalhar com um agente de sourcing](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) — o que um agente economiza em decisões sobre ferramentas.
+- [Por que trabalhar com um agente de compras](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) — o que um agente economiza em decisões sobre ferramentas.
 - [Visite os mercados e fábricas de peças automotivas da China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) — confirme onde está sua ferramenta.
 - [Auditoria de capacidade de fábrica para peças automotivas](https://pepveri.com/pt/resources/sourcing-considerations/supplier-verification-factory-audit/factory-capacity-audit-auto-parts/) — verifique se a linha pode funcionar nessa taxa.
 - [Estratégia de lista de fornecedores aprovados](https://pepveri.com/pt/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/) — controle os registros após a movimentação de uma ferramenta.

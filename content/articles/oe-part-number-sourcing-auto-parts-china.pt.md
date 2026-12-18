@@ -1,7 +1,6 @@
 ---
-title: "O que é um número de peça OE e como usá-lo ao adquirir peças automotivas da China"
-description: "Aprenda o que é um número de peça OE, como ler formatos de marca, encontrar o número certo, lidar com substituições e referências cruzadas e escrever uma solicitação de cotação da China que obtenha a peça correta."
-lead: "Aprenda o que é um número de peça OE, como ler formatos de marca, encontrar o número certo, lidar com substituições e referências cruzadas e escrever uma solicitação de cotação da China que obtenha a peça correta."
+title: "Buscar Peça pelo Número OE na China"
+lead: "O número OE é o ponto de partida, não a resposta final. Veja como confirmar aplicação antes de pagar."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Noções básicas de fornecimento de peças automotivas na China"
@@ -32,7 +31,7 @@ faqs:
 
 ---
 
-Um comprador envia a uma fábrica chinesa a foto de uma bomba d'água e pede um orçamento. A fábrica responde com três preços, porque cabem três bombas diferentes naquele motor. Não havia nada de errado com a fábrica. O comprador nunca enviou um número de peça OE.
+Um comprador envia a uma fábrica chinesa a foto de uma bomba d’água e pede um orçamento. A fábrica responde com três preços, porque cabem três bombas diferentes naquele motor. Não havia nada de errado com a fábrica. O comprador nunca enviou um número de peça OE.
 
 Um número de peça OE elimina essas suposições. É a referência única que informa ao fornecedor a qual componente você se refere. Este guia mostra como lê-lo, encontrá-lo, verificá-lo e colocá-lo em uma solicitação de orçamento. Use-o e você encomendará a peça certa com mais frequência e com menos devoluções.
 
@@ -46,7 +45,7 @@ Pense nisso como um número de identidade de uma peça. Um vendedor pode chamar 
 
 ### Por que uma peça pode ter vários números OE
 
-Um componente pode conter mais de um número. Um fornecedor fabrica peças para dois modelos de automóveis. Cada modelo recebe sua própria referência. Ambos os números apontam para o mesmo item físico.
+Um componente pode conter mais de um número. Um fornecedor fabrica peças para dois modelos de automotivas. Cada modelo recebe sua própria referência. Ambos os números apontam para o mesmo item físico.
 
 O inverso também acontece. Um número pode cobrir uma montagem com várias peças dentro. Um comprador encomenda o número esperando um único arbusto e recebe um braço completo. Verifique sempre o que a referência inclui antes de pagar.
 
@@ -111,7 +110,7 @@ Dois processos confundem os compradores mais do que qualquer outra coisa. Ambos 
 
 Um fabricante revisa um componente e emite um novo número de peça OE. A referência antiga foi substituída. O catálogo agora aponta para a substituição.
 
-O relacionamento geralmente funciona apenas em uma direção. A nova peça pode substituir a antiga. A parte antiga pode não ser adequada para um veículo construído para o novo. Pesquise ambas as referências. Leia as notas. Confirme se a substituição se adapta ao carro que você possui.
+O relacionamento geralmente funciona apenas em uma direção. A nova peça pode substituir a antiga. A peça antiga pode não ser adequada para um veículo construído para o novo. Pesquise ambas as referências. Leia as notas. Confirme se a substituição se adapta ao carro que você possui.
 
 Uma frota comprou 30 sensores utilizando um número impresso nas unidades antigas. O fabricante havia substituído esse número dois anos antes. Os novos sensores chegaram com um conector diferente. A frota devolveu todos os 30. Uma verificação de catálogo de cinco minutos teria detectado.
 
@@ -192,7 +191,6 @@ Não encha a página com variantes. Um número claro, apoiado por uma tabela de 
 ## Perguntas frequentes
 
 **1. O que é um número de peça original?**
-
 <details>
 <summary>Responder</summary>
 
@@ -200,31 +198,27 @@ Não encha a página com variantes. Um número claro, apoiado por uma tabela de 
 </details>
 
 **2. Um número OE é igual a um número OEM?**
-
 <details>
 <summary>Responder</summary>
 
-No comércio diário, os vendedores utilizam ambos como referência da montadora do veículo. Estritamente, OE significa equipamento original e OEM significa a empresa que fabricou a peça. O número no catálogo da montadora é o número OE. O código próprio de um fornecedor é um número diferente.
+No comércio diário, os vendedores usam ambos para referência do fabricante do veículo. Estritamente, OE significa equipamento original e OEM significa a empresa que fez a peça. O número no catálogo do fabricante do carro é o número OE. O código do próprio fornecedor é um número diferente.
 </details>
 
 **3. Como encontro o número OE do meu carro?**
-
 <details>
 <summary>Responder</summary>
 
-Decodifique o VIN em um catálogo do fabricante ou EPC, leia o número estampado na peça antiga ou pergunte a um revendedor. Use a string completa, incluindo letras de sufixo. Em seguida, verifique a referência atual antes de fazer o pedido.
+Decodifique o VIN em um catálogo do fabricante ou EPC, leia o número estampado na peça antiga ou pergunte a um revendedor. Use a sequência completa, incluindo letras de sufixo. Em seguida, verifique a referência atual antes de fazer o pedido.
 </details>
 
 **4. Posso usar um número OE para encontrar uma alternativa mais barata?**
-
 <details>
 <summary>Responder</summary>
 
-Sim. Pesquise o número exato em um catálogo de reposição para encontrar referências cruzadas. Em seguida, verifique as dimensões, conectores, classificações e notas de montagem. Uma descrição semelhante por si só não prova intercambialidade.
+Sim. Pesquise o número exato em um catálogo de reposição para encontrar referências cruzadas. Em seguida, verifique as dimensões, conectores, classificações e notas de montagem. Uma descrição semelhante por si só não prova a intercambialidade.
 </details>
 
 **5. O que é um número OE substituído?**
-
 <details>
 <summary>Responder</summary>
 
@@ -232,7 +226,6 @@ Sim. Pesquise o número exato em um catálogo de reposição para encontrar refe
 </details>
 
 **6. Por que meu número de peça tem letras no final?**
-
 <details>
 <summary>Responder</summary>
 
@@ -240,7 +233,6 @@ As letras do sufixo geralmente marcam uma revisão ou versão. Os números VW e 
 </details>
 
 **7. Qual é a diferença entre um número VIN e um número OE?**
-
 <details>
 <summary>Responder</summary>
 
@@ -248,19 +240,17 @@ Um VIN identifica um veículo. Um número OE identifica uma peça. Use o VIN par
 </details>
 
 **8. Todos os carros do mesmo modelo e ano usam o mesmo número de peça?**
-
 <details>
 <summary>Responder</summary>
 
-Não. Motor, mercado, acabamento e data de produção alteram a referência. Uma revisão semestral ou uma construção de acordo com as especificações do Golfo pode usar uma peça diferente. É por isso que um catálogo específico do VIN é importante.
+Não. Motor, mercado, acabamento e data de produção mudam a referência. Uma revisão no meio do ano ou uma construção com especificações do Golfo pode usar uma peça diferente. É por isso que um catálogo específico do VIN é importante.
 </details>
 
 **9. Uma foto do número da peça prova que a peça é genuína?**
-
 <details>
 <summary>Responder</summary>
 
-Não. Uma foto confirma o que é visível naquela amostra. Não comprova origem, lote ou identidade do fornecedor. Para peças de segurança, guarde a fatura, as fotos das etiquetas e os registros do lote junto com seu pedido.
+Não. Uma foto confirma o que está visível naquela amostra. Ela não prova a origem, o lote ou a identidade do fornecedor. Para peças de segurança, guarde a fatura, as fotos da etiqueta e os registros do lote com seu pedido.
 </details>
 
 ## Recursos relacionados
@@ -287,7 +277,7 @@ Não. Uma foto confirma o que é visível naquela amostra. Não comprova origem,
 - [Como encontrar fornecedores confiáveis ​​de peças automotivas na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/find-reliable-auto-parts-suppliers/) — noções básicas de descoberta e verificação.
 - [Verifique os fornecedores antes dos pedidos em grandes quantidades](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) — PPAP, Cpk e marcos de pagamento.
 - [Diferenças de fábrica, comerciante, distribuidor e atacadista](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/) — tipos de fornecedores comparados.
-- [Sourcing no Alibaba e 1688](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/sourcing-auto-parts-alibaba-1688/) — ferramentas e limites da plataforma.
+- [Fornecimento no Alibaba e 1688](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/sourcing-auto-parts-alibaba-1688/) — ferramentas e limites da plataforma.
 - [Comparação de canais de fornecimento de peças automotivas](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-sourcing-channels/) — onde cada canal funciona.
 - [Feiras e referências de peças automotivas](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/auto-parts-trade-shows-referrals/) — conheça os fornecedores pessoalmente.
 - [MOQ de peças automotivas, prazos de entrega e preços](https://pepveri.com/pt/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/) — direcionadores de volume e preço.

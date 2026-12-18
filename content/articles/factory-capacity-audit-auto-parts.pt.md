@@ -1,7 +1,6 @@
 ---
-title: "Auditoria de capacidade da fábrica de peças automotivas: seu fornecedor pode entregar seu volume?"
-description: "Verifique a real capacidade de produção de um fornecedor antes de se comprometer. Aprenda as três camadas de capacidade, como encontrar o gargalo, o OEE, a capacidade comprometida e o teste que comprova isso."
-lead: "Verifique a real capacidade de produção de um fornecedor antes de se comprometer. Aprenda as três camadas de capacidade, como encontrar o gargalo, o OEE, a capacidade comprometida e o teste que comprova isso."
+title: "Auditoria de Capacidade de Fábrica"
+lead: "Capacidade anunciada e capacidade real raramente coincidem. Veja como medir antes de assinar."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Considerações sobre fornecimento"
@@ -25,9 +24,9 @@ faqs:
   - q: "As contas de eletricidade podem comprovar a capacidade da fábrica?"
     a: "Eles são uma pista útil. Uma fábrica que afirma produzir 24 horas por dia, mas apresenta contas de energia baixas, está funcionando muito abaixo do que afirma. Combine registros de serviços públicos com recebimentos de matérias-primas, registros de remessa e programação em tempo real. Nenhum documento único comprova a capacidade por si só."
   - q: "Que taxa de utilização devo procurar em um fornecedor?"
-    a: "“Muitos compradores preferem cerca de 70 a 85 por cento. Isso deixa espaço para o seu pedido e para um dia ruim."
+    a: "Muitos compradores preferem cerca de 70 a 85 por cento. Isso deixa espaço para o seu pedido e para um dia ruim."
   - q: "Que sinais de alerta mostram que uma reivindicação de capacidade é falsa?"
-    a: "“O mesmo número para cada produto, cotação aceita sem verificação de cronograma, sem quebra de turnos ou tempo de ciclo, máquinas ociosas sem explicação, recusa em mostrar o backlog e uma fábrica que não fará piloto."
+    a: "O mesmo número para cada produto, cotação aceita sem verificação de cronograma, sem quebra de turnos ou tempo de ciclo, máquinas ociosas sem explicação, recusa em mostrar o backlog e uma fábrica que não fará piloto."
 ---
 
 Um importador dos EUA aprovou um fornecedor de carimbos após uma auditoria limpa. A brochura reivindicou 500.000 peças por mês. O primeiro pedido de 20 mil colchetes atrasou oito semanas. A fábrica tinha uma estação de rebarbação por onde todos passavam. Não conseguia acompanhar e ninguém o havia verificado. Existe uma auditoria de capacidade de fábrica para detectar exatamente isso. O preço e as amostras informam o que um fornecedor pode fazer uma vez. A capacidade informa se eles podem atingir seu volume, todos os meses, no prazo. Este guia mostra como verificar o número em vez de confiar nele.
@@ -38,7 +37,7 @@ A capacidade não é um número para uma planta inteira. Pertence a uma peça es
 
 Escreva quatro coisas antes de perguntar a alguém quantas peças ela pode fazer. Seu desenho de peça. Seu volume mensal. Seu padrão de qualidade. Sua janela de entrega. Uma fábrica pode ter uma capacidade enorme para um produto diferente, em uma linha que sua peça não pode usar. Envie esses quatro detalhes com a pergunta. Um fornecedor que deve responder com base em um sorteio real fornece um número que você pode verificar. Quem responde antes de ler a especificação está citando um modelo.
 
-Um comprador pediu capacidade a um fabricante de engrenagens e recebeu “100 mil por mês”. Ele então perguntou quantos se aplicavam ao seu equipamento de precisão. A resposta foi 12.000, porque apenas uma linha de moagem poderia manter sua tolerância. Mesma fábrica, mesmo gerente honesto, número muito diferente. Pergunte sobre sua parte.
+Um comprador pediu capacidade a um fabricante de engrenagens e recebeu “100 mil por mês”. Ele então perguntou quantos se aplicavam ao seu equipamento de precisão. A resposta foi 12.000, porque apenas uma linha de moagem poderia manter sua tolerância. Mesma fábrica, mesmo gerente honesto, número muito diferente. Pergunte sobre sua peça.
 
 Esta é a primeira regra de uma auditoria de capacidade de fábrica. Recuse a resposta geral todas as vezes.
 
@@ -118,13 +117,13 @@ Somente documentos podem ser preparados. Use várias pistas independentes que de
 - **Registros de envio.** As caixas de saída e os manifestos mostram o rendimento real.
 - **Registros de manutenção.** O uso intenso sem manutenção é uma avaria futura.
 - **Headcount e turnos.** Máquinas sem operadores não produzem nada.
-- **Ordens de serviço.** Pergunte pelas que estão em execução de sua parte, com data recente.
+- **Ordens de serviço.** Pergunte pelas que estão em execução de sua peça, com data recente.
 
 ### Uma verificação cruzada que detectou uma reivindicação duplicada
 
-Um comprador em Dubai verificou um fornecedor de automóveis com contas de serviços públicos e entregas de matérias-primas. Ambos apontaram para cerca de metade da produção reivindicada. Ele dividiu o pedido em duas fábricas em vez de depender de uma. O prazo de entrega durou um trimestre movimentado. Este é o tipo de resultado que uma auditoria de capacidade de fábrica apenas em papel deixa passar, porque todos os documentos que o fornecedor optou por enviar eram consistentes com a reivindicação.
+Um comprador em Dubai verificou um fornecedor de automotivas com contas de serviços públicos e entregas de matérias-primas. Ambos apontaram para cerca de metade da produção reivindicada. Ele dividiu o pedido em duas fábricas em vez de depender de uma. O prazo de entrega durou um trimestre movimentado. Este é o tipo de resultado que uma auditoria de capacidade de fábrica apenas em papel deixa passar, porque todos os documentos que o fornecedor optou por enviar eram consistentes com a reivindicação.
 
-Nada disso prova capacidade por si só. Juntos eles formam uma imagem. Se a imagem discordar da citação, acredite na imagem. Nosso [guia de auditoria remota](https://pepveri.com/pt/resources/sourcing-considerations/supplier-verification-factory-audit/virtual-factory-audit-auto-parts/) mostra como coletar grande parte disso sem voar.
+Nada disso prova capacidade por si só. Juntos eles formam uma imagem. Se a imagem discordar da cotação, acredite na imagem. Nosso [guia de auditoria remota](https://pepveri.com/pt/resources/sourcing-considerations/supplier-verification-factory-audit/virtual-factory-audit-auto-parts/) mostra como coletar grande parte disso sem voar.
 
 ## Prove isso com um teste
 
@@ -161,84 +160,66 @@ Um importador europeu fez um primeiro pedido de 30.000 peças a um fornecedor cu
 ## Perguntas frequentes
 
 **1. O que é uma auditoria de capacidade de fábrica?**
-
 <details>
 <summary>Responder</summary>
 
-É uma verificação se um fornecedor pode realmente produzir e entregar seu volume no prazo. Uma auditoria de capacidade analisa além do número do folheto. Ele testa a etapa do gargalo, o tempo real do ciclo, horas de turno, OEE, sucata e quanta capacidade já está comprometida com outros clientes.
-
+É uma verificação se um fornecedor pode realmente produzir e entregar seu volume no prazo. Uma auditoria de capacidade analisa além do número do folheto. Ela testa a etapa do gargalo, o tempo real do ciclo, as horas de turno, o OEE, a sucata e quanta capacidade já está comprometida com outros clientes.
 </details>
 
 **2. Qual é a diferença entre capacidade teórica e efetiva?**
-
 <details>
 <summary>Responder</summary>
 
 A capacidade teórica pressupõe que a linha funciona sem parar, sem configuração, sem quebras e sem sucata. A capacidade efetiva subtrai trocas, manutenção, tempo de inatividade e peças rejeitadas. O número efetivo de peças boas é aquele que afeta a data de entrega.
-
 </details>
 
 **3. Como encontro o gargalo em uma fábrica?**
-
 <details>
 <summary>Responder</summary>
 
-Acompanhe o processo e descubra onde o trabalho em andamento se acumula. Uma fábrica pode ter dez linhas de montagem rápidas e um pequeno forno de cura. O forno define a potência real. Calcule a capacidade em cada estação e utilize o valor mais baixo, não a soma de todas as máquinas.
-
+Acompanhe o processo e descubra onde o trabalho em andamento se acumula. Uma fábrica pode ter dez linhas de montagem rápidas e um pequeno forno de cura. O forno define a produção real. Calcule a capacidade em cada estação e use o valor mais baixo, não a soma de todas as máquinas.
 </details>
 
 **4. O que é OEE e por que isso é importante para a capacidade?**
-
 <details>
 <summary>Responder</summary>
 
-OEE significa Eficácia Geral do Equipamento. Multiplica disponibilidade, desempenho e qualidade. Ele converte a velocidade nominal de uma máquina nas peças boas que uma linha realmente produz. Uma fábrica que alega capacidade total, mas que funciona com 60% de OEE, não pode entregar o número do folheto.
-
+OEE significa Eficácia Geral do Equipamento. Ele multiplica a disponibilidade, o desempenho e a qualidade. Ele converte a velocidade nominal de uma máquina nas peças boas que uma linha realmente produz. Uma fábrica que afirma ter capacidade total, mas operando com 60% de OEE, não pode fornecer o número do folheto.
 </details>
 
 **5. O que é capacidade comprometida?**
-
 <details>
 <summary>Responder</summary>
 
-É a parcela da produção já prometida a outros clientes. Uma planta com 100 mil unidades de capacidade mensal e 95 mil comprometidas tem apenas 5 mil para você. Peça para ver o cronograma de produção ou backlog. A capacidade total significa pouco sem capacidade disponível.
-
+É a parcela da produção já prometida a outros clientes. Uma fábrica com 100 mil unidades de capacidade mensal e 95 mil comprometidas tem apenas 5 mil para você. Peça para ver o cronograma de produção ou backlog. Capacidade total significa pouco sem capacidade disponível.
 </details>
 
 **6. Como um pedido experimental pode verificar a capacidade?**
-
 <details>
 <summary>Responder</summary>
 
-Uma execução piloto paga de 500 a 1.000 peças expõe o tempo real do ciclo, a taxa de refugo e o tempo de atividade. Meça as peças boas em relação aos dias prometidos. Um fornecedor que recusa um pequeno teste está lhe dizendo que a reclamação não será válida.
-
+Um teste piloto pago de 500 a 1.000 peças expõe o tempo real do ciclo, a taxa de refugo e o tempo de atividade. Meça as peças boas em relação aos dias prometidos. Um fornecedor que recusa um pequeno teste está dizendo que a reclamação não será válida.
 </details>
 
 **7. As contas de eletricidade podem comprovar a capacidade da fábrica?**
-
 <details>
 <summary>Responder</summary>
 
-Eles são uma pista útil. Uma fábrica que afirma produzir 24 horas por dia, mas que apresenta contas de energia baixas, está a funcionar muito abaixo do que pretende. Combine registros de serviços públicos com recebimentos de matérias-primas, registros de remessa e programação em tempo real. Nenhum documento prova a capacidade por si só.
-
+Eles são uma pista útil. Uma fábrica que afirma produzir 24 horas por dia, mas apresenta contas de energia baixas, está funcionando muito abaixo do que afirma. Combine registros de serviços públicos com recebimentos de matérias-primas, registros de remessa e programação em tempo real. Nenhum documento único comprova a capacidade por si só.
 </details>
 
 **8. Que taxa de utilização devo procurar em um fornecedor?**
-
 <details>
 <summary>Responder</summary>
 
-Muitos compradores preferem cerca de 70 a 85 por cento. Isso deixa espaço para o seu pedido e para um dia ruim. Um fornecedor próximo de 100% não tem buffer, portanto, um pequeno atraso ou um pedido urgente de outra pessoa atrasará sua entrega. Trate o intervalo como um guia.
-
+Muitos compradores preferem cerca de 70 a 85 por cento. Isso deixa espaço para o seu pedido e para um dia ruim.
 </details>
 
 **9. Que sinais de alerta mostram que uma reivindicação de capacidade é falsa?**
-
 <details>
 <summary>Responder</summary>
 
-O mesmo número para cada produto, cotação aceita sem verificação de cronograma, sem quebra de turnos ou tempo de ciclo, máquinas ociosas sem explicação, recusa em mostrar backlog e fábrica que não fará piloto. Quaisquer dois devem interromper o pedido.
-
+O mesmo número para cada produto, cotação aceita sem verificação de cronograma, sem quebra de turnos ou tempo de ciclo, máquinas ociosas sem explicação, recusa em mostrar o backlog e uma fábrica que não fará piloto.
 </details>
 
 ## Recursos relacionados
@@ -254,7 +235,7 @@ O mesmo número para cada produto, cotação aceita sem verificação de cronogr
 - [Classificação e gerenciamento de fornecedores de peças automotivas após auditoria: Estratégia AVL](https://pepveri.com/pt/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/) — coloque capacidade no scorecard.
 
 - [Auditoria Virtual de Fábrica de Autopeças](https://pepveri.com/pt/resources/sourcing-considerations/supplier-verification-factory-audit/virtual-factory-audit-auto-parts/) — confira o site e os documentos por vídeo.
-- [Como visitar os mercados e fábricas de peças de automóveis na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) — a auditoria no local, incluindo o teste de rastreabilidade.
+- [Como visitar os mercados e fábricas de autopeças na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) — a auditoria no local, incluindo o teste de rastreabilidade.
 - [Como verificar fornecedores chineses de peças automotivas antes de pedidos em massa](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) — a camada do documento.
 - [Como encontrar fornecedores confiáveis ​​de peças automotivas na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/find-reliable-auto-parts-suppliers/) — crie uma lista antes de auditar a capacidade.
 - [Fornecimento de peças automotivas pós-venda: níveis e erros de qualidade](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/) - combine a classificação do fornecedor com a peça.

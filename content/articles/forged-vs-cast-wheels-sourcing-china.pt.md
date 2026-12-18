@@ -1,7 +1,6 @@
 ---
-title: "Rodas forjadas versus rodas fundidas: como saber a diferença e a origem da China"
-description: "Comparação entre rodas forjadas e fundidas: como cada uma é feita, quanto peso e força você ganha, como identificar uma alegação forjada falsa e o que verificar antes de adquirir na China."
-lead: "Comparação entre rodas forjadas e fundidas: como cada uma é feita, quanto peso e força você ganha, como identificar uma alegação forjada falsa e o que verificar antes de adquirir na China."
+title: "Rodas Forjadas vs Fundidas da China"
+lead: "AESTAMP FORGED não prova nada sozinha. Entenda como confirmar se a roda é forjada de verdade."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Noções básicas de fornecimento de peças automotivas na China"
@@ -58,9 +57,9 @@ Uma estimativa da indústria estima que a divisão seja de aproximadamente 90% f
 
 O processo se mostra em peso, resistência e preço. Trate os números como intervalos. O design e a liga os movem.
 
-| Propriedade | Elenco | formado por flujo | Falsificado |
+| Propriedade | Lista | formado por flujo | Falso |
 |---|---|---|---|
-| Matéria de partida | alumínio fundido | fundação de baixa pressão | palanquila sólida 6061-T6 |
+| Matéria de partida | alumínio fundido | fundação de baixa pressão | alavanca sólida 6061-T6 |
 | Estrutura do grão | aleatório, algo de porosidade | refinado em barrica | denso, uniforme |
 | Peso x sim | base | aproximadamente entre 8 e 15% mais leve | um menu entre um 15% e um 30% mais leve |
 | Comportamento de impacto | mais chances de doblarse | entre os dois | resistir à flexão, você pode agredir |
@@ -80,14 +79,14 @@ Nenhum teste caseiro prova que uma roda é forjada. Várias pistas juntas constr
 - **O blank.** Um blank forjado é um disco grosso sem aberturas para raios. Os raios aparecem somente após o corte CNC. Uma roda fundida sai do molde já em formato de roda. Peça uma foto do espaço em branco.
 - **Superfícies usinadas.** As rodas forjadas apresentam marcas de ferramenta limpas na face e nas bordas dos raios. As rodas fundidas apresentam uma textura mais lisa e com acabamento moldado nos recessos.
 - **O teste de toque.** Bata no aro com uma junta ou uma pequena haste de metal. O metal forjado geralmente soa claro e brilhante. O metal fundido dá uma nota mais opaca. Esta é uma pista fraca por si só; um guia comercial chinês repete isso, mas os especialistas alertam que o acabamento e a forma alteram o som.
-- **Peso.** Pese a roda contra um exemplo forjado conhecido do mesmo tamanho e classificação. Uma roda "forjada" suspeitamente pesada merece perguntas.
+- **Peso.** Pese a roda contra um exemplo forjado conhecido do mesmo tamanho e classificação. Uma roda “forjada” suspeitamente pesada merece perguntas.
 - **Price.** O forjamento utiliza materiais caros, uma prensa e horas de usinagem. Um preço próximo da faixa de fundição geralmente significa que a roda não é forjada.
 
 As duas últimas pistas têm maior peso para um comprador que não pode visitar a fábrica. Para ver mais de perto como a usinagem altera uma peça de metal, leia [Fornecimento de peças automotivas usinadas CNC](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/auto-parts-terms/cnc-machined-auto-parts-sourcing-china/).
 
 ## A falsa armadilha forjada e como verificá-la
 
-"A palavra forjada é valiosa e nem todo vendedor a utiliza com precisão." Essa frase de um especialista em rodas resume o risco. A lacuna entre um molde em branco e um forjado cria uma forte tentação de confundir os termos. Quando os compradores comparam rodas forjadas e fundidas online, a listagem raramente conta toda a história.
+“A palavra forjada é valiosa e nem todo vendedor a utiliza com precisão.” Essa frase de um especialista em rodas resume o risco. A lacuna entre um molde em branco e um forjado cria uma forte tentação de confundir os termos. Quando os compradores comparam rodas forjadas e fundidas online, a listagem raramente conta toda a história.
 
 Uma lista de verificação de verificação deve seguir quatro direções ao mesmo tempo:
 
@@ -96,7 +95,7 @@ Uma lista de verificação de verificação deve seguir quatro direções ao mes
 3. **Marcações.** Tamanho carimbado, deslocamento, PCD, classificação de carga e código de lote ou data na roda real que você receberá, não uma amostra de outro modelo.
 4. **Verificações de sanidade.** Peso comparado a rodas forjadas comparáveis, usinagem completa visível e um preço que faz sentido.
 
-Certa vez, um comprador na Polônia recebeu um conjunto "totalmente forjado" pelo preço de uma roda fundida. A parte traseira de cada roda apresentava letras em relevo de um molde e nenhuma marca de usinagem dentro das janelas dos raios. O vendedor usou a palavra forjado para significar “aparência forjada”. O comprador pagou o frete de retorno e aprendeu a pedir primeiro a foto em branco.
+Certa vez, um comprador na Polônia recebeu um conjunto “totalmente forjado” pelo preço de uma roda fundida. A parte traseira de cada roda apresentava letras em relevo de um molde e nenhuma marca de usinagem dentro das janelas dos raios. O vendedor usou a palavra forjado para significar “aparência forjada”. O comprador pagou o frete de retorno e aprendeu a pedir primeiro a foto em branco.
 
 A verificação funciona da mesma maneira em todas as categorias. Nosso [guia de verificação de fornecedores de pedidos em massa](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) cobre a trilha do documento com mais detalhes.
 
@@ -110,7 +109,7 @@ Aqui está uma verdade desconfortável. Uma roda forjada perfeita com deslocamen
 - **Center bore** — muito pequeno não cabe; muito grande precisa de um anel centrado no cubo.
 - **Classificação de carga** — a roda deve suportar mais do que a carga do eixo e atender ou superar as especificações do equipamento original.
 
-Os guias de sourcing chineses acrescentam uma etapa que muitos compradores ignoram. Solicite dados de teste de uma amostra cortada do aro, e não de uma barra de teste fundida separada. Uma barra separada pode passar enquanto a roda acabada fica aquém. Solicite também a nota da balança dinâmica, como G25 ou G40, e um relatório para cada lote. O tratamento térmico é importante: rodas moldadas e fundidas precisam de T6 para atingir a resistência do projeto. Um relatório de dureza é uma prova barata de que isso aconteceu.
+Os guias de fornecimento chineses acrescentam uma etapa que muitos compradores ignoram. Solicite dados de teste de uma amostra cortada do aro, e não de uma barra de teste fundida separada. Uma barra separada pode passar enquanto a roda acabada fica aquém. Solicite também a nota da balança dinâmica, como G25 ou G40, e um relatório para cada lote. O tratamento térmico é importante: rodas moldadas e fundidas precisam de T6 para atingir a resistência do projeto. Um relatório de dureza é uma prova barata de que isso aconteceu.
 
 Um importador em Dubai encomendou 400 rodas com o desenho correto, mas com ET adivinhado. As rodas chegaram, montadas em três carros e esfregaram totalmente o forro do para-lama. Ele pagou para reusinar o lote. A qualidade da forja nunca foi o problema.
 
@@ -118,15 +117,15 @@ Um importador em Dubai encomendou 400 rodas com o desenho correto, mas com ET ad
 
 Pare de perguntar qual roda é melhor. Pergunte qual roda se adapta ao trabalho. A resposta honesta para rodas forjadas versus rodas fundidas depende de como você usa o carro e quanto está disposto a pagar.
 
-| Comprador ou uso | Elegir | Por que |
+| Comprador ou uso | Critério | Por que |
 |---|---|---|
-| Flota, desplazamentos, substituição de OE | Elenco | Custo mais baixo, resistência adequada |
+| Flota, desplazamentos, substituição de OE | Lista | Custo mais baixo, resistência adequada |
 | Entusiasta, dia de pista ocasional | formado por flujo | Melhor peso a um preço moderado. |
-| Pista, construção de rendimento, ancho personalizado | Falsificado | Peso mais baixo, prefeito liberdade de design |
-| O comprador que pintará ou mudará as ruas com frequência. | Elenco | Barato para reemplazar |
+| Pista, construção de rendimento, ancho personalizado | Falso | Peso mais baixo, prefeito liberdade de design |
+| O comprador que pintará ou mudará as ruas com frequência. | Lista | Barato para reemplazar |
 | Veículos pesados ​​ou carreteras com muitos baches. | Fundido ou forjado com alta capacidade de carga | Priorizar a classificação sobre o peso |
 
-Escreva o método de construção no pedido de compra. Se o pedido indicar falsificado, o fornecedor não poderá enviar silenciosamente o produto formado em fluxo. Se o pedido indicar elenco, não pague um prêmio forjado. Uma especificação clara remove o argumento posteriormente. A mesma lógica se aplica ao comparar [níveis de qualidade do mercado pós-venda](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/).
+Escreva o método de construção no pedido de compra. Se o pedido indicar falso, o fornecedor não poderá enviar silenciosamente o produto formado em fluxo. Se o pedido indicar elenco, não pague um prêmio forjado. Uma especificação clara remove o argumento posteriormente. A mesma lógica se aplica ao comparar [níveis de qualidade do mercado pós-venda](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/).
 
 ## Comprando rodas da China: o que perguntar
 
@@ -152,84 +151,66 @@ Para uma visão mais ampla de onde as rodas e peças relacionadas são fabricada
 ## Perguntas frequentes
 
 **1. Qual é a diferença entre rodas forjadas e fundidas?**
-
 <details>
 <summary>Responder</summary>
 
-As rodas fundidas começam como alumínio fundido derramado em um molde. As rodas forjadas começam como um tarugo sólido de alumínio prensado sob força muito alta e depois usinado. O forjamento alinha o grão do metal e remove a porosidade, de modo que uma roda forjada pode ser mais leve e resistente para o mesmo tamanho. A fundição é mais barata e adequada para a condução diária.
-
+As rodas fundidas começam como alumínio fundido derramado em um molde. As rodas forjadas começam como um tarugo de alumínio sólido pressionado sob força muito alta e depois usinadas. O forjamento alinha o grão do metal e remove a porosidade, de modo que uma roda forjada pode ser mais leve e mais forte para o mesmo tamanho. A fundição é mais barata e adequada para a maioria da condução diária.
 </details>
 
 **2. As rodas formadas por fluxo são forjadas ou fundidas?**
-
 <details>
 <summary>Responder</summary>
 
-As rodas formadas por fluxo são híbridas. Eles começam como uma fundição de baixa pressão, depois o cano é girado e pressionado sob calor e rolos para esticá-lo e fortalecê-lo. O rosto permanece moldado; o barril ganha um grão forjado. Elas pesam menos e custam menos que as rodas totalmente forjadas, mas não são totalmente forjadas.
-
+As rodas formadas por fluxo são híbridas. Elas começam como uma fundição de baixa pressão, depois o cano é girado e pressionado sob calor e rolos para esticá-lo e fortalecê-lo. A face permanece fundida; o cano ganha um grão forjado. Eles pesam menos e custam menos do que as rodas totalmente forjadas, mas não são totalmente forjadas.
 </details>
 
 **3. Como posso saber se uma roda é realmente forjada?**
-
 <details>
 <summary>Responder</summary>
 
-Use várias pistas juntas. Uma peça bruta forjada não tem aberturas para raios antes da usinagem, então peça fotos da peça bruta e da prensa. Procure superfícies totalmente usinadas em CNC, uma marcação FORGED e um peso alinhado com rodas forjadas conhecidas. Um preço muito abaixo do mercado é um alerta. Nenhum teste caseiro prova isso.
-
+Use várias pistas juntas. Uma peça bruta forjada não tem aberturas para raios antes da usinagem, então peça fotos da peça bruta e da prensa. Procure superfícies totalmente usinadas em CNC, uma marcação FORJADA e um peso alinhado com rodas forjadas conhecidas. Um preço muito abaixo do mercado é um aviso. Nenhum teste caseiro prova isso.
 </details>
 
 **4. As rodas forjadas valem o dinheiro extra?**
-
 <details>
 <summary>Responder</summary>
 
-Depende do uso. Para dias de pista, aumentos de desempenho ou pilotos que desejam o menor peso não suspenso, vale a pena pagar pela economia de peso e força. Para o deslocamento diário, uma boa roda fundida ou moldada em fluxo faz o trabalho por muito menos. Pague pelo benefício que você realmente sentirá.
-
+Depende do uso. Para dias de pista, aumento de desempenho ou pilotos que desejam o menor peso não suspenso, vale a pena pagar pela economia de peso e resistência. Para deslocamentos diários, uma boa roda fundida ou formada por fluxo faz o trabalho por muito menos. Pague pelo benefício que você realmente sentirá.
 </details>
 
 **5. Quanto mais leves são as rodas forjadas do que as rodas fundidas?**
-
 <details>
 <summary>Responder</summary>
 
-Uma roda forjada costuma ser de 15 a 30% mais leve que uma roda fundida do mesmo tamanho e classificação de carga. O valor exato depende do design, da liga e da quantidade de material que o fabricante deixa. Sempre compare rodas com a mesma classificação de carga, porque uma roda mais leve com uma classificação mais baixa não é uma vitória justa.
-
+Uma roda forjada costuma ser 15 a 30 por cento mais leve do que uma roda fundida do mesmo tamanho e classificação de carga. O valor exato depende do design, da liga e da quantidade de material que o fabricante deixa. Sempre compare rodas com a mesma classificação de carga, porque uma roda mais leve com uma classificação mais baixa não é uma vitória justa.
 </details>
 
 **6. Por que alguns vendedores chamam as rodas formadas por fluxo de forjadas?**
-
 <details>
 <summary>Responder</summary>
 
-Porque forjado vende mais. Algumas listagens usam termos como cano forjado, forjado rotativo ou forjado em fluxo para uma roda fundida com cano reforçado. O processo é real, mas não é uma roda totalmente forjada. Pergunte como o rosto e o cano são feitos e peça a foto em branco antes de aceitar a reclamação.
-
+Porque forjado vende mais. Algumas listagens usam termos como barril forjado, forjado rotativo ou forjado em fluxo para uma roda fundida com um cano reforçado. O processo é real, mas não é uma roda totalmente forjada. Pergunte como a face e o cano são feitos e peça a foto em branco antes de aceitar a reivindicação.
 </details>
 
 **7. Qual classificação de carga eu preciso para rodas de reposição?**
-
 <details>
 <summary>Responder</summary>
 
-A classificação da roda deve exceder a carga nesse eixo e deve corresponder ou superar a roda original do seu veículo. Verifique a classificação estampada no cilindro interno e compare-a com as especificações OE. Uma roda leve com uma classificação abaixo da carga por eixo não é segura, qualquer que seja o método de construção.
-
+A classificação da roda deve exceder a carga naquele eixo e deve atender ou superar a roda original do seu veículo. Verifique a classificação estampada no cilindro interno e compare-a com a especificação OE. Uma roda leve com uma classificação abaixo da carga do eixo não é segura, qualquer que seja o método de construção.
 </details>
 
 **8. O que devo verificar antes de encomendar rodas da China?**
-
 <details>
 <summary>Responder</summary>
 
-Confirme a liga e a têmpera, o desenho exato com ET e PCD, a classificação de carga e o padrão de teste. Solicite evidências do processo, um código de lote e um relatório de saldo dinâmico. Para uma reclamação falsa, solicite fotos do boleto, da prensa e do blank. Teste uma amostra paga antes de liberar um contêiner.
-
+Confirme a liga e a têmpera, o desenho exato com ET e PCD, a classificação de carga e o padrão de teste. Solicite evidências do processo, um código de lote e um relatório de equilíbrio dinâmico. Para uma declaração forjada, solicite fotos do tarugo, da prensa e do blank. Teste uma amostra paga antes de liberar um contêiner.
 </details>
 
 **9. As rodas forjadas dobram ou racham?**
-
 <details>
 <summary>Responder</summary>
 
-As rodas forjadas resistem melhor à flexão do que as rodas fundidas e geralmente quebram em vez de se deformarem em um impacto severo. As rodas fundidas têm maior probabilidade de dobrar em caso de impacto forte. Nenhum dos dois sobrevive a um grande buraco intocado. Verifique a classificação de carga e inspecione qualquer roda após um impacto grave, qualquer que seja o método utilizado.
-
+As rodas forjadas resistem melhor à flexão do que as rodas fundidas e geralmente racham em vez de se deformarem em um impacto severo. As rodas fundidas têm maior probabilidade de dobrar em um impacto forte. Nenhuma delas sobrevive a um grande buraco sem ser tocada. Verifique a classificação de carga e inspecione qualquer roda após um impacto sério, qualquer que seja o método que o tenha feito.
 </details>
 
 ## Recursos relacionados

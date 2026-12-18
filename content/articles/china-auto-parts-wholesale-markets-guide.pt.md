@@ -1,7 +1,6 @@
 ---
-title: "Guia de mercados atacadistas de peças automotivas na China: qual mercado atende às suas necessidades de fornecimento"
-description: "Um guia do comprador para os mercados atacadistas de peças automotivas da China. Quais mercados ainda operam, o que cada um vende e como comprar peças usadas, SKUs mistos e componentes de EV sem perder uma viagem."
-lead: "Um guia do comprador para os mercados atacadistas de peças automotivas da China. Quais mercados ainda operam, o que cada um vende e como comprar peças usadas, SKUs mistos e componentes de EV sem perder uma viagem."
+title: "Mercados Atacadistas de Autopeças na China"
+lead: "Comprar em mercado atacadista exige um plano. Saiba quais mercados valem a visita e como conferir as peças no balcão."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Noções básicas de fornecimento de peças automotivas na China"
@@ -19,7 +18,7 @@ faqs:
   - q: "Posso comprar pequenas quantidades nestes mercados?"
     a: "Sim. As barracas geralmente aceitam uma peça ou pequenos lotes porque possuem estoque. Pergunte como o preço muda em 50, 100 e 500 peças. Os níveis de volume movimentam o preço mais do que pechinchar."
   - q: "Como posso ter certeza de que uma peça cabe no meu veículo?"
-    a: "Traga o VIN e fotos nítidas da parte antiga. Combine o número OE quando o tiver. Peça a referência cruzada por escrito. Teste uma amostra antes de um pedido em grandes quantidades."
+    a: "Traga o VIN e fotos nítidas da peça antiga. Combine o número OE quando o tiver. Peça a referência cruzada por escrito. Teste uma amostra antes de um pedido em grandes quantidades."
   - q: "Os mercados de peças automotivas são bons para peças EV?"
     a: "Menos do que para peças a gasolina. Os componentes do VE precisam de segurança, diagnóstico e autorização de alta tensão, o que muitas vezes falta às pequenas barracas. Em vez disso, obtenha peças de veículos elétricos de clusters industriais."
   - q: "Por que alguns mercados estão fechando?"
@@ -28,7 +27,7 @@ faqs:
     a: "Use um encaminhador para consolidar. Marque cada caixa, solicite embalagens de exportação e compare o frete marítimo com as opções ferroviárias. Uma lista de embalagem reduz custos e erros."
 ---
 
-Os mercados atacadistas de peças automotivas da China não são o que eram há cinco anos. Alguns dos nomes mais famosos desapareceram. Outros mudaram-se para novos distritos. Um comprador que acompanha uma postagem antiga de um blog sobre os mercados atacadistas de peças de automóveis na China pode chegar a um terreno baldio.
+Os mercados atacadistas de peças automotivas da China não são o que eram há cinco anos. Alguns dos nomes mais famosos desapareceram. Outros mudaram-se para novos distritos. Um comprador que acompanha uma postagem antiga de um blog sobre os mercados atacadistas de autopeças na China pode chegar a um terreno baldio.
 
 Este guia para os mercados atacadistas de peças automotivas na China corrige isso. Diz quais mercados ainda operam, no que cada um é bom e como comprar sem gastar uma semana. Também informa quando um mercado atacadista é a ferramenta errada e um cluster de fábrica é a ferramenta certa.
 
@@ -80,11 +79,11 @@ Um comprador adquiriu um espelho retrovisor Porsche 2014 em Guangzhou em uma tar
 
 As peças de desgaste dominam: filtros, pastilhas de freio, correias, lâmpadas, limpadores. MOQ é baixo porque o estoque já existe. Pergunte como o preço muda em 50, 100 e 500 peças. As camadas de volume movimentam o número mais do que a negociação jamais conseguirá.
 
-Certa vez, o proprietário de uma rede de reparos de Dubai caminhou por um prédio em Guangzhou durante uma manhã. Ele coletou onze citações. Ele escolheu três fornecedores e despachou um contêiner. Esse é o melhor do mercado.
+Certa vez, o proprietário de uma rede de reparos de Dubai caminhou por um prédio em Guangzhou durante uma manhã. Ele coletou onze cotações. Ele escolheu três fornecedores e despachou um contêiner. Esse é o melhor do mercado.
 
 ### Veículos comerciais e peças pesadas
 
-As peças para caminhões e ônibus precisam de um mapa diferente dos mercados de peças para automóveis de passageiros. Componentes pesados ​​são volumosos e raramente armazenados em pequenas barracas. Em vez disso, os compradores vão para centros regionais próximos às fábricas de veículos comerciais.
+As peças para caminhões e ônibus precisam de um mapa diferente dos mercados de peças para automotivas de passageiros. Componentes pesados ​​são volumosos e raramente armazenados em pequenas barracas. Em vez disso, os compradores vão para centros regionais próximos às fábricas de veículos comerciais.
 
 Shiyan é o exemplo mais claro. Sua cidade de autopeças tem mais de 1.000 comerciantes e vendas anuais acima de CNY 20 bilhões. Cerca de 70% deles administram lojas online. O comércio eletrônico movimenta mais de CNY 6 bilhões por ano. Eles também usam caminhões de carona para reduzir custos de frete, e a logística local está entre as mais baratas do país.
 
@@ -96,15 +95,15 @@ Em vez disso, obtenha componentes EV de clusters industriais. Os centros de Guan
 
 ## Os principais mercados em resumo
 
-Use esta tabela para filtrar os mercados atacadistas de peças automotivas da China, não para classificá-los. "Novo" significa peças novas. "Usado" significa estoque desmontado.
+Use esta tabela para filtrar os mercados atacadistas de peças automotivas da China, não para classificá-los. “Novo” significa peças novas. “Usado” significa estoque desmontado.
 
 | Mercado | Cidade | Diretor de Fortaleza | Novo / Usado | Quantidade mínima de pedido típico | O melhor para |
 |---|---|---|---|---|---|
-| Parque de autopeças de Anhua | Cantão | Mesas de exportação de gama completa | Novo | 50–300 unidades | Pedidos pequenos mixtos |
+| Parque de autopeças de Anhua | Cantão | Mesas de exportação de linha completa | Novo | 50–300 unidades | Pedidos pequenos mixtos |
 | Novo Chen Tian | Cantão (Huadu) | Peças de luxo desmanteladas. | Usado | 1 peça+ | Modelos raros e antigos. |
 | Wufangtianya | Pequim | Lujo alemán desmantelado | Usado | 1 peça+ | especialistas em carros europeus |
 | Área de Wuzhong | Levar à força | Peças japonesas desmanteladas. | Usado | 1 peça+ | modelos japoneses |
-| Jintong | Hangzhou | Peças desmanteladas de automóveis nacionais com mais de 1300 metros de altura | Usado | 1 peça+ | marcas chinesas |
+| Jintong | Hangzhou | Peças desmanteladas de automotivas nacionais com mais de 1300 metros de altura | Usado | 1 peça+ | marcas chinesas |
 | Mundo de autopeças de Zhengzhou | Zhengzhou | 300 mu, 800 comerciantes, distribuição central | Novo | 100 peças+ | Distribuição no interior da China |
 | Cidade de autopeças de Shiyan | Shiyan | Peças de veículos comerciais | Novo | 100 peças+ | Compradores de caminhões e ônibus |
 
@@ -112,7 +111,7 @@ Agora combine sua necessidade com o lugar certo:
 
 | você precisa | Melhor tipo de mercado | Por que | cuidado com |
 |---|---|---|---|
-| Uma peça rara para um carro velho. | Pátio desmantelado | El stock ya não se reproduz. | Desgaste e história desconhecida. |
+| Uma peça rara para um carro velho. | Pátio desmantelado | El estoque ya não se reproduz. | Desgaste e história desconhecida. |
 | 20–500 peças de desgaste mixtas | parque prefeito | MOQ baixo, carregamento em um único lugar | márgenes comerciais |
 | manutenção de frota de caminhões | Centro de veículos comerciais | Especificações corretas para trabalhos pesados | Transporte interno largo |
 | Bateria ou sensor do veículo elétrico | Cluster industrial | Certificados e dados de teste. | Manejo de alta tensão |
@@ -156,7 +155,7 @@ A maioria dos compradores perde tempo porque trata os mercados atacadistas de au
 
 Envie sua lista de peças para três barracas com uma semana de antecedência. Peça a cada um para confirmar o estoque e citar uma faixa de preço. Reserve aqueles que respondem. Um vendedor que responde com números reais vale o seu voo. Quem só diz “venha visitar” não é.
 
-Contrate um intérprete que conheça as partes, não os assuntos gerais. Um bom intérprete sabe a diferença entre uma bomba d'água e uma carcaça de bomba d'água. Esse conhecimento salva um dia.
+Contrate um intérprete que conheça as partes, não os assuntos gerais. Um bom intérprete sabe a diferença entre uma bomba d’água e uma carcaça de bomba d’água. Esse conhecimento salva um dia.
 
 Defina um orçamento para amostras. A maioria das barracas enviará uma amostra por correio pagando o custo do frete. Siga a rota de amostra antes de se comprometer com um contêiner.
 
@@ -177,9 +176,9 @@ Imagine isso. Um comprador do Chile precisava de 60 braços de suspensão e 40 t
 - Um telefone com WeChat, um power bank e um leitor de cartões para fotos.
 - Dinheiro para amostras. Muitas barracas ainda liquidam pequenos negócios em dinheiro.
 
-Essa preparação é a razão pela qual alguns compradores obtêm valor real nos mercados atacadistas de peças de automóveis, enquanto outros voltam para casa vazios. O mercado recompensa o comprador preparado. Pune o curioso.
+Essa preparação é a razão pela qual alguns compradores obtêm valor real nos mercados atacadistas de autopeças, enquanto outros voltam para casa vazios. O mercado recompensa o comprador preparado. Pune o curioso.
 
-## Os riscos honestos do sourcing de mercado
+## Os riscos honestos do fornecimento de mercado
 
 Os mercados de peças automotivas são úteis. Eles também são bagunceiros. Saiba no que você está se metendo.
 
@@ -190,9 +189,9 @@ Os mercados de peças automotivas são úteis. Eles também são bagunceiros. Sa
 
 Um comprador enviou 400 braços de limpador antes de verificar as especificações do volante à esquerda. Os braços estavam certos. O ângulo de montagem estava errado para o seu mercado. Ele os vendeu com prejuízo. Uma verificação de amostra de cinco minutos teria detectado.
 
-Nada disso significa evitar os mercados. Significa tratá-los como uma ferramenta de sourcing com limites.
+Nada disso significa evitar os mercados. Significa tratá-los como uma ferramenta de fornecimento com limites.
 
-## Onde termina o sourcing de mercado e começa o sourcing de cluster
+## Onde termina o fornecimento de mercado e começa o fornecimento de cluster
 
 Os mercados atacadistas de peças automotivas da China ganham em variedade e velocidade. Os clusters ganham em engenharia, volume e controle.
 
@@ -205,7 +204,6 @@ Nossa [visão geral dos clusters industriais de peças automotivas na China](htt
 ## Perguntas frequentes
 
 **1. Os mercados de peças automotivas da China ainda estão abertos?**
-
 <details>
 <summary>Responder</summary>
 
@@ -213,7 +211,6 @@ Muitos são, mas vários famosos fecharam. Chen Tian em Guangzhou fechou em 2019
 </details>
 
 **2. Qual é o maior mercado de peças automotivas da China?**
-
 <details>
 <summary>Responder</summary>
 
@@ -221,7 +218,6 @@ O mercado está espalhado por hubs e não por um único local. Guangzhou, Pequim
 </details>
 
 **3. O que é um mercado de peças desmontadas?**
-
 <details>
 <summary>Responder</summary>
 
@@ -229,7 +225,6 @@ Comercializa peças usadas retiradas de veículos sucateados ou acidentados. Os 
 </details>
 
 **4. Posso comprar pequenas quantidades nestes mercados?**
-
 <details>
 <summary>Responder</summary>
 
@@ -237,15 +232,13 @@ Sim. As barracas geralmente aceitam uma peça ou pequenos lotes porque possuem e
 </details>
 
 **5. Como posso ter certeza de que uma peça cabe no meu veículo?**
-
 <details>
 <summary>Responder</summary>
 
-Traga o VIN e fotos nítidas da parte antiga. Combine o número OE quando o tiver. Peça a referência cruzada por escrito. Teste uma amostra antes de um pedido em grandes quantidades.
+Traga o VIN e fotos nítidas da peça antiga. Combine o número OE quando o tiver. Peça a referência cruzada por escrito. Teste uma amostra antes de um pedido em grandes quantidades.
 </details>
 
 **6. Os mercados de peças automotivas são bons para peças EV?**
-
 <details>
 <summary>Responder</summary>
 
@@ -253,7 +246,6 @@ Menos do que para peças a gasolina. Os componentes do VE precisam de segurança
 </details>
 
 **7. Por que alguns mercados estão fechando?**
-
 <details>
 <summary>Responder</summary>
 
@@ -261,7 +253,6 @@ O valor da terra é o principal motivo. Um mercado de peças pode pagar menos de
 </details>
 
 **8. Como envio peças compradas em vários mercados?**
-
 <details>
 <summary>Responder</summary>
 
@@ -279,7 +270,7 @@ Use um encaminhador para consolidar. Marque cada caixa, solicite embalagens de e
 - [Encontre fábricas confiáveis ​​de compostos de fibra de carbono na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/carbon-fiber-composite-factories-china/) — classifique os fornecedores de carbono antes de fazer uma lista restrita.
 - [Por que trabalhar com um agente de fornecimento de peças automotivas na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) — valor, taxas e peças EV.
 - [Verifique os fornecedores de peças automotivas antes dos pedidos em grandes quantidades](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) — a lista de verificação profunda de due diligence.
-- [Feiras e referências de peças de automóveis](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/auto-parts-trade-shows-referrals/) — fornecedores verificados na China.
+- [Feiras e referências de autopeças](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/auto-parts-trade-shows-referrals/) — fornecedores verificados na China.
 - [Fornecimento de peças automotivas no Alibaba e 1688](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/sourcing-auto-parts-alibaba-1688/) - dicas práticas para compradores de reposição.
 - [Comparação de canais de fornecimento de peças automotivas na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-sourcing-channels/) — Alibaba, 1688, shows e mercados.
 - [Diferenças entre fábrica, comerciante, distribuidor e atacadista](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/) — qual tipo de fornecedor se adapta ao seu pedido.
@@ -289,12 +280,12 @@ Use um encaminhador para consolidar. Marque cada caixa, solicite embalagens de e
 - [Clusters de fibra de carbono e autopeças compostas da China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/carbon-fiber-auto-parts-clusters/) - fibra, modificação e peças estruturais.
 - [OEM vs pós-venda vs peças automotivas usadas](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/oem-aftermarket-used-auto-parts/) — três categorias, três métodos de fornecimento.
 - [Riscos comuns na aquisição de peças automotivas e como um agente ajuda](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/) — evite fraudes e remessas incorretas.
-- [Visite os mercados e fábricas de peças de automóveis na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) — planeje sua viagem de abastecimento pessoalmente.
+- [Visite os mercados e fábricas de autopeças na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) — planeje sua viagem de abastecimento pessoalmente.
 
 - [Visão geral dos clusters industriais de peças automotivas na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-industrial-clusters/) - o mapa nacional completo.
 - [Mercado atacadista de peças automotivas em Guangzhou](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangzhou-wholesale-auto-parts-markets/) — uma rota de compra de três dias.
 - [Centros de peças automotivas de Guangdong](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangdong-auto-parts-hubs/) — Guangzhou, Foshan e Shenzhen.
-- [Cluster de pós-venda de Wenzhou e Rui'an](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) — peças de desgaste em grande escala.
+- [Cluster de pós-venda de Wenzhou e Rui’an](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) — peças de desgaste em grande escala.
 - [Painéis de carroceria e peças de colisão de Changzhou](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/changzhou-auto-parts-hub/) - peças de carroceria de qualidade OEM.
 - [Fornecimento de moldes Ningbo & Yuyao](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/ningbo-yuyao-mold-sourcing/) - a rota de ferramentas.
 - [Cluster de peças automotivas de Taizhou](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/taizhou-auto-parts-cluster/) — motores e motocicletas.

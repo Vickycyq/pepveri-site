@@ -1,7 +1,6 @@
 ---
-title: "Mercados atacadistas de peças automotivas de fibra de carbono versus fábricas especializadas de compostos"
-description: "Você deve comprar peças automotivas de fibra de carbono em um mercado atacadista ou em uma fábrica especializada? Uma comparação real de preço, quantidade mínima, risco de qualidade e personalização — com uma estratégia de fornecimento híbrido."
-lead: "Você deve comprar peças automotivas de fibra de carbono em um mercado atacadista ou em uma fábrica especializada? Uma comparação real de preço, quantidade mínima, risco de qualidade e personalização — com uma estratégia de fornecimento híbrido."
+title: "Mercado Atacadista ou Fábrica de Carbono?"
+lead: "A peça certa pode vir do balcão ou da autoclave. Veja quando cada caminho compensa."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Noções básicas de fornecimento de peças automotivas na China"
@@ -58,7 +57,7 @@ Os dados do consumidor mostram os danos. Em uma pesquisa de acabamento externo d
 
 Imagine isso. Um comprador encomenda 50 capas de espelho de “carbono seco” de uma barraca a um preço que mal cobre a matéria-prima. Eles chegam em plástico leve, brilhante e claramente impresso. Ele não tem registro de produção para reclamar. A listagem do vendedor dizia fibra de carbono. Tecnicamente, tinha um padrão de carbono. Essa é a armadilha.
 
-É por isso que a escolha do canal é mais importante aqui do que nas peças automotivas comuns. O [guia de riscos de sourcing](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/) cobre o quadro mais amplo da fraude.
+É por isso que a escolha do canal é mais importante aqui do que nas peças automotivas comuns. O [guia de riscos de fornecimento](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/) cobre o quadro mais amplo da fraude.
 
 ## Mercados atacadistas: onde eles ganham
 
@@ -140,7 +139,7 @@ Execute estas quatro verificações em qualquer peça de carbono:
 
 1. **Olhe para trás.** O carbono real mostra uma trama consistente em superfícies ocultas. Uma parte impressa é de plástico liso. Uma peça molhada geralmente tem uma parte traseira áspera com fibra visível ou suporte de fibra de vidro.
 2. **Olhe para a borda.** O carbono seco tem bordas limpas e uniformes. A disposição úmida deixa acúmulo espesso de resina e cantos arredondados. Os vendedores que mostram apenas o rosto estão escondendo alguma coisa.
-3. **Verifique o verniz.** Uma camada fina e uniforme sugere um acabamento adequado. Uma camada espessa e "plástica brilhante" geralmente cobre bolhas e casca de laranja. Peça um verniz 2K estável aos raios UV.
+3. **Verifique o verniz.** Uma camada fina e uniforme sugere um acabamento adequado. Uma camada espessa e “plástica brilhante” geralmente cobre bolhas e casca de laranja. Peça um verniz 2K estável aos raios UV.
 4. **Pese.** Compare duas partes do mesmo tamanho. O carbono é muito mais leve que a fibra de vidro ou o plástico. Se o preço diz carbono e o peso diz plástico, acredite no peso.
 
 | Firmar | Carbono seco real | Carbono húmedo | Impressão por transferência de água |
@@ -173,10 +172,10 @@ Nesse ponto, o custo do ferramental deixa de ser uma despesa e passa a ser um at
 
 Fique atento a eles em qualquer rota.
 
-- **"Carbono totalmente seco para carro" a preço de banana.** O verdadeiro carbono seco é caro. Um kit completo com preço próximo a uma peça estrutural é quase certamente uma camada úmida ou plástico impresso.
+- **“Carbono totalmente seco para carro” a preço de banana.** O verdadeiro carbono seco é caro. Um kit completo com preço próximo a uma peça estrutural é quase certamente uma camada úmida ou plástico impresso.
 - **Sem foto traseira.** Um vendedor que mostra apenas a face acabada não quer que você veja a estrutura.
 - **Nenhum número de molde ou ajuste de carro real.** Peças copiadas de outra peça não se ajustam bem. Pergunte se o molde veio de uma digitalização 3D do veículo real.
-- **Nenhuma resposta de processo.** "É carbono" não é uma resposta. Pergunte ao pré-impregnado ou à camada úmida e quem o fez.
+- **Nenhuma resposta de processo.** “É carbono” não é uma resposta. Pergunte ao pré-impregnado ou à camada úmida e quem o fez.
 - **Nenhum certificado de fábrica.** Solicite ISO 9001 e um relatório de lote. Verifique o certificado com o órgão emissor.
 - **Sem NDA para trabalhos personalizados.** Se você estiver pagando por ferramentas, seu projeto deverá ser contratualmente seu.
 
@@ -185,7 +184,6 @@ Nenhum desses sinais prova a fraude por si só. Dois juntos devem te atrasar. Tr
 ## Perguntas frequentes
 
 **1. Devo comprar peças automotivas de fibra de carbono em um mercado ou fábrica?**
-
 <details>
 <summary>Responder</summary>
 
@@ -193,7 +191,6 @@ Depende do seu objetivo. Os mercados atendem a peças de estoque únicas, compar
 </details>
 
 **2. Como posso diferenciar uma banca de negociação de uma fábrica real de compósitos?**
-
 <details>
 <summary>Responder</summary>
 
@@ -201,7 +198,6 @@ Solicite o endereço da oficina, um vídeo ao vivo da linha de produção e o mo
 </details>
 
 **3. O que é impressão por transferência de água e por que é um problema?**
-
 <details>
 <summary>Responder</summary>
 
@@ -209,7 +205,6 @@ A impressão por transferência de água aplica um padrão de fibra de carbono a
 </details>
 
 **4. Qual é o MOQ para peças personalizadas de fibra de carbono?**
-
 <details>
 <summary>Responder</summary>
 
@@ -217,7 +212,6 @@ As peças com aparência de estoque podem começar em uma única peça. Projetos
 </details>
 
 **5. As peças de fibra de carbono direto da fábrica são realmente mais baratas?**
-
 <details>
 <summary>Responder</summary>
 
@@ -225,7 +219,6 @@ Nem sempre no preço unitário. Uma banca de mercado pode cotar menos por uma pe
 </details>
 
 **6. Quais certificações uma fábrica de fibra de carbono deve ter?**
-
 <details>
 <summary>Responder</summary>
 
@@ -233,7 +226,6 @@ Procure a ISO 9001 no mínimo. A IATF 16949 é importante para peças estruturai
 </details>
 
 **7. Pode-se confiar no “carbono seco” de um vendedor no mercado?**
-
 <details>
 <summary>Responder</summary>
 
@@ -241,7 +233,6 @@ Verifique. O carbono seco real é pré-impregnado curado em autoclave, com uma t
 </details>
 
 **8. Quando devo mudar da compra no mercado para a compra na fábrica?**
-
 <details>
 <summary>Responder</summary>
 
@@ -259,7 +250,7 @@ Troque quando um SKU é vendido repetidamente, quando você precisa de seu próp
 - [Encontre fábricas confiáveis ​​de compostos de fibra de carbono na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/carbon-fiber-composite-factories-china/) — classifique os fornecedores de carbono antes de fazer uma lista restrita.
 - [Por que trabalhar com um agente de fornecimento de peças automotivas na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) — valor, taxas e peças EV.
 - [Verifique os fornecedores de peças automotivas antes dos pedidos em grandes quantidades](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) — a lista de verificação profunda de due diligence.
-- [Feiras e referências de peças de automóveis](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/auto-parts-trade-shows-referrals/) — fornecedores verificados na China.
+- [Feiras e referências de autopeças](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/auto-parts-trade-shows-referrals/) — fornecedores verificados na China.
 - [Fornecimento de peças automotivas no Alibaba e 1688](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/sourcing-auto-parts-alibaba-1688/) - dicas práticas para compradores de reposição.
 - [Comparação de canais de fornecimento de peças automotivas na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-sourcing-channels/) — Alibaba, 1688, shows e mercados.
 - [Diferenças entre fábrica, comerciante, distribuidor e atacadista](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/) — qual tipo de fornecedor se adapta ao seu pedido.
@@ -270,7 +261,7 @@ Troque quando um SKU é vendido repetidamente, quando você precisa de seu próp
 - [Guia do mercado atacadista de peças automotivas na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-wholesale-markets-guide/) - escolha o mercado certo.
 - [Centros de peças automotivas de Guangdong](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangdong-auto-parts-hubs/) — Guangzhou, Foshan e Shenzhen.
 - [Riscos comuns de fornecimento e como um agente ajuda](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/) — evite fraudes e remessas ruins.
-- [Visite os mercados e fábricas de peças de automóveis na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) — planeje uma viagem pessoalmente.
+- [Visite os mercados e fábricas de autopeças na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) — planeje uma viagem pessoalmente.
 - [OEM vs pós-venda vs peças automotivas usadas](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/oem-aftermarket-used-auto-parts/) — as três categorias de fornecimento.
 - [Visão geral dos clusters industriais de peças automotivas na China](https://pepveri.com/pt/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-industrial-clusters/) - o mapa nacional.
 - [Como examinar fornecedores de peças automotivas na China](https://pepveri.com/pt/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/) — auditorias e amostras.
