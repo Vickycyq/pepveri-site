@@ -78,7 +78,10 @@ summaryLength = 30
   languageName = "Italiano"
   languageCode = "it-IT"
   weight = 6
-  title = "Pepveri Ricambi Auto | Fornitore B2B di ricambi dalla Cina"
+  title = "Fornitore di ricambi auto dalla Cina | Pepveri"
+
+[languages.it.params]
+  description = "Fornitore di ricambi auto dalla Cina: riferimenti OE, controllo qualità e spedizioni consolidate da fabbriche verificate per importatori e grossisti."
 
 [languages.pl]
   languageName = "Polski"

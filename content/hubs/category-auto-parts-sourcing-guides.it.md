@@ -1,9 +1,9 @@
 ---
-title: "Guide all'approvvigionamento di categorie"
+title: "Guide all’approvvigionamento di ricambi auto"
 layout: "hub"
 cat: "sourcing-considerations"
 accent: "Guide all'approvvigionamento"
-lead: "A cosa prestare attenzione quando si acquistano freni, sospensioni, filtri, illuminazione, parti della carrozzeria e componenti del motore."
+lead: "Guide all’approvvigionamento di ricambi auto: veicoli elettrici, fibra di carbonio e categorie speciali dalla Cina."
 url: "/it/resources/sourcing-considerations/category-auto-parts-sourcing-guides/"
 weight: 7
 ---

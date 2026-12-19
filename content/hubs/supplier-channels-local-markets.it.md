@@ -1,9 +1,9 @@
 ---
-title: "Canali e mercati dei fornitori"
+title: "Canali di approvvigionamento e mercati locali"
 layout: "hub"
 cat: "sourcing-considerations"
 accent: "Mercati"
-lead: "Fabbriche, società commerciali, mercati all'ingrosso e piattaforme online a confronto, con il rischio che ciascuno di essi comporta."
+lead: "Canali di approvvigionamento dei ricambi auto in Cina: piattaforme online, fiere, mercati locali e agente di approvvigionamento."
 url: "/it/resources/sourcing-considerations/supplier-channels-local-markets/"
 weight: 4
 ---

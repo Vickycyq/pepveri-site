@@ -1,5 +1,5 @@
 ---
 title: "Trova ricambi auto per VIN o Numero OE"
 layout: "vin-lookup"
-description: "Una revisione manuale del montaggio per importatori, grossisti e reti di riparazione. Leggiamo le prove che invii, mostriamo ciò che non è ancora chiaro e concordiamo il controllo successivo prima di "
+description: "Trova ricambi dal VIN o dal numero OE: verifica di applicazione, indicazioni sul modello e preventivo per importatori e grossisti."
 ---

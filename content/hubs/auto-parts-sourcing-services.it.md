@@ -1,9 +1,9 @@
 ---
-title: "I nostri servizi di approvvigionamento"
+title: "Servizio di approvvigionamento ricambi auto"
 layout: "hub"
 cat: "auto-parts-sourcing-services"
 accent: "Servizi di approvvigionamento"
-lead: "Ciò che gestiamo per tuo conto: dalla selezione in fabbrica a una spedizione consolidata e ispezionata."
+lead: "Servizio di approvvigionamento ricambi auto: ricerca fabbriche, verifica dei campioni, controllo qualità e spedizioni dalla Cina."
 url: "/it/resources/auto-parts-sourcing-services/auto-parts-sourcing-services/"
 weight: 11
 ---
