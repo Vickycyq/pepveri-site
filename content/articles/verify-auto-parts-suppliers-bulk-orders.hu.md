@@ -1,7 +1,7 @@
 ---
-title: "A kínai autóalkatrész-beszállítók ellenőrzése tömeges rendelések leadása előtt"
-description: "Tömeges rendelés-ellenőrzési ellenőrzőlista: ellenőrizze a jogi személyt, olvassa el az IATF 16949 hatályát, kérjen PPAP- és Cpk-bizonyítékot, kövesse az anyagot, és kockázatkezelésként strukturálja a kifizetést."
-lead: "Tömeges rendelés-ellenőrzési ellenőrzőlista: ellenőrizze a jogi személyt, olvassa el az IATF 16949 hatályát, kérjen PPAP- és Cpk-bizonyítékot, kövesse az anyagot, és kockázatkezelésként strukturálja a kifizetést."
+title: "Kínai beszállítók ellenőrzése bulk rendelés előtt"
+description: "Kínai autóalkatrész-beszállítók ellenőrzése tömeges rendelés előtt: tanúsítványok, jogi státusz, mintavizsgálat és fizetési védelem."
+lead: "Kínai autóalkatrész-beszállítók ellenőrzése tömeges rendelés előtt: tanúsítványok, jogi státusz, mintavizsgálat és fizetési védelem."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Kínai autóalkatrészek beszerzésének alapjai"
@@ -64,16 +64,16 @@ Egy vevő egyszer a piaci árnál 44%-kal alacsonyabb árajánlatot kapott, és 
 
 Az autóalkatrészek esetében az IATF 16949 az alapminőségi rendszer. A legtöbb vásárló csak azt ellenőrzi, hogy létezik-e tanúsítvány. Ez nem elég. Három dolog miatt olvassa el.
 
-| Сюрпруфен | О, что прокурор | Синал де Фалья |
+|miatt|Mit keressen|Hibajel|
 |---|---|---|
-| Корпоративный специалист | Узнайте, как найти одну лучшую сертификационную организацию IATF | Корпоративное стаккато или нон ауфгефюрт |
-| Эскопо | Cobre ta famille de pièces et de Processus | Lorsque vous lirez ce Zeit dans Anspruch nehmen, erhalten Sie genaue Informationen |
-| Строна Эндересу до | Entspricht dem von Ihnen gekauften Material | Endereço da sede или outra cidade |
-| Ваксамкейт | Аудитория, Jährliche Rejestracja | Senza vigilanza dopo il primo anno |
+|Kibocsátó szerv|Az IATF által elismert tanúsító szervezetként szerepel|Ismeretlen vagy nem listázott teszt|
+|Hatály|Lefedi az Ön családját és folyamatát|A terjedelem szerint csak megmunkálás, öntésre van szükség|
+|Webhely címe|Megfelel a gyárnak, ahonnan vásárol|Központi iroda címe vagy másik város|
+|Felügyelet|Aktuális éves ellenőrzés rögzítve|Egy év után nincs megfigyelés|
 
 Az IATF 16949 egy gyártóhelyet tanúsít, nem egy vállalatcsoportot. Ugyanabban a városban két gyár nem oszthat meg egy tanúsítványt. A tanúsítvány három évre szól, éves felügyeleti auditokkal, és tizenkét hónapos teljesítménynyilvántartást igényel. Egy törvényes gyár kérésre bemutathatja a tanúsítvány számát, a hatókör vonalát, a lejárati dátumot és az utolsó felügyeleti dátumot.
 
-Ez az oka annak, hogy a "tanúsítványa van" gyenge állítás. Egy fékalkatrész-gyár rendelkezhet az IATF 16949-es megmunkálással, míg a szükséges alkatrész egy nem tanúsított alvállalkozó által gyártott öntvény. A tanúsítvány valódi. Csak nem fedi a te részét.
+Ez az oka annak, hogy a "tanúsítványa van" gyenge állítás. Egy fékalkatrész-gyár rendelkezhet az IATF 16949-es megmunkálással, míg a szükséges alkatrész egy nem tanúsított alvállalkozó által gyártott öntvény. A tanúsítvány valódi. Csak nem fedi az Ön részét.
 
 Kategóriaspecifikus igazoláshoz kérje a megfelelő dokumentumot. A fékbetéteknél a kínai gyártók mindössze 38%-a rendelkezik egyidejűleg az IATF 16949, ISO 9001 és ECE R90 szabványokkal. Kérje a pontos alkatrésznek megfelelő ECE R90 jóváhagyási számot, a SAE J866 súrlódási kódot, 5% alatti réztartalmat és 650°C-ig hőállósági rekordokat. Az a gyár, amely nem tudja azonnal előállítani a jóváhagyási számot, valószínűleg nem megfelelő árut értékesít. A gumiperselyeknek más készletre van szükségük: házon belüli keveréshez kötegelt rekordokkal, legalább 3 MPa gumi-fém kötési szilárdsággal, statikus és dinamikus merevségi adatokkal, valamint 500 000 ciklus feletti kifáradási vizsgálattal. Fárasztó berendezés nélküli szállító nem bizonyította tartósságát.
 
@@ -112,13 +112,13 @@ A kettőt kapcsolja össze a fizetés visszatartott részével. Az ellenőr jele
 
 Amikor tömeges megrendelés előtt ellenőriz egy szállítót, a fizetési feltételek nem csak kereskedelmi részletek. Ők a legerősebb karok.
 
-| Метода | Тип использования | Утилизатор-о Abs |
+|módszer|Jellemző megtérülés|Használd arra|
 |---|---|---|
-| Рекламная гарантия Alibaba | 70-től 90%-ig | Primeiros pedidos и теперь fornitori |
-| Банковские услуги для проверенных партнеров | 30 év és 50% | Fornecedores stabelecidos, termis escalonados |
-| XTransfer lub Einzahlung | 50 és 70% | Медиа-порт с управлением фабрикой |
-| Western Union для особенного контакта | Венигер és 10% | Нулла |
-| Криптоварунг | Венигер és 5% | Нулла |
+|Alibaba Trade Assurance|70–90%|Első megrendelések és új beszállítók|
+|Banki átutalás ellenőrzött cégszámlára|30–50%|Kialakult beszállítók, szakaszos feltételek|
+|XTransfer vagy letéti számla|50–70%|Közepes méretű megrendelések ellenőrzött gyárakkal|
+|Western Union magánszemély számlára|10% alatt|Soha|
+|Crypto|5% alatt|Soha|
 
 A Trade Assurance a fizetést védi, de nem a specifikációt. Ha a szállító B osztályú árut szállít, akkor is szüksége van fényképekre, videóra és vizsgálati jelentésre a reklamáció megnyeréséhez. Minden szállítónak van lefedettségi korlátja is, és a platformon kívülre lépés általában megszünteti a védelmet.
 
@@ -132,7 +132,7 @@ Védelem a fiókváltás ellen. Erősítsen meg minden banki változtatást tele
 
 Néhány jelnek le kell állítania a folyamatot.
 
-- Minden más ajánlat alatti idézet, magyarázat nélkül
+- Minden más ajánlat alatti árajánlat, magyarázat nélkül
 - A regisztráció dátuma az elmúlt éven belül
 - A kereskedelemre korlátozódó üzleti kör, gyártásként értékesítve
 - A tanúsítvány hatálya, amely kizárja az Ön részét
@@ -154,7 +154,7 @@ Az ellenőrzésnek van egy pozitív oldala is. Egy beszállító, aki számokkal
 <details>
 <summary>Válasz</summary>
 
-Ellenőrizze a jogi személyt és a gyártási helyet, majd olvassa el a minőségi tanúsítványt a hatály és a lejárat tekintetében. Értéktelen az a tanúsítvány, amely a megmunkálásra vonatkozik, de nem az alkatrészcsaládjára. Ellenőrizze az USCC-t a gsxt.gov.cn oldalon, ellenőrizze, hogy a kedvezményezett megegyezik-e az engedéllyel rendelkező céggel, és ellenőrizze a webhelyet, mielőtt nagy összegű letétet bocsátana el.
+Ellenőrizze a jogi személyt és a gyártási helyet, majd olvassa el a minőségi tanúsítványt a hatály és a lejárat tekintetében. Az a tanúsítvány, amely a megmunkálásra vonatkozik, de nem az Ön alkatrészcsaládjára, semmit sem ér. Ellenőrizze az USCC-t a gsxt.gov.cn oldalon, ellenőrizze, hogy a kedvezményezett megegyezik-e az engedéllyel rendelkező céggel, és ellenőrizze a helyszínt, mielőtt nagy összegű letétet bocsátana el.
 </details>
 
 **2. Hogyan ellenőrizhetem az IATF 16949 tanúsítványt?**
@@ -162,7 +162,7 @@ Ellenőrizze a jogi személyt és a gyártási helyet, majd olvassa el a minős�
 <details>
 <summary>Válasz</summary>
 
-Ellenőrizzen három dolgot: a kiállító szerv szerepel az IATF által elismert listán, a hatály lefedi az Ön alkatrészcsaládját, és a telephely címe megegyezik a gyár és az aktuális felügyeleti audittal. Az IATF 16949 gyártási telephelyet tanúsít, nem központi irodát – ugyanabban a városban két gyár nem oszthat meg egy tanúsítványt. A tanúsítvány három évig érvényes éves felügyelet mellett.
+Három dolgot ellenőrizze: a kiállító szerv szerepel az IATF által elismert listán, a hatály lefedi az Ön alkatrészcsaládját, és a telephely címe megegyezik a gyár aktuális felügyeleti auditjával. Az IATF 16949 gyártási telephelyet tanúsít, nem pedig központi irodát – ugyanabban a városban két gyár nem oszthat meg egy tanúsítványt. A tanúsítvány három évig érvényes éves felügyelet mellett.
 </details>
 
 **3. Mi az a PPAP, és miért számít ez a tömeges megrendeléseknél?**
@@ -170,7 +170,7 @@ Ellenőrizzen három dolgot: a kiállító szerv szerepel az IATF által elismer
 <details>
 <summary>Válasz</summary>
 
-A PPAP a gyártási rész jóváhagyási folyamata. A 3. szinten kérje a 11. elem folyamatképességét 1,67 vagy annál magasabb Cpk értékkel a gyártásból, a 8. elem mérési rendszerelemzése, a 9. elem egy kilenc darabból álló elrendezés és a 17. elem anyaga a tényleges tételből. A próbaüzemből származó képességadatok nem fogadhatók el.
+A PPAP a gyártási rész jóváhagyási folyamata. A 3. szinten kérjen 11-es elem folyamatképességét 1,67-es vagy magasabb Cpk-val a gyártásból, 8. elem mérési rendszerelemzés, 9. elem kilenc darabos elrendezést és 17. elem anyagot a tényleges tételből. Próbaüzemből származó képességadatok nem fogadhatók el.
 </details>
 
 **4. Hogyan strukturáljam a fizetést egy nagy rendelés esetén?**
@@ -178,7 +178,7 @@ A PPAP a gyártási rész jóváhagyási folyamata. A 3. szinten kérje a 11. el
 <details>
 <summary>Válasz</summary>
 
-Használjon mérföldköveket. Gyakori szerkezet a 30% letét, 60% a sikeres szállítás előtti ellenőrzés után, és 10% az átvétel és az átvétel után. Sok vásárló kisebb megrendelés esetén elfogadja a 30/70-et, de a plusz 10% megváltoztatja a szállító ösztönzését. Soha ne fizessen 100%-ot előre személyes számlára.
+Használjon mérföldköveket. Gyakori struktúra a 30% letét, a 60% a sikeres szállítás előtti ellenőrzés után, és a 10% az átvétel és az átvétel után. Sok vásárló elfogadja a 30/70-et kisebb megrendeléseknél, de a plusz 10% megváltoztatja a szállító ösztönzését. Soha ne fizessen 100% előleget személyes számlára.
 </details>
 
 **5. Mennyire gyakori a beszállítói csalás, és visszaszerezhetem a pénzt?**
@@ -186,7 +186,7 @@ Használjon mérföldköveket. Gyakori szerkezet a 30% letét, 60% a sikeres sz�
 <details>
 <summary>Válasz</summary>
 
-A 2025-ös iparági adatok 47 milliárd dollárra teszik a globális beszállítói csalásból származó veszteséget, és az esetek 73%-a 15% alatti gyenge ellenőrzéshez és helyreállításhoz kapcsolódik. A megelőzés az egyetlen reális stratégia. Használjon követelési útvonallal rendelkező fizetési módot, írja meg az üzeneteket és a specifikációkat, és ellenőrizze a banki változásokat telefonon egy ismert szám segítségével.
+A 2025-ös iparági adatok 47 milliárd dollárra teszik a globális beszállítói csalásból származó veszteségeket, az esetek 73%-a pedig 15 alatti gyenge ellenőrzéshez és helyreállításhoz kapcsolódik. A megelőzés az egyetlen reális stratégia. Használjon követelési útvonalat tartalmazó fizetési módot, tartsa írásban az üzeneteket és a specifikációkat, és ellenőrizze a banki változásokat telefonon egy ismert szám használatával.
 </details>
 
 **6. Mi az a BEC bankszámla-átverés?**
@@ -194,7 +194,7 @@ A 2025-ös iparági adatok 47 milliárd dollárra teszik a globális beszállít
 <details>
 <summary>Válasz</summary>
 
-Üzleti e-mail kompromisszum. A beszállító e-mailje feltört, és a fizetés napján érkező üzenet átirányítja a betétet egy új számlára. Az ebből az átverésből származó veszteségek 2025-ben meghaladták a 3 milliárd dollárt világszerte. Erősítsen meg minden banki változást telefonon vagy videón a már meglévő szám használatával, de soha ne az e-mailben.
+Üzleti e-mail kompromisszum. A beszállító e-mailje veszélybe került, és a fizetés napján érkező üzenet átirányítja a betétet egy új számlára. Az ebből az átverésből származó veszteség 2025-ben globálisan meghaladta a 3 milliárd dollárt. Erősítsen meg minden banki változást telefonon vagy videón a már meglévő szám használatával, de soha nem szerepel az e-mailben.
 </details>
 
 **7. Szükségem van egy harmadik fél általi ellenőrzésre az autóalkatrészek esetében?**
@@ -202,7 +202,7 @@ A 2025-ös iparági adatok 47 milliárd dollárra teszik a globális beszállít
 <details>
 <summary>Válasz</summary>
 
-Igen. Az első tömeges megrendeléshez használja az AQL 2.5 szállítás előtti ellenőrzést, amikor a gyártás 80–100%-ban kész. Egy képzett ellenőr nagyjából 300-420 dollárba kerül embernaponként, és egy-két napon belül elkészíti a fényképes jelentést. Párosítsa egy aláírt mintával referencia standardként.
+Igen. Az első tömeges rendelésnél használja az AQL 2.5 szállítás előtti ellenőrzést, amikor a gyártás 80-100%-ban kész. Egy képzett ellenőr körülbelül 300-420 dollárba kerül embernaponként, és egy-két napon belül elkészíti a fényképes jelentést. Párosítsa egy aláírt mintával, mint referenciastandardtal.
 </details>
 
 **8. – Lehet-e hamisítani egy bizonyítványt?**
@@ -210,7 +210,7 @@ Igen. Az első tömeges megrendeléshez használja az AQL 2.5 szállítás előt
 <details>
 <summary>Válasz</summary>
 
-A dokumentum másolható, de a rendszer nem karbantartható. Az IATF 16949 éves felügyeleti auditokat és 12 hónapos teljesítménynyilvántartást ír elő. Ellenőrizze a tanúsítvány számát a kiállító szervnél, és erősítse meg a hatókört és a helyszínt. Az a beszállító, aki megtagadja az ellenőrzést, vagy olyan hatókört mutat, amely kizárja az Ön alkatrészét, problémát jelent.
+A dokumentum másolható, de a rendszer nem karbantartható. Az IATF 16949 éves felügyeleti auditokat és 12 hónapos teljesítménynyilvántartást ír elő. Ellenőrizze a tanúsítvány számát a kiállító szervnél, és erősítse meg a hatókört és a helyszínt. Problémát jelent az a beszállító, aki megtagadja az ellenőrzést, vagy olyan hatókört mutat, amely kizárja az Ön részét.
 </details>
 
 ## Kapcsolódó források

@@ -1,7 +1,7 @@
 ---
-title: "Autóalkatrészek szállítása Kínából: Fuvarozási lehetőségek az importőrök számára"
-description: "Tengeri, légi, LCL, FCL vagy vasúti? Hasonlítsa össze a Kínából szállított autóalkatrészek költségeit, szállítási idejét és terhelhető tömegét 2026-os díjszabás példákkal."
-lead: "Tengeri, légi, LCL, FCL vagy vasúti? Hasonlítsa össze a Kínából szállított autóalkatrészek költségeit, szállítási idejét és terhelhető tömegét 2026-os díjszabás példákkal."
+title: "Autóalkatrészek szállítása Kínából"
+description: "Autóalkatrészek szállítása Kínából: tengeri, légi, LCL, FCL és vasúti szállítás összehasonlítása ár és átfutási idő szerint."
+lead: "Autóalkatrészek szállítása Kínából: tengeri, légi, LCL, FCL és vasúti szállítás összehasonlítása ár és átfutási idő szerint."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Beszerzési szempontok"
@@ -36,11 +36,11 @@ Ez az autóalkatrészek Kínából történő szállításának valódi formája
 
 ## A szállítási árajánlat nem a szállítási költség
 
-A szállítmányozó száma általában egy lábra vonatkozik. A teljes költözés négy részből áll: a származási díjak Kínában, a nemzetközi fuvarozás, a célállomás díjai a kikötőben, valamint a szállítás és a vámbelépés. Egy idézet, amely csak azt mondja, hogy "70 dollár", a második részre válaszol.
+A szállítmányozó száma általában egy lábra vonatkozik. A teljes költözés négy részből áll: a származási díjak Kínában, a nemzetközi fuvarozás, a célállomás díjai a kikötőben, valamint a szállítás és a vámbelépés. Egy árajánlat, amely csak azt mondja, hogy "70 dollár", a második részre válaszol.
 
 A többi külön számlaként később érkezik. Így lesz egy 70 dolláros tengeri árajánlatból 600 dollár terminálkezelés, dokumentumdíjak és teherszállítás. Az [Incoterms az autóalkatrészek importálásához szóló útmutatónk](https://pepveri.com/hu/resources/sourcing-considerations/incoterms-landed-cost-payment/incoterms-for-auto-parts-import/) elmagyarázza, hogy az egyes soroknál ki van a horgon. Ez a cikk a fizikai választásokról szól: melyik mód, hogyan számlázzák ki, és mennyi ideig tart.
 
-Két szokás tartja az idézeteket őszintének. Kérjen egy all-in figurát a raktár ajtajához, és kérdezze meg az árfolyam érvényességének dátumát. Az óceáni spot árfolyamok hetente változnak. Egy hat héttel ezelőtti idézet már történelem. Ha megkapja ezt a két választ, az autóalkatrészek Kínából történő szállítása tárgyalás helyett összehasonlítássá válik.
+Két szokás tartja az árajánlatokat őszintének. Kérjen egy all-in figurát a raktár ajtajához, és kérdezze meg az árfolyam érvényességének dátumát. Az óceáni spot árfolyamok hetente változnak. Egy hat héttel ezelőtti árajánlat már történelem. Ha megkapja ezt a két választ, az autóalkatrészek Kínából történő szállítása tárgyalás helyett összehasonlítássá válik.
 
 ### Miért vannak az autóalkatrészek kínos középpontban?
 
@@ -50,13 +50,13 @@ Az autóalkatrészek sűrűek, ezért ritkán vesztegetik a légteret. Az elektr
 
 Öt reális lehetőség kínálkozik egy kereskedelmi importőr számára. Mindegyiknek van egy tartománya, ahol nyer.
 
-| модальность | Типовая цена | Транзитные ворота а ворота | Мельхор пасуже |
+|mód|Jellemző díj|Háztól házig átfutás|Legjobb illeszkedés|
 |---|---|---|---|
-| Доставка еды (DHL, FedEx, UPS) | 15-20 $ за кг | от 3 до 7 Дюре | Höchstens für dringende Personen, Weniger als 30 кг. |
-| Транспортные лотничи | 5 долларов за 10 долларов за кг | 5 за 10 дней | 30–300 kg, höchste Leistung auf jeden Automne |
-| LCL ди Марте | 35-180 $ в метро Кубикметро | 30–45 руди | От 1 до 12 кубикметров |
-| Марко ФКЛ | От 1 500 до 5 500 американских долларов за 20 долларов | Мессер 25 és 40 | Од 12 до 15 куб.м. |
-| Феррокаррил Китай-Европа | Премия за сотрудничество с CBM | 15–25 руди | Alors Europa, Reiseziele im Inneren |
+|Expressz futár (DHL, FedEx, UPS)|15-20 dollár kilogrammonként|3-7 nap|Minták, egyedi sürgős alkatrészek, 30 kg alatt|
+|Légi fuvar|5-10 dollár kilogrammonként|5-10 nap|30-300 kg, magas kilónkénti érték|
+|Tengeri LCL|35–180 USD CBM-enként|30-45 nap|1–12 CBM|
+|Tengeri FCL|1500–5500 dollár 20 lábonként|25-40 nap|12-15 CBM felett|
+|Kína–Európa vasút|Ára konténerenként vagy CBM-enként|15-25 nap|Csak Európa, szárazföldi célpontok|
 
 Ugyanezen heti piaci jelentések szerint, amelyek az óceáni azonnali árakat követik, 2026. október közepén a légi szállítmányok ára körülbelül 39-50 RMB volt Kínából, nagyjából 5,90 és 7,50 dollár között. Ez egy tervezési sáv, nem egy szerződési díj.
 
@@ -74,12 +74,12 @@ A fuvardíjat nem csak a távolság határozza meg. Az ára a nagyobb, súly vag
 
 A tengeri fuvarozás bevételi tonnát használ, W/M írva. Egy köbméter 1000 kg-nak számít. A légi áruszállítás térfogati osztót használ, általában 1 CBM 167 kg-nak felel meg.
 
-| Тейл | Том Таволоцца | Песо веро и собственное | Przyjdź do Fatury do marca | Como a fatura do ar |
+|rész|Egy raklap térfogata|Tényleges súly|Hogyan számlázza a tengeri fuvar|Hogyan számlázza a légi fuvar|
 |---|---|---|---|---|
-| Фресковая паста с Caixa | 1 Метрополитана-Кубик | 700 хилограммов | 1,0 Вт/м (объект) | 700 kg (реальный) |
-| Фундуше Эйзенфундаменте | 1 Метрополитана-Кубик | 2.400 килограммов | 2,4 Вт/м (песо) | 2.400 килограммов |
-| Карбонфазер-Каппе | 1 Метрополитана-Кубик | 90 хилограмов | 1,0 Вт/м (объект) | 167 хилограмм (объект) |
-| Эйнгебетте Хейцкорпер | 1 Метрополитана-Кубик | 320 Килосув | 1,0 Вт/м (объект) | 320 Килосув |
+|Fékbetétek, dobozban|1 CBM|700 kg|1,0 W/M (hangerő)|700 kg (tényleges)|
+|Öntöttvas konzolok|1 CBM|2400 kg|2,4 W/M (tömeg)|2400 kg|
+|Szénszálas motorháztető|1 CBM|90 kg|1,0 W/M (hangerő)|167 kg (térfogat)|
+|Radiátorok, ládában|1 CBM|320 kg|1,0 W/M (hangerő)|320 kg|
 
 Olvassa el kétszer a táblázatot. Egy konténer vasöntvényt a térfogat 2,4-szeresével kell számlázni. A szénszálas panelekből álló konténer helydíjat számítanak fel, annak ellenére, hogy szinte semmit sem nyom. Ugyanaz a hajó, ugyanaz az útvonal, teljesen más gazdaságosság.
 
@@ -111,13 +111,13 @@ A levegő nem segít a veszélyes áruknál, amelyeknél nincs papír, és nem s
 
 Egy bizonyos mennyiség alatt megoszt egy tárolót. Felette bérel egyet. A Kínából származó autóalkatrészek szállítása esetén a crossover a legtöbb amerikai sávon 12-15 CBM körül mozog, és az azonnali árfolyammal halad.
 
-| | LCL | Торти FCL 20 | Торти FCL 40 |
+| |LCL|FCL 20 láb|FCL 40 láb|
 |---|---|---|---|
-| Objętość ausgenutztes | Захлунг из CBM | Около 28 мц | Цвишен 58 és 68 Кубикметрес |
-| Подставовский датчанин | 35-180 $ в метро Кубикметро | От 1 500 до 5 500 долларов США за пеццо | Inoltre alt, najlepsza CBM |
-| Манехо | Geladen et gelöscht с CFS | Селадо порт-а-порта | Селадо порт-а-порта |
-| Рисго де Данос | Lade eine nouvelle Mischung | Инолтре бас | Инолтре бас |
-| Рисго ди ретроцессии | Espera à nos cocargadores | Навигация по соглашению с предвидением | Навигация по соглашению с предвидением |
+|Hasznos méret|CBM-enként fizet|Körülbelül 28 CBM|Körülbelül 58–68 CBM|
+|Díjalap|35–180 USD CBM-enként|1500-5500 dollár dobozonként|Magasabb, jobb CBM-enként|
+|Kezelés|Berakodás és kirakodás CFS-ben|Lezártan háztól házig|Lezártan háztól házig|
+|Sérülési kockázat|Magasabb, vegyes rakomány|Alacsonyabb|Alacsonyabb|
+|Késési kockázat|Várja a társrakodókat|Menetrend szerint vitorlázik|Menetrend szerint vitorlázik|
 
 Az első 9 CBM-es rendelésnek LCL-nek kell lennie. Kilenc köbmétert fizet, a készpénzt pedig megtartja. Ugyanaz a vevő 16 CBM-nél általában jobban jár egy 20 ft-ban, mert csökken az egységköltség, és nem nyitják ki kétszer a konténert.
 
@@ -133,13 +133,13 @@ A törékeny rakomány megváltoztatja a matematikát. A szénszálas panelek, a
 
 Az autóalkatrészek Kínából történő szállítása során a szállítási idő kikötőtől kikötőig értendő, hacsak nincs feltüntetve. Adjon hozzá 5-10 napot a vámkezeléshez, a szállításhoz és a szállításhoz, és még több, ha a raktár szárazföldön található.
 
-| План подружей | Viaggio do Porto контролирует Порту |
+|Útvonal|Kikötőtől kikötőig tartó átfutás|
 |---|---|
-| Санхадж és Лос-Анджелес | руди 18-22 |
-| Шэньчжэнь и Лонг-Бич | 20–25 руди |
-| Нинбо Контра Окленд | 22-28 dней |
-| Ксангай и Новы-Йорк | 30-40 руди |
-| Шэньчжэнь и Савана | 32-38 дней |
+|Sanghaj – Los Angeles|18-22 nap|
+|Sencsen – Long Beach|20-25 nap|
+|Ningbo–Oakland|22-28 nap|
+|Sanghaj – New York|30-40 nap|
+|Sencsen–Savannah|32-38 nap|
 
 Az azonnali árfolyamok ugyanolyan erővel mozognak, mint az átfutási idők. A 2026. október 29-i héten a Drewry's World Container Index egy 40 lábnyi Shanghai–Los Angeles mozgást 7514 dollárra, a Sanghaj–New York költözést pedig 9631 dollárra értékelte. Ezek azonnali leolvasások egy szűk piacon, jóval a 2000–5500 dolláros sáv felett, amelyet sok szállítmányozó 20 ft-ért kínál a szerződésért. Más felszerelés, más hét, más szám. Dátumbélyegző mindent.
 
@@ -169,16 +169,16 @@ Ha egy szállító késik, az egész konténer vár. Egyetlen késleltetett gyá
 
 Kövesse ezeket költségvetésbe, mielőtt összehasonlítja az árajánlatokat, különben az összehasonlítás értelmetlen.
 
-| Кот | Ранго Типико | Повядомение |
+|Költség|Jellemző tartomány|Megjegyzések|
 |---|---|---|
-| Оригинальный, документальный и электронный спортивный THC. | Этики на 200-500 американских долларов | Um ein Menu zu voir, das einen «flete» – kapelusz Tarif |
-| THC на трассе és тарифах на терминале | От 300 до 800 американских долларов за профессиональную этику | Fataturado в легато |
-| Эйнтритт és агент дер Адуанас | От 100 до 250 американских долларов за вход | очень много |
-| Стад и задержание | Этики на 100-300 американских долларов | Приходите после обеда. |
-| Служба безопасности дель аддебито | 0,2-0,5% вартоски | Цена за CIF Superiore 10%-ig |
-| Ricaricare dai mercatini pericolosi | От 300 до 800 американских долларов за профессиональную этику | Литио, Подушка безопасности, Aerossóis |
-| Laden Sie es vorübergehend auf | От 20 до 40% за диваном | версия ип |
-| Dell'autre Côté de l'interieur | От 200 до 800 американских долларов | „Mais allá da zona de acarreo” című könyv |
+|Származási THC, dokumentumok, export vámkezelés|200-500 dollár szállítmányonként|Gyakran rejtve van a fuvardíjban|
+|Célállomási THC és termináldíjak|300-800 dollár szállítmányonként|Érkezéskor számlázzák|
+|Vámbejelentés és vámügynök|Belépésenként 100-250 dollár|Plusz garancia|
+|Tárolási és késedelmi díj|100-300 dollár naponta|A díjmentes idő után kezdődik|
+|Árubiztosítás|az érték 0,2-0,5%-a|CIF + 10% alapján|
+|Veszélyes áru pótdíj|300-800 dollár szállítmányonként|Lítium, légzsákok, aeroszolok|
+|Csúcsidőszaki pótdíj|20-40%-kal az alap felett|augusztustól októberig|
+|Távoli vagy szárazföldi kiszállítás|$200–800|Amentes díj szállítási zónán túl|
 
 Az egyik importőr 6 CBM LCL-t szállított felfüggesztési alkatrészekből 310 dolláros árajánlattal. A számla 1180 dollár volt. Semmi sem volt csalás: az árajánlatban nem szerepelt a célkezelés és az alvázdíj, a konténer pedig négy napot várt a nyílásra. Írásban kérjen bontást, a négy blokkot elválasztva.
 
@@ -190,15 +190,15 @@ A sérült rakományra vonatkozó követeléseket nehéz megnyerni, ha a csomago
 
 A rendelési profilt használja, ne az ártáblázatot. A mód kiválasztása az első döntés az autóalkatrészek Kínából történő szállítása során, és az egyetlen, amelyet nehéz visszavonni. Ez az az asztal, amelyet lefuttatunk az ügyfelekkel a foglalás előtt.
 
-| Профиль команды | Том и песо | Плотность ценности | Пильна | модальность |
+|Rendelési profil|Térfogat és súly|Értéksűrűség|Sürgősség|mód|
 |---|---|---|---|---|
-| Zusammen mit der Demonstration eines neuen Arbeitgebers | 0,05 Кубикметру, 12 kg | Альтернативный вариант | 1 сетьмана | Эспример |
-| 20 SKU a Schnelle Bewegung, Видерауфбау | 0,8 метра среднего размера, 320 kg | Средний | 3 семестр | Транспортные лотничи |
-| Primeiro pedo, peças mixtas. | От 6 до 10 кубикметров | Средний | 6 семестр | LCL |
-| Стендигер Кауф, häufig erforderlich | 18-26 Кубикметра | Байшо | 5 семестр | Торти FCL 20 |
-| Vertriebspartner Europa, Инненберайх | Далле 10 алле 15 Кубикметре | Средний | 4 семестр | Феррокаррил больше всего |
-| Модуль батареи до высокой мощности. | Класа ДГ 9 | Альтернативный вариант | Зменяй сень | Vous avez la Zertifizierung DG erhalten |
-| Painéis de carrocería de grande tamanho | 15+ куб.м, песо басове | Байшо | 6 семестр | FCL, erneuert, без добавления |
+|Mintakészlet új beszállítótól|0,05 CBM, 12 kg|Magas|1 hét|Expressz|
+|20 gyorsan forgó SKU, utánrendelés|0,8 CBM, 320 kg|Közepes|3 hét|Légi fuvar|
+|Első rendelés, vegyes alkatrészek|6–10 CBM|Közepes|6 hét|LCL|
+|Szezonális vásárlás, visszatérő beszállító|18–26 CBM|Alacsony|5 hét|FCL 20 láb|
+|Európai forgalmazó, szárazföldön|10–15 CBM|Közepes|4 hét|Vasút plusz teherautó|
+|Akkumulátormodulok, bármilyen méretű|9. osztályú veszélyes áru|Magas|Változó|DG-minősített légi vagy tengeri|
+|Túlméretes karosszériaelemek|15+ CBM, kis tömeg|Alacsony|6 hét|FCL, alátámasztva, nélközrakás nélkül|
 
 Három szabály ül az asztal alatt. Soha ne konszolidáljon egy új beszállító első futtatását. Soha ne rohanjon olyan alkatrészt, amelyet nem vizsgált meg, mert a sebesség nem javítja meg a rossz alkatrészt. Soha ne hagyja, hogy a szállítmányozó úgy válassza ki az üzemmódot, hogy ne látná a raktárfedelet.
 
@@ -215,64 +215,55 @@ Ha több gyárban vásárol, valakinek össze kell gyűjtenie, ellenőriznie és
 <details>
 <summary><strong>1. Hogyan lehet a legolcsóbban autóalkatrészeket szállítani Kínából?</strong></summary>
 
-Az egy köbméter feletti, nem sürgős megrendeléseknél a tengeri szállítmányozási LCL általában a legolcsóbb, nagyjából 35–180 USD/CBM, az útvonaltól és az évszaktól függően. Egy tele konténer egységenként olcsóbbá válik körülbelül 12-15 CBM felett. A levegő kilónként sokkal többe kerül, de napokon belül megérkezik.
-
+Az egy köbméter feletti, nem sürgős megrendeléseknél a tengeri szállítmányozási LCL általában a legolcsóbb, nagyjából 35-180 dollár/CBM, az útvonaltól és az évszaktól függően. Egy tele konténer egységenként olcsóbbá válik körülbelül 12-15 CBM felett. A légi szállítás kilónként sokkal többe kerül, de napokon belül megérkezik.
 </details>
 
 <details>
 <summary><strong>2. Mennyi ideig tart az autóalkatrészek tengeri szállítása Kínából?</strong></summary>
 
-Kikötőtől kikötőig, körülbelül 18-25 nap az Egyesült Államok nyugati partjáig és 30-40 nap a keleti partig. A háztól házig történő szállítás hozzávetőlegesen 5-10 napot vesz igénybe a vámkezeléshez és a helyi szállításhoz. A főszezon és a kikötői zsúfoltság még többet tehet.
-
+Kikötőtől kikötőig, körülbelül 18-25 nap az Egyesült Államok nyugati partjáig és 30-40 nap a keleti partig. A háztól házig körülbelül 5-10 napot vesz igénybe a vámkezelés és a helyi kézbesítés. A csúcsszezon és a kikötői torlódások tovább növelhetik.
 </details>
 
 <details>
 <summary><strong>3. Mikor használjak légi fuvarozást autóalkatrészekhez?</strong></summary>
 
-Ha a küldemény kicsi, sürgős vagy nagy kilónkénti értékű. Körülbelül 80 kg érzékelő néhány száz dollárért körülbelül egy hét alatt repülhet. Ha egy raktározás leállítja a javítósort, a fuvar olcsóbb, mint az elveszett eladások.
-
+Amikor a szállítmány kicsi, sürgős vagy nagy kilónkénti értékű. Körülbelül 80 kg érzékelő néhány száz dollárért körülbelül egy hét alatt elrepül. Ha egy raktárkészlet leállítja a javítósort, a fuvar olcsóbb, mint a kieső eladások.
 </details>
 
 <details>
 <summary><strong>4. Mi az a terhelhető súly és miért számít?</strong></summary>
 
-A fuvarozók a tényleges súly és a térfogatsúly közül a nagyobbat számlázzák ki. A levegő nagyjából 1 CBM-et használ, ami 167 kg-nak felel meg; tengeri 1 CBM 1000 kg-nak felel meg. A sűrű autóalkatrészek, például a fékbetétek a tényleges tömeg alapján kerülnek kiszámlázásra, így a csomagolás és a sűrűség befolyásolja az árat.
-
+A fuvarozók a tényleges súly és a térfogatsúly közül a nagyobbat számlázzák. A levegő nagyjából 1 CBM 167 kg-nak felel meg; a tengeri 1 CBM 1000 kg-nak felel meg. A sűrű autóalkatrészeket, például a fékbetéteket a tényleges súly alapján számlázzák ki, így a csomagolás és a sűrűség határozza meg az árat.
 </details>
 
 <details>
 <summary><strong>5. LCL vagy FCL, hogyan döntsek?</strong></summary>
 
-Használjon LCL-t körülbelül 12-15 CBM alatt, és csak a használt területért fizessen. Ezen felül a tele konténer általában olcsóbb egységenként, és elkerülhető a konszolidáció késése. Az FCL emellett csökkenti a kezelhetőséget is, ami fontos a törékeny kompozit alkatrészek esetében.
-
+Körülbelül 12-15 CBM alatt használjon LCL-t, és csak a felhasznált helyért fizessen. E felett a tele konténer általában olcsóbb egységenként, és elkerülhető a konszolidáció késése. Az FCL emellett csökkenti a kezelhetőséget is, ami a törékeny kompozit alkatrészek esetében számít.
 </details>
 
 <details>
 <summary><strong>6. Szállítsak DDP-t, vagy magam intézzem a vámot?</strong></summary>
 
-A DDP egy árat ad, és engedélyt ad az eladónak vagy a szállítmányozónak, de erősítse meg, hogy ki a nyilvántartott importőr, és hogy a vám ára az aktuális árfolyamon történik. FOB vagy CIF alatt Ön irányítja a brókert, de kezeli a bejegyzést.
-
+A DDP egy árat ad, és engedélyt ad az eladónak vagy a szállítmányozónak, de erősítse meg, hogy ki a nyilvántartott importőr, és hogy a vámot az aktuális árfolyamon árazzák. FOB vagy CIF alatt Ön irányítja a brókert, de kezeli a bejegyzést.
 </details>
 
 <details>
 <summary><strong>7. Hogyan szállíthatok lítium akkumulátorokat vagy légzsákokat autóalkatrész-rendelés esetén?</strong></summary>
 
-Ezek veszélyes áruk. Szükségük van az UN 38.3 szabvány szerinti lítiumcellákra vonatkozó dokumentációra, helyes nyilatkozatokra és az osztályhoz minősített szállítmányozóra. Soha ne keverje be őket egy szabványos edénybe anélkül, hogy erről szólna a szállítónak.
-
+Ezek veszélyes áruk. Szükségük van az UN 38.3 szabvány szerinti lítiumcellákra vonatkozó dokumentációra, megfelelő nyilatkozatokra és egy, az osztályra minősített szállítmányozóra. Soha ne keverje be őket egy szabványos tartályba anélkül, hogy erről szólna a fuvarozónak.
 </details>
 
 <details>
 <summary><strong>8. Miért tartották a konténeremet a kikötőben?</strong></summary>
 
-A gyakori okok a rossz HS-besorolás, a hiányzó dokumentumok, a véletlenszerű vizsga vagy a be nem fizetett díj. A tárolás és a fogva tartás napi 100-300 dollárba kerülhet. A pontos papírmunka indulás előtt olcsóbb, mint érkezéskor kijavítani.
-
+Gyakori okok a hibás HS-besorolás, a hiányzó dokumentumok, a véletlenszerű vizsgálat vagy a be nem fizetett díj. A tárolás és az őrizetbe vétel napi 100-300 dollárba kerülhet. Az indulás előtti pontos papírmunka olcsóbb, mint érkezéskor kijavítani.
 </details>
 
 <details>
 <summary><strong>9. Hogyan hasonlíthatok össze két fuvar árajánlatot igazságosan?</strong></summary>
 
-Kérdezze meg, hogy az egyes ajánlatok tartalmazzák-e a származási díjakat, a rendeltetési díjakat, a pótdíjakat, a biztosítást és a szállítást. Hasonlítsa össze az összesített adatot egy dátumbélyegzővel, mert az árak a szezon és az üzemanyagárak függvényében változnak.
-
+Kérdezze meg, hogy az egyes árajánlatok tartalmazzák-e az indulási díjakat, a célállomás díjait, a pótdíjakat, a biztosítást és a szállítást. Hasonlítsa össze az összesített adatot egy dátumbélyegzővel, mert az árak a szezon és az üzemanyagárak függvényében változnak.
 </details>
 
 ## Kapcsolódó források

@@ -1,9 +1,9 @@
 ---
-title: "Beszerzési szolgáltatásaink"
+title: "Autóalkatrész-beszerzési szolgáltatás"
 layout: "hub"
 cat: "auto-parts-sourcing-services"
 accent: "Sourcing szolgáltatások"
-lead: "Amit az Ön nevében kezelünk – a gyári szűkített listától az egyetlen összevont, ellenőrzött szállítmányig."
+lead: "Autóalkatrész-beszerzési szolgáltatás Kínában: gyárkeresés, mintavizsgálat, minőségellenőrzés és konszolidált szállítás."
 url: "/hu/resources/auto-parts-sourcing-services/auto-parts-sourcing-services/"
 weight: 11
 ---

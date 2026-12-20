@@ -1,7 +1,7 @@
 ---
-title: "Utángyártott autóalkatrészek beszerzése Kínából: minőségi szintek és gyakori hibák"
-description: "Ismerje meg az utángyártott autóalkatrészek négy minőségi szintjét Kínában, hogyan ellenőrizheti mindegyiket valódi bizonyítékokkal, hogy melyik szint illik az egyes alkatrészekhez, és milyen hibákat kell fizetnie a vásárlóknak."
-lead: "Ismerje meg az utángyártott autóalkatrészek négy minőségi szintjét Kínában, hogyan ellenőrizheti mindegyiket valódi bizonyítékokkal, hogy melyik szint illik az egyes alkatrészekhez, és milyen hibákat kell fizetnie a vásárlóknak."
+title: "Utángyártott autóalkatrészek: minőségi szintek Kínából"
+description: "Az utángyártott autóalkatrészek négy minőségi szintje Kínából: hogyan ellenőrizze a beszállítót, az anyagot és a tanúsítványt rendelés előtt."
+lead: "Az utángyártott autóalkatrészek négy minőségi szintje Kínából: hogyan ellenőrizze a beszállítót, az anyagot és a tanúsítványt rendelés előtt."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Kínai autóalkatrészek beszerzésének alapjai"
@@ -54,12 +54,12 @@ A 0,50 dolláros megtakarítás egy rotoron kevésnek tűnik. 10 000 darabból e
 
 Használja ezt a táblázatot, hogy árajánlatot tegyen, mielőtt megítélné az árat. Az index a kereskedő részt 100-ként használja.
 
-| Ниво | о, что это | Индексы цен | Правник Тенте | Лучший влач | Реджестратор Рисго |
+|Szint|Mi ez|Árindex|Kért igazolás|Legjobb hozzá|Fő kockázat|
 |---|---|---|---|---|---|
-| 1. Знайдз OEM/OES | Hergestellt von OE-Verkäufer gemäß den Originalspézifikationen, Markenrecht. | 45-70 | Код проверки, открытый доступ, IATF 16949, Twoja witryna Web | Pezzi di sicurezza elettronica. | Der Täter könnte nur wenige andere Möglichkeiten bieten |
-| 2. Премия за возврат средств | Marken unabhängig davon, ob sie den OE-Spezifikationen entsprechen lub übertroffen werden | 25-50 | Markenhinweise, Testbericht, Garantie. | Взвешенное, бомбическое, депрессивное. | Идеальный продукт для производства продуктов |
-| 3. Падрао/Виртшафт | Struisci un premio d'eccellenza in materia di formazione con una tolleranza globale | 15-35 | Grundlegende Abmessungen und Materialspézifikationen. | Carros Elegants és Baixa Quilometragem | Vida Corta, Prefeito Tasa de Fallas |
-| 4. Этикетта бьянка/копия | Bescheinigung sur le Marché, gebrochen или neu | 8-25 | Im Großen und Ganzen nichts | Es gibt keine Kritiker von Kosmetika | Sans tracassibilité, esposizione sicura |
+|1. OEM-ekvivalens / OES|OE beszállítója készítette az eredeti specifikáció szerint, saját márkával|45–70|Szállítói kód, rajz, IATF 16949 a helyszínen|Biztonsági alkatrészek, elektronika|A szállító más utángyártott terméket is készíthet|
+|2. Prémium utángyártott|Független márkatalálkozó vagy felülmúlja az OE spec|25–50|Márkaadatok, tesztjelentés, garancia|Felfüggesztés, szivattyúk, kopóalkatrészek|Egyenetlen minőség a termékcsaládok között|
+|3. Standard / gazdaságos|Árszintre építve, laza tűréshatárokkal|15–35|Alapméretek, anyagspecifikáció|Trim, kis futásteljesítményű autók|Rövid élettartam, nagyobb meghibásodási arány|
+|4. Fehér címke / másolat|Márka nélküli, gyenge vagy nincs tanúsítvány|8–25|egyik sem|Csak nem kritikus kozmetikumok|Nincs nyomon követhetőség, biztonsági kitettség|
 
 ### 1. szint – OEM-ekvivalens / OES
 
@@ -104,14 +104,14 @@ A követelés mögött álló szállító szélesebb körű ellenőrzéséhez ol
 
 Soha ne állítson be egy szintet a teljes katalógushoz. Állítson be egy szabályt alkatrészcsaládonként.
 
-| История Родзины | Жий Змыслово | Разао |
+|Alkatrészcsalád|Ajánlott szint|Indoklás|
 |---|---|---|
-| Френи, Рихтунг, poduszka powietrzna. | Оггетто 1 | Клиент супер-разлома с крещением ужаса |
-| Захваты двигателя, лопаток и модулей. | Оггетто 1 | Проблемы с функционированием и легальными ценами на использование всех автомобилей |
-| Брасос-де-контроль, бомба-де-гуа, аранжация. | Оггетто 2 | Weniger Markenzeichen vagy Originalausrüstung |
-| Фильтри, Лимпиапарабрисас, Бомбилас. | Оггетти 2 vagy 3 | Artigos de Courte Durée, пока я играю |
-| Molduras Innenräume, Каркасас-де-Эспельо | Оггетти 3 vagy 4 | Ein Blick ist das Wichtigste, Sie tun müssen |
-| Wiederaufbereitete Teile | Специализированный выбор | Центральное качество, и это то, что верра Фуори в Далльгебнис |
+|Fékek, kormány, légzsákok|1. szint|A meghibásodás költsége messze meghaladja a megtakarítást|
+|Motor érzékelők, tekercsek, modulok|1. szint|A sodródás és a csatlakozó problémák letiltják az autót|
+|Vezérlőkarok, szivattyúk, indítók|2. szint|A jó márkák egyeznek vagy felülmúlják az OE-t|
+|Szűrők, ablaktörlők, izzók|2. vagy 3. szint|Rövid élettartamú tárgyak, alacsony tét|
+|Belső kárpitozás, tükörsapkák|3. vagy 4. szint|A kinézett többet számít, mint a mérnöki munkát|
+|Utángyártott szerelvények|Vezetett szakember|Az alapminőség és a tesztelés dönti el az eredményt|
 
 Írja be a szabályt a vásárlási rendelésébe. Az a beszállító, akinek a fékekre 1. szintre kell hivatkoznia, nem tudja csendben elküldeni a 3. szintet. Egy ilyen mátrix a leggyorsabb módja annak, hogy a Kínából származó utángyártott autóalkatrészek beszerzését kiszámíthatóvá tegyék. Ön dönti el a szintet, mielőtt a szállító ajánlatot tesz. A beszállító ezután az Ön által választott minőségen belüli áron versenyez, nem pedig azon, hogy mennyit tud beletenni az alkatrészbe.
 
@@ -131,7 +131,7 @@ Ugyanabban a klaszterben világszínvonalú IATF 16949 gyárak és háztáji mű
 
 Ezek a hibák újra és újra megjelennek. Mindegyik elkerülhető.
 
-1. **A legalacsonyabb ár hajszolása.** A 30%-kal a piac alatti árajánlat általában alacsonyabb anyagot, kihagyott teszteket vagy gyárnak kiállító kereskedőt jelent. Kérdezd meg, honnan származik a megtakarítás.
+1. **A legalacsonyabb ár hajszolása.** A 30%-kal a piac alatti árajánlat általában alacsonyabb anyagot, kihagyott teszteket vagy gyárnak kiállító kereskedőt jelent. Kérdezze meg, honnan származik a megtakarítás.
 2. **Tanúsítvány kezelése az alkatrész igazolásaként.** Az IATF 16949 egy telephelyre és egy hatókörre vonatkozik. Egyetlen fékbetétet sem hagy jóvá. Ellenőrizze a webhelyet és a terméket.
 3. **Az ECE R90 helytelen használata.** A szabály meghatározott piacokon meghatározott cserefék-alkatrészekre vonatkozik. Erősítse meg a pontos alkatrészt, mielőtt követeli vagy elfogadja.
 4. **Rendelés alkatrésznév szerint.** Két "első vezérlőkar" különbözhet generációnként, motoronként és tengelyenként. Küldje el az OE számot, a piacot és a fényképeket.
@@ -163,7 +163,7 @@ Egy gyár számokkal és kérdéssel válaszol. Egy kereskedő árlistával vál
 <details>
 <summary>Válasz</summary>
 
-A legtöbb piac négy szintre oszlik: OEM-ekvivalens vagy OES, prémium utángyártott, standard vagy gazdaságos és fehér címkés másolatok. Egy katalógusban egyformán nézhetnek ki. Anyagban, tesztelésben, nyomon követhetőségben és árban különböznek egymástól. A számok összehasonlítása előtt kérdezze meg, hogy az árajánlat melyik szintre vonatkozik.
+A legtöbb piac négy szintre oszlik: OEM-ekvivalens vagy OES, prémium utángyártott, szabványos vagy gazdaságos és fehér címkés példányok. Egyformán nézhetnek ki egy katalógusban. Különböznek az anyagok, a tesztelés, a nyomon követhetőség és az ár tekintetében. Mielőtt összehasonlítaná a számokat, kérdezze meg, melyik szintre vonatkozik az árajánlat.
 </details>
 
 **2. Az utángyártott piac ugyanaz, mint az OEM minőség?**
@@ -171,7 +171,7 @@ A legtöbb piac négy szintre oszlik: OEM-ekvivalens vagy OES, prémium utángy�
 <details>
 <summary>Válasz</summary>
 
-Nem. Az utánpiac egy csatorna, nem egy osztály. Ez magában foglalja a korábbi Tier 1 beszállítókat és a kis műhelyeket, tanúsítás nélkül. Egyes utángyártott alkatrészek megegyeznek az eredetivel, vagy felülmúlják azt. Mások korán kudarcot vallanak. A szint és a beszállító dönt, nem az utángyártott szó.
+Nem. Az utángyártott csatorna egy csatorna, nem egy osztály. Magában foglalja a korábbi Tier 1 beszállítókat és a kis műhelyeket, amelyekben nincs tanúsítás. Egyes utángyártott alkatrészek megegyeznek az eredetivel, vagy felülmúlják az eredetit. Mások korán megbuknak. A szint és a beszállító dönt, nem az utángyártott szó.
 </details>
 
 **3. Mit jelent az OEM-ekvivalens?**
@@ -179,7 +179,7 @@ Nem. Az utánpiac egy csatorna, nem egy osztály. Ez magában foglalja a korább
 <details>
 <summary>Válasz</summary>
 
-Olyan alkatrészt jelent, amelyet az eredeti specifikáció szerint gyártanak, gyakran ugyanaz a szállító, de a járműgyártó márkája nélkül értékesítik. Általában 30-60%-kal olcsóbb, mint a kereskedő alkatrésze. A címkében való megbízás helyett ellenőrizze a hivatkozási számot és a tesztadatokat.
+Ez egy olyan alkatrészt jelent, amelyet az eredeti specifikáció szerint gyártanak, gyakran ugyanaz a beszállító, de a járműgyártó márkája nélkül értékesítik. Általában 30-60%-kal olcsóbb, mint a kereskedő alkatrésze. Inkább ellenőrizze a hivatkozási számot és a tesztadatokat, ne bízzon a címkében.
 </details>
 
 **4. Milyen minősítéssel rendelkezzenek az utángyártott fékbetétek?**
@@ -187,7 +187,7 @@ Olyan alkatrészt jelent, amelyet az eredeti specifikáció szerint gyártanak, 
 <details>
 <summary>Válasz</summary>
 
-Európában és számos GCC-piacon az ECE R90 a cserefékbetétekre vonatkozik. A jelölésnek a hátlapon kell lennie, nem csak a dobozon. Kérje a súrlódási együtthatót és az ágyazott vizsgálati jelentést. A falon lévő tanúsítvány nem bizonyítja az adott alkatrészt.
+Európában és számos GCC-piacon az ECE R90 vonatkozik a cserefékbetétekre. A jelölés a hátlapon legyen, ne csak a dobozon. Kérje a súrlódási együtthatót és az ágyazott vizsgálati jegyzőkönyvet. A falon lévő tanúsítvány nem bizonyítja az adott alkatrészt.
 </details>
 
 **5. Hogyan ellenőrizhetem az utángyártott alkatrészek minőségét Kínában?**
@@ -195,7 +195,7 @@ Európában és számos GCC-piacon az ECE R90 a cserefékbetétekre vonatkozik. 
 <details>
 <summary>Válasz</summary>
 
-Kérje a gyártási helyet, az anyagminőséget, az ellenőrzési tervet és a tételnyilvántartást. Fékekhez kérjen R90-et és dyno jelentést. A vezérlőkarokhoz kérdezze meg a persely keverékét és a keménységet. Ezután teszteljen egy fizetett mintát, mielőtt jóváhagyja a gyártást.
+Kérdezze meg a gyártási helyet, az anyagminőséget, az ellenőrzési tervet és a tételnyilvántartást. Fékeknél kérjen R90-et és egy dyno-jelentést. A vezérlőkarok esetében kérje a persely keverékét és a keménységet. Ezután teszteljen egy fizetett mintát, mielőtt jóváhagyja a gyártást.
 </details>
 
 **6. Miért ad két szállító nagyon eltérő árat ugyanarra az alkatrészre?**
@@ -203,7 +203,7 @@ Kérje a gyártási helyet, az anyagminőséget, az ellenőrzési tervet és a t
 <details>
 <summary>Válasz</summary>
 
-Gyakran különböző szinteket idéznek. Egy ár tartalmazhat egy OE-szállító alkatrészt teszteléssel és garanciával. Egy másik lehet egy márka nélküli példány, tesztjelentés nélkül. Hasonlítsa össze az anyagot, az ellenőrzési kört, a csomagolást, a garanciát és az átfutási időt ugyanazon a specifikáción.
+Gyakran különböző szintet idéznek. Az egyik ár az eredeti beszállítói alkatrészt fedezheti teszteléssel és garanciával. A másik lehet egy márka nélküli példány, tesztjelentés nélkül. Hasonlítsa össze az anyagot, az ellenőrzési kört, a csomagolást, a garanciát és az átfutási időt ugyanazon a specifikáción.
 </details>
 
 **7. Biztonságosak a fehér címkés autóalkatrészek?**
@@ -211,7 +211,7 @@ Gyakran különböző szinteket idéznek. Egy ár tartalmazhat egy OE-szállít�
 <details>
 <summary>Válasz</summary>
 
-Jók lehetnek nem kritikus kárpitokhoz vagy belső tárgyakhoz. Kerülje el őket a fékek, a kormánymű, a légzsákok és a motorvezérlő alkatrészek esetében. Megnevezett gyártó és tételnyilvántartás nélkül senkit sem lehet felelősségre vonni, ha egy alkatrész meghibásodik.
+Nagyon jók lehetnek a nem kritikus burkolatokhoz vagy belső elemekhez. Kerülje őket a fékeknél, a kormányműnél, a légzsákoknál és a motorvezérlő alkatrészeknél. Megnevezett gyártó és tételnyilvántartás nélkül senkit sem lehet felelősségre vonni, ha egy alkatrész meghibásodik.
 </details>
 
 **8. Melyik utángyártott szint illik egy flottához vagy műhelyhez?**
@@ -219,7 +219,7 @@ Jók lehetnek nem kritikus kárpitokhoz vagy belső tárgyakhoz. Kerülje el ők
 <details>
 <summary>Válasz</summary>
 
-A legtöbb műhely prémium utópiacot használ a kopó cikkekhez és az OEM-ekvivalenseket a biztonsághoz és az elektronikához. A gazdaságos alkatrészek megfelelnek az alacsony futásteljesítményű vagy rövid élettartamú járműveknek. Hozzon létre egy szintszabályt alkatrészkategóriánként, és írja be a beszerzési rendeléseibe.
+A legtöbb műhely prémium utópiacot használ a kopó cikkekhez és az OEM-ekvivalenseket a biztonsághoz és az elektronikához. A gazdaságos alkatrészek megfelelnek az alacsony futásteljesítményű vagy rövid élettartamú járműveknek. Építsen fel egy szintszabályt alkatrészkategóriánként, és írja be a beszerzési rendeléseibe.
 </details>
 
 **9. Az IATF 16949 tanúsítvány bizonyítja, hogy az utángyártott alkatrész jó?**
@@ -227,7 +227,7 @@ A legtöbb műhely prémium utópiacot használ a kopó cikkekhez és az OEM-ekv
 <details>
 <summary>Válasz</summary>
 
-Nem. Minőségirányítási rendszert tanúsít egy meghatározott helyszínen és körben. Ellenőrizze, hogy a webhely az, amelyik az Ön részét képezi, és a hatókör lefedi azt. Ezután kérje meg a rendelés konkrét vizsgálati jelentését és tételnyilvántartását.
+Nem. Minőségirányítási rendszert tanúsít egy meghatározott telephelyen és hatókörön. Ellenőrizze, hogy a telephely az, amelyik az Ön alkatrészét készíti, és a hatály lefedi azt. Ezután kérje meg a rendeléshez tartozó konkrét vizsgálati jelentéseket és tételnyilvántartásokat.
 </details>
 
 ## Kapcsolódó források
@@ -266,4 +266,4 @@ Nem. Minőségirányítási rendszert tanúsít egy meghatározott helyszínen �
 
 A szinteket könnyű leírni, és nehéz ellenőrizni az asztalról. Valakinek el kell olvasnia a tanúsítvány terjedelmét, le kell kérnie az anyagminőséget, ellenőriznie kell a vizsgálati jegyzőkönyvet és meg kell vizsgálnia a mintát a valódi autón.
 
-Pepveri ez működik Kínában. Elválasztjuk a gyárakat a kereskedőktől, a szintet az alkatrészcsaládhoz igazítjuk, és összegyűjtjük a bizonyítékokat, mielőtt elengedné a fizetést. Ha az idézetek mind azt mondják, hogy „jó minőség”, és semmi más, beszéljen velünk.
+Pepveri ez működik Kínában. Elválasztjuk a gyárakat a kereskedőktől, a szintet az alkatrészcsaládhoz igazítjuk, és összegyűjtjük a bizonyítékokat, mielőtt elengedné a fizetést. Ha az árajánlatok mind azt mondják, hogy „jó minőség”, és semmi más, beszéljen velünk.

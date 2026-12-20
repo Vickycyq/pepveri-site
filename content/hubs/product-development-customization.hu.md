@@ -1,9 +1,9 @@
 ---
-title: "Termék testreszabása"
+title: "Autóalkatrészek fejlesztése és testreszabása"
 layout: "hub"
 cat: "sourcing-considerations"
 accent: "Testreszabás"
-lead: "Saját márka, csomagolás és OEM fejlesztés: mi a reális az egyes rendelési méreteknél, és hol vannak a rejtett költségek."
+lead: "Autóalkatrészek fejlesztése és testreszabása Kínában: rajztól a mintáig, formák, prototípusok és gyártási ellenőrzések."
 url: "/hu/resources/sourcing-considerations/product-development-customization/"
 weight: 6
 ---

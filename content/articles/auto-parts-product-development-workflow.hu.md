@@ -1,7 +1,7 @@
 ---
-title: "Autóalkatrészek termékfejlesztése és testreszabása Kínából: Teljes munkafolyamat"
-description: "Vevői útmutató az egyedi autóalkatrészek fejlesztéséhez Kínában. Hét kapu a koncepciótól a gyártásig, DFM, minták, szerszámok, próbaüzemek, PPAP és a tervezés védelme."
-lead: "Vevői útmutató az egyedi autóalkatrészek fejlesztéséhez Kínában. Hét kapu a koncepciótól a gyártásig, DFM, minták, szerszámok, próbaüzemek, PPAP és a tervezés védelme."
+title: "Autóalkatrész-fejlesztés és testreszabás Kínában"
+description: "Egyedi autóalkatrészek fejlesztése Kínában: DFM, prototípus, PPAP és minőségi kapuk a rajztól a sorozatgyártásig, lépésről lépésre."
+lead: "Egyedi autóalkatrészek fejlesztése Kínában: DFM, prototípus, PPAP és minőségi kapuk a rajztól a sorozatgyártásig, lépésről lépésre."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Beszerzési szempontok"
@@ -36,15 +36,15 @@ Egy tuning márka vázlatot küldött egy kínai gyárnak, és egy napon belül 
 
 Kezelje az autóalkatrészek termékfejlesztését döntések láncolataként, ne teendőlistaként. Minden kapunak van egy szállítható és egy megy vagy nem megy válasz. Egy kapu átugrása ritkán takarít meg időt; a probléma egy drágább szakaszba kerül.
 
-| Порта | О quello che conosco | Саида типико | Запиш |
+|Kapu|Mi történik|Jellemző eredmény|Döntés|
 |---|---|---|---|
-| 1. Концепча | Valider le Marché et la Viabilité. | Риассанто делле Эсигенце | Est-ce que ça va faire ça? |
-| 2. Концессия и DFM | CAO, материалы, ревизия фабрики. | Дизайн мороженого и список материалов. | Пуой фарсела? |
-| 3. Выбеж тессуто | Оскорбить общество с помощью потенциала развития | Контрольная ткань, соглашение о неразглашении | Чего ты стоишь? |
-| 4. Прототипы Творзени | Форматирование, интеграция и функционирование | Прототип затвердзоны | Etait-ce jaki maz pomysł? |
-| 5. Феррамента | Тестирование строительства и архитектуры | Монтре д’Оро | Скажите, может, это шутка? |
-| 6. Пилотенаусфюрунг | Peu de wybiera sur una ligne réelle. | Информацию о пилотаже | Производство быстро для работы? |
-| 7. Продукция | PPAP, Befreiung, Beschleunigung | Пецци одобрили, Quadro de Mando. | Le plus proche du Lautstärke? |
+|1. Koncepció|Érvényesítse a piacot és megvalósíthatóságot|Követelmény rövid|érdemes elkészíteni?|
+|2. Tervezés és DFM|CAD, anyagok, gyártási áttekintés|Kimerevített rajz és darabjegyzék|Jól elkészíthető?|
+|3. Gyári kiválasztás|Keressen egy fejlesztő partner|Ellenőrzött gyár, NDA|Ki gyártja?|
+|4. Prototípuskészítés|Bizonyítsa alakját illeszkedését és működését|Jóváhagyott prototípus|Működik az ötlet?|
+|5. Szerszámozás|Készítsen és próbáljon ki gyártóeszközöket|Arany minta|Megismétlődhet a szerszám?|
+|6. Kísérleti futás|Kis tétel a valódi vonalon|Pilóta jelentés|Stabil a termelés?|
+|7. Termelés|PPAP, elengedés, felfutás|Jóváhagyott részek, pontozókártya|Mennyiségben szállítják?|
 
 Az alábbi időtartamok tervezési tartományok, nem ígéretek. Egy közepesen összetett rész gyakran négy-tizenkét hónapot vesz igénybe. Az egyszerű alkatrészek gyorsabban mozognak; a biztonsági alkatrészek és a szerszámigényes programok tovább tartanak. Használja a táblázatot térképként saját autóalkatrész-termékfejlesztési tervéhez, és állítson be valós dátumokat a rajzaihoz.
 
@@ -96,7 +96,7 @@ A CAD megosztása előtt írjon alá NDA-t. Használjon szakaszos közzétételt
 - Megosztják-e a DFM-et írásban megnevezett kockázatokkal?
 - Futtathatnak anyag- és funkcionális teszteket a helyszínen?
 - Ki írja alá a műszaki változtatásokat?
-- Mi a tapasztalatuk a te alkatrészkategóriáddal kapcsolatban?
+- Mi a tapasztalatuk az Ön alkatrészkategóriájával kapcsolatban?
 
 A [CNC beszerzési útmutató](https://pepveri.com/hu/resources/auto-parts-sourcing-basics/auto-parts-terms/cnc-machined-auto-parts-sourcing-china/) és a [Ningbo forma útmutató](https://pepveri.com/hu/resources/auto-parts-sourcing-basics/industrial-clusters-markets/ningbo-yuyao-mold-sourcing/) megmutatja, hogyan néz ki a szerszámozási képesség a gyakorlatban.
 
@@ -106,12 +106,12 @@ A prototípus egy kérdésre válaszol. A 3D-s nyomtatás bizonyíthatja a form�
 
 A kínai autóipar mintalétrát használ, utólagos munkára is érdemes kölcsönkérni.
 
-| Монтре | Хечо ком | o quello che ho provato |
+|Minta|Készült|Mit igazol|
 |---|---|---|
-| ООН Монте | Outils Rugueux или Лиза | Функции и конфигурация поездов. |
-| Монтер Б | Ferramenta lub process migliorato. | Его проект является базой, необходимой для лаборатории и творчества. |
-| Монтре С | Ферменты с интенсивным производством | Возможно, это будет повторяющееся повторение. |
-| Монтре Д | Линия производства в ритме | Процессы, процессы и подготовка к PPAP |
+|Egy minta|Durva vagy puha szerszámozás|Funkció és illeszkedés a járműhöz|
+|B minta|Továbbfejlesztett szerszámozás vagy folyamat|A design túléli a próbapadi és a tartóssági teszteket|
+|C minta|Gyártási szándékú szerszámok|A rész többszörösen rajzolható|
+|D minta|Gyártósor ütemben|Folyamat, kapacitás és PPAP készenlét|
 
 A sorrend számít. Először méret, majd funkció, majd folyamat, majd kapacitás. A középső szakaszok összenyomásával egy hét megtakarítása érdekében gyakran előfordul, hogy a termelésben megjelenik egy hiba.
 
@@ -127,7 +127,7 @@ A pilot egy kis tétel, gyakran ötven-kétszáz darab, amelyet a végső formá
 
 Mérjen meg öt dolgot a pilóta során: ciklusidőt, selejtezési arányt, méretstabilitást a futás során, összeszerelési illeszkedést és minden leállás okát. Egy vevő, aki kihagyta ezt a lépést, penészhibákat talált egy ötezer darabos megrendelésben. Az átdolgozás többe került, mint az eredeti eszköz, és hat héttel kitolták az indulást.
 
-Annak a szállítónak, aki szívesen fogad egy pilótát, általában van oka a magabiztosságra. Egy beszállító, aki egyenesen a tömeggyártásba akar ugrani, mond neked valamit.
+Annak a szállítónak, aki szívesen fogad egy pilótát, általában van oka a magabiztosságra. Egy beszállító, aki egyenesen a tömeggyártásba akar ugrani, mond Önnek valamit.
 
 ## 7. kapu: PPAP, sebességgel futás és elengedés
 
@@ -137,7 +137,7 @@ Nem kell mind a tizennyolc elemet megjegyeznie. Tudd, mit csinálnak. Tartalmazz
 
 Az ütemes futás a gyakorlati bizonyíték. A szállítónak a megadott sebességgel, a gyártóeszközön kell termelnie, a valós műszakban és a valós folyamatban. Az a növény, amelyik lassan tíz tökéletes darabot készít, még nem bizonyította, hogy gyorsan tízezret tud készíteni.
 
-Sok utángyártott alkatrész esetében elegendő egy első cikkvizsgálat és egy ellenőrzési terv. OE vagy biztonsági munkáknál a PPAP a kapu. Kérdezd meg, mire van szüksége a piacodnak ahelyett, hogy fizetnél a papírmunkáért, amelyet senki sem fog elolvasni. [Kapacitás-ellenőrzési útmutatónk](https://pepveri.com/hu/resources/sourcing-considerations/supplier-verification-factory-audit/factory-capacity-audit-auto-parts/) részletesen lefedi a díjszabással kapcsolatos kérdést.
+Sok utángyártott alkatrész esetében elegendő egy első cikkvizsgálat és egy ellenőrzési terv. OE vagy biztonsági munkáknál a PPAP a kapu. Kérdezze meg, mire van szüksége a piacodnak ahelyett, hogy fizetnél a papírmunkáért, amelyet senki sem fog elolvasni. [Kapacitás-ellenőrzési útmutatónk](https://pepveri.com/hu/resources/sourcing-considerations/supplier-verification-factory-audit/factory-capacity-audit-auto-parts/) részletesen lefedi a díjszabással kapcsolatos kérdést.
 
 ## Védje a szerszámot és a designt
 
@@ -155,13 +155,13 @@ Egy márka egyszer fizetett egy összetett szerszámért, és felfedezte, hogy a
 
 A költségek mérettől, összetettségtől és mennyiségtől függően változnak. Kezelje ezeket tervezési tartományokként.
 
-| Артиго | Ранго всказане | Etait-ce bist du? |
+|Tétel|Tájékoztató tartomány|Mitől változik|
 |---|---|---|
-| Прототипирование в 3D | 50 за 500 американских долларов | Таманьо, материал, акабадо. |
-| Прототип ЧПУ | 200 за 2 000 американских долларов | Материал, время, терпимость. |
-| мул сенсильо | От 1 000 до 3 000 американских долларов | Таманьо де Песа, Кавиор |
-| Комплессо Молде | 12 000 - 50 000 DOлларов США + | Cavidades, correderas, qualidade de aço. |
-| Пилот Здальнего Стерования | Зменное | Имя, тестиколи, конфигурация. |
+|3D nyomtatás prototípusa|$50–$500|Méret, anyag, kivitel|
+|CNC prototípus|$200–$2,000|Anyag, óra, tolerancia|
+|Egyszerű forma|$1,000–$3,000|Alkatrész méret, üregek|
+|Összetett penész|$12,000–$50,000+|Üregek, csúszdák, acélminőség|
+|Pilótafutás|változik|Mennyiség, tesztelés, beállítás|
 
 A nagyon alacsony árajánlat gyakran olcsóbb acélt és rövidebb szerszámélettartamot jelent. A meg nem határozott tesztkövetelmény az indítás után ellenőrzési hiányossá válik. Költözze be a fejlesztést, ne csak a darabárt.
 
@@ -178,8 +178,7 @@ Kövesse nyomon a hibákat, a visszaküldéseket, a selejteket és a javító in
 <details>
 <summary>Válasz</summary>
 
-Hét kapu: koncepció érvényesítése, tervezés és DFM, gyárválasztás, prototípus készítés, szerszámozás, kísérleti futás és tömeggyártás. Az időtartam tájékoztató jellegű, gyakran négy-tizenkét hónap egy közepesen összetett rész esetében. Minden kapunak bizonyítékot kell felmutatnia, mielőtt pénzt költ el a következőre.
-
+Hét kapu: koncepció validálása, tervezés és DFM, gyárválasztás, prototípus készítés, szerszámok, kísérleti futás és tömeggyártás. Az időtartamok tájékoztató jellegűek, gyakran négy-tizenkét hónap egy közepesen összetett rész esetében. Minden kapunak bizonyítékot kell szolgáltatnia, mielőtt pénzt költene a következőre.
 </details>
 
 **2. Mi az a DFM, és miért számít a szerszámozás előtt?**
@@ -187,8 +186,7 @@ Hét kapu: koncepció érvényesítése, tervezés és DFM, gyárválasztás, pr
 <details>
 <summary>Válasz</summary>
 
-A Design for Manufacturing a CAD gyár általi felülvizsgálata a forma kivágása előtt. Megjelöli a vékony falakat, a bemetszéseket, a szűk tűréseket és az éles sarkokat. A rajzolás szakaszában végzett változtatás ötven dollárba kerülhet; ugyanaz a változtatás az acél vágása után több ezerbe és hetekbe is kerülhet.
-
+A Design for Manufacturing a CAD gyár általi felülvizsgálata a forma vágása előtt. Megjelöli a vékony falakat, alámetszéseket, szűk tűréseket és éles sarkokat. A változtatás a rajz szakaszában ötven dollárba kerülhet; ugyanaz a változtatás az acél vágása után több ezer és hétbe is kerülhet.
 </details>
 
 **3. – Mi a különbség a prototípus és a pilótafutás között?**
@@ -196,8 +194,7 @@ A Design for Manufacturing a CAD gyár általi felülvizsgálata a forma kivág�
 <details>
 <summary>Válasz</summary>
 
-A prototípus egy kérdést bizonyít, például az alakot vagy az illeszkedést, gyakran 3D nyomtatással vagy CNC-vel. A próbaüzem a végső formát, az anyagot, a kezelőket és a vonalat használja az ismételhető gyártás bizonyítására. A nyomtatott prototípus nem tudja bizonyítani, hogyan fog viselkedni egy fröccsöntött alkatrész.
-
+A prototípus egy kérdést bizonyít, például az alakot vagy az illeszkedést, gyakran 3D nyomtatással vagy CNC-vel. A kísérleti futtatás a végső formát, az anyagot, a kezelőket és a vonalat használja az ismételhető gyártás bizonyítására. A nyomtatott prototípus nem tudja igazolni, hogyan fog viselkedni egy fröccsöntött alkatrész.
 </details>
 
 **4. Mi az A, B, C és D minták az autóalkatrészek fejlesztésében?**
@@ -205,8 +202,7 @@ A prototípus egy kérdést bizonyít, például az alakot vagy az illeszkedést
 <details>
 <summary>Válasz</summary>
 
-Mintaellenőrző funkció és illeszkedés. B minták igazolják a tervezést egy padon vagy próbapadon. A C minták gyártási célú szerszámozásból származnak. A D minták gyártási sebességgel készülnek, és támogatják a PPAP-t. A sorozat a tervezési bizonyítástól a folyamatbizonyítás felé halad.
-
+A minták ellenőrzik a funkciót és az illeszkedést. A B minták egy padon vagy tesztberendezésen érvényesítik a tervet. A C minták gyártási célú szerszámokból származnak. A D minták gyártási sebességgel készülnek, és támogatják a PPAP-t. A sorozat a tervezési igazolástól a folyamatellenőrzésig terjed.
 </details>
 
 **5. Mi a T0 és a T1 a penészfejlesztésben?**
@@ -214,8 +210,7 @@ Mintaellenőrző funkció és illeszkedés. B minták igazolják a tervezést eg
 <details>
 <summary>Válasz</summary>
 
-A T0 egy új eszköz első próbálkozása. T1 az első korrigált minta a változtatások után. Az alkatrész elfogadása előtt több próbára lehet szükség. A végleges jóváhagyott egység lesz az aranyminta, amelyet a későbbi gyártás megítélésére használnak.
-
+A T0 az első próba egy új szerszámból. A T1 az első javított minta a változtatások után. Több próbára lehet szükség, mielőtt egy alkatrészt elfogadnának. A végleges jóváhagyott egység lesz az aranyminta, amelyet a későbbi gyártás megítélésére használnak.
 </details>
 
 **6. Kell PPAP az utángyártott autóalkatrészekhez?**
@@ -223,8 +218,7 @@ A T0 egy új eszköz első próbálkozása. T1 az első korrigált minta a vált
 <details>
 <summary>Válasz</summary>
 
-OE vagy biztonsági program esetén igen. Sok utángyártott alkatrész esetében elegendő lehet egy első cikkvizsgálat és egy ellenőrzési terv. Inkább kérdezze meg, hogy piaca és ügyfele mire van szüksége, ahelyett, hogy olyan dokumentumokért fizessen, amelyeket senki sem olvas el.
-
+OE vagy biztonsági program esetén igen. Sok utángyártott alkatrész esetében elegendő lehet egy első cikkvizsgálat és egy ellenőrzési terv. Kérdezze meg, mit kér a piaca és az ügyfele, ahelyett, hogy olyan dokumentumokért fizessen, amelyeket senki sem olvas.
 </details>
 
 **7. Hogyan védhetem meg a tervezésemet és a szerszámomat Kínában?**
@@ -232,8 +226,7 @@ OE vagy biztonsági program esetén igen. Sok utángyártott alkatrész esetébe
 <details>
 <summary>Válasz</summary>
 
-A CAD megosztása előtt írjon alá egy NDA-t, tegye közzé szakaszosan, és írja be, hogy kié a rajzok, CAD, formák és fejlesztések. Jelölje meg az eszközt, jegyezze fel a helyét és az üregek számát, és kérjen írásbeli jóváhagyást, mielőtt elmozdul vagy másol.
-
+A CAD megosztása előtt írjon alá egy NDA-t, tegye közzé szakaszosan, és adja meg írásban, hogy ki a tulajdonosa a rajzoknak, a CAD-nek, a formáknak és a fejlesztéseknek. Jelölje meg az eszközt, rögzítse a helyét és az üregek számát, és írásbeli jóváhagyást igényel, mielőtt elköltözne vagy másolna.
 </details>
 
 **8. Mennyibe kerül az egyedi autóalkatrészek fejlesztése?**
@@ -241,8 +234,7 @@ A CAD megosztása előtt írjon alá egy NDA-t, tegye közzé szakaszosan, és �
 <details>
 <summary>Válasz</summary>
 
-A költségek nagyon eltérőek. Az egyszerű prototípusok ötven dollár körül indulhatnak; A szerszámok mérettől, összetettségtől és üregektől függően néhány ezertől tízezerig terjednek. Az alacsony formára vonatkozó ajánlat gyakran olcsóbb acélt és rövidebb szerszámélettartamot jelent. Kezelje a számokat tervezési tartományként.
-
+A költségek nagyon eltérőek. Az egyszerű prototípusok körülbelül ötven dollártól kezdődnek; a szerszámok méretétől, összetettségétől és üregeitől függően néhány ezertől tízezerig terjednek. Az alacsony formára vonatkozó ajánlat gyakran olcsóbb acélt és rövidebb szerszámélettartamot jelent. A számadatokat tervezési tartományként kezelje.
 </details>
 
 **9. Mit kell ellenőriznem a gyártás megkezdése után?**
@@ -250,8 +242,7 @@ A költségek nagyon eltérőek. Az egyszerű prototípusok ötven dollár kör�
 <details>
 <summary>Válasz</summary>
 
-Rögzítse a jóváhagyott rajzot és anyagjegyzéket a revíziószámokkal. Az anyagon, alkatrészen, alvállalkozón, gyáron, szerszámon, folyamaton vagy csomagoláson végrehajtott bármilyen változtatás előtt kérjen értesítést és jóváhagyást. Kövesse nyomon a hibákat, a visszaküldéseket, a selejteket és a javító intézkedéseket az eredeti jóváhagyással szemben.
-
+Rögzítse a jóváhagyott rajzot és a BOM-ot a felülvizsgálati számokkal. Kérjen értesítést és jóváhagyást az anyag, alkatrész, alvállalkozó, gyár, szerszám, folyamat vagy csomagolás megváltoztatása előtt. Kövesse nyomon a hibákat, a visszaküldéseket, a selejteket és a javító intézkedéseket az eredeti jóváhagyással szemben.
 </details>
 
 ## Kapcsolódó források

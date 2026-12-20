@@ -1,7 +1,7 @@
 ---
-title: "Kínai autóalkatrészek ipari klaszterei: Ahol a vevők valóban származnak"
-description: "Térkép Kína autóalkatrész-ipari klasztereit. Hasonlítsa össze Guangzhou, Ningbo, Taizhou és Chongqing termék, MOQ és ár szerint. Forrás okosabb."
-lead: "Térkép Kína autóalkatrész-ipari klasztereit. Hasonlítsa össze Guangzhou, Ningbo, Taizhou és Chongqing termék, MOQ és ár szerint. Forrás okosabb."
+title: "Kínai autóalkatrész-ipari klaszterek"
+description: "Kína autóalkatrész-ipari klaszterei: Guangdong, Zhejiang, Jiangsu és Sichuan – hol érdemes beszállítót keresni alkatrésztípusonként?"
+lead: "Kína autóalkatrész-ipari klaszterei: Guangdong, Zhejiang, Jiangsu és Sichuan – hol érdemes beszállítót keresni alkatrésztípusonként?"
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Kínai autóalkatrészek beszerzésének alapjai"
@@ -40,9 +40,9 @@ A klaszter nem kereskedelmi kiállítás. Az egyik kerület a házat készíti, 
 
 Kép Yuyao, Zhejiang. Sétáljon egyetlen utcát, és bélyegzőüzletek, öntőformakészítők, műanyag osztályozók és doboznyomtatók mellett halad el. Mindegyik az autókereskedelmet szolgálja. Mindegyikük ismeri egymást.
 
-Tegyük fel, hogy 500 alumínium radiátortartóra van szüksége. Öt üzletet kérdezel ugyanabban a háztömbben. Két idézet készletrajzokból. Három új forma kivágását ajánlja fel. Összehasonlítod a helyszínen. Válassz egyet. Fizetsz előleget. Kilenc napon belül visszajön mintát venni.
+Tegyük fel, hogy 500 alumínium radiátortartóra van szüksége. Öt üzletet kérdezel ugyanabban a háztömbben. Két árajánlat készletrajzokból. Három új forma kivágását ajánlja fel. Összehasonlítod a helyszínen. Válassz egyet. Fizetsz előleget. Kilenc napon belül visszajön mintát venni.
 
-Az a vevő, aki otthonról vásárol, ezt nem teheti meg. E-mailt küld. Ő vár. Kap egy idézetet egy közvetítőtől, aki szintén várt. Mire mintát tart, eltelt három hét.
+Az a vevő, aki otthonról vásárol, ezt nem teheti meg. E-mailt küld. Ő vár. Kap egy árajánlatot egy közvetítőtől, aki szintén várt. Mire mintát tart, eltelt három hét.
 
 **Miért fontos ez Önnek:** a fürt tömöríti az időt. A gyorsabb minták gyorsabb döntéseket jelentenek. A gyorsabb döntések azt jelentik, hogy egy új termékkel legyőzi a versenytársakat.
 
@@ -52,7 +52,7 @@ Az emberek az olcsó munkaerőt okolják az alacsony árakért. Ez csak egy rés
 
 Ha a beszállítója acélt vásárol egy két kilométerre lévő malomból, kevesebb fuvardíjat fizet. Amikor krómozási munkára van szüksége, lehajtja az úton. Amikor egy forma eltörik, még aznap délután jön a formakészítő. Ezek egyike sem jelenik meg a számlán. Mindez megjelenik az árában.
 
-Valós forgatókönyv: egy texasi forgalmazónak 2000 fékbetétre volt szüksége egy Toyota Hiluxhoz. Három szállítót idézett. Egy egy tengerparti kereskedővárosban, kettő pedig egy súrlódóanyag-klaszterben. A fürt árajánlatok 18%-kal alacsonyabbak voltak ugyanazon a minőségen és a dobozon. A különbség a logisztika és a közvetítők voltak.
+Valós forgatókönyv: egy texasi forgalmazónak 2000 fékbetétre volt szüksége egy Toyota Hiluxhoz. Három szállítót árajánlatt. Egy egy tengerparti kereskedővárosban, kettő pedig egy súrlódóanyag-klaszterben. A fürt árajánlatok 18%-kal alacsonyabbak voltak ugyanazon a minőségen és a dobozon. A különbség a logisztika és a közvetítők voltak.
 
 **Takeaway:** azért fizetsz kevesebbet, mert rövid a lánc, nem azért, mert a dolgozó kevesebbet keres.
 
@@ -66,7 +66,7 @@ Kantonban indul a legtöbb vásárló. Hangos, zsúfolt és rendkívül hatékon
 
 A Guangzhou északi kerületei körüli nagykereskedelmi területek híresek az importőrök körében. Egész épületeket szentelnek a testrészeknek. Más épületek a világításra vagy a belső díszítésre összpontosítanak. emeletről emeletre sétálsz. Kezével hasonlítja össze az árakat.
 
-Egy dubai vásárló mesélt nekünk egy történetet, ami ismerősen cseng majd. 3000 fényszóróra volt szüksége egy flottaszerződéshez. Egy reggelt egyetlen épületben töltött. Tizenegy idézetet gyűjtött össze. Ebédre három gyárból álló listája volt. Vacsorára minták voltak az asztalon. Elmondta, hogy ugyanaz a munka hat hétig tartott odahaza.
+Egy dubai vásárló mesélt nekünk egy történetet, ami ismerősen cseng majd. 3000 fényszóróra volt szüksége egy flottaszerződéshez. Egy reggelt egyetlen épületben töltött. Tizenegy árajánlatot gyűjtött össze. Ebédre három gyárból álló listája volt. Vacsorára minták voltak az asztalon. Elmondta, hogy ugyanaz a munka hat hétig tartott odahaza.
 
 - Legjobb: karosszériaelemek, világítás, belső kárpitozás, gyorsan mozgó kopóalkatrészek
 - Tipikus MOQ: 50–300 darab SKU-nként a piaci standokon
@@ -144,19 +144,19 @@ Tegyük fel, hogy egy kamionflottát szállít Afrikában. Fékdobokra és felf�
 - Árszint: alacsony
 - Vevő típusa: flottaszállítók, állami pályázati vállalkozók
 
-## Kínai autóalkatrész-klaszterek összehasonlítása: melyik illik hozzád
+## Kínai autóalkatrész-klaszterek összehasonlítása: melyik illik Önhöz
 
 Használja a táblázatot első szűrőként. Ez egy térkép, nem egy rangsor. A Kínában található autóalkatrész-gyártó központok termékenként, méretenként és kiviteli útvonalonként különböznek.
 
-| Fürt | Alaptermékek | Tipikus MOQ | Árszint | Legjobb vásárló | Fő exportpiac |
+|Klaszter|Alaptermékek|Jellemző MOQ|Árszint|Legjobb vásárló|Fő exportpiac|
 |---|---|---|---|---|---|
-| Guangzhou | Karosszéria, világítás, kárpitok, kopó alkatrészek | 50-300 db | Közép-alacsony | Nagykereskedők, flották | Közel-Kelet, Afrika |
-| Foshan | Szénszálas, ötvözet, egyedi alkatrészek | 200-1000 db | Középmagas | Márkák, teljesítmény | USA, Európa |
-| Dongguan | Precíziós alkatrészek, formák, EV alkatrészek | 300+ db | Középső | Saját márka | Globális |
-| Ningbo / Yuyao | Formázás, sajtolás, kötőelemek | 1000+ db | Középső | OEM beszállítók | Európa, USA |
-| Taizhou | Motorok, sebességváltók, motorkerékpárok | 100-500 egység | Alacsony-közép | Összeszerelők | Latin-Amerika, Ázsia |
-| Chongqing | OEM minőségű, alváz, kínai márkák | 200-1000 db | Középső | Forgalmazók | Közel-Kelet, Európa |
-| Hebei / Shandong | Nagy teherbírású, kovácsolt, fékezett | 500+ db | Alacsony | Flotta beszállítók | Afrika, Közel-Kelet |
+|Kanton|Karosszéria, világítás, kárpitok, kopó alkatrészek|50-300 db|Közép-alacsony|Nagykereskedők, flották|Közel-Kelet, Afrika|
+|Foshan|Szénszálas, ötvözet, egyedi alkatrészek|200-1000 db|Középmagas|Márkák, teljesítmény|USA, Európa|
+|Dongguan|Precíziós alkatrészek, formák, EV alkatrészek|300+ db|Közepes|Saját márka|Globális|
+|Ningbo / Yuyao|Formázás, sajtolás, kötőelemek|1000+ db|Közepes|OEM beszállítók|Európa, USA|
+|Taizhou|Motorok, sebességváltók, motorkerékpárok|100-500 egység|Alacsony-közép|Összeszerelők|Latin-Amerika, Ázsia|
+|Chongqing|OEM minőségű, alváz, kínai márkák|200-1000 db|Közepes|Forgalmazók|Közel-Kelet, Európa|
+|Hebei / Shandong|Nagy teherbírású, kovácsolt, fékezett|500+ db|Alacsony|Flotta beszállítók|Afrika, Közel-Kelet|
 
 ### Illessze a klasztert a termékéhez
 
@@ -174,12 +174,12 @@ Itt van egy rossz meccs, amit gyakran látunk. Egy vevő 50 db szénszálas tük
 
 A MOQ nem szám. Ez egy tárgyalás. A piaci standok kis megrendeléseket fogadnak el, mert összesített keresletet. A gyáraknak mennyiségre van szükségük ahhoz, hogy igazolják a termelést.
 
-| Rendelési méret | Legjobb csatorna | Miért |
+|Rendelési méret|Legjobb csatorna|Miért|
 |---|---|---|
-| 100 db alatt | Guangzhou piaci bódé | Számos márkánál tartanak készletet |
-| 100-500 db | Kereskedelmi cég egy klaszteren belül | Konszolidálják a kis üzemeket |
-| 500-2000 db | Közvetlen gyár, parti klaszter | Gyári árat kapsz |
-| 2000+ db | Közvetlen gyár, bármilyen klaszter | Megbeszélheti a szerszámokat és a feltételeket |
+|100 db alatt|Guangzhou piaci bódé|Számos márkánál tartanak készletet|
+|100-500 db|Kereskedelmi cég egy klaszteren belül|Konszolidálják a kis üzemeket|
+|500-2000 db|Közvetlen gyár, parti klaszter|Gyári árat kapsz|
+|2000+ db|Közvetlen gyár, bármilyen klaszter|Megbeszélheti a szerszámokat és a feltételeket|
 
 Egy egyszerű szabály: mozogjon balról jobbra a hangerő növekedésével. Ne kényszerítse a gyárat 50 darabos rendelés felvételére. Ne vásároljon folyamatosan egy bódéból, ha havi 3000 egységet költöztet.
 
@@ -231,7 +231,7 @@ Egy vevő hét zhejiangi beszállítótól vásárolt hét szállítmányozón k
 
 ### 1. hiba: Minden klasztert ugyanúgy kezel
 
-Minden régiónak megvan a maga személyisége. Guangzhou gyorsan mozog és készleteket tart. Ningbo öntőformákat és hosszú futásokat tervez. Taizhou motorokat épít. Hebei acélt kovácsol. Ha mindegyikre alkalmaz egy játékkönyvet, rossz idézetet kap.
+Minden régiónak megvan a maga személyisége. Guangzhou gyorsan mozog és készleteket tart. Ningbo öntőformákat és hosszú futásokat tervez. Taizhou motorokat épít. Hebei acélt kovácsol. Ha mindegyikre alkalmaz egy játékkönyvet, rossz árajánlatot kap.
 
 Egy vásárló 50 egyedi műanyag alkatrészt kért egy ningbói szerszámüzlettől. Az üzlet több ezer dollár szerszámdíjat számolt fel. A vevő azt hitte, hogy átverték. Nem volt az. A bolt gyártási formára árazott, nem raktári cikkre. 50 darabhoz egy piaci bódé volt a megfelelő választás.
 
@@ -247,7 +247,7 @@ A különbséget részletesen elmagyarázzuk [kínai autóalkatrészek minőség
 
 ### 3. hiba: A második szállító kihagyása
 
-Egy árajánlat nem ár. Ez egy találgatás. Két idézet tartományt ad. Három idézet ad piacot.
+Egy árajánlat nem ár. Ez egy találgatás. Két árajánlat tartományt ad. Három árajánlat ad piacot.
 
 Mindig tartson egy tartalék szállítót ugyanabban a fürtben. Ha az első választása kihagy egy szállítmányt, napokon belül válthat. Ha a biztonsági másolat egy másik országban van, nem teheti meg.
 

@@ -105,7 +105,10 @@ summaryLength = 30
   languageName = "Magyar"
   languageCode = "hu-HU"
   weight = 9
-  title = "Pepveri Autóalkatrészek | B2B beszállító Kínából"
+  title = "Kínai autóalkatrész-beszállító | Pepveri"
+
+[languages.hu.params]
+  description = "Kínai autóalkatrész-beszállító importőröknek: OE-referenciák, minőségellenőrzés és konszolidált szállítás ellenőrzött gyárakból."
 
 [languages.th]
   languageName = "ไทย"

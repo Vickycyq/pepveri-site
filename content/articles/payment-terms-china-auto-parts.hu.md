@@ -1,7 +1,7 @@
 ---
-title: "Fizetési feltételek kínai autóalkatrész-rendelésekre: T/T, L/C, Letéti és kereskedelmi kockázatok"
-description: "T/T, L/C vagy letéti szerződés a kínai autóalkatrész-rendelésekhez? Hasonlítsa össze a költségeket, a sebességet és a vásárlók védelmét, és tanulja meg, hogyan kerülheti el a fizetési csalásokat és a BEC-t."
-lead: "T/T, L/C vagy letéti szerződés a kínai autóalkatrész-rendelésekhez? Hasonlítsa össze a költségeket, a sebességet és a vásárlók védelmét, és tanulja meg, hogyan kerülheti el a fizetési csalásokat és a BEC-t."
+title: "Fizetési feltételek kínai autóalkatrész-rendelésekhez"
+description: "Fizetési feltételek kínai autóalkatrész-rendelésekhez: T/T, L/C, letéti számla és 30/40/30 – hogyan védje a pénzét?"
+lead: "Fizetési feltételek kínai autóalkatrész-rendelésekhez: T/T, L/C, letéti számla és 30/40/30 – hogyan védje a pénzét?"
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Beszerzési szempontok"
@@ -56,12 +56,12 @@ Ezért fontosabb a szerkezet, mint a címke. A gondosan előkészített huzal mi
 
 A legtöbb kínai autóalkatrész-rendelés a négy módszer valamelyikét alkalmazza. Hasonlítsa össze őket azzal, ami valójában érdekel.
 
-| Метода | Опека над набытием | Витесс | Охрона для поруванья | Основная функциональная возможность для |
+|módszer|Költség a vevő számára|Sebesség|Vevővédelem|A legjobban működik|
 |---|---|---|---|---|
-| Таппо Т/Т | 20 долларов за 50 других дивизий | 1 до 3 Дюре | Нингуно открыт | Plusz comme deux petits enfants et jeunes |
-| Аккредитив на вид | 0,5 de 3% Więcej Тариф от 500 до 1 500 долларов | 5 за 10 дней | Forte se i dokumentum Erano Corretti | Преццо до 50 000 долларов |
-| Uwaga wszystkie garanzia lub wszystkie garanzia komercyjne | 2-3%, полностью или частично на Веркауфере | Комфортные конфигурации | Regras da plataforma, Джанела де Рекуперасан Курта | Erste Schritte et Vorführungen. |
-| Скуола Д/П | Banküberweisungen mit hohem Frachtrisiko | Зменяй сень | Moderato, die Bienes können auch Varados sein | Это стабилизированное действие |
+|T/T átutalás|20-50 dollár plusz devizaárrés|1-3 nap|Nincs beépítve|A legtöbb kis és közepes rendelés|
+|L/C láthatóra|0,5–3% plusz 500–1500 USD díjak|5-10 nap|Erős, ha a dokumentumok helyesek|Körülbelül 50 000 dollár feletti rendelés|
+|Letéti számla vagy Trade Assurance|2-3%, általában az eladó fizeti|Azonnali beállítás|Platformszabályok, rövid követelési időszak|Első rendelések és minták|
+|D/P inkasszó|Banki díjak plusz rakománykockázat|Változó|Mérsékelt, az áruk elakadhatnak|Csak kialakult kapcsolatok|
 
 A fizetés védelme nem egyenlő a termék minőségével. Az akkreditív akkor fizet, ha a dokumentumok megegyeznek. A letéti szolgáltatás a platformszabályokat követi. Egyik sem bizonyítja, hogy az alkatrész illik az autójához. [Tömeges rendelés-ellenőrzési útmutatónk](https://pepveri.com/hu/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) lefedi a minőséget védő ellenőrzéseket.
 
@@ -91,13 +91,13 @@ A kínai kereskedelem standard szerkezete 30% letét és 70% szállítás előtt
 
 Ez a szerkezet még mindig problémát okoz. Ha a 70% még azelőtt esedékes, hogy bármit is megvizsgált volna, akkor ígéretet fizet. A 30/40/30 szerkezet javítja.
 
-| Струтура | Анзалунг | Паго Медио | финальная страница | Апаланкаменто-дю-Компрадор |
+|Szerkezet|Előleg|Köztes fizetés|Végső fizetés|Vevői alkupozíció|
 |---|---|---|---|---|
-| 100% с аделантадо | 100% | Нингуно | Нингуно | Нингуно |
-| 50/50 | 50% | Нингуно | 50% Антес делают envio | молто бассо |
-| Падрао 30/70 | 30% | Нингуно | 70% дель'аванти дель'инвио | Модере |
-| 30/70 контроля Б/Л | 30% | Нингуно | 70% на эйншиффунгоскопии | Мельхор |
-| Контроль 30/40/30 | 30% | 40% Лаут Контролла | 30% возврат коштува | Альтернативный вариант |
+|100% előre|100%|Nincs|Nincs|Nincs|
+|50/50|50%|Nincs|50% szállítás előtt|Nagyon alacsony|
+|30/70 szabvány|30%|Nincs|70% szállítás előtt|Mérsékelt|
+|30/70 fuvarlevél ellenében|30%|Nincs|70% a fuvarlevél másolatára|Jobb|
+|30/40/30 ellenőrzött|30%|40% ellenőrzés után|30% szállítás előtt|Magas|
 
 Középfizetés előtt kérjen betekintési jogot. Egy harmadik féltől származó csekk a gyártás 50–80%-ánál néhány száz dollárba kerül, és még a többi elvégzése előtt anyagcsere érhető el. [Eszközökkel foglalkozó cikkünk](https://pepveri.com/hu/resources/sourcing-considerations/product-development-customization/auto-parts-tooling-mold-making-china/) ugyanezt a lépcsőzetes logikát alkalmazza a penészes fizetéseknél.
 
@@ -172,14 +172,14 @@ Az a beszállító, aki arra kér, hogy fizessen egy hongkongi leányvállalatot
 
 Párosítsa a módszert a megrendelés nagyságával és a kapcsolat stádiumával. Nincs állandó legjobb választás.
 
-| Ситуация | Метода Эмпфолен | Разао |
+|Helyzet|Ajánlott módszer|Indoklás|
 |---|---|---|
-| Prezzo до 5 000 американских долларов. | Гарантийное обслуживание или тарифы | Direitos de disputa, длительная экспозиция |
-| Primeiro pedido, 5 000 цена és 20 000 dol. | Фидейкомизо 30/40/30 Т/Т | Schutz gegen Байшас-Тарифе |
-| Powtőrzenie pedo, tamanho médio | Контракопия 30/70 Т/Т Б/Л | Barato et viavel с зауфанием. |
-| Плюс 50 000 долларов США | Аккредитив на вид | Банковская дисциплина, оправданная комиссией |
-| Neuer Prüfer, Dokumente konnten klargestellt werden | Гарантия и пауза | Es darf keine Verbindung hergestellt werden |
-| Что импортировать с измененной банковской картой | Espérer et passer à chamar | Überprüfen Sie meurt avant la Zahlung |
+|5000 dollár alatti minták|Letéti számla vagy kártya|Vitajogok, kis kitettség|
+|Első rendelés 5000-20 000 dollár|Letéti vagy 30/40/30 T/T|Védelem alacsony díjakkal|
+|Ismételje meg a rendelést, közepes méretben|30/70 T/T B/L másolat ellen|Olcsó és megbízhatóan működőképes|
+|Rendeljen 50 000 dollár felett|L/C láthatóra|A banki fegyelem indokolja a díjakat|
+|Új szállító, tisztázatlan dokumentumok|Letéti számla vagy szüneteltetés|Ne utaljon bizonytalanságba|
+|Bármilyenott bankszámla|Tartsa vissza és hívja vissza|Bármely fizetés előtt|
 
 A tipikus vegyes autóalkatrész-rendelésnél egy jól felépített T/T, ellenőrzési joggal a praktikus egyensúly. Az olcsó módszerekhez erős szerkezetre van szükség. Drága módszerekkel olyan védelmet vásárolnak, amely csak akkor működik, ha megfelelő a papírmunka.
 
@@ -188,64 +188,55 @@ A tipikus vegyes autóalkatrész-rendelésnél egy jól felépített T/T, ellen�
 <details>
 <summary><strong>1. Melyek a kínai autóalkatrész-rendelések szokásos fizetési feltételei?</strong></summary>
 
-Az általános alapértelmezett 30%-os letét 70%-kal a szállítás előtt. Egy biztonságosabb változat a 30/40/30: letét, fizetés ellenőrzés után, majd a végső egyenleg szállítás előtt. Soha ne fizessen 100%-ot előre az első rendelésnél.
-
+A 30%-os letét 70%-kal a szállítás előtt az általános alapértelmezett. Egy biztonságosabb változat a 30/40/30: letét, fizetés ellenőrzés után, majd a végső egyenleg a szállítás előtt. Soha ne fizessen 100%-ot előre az első rendelésnél.
 </details>
 
 <details>
 <summary><strong>2. Biztonságos a T/T, ha fizetni kell egy kínai szállítónak?</strong></summary>
 
-Maga a T/T megbízható; a szerkezet a kockázat. Egy vezetéket nem lehet könnyen előhívni. Védje meg magát szakaszos kifizetésekkel, ellenőrzési mérföldkővel és ellenőrzött banki adatokkal, ahelyett, hogy egyedül a módszerre hagyatkozna.
-
+A T/T maga megbízható; a szerkezet a kockázat. Egy átutalást nem lehet könnyen visszahívni. Védje magát szakaszos kifizetésekkel, ellenőrzési mérföldkővel és ellenőrzött banki adatokkal, ahelyett, hogy egyedül a módszerre hagyatkozna.
 </details>
 
 <details>
 <summary><strong>3. Mikor használjak akkreditívet?</strong></summary>
 
-Nagy megrendelések esetén, általában 50 000 USD felett, vagy ha még nem bízik a szállítóban. Az L/C költsége nagyjából 0,5–3%, plusz banki díjak. A megfelelő dokumentumok ellenében fizet, nem a jó minőség ellen.
-
+Nagy megrendelések esetén, jellemzően 50 000 dollár felett, vagy ha még nem bízik a beszállítóban. Az L/C ára nagyjából 0,5-3% plusz banki díjak. A megfelelő dokumentumok ellenében fizet, nem a jó minőségért.
 </details>
 
 <details>
 <summary><strong>4. Mi az a Trade Assurance, és mire nem terjed ki?</strong></summary>
 
-Ez az Alibaba letéti szolgáltatása. Lefedi a megállapodás szerinti specifikáció alatti minőséget, a késedelmes szállítást és a platformmegrendeléseknél elkövetett fizetési csalásokat. Nem terjed ki a szubjektív minőségre, a vámkésésekre vagy a platformon kívüli fizetésekre, és az igényeket körülbelül 30 napon belül kell benyújtani.
-
+Ez az Alibaba letéti szolgáltatása. A megállapodás szerinti specifikáció alatti minőséget, a késedelmes szállítást és a platformmegrendelések fizetési csalását fedi le. Nem terjed ki a szubjektív minőségre, a vámok késéseire vagy a platformon kívüli fizetésekre, és a követeléseket körülbelül 30 napon belül kell benyújtani.
 </details>
 
 <details>
 <summary><strong>5. Miért érkezett meg röviden a banki átutalásom?</strong></summary>
 
-A SWIFT-vezetékek közvetítő bankokon keresztül haladhatnak át, amelyek mindegyike díjat von le, gyakran 15 és 50 dollár között. Kérdezd meg, hogy az átutalás OUR, BEN vagy SHA, mert ez dönti el, hogy ki viseli ezeket a levonásokat.
-
+A SWIFT-vezetékek áthaladhatnak közvetítő bankokon, amelyek mindegyike díjat von le, gyakran 15 és 50 dollár között. Kérdezze meg, hogy az átutalás OUR, BEN vagy SHA-e, mert ez dönti el, hogy ki viseli ezeket a levonásokat.
 </details>
 
 <details>
 <summary><strong>6. Mi a teendő, ha egy szállító e-mailben új banki adatokat küld?</strong></summary>
 
-Kezelje csalásként az ellenőrzésig. Hívja a szállítót a szerződésből vagy egy korábbi számlából már megadott telefonszámon. Soha ne használjon számot az e-mailben, és soha ne hagyja jóvá a változtatást kizárólag az e-mailben.
-
+Mindig, amíg meg nem igazolják, kezelje csalásként. Hívja a szállítót a szerződésben vagy egy korábbi számlán szereplő telefonszámon. Soha ne használjon számot az e-mailben, és soha ne hagyja jóvá a változtatást kizárólag e-mailben.
 </details>
 
 <details>
 <summary><strong>7. Western Unionnal vagy kriptovalutával fizessek?</strong></summary>
 
-Nem. Ezek nem nyújtanak védelmet a vásárlóknak, és gyakoriak a csalási esetekben. Egy 2025-ös ügyben 78 000 dollárt veszítettek a Western Union kifizetései olyan motorkerékpárokért, amelyek meg sem érkeztek. A kriptográfia szintén nem törvényes elszámolási útvonal Kínában.
-
+Nem. Ezek nem nyújtanak védelmet a vásárlóknak, és gyakoriak a csalási ügyekben. Egy 2025-ös eset 78 000 dollárt veszített a Western Union kifizetése miatt olyan motorkerékpárokért, amelyek meg sem érkeztek. A kriptográfia szintén nem törvényes elszámolási út Kínában.
 </details>
 
 <details>
 <summary><strong>8. Kinek kell fizetnie a banki díjakat egy T/T?</strong></summary>
 
-Általában a vevő fizeti a saját bankja költségeit, a kedvezményezett pedig a saját költségeit. Ezt az elrendezést SHA-nak hívják, és ez az általános alapértelmezett. Tisztázza a szerződésben, hogy a szállító ne tartson igényt rövid fizetésre.
-
+Általában a vevő fizeti a saját bankjának költségeit, a kedvezményezett pedig az övét. Ezt a megállapodást SHA-nak hívják, és ez az általános alapértelmezett. Pontosítsa ezt a szerződésben, hogy a szállító ne tartson igényt rövid fizetésre.
 </details>
 
 <details>
 <summary><strong>9. Hogyan tehetem végrehajthatóvá a fizetési feltételt?</strong></summary>
 
-Írja be a proforma számlába a pontos szerkezetet: letét, mérföldkő minden egyenlegnél, a kedvezményezett neve, amely megegyezik a vállalkozói engedéllyel, és az átutalási jegyzetben a PI szám. Kösse a végső kifizetést egy ellenőrzéshez vagy egy fuvarlevél másolathoz.
-
+Írja be a proforma számlába a pontos szerkezetet: letét, mérföldkő minden egyenlegnél, a kedvezményezett neve megegyezik a vállalkozási engedéllyel, és az átutalási jegyzetben a PI-számot. Kössétek át a végső kifizetést ellenőrzéshez vagy fuvarlevél másolathoz.
 </details>
 
 ## Kapcsolódó források

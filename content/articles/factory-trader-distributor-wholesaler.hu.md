@@ -1,7 +1,7 @@
 ---
-title: "Kínai autóalkatrészek: gyári, kereskedői, forgalmazói és nagykereskedői különbségek"
-description: "Gyár, kereskedelmi cég, forgalmazó vagy nagykereskedő? Négy beszállítótípus valós költségpéldákkal, a 30 darabos rendelési valósággal és egy mátrixszal a megfelelő kiválasztásához."
-lead: "Gyár, kereskedelmi cég, forgalmazó vagy nagykereskedő? Négy beszállítótípus valós költségpéldákkal, a 30 darabos rendelési valósággal és egy mátrixszal a megfelelő kiválasztásához."
+title: "Gyár, kereskedő vagy nagykereskedő?"
+description: "Autóalkatrész-beszállítók típusai Kínában: gyár, kereskedelmi cég, raktározó nagykereskedő és beszerzési ügynök – előnyök és korlátok."
+lead: "Autóalkatrész-beszállítók típusai Kínában: gyár, kereskedelmi cég, raktározó nagykereskedő és beszerzési ügynök – előnyök és korlátok."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Kínai autóalkatrészek beszerzésének alapjai"
@@ -38,12 +38,12 @@ A legtöbb útmutató a gyárakat és a kereskedelmi vállalatokat tárgyalja. A
 
 ### Az egyes szerepek meghatározása
 
-| Типо | О, это вопрос | Форза | Огранич |
+|Írja be|Mit csinál|Erő|Korlát|
 |---|---|---|---|
-| Фабрика | Fabbrica pezzi nella sua fabbrica popria | Moins cher unitaire en volumin, контроль техники, собственная марка | Höchste Mindestbestellmenge (Mindestbestellmenge) pour l'automne, celui qui meurt de l'automne est |
-| Вербунг импрендитериале | Zdobądź rożnorodne rzeczy i nabyj je w unikalnym vantaggio | Большая скидка, эластичный минимальный заказ, самая точная формулировка и подробная документация | Цена для производства, без контроля производства |
-| Атакадист д'Эсток | Mantém Stoque és Vendi da Partir de Stoque | Sofort verfügbar, kleine Mengen, Markenartikel | Prix​​​​​egységi díj plusz haut, limité à l'estoque |
-| Агент форнесименто | Знайте, распространяйте и сконсолидуй sprzedawcę | Funzione per te, прозрачная цена для эффективности | Une Qualidade do Serviço Varia; свидетельства о нарушении коммерции |
+|Gyártó|Saját üzemében készít alkatrészeket|A legalacsonyabb mennyiségi egységár, műszaki ellenőrzés, saját márka|Magas MOQ alkatrészenként, szűk tartomány|
+|Kereskedelmi cég|Több gyárból vásárol, egy szerződéssel eladó|Széles választék, rugalmas MOQ, egy szállítmány és dokumentumok|Gyári árrés, gyártásellenőrzés nélkül|
+|Raktározó nagykereskedő|Leltárt tart és raktárról értékesít|Azonnali elérhetőség, kis mennyiség, márkás alkatrészek|Magasabb egységár, készlet erejéig|
+|Beszerzési ügynök|Megkeresi, ellenőrzi és konszolidálja a vevő számára|Önnek működik, átlátható árak, ha őszinték|A szolgáltatás minősége változó; egyesek álruhás kereskedők|
 
 Ezek egyike sem rossz. A probléma a félrevezetés. Egy kereskedő, aki gyárnak vallja magát, vagy egy ügynök, aki árrést rejteget, rossz elvárásokhoz vezet. Egy jó kereskedelmi cég lehet a legjobb választás egy kis vásárló számára. Egy rossz gyár elpazarol egy konténert.
 
@@ -86,11 +86,11 @@ A kereskedő cégek általában 5-30%-kal adják hozzá a gyári árat, 10-25%-k
 
 Kövess egy egységet három úton. Tegyük fel a gyári árat 10 USD FOB, minimum 3000 darabot, 25%-os vámot és 0,50 USD egységenkénti fuvarozási és kezelési árat.
 
-| Камино | Едностка премиум | Облиго | Фретте | Кусто-Финал | Донка |
+|Útvonal|Egységár|Kötelesség|Teherszállítás|Leszállási költség|Állapot|
 |---|---|---|---|---|---|
-| Bezpośrednio do Stoff | 10,00 американских долларов | 2,50 американских доллара | 0,50 американского доллара | 13,00 американских долларов | Лончна Илошь 3 000 пецци |
-| Gewerbeimmobilie (маржа 15%) | 11,50 американских долларов | 2,88 американских доллара | 0,50 американского доллара | 14,88 американских долларов | Ментальный |
-| Atacadista dos EUA (Маржа 25 %) | 16,25 американских долларов | компрес | компрес | 16,25 американских долларов | Это не так, но не так |
+|Közvetlenül a gyártótól|$10.00|$2.50|$0.50|$13.00|3000 darab kell|
+|Kereskedelmi cég (15% árrés)|$11.50|$2.88|$0.50|$14.88|Alacsonyabb MOQ|
+|Amerikai nagykereskedő (25% árrés)|$16.25|befoglalva|befoglalva|$16.25|Raktárról, nincs várakozás|
 
 Közvetlen nyer 1,88 dollárral a kereskedővel és 3,25 dollárral a nagykereskedővel szemben – de csak a gyári minimum felett. Az első 300 darabos rendelésnél a gyár nem árul 10 dollárért, vagy egyáltalán nem. A másik két út az egyetlen, amelyen hajózik.
 
@@ -114,15 +114,15 @@ Kínán belül ez a réteg hatalmas. 2024 végén több mint 180 000 vállalat v
 
 Használja ezt a mátrixot első szűrőként.
 
-| Две ситуации | Мельхор пасуже | Перш |
+|Az Ön helyzete|Legjobb illeszkedés|Miért|
 |---|---|---|
-| Viele Zahlen von Hunden és comme zehn Jahre alt | Geschäfts- или Geschäftshaus | Essorbiert die Mindestbestellmenge des Stoffes zwischen unseren Kunden |
-| Tous les Zahlen von Hunderttausenden lub Tausenden von Hunderttausenden | Фабрика | Том оправдан на прямой цене |
-| Il tuo Marchio e l'imballaggio proprio | Hersteller vagy Händler a Handelsregister eingetragen-ben | Sie erhalten genau Informationen über die genaue Kontrolle |
-| Pezzi Originali dla Marchio di Veicolo | Атакадист д'Эсток | Дато, что и материалы не соно стати стемпати нель'оригинале, не доставлены в продажу |
-| Pedido misto petit, präzise et schnell | Атакадисты или коммерческие организации | Estoque et Konsolidierung übertrafen die Vorlaufzeit der Produktion |
-| Есть проблемы с качеством, есть проблемы с контролем качества | Агент форнесименто | Мы проверяем, проверяем и объединяем вашу страну |
-| Персонализированная ферма для нового проекта | Фабрика | Невозможно контролировать форму и P&D |
+|Sok alkatrészszám, egyenként néhány tucat|Kereskedelmi cég vagy nagykereskedő|Elnyelik a gyári MOQ-t a vásárlók között|
+|Néhány cikkszám, egyenként több száz vagy ezer|Gyártó|A mennyiség indokolja a közvetlen árképzést|
+|A saját márkája és csomagolása|Gyártó vagy sajátmárkás múlttal rendelkező kereskedő|Önnek ellenőriznie kell a specifikációt|
+|Eredeti alkatrészek egy járműmárkához|Raktározó nagykereskedő|Az utángyártott gyárak nem adnak eredeti alkatrészt|
+|Kis vegyes rendelés, gyorsan kell|Nagykereskedő vagy kereskedelmi cég|A készletek és a konszolidáció meghaladta a termelés átfutási idejét|
+|Nincs helyi csapat, nincs minőségellenőrzési kapacitás|Beszerzési ügynök|Ellenőrzik, ellenőrzik és konszolidálják az Ön számára|
+|Egyedi szerszámok vagy új dizájn|Gyártó|Csak a gyár ellenőrzi a formákat és a kutatás-fejlesztést|
 
 Az a vevő, aki a rendelést a típushoz igazítja, időt takarít meg. Aki ragaszkodik egy gyárhoz egy 30 darabos vegyes megrendeléshez, az heteket tölt azzal, hogy elutasítják. A [MOQ és átfutási idő útmutatónk](https://pepveri.com/hu/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/) megadja a döntések mögött meghúzódó mennyiségi tartományokat.
 
@@ -135,7 +135,7 @@ Ha úgy dönt, hogy gyárra van szüksége, ellenőrizze, hogy van-e egy gyára.
 A legtöbb esetben három csekk rendezi:
 
 - **Üzleti licenc.** Minden kínai vállalat rendelkezik egy 18 számjegyű egységes szociális hitelkóddal. Az üzleti körbe tartozó gyártás gyárra utal. Értékesítés, nagykereskedelem és import-export kereskedőt javasol. Ellenőrizze a nemzeti kreditrendszerben.
-- **Egy technikai kérdés.** Kérdezd meg, milyen présmennyiséget használnak, vagy milyen toleranciát tartanak fenn egy dimenzióval kapcsolatban. Egy gyár számmal válaszol. Egy kereskedő azt mondja: "testreszabhatjuk".
+- **Egy technikai kérdés.** Kérdezze meg, milyen présmennyiséget használnak, vagy milyen toleranciát tartanak fenn egy dimenzióval kapcsolatban. Egy gyár számmal válaszol. Egy kereskedő azt mondja: "testreszabhatjuk".
 - **Élő videó.** Kérjen szerkesztetlen sétát a padlóról: gépek, formabolt, minőségellenőrzési labor. Egy igazi gyár még aznap meg tudja csinálni. Egy kereskedő brosúrákat kínál.
 
 Ellenőrizze, hogy a tanúsítvány címe megegyezik-e a licenc címével. Figyelmeztetés az IATF 16949 tanúsítvány egy testvérvállalat nevében. A [beszállítók keresési útmutatója](https://pepveri.com/hu/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/find-reliable-auto-parts-suppliers/) ezeket az ellenőrzéseket egy teljes rutinná bővíti.
@@ -169,7 +169,7 @@ Mit jelent ez egy külföldi vásárló számára? Két dolog. Először is, a j
 <details>
 <summary>Válasz</summary>
 
-Egy gyár saját üzemében készíti el az alkatrészt. Egy kereskedelmi cég több gyárból vásárol és egy szerződés keretében értékesít. A készletező nagykereskedő készlettel rendelkezik, és raktárról szállít. Egy beszerzési ügynök dolgozik a vevőnek, és díjat számít fel. Mindegyik más-más problémát old meg.
+Egy gyár saját üzemében készíti el az alkatrészt. Egy kereskedelmi cég több gyárból vásárol, és egy szerződés keretében továbbértékesít. A készletező nagykereskedőnek van készlete és raktárról szállít. Egy beszerzési ügynök dolgozik a vevőnek, és díjat számít fel. Mindegyik más problémát old meg.
 </details>
 
 **2. – Egy kereskedelmi cég mindig drágább, mint egy gyár?**
@@ -177,7 +177,7 @@ Egy gyár saját üzemében készíti el az alkatrészt. Egy kereskedelmi cég t
 <details>
 <summary>Válasz</summary>
 
-Az egységáron általában igen – a kereskedő nagyjából 5-30%-ot ad hozzá. De a gyári útvonal hangerőt és több munkát igényel. Kisebb vagy vegyes rendelés esetén a kereskedő összességében olcsóbb lehet, mert ennél a mennyiségnél nem kaphatja meg a gyári árat.
+Az egységáron általában igen – a kereskedő nagyjából 5%-ot ad hozzá 30%-hoz. De a gyári út mennyiséget és több munkát igényel. Kisebb vagy vegyes megrendelés esetén a kereskedő összességében olcsóbb lehet, mert nem kaphatja meg a gyári árat ennyivel.
 </details>
 
 **3. Miért nevezi magát gyártónak az Alibaba legtöbb beszállítója?**
@@ -185,7 +185,7 @@ Az egységáron általában igen – a kereskedő nagyjából 5-30%-ot ad hozzá
 <details>
 <summary>Válasz</summary>
 
-Mert a "gyár" vonzza a vásárlókat. Sokan jó gyári kapcsolatokkal rendelkező kereskedelmi társaságok. Ez nem automatikusan rossz. A probléma a félrevezetés – a gyári ár elvárásainak megfizetése egy közvetítőnek, vagy soha nem tudni, ki irányítja a minőséget.
+Mert a "gyár" vonzza a vevőket. Sokan jó gyári kapcsolatokkal rendelkező kereskedelmi társaságok. Ez nem automatikusan rossz. A probléma a félrevezetés – gyári ár-elvárás fizetése egy közvetítőnek, vagy soha nem tudni, ki irányítja a minőséget.
 </details>
 
 **4. – Hogyan lehet megkülönböztetni az igazi gyárat a kereskedelmi cégtől?**
@@ -193,7 +193,7 @@ Mert a "gyár" vonzza a vásárlókat. Sokan jó gyári kapcsolatokkal rendelkez
 <details>
 <summary>Válasz</summary>
 
-Ellenőrizze a vállalkozói engedélyt. Az üzleti körbe tartozó gyártás gyárra utal; értékesítés és import-export kereskedőt javasol. Tegyen fel olyan műszaki kérdést, amelyet csak a gyártó ismer, például a gép tonnatartalmát. A gyártósor élő videója a legerősebb bizonyíték.
+Ellenőrizze a vállalkozási engedélyt. Az üzleti körben történő gyártás gyárra utal, az értékesítés és az import-export kereskedőt javasol. Tegyen fel olyan műszaki kérdést, amelyet csak a gyártó tud, például a gép tonnatartalmát. A gyártósor élő videója a legerősebb bizonyíték.
 </details>
 
 **5. – Mi az a készletező nagykereskedő?**
@@ -201,7 +201,7 @@ Ellenőrizze a vállalkozói engedélyt. Az üzleti körbe tartozó gyártás gy
 <details>
 <summary>Válasz</summary>
 
-Olyan vállalat, amely nagy mennyiségben vásárol kész alkatrészeket és készletből értékesít. Azonnali elérhetőséget, kis mennyiséget és eredeti márkás alkatrészeket kínál. Az egységár magasabb – gyakran körülbelül 20%-kal az importköltség felett –, és nincs testreszabás.
+Olyan vállalat, amely nagy mennyiségben vásárol kész alkatrészeket, és készletről értékesít. Azonnali elérhetőséget, kis mennyiséget és eredeti márkás alkatrészeket kínál. Az egységár magasabb – gyakran körülbelül 20%-kal meghaladja az importköltséget – és nincs testreszabás.
 </details>
 
 **6. Mikor használjak beszerzési ügynököt a közvetlen vásárlás helyett?**
@@ -209,7 +209,7 @@ Olyan vállalat, amely nagy mennyiségben vásárol kész alkatrészeket és ké
 <details>
 <summary>Válasz</summary>
 
-Ha nincs helyi jelenléte, nyelvi vagy minőségellenőrzési kapacitása. Az ügynök megtalálja a beszállítókat, ellenőrzi őket, megvizsgálja az árukat és konszolidálja a szállítmányokat jutalék fejében, gyakran 2-10%. Első rendelés vagy kis csapat esetén egy megakadályozott hiba meghaladhatja a díjat.
+Ha hiányzik a helyi jelenlét, a nyelv vagy a minőségellenőrzési kapacitás. Az ügynök megkeresi a beszállítókat, ellenőrzi őket, megvizsgálja az árukat és konszolidálja a szállítmányokat jutalék fejében, gyakran 2% és 10% között. Egy első rendelés vagy egy kis csapat esetében egy megakadályozott hiba meghaladhatja a díjat.
 </details>
 
 **7. – Valóban többe kerül egy közvetítő felára, mint amilyennek látszik?**
@@ -217,7 +217,7 @@ Ha nincs helyi jelenléte, nyelvi vagy minőségellenőrzési kapacitása. Az ü
 <details>
 <summary>Válasz</summary>
 
-Igen, amikor kötelesség vonatkozik. Az illetéket a számla értékére számítják fel. 25%-os vámsoron a 15%-os kereskedési árrés körülbelül 18,75%-os többletköltséget jelent. Mindig a leszállási költséget modellezze, ne csak a gyári árat.
+Igen, amikor vám vonatkozik. A vámot a számla értékére számítják fel. A 25%-os vámsoron a 15%-os kereskedési árrés körülbelül 18,75%-os extra leszállási költséget jelent. Mindig a leszállási költséget modellezze, ne csak a gyártelepi árat.
 </details>
 
 **8. – Kezdhetek egy kereskedelmi céggel, és később válthatok a gyárba?**
@@ -225,7 +225,7 @@ Igen, amikor kötelesség vonatkozik. Az illetéket a számla értékére szám�
 <details>
 <summary>Válasz</summary>
 
-Igen, és sok vásárló megteszi. Használjon kereskedőt több cikkszám kis mennyiségben történő teszteléséhez. Ha egy cikkszám igazolja, hogy mennyiségben eladható, forduljon közvetlenül a gyárhoz. Ezután rendelkezik az adatokkal és a tőkeáttétellel a közvetlen kapcsolat igazolására.
+Igen, és sok vásárló megteszi. Használjon kereskedőt több cikkszám kis mennyiségben történő tesztelésére. Ha egy cikkszám azt bizonyítja, hogy mennyiségben ad el, forduljon közvetlenül a gyárhoz. Ezután rendelkezik az adatokkal és a tőkeáttétellel a közvetlen kapcsolat igazolására.
 </details>
 
 ## Kapcsolódó források

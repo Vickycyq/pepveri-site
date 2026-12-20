@@ -1,7 +1,7 @@
 ---
-title: "Hogyan keresse fel a kínai autóalkatrész-piacokat és gyárakat személyes beszerzés céljából"
-description: "2026-os útmutató a kínai autóalkatrész-piacok és -gyárak meglátogatásához. Vízumszabályok, kantoni vásár időterv, 30 perces gyári audit és a piros zászlók, amelyek azt jelentik, hogy sétáljunk el."
-lead: "2026-os útmutató a kínai autóalkatrész-piacok és -gyárak meglátogatásához. Vízumszabályok, kantoni vásár időterv, 30 perces gyári audit és a piros zászlók, amelyek azt jelentik, hogy sétáljunk el."
+title: "Kínai autóalkatrész-piacok és gyárak meglátogatása"
+description: "Kínai autóalkatrész-piacok és gyárak személyes meglátogatása 2026-ban: útvonaltervezés, kapcsolatok és ellenőrzési lista a helyszínen."
+lead: "Kínai autóalkatrész-piacok és gyárak személyes meglátogatása 2026-ban: útvonaltervezés, kapcsolatok és ellenőrzési lista a helyszínen."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Kínai autóalkatrészek beszerzésének alapjai"
@@ -65,13 +65,13 @@ Gyakori hiba, amikor Kínába látogat, városonkénti tervezés. "Kangcsou, maj
 
 A piacok és a gyárak különböző problémákat oldanak meg. Ezek összekeverése időt pazarol minden kínai beszerzési útra.
 
-| | Piaclátogatás | Gyárlátogatás |
+| |Piaclátogatás|Gyárlátogatás|
 |---|---|---|
-| Fő cél | Tekintse meg a választékot, hasonlítsa össze az árakat, keressen készletet | Ellenőrizze a folyamatot, a kapacitást és a minőségbiztosítási rendszert |
-| Amit nézel | Bódék, minták, MOQ szintek | Gépek, kalibrálás, kötegelt feljegyzések |
-| A legjobb | Kis vegyes tételek, használt alkatrészek, gyors próba | Egyedi alkatrészek, biztonsági alkatrészek, hosszú távú szállítás |
-| Tipikus kimenet | 5-10 beszállítói elérhetőség, mintazsák | Audit eredménye, FAI, ellenőrzési terv |
-| Idő szükséges | Városonként 1-2 nap | Gyáronként fél-egész nap |
+|Fő cél|Tekintse meg a választékot, hasonlítsa össze az árakat, keressen készletet|Ellenőrizze a folyamatot, a kapacitást és a minőségbiztosítási rendszert|
+|Amit nézel|Bódék, minták, MOQ szintek|Gépek, kalibrálás, kötegelt nyilvántartás|
+|Legjobb hozzá|Kis vegyes tételek, használt alkatrészek, gyors próba|Egyedi alkatrészek, biztonsági alkatrészek, hosszú távú szállítás|
+|Jellemző eredmény|5-10 beszállítói elérhetőség, mintazsák|Audit eredménye, FAI, ellenőrzési terv|
+|Idő szükséges|Városonként 1-2 nap|Gyáronként fél-egész nap|
 
 A piac megmondja, mi létezik. Egy kínai gyár újra és újra megmondja, hogy képes-e jól elkészíteni. Ha szűrőket és ablaktörlőket vásárol, lehet, hogy csak egy piacra van szüksége. Ha fékalkatrészeket vagy légzsákokat vásárol, szüksége van a kínai gyári padlóra.
 
@@ -99,7 +99,7 @@ A bontott alkatrészeket tartalmazó bódénál előfordulhat, hogy az eladó ne
 
 ### Kérdezze meg az árat rétegenként
 
-Soha ne vedd fel az első idézetet. Egy épületen belül az árak 20-40%-kal változhatnak. Tegye fel ugyanazt a kérdést három standnál: "Mi az ára 50, 100 és 500 darabnál?" Írd le a válaszokat.
+Soha ne vedd fel az első árajánlatot. Egy épületen belül az árak 20-40%-kal változhatnak. Tegye fel ugyanazt a kérdést három standnál: "Mi az ára 50, 100 és 500 darabnál?" Írd le a válaszokat.
 
 A szintek többet mondanak, mint a számok. A részvényeket tartó bódé csökkenti az árat a mennyiség növekedésével. Egy készlet nélküli kereskedő egy lakásszámot ad. A válasz alakja megmondja, hogy kivel van dolgod.
 
@@ -135,14 +135,14 @@ Adja hozzá a szabályozási tervet és az SPC diagramokat. Az óránkénti nyil
 
 Egyes jelek azt mondják, hogy álljon meg a gyárlátogatás alkalmával. Lehet, hogy valakinek ártalmatlan magyarázata van. A kettő együtt általában azt jelenti, hogy nem beszél a gyártóval.
 
-| Piros zászló | Mit jelenthet | Mit tegyek |
+|Piros zászló|Mit jelenthet|Mit kell tenni|
 |---|---|---|
-| Ár 30%-kal a piaci ár alatt, költségbontás nélkül | Csali ajánlat vagy nem megfelelő anyag | Az anyagspecifikációt kérje írásban |
-| Nincs gyári cím, csak kereskedelmi iroda | Köztes ember készítőnek pózol | Kérjen élő videót az üzlethelyiségről |
-| A tanúsítvány címe eltér az üzemtől | Kölcsönzött vagy testvérvállalati igazolás | Ellenőrizze a kiállító szerv webhelyén |
-| Nem adható meg tétel- vagy hőszám | Nincs valódi nyomon követhetőség | Álljon le a minták előtt |
-| Teljes előrefizetés, nincs külső ellenőrzés | Készpénzfelvétel, gyenge minőségellenőrzés | Kaució plusz ellenőrzés |
-| A minta tömege több mint 10%-kal eltér a tömegtől | Különböző anyagok a gyártásban | Tesztelje a tömeges mintát saját maga |
+|Ár 30%-kal a piaci ár alatt, költségbontás nélkül|Csali ajánlat vagy nem megfelelő anyag|Az anyagspecifikációt kérje írásban|
+|Nincs gyári cím, csak kereskedelmi iroda|Köztes ember készítőnek pózol|Kérjen élő videót az üzlethelyiségről|
+|A tanúsítvány címe eltér az üzemtől|Kölcsönzött vagy testvérvállalati igazolás|Ellenőrizze a kiállító szerv webhelyén|
+|Nem adható meg tétel- vagy hőszám|Nincs valódi nyomon követhetőség|Álljon le a minták előtt|
+|Teljes előrefizetés, nincs külső ellenőrzés|Készpénzfelvétel, gyenge minőségellenőrzés|Kaució plusz ellenőrzés|
+|A minta tömege több mint 10%-kal eltér a tömegtől|Különböző anyagok a gyártásban|Tesztelje a tömeges mintát saját maga|
 
 Képzeld el ezt. Egy vásárlónak karosszériaelemeket kínáltak 35%-os áron a következő árajánlatban. Az eladónak nem volt szerszámraktára, és nem tudta megnevezni a sajtológépeket. A vevő sétált. Két hónappal később egy másik vásárló rendelt ugyanattól a cégtől, és vékony E-bevonatú paneleket kapott. A rozsdakérelmek egy éven belül kezdődtek. Az olcsó ajánlat volt a drága.
 

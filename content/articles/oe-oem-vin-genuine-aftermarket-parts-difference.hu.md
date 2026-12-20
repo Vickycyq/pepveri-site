@@ -1,7 +1,7 @@
 ---
-title: "OE, OEM, VIN, eredeti és utángyártott autóalkatrészek: mi a különbség a vásárlók számára"
-description: "OE, OEM, OES, eredeti és utángyártott autóalkatrészek dekódolása. Ismerje meg, hogyan működnek együtt a VIN- és az OE-számok, fedezze fel a hamis OE-minőségi állításokat, és vásárolja meg a megfelelő minőséget."
-lead: "OE, OEM, OES, eredeti és utángyártott autóalkatrészek dekódolása. Ismerje meg, hogyan működnek együtt a VIN- és az OE-számok, fedezze fel a hamis OE-minőségi állításokat, és vásárolja meg a megfelelő minőséget."
+title: "OE vs OEM autóalkatrészek: mi a különbség?"
+description: "OE, OEM, OES, eredeti és utángyártott autóalkatrészek: mi a különbség, hogyan használja a VIN-számot és hogyan ellenőrizze a minőséget?"
+lead: "OE, OEM, OES, eredeti és utángyártott autóalkatrészek: mi a különbség, hogyan használja a VIN-számot és hogyan ellenőrizze a minőséget?"
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Kínai autóalkatrészek beszerzésének alapjai"
@@ -32,21 +32,21 @@ faqs:
 
 ---
 
-Három szállító ugyanazt a vezérlőkart kínálja. Az egyik valódinak nevezi. Az egyik szerint OEM. Az egyik szerint OE minőség. Az árak 42, 26 és 11 dollár. Nem ítélheti meg egyik idézetet sem, amíg nem tudja, mit jelent az egyes szavak.
+Három szállító ugyanazt a vezérlőkart kínálja. Az egyik valódinak nevezi. Az egyik szerint OEM. Az egyik szerint OE minőség. Az árak 42, 26 és 11 dollár. Nem ítélheti meg egyik árajánlatot sem, amíg nem tudja, mit jelent az egyes szavak.
 
-Az OE vs OEM vs aftermarket autóalkatrészek nem egy szókincs kvíz. Ha rosszul csinálja, akkor rossz alkatrészt szállít, elveszíti a garanciális igényt, vagy fizet egy olyan logót, amelyre soha nem volt szüksége. Ez az útmutató meghatározza az egyes címkéket. Megmutatja, hogyan működnek együtt a VIN- és az OE-számok. Egy döntési táblázattal zárul, amelyet a következő idézetnél használhat fel.
+Az OE vs OEM vs aftermarket autóalkatrészek nem egy szókincs kvíz. Ha rosszul csinálja, akkor rossz alkatrészt szállít, elveszíti a garanciális igényt, vagy fizet egy olyan logót, amelyre soha nem volt szüksége. Ez az útmutató meghatározza az egyes címkéket. Megmutatja, hogyan működnek együtt a VIN- és az OE-számok. Egy döntési táblázattal zárul, amelyet a következő árajánlatnál használhat fel.
 
 ## Az öt címke vásárlója zavarja a legtöbbet
 
 Az eladók lazán használják ezeket a szavakat. Mindegyiknek szűk jelentése van. A legtöbb útmutató az OE és az OEM és az utángyártott autóalkatrészekről egyetlen mondatnál megáll. Itt láthatja a teljes képet.
 
-| Термин | цичо, я имею | Марка данс ля кесс | Канал | o quello che ho provato |
+|Term|Ki gyártja|Márka a dobozon|Csatorna|Mit igazol|
 |---|---|---|---|---|
-| бардзо | Hersteller von KomComponenten, entsprechend den Spezifikationen des Fahrzeugherstellers. | Херстеллера фон Фарцойгена | Россо деи дистрибуторов | Технические данные с большей технической гарантией. |
-| ОЭ/ОЭ | Герстеллер фон Фарцойгкомпонентен или Герстеллер фон Фарцойген. | Марка собственности. | Venite al prefetto e al mio | Beziehung zur Gerichtsbarkeit, keine genauen Angaben. |
-| OEM | Стоффресте; Кейн Кляйнхендлер, Кейн Хендлерменю | Зменяй сень | Зменяй сень | Nada por si sozinho |
-| Марке Зубехёрмаркт | Unabhängiger Hersteller | Торговое имя или марочное имя | Маркио аперто | Nada por si sozinho |
-| Gebraucht/wiederaufbereitet | Außerhalb des Fahrzeugs или форма для рекомендаций | Ненхума Марка да Лоха | Смонтатори | Индивидуальный апарат |
+|Eredeti|Alkatrészgyártó, a járműgyártó specifikációi szerint|Járműgyártó|Kereskedői hálózat|Gyári specifikáció plusz gyártói garancia|
+|OE / OES|A járműgyártó szállító alkatrészgyártó|A beszállító saját márkája|Nagy- és kiskereskedelem|Ellátási viszony, nem azonos specifikáció|
+|OEM|Szigorúan a gyár; a kiskereskedelemben gyakran a kereskedő doboz|Változó|Változó|Önmagában semmit|
+|Utángyártott|Független gyártó|Saját márka vagy márka nélküli|Nyílt piac|Önmagában semmit|
+|Használt/reman|Egy másik jármű vagy egy felújító műhely|Nincs vagy bolti márka|Bontók|Csak állapot|
 
 Egy vevő, akivel dolgoztam, három gyártól kért vízszivattyút. Mindhárman az "OEM minőség" feliratot írták az árajánlatra. Csak egy lehet megnevezni az eredeti beszállítót és mutatni egy kereszthivatkozást. Ez a szállító nyerte meg a megrendelést. Az oldalon szereplő szó nem döntötte el. A bizonyítékok igen.
 
@@ -168,15 +168,15 @@ A népszerű alkatrészekkel nő a hamisítás kockázata. A hatalmas mennyiség
 
 Párosítsa az osztályzatot a munkával. Használja ezt a táblázatot kiindulási pontként. Az OE vs OEM vs aftermarket autóalkatrészek egy névjátékból vásárlási döntéssé változnak.
 
-| Ситуация | Чувственный мост | Перш |
+|Helyzet|Észszerű kiindulópont|Miért|
 |---|---|---|
-| Новая услуга авто с гарантией. | Канал Чак и клуб Раче | Mantém vagy chemin de reivindicação egyszerű |
-| Пеццо ди сервисио делла ротина | Если вы получаете оригинальный продукт от продавца | Mismo ajuste, menor custo |
-| Полный электронный модуль | Оригинальный, совместимый с VIN | La Kodifizierung et l'Uberarbeitung sont ce qui compte |
-| Критика компонентов для безопасности | Fornecedor Originale lub OE rastreável | Il custode della brigata ha superato l'orrore. |
-| Moldura или aus dem Katalog stammendes Fahrzeug | Peça veramente utilizzata | Non Siste più |
-| Mise à jour de la Wiedergabe | Специализированный и документальный Маркио | Die Absicht ist, die Etikette mieux zu gestalten |
-| Программа маркировки для частных лиц | Спецификация Hersteller von Möglichkeiten gemäß Vos | Контрольный проект. |
+|Új autó garanciális|Eredeti vagy kereskedői csatorna|Egyszerűen tartja az igénylési utat|
+|Rutinszerviz alkatrész|Minőségi OE-beszállító vagy bevált utángyártott|Ugyanolyan megfelelés, olcsó költség|
+|Komplex elektronikus modul|Eredeti, VIN-nek megfelelő|A kódolás és a revíziók számítanak|
+|Biztonságkritikus alkatrész|Nyomon követhető eredeti vagy OE-szállító|A meghibásodás költsége nagyobb a megtakarítást|
+|Megszűnt burkolat vagy karosszériaelem|Használt eredeti alkatrész|Nincs új készlet|
+|Teljesítményfrissítés|Dokumentált szakmai utángyártott|A tervezési szándék veri a címkét|
+|Saját márkás program|Utángyártó az Ön specifikációjával|Ön irányítja a rajzot|
 
 Egy kis lengyel flottaüzemeltető ezt az asztalt szűrők, féktárcsák és tükörházak keverékéhez használta. Vásárolt szűrőket egy utángyártott márkától, tárcsákat egy OE beszállítótól és használt tükröket. Eredeti alkatrészeket tartott az elektronikai modulokhoz. Éves alkatrészszámlája 22 százalékkal csökkent a garanciális igények növekedése nélkül.
 
@@ -206,7 +206,7 @@ A szélesebb költségképért olvassa el [megjegyzéseinket a MOQ-ról, az átf
 <details>
 <summary>Válasz</summary>
 
-Az OE a gyárilag beszerelt alkatrészt írja le, vagy a gyártó hivatkozási számát. Az OEM helyesen azt a vállalatot jelenti, amely az adott alkatrészt a járműgyártó számára készítette. A kiskereskedelemben az eladók gyakran az OEM-et használják a kereskedő márkájú dobozra. A számot és a gyártót ellenőrizze, ne a listán szereplő szót.
+Az OE leírja a gyárilag beszerelt alkatrészt, vagy a gyártó hivatkozási számát. Az OEM helyesen azt a céget jelenti, amelyik az adott alkatrészt a járműgyártó számára készítette. A kiskereskedelemben az eladók gyakran használják az OEM-et a kereskedő márkájú dobozára. A számot és a gyártót ellenőrizze, ne a listán szereplő szót.
 </details>
 
 **2. Az eredeti alkatrészek és az OEM alkatrészek ugyanazok?**
@@ -214,7 +214,7 @@ Az OE a gyárilag beszerelt alkatrészt írja le, vagy a gyártó hivatkozási s
 <details>
 <summary>Válasz</summary>
 
-Lehetnek ugyanazok a fizikai alkatrészek ugyanabból a sorozatból, de nem ugyanaz a termék. Az eredeti alkatrészek a járműgyártó csomagolásában, a számmal és a garanciával együtt érkeznek. Az OEM-alkatrészeken az alkatrészgyártó márkája és száma szerepel, amelyeket a kereskedői csatornán kívül értékesítenek. Ellenőrizze a pontos hivatkozást, mielőtt feltételezi az egyenértékűséget.
+Lehet ugyanaz a fizikai alkatrész ugyanabból a sorozatból, de nem ugyanaz a termék. Az eredeti alkatrészek a járműgyártó csomagolásában, a számmal és a garanciával együtt érkeznek. Az OEM-alkatrészeken az alkatrészgyártó márkája és száma szerepel, amelyeket a kereskedői csatornán kívül értékesítenek. Mielőtt feltételezné az egyenértékűséget, ellenőrizze a pontos hivatkozást.
 </details>
 
 **3. Mit jelent az OES az autóalkatrészeken?**
@@ -222,7 +222,7 @@ Lehetnek ugyanazok a fizikai alkatrészek ugyanabból a sorozatból, de nem ugya
 <details>
 <summary>Válasz</summary>
 
-Eredeti felszerelés szállítója. Egy olyan vállalatot azonosít, amely egy járműgyártó számára szállít alkatrészeket, és saját márkanév alatt is értékesít. Az OES doboz nem automatikusan azonos az eredeti alkatrészrel. Ellenőrizze a szállító számát, a kereszthivatkozást és az alkalmazást.
+Eredeti berendezés beszállítója. Azonosítja azt a céget, amely egy járműgyártónak alkatrészt szállít, és saját márkanév alatt is értékesít. Az OES doboz nem automatikusan azonos az eredeti alkatrészrel. Ellenőrizze a szállító számát, a kereszthivatkozást és az alkalmazást.
 </details>
 
 **4. Megmondja a VIN, hogy melyik alkatrész illik?**
@@ -230,7 +230,7 @@ Eredeti felszerelés szállítója. Egy olyan vállalatot azonosít, amely egy j
 <details>
 <summary>Válasz</summary>
 
-A VIN a pontos járművet azonosítja, nem az alkatrészt. Felfedi a motort, az üzemet, a modellévet és a kivitelt, ami szűkíti a katalógust. A felszerelés megerősítéséhez továbbra is szüksége van az eredeti cikkszámra, a gyártási dátumra és az opciókódokra. A VIN dekódolás kiindulópont, nem garancia.
+A VIN a pontos járművet azonosítja, nem az alkatrészt. Felfedi a motort, a gyárat, a modellévet és a felszereltséget, ami szűkíti a katalógust. A felszerelés megerősítéséhez továbbra is szükség van az OE cikkszámra, a gyártási dátumra és az opciókódokra. A VIN dekódolása kiindulási pont, nem garancia.
 </details>
 
 **5. Mi az az OE szám, és bizonyítja-e az eredetiséget?**
@@ -238,7 +238,7 @@ A VIN a pontos járművet azonosítja, nem az alkatrészt. Felfedi a motort, az 
 <details>
 <summary>Válasz</summary>
 
-Az OE-szám a járműgyártó hivatkozása egy alkatrészre, amelyet a megfelelő tétel megtalálásához és összevetéséhez használnak. Ez nem bizonyíték arra, hogy egy alkatrész eredeti. A számok is felülíródnak, így egy régebbi szám egy újabb részvé válhat. Erősítse meg a forrást és az aktuális hivatkozást.
+Az OE-szám a járműgyártó hivatkozása egy alkatrészre, amelyet a megfelelő cikk megtalálásához és keresztellenőrzéséhez használnak. Ez nem bizonyítja, hogy egy alkatrész eredeti. A számok is felválthatók, így egy régebbi szám egy újabb alkatrészre bontakozhat ki. Erősítse meg a forrást és az aktuális hivatkozást.
 </details>
 
 **6. Az utángyártott alkatrészek érvénytelenítik a garanciámat?**
@@ -246,7 +246,7 @@ Az OE-szám a járműgyártó hivatkozása egy alkatrészre, amelyet a megfelel�
 <details>
 <summary>Válasz</summary>
 
-Az Egyesült Államokban nem. A Magnuson-Moss jótállási törvény értelmében az utángyártott vagy újrahasznosított alkatrészek használata nem jelenti automatikusan a garancia érvényét. A gyártónak bizonyítania kell, hogy az alkatrész okozta a hibát, mielőtt a reklamációt elutasítja. Más piacokon eltérnek a szabályok.
+Az Egyesült Államokban nem. A Magnuson-Moss Warranty Act értelmében az utángyártott vagy újrahasznosított alkatrészek használata nem jelenti automatikusan a garancia érvényét. A gyártónak bizonyítania kell, hogy az alkatrész okozta a hibát, mielőtt a reklamációt elutasítja. A szabályok más piacokon eltérőek.
 </details>
 
 **7. Mit jelent az OE minősége az alkatrészlistán?**
@@ -262,7 +262,7 @@ Ez az eladó megfelelőségi követelése, nem pedig tanúsítvány. Azt írja, 
 <details>
 <summary>Válasz</summary>
 
-Általában a minőség, a márka, a csatorna és a benne foglaltak különböznek. Az egyik árajánlat lehet eredeti garanciával, egy másik OE-szállító doboz, egy másik olcsó másolat perselyek és csavarok nélkül. Először hasonlítsa össze a cikkszámot, oldalt, mennyiséget, tartalmat és a visszaküldési feltételeket.
+Általában különbözik a minőség, a márka, a csatorna és a benne foglaltak. Az egyik árajánlat lehet eredeti garanciával, egy másik OE-szállító doboz, egy másik költségvetési példány perselyek és csavarok nélkül. Hasonlítsa össze először az alkatrészszámot, oldalt, mennyiséget, tartalmat és visszaküldési feltételeket.
 </details>
 
 **9. Megbízhatok egy alkatrészt, mert márkás csomagolásban érkezik?**
@@ -270,7 +270,7 @@ Ez az eladó megfelelőségi követelése, nem pedig tanúsítvány. Azt írja, 
 <details>
 <summary>Válasz</summary>
 
-Nem. A csomagolást a legkönnyebb másolni. Ellenőrizze a szállító azonosítását, a számla nyomvonalát, a címke konzisztenciáját és a tételrekordokat. A biztonsággal kapcsolatos alkatrészek esetében őrizze meg a rendelési dokumentumokkal együtt fényképet a dobozról és a címkéről.
+Nem. A csomagolást a legegyszerűbb másolni. Ellenőrizze a szállító azonosítását, a számla nyomvonalát, a címke konzisztenciáját és a tételek nyilvántartását. A biztonsággal kapcsolatos alkatrészek esetében őrizze meg a doboz és a címkék fényképét a rendelési dokumentumokkal együtt.
 </details>
 
 ## Kapcsolódó források

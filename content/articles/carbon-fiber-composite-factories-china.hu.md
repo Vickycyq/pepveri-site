@@ -1,7 +1,7 @@
 ---
-title: "Hogyan találhatunk megbízható szénszálas kompozit gyárakat autóalkatrészek számára Kínában"
-description: "Hasonlítsa össze a szénszövet-kereskedőket, a kézi készítő műhelyeket és az autoklávgyárakat Kínában. Ismerje meg, melyik folyamat felel meg az Ön számára, milyen rekordokat kérhet, és hogyan ellenőrizheti a valós képességet."
-lead: "Hasonlítsa össze a szénszövet-kereskedőket, a kézi készítő műhelyeket és az autoklávgyárakat Kínában. Ismerje meg, melyik folyamat felel meg az Ön számára, milyen rekordokat kérhet, és hogyan ellenőrizheti a valós képességet."
+title: "Szénszál-kompozit gyárak Kínában"
+description: "Hogyan találjon megbízható szénszál-kompozit gyárat Kínában: tanúsítvány, kapacitás és mintavizsgálat a rendelés előtt."
+lead: "Hogyan találjon megbízható szénszál-kompozit gyárat Kínában: tanúsítvány, kapacitás és mintavizsgálat a rendelés előtt."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Kínai autóalkatrészek beszerzésének alapjai"
@@ -68,11 +68,11 @@ Egy autoklávgyár prepreget helyez egy szerszámba, vákuum alatt lezárja és 
 
 Konzisztens szálmennyiséget, alacsony üregtartalmat és auditálható rekordokat kap. Többet kell fizetnie a szerszámozásért és a ciklusidőért. A biztonsági alkatrészek esetében ez a költség bizonyítékot szerez. Ezek a szénszálas kompozit gyárak Kínában, amelyek támogatják az OE programokat.
 
-| Cyfrowe forzatore | О quello che vendi | Процесс контроля | Ментальный | Найлепше выкорзистание | Директор Риско |
+|Szállító típusa|Mit ad el|Folyamatvezérlés|Jellemző MOQ|Legjobb felhasználás|Fő kockázat|
 |---|---|---|---|---|---|
-| Материал | Tecido, vorimprägniert, reboque | Einige Echtheitszertifikate | 50 м от Плуца | Программа Хауптматериал | Это не так просто, но проблемы с риском |
-| Руководство по использованию системы организации | Акабадские косметические средства | Abilità nel lavoro, nel forno или nel sacco | 1 за 50 пецци | Aparar, cobrir, montrer des pièces | Вариация смолы и вацио |
-| Фабрика самоходов | Пецци компости прогеттати | Кураториумсграфикен, Лоценрегистр, Ходен | Да 50 за 500 пецци | Роды, pezzi strutturali és OE | Хауптвервальтер и Айнгангсберайх |
+|Anyagbeszállító|Szövet, prepreg, kóc|Csak kötegelt COA|50 m plusz|Nyersanyag programok|Nem lehet kész alkatrészeket készíteni|
+|Kézi rétegző műhely|Kész kozmetikai alkatrészek|Munkás készség, sütő vagy táska|1-50 darab|Vágás, borítók, bemutató darabok|Gyanta és üres variáció|
+|Autokláv gyár|Tervezett kompozit alkatrészek|Gyógyítási táblázatok, tételnyilvántartások, tesztelés|50-500 darab|Kerekek, szerkezeti és eredeti alkatrészek|Magasabb költség és átfutási idő|
 
 Használja ezt a táblázatot első szűrőként. Ezután ellenőrizze az állítást. A [gyári, kereskedői, forgalmazói és nagykereskedői útmutató](https://pepveri.com/hu/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/) ugyanezt a problémát fedi le a szélesebb alkatrészpiacon.
 
@@ -88,7 +88,7 @@ Egy gyár ezt tíz perc alatt megcsinálja. Egy kereskedő azt mondja, hogy a m�
 
 ### Tegyen fel kérdéseket, amire csak egy növény tud válaszolni
 
-Kérje az autokláv adattábláját. Kérdezd meg, ki készíti a formákat. Kérdezd meg, hány réteg kerül a te részedbe. Kérje meg, hogy lássa a kötegelt rekordot az utolsó futtatásból.
+Kérje az autokláv adattábláját. Kérdezze meg, ki készíti a formákat. Kérdezze meg, hány réteg kerül az Ön részébe. Kérje meg, hogy lássa a kötegelt rekordot az utolsó futtatásból.
 
 Egy vásárló kérte egy páraelszívó gyógyulási táblázatát. Fényképet kapott egy kész motorháztetőről. Újra megkérdezte, és három hőmérsékletet kapott időtengely nélkül. Egy igazi gyár őrzi ezeket az adatokat.
 
@@ -175,19 +175,19 @@ A szénelemek olyan módon hibásodnak meg, ahogyan a vonalzó nem tudja észlel
 - **ASTM D2344** — rétegek közötti nyírószilárdság
 - **ASTM D3171** — rosttérfogat-tartalom, gyakran 55-65 százalék prepreg alkatrészekben
 
-Kérdezd meg, hány példányt teszteltek, és ki végezte a tesztet. Kérjen nyers értékeket, ne csak átlagot. A harmadik fél által végzett újratesztelés rendezi a vitát.
+Kérdezze meg, hány példányt teszteltek, és ki végezte a tesztet. Kérjen nyers értékeket, ne csak átlagot. A harmadik fél által végzett újratesztelés rendezi a vitát.
 
 Figyelje a laminált számként értékesített száraz szálszámokat. A beszállító 5800 MPa-t idézhet a szál adatlapjáról. A kikeményedett laminátum nem éri el ezt az értéket. Ha nem tudják megmagyarázni az alapot, akkor a szám dekoráció.
 
 ### Használjon sikertelen forgatókönyvet a válasz teszteléséhez
 
-Kérdezd meg ezt az RFQ-ban: "A motorháztető levál hat hónap után forró éghajlaton. Milyen rekordot készítenél először?"
+Kérdezze meg ezt az RFQ-ban: "A motorháztető levál hat hónap után forró éghajlaton. Milyen rekordot készítenél először?"
 
 Egy erős gyár megnevezi az anyagtételt, a kikeményedési táblázatot és a felület előkészítési jegyzőkönyvét. A gyenge egy másik motorháztetőt kínál. A válaszból kiderül, hogyan kezelik a követelést. Lásd: [a kínai autóalkatrészek minőségének magyarázata](https://pepveri.com/hu/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/).
 
-## Vörös zászlók szénszálas idézetekben
+## Vörös zászlók szénszálas árajánlatokben
 
-A rossz idézetnek formája van. Tanuld meg olvasni.
+A rossz árajánlatnek formája van. Tanuld meg olvasni.
 
 A jó szénszálas kompozit gyárak Kínában a folyamatot árazzák, nem pedig az ígéretet.
 
@@ -200,17 +200,17 @@ A jó szénszálas kompozit gyárak Kínában a folyamatot árazzák, nem pedig 
 - **Az ár jóval a mező alatt** – általában vékonyabb elrendezés vagy kevesebb réteg
 - **Nyomás a személyes számla fizetésére** — fejezze be a beszélgetést
 
-Egy vásárló öt árajánlatot hasonlított össze egy karbon csomagtérfedélre. Négyen 260 és 340 dollár között ültek. Az ötödik 120 dollárért érkezett. Ez az idézet szénnyomattal ellátott üvegszálas bőrt használt. A hátsó széle adta el. Az ilyen nagy árkülönbségeknek oka van.
+Egy vásárló öt árajánlatot hasonlított össze egy karbon csomagtérfedélre. Négyen 260 és 340 dollár között ültek. Az ötödik 120 dollárért érkezett. Ez az árajánlat szénnyomattal ellátott üvegszálas bőrt használt. A hátsó széle adta el. Az ilyen nagy árkülönbségeknek oka van.
 
 ## Költség, MOQ és átfutási idő beszállítói típus szerint
 
 Kezelje ezeket tervezési tartományokként. A rajz és a kötet mozgatja őket.
 
-| Cyfrowe forzatore | Ментальный | Prazo de entrega da amostra | Prazo de Production | Opiekun ferramentów | Gerador de custos |
+|Szállító típusa|Jellemző MOQ|Minta átfutási idő|Gyártási átfutási idő|Szerszámköltség|Költségtényező|
 |---|---|---|---|---|---|
-| Материал | 50 м от Плуца | Śr | félév 1 és 3 | Ненхума | Grau et Peso aus Faser |
-| Руководство по использованию системы организации | 1 за 50 пецци | семестр 1 és 2 | Даль 2 és 4 семестра | Байшо | Руда лаворо |
-| Фабрика самоходов | Да 50 за 500 пецци | Даль 2 és 4 семестра | Даль 4 all'8 семестр | Альтернативный вариант | Tempo der Rad- und Klettersteige |
+|Anyagbeszállító|50 m plusz|Napok|1-3 hét|Nincs|A szál minősége és súlya|
+|Kézi rétegző műhely|1-50 darab|1-2 hét|2-4 hét|Alacsony|Munkaidő|
+|Autokláv gyár|50-500 darab|2-4 hét|4-8 hét|Magas|Ciklusidő és szerszámozás|
 
 A szerszámozás uralja az első sorrendet. Egy 3D szkennelés és egy eszköz hetekbe telik, mire az első darab elkészül. Kérdezze meg, kié a forma, és hol található a megrendelések között. Tedd bele a szerződésbe. A költségadatokért olvassa el az [autóalkatrészek MOQ-ja, átfutási idők és árak](https://pepveri.com/hu/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/) című részt.
 
@@ -245,7 +245,7 @@ A neveket könnyű megtalálni. A képesség bizonyítása nehezebb.
 <details>
 <summary>Válasz</summary>
 
-Egy szénszövet beszállítója méterenként árul szövetet vagy prepreg anyagot. Nincs lerakási csapata, nincsenek öntőformái és nincs gyógyító berendezése. Egy kompozitgyár veszi a rajzot, megépíti vagy birtokolja a formát, lerakja az anyagot, kikeményíti és megvizsgálja az alkatrészt. Kereskedőtől vásárolhat ruhát, de kész kapucnit nem rendelhet.
+Egy szénszövet beszállító méterenként árul szövetet vagy prepreget. Nincs lerakási csapata, nincsenek öntőformái és nincs kikeményítő berendezése. Egy kompozit gyár veszi a rajzot, megépíti vagy birtokolja a formát, felrakja az anyagot, kikeményíti és megvizsgálja az alkatrészt. Kereskedőtől vásárolhat ruhát, de kész burkolatot nem rendelhet.
 </details>
 
 **2. Honnan tudhatom meg, hogy egy beszállító autoklávot üzemeltet?**
@@ -253,7 +253,7 @@ Egy szénszövet beszállítója méterenként árul szövetet vagy prepreg anya
 <details>
 <summary>Válasz</summary>
 
-Kérjen videót az edényről nyitott ajtóval, a sarzs kikeményedési diagramjáról és a gép adattáblájáról. Az autoklávhoz nyomástartó edényre, vákuumrendszerre és szabályozott hűtőkörre van szükség. Egy csak sütővel vagy vákuumzsákkal rendelkező műhely nem tud autoklávban keményített prepreg alkatrészeket gyártani.
+Kérjen videót az edényről nyitott ajtóval, a sarzsának kikeményedési diagramját és a gép adattábláját. Az autoklávhoz nyomástartó edényre, vákuumrendszerre és ellenőrzött hűtőkörre van szüksége. Az a műhely, ahol csak sütő vagy vákuumzsák van, nem tud autoklávban térhálósított prepreg alkatrészeket előállítani.
 </details>
 
 **3. Kell autokláv szénszálas utángyártott autóalkatrészekhez?**
@@ -261,7 +261,7 @@ Kérjen videót az edényről nyitott ajtóval, a sarzs kikeményedési diagramj
 <details>
 <summary>Válasz</summary>
 
-Nem minden részhez. A tükörsapka vagy a belső kárpitozás egy jó vákuumzacskós nedves felrakási eljárásból származhat. Használjon autokláv prepreg-et teherhordó alkatrészekhez, kerekekhez, felfüggesztési láncokhoz és bármihez, ami ütközési vagy kifáradási terhelést hordoz. Párosítsd a folyamatot a munkával, és nem fizetsz azért az erőért, amelyet soha nem használsz fel.
+Nem minden alkatrészhez. A tükörsapka vagy a belső kárpitpanel egy jó vákuumzsákos, nedves felrakási eljárásból származhat. Használjon autokláv prepreg-et teherhordó alkatrészekhez, kerekekhez, felfüggesztési láncszemekhez és bármihez, ami ütközési vagy kifáradási terhelést hordoz. Párosítsa a folyamatot a munkához, és nem kell fizetnie a soha nem használt erőért.
 </details>
 
 **4. Milyen tanúsítványokkal kell rendelkeznie egy szénszálas autóalkatrész-gyárnak?**
@@ -269,7 +269,7 @@ Nem minden részhez. A tükörsapka vagy a belső kárpitozás egy jó vákuumza
 <details>
 <summary>Válasz</summary>
 
-Az ISO 9001 az alap. Az IATF 16949 a járműprogramokhoz szállított alkatrészekre vonatkozik. Kérje meg a tanúsítvány hatókörét, és ellenőrizze a kiállító szerv honlapján. Kérjen anyagtanúsítványokat, kikeményedési jegyzőkönyveket és vizsgálati jegyzőkönyveket is. A falon lévő tanúsítvány soha nem bizonyítja, hogy az alkatrész a specifikáció szerint készült.
+Az ISO 9001 az alap. Az IATF 16949 a járműprogramokhoz szállított alkatrészekre vonatkozik. Kérje meg a tanúsítvány hatókörét, és ellenőrizze a kiállító szerv honlapján. Kérjen anyagtanúsítványokat, gyógyulási jegyzőkönyveket és vizsgálati jelentéseket is. A falon lévő tanúsítvány soha nem bizonyítja, hogy az alkatrész az előírásoknak megfelelően készült.
 </details>
 
 **5. – Milyen vizsgálati jelentéseket kérjek?**
@@ -285,7 +285,7 @@ Kérjen ASTM D3039 szakítószilárdsági adatokat, ASTM D7264 vagy ISO 14125 ha
 <details>
 <summary>Válasz</summary>
 
-Általában az eljárás, a gyantarendszer, a rétegek száma, a forma tulajdonlása és a vizsgálat köre eltérő. Az egyik árajánlat lehet nedves felrakás egy másolt formára, tesztelés nélkül. Egy másik lehet prepreg egy 3D-s szkennelt eszközben, kikeményedési rekorddal. Hasonlítsa össze ezt az öt sort, mielőtt összehasonlítja az árakat.
+Általában a folyamat, a gyantarendszer, a rétegek száma, az öntőforma tulajdonjoga és az ellenőrzés hatóköre eltér. Az egyik ajánlat lehet nedves felrakás egy másolt öntőformán, tesztelés nélkül. A másik lehet, hogy egy 3D-s szkennelt eszközben prepreg kötési rekorddal. Hasonlítsa össze ezt az öt sort, mielőtt összehasonlítja az árakat.
 </details>
 
 **7. Hogyan ismerhetem meg a gyárnak kiadó kereskedelmi céget?**
@@ -293,7 +293,7 @@ Kérjen ASTM D3039 szakítószilárdsági adatokat, ASTM D7264 vagy ISO 14125 ha
 <details>
 <summary>Válasz</summary>
 
-Ellenőrizze a vállalkozási engedélyt a gsxt.gov.cn oldalon, és keresse meg a gyártási területet. Kérjen élő sétát a kaputól a fedőszobáig. Kérdezd meg, milyen lépéseket tesznek házon belül. A kereskedő gyakran katalógussal és árlistával válaszol a gépnevek és kötegnyilvántartások helyett.
+Nézze meg a vállalkozási engedélyt a gsxt.gov.cn oldalon, és keresse meg a gyártási területet. Kérjen élő sétát a kaputól a lefektető szobáig. Kérdezze meg, hogy milyen lépéseket tesznek házon belül. A kereskedő gyakran katalógussal és árlistával válaszol a gépek nevei és a tételrekordok helyett.
 </details>
 
 **8. Mi a reális MOQ és átfutási idő az egyedi karbon autóalkatrészek esetében?**
@@ -301,7 +301,7 @@ Ellenőrizze a vállalkozási engedélyt a gsxt.gov.cn oldalon, és keresse meg 
 <details>
 <summary>Válasz</summary>
 
-Egy meglévő szerszámmal rendelkező alkatrész esetében 10-50 darab általános, és a minták egy-három héten belül kiszállításra kerülnek. Egy új eszköz hozzávetőlegesen három-hat héttel és szerszámdíjjal jár. A 100-500 darabos gyártás általában négy-nyolc hétig tart a minta jóváhagyását követően. Kezelje ezeket tervezési tartományokként, ne ígéretekként.
+Egy meglévő szerszámmal rendelkező alkatrésznél 10-50 darab általános, és a mintákat 1-3 héten belül el lehet szállítani. Egy új szerszám hozzávetőlegesen három-hat héttel és szerszámdíjjal jár. A 100-500 darabos gyártási sorozatok általában négy-nyolc hetet vesznek igénybe a minta jóváhagyása után. Tekintse ezeket tervezési tartományoknak, ne ígéreteknek.
 </details>
 
 ## Kapcsolódó források

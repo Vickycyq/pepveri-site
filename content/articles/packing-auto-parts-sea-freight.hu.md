@@ -1,7 +1,7 @@
 ---
-title: "Autóalkatrészek csomagolása tengeri szállítmányozáshoz: Hogyan kerüljük el a sérüléseket szállítás közben"
-description: "Autóalkatrészek csomagolása tengeri szállításhoz: ISPM 15 ládák, VCI rozsdamegelőzés, szárítószerek és a követelések szabályai, amelyek eldöntik, hogy ki fizessen, ha a csomagolás meghiúsul."
-lead: "Autóalkatrészek csomagolása tengeri szállításhoz: ISPM 15 ládák, VCI rozsdamegelőzés, szárítószerek és a követelések szabályai, amelyek eldöntik, hogy ki fizessen, ha a csomagolás meghiúsul."
+title: "Autóalkatrészek csomagolása tengeri szállításhoz"
+description: "Autóalkatrészek csomagolása tengeri fuvarhoz: ISPM 15 ládák, VCI film, szárítószer és raklapozás a rozsda és sérülés ellen."
+lead: "Autóalkatrészek csomagolása tengeri fuvarhoz: ISPM 15 ládák, VCI film, szárítószer és raklapozás a rozsda és sérülés ellen."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Beszerzési szempontok"
@@ -70,12 +70,12 @@ A vámosok és a felügyelők durva tesztet alkalmaznak: vajon egy értelmes fel
 
 Az autóalkatrészek jó exportcsomagolása négy kockázatot kezel egyszerre. A tengeri szállítmányozáshoz használt autóalkatrészek becsomagolásában a legtöbb hiba abból adódik, hogy az egyiket letakarják, a többit pedig figyelmen kívül hagyják.
 
-| Абмессенген | Фонте Шеф де Рисго | Центральный Спьяджа | Фалло типико |
+|Méret|Fő kockázatforrás|Alapvető intézkedés|Jellemző hiba|
 |---|---|---|---|
-| Уморе | 70–95% ЧСС, вдох, длинный выдох | Película barrera, seca, содержание seco. | Floração de ossido, moho, etykieta disueltas. |
-| Choque és выбор | Барко-, Манехо- és Карретера-Бевегунг. | Sperrblock, Suspendierung, без просторной книги. | Bedingung: Unzulänglichkeiten, Unzulänglichkeiten, gereizte Oberflächen |
-| Корозья | Humedad mais acero desnudo, Metais Mixtos | Карта или пленка VCI, huile, sans feuilles d'aço. | Cojinetes agarrotados, caras mecanizadas picadas |
-| Апиладо и желе | Песо арриба, Роло де контеудо | Кайшас-де-Картан, Месас-де-Борда, Плано-де-Карга Классификадо | Capa inférieure aplastada, Paleta colapsada |
+|Nedvesség|70–95% relatív páratartalom, konténeres eső, nedves terhelés|Védőfólia, nedvszívó, száraz tartály|Rozsdavirágzás, penészedés, feloldódott címkék|
+|Sokkolás és vibráció|Hajómozgás, kezelés, útlábak|Habblokkolás, felfüggesztés, nincs szabad hely|Repedt öntvények, hajlított konzolok, kopott felületek|
+|Korrózió|Páratartalom plusz csupasz acél, kevert fémek|VCI papír vagy fólia, olaj, acélpánt nélkül|Beszorult csapágyak, gödrös, megmunkált felületek|
+|Halmozás és terhelés|Súly felett, konténer tekercs|Névleges kartondobozok, éltáblák, terhelési terv|Összetört alsó réteg, összeomlott raklap|
 
 ### Az olcsó nyer, a hamis gazdaság
 
@@ -85,13 +85,13 @@ Az éldeszkák centbe kerülnek, és megakadályozzák a legtöbb ütési sérü
 
 Nincs univerzális doboz. Igazítsa a csomagot az alkatrész súlyához, törékenységéhez és felületi érzékenységéhez.
 
-| Типо ди Пакоте | Типико ди Коут | Шуцниво | Лучший влач |
+|Csomag típusa|Jellemző költség|Védelmi szint|Legjobb hozzá|
 |---|---|---|---|
-| Карта доппия | Байшо | Базылика | Filtro, Sensore, Пиккола Форма, 15 кг-клейнтейле. |
-| Caixa con schuma lub wstaw modellato | Бассо и медио | Бене | ECU, Antriebe, Beleuchtung, PräzisionskomComponenten. |
-| Каха де мадера контрачапада | Средний | Альтернативный вариант | Peças Fundidas, Bomby, Turbosprężarki, Carcaças Mecanizadas. |
-| Кахон-де-Мадейра с внутренним убежищем. | Мойен, я в | линька | Самая большая книга из 150 книг, Леерлауфгевичте, Гевичте |
-| Самые популярные и кантонские фильмы | Бассо на одном месте | Средний | Cajas a Granel, Pedidos de SKU Mixtos |
+|Duplafalú kartondoboz|Alacsony|Alapvető|Szűrők, érzékelők, kis burkolatok, 15 kg alatti alkatrészek|
+|Habszivacsos vagy öntött betétes kartondoboz|Alacsonytól közepesig|Jó|ECU-k, aktuátorok, világítás, precíziós szerelvények|
+|Rétegelt lemez láda|Közepes|Magas|Öntvények, szivattyúk, turbófeltöltők, megmunkált házak|
+|Fa láda belső merevítéssel|Közepestől magasig|nagyon magas|150 font feletti egységek, karosszériaelemek, tengelyek|
+|Raklap plusz sztreccsfólia és éldeszkák|Alacsony egységenként|Közepes|Tömeges kartonok, vegyes cikkszámú rendelések|
 
 ### Több kategóriára érvényes szabályok
 
@@ -129,11 +129,11 @@ A konténeres eső páralecsapódás, nem szivárgás. A doboz belsejében lév�
 
 Egyszerre három fronton harcolsz vele: távolítsd el a nedvességforrást, lassítsd az átvitelt és védd a fémfelületet.
 
-| Зиль | Дешешант (Клоруро де Кальчо) | Колокасао | Ergänzungen |
+|Konténer|Nedvszívó (kalcium-klorid)|Elhelyezés|Kiegészítők|
 |---|---|---|---|
-| 20 тортинов | Da 6 és 8 килограммов | Posti di parede et sacs de laga nella parte Superiore | 2 сказочных сообщения |
-| 40 тортильонов | От 12 до 14 килограммов | Postes de pared, sacs superieurs, sacs pour le Final du Porta. | 3-4 kartы |
-| 40 Тортас ХК, Ларго Виахе | 14-18 Килограмм | Och mon Gott, więcej un altro sur le Piso-Niveau | Баррейра де Фильм Собре Палетас |
+|20 láb|6-8 kg|Fali oszlopok plusz felső rakománytáskák|2 db páratartalomjelző kártya|
+|40 láb|12-14 kg|Fali oszlopok, felső táskák, ajtózáró táska|3-4 kártya|
+|40 láb HC, hosszú út|14-18 kg|Ugyanaz, plusz a padlószintű egységek|Sorompófólia a raklapokon|
 
 ### A VCI három részből álló rendszer
 
@@ -211,64 +211,55 @@ Az első rendeléshez adjon hozzá egy szállítás előtti ellenőrzést, amely
 <details>
 <summary><strong>1. Miért van szükség az autóalkatrészek speciális csomagolására a tengeri szállításhoz?</strong></summary>
 
-Egy konténer 25-40 napos hőmérséklet-ingadozást, 70% feletti páratartalmat, páralecsapódást és állandó vibrációt képes átvészelni. A teherautókon működő csomagolás gyakran meghibásodik a tengeren. A hullámkarton nagy páratartalom mellett nyomószilárdságának körülbelül felét elveszítheti.
-
+Egy konténer 25-40 napos hőmérséklet-ingadozást, 70% feletti páratartalmat, páralecsapódást és állandó vibrációt vész át. A teherautókon működő csomagolás gyakran meghibásodik a tengeren. A hullámkarton nyomószilárdságának körülbelül felét veszítheti magas páratartalom mellett.
 </details>
 
 <details>
 <summary><strong>2. Mi az ISPM 15, és szükségem van rá?</strong></summary>
 
-Ez a fa csomagolás nemzetközi szabványa. A tömörfa ládákat, raklapokat és a dunnát 30 percig 56°C-on kell hőkezelni és ellátni az IPPC bélyegzővel. A nem megfelelő fát saját költségén visszautasíthatja vagy fertőtlenítheti.
-
+Ez a fa csomagolásra vonatkozó nemzetközi szabvány. A tömörfa ládákat, raklapokat és tömlőt 30 percig 56°C-ra kell hőkezelni, és el kell látni az IPPC bélyegzőt. A nem megfelelő fát saját költségén visszautasíthatja vagy fertőtlenítheti.
 </details>
 
 <details>
 <summary><strong>3. Hogyan akadályozhatom meg az autóalkatrészek rozsdásodását a tartályban?</strong></summary>
 
-Használjon együtt három réteget: VCI papírt vagy fóliát a fémfelület közelében, nedvességzárót az alkatrész körül, és szárítószert a burkolaton belül. Az olaj önmagában nem elegendő egy hosszú tengeri utazáshoz, és az acélszíjak rozsdásodást okozhatnak.
-
+Használjon együtt három réteget: VCI-papírt vagy fóliát a fémfelület közelében, nedvességzárót az alkatrész körül, és szárítószert a burkolaton belül. Az olaj önmagában nem elegendő egy hosszú tengeri utazáshoz, az acélpánt pedig rozsdát vezethet be.
 </details>
 
 <details>
 <summary><strong>4. Mi az a konténeres eső, és hogyan előzhetem meg?</strong></summary>
 
-Kondenzáció akkor keletkezik, amikor egy konténer éjszaka lehűl, és a levegő nedvessége a rakományra csöpög. Vezérelje nedvszívó anyaggal, száraz töltéssel, nedvességzárókkal és páratartalom-jelző kártyákkal. Egy 40 láb hosszúságú tartályhoz gyakran 12-14 kg kalcium-klorid szárítószerre van szükség.
-
+A kondenzáció akkor képződik, amikor éjszaka lehűl egy konténer, és a levegő nedvessége a rakományra csöpög. Irányítsd ezt nedvszívó anyaggal, szárazrakodással, nedvességzárókkal és páratartalom-jelző kártyákkal. Egy 40 láb-os konténerhez gyakran 12-14 kg kalcium-klorid szárítószer kell.
 </details>
 
 <details>
 <summary><strong>5. Kérhetek-e kártérítést, ha a csomagolás megsérül?</strong></summary>
 
 Gyakran csak részben. A fuvarozók és biztosítók kizárják az elégtelen csomagolást, és a felelősséget általában csomagonként korlátozzák, például a vonatkozó szabályok szerint 666,67 SDR. A rossz csomagolás miatt megsérült nagy értékű alkatrész a legtöbb veszteséget okozhatja.
-
 </details>
 
 <details>
 <summary><strong>6. Doboz, láda vagy raklap, melyiket használjam?</strong></summary>
 
 A körülbelül 15 kg alatti könnyű alkatrészek erős kartondobozokban szállíthatók. A törékeny elektronikának hab- és antisztatikus védelemre van szüksége. A durván 150 font feletti nehéz egységekhez ISPM 15 ládák szükségesek belső merevítéssel. A tömeges rendelések sztreccs fóliával ellátott raklapokra kerülnek.
-
 </details>
 
 <details>
 <summary><strong>7. Mennyi szárítószerre van szükségem?</strong></summary>
 
-Ez a konténer méretétől és az út hosszától függ. Egy 20 láb hosszúságú tartály általában 6-8 kg kalcium-kloridot használ; egy 40 láb 12-14 kg-ot használ. Helyezzen oszlopokat a falakra és zsákokat a rakomány tetejére, és tegyen páratartalom-kártyákat a lezárt csomagokba.
-
+Ez a konténer méretétől és az út hosszától függ. Egy 20 láb hosszúságú konténer általában 6-8 kg kalcium-kloridot használ; egy 40 láb hosszúság 12-14 kg. Helyezzen oszlopokat a falakra és zsákokat a rakomány tetejére, és tegyen páratartalom-kártyákat a lezárt csomagokba.
 </details>
 
 <details>
 <summary><strong>8. Mit mondjak a szállítómnak a csomagolásról a gyártás előtt?</strong></summary>
 
-Adja meg a csomagolás módját a megrendelésben, kérjen ISPM 15 fát, ha használt, kérjen fényképeket a csomagoláskor, és kösse össze a végső fizetést a csomagolás ellenőrzésével. A bal oldali specifikáció olyan specifikáció, amelyre nem hivatkozhat.
-
+Adja meg a csomagolás módját a vásárlási megrendelésben, kérjen ISPM 15 fát, ha használt, kérjen fényképeket a csomagolásnál, és kösse össze a végső fizetést a csomagolás ellenőrzésével. A szóban hagyott specifikáció olyan specifikáció, amelyre nem hivatkozhat.
 </details>
 
 <details>
 <summary><strong>9. Hogyan ellenőrizhetem a csomagolást a gyár felkeresése nélkül?</strong></summary>
 
-Kérjen élő videót a csomagolósorról, fényképeket a láda belsejéről bezárás előtt, a használt szárítóanyagról és VCI-ről, valamint az IPPC bélyegzőről. Virtuális ellenőrzési útmutatónk bemutatja, hogyan futtassa ezt az ellenőrzést.
-
+Kérjen élő videót a csomagolósorról, fényképeket a láda belsejéről bezárás előtt, a használt szárítóanyagról és VCI-ről, valamint az IPPC-bélyegzőről. Virtuális audit útmutatónk megmutatja, hogyan kell ezt az ellenőrzést végrehajtani.
 </details>
 
 ## Kapcsolódó források

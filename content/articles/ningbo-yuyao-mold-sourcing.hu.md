@@ -1,7 +1,7 @@
 ---
-title: "Ningbo és Yuyao penészbeszerzés: 3 napos utazás autóalkatrészekért"
-description: "A vevő 3 napos penészbeszerzési útvonala Ningbón és Yuyaón keresztül. Melyik körzet melyik formát gyártja, valós szerszámköltségek, T1 időzítés, és hogyan lehet elkerülni a bezáródást."
-lead: "A vevő 3 napos penészbeszerzési útvonala Ningbón és Yuyaón keresztül. Melyik körzet melyik formát gyártja, valós szerszámköltségek, T1 időzítés, és hogyan lehet elkerülni a bezáródást."
+title: "Ningbo és Yuyao formabeszerzés"
+description: "Formabeszerzés Ningbóban és Yuyaoban: háromnapos útvonal, műhelyek és ellenőrzési lista egyedi autóalkatrész-formákhoz."
+lead: "Formabeszerzés Ningbóban és Yuyaoban: háromnapos útvonal, műhelyek és ellenőrzési lista egyedi autóalkatrész-formákhoz."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Kínai autóalkatrészek beszerzésének alapjai"
@@ -40,15 +40,15 @@ A cím kiérdemelt. De a hasznos része a térkép, nem a szlogen.
 
 A régió a következőképpen osztja fel a munkát:
 
-| Kerület | Penész különlegesség | Tipikus automatikus alkalmazás |
+|kerületben|Penész különlegesség|Tipikus automatikus alkalmazás|
 |---|---|---|
-| Ninghai | Nagyméretű műanyag formák | Lökhárítók, ajtólapok, belső terek |
-| Beilun | Présöntő formák | Akkumulátor tálcák, szerkezeti részek |
-| Yuyao | Precíziós műanyag formák | Kárpitok, házak, csatlakozók, lencsék |
-| Cixi | Készülék formák | Házak, napi használatú műanyag alkatrészek |
-| Yinzhou | Öntőformák autóalkatrészekhez | Alkatrész-szerszámok és szerelvények |
-| Xiangshan | Öntőformák | Fémöntő szerszámok |
-| Beilun és Zhenhai | Precíziós és új energetikai formák | Hűtőbordák, inverter alkatrészek |
+|Ninghai|Nagyméretű műanyag formák|Lökhárítók, ajtólapok, belső terek|
+|Beilun|Présöntő formák|Akkumulátor tálcák, szerkezeti részek|
+|Yuyao|Precíziós műanyag formák|Kárpitok, házak, csatlakozók, lencsék|
+|Cixi|Készülék formák|Házak, napi használatú műanyag alkatrészek|
+|Yinzhou|Öntőformák autóalkatrészekhez|Alkatrész szerszámok és szerelvények|
+|Xiangshan|Öntőformák|Fémöntő szerszámok|
+|Beilun és Zhenhai|Precíziós és új energetikai formák|Hűtőbordák, inverter alkatrészek|
 
 Az egyik vásárló lökhárítószerszámot és kis érzékelőházat szeretett volna. Mindkettőt egy Yuyao boltba küldte. A lakhatási árajánlat éles volt. A lökhárító árajánlat nem volt, mert az üzlet főleg precíziós formákat vág. A lökhárítót Ninghaiba helyezte. Ugyanaz a tartomány, megfelelő kerület, jobb ár.
 
@@ -84,12 +84,12 @@ Ez azért fontos, mert eltávolítja az átadásokat. Minden átadás költsége
 
 A vásárlók többet kérdeznek, mint bármelyik másikat: mennyibe kerül az eszköz? Itt vannak a tipikus Yuyao tartományok.
 
-| Szerszám típusa | Árkategória | T1 minta | A legjobb |
+|Szerszám típusa|Árkategória|T1 minta|Legjobb hozzá|
 |---|---|---|---|
-| Egyetlen üreg, nincs mellékhatás | 800–2000 USD | ~2 hét | Egyszerű zárójelek, sapkák |
-| Két üreg mellékhatásokkal | 2500–6000 USD | 3-4 hét | Házak, kárpitok |
-| Komplex melegfutó, 4 üreges | 8 000–18 000 USD | 5-6 hét | Nagy volumenű alkatrészek |
-| Nagyméretű gépjármű lökhárító szerszám | Magasabb, projektenként jegyzett | 6+ hét | Külső panelek |
+|Egyetlen üreg, nincs mellékhatás|800–2000 USD|~2 hét|Egyszerű zárójelek, sapkák|
+|Két üreg mellékhatásokkal|2500–6000 USD|3-4 hét|Házak, kárpitok|
+|Komplex melegfutó, 4 üreges|8 000–18 000 USD|5-6 hét|Nagy volumenű alkatrészek|
+|Nagyméretű gépjármű lökhárító szerszám|Magasabb, projektenként jegyzett|6+ hét|Külső panelek|
 
 Ezek a számok a sencseni egyenértékű szerszámok 40–60%-át teszik ki. Ezek messze elmaradnak az európai és észak-amerikai arányoktól. A Yuyao-i szerszámgyártó munkaerő 30–40%-kal alacsonyabb, mint Sencsen vagy Sanghaj.
 
@@ -108,7 +108,7 @@ Három nap elég, ha felkészülsz. Egy héttel előre küldje el a rajzokat és
 - **Afternoon:** látogasson el egy injekciós és felületkezelő vonalra.
 - **Kimenet:** két szerszámárajánlat T1 dátummal és a gyantaköltség alapvonallal.
 
-3D-s fájlt hozzon, ne fényképet. A penészműhelyek nem tudnak pontosan idézni a képekről. Kérdezd meg, hány üreget javasolnak és miért. Egy kétüregű szerszám többe kerül, de akár évi 20 000 darabot is megtérülhet.
+3D-s fájlt hozzon, ne fényképet. A penészműhelyek nem tudnak pontosan idézni a képekről. Kérdezze meg, hány üreget javasolnak és miért. Egy kétüregű szerszám többe kerül, de akár évi 20 000 darabot is megtérülhet.
 
 ### 2. nap: Ninghai, nagy műanyag alkatrészek
 
@@ -163,15 +163,15 @@ Az alacsony szám nem mindig jó árajánlat. Nézz meg öt dolgot.
 ### Acél, üregek és ciklusidő
 
 - Kérdezze meg az acélminőséget a maghoz és az üreghez. A keményebb acél többe kerül, de tovább tart.
-- Kérdezd meg, hány üreg. Több üreg csökkenti a darab árát, de növeli a szerszámköltséget.
+- Kérdezze meg, hány üreg. Több üreg csökkenti a darab árát, de növeli a szerszámköltséget.
 - Kérdezze meg a ciklus várható időtartamát másodpercben. A ciklusonként megtakarított tíz másodperc megváltoztatja az egységköltséget.
-- Kérdezd meg, kié a szerszám. Ez a nagy.
+- Kérdezze meg, kié a szerszám. Ez a nagy.
 
 ### A tulajdonosi záradék, amely később megmenti Önt
 
 Írja be a forma tulajdonjogát a saját nevére a szerződésben. Jegyezze fel a formaszámot, és készítsen fényképeket a szerszámról a cikkszámával. Adjon hozzá egy záradékot, amely lehetővé teszi az eszköz áthelyezését egy másik gyárba.
 
-Itt egy igazi kudarc. Egy vevő fizetett egy 6000 USD értékű öntőformáért, és soha nem írta le a tulajdonjogát. Két évvel később át akarta helyezni a gyártást. A szállító azt mondta, hogy a szerszám az övé. A vevő ismét fizetett, hogy visszaszerezze a saját formáját. Ez gyakran megtörténik. Ne hagyd, hogy megtörténjen veled.
+Itt egy igazi kudarc. Egy vevő fizetett egy 6000 USD értékű öntőformáért, és soha nem írta le a tulajdonjogát. Két évvel később át akarta helyezni a gyártást. A szállító azt mondta, hogy a szerszám az övé. A vevő ismét fizetett, hogy visszaszerezze a saját formáját. Ez gyakran megtörténik. Ne hagyja, hogy megtörténjen Önnel.
 
 Kérjen T1, T2 és T3 mintákat. T1 ellenőrzi az alakot. T2 csekk illeszkedik. A T3 ellenőrzi az anyagot és a kivitelt. A szerszám végső egyenlegét csak a T3 jóváhagyása után fizesse ki.
 
@@ -204,7 +204,7 @@ Kérje meg a szimulációs jelentés megtekintéséhez. A CAE-be beruházó üzl
 
 Egy lámpaház vásárlója kihagyta ezt a lépést. Az első T1 minta felületén látható hegesztési vonal volt. Az üzletnek újra kellett vágnia a kaput és szellőzőt kellett beépíteni. Két hét elveszett. Az áramlási jelentés tízperces áttekintése megfogta volna az acélvágás előtt.
 
-**Szakértői megjegyzés:** A CAE nem luxus egy összetett részhez. Ez egy olcsó biztosítás. Kérd az idézetben.
+**Szakértői megjegyzés:** A CAE nem luxus egy összetett részhez. Ez egy olcsó biztosítás. Kérd az árajánlatban.
 
 ## A Ningbo penészbeszerzés őszinte hátrányai
 

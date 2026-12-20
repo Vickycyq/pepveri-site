@@ -1,7 +1,7 @@
 ---
-title: "Taizhou autóalkatrész-klaszter: motorok, motorkerékpárok és hajtóművek"
-description: "A Zhejiang Taizhou autóalkatrész-klaszterében. Yuhuan 4000 beszállítója, Wenling fogaskerekei, Qianjiang motorkerékpárjai, valós exportadatok és az ottani források."
-lead: "A Zhejiang Taizhou autóalkatrész-klaszterében. Yuhuan 4000 beszállítója, Wenling fogaskerekei, Qianjiang motorkerékpárjai, valós exportadatok és az ottani források."
+title: "Tajcsou autóalkatrész-klaszter Kínában"
+description: "A tajcsoui autóalkatrész-klaszter: motorok, motorkerékpárok és hajtáslánc alkatrészek – beszállítók, MOQ és fő piacok."
+lead: "A tajcsoui autóalkatrész-klaszter: motorok, motorkerékpárok és hajtáslánc alkatrészek – beszállítók, MOQ és fő piacok."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Kínai autóalkatrészek beszerzésének alapjai"
@@ -17,11 +17,11 @@ faqs:
   - q: "Miért fontos a Wenling a felszerelést vásárlók számára?"
     a: "A Wenling több mint 2000 autóalkatrész-gyártó céggel rendelkezik, amelyek sebességváltók, fogaskerekek, kerékagyak, fékek és ablaktörlők köré épülnek. 2025-ben 4,95 milliárd jüan értékben exportált autóalkatrészeket, és Oroszország lett a második legnagyobb exportpiaca."
   - q: "A Taizhou komplett motorkerékpárokat és motorokat gyárt?"
-    a: "Igen. A Qianjiang Motorcycle közel 20 modellt és alapmotort mutat be a kantoni vásáron. Its 800RR raced in the World Superbike Championship. A helyi motorkerékpár-export bázisnak több mint 130 vállalata van, és 2025-ben 8,71 milliárd jüan exportált."
+    a: "Igen. A Qianjiang Motorcycle közel 20 modellt és alapmotort mutat be a kantoni vásáron. 800RR-je a Superbike világbajnokságon versenyzett. A helyi motorkerékpár-export bázisnak több mint 130 vállalata van, és 2025-ben 8,71 milliárd jüan exportált."
   - q: "A Taizhou jó az elektromos járművek alkatrészeihez?"
-    a: "Igen, de egy fenntartással. All 11 listed Taizhou auto firms have EV business. Yinlun won over CNY 2.4 billion in EV thermal management orders in 2025. Shuanghuan makes EV gears. Az eltolódás valós, de egyenetlen a klaszterben."
-  - q: "Hogyan jutok el a Taizhou beszállítókhoz?"
-    a: "Most buyers fly into Ningbo or Taizhou Luqiao airport. Yuhuan a Taizhou kikötő és a Ningbo-Zhoushan kikötő közelében található. A buyer can tour a Yuhuan factory in the morning and reach a Wenling gear plant by afternoon."
+    a: "Igen, de egy fenntartással. Mind a 11 listán szereplő Taizhou autógyártó cég rendelkezik elektromos járművekkel. A Yinlun 2025-ben több mint 2,4 milliárd jüan értékű elektromos járművek hőkezelési megrendeléseket nyert el. A Shuanghuan EV-fogaskerekeket gyárt. Az eltolódás valós, de egyenetlen a klaszterben."
+  - q: "Hogyan jut el Ön a Taizhoui beszállítókhoz?"
+    a: "A legtöbb vásárló a Ningbo vagy a Taizhou Luqiao repülőtérre repül. Yuhuan a Taizhou kikötő és a Ningbo-Zhoushan kikötő közelében található. A vevő délelőtt bejárhatja a Yuhuan gyárat, délután pedig elérheti a Wenling hajtóműgyárat."
   - q: "Mik a hátrányai a Taizhou-ból történő beszerzésnek?"
     a: "A klaszter nagy, de töredezett. Több mint 6000 vállalata van, de csak 11 jegyzett. A vezetők sokkal nagyobbak, mint a többiek. Sok kis gyár a mennyiségre összpontosít, így a gyári auditok és a minőségellenőrzések számítanak."
   - q: "Hogyan szállíthatok autóalkatrészeket Taizhouból?"
@@ -30,7 +30,7 @@ faqs:
 
 A Taizhou autóalkatrészek beszerzése nem egy piac. Ez Zhejiang megyéinek csoportja, amelyek mindegyike kemény specialitásokkal rendelkezik. A Yuhuan motorokat, fékeket és alvázalkatrészeket gyárt. A Wenling fogaskerekeket, sebességváltókat és agyakat gyárt. Qianjiang olyan motorkerékpárokat épít, amelyek világszinten versenyeznek. Xianju pecséteket gyárt. A városban több mint 6000 autóalkatrész-gyártó és 415 szabályozott cég működik. Ha hajtáslánc-alkatrészeket, motorkerékpárokat vagy sebességváltókat vásárol, ez a klaszter megérdemel egy utazást. Ez az útmutató bemutatja, hogy az egyes megyék mit gyártanak, mit mondanak az exportadatok, és hogyan vásárolhat jól.
 
-A számok erősek. The Yuhuan auto and motorcycle parts industry exported CNY 10.45 billion in the first eight months of 2025, up 15.88%. Taizhou motorkerékpár-export bázisa több mint 130 vállalattal rendelkezik, és 2025-ben 8,71 milliárd jüan exportált, ami 8,5%-os növekedést jelent. A 139. kantoni vásáron Taizhou motorkerékpár-ágazata 56,4 millió USD tervezett üzletet írt alá, ami 247,7%-os növekedést jelent. This is a cluster moving up, not a low-cost backwater.
+A számok erősek. A Yuhuan autó- és motorkerékpár-alkatrészipar 10,45 milliárd jüan exportált 2025 első nyolc hónapjában, ami 15,88%-os növekedést jelent. Taizhou motorkerékpár-export bázisa több mint 130 vállalattal rendelkezik, és 2025-ben 8,71 milliárd jüan exportált, ami 8,5%-os növekedést jelent. A 139. kantoni vásáron Taizhou motorkerékpár-ágazata 56,4 millió USD tervezett üzletet írt alá, ami 247,7%-os növekedést jelent. Ez egy fejlődő klaszter, nem pedig olcsó beszállítói háttér.
 
 ## Miért nem csak a Taizhou egy újabb alkatrészcsoport?
 
@@ -38,11 +38,11 @@ A legtöbb vásárló ismeri a Taizhou-t a formákról. Ez csak a történet fel
 
 ### Gépekre épült város
 
-Taizhou makes molds, pumps, motors, engines and motorcycles. Huangyan, the mold district, is known across China. Geely itt kezdte. The local supply chain grew around metalworking, casting and precision machining.
+A Taizhou formákat, szivattyúkat, motorokat, motorokat és motorkerékpárokat gyárt. Huangyan, a forma gyártásának központja, országszerte ismert. Geely itt kezdte. A helyi ellátási lánc a fémmegmunkálás, az öntés és a precíziós megmunkálás köré nőtt.
 
-Ez az előzmény magyarázza a termékösszetételt. When a region can cast, machine and test, it naturally builds engines and transmissions. Egy sebességváltóházat vásárló nem keres új iparágat. He is using skills the region has refined for decades.
+Ez az előzmény magyarázza a termékösszetételt. Amikor egy régió önthet, megmunkálhat és tesztelhet, természetesen motorokat és sebességváltókat épít. Egy sebességváltóházat vásárló nem keres új iparágat. Olyan készségeket használ, amelyeket a régió évtizedek óta finomított.
 
-One buyer of differential housings put it simply. He sent drawings to a Taizhou castings shop and a coastal trading company. A kereskedő cég három nappal később visszatért egy árral és technikai kérdés nélkül. The Taizhou shop called back in two hours with a draft angle change that cut the part weight by 8%. That answer told him where the real engineering sat.
+A differenciálműházak egyik vásárlója egyszerűen fogalmazott. He sent drawings to a Taizhou castings shop and a coastal trading company. A kereskedő cég három nappal később visszatért egy árral és technikai kérdés nélkül. A Taizhou üzlet két órán belül visszahívott egy huzatszög változtatással, amely 8%-kal csökkentette az alkatrész súlyát. Ez a válasz megmondta neki, hol ül az igazi mérnök.
 
 Az országos térképért tekintse meg [Kína autóalkatrész-ipari klasztereinek áttekintését](https://pepveri.com/hu/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-industrial-clusters/).
 
@@ -150,14 +150,14 @@ A Xianju gumi- és műanyaggyártó cégei az ajtótömítésekről a könnyű e
 
 Tervezéshez használja ezt a táblázatot.
 
-| Beliggenhed | Kernprodukter | Typische Mindestbestellmenge | Prisniveau | Paras Kauf | Hovedmarkiert |
+|Helyszín|Alaptermékek|Jellemző MOQ|Árszint|Legjobb vásárló|Fő piac|
 |---|---|---|---|---|---|
-| Yuhuan | Motor, Bremser, Fahrwerk, 6.000 Variante | 100–1 000 Stk | Lav-midt | Maahantuoja, Großhändler | LatAm, Mellemøsten, Aasia |
-| Wenling | Ausrüstung, Getriebekasser, Navigation, Vinduesviskere | 200–1 000 Stk | Midt | Kaufen Sie Getriebe und Antriebsaggregate | Venäjä, Európa |
-| Qianjiang | Motorradfahrer, Motorfahrer | 20-100 Enheder | Mellem høj | Vertriebshändler, Händler | Latinamerika, Afrika, Európa |
-| Xianju | Gummi- und Kunststoffverpackungen | 500+ Stk | Lav | Segl købere | Indenlandsk és E-Sport |
-| Ruian (Zsecsiang) | Bremse, Suodatin, Stød | 100-500 Stk | Lav-midt | Fuldsortimentsgrossister | Maailmanlaajuinen |
-| Guangdong | Modifikáció, Klang, Elektronik | 50–1 000 Stk | Midt | Handlende, elbilkøbere | Maailmanlaajuinen |
+|Yuhuan|Motorok, fékek, futómű, 6000 fajta|100-1000 db|Alacsony-közép|Importőrök, nagykereskedők|LatAm, Közel-Kelet, Ázsia|
+|Wenling|Fogaskerekek, sebességváltók, agyak, ablaktörlők|200-1000 db|Közepes|Váltó- és hajtáslánc vásárlók|Oroszország, Európa|
+|Qianjiang|Motorkerékpárok, motorok|20-100 egység|Középmagas|Forgalmazók, flottavásárlók|LatAm, Afrika, Európa|
+|Xianju|Gumi és műanyag tömítések|500+ db|Alacsony|Fókavásárlók|Belföldi és export|
+|Rui'an (Zsecsiang)|Fékek, szűrők, lengéscsillapítók|100-500 db|Alacsony-közép|Teljes körű nagykereskedők|Globális|
+|Guangdong|Módosítás, karbon, elektronika|50-1000 db|Közepes|Kereskedők, EV vásárlók|Globális|
 
 ### Amikor Taizhou legyőzi az alternatívákat
 
@@ -179,7 +179,7 @@ Ne küldjön egyetlen ajánlatkérést Taizhou egész területére.
 - Tömítések és gumi alkatrészek: Xianju
 - Formák új alkatrészekhez: Huangyan
 
-Öt idézet a megfelelő megyéből vert húszat az egész városból. Összehasonlítható válaszokat és valós ársávokat kap.
+Öt árajánlat a megfelelő megyéből vert húszat az egész városból. Összehasonlítható válaszokat és valós ársávokat kap.
 
 ### 2. lépés: Ellenőrizze a kisebb gyárat
 
@@ -188,7 +188,7 @@ A legtöbb Taizhou beszállító kicsi. Ez nem probléma, ha a megfelelő dolgok
 - Utazás előtt kérjen élő műhelyvideót
 - Párosítsa a vállalkozói engedélyt a bankszámla nevével
 - Kérje a folyamatképességi jelentést, ne csak egy mintát
-- Kérdezd meg, hogy ki és hol hőkezeli a fogaskerekeket
+- Kérdezze meg, hogy ki és hol hőkezeli a fogaskerekeket
 - Rendeljen mintát két gyárból
 
 Egy európai vevő egyszer csak az ár alapján választott egy Wenling hajtóműgyárat. Az első minták átmentek. 5000 egységnél a keménység tételenként változott. A hőkezelés szállítója megváltozott. Ellenőrizte a fogaskerékműhelyt, de nem az albeszállítót. Taizhouban a második szint számít.
@@ -207,9 +207,9 @@ Mechanikai szakkifejezéseket ismerő könyvtolmácsok. Előfordulhat, hogy egy 
 
 ## Az EV Shift Taizhouban
 
-Taizhou változik. Mind a 11 tőzsdén jegyzett autógyártó cég rendelkezik elektromos járművekkel. Yinlun won more than CNY 2.4 billion in new energy thermal management orders in 2025. Shuanghuan Gear makes EV gears as a core profit source. Xianju's rubber and plastic firms are moving from door seals to lightweight EV seals, with annual growth of 22%.
+Taizhou változik. Mind a 11 tőzsdén jegyzett autógyártó cég rendelkezik elektromos járművekkel. A Yinlun 2025-ben több mint 2,4 milliárd jüan értékben nyert új energia-hőgazdálkodási megrendeléseket. Shuanghuan Gear makes EV gears as a core profit source. A Xianju gumi- és műanyaggyártó cégei az ajtótömítésekről a könnyű elektromos járművek tömítéseire térnek át, 22%-os éves növekedéssel.
 
-A váltás azonban egyenetlen. A vezetők befektetnek és növekednek. Sok kis üzlet még mindig hagyományos alkatrészeket gyárt. When you source EV components here, ask how much of the factory's output is already for new energy vehicles. The answer tells you whether the supplier is adapting or just talking.
+A váltás azonban egyenetlen. A vezetők befektetnek és növekednek. Sok kis üzlet még mindig hagyományos alkatrészeket gyárt. Amikor itt vásárolja meg az elektromos járművek alkatrészeit, kérdezze meg, hogy a gyár termeléséből mennyi jut már új energiahordozókra. A válaszból kiderül, hogy a szállító alkalmazkodik-e vagy csak beszél.
 
 [Tekintse meg elektromos járművek alkatrészeinek útmutatóját](https://pepveri.com/hu/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/) a termékkategóriákért és szabványokért.
 
@@ -244,7 +244,7 @@ A Wenling több mint 2000 autóalkatrész-gyártó céggel rendelkezik, amelyek 
 <details>
 <summary>Válasz</summary>
 
-Igen. A Qianjiang Motorcycle közel 20 modellt és alapmotort mutat be a kantoni vásáron. Its 800RR raced in the World Superbike Championship. A helyi motorkerékpár-export bázisnak több mint 130 vállalata van, és 2025-ben 8,71 milliárd jüan exportált.
+Igen. A Qianjiang Motorcycle közel 20 modellt és alapmotort mutat be a kantoni vásáron. 800RR-je a Superbike világbajnokságon versenyzett. A helyi motorkerékpár-export bázisnak több mint 130 vállalata van, és 2025-ben 8,71 milliárd jüan exportált.
 </details>
 
 **5. A Taizhou jó az elektromos járművek alkatrészeihez?**
@@ -252,7 +252,7 @@ Igen. A Qianjiang Motorcycle közel 20 modellt és alapmotort mutat be a kantoni
 <details>
 <summary>Válasz</summary>
 
-Igen, de egy fenntartással. All 11 listed Taizhou auto firms have EV business. Yinlun won over CNY 2.4 billion in EV thermal management orders in 2025. Shuanghuan makes EV gears. Az eltolódás valós, de egyenetlen a klaszterben.
+Igen, de egy fenntartással. Mind a 11 listán szereplő Taizhou autógyártó cég rendelkezik elektromos járművekkel. A Yinlun 2025-ben több mint 2,4 milliárd jüan értékű elektromos járművek hőkezelési megrendeléseket nyert el. A Shuanghuan EV-fogaskerekeket gyárt. Az eltolódás valós, de egyenetlen a klaszterben.
 </details>
 
 **6. Hogyan jutok el a Taizhou beszállítókhoz?**
@@ -260,7 +260,7 @@ Igen, de egy fenntartással. All 11 listed Taizhou auto firms have EV business. 
 <details>
 <summary>Válasz</summary>
 
-Most buyers fly into Ningbo or Taizhou Luqiao airport. Yuhuan a Taizhou kikötő és a Ningbo-Zhoushan kikötő közelében található. A buyer can tour a Yuhuan factory in the morning and reach a Wenling gear plant by afternoon.
+A legtöbb vásárló a Ningbo vagy a Taizhou Luqiao repülőtérre repül. Yuhuan a Taizhou kikötő és a Ningbo-Zhoushan kikötő közelében található. A vevő délelőtt bejárhatja a Yuhuan gyárat, délután pedig elérheti a Wenling hajtóműgyárat.
 </details>
 
 **7. Mik a hátrányai a Taizhou-ból történő beszerzésnek?**

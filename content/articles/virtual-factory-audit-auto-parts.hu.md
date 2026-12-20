@@ -1,7 +1,7 @@
 ---
-title: "Autóalkatrészek virtuális gyári auditja: mit érdemes ellenőrizni anélkül, hogy Kínába látogatna"
-description: "Ellenőrizzen egy autóalkatrész-beszállítót anélkül, hogy Kínába repülne. Élő séta szkript, dokumentumok keresztellenőrzése, piros zászlók és mikor kell hozzáadni egy harmadik féltől származó ellenőrt."
-lead: "Ellenőrizzen egy autóalkatrész-beszállítót anélkül, hogy Kínába repülne. Élő séta szkript, dokumentumok keresztellenőrzése, piros zászlók és mikor kell hozzáadni egy harmadik féltől származó ellenőrt."
+title: "Virtuális gyáraudit autóalkatrészekhez"
+description: "Autóalkatrész-beszállító virtuális gyárauditja: mit ellenőrizzen videóhívásban a nyersanyagtól a csomagolásig, Kínába utazás nélkül."
+lead: "Autóalkatrész-beszállító virtuális gyárauditja: mit ellenőrizzen videóhívásban a nyersanyagtól a csomagolásig, Kínába utazás nélkül."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Beszerzési szempontok"
@@ -74,17 +74,17 @@ Egy valódi vonalat üzemeltető beszállító könnyen kezeli ezeket. Aki kölc
 
 Egy véletlenszerű videotúra időt veszít. Futtasson rögzített napirendet, és hasonlítsa össze a szállítókat ugyanazon bizonyíték alapján. A strukturált virtuális gyári audit körülbelül egy órát vesz igénybe, és olyan megjegyzéseket hagy maga után, amelyeket később megvédhet.
 
-| Темп | Сегмент | O quello che confermo |
+|Idő|Szakasz|Mit erősítsen meg|
 |---|---|---|
-| 0-5 perc | Проведение и идентификация | Лицензия на фотокамеру, название zbieżna |
-| 5–15 perc | Альмасен де Материя Прима | Гради, этикиета лотти, варунки узброженя. |
-| 15 за 30 perc | Линия ди Монтаджо | Funzionanti gép, azonosító cél, ordini di lavoro. |
-| 30 és 40 perc között | Лаворо с току | Если вы находитесь в стадии разработки, мы не можем завершить выпуск продукции. |
-| 40-50 perc | Специалисты и лаборатории | Medidores, этические калибры, конфигурация теста, проверка |
-| 50-55 perc | Imballaggio és Spedycja | Cajas, etiquetas, estoque, envio para quem. |
-| 55 de 60 perc | Пергунтас | Eigentum des Prozesses, Unterauftragnehmer, Kapazität. |
+|0-5 százalék|Intro és identitás|Engedély a kamerán, név egyezik a kapcsolattartóval|
+|5-15 perc|Nyersanyag bolt|Minőségek, tételcímkék, tárolási körülmények|
+|15-30 perc|Gyártósor|Gépek működnek, névtáblák, munkarendelések|
+|30-40 perc|Munka folyamatban|Alkatrészek különböző szakaszokban, nem csak késztermékek|
+|40-50 perc|Ellenőrzés és labor|Mérőeszközök, kalibrációs címkék, vizsgálati berendezés, nyilvántartások|
+|50-55 perc|Csomagolás és kiszállítás|Dobozok, címkék, készlet, kinek a szállítmánya|
+|55-60 perc|Kérdések|Folyamatgazdálkodás, alvállalkozás, kapacitás|
 
-Kövesse ugyanazt a sorrendet minden jelöltnél. Ezután a jegyzetei sorra kerülnek, és a virtuális gyári audit tisztességes összehasonlítássá válik a benyomások sorozata helyett. Kérdezd meg, kié a folyamat egyes lépései. Az a beszállító, aki azt mondja, hogy "mindent megteszünk" egy kis telephelyen, az igazságot feszegeti, vagy eltitkolja az alvállalkozót. Jegyezze fel a gépneveket és a látott tételszámokat. Amikor a következő beszállítóval beszél, ugyanazok a kérdések élesebbek lesznek.
+Kövesse ugyanazt a sorrendet minden jelöltnél. Ezután a jegyzetei sorra kerülnek, és a virtuális gyári audit tisztességes összehasonlítássá válik a benyomások sorozata helyett. Kérdezze meg, kié a folyamat egyes lépései. Az a beszállító, aki azt mondja, hogy "mindent megteszünk" egy kis telephelyen, az igazságot feszegeti, vagy eltitkolja az alvállalkozót. Jegyezze fel a gépneveket és a látott tételszámokat. Amikor a következő beszállítóval beszél, ugyanazok a kérdések élesebbek lesznek.
 
 Egy importőr ezt három féktárcsa beszállítón futtatta. Ketten tiszta vonalakat mutattak, és szabadon válaszoltak. A harmadik egy készáru-falon tartotta a kamerát, és nem volt hajlandó belépni a gépcsarnokba. Ő volt a legolcsóbb. Ő volt az egyetlen, akit a vevő elejtett.
 
@@ -115,7 +115,7 @@ Egyes jelek ártalmatlanok. Másoknak le kell állítaniuk a rendelést. A virtu
 - Jel, amely minden alkalommal leesik, amikor a kamera gyártási üzemmódba kapcsol.
 - Csak kész alkatrészek láthatók, munka nincs folyamatban.
 - A jogosítvánnyal nem illő faltábla.
-- Egy idézet messze az üzem látszólagos kapacitása alatt.
+- Egy árajánlat messze az üzem látszólagos kapacitása alatt.
 - A mintákat a gyártól eltérő városból szállították.
 - Olyan válaszok, amelyek soha nem neveznek meg egy gépet, egy folyamatlépést vagy egy köteget.
 
@@ -139,15 +139,15 @@ Egy dubai importőr szállított egy első megrendelt felfüggesztő karokat, am
 
 Egyik módszer sem mindig megfelelő. Párosítsa a módszert a kockázattal és a színpaddal.
 
-| Ситуация | Wykorzystaj виртуальный | Wykorzystaj witrynę Web |
+|Helyzet|Virtuális út|Helyszíni út|
 |---|---|---|
-| Первый контакт, много кандидатов | Си | Нейн |
-| Pedido de teste pequeno, peça de baso riesgo | Си | Нейн |
-| Anbieter в другом регионе | Си | Тальволта |
-| Структурная конструкция клуба безопасности | Erkennung einzelner Personen | Сим, Antes machen Lautstärke |
-| Wielkie tempo produkcji | Нейн | Си |
-| Ринноваре на великом месте | Шнелле Верарбайтунг | Аудитория полностью окресово |
-| Spór oder Falha de Qualidade | Ташма Грундирунг | «Фацер Эйне Беглеитунг» |
+|Első kapcsolat, sok jelölt|Igen|Nem|
+|Kis próbarendelés, alacsony kockázatú rész|Igen|Nem|
+|Szállító egy másik régióban|Igen|Talán|
+|Biztonsági vagy szerkezeti alkatrész|Csak szűrésre|Igen, a hangerő előtt|
+|Nagy első gyártási sorozat|Nem|Igen|
+|Hosszú tervezett beszállító megújítása|Gyors ellenőrzés|Időszakos teljes audit|
+|Vitás ügy vagy minőségi hiba|Első lépés|Utánkövetés|
 
 Az olcsó út először virtuális, később a helyszínen. A hívás segítségével egy nyolcas listát kettőre csökkentsen. Ezután költse el utazási költségvetését a két fontos dologra. [Személyes beszerzési útmutatónk](https://pepveri.com/hu/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) elmagyarázza, mit kell tennie, ha már a padlón van.
 
@@ -178,8 +178,7 @@ Az a beszállító, aki erre a listára készül, nem rossz jel. Egy szállító
 <details>
 <summary>Válasz</summary>
 
-Igen, de korlátokkal. Az élő videós audit és a dokumentumellenőrzés megerősítheti a webhely létezését, a gépek futását, és az emberek ismerik a folyamatukat. Nem tudja bizonyítani a tétel nyomon követhetőségét, vagy azt, hogy a gyár pontosan az Ön megrendelését adta. Ha nagy a tét, adjon hozzá harmadik fél ellenőrzését.
-
+Igen, de korlátokkal. Az élő videós audit és a dokumentumellenőrzés megerősítheti a helyszín létezését, a gépek futnak, és az emberek ismerik a folyamatukat. Nem bizonyítja a tételek nyomon követhetőségét, sem azt, hogy a gyár pontosan megrendelte. Ha nagy a tét, adjon hozzá harmadik fél ellenőrzését.
 </details>
 
 **2. Miért utasítsam el a rögzített gyári videót?**
@@ -187,8 +186,7 @@ Igen, de korlátokkal. Az élő videós audit és a dokumentumellenőrzés meger
 <details>
 <summary>Válasz</summary>
 
-A klipeket újra felhasználják az eladók között. A rögzített körút megmutatja, hogy valaki mit szeretne látni, és amikor az neki megfelelő, leforgatják. Kérjen élő hívást, ahol irányítja a sétát, kérjen előre nem tervezett megállást a raktárban, és figyelje meg, hogyan reagál a beszállító a váratlan kérdésekre.
-
+A klipeket újrafelhasználják az eladók között. A rögzített körút megmutatja, hogy valaki mit szeretne látni, és akkor leforgatják, amikor neki megfelel. Kérjen élő hívást, ahol irányítja a sétát, kérjen előre nem tervezett megállást a raktárban, és nézze meg, hogyan reagál a beszállító a váratlan kérdésekre.
 </details>
 
 **3. Mit keressek egy élő gyári sétán?**
@@ -196,8 +194,7 @@ A klipeket újra felhasználják az eladók között. A rögzített körút megm
 <details>
 <summary>Válasz</summary>
 
-Figyelje az útvonalat a kaputól a nyersanyagtárolón, a gyártósoron, a folyamatban lévő munkán, az ellenőrzésen és a csomagoláson keresztül. Keresse a gép adattábláit, kötegkártyáit, kalibrációs címkéit és az aktív munkát. A késztermékek fala önmagában nagyon keveset bizonyít.
-
+Nézze meg az útvonalat a kaputól a nyersanyagtárolón, a gyártósoron, a folyamatban lévő munkán, az ellenőrzésen és a csomagoláson keresztül. Keresse a gép adattábláit, kötegkártyáit, kalibrációs címkéit és az aktív munkát. Egy készáru fal önmagában nagyon kevésnek bizonyul.
 </details>
 
 **4. – Honnan tudhatom, hogy a videó valóban az ő gyáruk?**
@@ -205,8 +202,7 @@ Figyelje az útvonalat a kaputól a nyersanyagtárolón, a gyártósoron, a foly
 <details>
 <summary>Válasz</summary>
 
-Kérje meg őket, hogy ugyanazon a felvételen mutassák be a vállalkozói engedélyt és a gyári táblát, papírra írva a mai dátumot. Ellenőrizze a nevet az USCC regisztrációval. Kérdezd meg a dolgozókat, hogy mit csinálnak. Ellenőrizze a címet a térképen. Számos apró megerősítés megverte a csiszolt videót.
-
+Kérje meg őket, hogy mutassák meg a cégengedélyt és a gyári jelzést ugyanazon a felvételen, a mai dátumot papírra írva. Ellenőrizze a nevet az USCC regisztrációval. Kérdezze meg a dolgozókat, hogy mit csinálnak. Ellenőrizze a címet a térképen. Számos kis visszaigazolás ver egy csiszolt videót.
 </details>
 
 **5. Mit nem tud ellenőrizni egy virtuális audit?**
@@ -214,8 +210,7 @@ Kérje meg őket, hogy ugyanazon a felvételen mutassák be a vállalkozói enge
 <details>
 <summary>Válasz</summary>
 
-Nem tudja bizonyítani, hogy valójában ki készítette a tételt, a valós havi kapacitást, azt, hogy a tanúsítványok lefedik-e az adott vonalat, vagy hogy a szállító alvállalkozót köt-e. Ezekhez tételnyilvántartásra, tesztjelentésekre, harmadik fél által végzett ellenőrzésre vagy helyszíni látogatásra van szükség a nagy megrendelés előtt.
-
+Nem tudja bizonyítani, hogy valójában ki készítette a tételt, a valós havi kapacitást, azt, hogy a tanúsítványok lefedik-e azt a vonalat, vagy hogy a szállító alvállalkozói szerződést köt-e. Ezekhez tételnyilvántartások, tesztjelentések, harmadik fél által végzett ellenőrzés vagy helyszíni szemle szükséges egy nagy megrendelés előtt.
 </details>
 
 **6. Mikor kell fizetni a harmadik fél által végzett gyári ellenőrzésért?**
@@ -223,8 +218,7 @@ Nem tudja bizonyítani, hogy valójában ki készítette a tételt, a valós hav
 <details>
 <summary>Válasz</summary>
 
-Ha az első rendelés nagy, az alkatrész biztonsági vonatkozású, nincs előzetes előzménye a szállítóval, vagy a videó kétségeket ébreszt. Az ellenőr a helyszínen ellenőrizheti a vonalat, szemtanúja lehet a mintáknak és megerősítheti a dokumentumokat a potenciális veszteség töredékére.
-
+Ha az első rendelés nagy, az alkatrész biztonsági vonatkozású, nincs korábbi előzménye a szállítóval, vagy a videó kétségeket ébreszt. Az ellenőr ellenőrizheti a vonalat, szemtanúja lehet a mintáknak és megerősítheti a dokumentumokat a helyszínen, a lehetséges veszteség töredékéért.
 </details>
 
 **7. – Mi a különbség a virtuális és a helyszíni audit között?**
@@ -232,8 +226,7 @@ Ha az első rendelés nagy, az alkatrész biztonsági vonatkozású, nincs előz
 <details>
 <summary>Válasz</summary>
 
-A virtuális audit gyors, olcsó és alkalmas a szűrésre. A helyszíni audit lehetővé teszi az alkatrészek érintését, a gépek kinyitását, a kalibráció ellenőrzését és a kötegelt rekordok szűrők nélküli olvasását. Használja a virtuális listát, és a helyszínen, mielőtt elkötelezi magát a mennyiség mellett.
-
+A virtuális audit gyors, olcsó és alkalmas az átvilágításra. A helyszíni audit segítségével megérintheti az alkatrészeket, megnyithatja a gépeket, ellenőrizheti a kalibrációt és szűrők nélkül olvashatja a kötegelt rekordokat. Használja a virtuális listát, és a helyszínen, mielőtt elkötelezi magát a mennyiségre.
 </details>
 
 **8. Milyen dokumentumokat kell ellenőriznem videohívás közben?**
@@ -241,8 +234,7 @@ A virtuális audit gyors, olcsó és alkalmas a szűrésre. A helyszíni audit l
 <details>
 <summary>Válasz</summary>
 
-A vállalkozási engedély és annak 18 jegyű kódja, bármely IATF 16949 vagy ISO tanúsítvány hatálya, friss anyagtanúsítvány és a bank kedvezményezettjének neve. Mindegyiknek meg kell egyeznie a kamerán látható névvel és webhelytel.
-
+A vállalkozási engedély és annak 18 számjegyű kódja, bármely IATF 16949 vagy ISO tanúsítvány hatálya, egy friss anyagtanúsítvány és a bank kedvezményezettjének neve. Mindegyiknek meg kell egyeznie a kamerán látható névvel és webhelytel.
 </details>
 
 **9. – Mik a piros zászlók egy virtuális gyári audit során?**
@@ -250,8 +242,7 @@ A vállalkozási engedély és annak 18 jegyű kódja, bármely IATF 16949 vagy 
 <details>
 <summary>Válasz</summary>
 
-Élő hívás visszautasítása, jelesés a kulcsfontosságú pillanatokban, csak a kész alkatrészek láthatók, a jogosítványnak nem megfelelő tábla, az üzemmérethez nem illő árajánlat és más címről érkező minták. Ezek közül bármelyik kettőnek le kell állítania a rendelést.
-
+Élő hívás visszautasítása, a jelzés a kulcsfontosságú pillanatokban leesik, csak a kész alkatrészek láthatók, az engedélyhez nem illő tábla, az üzemmérethez nem illő árajánlat és a más címről érkező minták. Ezek közül bármelyik kettő leállítja a rendelést.
 </details>
 
 ## Kapcsolódó források

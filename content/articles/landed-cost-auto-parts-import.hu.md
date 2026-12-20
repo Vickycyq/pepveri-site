@@ -1,7 +1,7 @@
 ---
-title: "A Kínából importált autóalkatrészek leszállási költségének kiszámítása"
-description: "Lépésről lépésre leszállt költség képlet a Kínából származó autóalkatrészekhez: vám, 301. szakasz, MPF, HMF, közvetítői díjak, kidolgozott példák és a vevők által hiányolt rejtett költségek."
-lead: "Lépésről lépésre leszállt költség képlet a Kínából származó autóalkatrészekhez: vám, 301. szakasz, MPF, HMF, közvetítői díjak, kidolgozott példák és a vevők által hiányolt rejtett költségek."
+title: "Autóalkatrész-import teljes költsége"
+description: "A Kínából származó autóalkatrészek teljes leszállítási költsége: vám, fuvar, biztosítás és rejtett díjak lépésről lépésre kiszámolva."
+lead: "A Kínából származó autóalkatrészek teljes leszállítási költsége: vám, fuvar, biztosítás és rejtett díjak lépésről lépésre kiszámolva."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Beszerzési szempontok"
@@ -60,17 +60,17 @@ A munkaképlet egy összeg. Írd le egyszer, és használd minden megrendelésn�
 
 **Szállítási költség = termékköltség + fuvar + biztosítás + vám + különleges tarifák + szövetségi díjak + kikötői díjak + kötvény + közvetítői díjak + helyi szállítás**
 
-| Складник | Цича Эло Кобра | Набери базу | квадо атерриза |
+|Összetevő|Ki számítja fel|Jellemző alap|Mikor merül fel|
 |---|---|---|---|
-| Специализированные продукты | Анбиетера | Валоре ди Фатто | Prima della tua spedizione |
-| Фрота Интернационале | Транспортная смазка Транспорт | На портелли, CBM lub кг | Keine Reservierung oder Freiheit |
-| Служба безопасности дель аддебито | Регулятор | 0,3–0,5 % рифиути | Я это делаю |
-| База Дебер | Автострада Адуанера | Tasa HTS × Tapferkeit imponível | Все антипасто |
-| Абшнита 301 | Автострада Адуанера | Tasa × Tapferkeit imponível | Все антипасто |
-| МПФ и ХМФ | Автострада Адуанера | Процент Wartości Aggiunto | Все антипасто |
-| Порту и манипуляция | Терминал и агент | Фиссо на запросение | Легада |
-| Бом и Корредор | Кораджо-люб Фиданцато | Da qui aus oder jährlich | Все антипасто |
-| Локальный Энтреги | Транспортный | На запрос | Selon l'autorizzazione |
+|A termék költsége|Szállító|Számlaérték|Szállítás előtt vagy közben|
+|Nemzetközi fuvar|Fuvarozó vagy szállítmányozó|Konténerenként, CBM vagy kg|Foglaláskor vagy kiadáskor|
+|Árubiztosítás|Biztosító|az érték 0,3-0,5%-a|Indulás előtt|
+|Alapvám|Vámhatóság|HTS tétel × vámérték|Belépéskor|
+|301. szakasz|Vámhatóság|Tétel × vámérték|Belépéskor|
+|MPF és HMF|Vámhatóság|A megadott értéka|Belépéskor|
+|Kikötő és kezelés|Terminál és ügynök|Szállításonként fix|Érkezéskor|
+|Garancia és vámügynök|Bróker vagy kezes|Belépésenként vagy éves szinten|Belépéskor|
+|Helyi kiszállítás|Fuvarozó cég|Szállításonként|Vámkezelés után|
 
 ### Kormányzati díjak a piaci árakkal szemben
 
@@ -118,7 +118,7 @@ Az ügyelet az alkatrészének HS besorolásával kezdődik. A Harmonizált Rend
 
 Egy kínai eredetű alkatrész esetében a vámsor kétrétegű lehet. Az első a normál HTS-árfolyam. A második a 301. szakasz szerinti további kötelezettség, amely erre a kódexre vonatkozik. Ezek a verem; nem helyettesítik egymást.
 
-Az árak és a listák többször változtak. A cikkben szereplő bármely alakzatot tekintse tervezési példaként, ne idézetként. Az ár beállítása előtt erősítse meg a pontos 10 számjegyű kód aktuális árfolyamát a CBP-vel vagy egy engedéllyel rendelkező brókerrel.
+Az árak és a listák többször változtak. A cikkben szereplő bármely alakzatot tekintse tervezési példaként, ne árajánlatként. Az ár beállítása előtt erősítse meg a pontos 10 számjegyű kód aktuális árfolyamát a CBP-vel vagy egy engedéllyel rendelkező brókerrel.
 
 Az osztályozási hibák költségesek. Egy számjegyű hiba kétszámjegyűvel eltolhatja az arányt, és büntetést vonhat maga után. Ha egy alkatrész ésszerűen két kód alá tartozhat, kérjen kötelező érvényű határozatot. Az [Kínai autóalkatrész-exportálási adatok és trendek 2026](https://pepveri.com/hu/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-export-data-trends/) bemutatja, hogyan definiálják a kategóriákat a kereskedelmi statisztikákban, ami segít a kérdés megfogalmazásában.
 
@@ -147,18 +147,18 @@ Egy 50 speciális kiegészítőből álló kis rendelés minimális MPF-et és 1
 
 A számok egyértelművé teszik a módszert. Íme egy közzétett példa kerek számokkal: 2000 egység 5,00 USD FOB-ért Sanghajban, konténeres rakománynál kevesebbet szállítottak. A vám 3,4% alap plusz 7,5% 301. szakasz, mindkettő a 10 000 dolláros vámértékre vonatkozik.
 
-| Линия командосов | Ном | Едностка Делл |
+|Tételsor|Összeg|Egységenként|
 |---|---|---|
-| Продотто, ФОБ | 10 000,00 американских долларов | 5,00 американских долларов |
-| Fletas und Recargas Marítimas LCL | 2.400,00 американских долларов | 1,20 американских доллара |
-| Годовая скидка 3,4 % | 340,00 американских долларов | 0,17 американского доллара |
-| Программа nauczania 301 del 7,5% | 750,00 американских долларов | 0,38 американского доллара |
-| МПФ делло 0,3464 % | 34,64 американских доллара | 0,02 американского доллара |
-| Алло ГМФ 0,125 % | 12,50 американских долларов | 0,01 американского доллара |
-| Служба безопасности дель аддебито | 120,00 американских долларов | 0,06 американского доллара |
-| Ликвидация, ISF és получение бонуса | 550,00 американских долларов | 0,27 американского доллара |
-| Транспорт и работа | 700,00 американских долларов | 0,35 американского доллара |
-| **Przejdź do kein Ziel** | **14 907,14 $** | **7,45$** |
+|Termék, FOB|$10,000.00|$5.00|
+|Ocean LCL fuvar és pótdíjak|$2,400.00|$1.20|
+|Vám 3,4%|$340.00|$0.17|
+|301. szakasz 7,5%|$750.00|$0.38|
+|MPF 0,3464%|$34.64|$0.02|
+|HMF 0,125%|$12.50|$0.01|
+|Árubiztosítás|$120.00|$0.06|
+|Elszámolás, ISF és kötvényrészesedés|$550.00|$0.27|
+|Lehúzás és szállítás|$700.00|$0.35|
+|**Leszállási költség**|**$14,907.14**|**$7.45**|
 
 Egy 5,00 dolláros vételnek látszó alkatrész 7,45 dolláron landol, ami körülbelül 49%-kal a számla felett van. Árazza 5,00 USD-ra, és a teljes hiányt feladja. Figyeljük meg, hogy a fuvar a teljes ár 16%-a, a vám plusz a kínai tarifa pedig további 7%. Egyik sem látható a szállítói árajánlatban.
 
@@ -174,15 +174,15 @@ A veszélyes áruk kezelését igénylő áruk esetében adjon hozzá speciális
 
 A képlet lefedi a szabványos vonalakat. Számos egyéb költség később jelenik meg, és könnyen elhagyható.
 
-| Кусто окультизм | Ранго Типико | Quand le überrascht bist |
+|Rejtett költség|Jellemző tartomány|Mikor okoz meglepetést|
 |---|---|---|
-| Розмова о мояда | 1–3 % номинальной ставки в тон | Илошь на Строе с юанями |
-| Банковская или кредитная карта | 25-től 50 американских долларов, 1-től 3%-ig | Аль Пагар |
-| Prüfung et zusätzliche Ausrüstung. | Этикета от 100 до 300 американских долларов | Когда послание закончилось |
-| Проверенная продукция и сертификация. | От 500 до 5 000 долларов, американский SKU pro | Влач импорт |
-| Laden Sie es vorübergehend auf | 20-40% от сыра козедура | что делать |
-| Entrega dans les Zones éloignées | Этикета от 200 до 800 американских долларов | Когда ты находишься в интерьере |
-| Imposto sobre as devoluções | Totalment pago, pas reembolsado | Lorsque nous vous proposons Kunden Produkte abgeben |
+|Pénznemváltás|az érték 1-3%-a|Amikor RMB-ben fizet|
+|Átutalás vagy akkreditív|25–50 USD vagy 1–3%|Fizetéskor|
+|Vámvizsgálat és tárolás|100-300 dollár naponta|Amikor egy szállítmányt tartanak|
+|Termékvizsgálat és tanúsítás|SKU-nként 500–5000 USD|Importálás előtt|
+|Csúcsidőszaki pótdíj|20-40%-kal az árajánlat felett|augusztustól októberig|
+|Távoli területi szállítás|200-800 dollár szállítmányonként|Amikor a raktár a szárazföldön van|
+|Visszáru vámja|Teljesen kifizetve, vissza nem térítve|Amikor a vásárlók visszaküldik az árut|
 
 A Long Beach-en egy dokumentáció kibocsátása miatt tartott konténer napi 275 dollárba került egy importőrnek négy napon keresztül. Ez 1100 dollár volt egy 6000 dolláros szállítmányon, a pénzt, amit soha nem modellezett. Egy másik megrendelés háromnapos visszatartása egységenként 3 dollárt növelt.
 
@@ -198,63 +198,54 @@ Hozzon létre oszlopokat a szállítói cikkszámhoz, egységárhoz, mennyiségh
 <summary><strong>1. Mennyi az autóalkatrész-importálási költség?</strong></summary>
 
 Ez egy alkatrész teljes költsége, mire megérkezik a raktárba: termék ára, fuvar, biztosítás, vám, tarifák, vámok, közvetítői díjak és helyi szállítás. A szállítói számla csak az első sor.
-
 </details>
 
 <details>
 <summary><strong>2. Hogyan számíthatom ki az egységenkénti kiszállási költséget?</strong></summary>
 
-Adjon hozzá minden költségsort a szállítmányhoz, majd ossza el az egységek számával. Tartsa a rögzített díjakat, például a közvetítői díjakat és az MPF-et külön sorokban, így láthatja, hogyan változnak a megrendelés méretével.
-
+Adjon hozzá minden költségsort a szállítmányhoz, majd ossza el az egységek számával. Tartsa külön sorként a fix díjakat, például a közvetítői díjakat és az MPF-et, így láthatja, hogyan változnak a megrendelés méretével.
 </details>
 
 <details>
 <summary><strong>3. A vámot FOB vagy CIF értékre számítják?</strong></summary>
 
-Az Egyesült Államokban a vám alapja a tranzakció értéke, általában a külföldi kikötőben érvényes FOB érték; fuvarozás és biztosítás kizárva. Az EU és a legtöbb WTO-értékelési ország CIF-alapot használ, így az adóköteles érték magában foglalja a fuvarozást és a biztosítást.
-
+Az Egyesült Államokban a vám alapja a tranzakciós érték, általában a külföldi kikötő FOB-értéke; a fuvarozás és a biztosítás nem szerepel. Az EU és a legtöbb WTO-értékelési ország CIF-alapot használ, így az adóköteles értékbe beletartozik a fuvar és a biztosítás is.
 </details>
 
 <details>
 <summary><strong>4. Mi az MPF és HMF?</strong></summary>
 
-Az MPF az árufeldolgozási díj, a megadott érték 0,3464%-a a törvényi minimumon és maximumon belül. A HMF a kikötőfenntartási díj, amely 0,125%, csak az óceáni szállításokra vonatkozik. Mindkettő amerikai szövetségi díj.
-
+Az MPF az árufeldolgozási díj, a megadott érték 0,3464%-a a törvényben meghatározott minimumon és maximumon belül. A HMF a kikötőfenntartási díj, 0,125%, csak az óceáni szállításokra vonatkozik. Mindkettő az Egyesült Államok szövetségi díja.
 </details>
 
 <details>
 <summary><strong>5. Hogyan befolyásolja a 301. szakasz az autóalkatrészek leszállási költségeit?</strong></summary>
 
-Sok kínai eredetű autóalkatrészre a normál HTS-kulcson felül további, a 301. szakasz szerinti vámot kell fizetni. Az ár a termék besorolásától függ. Az árazás előtt mindig ellenőrizze a 10 jegyű kód aktuális értékét.
-
+Sok kínai eredetű autóalkatrészre a normál HTS-kulcson felül további, a 301. szakasz szerinti vámot kell fizetni. Az adó mértéke a termék besorolásától függ. Árazás előtt mindig ellenőrizze a 10 számjegyű kód aktuális értékét.
 </details>
 
 <details>
 <summary><strong>6. Milyen rejtett költségeket felejtenek el az importőrök?</strong></summary>
 
-Valutakonverziós felárak, átutalási díjak, vámvizsgák, állásidő és visszatartás, terméktesztelés, főszezoni felárak, távoli szállítás és illeték a vissza nem téríthető áruk után.
-
+Devizaátváltási felárak, átutalási díjak, vámvizsgák, állásidő és visszatartás, terméktesztek, főszezoni felárak, távoli szállítás és a vissza nem téríthető áruk után fizetett vám.
 </details>
 
 <details>
 <summary><strong>7. Miért csökken az egységenkénti kiszállási költségem, ha többet rendelek?</strong></summary>
 
-Az olyan fix költségek, mint a brókerdíjak, a kötvények és az MPF-minimum, több egység között oszlanak meg. Az áruszállítás is javul a mennyiséggel. Ez az oka annak, hogy egy kis próbarendelés darabonként drágának tűnhet.
-
+Az olyan fix költségek, mint a közvetítői díjak, a kötvények és az MPF-minimum több egységre oszlanak el. A fuvar is javul a mennyiséggel. Emiatt egy kis próbarendelés darabonként drágának tűnhet.
 </details>
 
 <details>
 <summary><strong>8. Kell-e vámügynök ennek kiszámításához?</strong></summary>
 
-A halmozott tarifákkal rendelkező vagy az informális belépési küszöbértéket meghaladó értékű küldemények esetén egy engedéllyel rendelkező közvetítő megéri a díjat. Megerősíthetik a HTS-kódot és az aktuális árfolyamot is.
-
+A halmozott tarifákkal rendelkező vagy az informális belépési küszöb feletti értékű küldeményért egy engedéllyel rendelkező bróker megéri a díjat. Ők is megerősíthetik a HTS-kódot és az aktuális árfolyamot.
 </details>
 
 <details>
 <summary><strong>9. Mi a leggyakoribb hiba a kiszállási költségekkel kapcsolatban?</strong></summary>
 
-A szállító számlán szereplő árának felhasználása áruköltségként. Egy alkatrész árazása a vámok, díjak és a szállítás hozzáadása előtt az egészséges árrést veszteséggé változtathatja, anélkül, hogy az értékesítési adatokban figyelmeztetne.
-
+Ha a szállító számlán szereplő árát használja az áruk költségeként. Egy alkatrész árazása a vám, a díjak és a szállítás hozzáadása előtt az egészséges árrést veszteséggé változtathatja anélkül, hogy az értékesítési adatokban figyelmeztetés lenne.
 </details>
 
 ## Kapcsolódó források

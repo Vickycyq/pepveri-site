@@ -1,7 +1,7 @@
 ---
-title: "OEM vs utángyártott vs használt autóalkatrészek: beszerzési különbségek a kínai piacon"
-description: "Az OEM, az utángyártott és a használt autóalkatrészek három különböző üzletág. Ismerje meg, hogyan készülnek, áraznak és szereznek be Kínában – valós piaci adatokkal és vevői döntési útmutatóval."
-lead: "Az OEM, az utángyártott és a használt autóalkatrészek három különböző üzletág. Ismerje meg, hogyan készülnek, áraznak és szereznek be Kínában – valós piaci adatokkal és vevői döntési útmutatóval."
+title: "OEM, utángyártott és használt alkatrészek"
+description: "OEM, utángyártott és használt autóalkatrészek összehasonlítása: ár, minőség, garancia és melyik csatorna melyik vásárlónak való."
+lead: "OEM, utángyártott és használt autóalkatrészek összehasonlítása: ár, minőség, garancia és melyik csatorna melyik vásárlónak való."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Kínai autóalkatrészek beszerzésének alapjai"
@@ -78,13 +78,13 @@ Az utángyártott alkatrészek kategóriája az, ahol a legtöbb vásárló tén
 
 A kínai vásárlók öt olyan címkét használnak, amelyek nem felelnek meg tisztán az angol nyelvnek. Ezek szétválogatása fontos:
 
-| Kínai címke | Mit jelent általában | Legközelebbi kategória |
+|Kínai címke|Mit jelent általában|Legközelebbi kategória|
 |---|---|---|
-| 原厂件 (yuanchang jian) | Az autógyártó csatornájában értékesített alkatrész, amelyet gyakran bérgyár készít | OEM csatorna |
-| 品牌件 (pinpai jian) | Ismert márka, gyakran saját nevében árusító OEM beszállító | Utángyártott, eredeti |
-| 副厂件 (fuchang jian) | Független gyártó, széles minőségi választék | Utángyártott, változó |
-| 同质件 (tongzhi jian) | Azt állította, hogy "ugyanaz a minőség", mint az eredeti, ellenőrizetlen | Utángyártott, csak igénylés |
-| 再制造件 (zaizhizao jian) | Használt mag az előírásoknak megfelelően átépített és tesztelt | Utángyártott |
+|原厂件 (yuanchang jian)|Az autógyártó csatornájában értékesített alkatrész, amelyet gyakran bérgyár készít|OEM csatorna|
+|品牌件 (pinpai jian)|Ismert márka, gyakran saját nevében árusító OEM beszállító|Utángyártott, eredeti|
+|副厂件 (fuchang jian)|Független gyártó, széles minőségi választék|Utángyártott, változó|
+|同质件 (tongzhi jian)|Azt állította, hogy "ugyanaz a minőség", mint az eredeti, ellenőrizetlen|Utángyártott, csak igénylés|
+|再制造件 (zaizhizao jian)|Használt mag az előírásoknak megfelelően átépített és tesztelt|Utángyártott|
 
 A Bosch, Mann vagy Mahle márka alkatrészei megegyezhetnek a kereskedő alkatrészeivel, és sokkal olcsóbbak lehetnek általános csomagolásban. A másolt rész ugyanúgy nézhet ki, és meghibásodhat a szolgáltatásban. A címke önmagában nagyon keveset mond. Az OE-szám, az anyagspecifikáció és a vizsgálati jelentés többet mond.
 
@@ -122,13 +122,13 @@ A vevő számára az utángyártott alkatrészek középutat kínálnak: szinte 
 
 Helyezze egymás mellé a címkéket, és a kép tiszta lesz.
 
-| Vevő igénye | Legjobb kategória | Tipikus ár vs új | MOQ | Kulcs ellenőrzése |
+|Vevő igénye|Legjobb kategória|Tipikus ár vs új|MOQ|Kulcs ellenőrzése|
 |---|---|---|---|---|
-| Új autó garanciális | OEM csatorna | 100% (referencia) | Kereskedői csatorna | Kereskedői számla |
-| Rutin kopó alkatrész, saját költségvetés | Utángyártott, eredeti márka | 30-70% | 50-500 db | OE szám + márka |
-| Régi vagy ritka jármű | Használt/bontott | 30-50% | 1 db+ | Állapot és illeszkedés |
-| Motor, váltó, EV hajtás | Utángyártott | 40-70% | 1 db+ | Garancia és vizsgálati jegyzőkönyv |
-| Egyedi vagy saját márka | Utángyártott gyártó | Változó | 500+ db | Szerszámozás és IP feltételek |
+|Új autó garanciális|OEM csatorna|100% (referencia)|Kereskedői csatorna|Kereskedői számla|
+|Rutin kopó alkatrész, saját költségvetés|Utángyártott, eredeti márka|30–70%|50-500 db|OE szám + márka|
+|Régi vagy ritka jármű|Használt/bontott|30–50%|1 pc+|Állapot és illeszkedés|
+|Motor, váltó, EV hajtás|Utángyártott|40–70%|1 pc+|Garancia és vizsgálati jegyzőkönyv|
+|Egyedi vagy saját márka|Utángyártott gyártó|Változó|500+ db|Szerszámozás és IP feltételek|
 
 A minta egyszerű. Minél specifikusabb és biztonságkritikusabb az alkatrész, annál többet kell befektetni az ellenőrzésbe. Az ablaktörlő lapát illesztési ellenőrzést igényel. A légzsákhoz tanúsítvány és nyomon követhető csatorna kell.
 
@@ -142,11 +142,11 @@ A globális átlagok félrevezetik a Kínából beszerző vásárlókat. A szerk
 
 Ennek ellenére felzárkózik. Kína utópiaci részesedése 4,1 ponttal nőtt négy év alatt, ami több mint háromszorosa a globális ütemnek. A sofőr a járműpark. Kínának 2010-ben 78 millió, 2025-ben 366 millió autója volt, ami évi 10,9%-os összetett növekedés. A személygépkocsik több mint fele ma már hét évnél idősebb, és ebben az életkorban nő a csereigény.
 
-| Piac | OEM részesedés 2025 | Utánpiaci részesedés 2025 | Irány |
+|Piac|OEM részesedés 2025|Utánpiaci részesedés 2025|Irány|
 |---|---|---|---|
-| Globális | 62,4% | 37,6% | Az utánpiac lassan erősödik |
-| Kína | 69,3% | 30,7% | Az utópiac 3-szor gyorsabb |
-| Érett nyugati piacok | Alacsonyabb | több mint 40% | Az AM több mint 70%-át újragyártják |
+|Globális|62.4%|37.6%|Az utánpiac lassan erősödik|
+|Kína|69.3%|30.7%|Az utópiac 3-szor gyorsabb|
+|Érett nyugati piacok|Alacsonyabb|több mint 40%|Az AM több mint 70%-át újragyártják|
 
 Kína is gyorsabban tér át az új energia felé, mint bárhol máshol. Az újenergia-penetráció 2025-ben meghaladta az 53%-ot, és az újenergiás alkatrészek már a hazai piac 41,4%-át teszik ki. Az elemzők arra számítanak, hogy az új energiájú alkatrészek 2027-re megelőzik a benzines alkatrészeket, hat-hét évvel megelőzve a globális előrejelzést.
 
@@ -175,7 +175,7 @@ Az EV figyelmeztetés számít. Az elektromos hajtásláncok javítását az aut
 
 Ha még mindig nem biztos abban, hogy egy szállító melyik csoporthoz tartozik, kérdezzen közvetlenül. Egy jó gyár megmondja, hogy milyen járműprogramokat szállít, és melyik csatornán keresztül értékesít. A homályos válasz a jel, hogy tovább nézzen. [Beszállítói átvilágítási útmutatónk](https://pepveri.com/hu/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/) megmutatja, mit kell kérni.
 
-Itt van egy forgatókönyv, amely összekapcsolja. Egy lengyelországi forgalmazónak 300 fékbetétre volt szüksége egy ötéves szedánhoz. Nem volt szüksége futószalagra, és az autó továbbra is gyakori volt az utakon. Eredeti márkájú utángyártott betéteket egy wenzhoui gyárból vásárolt, körülbelül a kereskedői ár feléért, IATF 16949 tanúsítvánnyal és OE kereszthivatkozással. Hat hónappal később egy ritka ECU-ra volt szüksége egy megszűnt modellhez. Egyetlen gyár sem készítette újat. Egy szétszerelőn keresztül talált egy kipróbált használt egységet, és vásárlás előtt videón megnézte. Ugyanaz a vevő, két kategória, két módszer. A készség abban rejlik, hogy tudod, melyik felel meg az előtted lévő sorrendnek.
+Itt van egy forgatókönyv, amely összekapcsolja. Egy lengyelországi forgalmazónak 300 fékbetétre volt szüksége egy ötéves szedánhoz. Nem volt szüksége futószalagra, és az autó továbbra is gyakori volt az utakon. Eredeti márkájú utángyártott betéteket egy wenzhoui gyárból vásárolt, körülbelül a kereskedői ár feléért, IATF 16949 tanúsítvánnyal és OE kereszthivatkozással. Hat hónappal később egy ritka ECU-ra volt szüksége egy megszűnt modellhez. Egyetlen gyár sem készítette újat. Egy szétszerelőn keresztül talált egy kipróbált használt egységet, és vásárlás előtt videón megnézte. Ugyanaz a vevő, két kategória, két módszer. A készség abban rejlik, hogy tudja, melyik felel meg az Ön előtt lévő sorrendnek.
 
 ## Gyakran Ismételt Kérdések
 

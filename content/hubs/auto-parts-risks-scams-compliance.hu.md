@@ -1,9 +1,9 @@
 ---
-title: "Kockázatok és megfelelés"
+title: "Autóalkatrész-import kockázatai Kínából"
 layout: "hub"
 cat: "sourcing-considerations"
 accent: "Megfelelés"
-lead: "Az ismétlődő meghibásodási minták a határokon átnyúló alkatrészbeszerzésben, és a megfelelőségi pontok, amelyek megállítják a konténert a vámnál."
+lead: "Az autóalkatrészek Kínából történő importjának kockázatai: gyakori csalások, ECE-megfelelőség és ellenőrzések fizetés előtt."
 url: "/hu/resources/sourcing-considerations/auto-parts-risks-scams-compliance/"
 weight: 10
 ---

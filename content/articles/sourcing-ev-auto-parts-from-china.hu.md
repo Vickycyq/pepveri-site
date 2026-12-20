@@ -1,7 +1,7 @@
 ---
-title: "Elektromos autóalkatrészek beszerzése Kínából: megfelelőség, szállítás és felszerelés"
-description: "Vevői útmutató az elektromos autóalkatrészek Kínából történő beszerzéséhez. A négy részből álló családok, az UN38.3 és a 9. osztályú szállítás, a szoftverek egyeztetése és a garanciális kockázat."
-lead: "Vevői útmutató az elektromos autóalkatrészek Kínából történő beszerzéséhez. A négy részből álló családok, az UN38.3 és a 9. osztályú szállítás, a szoftverek egyeztetése és a garanciális kockázat."
+title: "Elektromos autóalkatrészek Kínából"
+description: "Elektromos autóalkatrészek beszerzése Kínából: akkumulátorok, töltők és hajtáslánc – megfelelőség, szállítás és költség B2B vásárlóknak."
+lead: "Elektromos autóalkatrészek beszerzése Kínából: akkumulátorok, töltők és hajtáslánc – megfelelőség, szállítás és költség B2B vásárlóknak."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Beszerzési szempontok"
@@ -58,12 +58,12 @@ Az általános beszerzési alapokhoz kezdje [beszállítói ellenőrzési útmut
 
 Nem minden elektromos alkatrész akkumulátor. A Kínából származó elektromos autóalkatrészek beszerzésében a kategória négy családra oszlik, nagyon eltérő szállítási és megfelelőségi igényekkel. Ezek egy tervben való keverése a leggyakoribb elsőrendű hiba.
 
-| История Родзины | Эсемпи | Inviato e aquistato | Вражливось на клиента |
+|Alkatrészcsalád|Példák|Szállítás és megfelelés|Költségérzékenység|
 |---|---|---|---|
-| Энергия и батарея | Пачетто, Модуль, Зеллен, BMS | Marchés Perigosas de classe 9, ONU 38.3 полный | линька |
-| Дирикарическая система | Wallboxen, CC-Schnellladegeräte, Кабос | Сертификат згодности, сертификат EMV | Мойен, я в |
-| Azione elettrica és elettrica. | Motori, Wechselrichter, OBC, Kontrolleinheiten. | Transportieren Sie regelmäßig mit konformer Technik. | Средний |
-| Электришер Стром и Карроцерия. | Captatori, телекамера, schermi, LED, luci. | Bitte Beachten Sie, Dass Dies Nicht der Fall ist | Байшо |
+|Tápellátás és akkumulátor|Csomagok, modulok, cellák, BMS|9. osztályú veszélyes áruk, teljes UN 38.3|nagyon magas|
+|Töltőrendszerek|Wallboxok, DC gyorstöltők, kábelek|Megfelelőségi tanúsítványok, EMC tesztek|Közepestől magasig|
+|Elektromos hajtás és teljesítmény elektronika|Motorok, inverterek, OBC, vezérlőegységek|Rendszeres fuvarozás műszaki megfelelőséggel|Közepes|
+|Általános elektromos és karosszéria|Érzékelők, kamerák, kijelzők, LED, panelek|Hasonló a hagyományos alkatrészekhez|Alacsony|
 
 Egy Gulf-i importőr az első rendelést a Haval és MG modellek szűrői és felfüggesztése köré építette, majd a műhelybázis létrehozása után a magasabb árrésű elektromos alkatrészekbe költözött. Ez a sorrend szándékos. Tanuljon meg egy családot, mielőtt veszélyes árut visz magával.
 
@@ -79,14 +79,14 @@ A hagyományos alkatrészvásárlók legnagyobb mentális váltása a következ�
 
 Ez az álláspont az építészetből származik. A Cell-to-Pack kialakítás a sejteket ragasztóval rögzíti a szerkezetbe. Egy csomag felnyitása a szomszédos sejtek károsodásának kockázatával jár. Még egy sikeres fizikai javítás is olyan hibakódokat hagy az akkumulátorkezelő rendszerben, amelyeket csak a gyári szoftver képes törölni.
 
-| Феста Кайда | Типичный торговый объект | Практика вращения B2B | Дополнительный класс | Bande de custos ок |
+|Meghibásodott alkatrész|Tipikus készítői álláspont|Gyakorlati B2B út|Fuvarosztály|Becsült költségsáv|
 |---|---|---|---|---|
-| Пакет высокого качества | Ersetzen Sie alles durch Pacote | Autorisierter Kundendienst lub autorisiertes Zentrum | Аула 9 | 8.000-től 15.000-ig американских долларов |
-| Соттомодуло БМС | Ersetzen Sie alles durch Pacote | Wiederaufbereitungsmodul mit Autorisierung, Fahrgestellnummer documenté | Зменяй сень | Бассо и медио |
-| Моторе-ди-Трасао | Ersetzen Sie die Motorische Verbindung | Прямой адрес Hersteller, Stufe 1 | Падрао | 3 000-től 6 000-ig американских долларов |
-| Вексельрихтера | Создание единства | Прямой адрес Hersteller, Stufe 1 | Падрао | От 1 500 до 3 000 американских долларов |
-| Caricatore бордо | Ersetzen Sie die Verbindung | Номер 1 с лицензией | Падрао | От 1 000 до 2 000 американских долларов |
-| Контакт на Живо | Sobald the Gerät ist, ist eine Reparatur möglich | Электрический прибор для дома 2 | Падрао | От 100 до 300 американских долларов |
+|Nagyfeszültségű csomag|Cserélje ki az egész csomagot|Engedélyezett szervizpartner vagy hivatalos hub|9. osztály|$8,000–$15,000|
+|BMS almodul|Cserélje ki az egész csomagot|Engedélyezett utángyártott modul, VIN dokumentálva|Változó|Alacsonytól közepesig|
+|Vonómotor|Cserélje ki a motoros egységet|Közvetlenül az 1. szintű gyártótól|Szabványos|$3,000–$6,000|
+|Inverter|Cserélje ki az egységet|Közvetlenül az 1. szintű gyártótól|Szabványos|$1,500–$3,000|
+|Beépített töltő|Cserélje ki a szerelvényt|Tier-1 vagy licencelt partner|Szabványos|$1,000–$2,000|
+|HV kontaktor|Az egyik javítás néha megvásárolta|Tier-2 elektronikai elosztó|Szabványos|$100–$300|
 
 ### Miért válik egy modulhibából egy teljes szerelvény?
 
@@ -132,11 +132,11 @@ Az 540 V-tól 800 V-ig terjedő rendszereknél érdeklődjön a szigetelésfigye
 
 Nincs egyetlen jó csatorna minden EV-részhez. A helyes út attól függ, hogy az alkatrész szabályozott szerelvény vagy áru elektronikai alkatrész.
 
-| План подружей | Лучший влач | Форталеза | Ограничник |
+|Útvonal|Legjobb hozzá|Erő|Korlát|
 |---|---|---|---|
-| Прямой адрес Hersteller, Stufe 1 | Моторс, Вексельрихтер, OBC | Lieferung bis zur Fertigungsebene, vor der Treppe | Компромисс на авторынке, а также автомобильный рынок |
-| Autorisierter Socialdienst в Китае | Bateria Pacchetto, поставляемая OEM | Rechtsvergleich, gesetzliche Bestimmungen, Exportdokumente. | Недавнее волнение, документальный фильм еще не завершен. |
-| Компоненты Piowe Sztukaterii 2 | Contatori, Rele, Kleingeräte, Elektrogeräte. | Baixo custo, Rapido Peças Pequenas számára | Гарантия на сборку |
+|Közvetlenül az 1. szintű gyártótól|Motorok, inverterek, OBC|Gyártói szintű nyomon követhetőség, mennyiségi ár|Mennyiségi kötelezettségvállalás, nincs autómárka|
+|Engedélyezett kínai szervizpartner|Akkumulátorok, OEM szerelvények|Legális vásárlás, nyomon követhető számlák, export papírok|Dokumentált tengerentúli üzembe helyezés szükséges|
+|Tier-2 alkatrész-elosztó|Kontaktorok, relék, kis elektronika|Alacsony költség, gyors kis alkatrészekhez|Nincs összeszerelési szintű garancia|
 
 Általában nem vásárolhat autómárkás motort. Gyakran megvásárolhatja az összeállítást az azt gyártó cégtől, miután írásban megerősítette az alkatrészszámot, a szoftver elérési útját és a jótállási határt. A megkülönböztetés a jogszerűség és a támogatottság szempontjából egyaránt fontos.
 
@@ -195,63 +195,54 @@ Az elektromos járművek alkatrészeinél több árrés áll rendelkezésre, min
 <summary><strong>1. Importálhatok elektromos autó akkumulátorokat Kínából?</strong></summary>
 
 Igen, de 9. osztályú veszélyes áruként szállítják. Szüksége van egy teljes UN 38.3 vizsgálati jelentésre, a veszélyes árukról szóló helyes nyilatkozatra, a megfelelő csomagolásra és egy lítium-szerelvényekre minősített szállítmányozóra. Soha ne foglaljon akkumulátorcsomagot közönséges rakományként.
-
 </details>
 
 <details>
 <summary><strong>2. Miért nem tud egy műhely egyszerűen kicserélni egy rossz cellát egy kínai elektromos autó akkumulátorában?</strong></summary>
 
-A legtöbb modern csomag cella-csomagolást használ szerkezeti ragasztókkal, amelyeket nehéz eltávolítani anélkül, hogy károsítaná a közeli sejteket. Még fizikai javítás után is szüksége van az OEM szoftverre a csomag újraegyensúlyozására és a BMS hibakódok törlésére, különben az autó mozdulatlan marad.
-
+A legtöbb modern csomag cella-csomagolást használ szerkezeti ragasztókkal, amelyeket nehéz eltávolítani anélkül, hogy károsítaná a közeli cellákat. Még fizikai javítás után is szüksége van az OEM-szoftverre a csomag kiegyensúlyozásához és a BMS hibakódok törléséhez, különben az autó mozdulatlan marad.
 </details>
 
 <details>
 <summary><strong>3. Melyek az elektromos járművek három elektromos részei?</strong></summary>
 
-Ezek az akkumulátor, a vontatómotor és az elektromos vezérlőegység, amely magában foglalja az invertert. Sok kínai elektromos autóban az egyik hibája azt jelenti, hogy az egész szerelvényt kicserélik, nem pedig javítják. Ez határozza meg a költségeket és a beszerzési útvonalat is.
-
+Ezek az akkumulátor, a vontatómotor és az elektromos vezérlőegység, amely magában foglalja az invertert. Sok kínai elektromos autóban ezek egyikének hibája azt jelenti, hogy az egész szerelvényt kicserélik, nem pedig javítják. Ez befolyásolja a költségeket és a beszerzési útvonalat is.
 </details>
 
 <details>
 <summary><strong>4. Mi az UN 38.3, és kinek kell azt biztosítania?</strong></summary>
 
-Ez egy nyolc szállítási tesztből álló készlet lítium cellákhoz és akkumulátorokhoz, T1-től T8-ig számozva. Kérje a cellagyártótól a teljes jelentést, ne az eladó összefoglalóját. A vámhatóság lefoglalhatja a nélküle érkező szállítmányt.
-
+Ez egy nyolc szállítási tesztből álló lítiumcellák és akkumulátorok, T1-től T8-ig számozott készlet. A teljes jelentést kérje a cellagyártótól, ne az eladótól származó összefoglalót. A vámhatóság lefoglalhatja a nélküle érkező szállítmányt.
 </details>
 
 <details>
 <summary><strong>5. A Kínából származó elektromos autóalkatrészekre vonatkozik a garancia?</strong></summary>
 
-Ne feltételezd. A párhuzamosan exportált járművek gyakran a hivatalos garancián kívül esnek a célpiacon. Szerezze be az eladó által írt feltételeket az Ön alvázszámára és országára vonatkozóan. Sok importőr garanciális tartalékot áraz, vagy harmadik féltől vásárol fedezetet.
-
+Ne feltételezze, hogy így van. A párhuzamosan exportált járművek gyakran kívül esnek a hivatalos garancián a célpiacon. Szerezze be az eladó írásos feltételeit az Ön alvázszámára és országára vonatkozóan. Sok importőr garanciális tartalékot áraz, vagy harmadik féltől vásárol fedezetet.
 </details>
 
 <details>
 <summary><strong>6. Beszerezhetek elektromos motorokat és invertereket közvetlenül Tier-1 beszállítóktól?</strong></summary>
 
-Gyakran igen, funkcionálisan egyenértékű szerelvényeknél. Megrendelés előtt írásban erősítse meg az alkatrészszámot, a szoftver inicializálási útvonalát, a garanciális határt és a rendeltetési hely-piac megfelelőségét. Általában nem vásárolhat autómárkás egységet, de megvásárolhatja a gyártó szerelvényét.
-
+Gyakran igen, funkcionálisan egyenértékű szerelvényeknél. Rendelés előtt írásban erősítse meg az alkatrészszámot, a szoftver inicializálási útvonalát, a garanciális határt és a cél-piaci megfelelést. Autómárkás egységet általában nem vásárolhat, de a gyártó összeállítását igen.
 </details>
 
 <details>
 <summary><strong>7. Mi az az OBC, és mit kell ellenőriznem vásárlás előtt?</strong></summary>
 
-A beépített töltő átalakítja az AC bemenetet egyenárammá az akkumulátor számára. Ellenőrizze a bemeneti feszültséget, a névleges teljesítményt, a csatlakozó típusát és a protokoll kompatibilitását járművével. Európa és az Egyesült Államok esetében erősítse meg az Ön piacára vonatkozó EMC- és megfelelőségi tanúsítványokat.
-
+A beépített töltő az akkumulátor váltakozó áramú bemenetét egyenárammá alakítja. Ellenőrizze a bemeneti feszültséget, a névleges teljesítményt, a csatlakozó típusát és a protokoll kompatibilitását járművével. Európa és az Egyesült Államok esetében ellenőrizze az Ön piacára vonatkozó EMC- és megfelelőségi tanúsítványokat.
 </details>
 
 <details>
 <summary><strong>8. Hogyan ellenőrizhetem a kínai elektromos autóalkatrész-beszállítót?</strong></summary>
 
-Térképezze fel, hogy ki gyártja az alkatrészt, ellenőrizze, hogy az IATF 16949 lefedi a gyártási helyet, és ellenőrizze a diagnosztikai és üzembe helyezési hozzáférést. Akkumulátor-összeállítások esetén működjön együtt egy engedéllyel rendelkező kínai szervizpartnerrel, aki nyomon követhető számlákat és exportdokumentumokat tud kiállítani.
-
+Térképes, hogy ki gyártja az alkatrészt, ellenőrizze, hogy az IATF 16949 lefedi a gyártási helyet, és ellenőrizze a diagnosztikai és üzembe helyezési hozzáférést. Az akkumulátor-összeállítások esetében működjön együtt egy engedéllyel rendelkező kínai szervizpartnerrel, aki nyomon követhető számlákat és exportdokumentumokat tud kiállítani.
 </details>
 
 <details>
 <summary><strong>9. Olcsóbbak a Kínából származó elektromos autóalkatrészek, mint az eredeti gyártók?</strong></summary>
 
-Általában, de az egységár csak egy blokk leszállási költség. Adjon hozzá veszélyes áruk fuvarozását, megfelelőségi tesztelést, garanciális tartalékot és esetleges utómunkálatokat a szoftverillesztéshez. Modellezze mindezt, mielőtt összehasonlítja az ajánlatot az OEM-árral.
-
+Általában, de az egységár csak egy blokk a leszállási költségből. Adja hozzá a veszélyes áruk fuvarozását, a megfelelőségi tesztelést, a garanciatartalékot és a szoftverillesztés lehetséges utómunkálatait. Modellezze mindezt, mielőtt összehasonlítja az árajánlatot az OEM-árral.
 </details>
 
 ## Kapcsolódó források

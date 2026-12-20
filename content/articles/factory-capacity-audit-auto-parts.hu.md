@@ -1,7 +1,7 @@
 ---
-title: "Autóalkatrész-gyár kapacitás-ellenőrzése: szállítja szállítója mennyiségét?"
-description: "A kötelezettségvállalás előtt ellenőrizze a szállító valós termelési kapacitását. Ismerje meg a három kapacitási réteget, a szűk keresztmetszet megtalálását, az OEE-t, a lekötött kapacitást és a próbaüzemet, amely ezt bizonyítja."
-lead: "A kötelezettségvállalás előtt ellenőrizze a szállító valós termelési kapacitását. Ismerje meg a három kapacitási réteget, a szűk keresztmetszet megtalálását, az OEE-t, a lekötött kapacitást és a próbaüzemet, amely ezt bizonyítja."
+title: "Autóalkatrész-gyár kapacitásauditora"
+description: "Autóalkatrész-gyár kapacitásának ellenőrzése: elméleti, gyakorlati és validált termelési kapacitás – hogyan ellenőrizze a gyár valós teljesítményét?"
+lead: "Autóalkatrész-gyár kapacitásának ellenőrzése: elméleti, gyakorlati és validált termelési kapacitás – hogyan ellenőrizze a gyár valós teljesítményét?"
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Beszerzési szempontok"
@@ -38,7 +38,7 @@ A kapacitás nem egy szám az egész növényre. Meghatározott részhez, meghat
 
 Írj le négy dolgot, mielőtt megkérdeznéd bárkitől, hogy hány darabot tud készíteni. Az Ön alkatrészrajza. Az Ön havi mennyisége. Az Ön minőségi szabványa. Az Ön szállítási ablaka. Egy gyár hatalmas kapacitással rendelkezhet egy másik terméken, olyan vonalon, amelyet az Ön része nem tud használni. Küldje el ezt a négy részletet a kérdéssel. Egy szállító, akinek egy valós rajz ellen kell válaszolnia, megad egy számot, amelyet ellenőrizhet. Aki a specifikáció elolvasása előtt válaszol, az egy sablonból idéz.
 
-Az egyik vásárló kapacitást kért egy hajtóműgyártótól, és havi 100 000-et kapott. Ezután megkérdezte, hányan alkalmazták a precíziós felszerelését. A válasz 12 000 volt, mert csak egy köszörűsor tudta tartani a tűréshatárát. Ugyanaz a gyár, ugyanaz a becsületes vezető, nagyon más a szám. Kérdezd meg a részedről.
+Az egyik vásárló kapacitást kért egy hajtóműgyártótól, és havi 100 000-et kapott. Ezután megkérdezte, hányan alkalmazták a precíziós felszerelését. A válasz 12 000 volt, mert csak egy köszörűsor tudta tartani a tűréshatárát. Ugyanaz a gyár, ugyanaz a becsületes vezető, nagyon más a szám. Kérdezze meg a részedről.
 
 Ez a gyári kapacitás-ellenőrzés első szabálya. Minden alkalommal utasítsd el az általános választ.
 
@@ -46,11 +46,11 @@ Ez a gyári kapacitás-ellenőrzés első szabálya. Minden alkalommal utasítsd
 
 A beszállítók ritkán hazudnak szándékosan. Megadnak egy elméleti számot, és hagyják, hogy a vevő ígéretként kezelje. A gyári kapacitás-ellenőrzés főként annak a munkája, hogy elválassza, hogy egy vonal mit tud tenni az Ön számára. Válasszon három réteget, és a zavar eltűnik.
 
-| Чапка | это то, что значит | это то, что ты игнорируешь |
+|Réteg|Mit jelent|Mit hagy figyelmen kívül|
 |---|---|---|
-| Теорик | Maximale Produktion bei Idealer Geschwindigkeit, en Jedem Fall | Puesta en Marcha, averías, desguaces, wendet sich. |
-| Пратика | La produzione viene effettuata в нормальных условиях | Ваша квалификация находится на корте |
-| Эфетиво (гюльтиг) | Les boas peças sont reellement produites après les pertes. | Нада: Il s'agit d'un véritable numéro. |
+|Elméleti|Maximális teljesítmény ideális sebesség mellett, megállás nélkül|Beállítás, meghibásodások, selejt, műszakok|
+|Praktikus|Fenntartható teljesítmény normál körülmények között|Az Ön minőségi szintje, megosztott vonalai|
+|Hatékony (ellenőrzött)|A veszteségek után ténylegesen előállított jó alkatrészek|Semmi – ez a valós szám|
 
 A szám, ami számít, a hatékony jó alkatrészek kimenete. A percenkénti 40 ütésre tervezett prés sokkal kevesebb elfogadott darabot szállíthat, ha számolja a tekercscseréket, a szerszám karbantartását és az utómunkát. Egy prospektus mutatja az első réteget. A szállítási dátum a harmadiktól függ. Soha ne tervezze a bevezetést olyan szám köré, amelyet a szállító nem tud sorról sorra elmagyarázni.
 
@@ -62,7 +62,7 @@ Egy vonal csak olyan gyorsan fut, amennyire a leglassabb lépése. Ez a leghaszn
 
 ### Kövesse a folyamatban lévő munkák halomát
 
-Járja végig a folyamatot a nyersanyagtól a csomagolásig. Keresse meg, hol épül fel a folyamatban lévő munka. Az egyik állomás előtt várakozó alkatrészek halmaza a szűk keresztmetszet, amely megmondja, hol áll. Az autóalkatrészek általános blokkolói a hőkezelés, a keményítő sütők, a köszörülés, a kalibrálás, a festés és a kézi ellenőrzés. Kérdezd meg, hogy az emberek melyik állomásra panaszkodnak a legtöbbet. Az operátorok általában már azelőtt ismerik a megszorítást, mielőtt a vezetőség leírná.
+Járja végig a folyamatot a nyersanyagtól a csomagolásig. Keresse meg, hol épül fel a folyamatban lévő munka. Az egyik állomás előtt várakozó alkatrészek halmaza a szűk keresztmetszet, amely megmondja, hol áll. Az autóalkatrészek általános blokkolói a hőkezelés, a keményítő sütők, a köszörülés, a kalibrálás, a festés és a kézi ellenőrzés. Kérdezze meg, hogy az emberek melyik állomásra panaszkodnak a legtöbbet. Az operátorok általában már azelőtt ismerik a megszorítást, mielőtt a vezetőség leírná.
 
 - A karosszériaelemeket gyártó üzemben tíz bélyegzősor és egy kis festőkemence lehet.
 - A fékberendezés gyorsan kialakíthatja a fékbetéteket, de lassan meggyógyítja azokat.
@@ -70,7 +70,7 @@ Járja végig a folyamatot a nyersanyagtól a csomagolásig. Keresse meg, hol é
 
 Számítsa ki a kapacitást minden állomáson, és használja a legalacsonyabb értéket. Máshol gépek hozzáadása nem segít. Egy vietnami ellenőrző csoport egyszer talált egy bélyegzőüzemet, amely hatalmas mennyiséget jegyzett, miközben a legnagyobb nyomdája három hete leállt. Senki nem említette. A szűk keresztmetszet nem az általuk mutatott sajtó volt; a sajtót nem tették.
 
-Kérdezd meg, mi történik, ha a szűk keresztmetszet megszűnik. Egy komoly üzemnek van karbantartási terve, tartalék szerszámai és hozzávetőleges elképzelése arról, hogy mennyi ideig tart a javítás. A gyenge akkor fedezi fel a problémát, amikor a rendelése már késik. A kapacitás-audit addig nem fejeződik be, amíg nem ismeri a leglassabb lépés hibamódját.
+Kérdezze meg, mi történik, ha a szűk keresztmetszet megszűnik. Egy komoly üzemnek van karbantartási terve, tartalék szerszámai és hozzávetőleges elképzelése arról, hogy mennyi ideig tart a javítás. A gyenge akkor fedezi fel a problémát, amikor a rendelése már késik. A kapacitás-audit addig nem fejeződik be, amíg nem ismeri a leglassabb lépés hibamódját.
 
 ## Számolja ki a tényleges kapacitást
 
@@ -95,7 +95,7 @@ Az OEE az általános berendezések hatékonyságát jelenti. Három vesztesége
 - **Performance** — a tényleges sebesség és az ideális sebesség.
 - **Quality** — jó alkatrészek az elkészült alkatrészekhez képest.
 
-Egy 60 százalékos OEE-vel működő gyár nem tudja szállítani az adattáblát. A diszkrét autóalkatrészek esetében a valósághű hatásos szám gyakran jóval az elméleti maximum alá esik. Kérdezd meg, hogy valójában milyen OEE-t rögzítenek egy hasonló részhez. Kérdezd meg, hogyan mérik. Egy beszállító, aki óránként követi nyomon, kezeli a kapacitást. Aki emlékezetből idéz, az találgat.
+Egy 60 százalékos OEE-vel működő gyár nem tudja szállítani az adattáblát. A diszkrét autóalkatrészek esetében a valósághű hatásos szám gyakran jóval az elméleti maximum alá esik. Kérdezze meg, hogy valójában milyen OEE-t rögzítenek egy hasonló részhez. Kérdezze meg, hogyan mérik. Egy beszállító, aki óránként követi nyomon, kezeli a kapacitást. Aki emlékezetből idéz, az találgat.
 
 Figyelje meg a kihasználtságot is. Sok vásárló nagyjából 70-85 százalékot keres. Ez a választék helyet hagy a rendelésnek és egy rossz napnak. A közel 100 százalékos beszállítónak nincs puffere. Egy nagyobb ügyfél gyorsrendelése kiszorítja Önt. Az ellenőrzés dokumentumoldalával kapcsolatban lásd: [a szállítók ellenőrzése tömeges rendelés előtt](https://pepveri.com/hu/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/).
 
@@ -124,7 +124,7 @@ Egyedül a dokumentumokat lehet színpadra állítani. Használjon több függet
 
 Egy dubai vevő keresztellenőrzött egy motorszállítót a közüzemi számlákkal és a nyersanyagszállításokkal. Mindkettő az állítólagos kibocsátás felére mutatott. A rendelést két üzemre osztotta, ahelyett, hogy egyre hagyatkozott volna. Az átfutási idő egy mozgalmas negyedig tartott. Ez az a fajta eredmény, amelyet a csak papíralapú gyári kapacitás-ellenőrzés elmulaszt, mivel a szállító által elküldött minden dokumentum összhangban volt a követeléssel.
 
-Ezek egyike sem bizonyítja önmagában a kapacitást. Együtt alkotnak egy képet. Ha a kép nem egyezik az idézettel, higgy a képnek. [Távoli auditálási útmutatónk](https://pepveri.com/hu/resources/sourcing-considerations/supplier-verification-factory-audit/virtual-factory-audit-auto-parts/) bemutatja, hogyan gyűjthet össze ebből sok mindent repülés nélkül.
+Ezek egyike sem bizonyítja önmagában a kapacitást. Együtt alkotnak egy képet. Ha a kép nem egyezik az árajánlattel, higgy a képnek. [Távoli auditálási útmutatónk](https://pepveri.com/hu/resources/sourcing-considerations/supplier-verification-factory-audit/virtual-factory-audit-auto-parts/) bemutatja, hogyan gyűjthet össze ebből sok mindent repülés nélkül.
 
 ## Bizonyítsa be egy próbafutással
 
@@ -153,7 +153,7 @@ Ugyanazok a hibák jelennek meg programonként.
 - **Minden gép megszámlálása.** Csak azok számítanak, amelyek illeszkednek az Ön alkatrészéhez.
 - **A szűk keresztmetszet figyelmen kívül hagyása.** A leglassabb állomás határozza meg a vonalat.
 - **Lekötött kapacitás kihagyása.** Az elérhető kimenet az, amit megvásárolhat.
-- **Tesztelés a csendes évszakban.** Kérdezd meg, mi történik a csúcsidőszakban.
+- **Tesztelés a csendes évszakban.** Kérdezze meg, mi történik a csúcsidőszakban.
 - **Nagy rendelés a bizalom bizonyítására.** Egy próba többet bizonyít, mint egy kézfogás.
 
 Egy európai importőr 30 000 darabos első rendelést adott le egy olyan beszállítótól, akinek a csúcsszezon megfelelt a sajátjának. Az üzem tele volt, amikor készletre volt szüksége. Most minden beszállítót megkérdez, hogy mikor esnek a mozgalmas hónapjai, mielőtt aláírna valamit.
@@ -165,8 +165,7 @@ Egy európai importőr 30 000 darabos első rendelést adott le egy olyan beszá
 <details>
 <summary>Válasz</summary>
 
-Ez annak ellenőrzése, hogy egy szállító valóban képes-e időben előállítani és szállítani az Ön mennyiségét. A kapacitás-ellenőrzés túlmutat a brosúraszámon. Teszteli a szűk keresztmetszeti lépést, a valós ciklusidőt, a műszakórákat, az OEE-t, a selejteket és azt, hogy mennyi kapacitás van már lekötve más ügyfelek számára.
-
+Ez annak ellenőrzése, hogy egy beszállító valóban képes-e időben legyártani és szállítani az Ön mennyiségét. A kapacitás-audit a prospektusszámon túl néz. Teszteli a szűk keresztmetszetek lépését, a valós ciklusidőt, a műszakórákat, az OEE-t, a selejteket és azt, hogy mennyi kapacitás van már lekötve más ügyfelek számára.
 </details>
 
 **2. Mi a különbség az elméleti és a hatékony kapacitás között?**
@@ -174,8 +173,7 @@ Ez annak ellenőrzése, hogy egy szállító valóban képes-e időben előáll�
 <details>
 <summary>Válasz</summary>
 
-Az elméleti kapacitás feltételezi, hogy a vonal megállás nélkül üzemel beállítás, meghibásodás és selejt nélkül. A hatékony kapacitás levonja az átállásokat, a karbantartást, az állásidőt és a kiselejtezett alkatrészeket. A tényleges árucikkszám az, amely befolyásolja a szállítási dátumot.
-
+Az elméleti kapacitás feltételezi, hogy a vonal megállás nélkül üzemel, beállítás, meghibásodás és selejt nélkül. A tényleges kapacitás levonja az átállásokat, a karbantartást, az állásidőt és az elutasított alkatrészeket. A tényleges jó alkatrészszám az, amely befolyásolja a szállítási dátumot.
 </details>
 
 **3. – Hogyan találhatom meg a szűk keresztmetszetet egy gyárban?**
@@ -183,8 +181,7 @@ Az elméleti kapacitás feltételezi, hogy a vonal megállás nélkül üzemel b
 <details>
 <summary>Válasz</summary>
 
-Járja végig a folyamatot, és keresse meg, hol halmozódik fel a folyamatban lévő munka. Egy üzemnek tíz gyors összeszerelő sora és egy kis szárítókemencéje lehet. A sütő állítja be az igazi teljesítményt. Számítsa ki az egyes állomások kapacitását, és használja a legalacsonyabb értéket, ne az összes gép összegét.
-
+Végezze végig a folyamatot, és keresse meg, hol halmozódnak fel a folyamatban lévő munkák. Egy üzemnek tíz gyors összeszerelő sora és egy kis szárítókemencéje lehet. A kemence határozza meg a valós teljesítményt. Számítsa ki az egyes állomásokon a kapacitást, és használja a legalacsonyabb értéket, ne az összes gép összegét.
 </details>
 
 **4. Mi az az OEE, és miért számít a kapacitás szempontjából?**
@@ -192,8 +189,7 @@ Járja végig a folyamatot, és keresse meg, hol halmozódik fel a folyamatban l
 <details>
 <summary>Válasz</summary>
 
-Az OEE az általános berendezések hatékonyságát jelenti. Megsokszorozza a rendelkezésre állást, a teljesítményt és a minőséget. Átalakítja a gép adattábláján szereplő sebességet azokra a jó alkatrészekre, amelyeket egy sor valóban gyárt. A teljes kapacitást igénylő, de 60 százalékos OEE-n működő gyár nem tudja kiadni a prospektusszámot.
-
+Az OEE az Overall Equipment Effectiveness rövidítése. Megsokszorozza a rendelkezésre állást, a teljesítményt és a minőséget. A gépek adattábláján megadott sebességét olyan jó alkatrészekké alakítja, amelyeket egy sor valóban gyárt. Egy teljes kapacitást igénylő, de 60 százalékos OEE-vel működő gyár nem tudja kiadni a prospektusszámot.
 </details>
 
 **5. Mi az elkötelezett képesség?**
@@ -201,8 +197,7 @@ Az OEE az általános berendezések hatékonyságát jelenti. Megsokszorozza a r
 <details>
 <summary>Válasz</summary>
 
-Ez a más ügyfeleknek már megígért kibocsátás részesedése. Egy 100 000 havi kapacitású és 95 000 lekötött üzemben csak 5 000 van az Ön számára. Kérje meg a gyártási ütemtervet vagy a lemaradást. A teljes kapacitás keveset jelent rendelkezésre álló kapacitás nélkül.
-
+Ez a más ügyfeleknek már megígért termelési hányad. Egy 100 000 egység havi kapacitással és 95 000 lekötött üzemben csak 5 000 van az Ön számára. Kérje meg a gyártási ütemtervet vagy a lemaradást. A teljes kapacitás keveset jelent rendelkezésre álló kapacitás nélkül.
 </details>
 
 **6. Hogyan ellenőrizheti a próbarendelés a kapacitást?**
@@ -210,8 +205,7 @@ Ez a más ügyfeleknek már megígért kibocsátás részesedése. Egy 100 000 h
 <details>
 <summary>Válasz</summary>
 
-Az 500-1000 alkatrészből álló fizetős próbaüzem megmutatja a valós ciklusidőt, a selejtezési arányt és az üzemidőt. Mérje meg a jó darabokat az ígért napokhoz. Egy beszállító, aki megtagadja a kis próbatételt, azt mondja, hogy a követelés nem állja meg a helyét.
-
+Az 500-1000 alkatrészből álló fizetős próbaüzem feltárja a valós ciklusidőt, a selejtezési arányt és az üzemidőt. Mérje meg a jó darabokat az ígért napokhoz képest. A beszállító, aki megtagadja a kisebb próbát, azt mondja, hogy a követelés nem állja meg a helyét.
 </details>
 
 **7. – A villanyszámlák igazolhatják a gyári kapacitást?**
@@ -219,8 +213,7 @@ Az 500-1000 alkatrészből álló fizetős próbaüzem megmutatja a valós ciklu
 <details>
 <summary>Válasz</summary>
 
-Ezek egy hasznos támpont. Egy éjjel-nappali termelést igénylő, de alacsony áramszámlát mutató üzem messze elmaradt az elvárásaitól. Kombinálja a közüzemi nyilvántartásokat a nyersanyag-bevételekkel, a szállítási naplókkal és az élő ütemezéssel. Egyetlen dokumentum sem bizonyítja önmagában a kapacitást.
-
+Ezek az egyik hasznos támpont. Egy éjjel-nappali termelést igénylő, de alacsony áramszámlát mutató üzem jóval a szavatossága alatt fut. Kombináld a közüzemi nyilvántartásokat a nyersanyag-bevételekkel, a szállítási naplókkal és az élő menetrenddel. Egyetlen dokumentum sem bizonyítja a kapacitást önmagában.
 </details>
 
 **8. Milyen kihasználtságot kell keresnem egy szállítónál?**
@@ -228,8 +221,7 @@ Ezek egy hasznos támpont. Egy éjjel-nappali termelést igénylő, de alacsony 
 <details>
 <summary>Válasz</summary>
 
-Sok vásárló nagyjából 70-85 százalékot részesít előnyben. Ez helyet hagy a rendelésnek és egy rossz napnak. A közel 100 százalékos beszállítónak nincs puffere, így egy kis késés vagy valaki mástól érkező sürgős rendelés kiszorítja a szállítást. Kezelje a tartományt útmutatóként.
-
+Sok vásárló nagyjából 70-85 százalékot részesít előnyben. Ez helyet hagy a megrendelésének és egy rossz napnak. A közel 100 százalékos beszállítónak nincs puffere, így egy kis késés vagy valaki mástól érkező sürgős rendelés kiszorítja a szállítást. Tekintse a választékot iránymutatónak.
 </details>
 
 **9. Milyen piros zászlók jelzik, hogy a kapacitásigény hamis?**
@@ -237,8 +229,7 @@ Sok vásárló nagyjából 70-85 százalékot részesít előnyben. Ez helyet ha
 <details>
 <summary>Válasz</summary>
 
-Minden termékhez ugyanaz a szám, az ütemterv ellenőrzése nélkül elfogadott árajánlat, a műszakok vagy ciklusidő lebontása, üresjárati gépek magyarázat nélkül, a lemaradás bemutatásának megtagadása és egy olyan gyár, amely nem indít pilotot. Bármelyik kettőnek le kell állítania a rendelést.
-
+Minden termékhez ugyanaz a szám, az ütemterv ellenőrzése nélkül elfogadott árajánlat, a műszakok vagy ciklusidő lebontása nélkül, üresjáratban lévő gépek magyarázat nélkül, a lemaradás megtagadása és egy gyár, amely nem indít kísérletet. Bármelyik kettőnek le kell állítania a rendelést.
 </details>
 
 ## Kapcsolódó források

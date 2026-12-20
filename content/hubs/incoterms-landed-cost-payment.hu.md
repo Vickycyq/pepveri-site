@@ -1,9 +1,9 @@
 ---
-title: "Költség, feltételek és fizetés"
+title: "Incoterms, teljes költség és fizetés"
 layout: "hub"
 cat: "sourcing-considerations"
 accent: "Fizetés"
-lead: "Hogyan épül fel ténylegesen a leszállási költség, melyik Incoterm védi Önt, és milyen fizetési struktúrák korlátozzák a kitettséget."
+lead: "Incoterms autóalkatrész-importhoz, a teljes leszállítási költség kiszámítása és fizetési feltételek kínai beszállítókkal."
 url: "/hu/resources/sourcing-considerations/incoterms-landed-cost-payment/"
 weight: 8
 ---

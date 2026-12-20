@@ -1,7 +1,7 @@
 ---
-title: "Hogyan találhatunk megbízható autóalkatrész-beszállítókat Kínában (teljes útmutató)"
-description: "Útmutató lépésről lépésre megbízható autóalkatrész-beszállítók megtalálásához Kínában. Hasonlítsa össze a beszerzési csatornákat, ellenőrizze az üzleti engedélyeket és az IATF 16949-et, mondja el a gyárakat a kereskedőknek, és próbálja ki a méretezés előtt."
-lead: "Útmutató lépésről lépésre megbízható autóalkatrész-beszállítók megtalálásához Kínában. Hasonlítsa össze a beszerzési csatornákat, ellenőrizze az üzleti engedélyeket és az IATF 16949-et, mondja el a gyárakat a kereskedőknek, és próbálja ki a méretezés előtt."
+title: "Megbízható autóalkatrész-beszállítók Kínában"
+description: "Hogyan találjon megbízható autóalkatrész-beszállítót Kínában: platformok, ellenőrzési jelek és gyári látogatás az első rendelés előtt."
+lead: "Hogyan találjon megbízható autóalkatrész-beszállítót Kínában: platformok, ellenőrzési jelek és gyári látogatás az első rendelés előtt."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Kínai autóalkatrészek beszerzésének alapjai"
@@ -50,7 +50,7 @@ A legtöbb beszerzési probléma az első szállítóval való kapcsolatfelvéte
 
 Egy világos tájékoztató két dolgot tesz. Lehetővé teszi, hogy a gyárak pontos árajánlatot készítsenek, és tisztességesen összehasonlíthatja őket. Küldje el ugyanazt a tájékoztatót öt szállítónak, és a válaszaik közötti különbségek hasznosak lesznek. Küldj egy egysoros kérdést, és minden válasz ugyanúgy néz ki.
 
-Az egyik vásárló a „fékbetétek Toyotához” kifejezésre keresett, és tizenegy árajánlatot kapott, 3 és 14 dollár között. Az idézetek nem voltak összehasonlíthatók. Némelyik kerámia volt, némelyik félig fémből készült. Néhányan súrlódási képletet tartalmaztak, mások nem. Átírta a tájékoztatót a pontos OE számmal, a súrlódási fokozattal és a tanúsítási követelményekkel. A második kör három valódi idézetet adott vissza 8%-on belül egymáshoz képest. A specifikáció elvégezte a szűrést, mielőtt egyetlen céget igazolt volna.
+Az egyik vásárló a „fékbetétek Toyotához” kifejezésre keresett, és tizenegy árajánlatot kapott, 3 és 14 dollár között. Az árajánlatok nem voltak összehasonlíthatók. Némelyik kerámia volt, némelyik félig fémből készült. Néhányan súrlódási képletet tartalmaztak, mások nem. Átírta a tájékoztatót a pontos OE számmal, a súrlódási fokozattal és a tanúsítási követelményekkel. A második kör három valódi árajánlatot adott vissza 8%-on belül egymáshoz képest. A specifikáció elvégezte a szűrést, mielőtt egyetlen céget igazolt volna.
 
 ## Hol találhat autóalkatrész-beszállítókat Kínában
 
@@ -78,12 +78,12 @@ Az ágazati címtárak és a megbízható hivatkozások gyakran olyan gyárakat 
 
 Használja ezt a táblázatot, hogy eldöntse, hol kezdje.
 
-| Плитаформа | Сорвельянца | Гутера Шутца | Абдос Мельхор | Описание огульного |
+|Platform|Ellenőrzés|Legjobb védelem|Legjobb hozzá|Fő korlát|
 |---|---|---|---|---|
-| Alibaba.com | Fornecedor de Ouro, fornecedor verificado | Коммерческая гарантия на неограниченное время | Ампла Гама, PME | Handelsliste és Stoffe |
-| Uzyskaj dostęp a China.com-ra | Bitte Beachten Sie, dass die Auditorien der Terceiros nicht zugänglich sind | Письма о документах и ​​​​рецензиях | Machine с Grossindustrielle | База до форнелли минерали |
-| Фонтес Глобе | Verifizierter Hersteller, Auditorien nicht local | Распространение стандартной системы | Elettronici, Compradors Sofisticados | Венигер Грюнде, когда я пришел |
-| 1688.com | Etwas był płytowy domowy | Nichts für International Käufer | Цена прямо в Дала Стоффа | Китайский язык, настоящий агент |
+|Alibaba.com|Aranyszállító, ellenőrzött szállító|Kereskedelmi garancia a fedezett rendelésekre|Széles kör, kkv-k|Felsorolja a kereskedőket és a gyárakat|
+|Made-in-China.com|Értékelt szállító, harmadik fél által végzett auditok|Dokumentum- és auditellenőrzés|Gépek, ipari alkatrészek|Kisebb beszállítói bázis|
+|Globális források|Ellenőrzött gyártó, helyszíni auditok|Szisztematikus helyi ellenőrzések|Elektronika, felső kategóriás vásárlók|Kevesebb beszállító, magasabb árak|
+|1688.com|Csak belföldi platformon|Nincs nemzetközi vásárlók számára|Közvetlen gyári árak|Kínai nyelv, ügynök kell|
 
 Az Arany Szállítói jelvény fizetett tagság. Ez nagyjából évi 3000-6000 dollárba kerül, és nem garantálja az őszinteséget. Nézz mélyebbre, mielőtt cselekszel.
 
@@ -129,7 +129,7 @@ Egy részlet menti az érveket. Az új tanúsítványok két-négy hétig tartha
 
 ## Gyár vagy Kereskedelmi Vállalat?
 
-Egy kereskedelmi cég nem automatikusan rossz. Egy jó képes összevonni a rendeléseket és kezelni kis mennyiségeket. A probléma az, hogy nem tudod, melyik van.
+Egy kereskedelmi cég nem automatikusan rossz. Egy jó képes összevonni a rendeléseket és kezelni kis mennyiségeket. A probléma az, hogy nem tudja, melyik van.
 
 ### A technikai kérdés, ami megválaszolja
 
@@ -137,14 +137,14 @@ Tegyen fel egy kérdést, amelyet csak a producer tudna. "Milyen préstonnát ha
 
 Keresztellenőrzés három további jellel:
 
-| Синале | Тессуто | Вербунг импрендитериале |
+|Jelzés|Gyár|Kereskedelmi cég|
 |---|---|---|
-| Лицензия Законча | Стрефа Пшемыслова | Коммерциеллер Шрайбшрайбер |
-| Продотто | Страсти и отношения | Другая категория не имеет отношения к делу |
-| Бюро Зуганг Зум | Wideo na żywo, Maschinen benannt | Banca di foto, primi sur le mur |
-| Доманде ди Процессо | Специальный Зален | Одповедзи на Блендах |
+|Engedélyben szereplő cím|Ipari övezet|Kereskedelmi iroda|
+|Termékskála|Keskeny, kapcsolódó részek|Sok független kategória|
+|Műhely megtekintése|Élő videó, névre szóló gépek|Stock fotók, díjak a falon|
+|Folyamati kérdések|Konkrét számok|Homályos válaszok|
 
-Az egyik vásárló megkérdezett egy feltételezett injektorgyárat a vizsgálóberendezéseiről. Az eladó küldött egy brosúrát. Egy másik beszállító leírta a próbapadi tesztberendezést, és élő videót küldött a működéséről. A második idézet magasabb volt. Ez volt az igazi gyár is.
+Az egyik vásárló megkérdezett egy feltételezett injektorgyárat a vizsgálóberendezéseiről. Az eladó küldött egy brosúrát. Egy másik beszállító leírta a próbapadi tesztberendezést, és élő videót küldött a működéséről. A második árajánlat magasabb volt. Ez volt az igazi gyár is.
 
 Ha ellenőrzésre szeretne repülni, a [látogasson el Kínába](https://pepveri.com/hu/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) a helyszíni rutinnal foglalkozik.
 
@@ -182,7 +182,7 @@ Egy jelnek lehet magyarázata. Kettővel együtt le kell lassítani. Háromnak l
 <details>
 <summary>Válasz</summary>
 
-Kezdje egy egyértelmű alkatrészspecifikációval, majd keressen ellenőrzött csatornákat – Alibaba, Made-in-China, Global Sources és kereskedelmi kiállítások. Készítsen egy három-öt fős listát. Ezután ellenőrizze mindegyiket egymástól függetlenül. A név megtalálása felfedezés; annak megerősítése, hogy valódi, az ellenőrzés.
+Kezdje egy egyértelmű alkatrészspecifikációval, majd keressen ellenőrzött csatornák között – Alibaba, Made-in-China, Global Sources és kereskedelmi kiállítások. Készítsen egy három-ötből álló listát. Ezután ellenőrizze mindegyiket egymástól függetlenül. A név megtalálása felfedezés, a valódiság megerősítése pedig az ellenőrzés.
 </details>
 
 **2. Elég az Alibaba Gold Szállító ahhoz, hogy megbízzon egy beszállítóban?**
@@ -190,7 +190,7 @@ Kezdje egy egyértelmű alkatrészspecifikációval, majd keressen ellenőrzött
 <details>
 <summary>Válasz</summary>
 
-Nem. Az aranyszállító fizetett tagság, nem minőségi garancia. A jelvény évente nagyjából 3000-6000 dollárba kerül. Ellenőrizze az Ellenőrzött szállító állapotát, a Trade Assurance limiteket és a tranzakciós előzményeket, majd függetlenül ellenőrizze az üzleti engedélyt.
+Nem. Az aranybeszállító fizetett tagság, nem minőségi garancia. A jelvény nagyjából 3000-6000 dollárba kerül évente. Ellenőrizze az Ellenőrzött beszállítói állapotot, a Kereskedelmi Garancia határait és a tranzakciós előzményeket, majd függetlenül ellenőrizze az üzleti engedélyt.
 </details>
 
 **3. Hogyan ellenőrizhetem a kínai vállalkozói engedélyt?**
@@ -198,7 +198,7 @@ Nem. Az aranyszállító fizetett tagság, nem minőségi garancia. A jelvény �
 <details>
 <summary>Válasz</summary>
 
-Kérje az engedélyt és annak 18 számjegyű egységes szociális hitelkódját. Írja be a Nemzeti Vállalkozási Hitelinformációs Nyilvános Rendszerbe (gsxt.gov.cn / NECIPS). Erősítse meg a nevet, a regisztrációs dátumot, a státuszt és azt, hogy az üzletág a gyártást is magában foglalja, nem csak a kereskedést.
+Kérje az engedélyt és annak 18 számjegyű egységes szociális hitelkódját. Írja be a Nemzeti Vállalkozási Hitelinformációs Nyilvános Rendszerbe (gsxt.gov.cn / NECIPS). Erősítse meg a nevet, a regisztráció dátumát, a státuszt és azt, hogy az üzletág a gyártást is magában foglalja, nem csak a kereskedést.
 </details>
 
 **4. Hogyan ellenőrizhetem az IATF 16949 tanúsítványt?**
@@ -206,7 +206,7 @@ Kérje az engedélyt és annak 18 számjegyű egységes szociális hitelkódját
 <details>
 <summary>Válasz</summary>
 
-Használja az IATF Ügyfélportált. Keresés a tanúsítványszám vagy az USI-helykód alapján – nem a tanúsító szervezet belső száma alapján. Ellenőrizze az állapotot: Kiadva érvényes, Felfüggesztett vagy Visszavonva probléma. Az új tanúsítványok megjelenése két-négy hétig is eltarthat, így a közelmúltban tapasztalt hiányosság nem mindig csalás.
+Használja az IATF Ügyfélportált. Keressen a tanúsítvány száma vagy az USI webhely kódja alapján – ne a tanúsító szervezet belső száma. Ellenőrizze az állapotot: Kiadva érvényes, Felfüggesztve vagy Visszavonva probléma. Az új tanúsítványok megjelenése két-négy hétig is eltarthat, így a legutóbbi hiányosság nem mindig csalás.
 </details>
 
 **5. – Hogyan lehet megkülönböztetni a gyárat a kereskedelmi cégtől?**
@@ -214,7 +214,7 @@ Használja az IATF Ügyfélportált. Keresés a tanúsítványszám vagy az USI-
 <details>
 <summary>Válasz</summary>
 
-Tegyen fel egy konkrét folyamatkérdést, például milyen présmennyiséget használnak egy alkatrészhez. Egy gyár számmal válaszol; egy kereskedő eltérít. Ellenőrizze az engedély címét – az ipari övezet gyárat, a kereskedelmi iroda kereskedőt javasol. A vonal élő videója megoldja.
+Tegyen fel egy konkrét folyamatkérdést, például, hogy milyen présmennyiséget használnak egy alkatrészhez. A gyár számmal válaszol; a kereskedő eltérít. Ellenőrizze az engedély címét – ipari zóna gyárat, kereskedelmi iroda kereskedőt javasol. A vonal élő videója megoldja.
 </details>
 
 **6. Melyik szakkiállítás a legjobb az autóalkatrészek beszerzéséhez?**
@@ -222,7 +222,7 @@ Tegyen fel egy konkrét folyamatkérdést, például milyen présmennyiséget ha
 <details>
 <summary>Válasz</summary>
 
-Az Automechanika Shanghai a legnagyobb Ázsiában – 2025 több mint 7000 kiállítót vonzott 383 000 négyzetméteren. A kantoni vásár évente kétszer tart. A CIAPE erős eredeti beszállítókkal rendelkezik, a Ruian Auto Parts Expo pedig közvetlen hozzáférést biztosít a wenzhoui gyártókhoz.
+Az Automechanika Shanghai a legnagyobb Ázsiában – 2025-ben több mint 7000 kiállító vett részt 383 000 négyzetméteren. A kantoni vásár évente kétszer kerül megrendezésre. A CIAPE erős eredeti beszállítókkal rendelkezik, a Ruian Auto Parts Expo pedig közvetlen hozzáférést biztosít a wenzhoui gyártókhoz.
 </details>
 
 **7. Hány szállítóval kell kapcsolatba lépnem a választás előtt?**
@@ -230,7 +230,7 @@ Az Automechanika Shanghai a legnagyobb Ázsiában – 2025 több mint 7000 kiál
 <details>
 <summary>Válasz</summary>
 
-Soroljon fel háromtól ötig, és hasonlítsa össze a képességeket, a megfelelőséget, a kommunikációt és az árat. Ha összehasonlítás nélkül ítél oda egy szállítónak, az elveszíti a befolyását. A legolcsóbb ajánlat gyakran okkal olcsó.
+Válasszon hármat ötre, és hasonlítsa össze a képességeket, a megfelelőséget, a kommunikációt és az árat. Ha összehasonlítás nélkül odaítél egy beszállítót, megszűnik a tőkeáttétel. A legolcsóbb ajánlat gyakran nem ok nélkül olcsó.
 </details>
 
 **8. – Használjak beszerzési ügynököt a beszállítók megtalálásához?**
@@ -238,7 +238,7 @@ Soroljon fel háromtól ötig, és hasonlítsa össze a képességeket, a megfel
 <details>
 <summary>Válasz</summary>
 
-Egy helyi hálózattal rendelkező ügynök hetek helyett napok alatt képes kézbesíteni az ellenőrzött listát, és általában 2-10% jutalékot számít fel. Első rendelésnél vagy kisebb csapatnál a kivédett hibák sokszor többe kerülnek, mint a díj. Az itt leírt lépéseket saját maga is megteheti.
+Egy helyi hálózattal rendelkező ügynök napok és hetek alatt képes leszállítani az ellenőrzött szűkített listát, és általában 2-10% jutalékot számít fel. Egy első megrendelésnél vagy egy kis csapatnál a kivédett hibák gyakran többe kerülnek, mint a díj. Az itt található lépéseket saját maga is megteheti.
 </details>
 
 ## Kapcsolódó források
@@ -286,7 +286,7 @@ Egy helyi hálózattal rendelkező ügynök hetek helyett napok alatt képes ké
 
 ## Dolgozzon együtt egy Pepveri beszerzési partnerrel
 
-Egy megbízható lista többet ér száz hideg idézetnél.
+Egy megbízható lista többet ér száz hideg árajánlatnál.
 
 Pepveri megkeresi és ellenőrzi az autóalkatrészek beszállítóit Kína ipari klasztereiben. Ellenőrizzük az engedélyeket és tanúsítványokat, tájékoztatjuk a gyárakat a kereskedőktől, és elkészítjük a szűkített listát, amely alapján cselekedhet. Több mint 80 országban egyesítjük a szállítmányokat vásárlóink ​​számára.
 

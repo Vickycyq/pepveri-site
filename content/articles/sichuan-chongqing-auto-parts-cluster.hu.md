@@ -1,7 +1,7 @@
 ---
-title: "Szecsuán és Chongqing Autóalkatrész-klaszter: Nagy teherbírású, elektromos járművek és motoralkatrészek"
-description: "A Chengdu-Chongqing autóalkatrész-klaszter belsejében. Az egyes városok termékei, a 80%-os helyi beszerzési arány, valós ellátási lánc adatok, valamint a nagy teherbírású és elektromos járművek alkatrészeinek vásárlása ott."
-lead: "A Chengdu-Chongqing autóalkatrész-klaszter belsejében. Az egyes városok termékei, a 80%-os helyi beszerzési arány, valós ellátási lánc adatok, valamint a nagy teherbírású és elektromos járművek alkatrészeinek vásárlása ott."
+title: "Szecsuan–Csungking autóalkatrész-klaszter"
+description: "A szecsuan–csungkingi autóalkatrész-klaszter: nehéz járművek, akkumulátorok és hajtáslánc alkatrészek gyártói Kínában."
+lead: "A szecsuan–csungkingi autóalkatrész-klaszter: nehéz járművek, akkumulátorok és hajtáslánc alkatrészek gyártói Kínában."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Kínai autóalkatrészek beszerzésének alapjai"
@@ -17,7 +17,7 @@ faqs:
   - q: "Hol készülnek az elektromos járművek akkumulátorai ebben a klaszterben?"
     a: "Leginkább Yibinben, Szecsuánban. Az ottani CATL üzem kapacitása 2025-ben elérte a 175,9 GWh-t. A világszerte gyártott akkumulátorból minden tizedik Yibinből származik. Chengdu és Yibin jelentős akkumulátor- és szilárdtest-projekteknek is otthont ad."
   - q: "Milyen autóalkatrészekről ismert Szecsuán?"
-    a: "Szecsuán erős az akkumulátorok, a motortengelyek, a differenciálmű házak és a szoftverek terén. Neijiang motortengelyeket, Guang'an differenciálműházat, Mianyang pedig sebességváltó-mágneseket gyárt."
+    a: "Szecsuán erős az akkumulátorok, a motortengelyek, a differenciálmű házak és a szoftverek terén. Neijiang motortengelyeket, Guang’an differenciálműházat, Mianyang pedig sebességváltó-mágneseket gyárt."
   - q: "Vásárolhatok nehéz teherautó-alkatrészeket Chongqingban?"
     a: "Igen. Chongqing erős haszongépjármű-bázissal rendelkezik. A Qingling 35 országba exportál, és az Isuzuval dolgozik együtt a 28 piacon értékesített elektromos járműveken. A régió az elektromos teherautó-akkumulátorcsere központja is."
   - q: "Hogyan szállíthatok autóalkatrészeket Kínából?"
@@ -113,14 +113,14 @@ A nehéz teherautó-alkatrészek vásárlója beszerezheti a fékalkatrészeket 
 
 Használja ezt a táblázatot annak eldöntésére, hogy a Sichuan és Chongqing autóalkatrész-csoport megfelel-e Önnek.
 
-| Régió | Fő erőssége | Tipikus termékek | Helyi beszerzés | Legjobb vásárló | Fő útvonal |
+|Régió|Fő erőssége|Tipikus termékek|Helyi beszerzés|Legjobb vásárló|Fő útvonal|
 |---|---|---|---|---|---|
-| Chongqing | Járművek, motorok, sebességváltók | Motorblokkok, sebességváltók, EV hajtás, nehéz alkatrészek | 45%+ | Motor és nagy teherbírású vásárlók | Vasút-tenger, Kína-Európa |
-| Szecsuán (Yibin) | Teljesítmény akkumulátorok | Cellák, modulok, akkumulátor alkatrészek | 40% (akkumulátor lánc) | EV és energiatárolás | Vasút és közút a kikötőig |
-| Szecsuán (Csengdu) | Járművek, szoftverek, szerelvények | Erőátvitel, alváz, belső terek | 42% | EV forgalmazók | Vasút-tenger |
-| Szecsuán (megyék) | Precíziós alkatrészek | Motor tengelyek, differenciálművek, mágnesszelepek | 80%-os régió része | Alkatrész vásárlók | Út Chongqingba |
-| Guangdong | Kereskedelem és módosítás | Vegyes alkatrészek, karbon, elektronika | Lower, trader-heavy | Small buyers, traders | Sea freight |
-| Zhejiang / Rui'an | Wear parts, full range | Fékek, szűrők, lengéscsillapítók | Very high locally | Wholesalers | Sea freight |
+|Chongqing|Járművek, motorok, sebességváltók|Motorblokkok, sebességváltók, EV hajtás, nehéz alkatrészek|45%+|Motor és nagy teherbírású vásárlók|Vasút-tenger, Kína-Európa|
+|Szecsuán (Yibin)|Teljesítmény akkumulátorok|Cellák, modulok, akkumulátor alkatrészek|40% (akkumulátor lánc)|EV és energiatárolás|Vasút és közút a kikötőig|
+|Szecsuán (Csengdu)|Járművek, szoftverek, szerelvények|Erőátvitel, alváz, belső terek|42%|EV forgalmazók|Vasút-tenger|
+|Szecsuán (megyék)|Precíziós alkatrészek|Motor tengelyek, differenciálművek, mágnesszelepek|80%-os régió része|Alkatrész vásárlók|Út Chongqingba|
+|Guangdong|Kereskedelem és módosítás|Vegyes alkatrészek, karbon, elektronika|Alsó, kereskedő-nehéz|Kis vevők, kereskedők|Tengeri fuvarozás|
+|Zhejiang / Rui'an|Kopó alkatrészek, teljes választék|Fékek, szűrők, lengéscsillapítók|Helyben nagyon magas|Nagykereskedők|Tengeri fuvarozás|
 
 ### Amikor a belterületi klaszternek van értelme
 
@@ -160,11 +160,11 @@ Ne küldjön egy ajánlatkérést az egész régióra. Illessze az alkatrészt a
 - Motortengelyek és differenciálműházak: Neijiang és Guang'an
 - Szoftver és intelligens összetevők: Chengdu
 
-Küldje el OE-számát, rajzát és éves mennyiségét a beszállítóknak egy városban. Compare like with like. Öt Chongqing-idézet többet tanít, mint húsz négy tartományból.
+Küldje el OE-számát, rajzát és éves mennyiségét a beszállítóknak egy városban. Compare like with like. Öt Chongqing-árajánlat többet tanít, mint húsz négy tartományból.
 
 ### 2. lépés: Az ellátási lánc ellenőrzése, ne egy gyár
 
-Ebben a klaszterben a végső összeszerelő több albeszállítótól is függhet. Kérdezd meg, hogy ki végzi az öntést, a megmunkálást és a befejezést. Ezután ellenőrizze a kritikusakat.
+Ebben a klaszterben a végső összeszerelő több albeszállítótól is függhet. Kérdezze meg, hogy ki végzi az öntést, a megmunkálást és a befejezést. Ezután ellenőrizze a kritikusakat.
 
 - Kérjen élő videót a workshopról, ne egy rögzített klipet
 - Párosítsa a vállalkozói engedélyt a bankszámla nevével
@@ -240,7 +240,7 @@ Leginkább Yibinben, Szecsuánban. Az ottani CATL üzem kapacitása 2025-ben el�
 <details>
 <summary>Válasz</summary>
 
-Szecsuán erős az akkumulátorok, a motortengelyek, a differenciálmű házak és a szoftverek terén. Neijiang motortengelyeket, Guang'an differenciálműházat, Mianyang pedig sebességváltó-mágneseket gyárt.
+Szecsuán erős az akkumulátorok, a motortengelyek, a differenciálmű házak és a szoftverek terén. Neijiang motortengelyeket, Guang’an differenciálműházat, Mianyang pedig sebességváltó-mágneseket gyárt.
 </details>
 
 **5. Vásárolhatok nehéz teherautó-alkatrészeket Chongqingban?**

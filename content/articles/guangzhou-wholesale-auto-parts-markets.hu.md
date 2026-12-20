@@ -1,7 +1,7 @@
 ---
-title: "Guangzhou autóalkatrészek nagykereskedelmi piaca: 3 napos beszerzési út"
-description: "A vevő 3 napos útja Guangzhou nagykereskedelmi autóalkatrész-piacain keresztül. Hová menjünk, mit árulnak az egyes piacokon, valódi MOQ-szinteket, és hogyan vásároljunk biztonságosan használt alkatrészeket."
-lead: "A vevő 3 napos útja Guangzhou nagykereskedelmi autóalkatrész-piacain keresztül. Hová menjünk, mit árulnak az egyes piacokon, valódi MOQ-szinteket, és hogyan vásároljunk biztonságosan használt alkatrészeket."
+title: "Kantoni autóalkatrész-nagykereskedelmi piacok"
+description: "Kanton autóalkatrész-nagykereskedelmi piacai: háromnapos beszerzési útvonal, fő piacok és gyakorlati ellenőrzési lista a vásárlóknak."
+lead: "Kanton autóalkatrész-nagykereskedelmi piacai: háromnapos beszerzési útvonal, fő piacok és gyakorlati ellenőrzési lista a vásárlóknak."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Kínai autóalkatrészek beszerzésének alapjai"
@@ -132,15 +132,15 @@ Mielőtt pénzt küldene, olvassa el [beszállítói ellenőrző listánkat](htt
 
 Használja ezt a táblázatot a napok megtervezéséhez. Ez egy térkép, nem egy rangsor. A listán szereplő guangzhoui autóalkatrész-piacokon egy-egy feladat található. Ne próbálja meg mindegyiket lefedni. Párosítsa a piacot a terméklistájához, és hagyja ki a többit.
 
-| Piac | Terület | Főbb termékek | Új vagy használt | Tipikus MOQ | A legjobb |
+|Piac|Terület|Főbb termékek|Új vagy használt|Jellemző MOQ|Legjobb hozzá|
 |---|---|---|---|---|---|
-| Új Chen Tian (Huadu) | Huadu | Motorok, sebességváltók, karosszériaelemek | Használt | 1 darab felfelé | Bontott alkatrészek |
-| Anhua Kereskedelmi Központ | Baiyun, 150 000 nm | Teljes választék, mikro és teherautó alkatrészek | Új | 50-300 db | Vegyes cikkszámok |
-| Zhiyou International | Jianggao, 51 000 nm | Vegyes alkatrészek | Új és használt | 50 db felfelé | Nagy audit |
-| Anhua Sanyuanli | Baiyun | Mikroautók, hangszedők, lámpák | Új | 50 db felfelé | Kis vásárlók |
-| Jin Yongfu | Yuexiu, Yongfu út | Világítás, HID, kiegészítők | Új | 50 db felfelé | Világítás |
-| Hua Nan Autóalkatrészek városa | Guangyuan Kelet | Európai luxus alkatrészek | Új és használt | 50 db felfelé | Prémium márkák |
-| Shiling EV klaszter | Huadu | Akkumulátor modulok, vezérlők | Használt és új | 1 darab felfelé | EV alkatrészek |
+|Új Chen Tian (Huadu)|Huadu|Motorok, sebességváltók, karosszériaelemek|Használt|1 darab felfelé|Bontott alkatrészek|
+|Anhua Kereskedelmi Központ|Baiyun, 150 000 nm|Teljes választék, mikro és teherautó alkatrészek|Új|50-300 db|Vegyes cikkszámok|
+|Zhiyou International|Jianggao, 51 000 nm|Vegyes alkatrészek|Új és használt|50 db felfelé|Nagy audit|
+|Anhua Sanyuanli|Baiyun|Mikroautók, hangszedők, lámpák|Új|50 db felfelé|Kis vásárlók|
+|Jin Yongfu|Yuexiu, Yongfu út|Világítás, HID, kiegészítők|Új|50 db felfelé|Világítás|
+|Hua Nan Autóalkatrészek városa|Guangyuan Kelet|Európai luxus alkatrészek|Új és használt|50 db felfelé|Prémium márkák|
+|Shiling EV klaszter|Huadu|Akkumulátor modulok, vezérlők|Használt és új|1 darab felfelé|EV alkatrészek|
 
 ### Melyik piac illik az Ön termékéhez
 
@@ -154,14 +154,14 @@ Ne keressen fel minden piacot. Válasszon ki kettőt vagy hármat, amelyek megfe
 
 ## A 3 napos útvonal egy pillantással
 
-| Nap | Idő | Hely | Feladat | Kimenet |
+|nap|Idő|Hely|Feladat|Kimenet|
 |---|---|---|---|---|
-| 1. nap | 9:00-12:00 között | Anhua, Baiyun | Sétáljon az emeleteken, jegyezze fel a standszámokat | 10 standot tartalmazó lista |
-| 1. nap | 14:00-17:00 között | Sanyuanli / Yongfu | Hasonlítsa össze az árakat, gyűjtsön mintát | 6 érintkező, 2 minta |
-| 2. nap | 9:00-12:00 között | Új Chen Tian, ​​Huadu | A használt alkatrészek forrása VIN szerint | Részenként 3 idézet |
-| 2. nap | 14:00-16:00 között | Shiling | Ellenőrizze az elektromos járművek alkatrészeit és papírjait | Tesztjelentések |
-| 3. nap | 9:00-12:00 között | Pazhou / lefoglalt találkozók | Erősítse meg a specifikációkat és a MOQ-t | Árszintek |
-| 3. nap | 14:00-17:00 között | Szálloda/iroda | Videó audit, ajánlatkérések küldése | 2 beszállítói szűkített lista |
+|1. nap|9:00–12:00|Anhua, Baiyun|Sétáljon az emeleteken, jegyezze fel a standszámokat|10 standot tartalmazó lista|
+|1. nap|14:00–17:00|Sanyuanli / Yongfu|Hasonlítsa össze az árakat, gyűjtsön mintát|6 érintkező, 2 minta|
+|2. nap|9:00–12:00|Új Chen Tian, Huadu|A használt alkatrészek forrása VIN szerint|Részenként 3 árajánlat|
+|2. nap|14:00–16:00|Shiling|Ellenőrizze az elektromos járművek alkatrészeit és papírjait|Tesztjelentések|
+|3. nap|9:00–12:00|Pazhou / lefoglalt találkozók|Erősítse meg a specifikációkat és a MOQ-t|Árszintek|
+|3. nap|14:00–17:00|Szálloda/iroda|Videó audit, ajánlatkérések küldése|2 beszállítói szűkített lista|
 
 Nyomtassa ki ezt a táblázatot. Adjon egy példányt a tolmácsnak. A pályán tartja az utat. A legtöbb vásárló nem magára a piacra, hanem a köztük lévő taxikra pazarolja az idejét. Huadu messze van Baiyuntól. Tervezze meg a Huadu látogatást egyetlen háztömbként, és ne menjen oda-vissza a városon keresztül. Egy vásárló négy órát veszített a forgalomban azzal, hogy az új Chen Tian látogatást két útra osztotta. Csoportosítsa megállóit kerületek szerint, ne termékkategóriák szerint.
 

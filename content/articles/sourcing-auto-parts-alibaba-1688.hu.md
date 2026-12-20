@@ -1,7 +1,7 @@
 ---
-title: "Autóalkatrészek beszerzése az Alibaba & 1688-on: Tippek az utángyártott vásárlók számára"
-description: "Gyakorlati útmutató az utángyártott alkatrészek vásárlásához az Alibaba és 1688 termékeken – egyeztesse az OE-számmal, szűrje ki a gőzkészletet, használjon platformszerszámokat, és ellenőrizze a gyárat és az alkatrészt, mielőtt fizetne."
-lead: "Gyakorlati útmutató az utángyártott alkatrészek vásárlásához az Alibaba és 1688 termékeken – egyeztesse az OE-számmal, szűrje ki a gőzkészletet, használjon platformszerszámokat, és ellenőrizze a gyárat és az alkatrészt, mielőtt fizetne."
+title: "Autóalkatrészek beszerzése Alibabán és 1688-on"
+description: "Autóalkatrészek beszerzése az Alibaba és 1688 platformokon: keresés OE-szám szerint, ellenőrzési jelek és ár-összehasonlítás."
+lead: "Autóalkatrészek beszerzése az Alibaba és 1688 platformokon: keresés OE-szám szerint, ellenőrzési jelek és ár-összehasonlítás."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Kínai autóalkatrészek beszerzésének alapjai"
@@ -47,13 +47,13 @@ Ezután kérje meg a szállítót, hogy írásban erősítse meg az illeszkedés
 
 Minden kategória esetében bizonyos számok fontosabbak, mint az ár. Tanulja meg a kis listát a maga részéről.
 
-| Категория дзьеци | Beststätigen Sie den Text | C'est pour vous croire |
+|Alkatrész kategória|Erősítse meg írásban|Mi romlik el, ha kihagyja|
 |---|---|---|
-| Фильтрация масла/ар | Tamanho da Rosca, Diametro da junta, Hauteur, Presse de Konturnement | Assicurarsi che il filtro sia al suo posto или che il flusso sia integro. |
-| Синто | Komprimierung, Schaden, Zahnansteckung, Profil | Schließen Sie den Zahn falsch an, entfernen Sie ihn o entfernen Sie ihn |
-| Пастилье на свежем воздухе | Zusamensetzung der Reibung, der Hitze, des Sensors | Руидо, schnellstmöglich los oder ein Licht der Werbung, das jetzt auf dich wartet |
-| Капитано | Формат аншлюса, тип сигнала, температура | Le plugue se encaixa, как ECU lê e valor errado |
-| Браччо-ди-Созпенсионе | Ладо, компост де Буча, диаметр юнты эсферика | Sie haben es noch nicht getan oder müssen es abgeben |
+|Olaj/levegőszűrő|Menetméret, tömítés átmérő, magasság, bypass nyomás|Fizikailag illeszkedik, nem szűri, vagy áramláskorlátozást|
+|Öv|Hosszkonvenció, szélesség, fogszám, profil|Helytelen fogbeilleszkedés, elcsúszások vagy csíkok|
+|Fékbetétek|Súrlódó keverék, vastagság, érzékelő huzalozás|Zaj, gyors kopás vagy soha ki nem alszik figyelmeztető lámpa|
+|Érzékelő|Csatlakozó alakja, jel típusa, hőmérséklet-tartomány|A csatlakozók, de az ECU rossz értéket olvas|
+|Függesztő kar|Oldal, persely keverék, gömbcsukló átmérője|Nem csavarodik be vagy korán elhasználódik|
 
 Egy vásárló egyszer 400 szűrőt szerzett be úgy, hogy csak a fényképet egyeztette meg. A cérna passzolt. A bypass nyomás nem. A motor jól ment a városban, és magas fordulatszámon éhezett. A specifikáció végig benne volt a szállító adatlapján – senki nem kérte.
 
@@ -99,7 +99,7 @@ Az 1688 a hazai platform. Olcsóbb és csak kínai. Előnye az utángyártott v�
 
 A platform átlagos vitás aránya körülbelül 2,9%. A gyári ellenőrzési címkével rendelkező beszállítók sokkal alacsonyabbak. A 90 feletti kiszállítási pontszám általában azt jelenti, hogy az alkatrész 72 órán belül távozik. Több mint 2000 tanúsított alkatrészgyár kapcsolja össze rendszerét az eszközzel, és az árak körülbelül 15 percen belül frissülnek.
 
-Képzeljen el három idézetet ugyanarra az OE-számra. A szállító valamivel többet számol fel, de raktáron van, és alacsony vitás arányt mutat. A B szállító a legolcsóbb, de magas MOQ-t kér, hitelfeltételek nélkül, és rosszabb a vitás aránya. C szállító középen ül. A képernyőn látható legolcsóbb szám nem a legjobb vétel. Az összehasonlító eszköz azért létezik, mert önmagában az ár félrevezet.
+Képzeljen el három árajánlatot ugyanarra az OE-számra. A szállító valamivel többet számol fel, de raktáron van, és alacsony vitás arányt mutat. A B szállító a legolcsóbb, de magas MOQ-t kér, hitelfeltételek nélkül, és rosszabb a vitás aránya. C szállító középen ül. A képernyőn látható legolcsóbb szám nem a legjobb vétel. Az összehasonlító eszköz azért létezik, mert önmagában az ár félrevezet.
 
 Az alkatrészvásárlók 73%-a jelenleg legalább három szállítót hasonlít össze rendelése előtt. A döntési időszak körülbelül 48 órára csökken. A szerszám gyors megmunkálása a készség része.
 
@@ -107,19 +107,19 @@ Az alkatrészvásárlók 73%-a jelenleg legalább három szállítót hasonlít 
 
 Az 1688 ellenőrzött címkéket csatol a beszállítókhoz. Tanulja meg, melyiknek van súlya.
 
-| Селеторе/Фильтро | C'est Tellem Bedeutsam | C'est bien ainsi |
+|Jelvény / szűrő|Mit jelent|Miért segít|
 |---|---|---|
-| Демарраж с объектом | Профиль материала должен быть равен 80 % | Фильтро-экоутер де Шелл-Вазиас |
-| Sprawdź, czy jestes localny | Тройная экспертиза планов и реставрации | Die meisten Streitigkeiten wurden noch vor Kurzem überprüft |
-| Линейный директор по производству товаров | Безопасное времяпровождение в течение нескольких минут | Ответный ответ и настоящий ответ для вас |
-| Fornecimento transfronteiriço | Überarbeitete Exportqualificationen | Проезд и риск легати в соответствии с требованиями к спорту |
-| Анксинкап | Reembolisos und Strafen, jeśli Mercadorias non den Beschreibungen entsprechen | Fügen Sie einen Reklamationsweg zu Qualitätsproblemen hinzu |
+|Keressen egy gyárat|A gyári profilnak legalább 80%-ban késznek kell lennie|Kiszűri az üres shell listákat|
+|Helyszíni ellenőrzés|Egy harmadik fél ellenőrizte az üzemet és a berendezéseket|Az ellenőrzött szállítók sokkal kevesebb vitát mutatnak|
+|Gyárigazgató online|Élő videó válasz, gyakran öt percen belül|Gyors válaszok és valódi sor, amit látni kell|
+|Határon átnyúló ellátás|Az export minősítések felülvizsgálva|Csökkenti a megfelelési kockázatot az exportrendeléseknél|
+|Anxinbuy|Visszatérítés és büntetések, ha az áruk nem felelnek meg a leírásnak|Hozzáad egy követelési útvonalat a minőségi problémákhoz|
 
 A jelvények csökkentik a zajt. Nem helyettesítik a mintát és az ellenőrzést, különösen a biztonsági alkatrészeken.
 
 ## Fizetés előtt ellenőrizze a gyárat és az alkatrészt
 
-A fizetés az a pillanat, amikor a kockázat megugrik. Előtte még olcsón el lehet sétálni. Utána te kezelsz egy vitát. Helyezze át az ellenőrzést korábban.
+A fizetés az a pillanat, amikor a kockázat megugrik. Előtte még olcsón el lehet sétálni. Utána Ön kezel egy vitát. Helyezze át az ellenőrzést korábban.
 
 ### A háromlépcsős fizetés előtti csekk
 
@@ -159,16 +159,16 @@ A lépés mögött meghúzódó papírmunkát az [importálási útmutató](http
 
 Használja ezt a táblázatot annak eldöntésére, hogy az egyes lépések hova tartoznak. Ez egy munkafolyamat, nem pedig ítélet.
 
-| Тарефа | Алибаба | 1688 г. |
+|Feladat|Alibaba|1688|
 |---|---|---|
-| Идиома и слова | Anglais, Cartes et Transferts, Assicurazione Commerciale | Чиньский, юань, агент по обслуживанию клубов Kaufservice, конвенуто |
-| Es Handelt sich um einen Fornecedor | Schauen et überprüfen Sie es mit dem Video | Cerca il numero OE и использовать конфронтацию |
-| Деконфианс на Синае | Anni di Adesione, Pojemność OEM, Wideo dell'Arma | Überprüfung nicht vor Ort, Online-Verwaltung, grenzüberschreitende Prüfung |
-| Охрона для поруванья | Коммерческая гарантия на неограниченное время | Piattaforma e Vergütungsverhältnis, Cobertura mais fraca |
-| Тип Найлепше | Włącznie erstklassiger Exportdienstleistungen | Prix ​​de l’usine Nationale les plus bas |
-| Найлепше выкорзистание | Erste Schritte, персональная спецификация, Internationale Unterstützung | Riferimenti ai prezzi, riferimenti alle più venndite, articoli e imballi |
+|Nyelv és fizetés|Angol, kártyák és vezetékek, Trade Assurance|Kínai, RMB, vásárlási szolgáltatás vagy ügynök szükséges|
+|szállító keresése|Keressen, majd a készletet videóval|Keressen OE-szám alapján, használja az összehasonlító eszközt|
+|Bizalom jelek|Tagsági évek, OEM-képesség, raktári videó|Helyszíni ellenőrzés, online rendező, határon átnyúló ellátás|
+|Vevővédelem|Kereskedelmi garancia a fedezett rendelésekre|Platform jelentés és kompenzáció, gyengébb lefedettség|
+|Jellemző ár|Magasabb, export szolgáltatások is|Alacsonyabb hazai gyári árak|
+|Legjobb felhasználás|Első rendelések, egyedi specifikációk, határokon átnyúló támogatás|Ár-benchmarkok, ismétlődő cikkszámok, termékek és csomagolás|
 
-A kettő együtt dolgozik. Használja az Alibaba idézeteit ingyenes benchmarkként. Ha a rés elég széles, helyezze át az ismétlődő SKU-t 1688-ra egy ügynökön keresztül, és tartsa meg a megtakarításokat. [Csatorna-összehasonlítási útmutatónk](https://pepveri.com/hu/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-sourcing-channels/) lefedi a választás mögött meghúzódó költségstruktúrát.
+A kettő együtt dolgozik. Használja az Alibaba árajánlatait ingyenes benchmarkként. Ha a rés elég széles, helyezze át az ismétlődő SKU-t 1688-ra egy ügynökön keresztül, és tartsa meg a megtakarításokat. [Csatorna-összehasonlítási útmutatónk](https://pepveri.com/hu/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-sourcing-channels/) lefedi a választás mögött meghúzódó költségstruktúrát.
 
 A cikkben szereplő lépések egyike sem bonyolult. Mindegyik konkrét. Ez a lényeg. Az utángyártott beszerzés azt a vevőt jutalmazza, aki leírja a specifikációt, ellenőrzi a készletet, és nem hajlandó fizetni a fényképért. Tedd ezt következetesen, és a platformok hasznos eszközökké válnak a lottó helyett.
 
@@ -179,7 +179,7 @@ A cikkben szereplő lépések egyike sem bonyolult. Mindegyik konkrét. Ez a lé
 <details>
 <summary>Válasz</summary>
 
-Használja mindkettőt. Az Alibaba könnyebb az első rendelésnél: angol, Trade Assurance és exportra kész beszállítók. Ezenkívül árprémiumot és rengeteg kereskedőt is hordoz valódi készlet nélkül. Az 1688 közelebb áll a gyári árakhoz, de csak kínai, és ügynököt vagy beszerzési szolgáltatást igényel. Sok vásárló összehasonlítja az Alibabát, majd ismételt cikkszámokat vásárol az 1688-on.
+"Használja mindkettőt. Az Alibaba egyszerűbb első rendelés esetén: angol, Trade Assurance és exportra kész beszállítók. Árprémiumot is hordoz, és rengeteg kereskedővel nem rendelkezik valós raktárkészlettel. Az 1688 közelebb áll a gyári árakhoz, de csak kínai, és ügynökre vagy vásárlási szolgáltatásra van szüksége. Sok vásárló benchmarkol az Alibabán, majd vásárol 1688-at.
 </details>
 
 **2. Hogyan győződhetek meg arról, hogy egy alkatrész illeszkedik a járműhöz?**
@@ -187,7 +187,7 @@ Használja mindkettőt. Az Alibaba könnyebb az első rendelésnél: angol, Trad
 <details>
 <summary>Válasz</summary>
 
-Kezdje az OE számmal, ne egy fényképpel. Adja hozzá a VIN-t, a modelléveket és a piaci változatot. Erősítse meg írásban a szerkezeti specifikációkat – a menet mérete, a tömítés átmérője és a szűrő bypass nyomása; a fogszám és az öv hosszának konvenciója. A mintavétel előtt kérje meg a szállítót, hogy erősítse meg az illeszkedést egy független katalógus alapján.
+Kezdje az OE-számmal, ne egy fényképpel. Adja hozzá a VIN-t, a modelléveket és a piaci változatot. Erősítse meg írásban a szerkezeti specifikációkat – menetméret, tömítés átmérője és megkerülési nyomás szűrő esetén; fogszám és hosszkonvenció egy szíj esetében. A mintavétel előtt kérje meg a szállítót, hogy erősítse meg az illeszkedést egy független katalógus alapján.
 </details>
 
 **3. \"Mi az a \"vapor stock\" az Alibabán?**
@@ -195,7 +195,7 @@ Kezdje az OE számmal, ne egy fényképpel. Adja hozzá a VIN-t, a modelléveket
 <details>
 <summary>Válasz</summary>
 
-Az olyan listák, amelyek bőségesnek tűnnek, de kevés valódi készlettel támogatják őket. Egy kínai SUV esetében több száz jegyzék létezett, de csak három vagy négy exportőr rendelkezett igazolt raktárkészlettel és felszerelési ismeretekkel. A teszt egy élő raktári videó az Ön konkrét cikkszámaival és aktuális időbélyegzőjével. A kereskedők nem tudják előállítani; a részvényesek megtehetik.
+Olyan listák, amelyek bőségesnek tűnnek, de kevés valós készlettel vannak alátámasztva. Egy kínai SUV-nál több száz jegyzék létezett, de csak három-négy exportőr rendelkezett igazolt raktárkészlettel és felszerelési ismeretekkel. A teszt egy élő raktári videó az Ön konkrét cikkszámaival és az aktuális időbélyeggel. A kereskedők nem tudják legyártani, a részvényesek igen.
 </details>
 
 **4. Hogyan használhatom az 1688 ár-összehasonlító eszközét?**
@@ -203,7 +203,7 @@ Az olyan listák, amelyek bőségesnek tűnnek, de kevés valódi készlettel t�
 <details>
 <summary>Válasz</summary>
 
-Keresse meg az OE számot vagy a márka és alkatrész kombinációját. Nyissa meg az összehasonlító panelt, hogy megtekinthesse az egységárat, a MOQ-t, a fizetési feltételeket és az egyes szállítók legutóbbi vitás arányát. A platform átlagos vitás aránya körülbelül 2,9%. A helyszíni ellenőrzési jelvénnyel rendelkező beszállítók sokkal alacsonyabban futnak. Ne válassza a legalacsonyabb egységárat, ha a MOQ és a viták aránya rosszabb.
+Keresse meg az OE-számot vagy egy márka-plusz-alkatrész kombinációt. Nyissa meg az összehasonlító panelt az egységár, a MOQ, a fizetési feltételek és az egyes beszállítók legutóbbi vitatási arányának megtekintéséhez. A platform átlagos vitatási aránya körülbelül 2,9%. A helyszíni ellenőrzési jelvénnyel rendelkező beszállítók sokkal alacsonyabban futnak. Ne válassza ki a legalacsonyabb egységárat, ha a MOQ és a vitatott arány rosszabb.
 </details>
 
 **5. – Valójában melyik 1688-as jelvény jelent valamit?**
@@ -211,7 +211,7 @@ Keresse meg az OE számot vagy a márka és alkatrész kombinációját. Nyissa 
 <details>
 <summary>Válasz</summary>
 
-A helyszíni ellenőrzés azt jelenti, hogy egy harmadik fél ellenőrizte az üzemet. Az online gyárigazgató gyors videoválaszt jelent – ​​ezek a gyárak az esetek 91%-ában öt percen belül válaszolnak. Felülvizsgálták a határokon átnyúló ellátást jelenti az export minősítéseket. Az Anxinbuy visszatérítést és büntetést kínál a hamisítványokért. A jelvények zajt csökkentenek; nem helyettesítik az ellenőrzést.
+A helyszíni ellenőrzés azt jelenti, hogy egy harmadik fél ellenőrizte az üzemet. Az online gyárigazgató gyors videoválaszt jelent – ​​ezek a gyárak az esetek 91%-ában öt percen belül válaszolnak. A határokon átnyúló szállítás azt jelenti, hogy felülvizsgálták az exportminősítéseket. Az Anxinbuy visszatérítést és büntetést kínál a hamisítványokért. A jelvények csökkentik a zajt; nem helyettesítik az ellenőrzést.
 </details>
 
 **6. – Szükségem van egy ellenőrzésre a szállítás előtt?**
@@ -219,7 +219,7 @@ A helyszíni ellenőrzés azt jelenti, hogy egy harmadik fél ellenőrizte az ü
 <details>
 <summary>Válasz</summary>
 
-Igen, főleg első rendelésre. A végső fizetés előtt kérjen fényképeket vagy videót a referencia alkatrészről, az Ön specifikációihoz mérve. Az autóelektronika esetében a gyári ellenőrzés kihagyása 23% körüli vitás arányhoz kapcsolódik, amely jóval meghaladja a platform átlagát. Egy beszerzési ügynök lefuttathatja az auditot és az ellenőrzést helyben.
+Igen, különösen első rendelésnél. A végső fizetés előtt kérjen fényképeket vagy videót a referencia alkatrészről, az Ön specifikációihoz mérve. Az autóelektronika esetében a gyári ellenőrzés kihagyása 23% körüli vitás arányhoz kapcsolódik, amely jóval meghaladja a platform átlagát. A beszerzési ügynök helyben tudja lefolytatni az auditot és az ellenőrzést.
 </details>
 
 **7. Milyen tanúsítványokkal kell rendelkeznie egy utángyártott alkatrész beszállítónak?**
@@ -227,7 +227,7 @@ Igen, főleg első rendelésre. A végső fizetés előtt kérjen fényképeket 
 <details>
 <summary>Válasz</summary>
 
-Az autóipari minőség esetében az IATF 16949 fontosabb, mint az általános ISO 9001. Az EU esetében jelölje be az E-jelölést és a REACH-et; az USA-ban, a DOT vagy a SAE a biztonsági alkatrészeken. Mindig ellenőrizze a tanúsítvány számát, hatályát és azt a tételt, amelyre vonatkozik. Az E-jellel nem rendelkező termékek magas vámtartozással szembesülnek Európában.
+Az autóipari minőség esetében az IATF 16949 fontosabb, mint az általános ISO 9001. Az EU esetében ellenőrizze az E-jelölést és a REACH-et; az Egyesült Államok esetében a DOT vagy a SAE a biztonsági alkatrészeken. Mindig ellenőrizze a tanúsítvány számát, hatályát és a tételt, amelyre vonatkozik. Az E-jelölés nélküli termékek esetében magas a vámtartozás mértéke Európában.
 </details>
 
 **8. – Hogyan nézzen ki egy első próbarendelés?**
@@ -235,7 +235,7 @@ Az autóipari minőség esetében az IATF 16949 fontosabb, mint az általános I
 <details>
 <summary>Válasz</summary>
 
-Tartsa 1500 és 2000 dollár között 12-20 SKU-ban – szűrők, fékezés, hűtés és egy ütközés esetén. Szállítás légi úton a visszacsatoló hurok összenyomásához. Érkezéskor ellenőrizze a felszerelést, az anyagot és a csomagolást. Egy kicsi, kimért pilóta többet tanít, mint egy nagy optimista rendelés.
+Tartson 1500 és 2000 dollár között 12-20 SKU-ban – szűrők, fékezés, hűtés és egy ütközési alkatrész. Szállítás légi úton a visszacsatoló hurok összenyomásához. Érkezéskor ellenőrizze a felszerelést, az anyagokat és a csomagolást. Egy kicsi, kimért pilóta többet tanít, mint egy nagy optimista megrendelés.
 </details>
 
 ## Kapcsolódó források

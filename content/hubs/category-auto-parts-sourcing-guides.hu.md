@@ -1,9 +1,9 @@
 ---
-title: "Kategória beszerzési útmutatók"
+title: "Autóalkatrész-beszerzési útmutatók"
 layout: "hub"
 cat: "sourcing-considerations"
 accent: "Beszerzési útmutatók"
-lead: "Mire kell figyelni a fékek, a felfüggesztés, a szűrők, a világítás, a karosszériaelemek és a motoralkatrészek beszerzésekor."
+lead: "Autóalkatrész-beszerzési útmutatók: elektromos járművek, szénszál és speciális kategóriák alkatrészei Kínából."
 url: "/hu/resources/sourcing-considerations/category-auto-parts-sourcing-guides/"
 weight: 7
 ---

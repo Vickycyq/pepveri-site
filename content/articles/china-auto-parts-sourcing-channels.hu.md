@@ -1,7 +1,7 @@
 ---
-title: "Kínai autóalkatrész-beszerzési csatornák összehasonlítása: Alibaba, 1688, Szakkiállítások és helyi piacok"
-description: "Alibaba, 1688, vásárok vagy helyi piacok? Hasonlítson össze négy kínai autóalkatrész-beszerzési csatornát az ár, a MOQ, a vásárlók védelme és a rejtett költségek tekintetében – és tanulja meg ezek kombinálását."
-lead: "Alibaba, 1688, vásárok vagy helyi piacok? Hasonlítson össze négy kínai autóalkatrész-beszerzési csatornát az ár, a MOQ, a vásárlók védelme és a rejtett költségek tekintetében – és tanulja meg ezek kombinálását."
+title: "Autóalkatrész-beszerzési csatornák Kínában"
+description: "Kínai autóalkatrész-beszerzési csatornák: Alibaba, 1688, kiállítások és helyi piacok összehasonlítása ár, MOQ és vevővédelem szerint."
+lead: "Kínai autóalkatrész-beszerzési csatornák: Alibaba, 1688, kiállítások és helyi piacok összehasonlítása ár, MOQ és vevővédelem szerint."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Kínai autóalkatrészek beszerzésének alapjai"
@@ -126,12 +126,12 @@ Ha egy piac az Ön fő csatornája, olvassa el a [nagykereskedelmi piacok útmut
 
 Használja ezt a táblázatot szűrőként, ne rangsorolásként. A jobb oldali oszlop az Ön rendelésétől függ, nem pedig a csatorna hírnevétől.
 
-| Канал | Prezzo unitario типико | Ментальный | Охрона для поруванья | Спракгем | Экспортные игры для | Абдос Мельхор |
+|Csatorna|Tipikus egységár|Jellemző MOQ|Vevővédelem|Nyelv|Az exportot kezeli|Legjobb hozzá|
 |---|---|---|---|---|---|---|
-| Алибаба | Базызина +20–50 % | 1–50 (RTS), большие палатки не являются личными | Коммерческая гарантия на неограниченное время | Ангельский | Muitas vezes o fornecedor | Эрсте Шритте, специалистка ds. персонализация, Руэ |
-| 1688 г. | Пикколо преццо интерно | 1–2 versare estoque, гибкий | Ограниченное внутреннее арбитражное разбирательство | Чинский | Tu, un Agente lub un Assente | Descoberta de custos, pedidos repetitidos, бальзамирование |
-| Фейрас | Avec la base dans la cotação, sans déconto | Negociado kein Einheimischer | Ненхум, персональный переводчик | Мисто, переводчик сообщений | Сопровождение fornecedor | Peças complexas, neue Beziehungen mit Vorgesetzten |
-| Локализация рынков | Средние, подставные дни | 1 Песа и Асима | Ненхума | Чинский | Стимулятор | Дрингенде Песас, Песас Усадас, Пекенос Лотес Мистос |
+|Alibaba|Alapvonal +20-50%|1–50 (RTS), egyedileg magasabb|Kereskedelmi garancia a fedezett rendelésekre|angolul|gyakran a szállító|Első rendelések, egyedi specifikációk, nyugalom|
+|1688|A legalacsonyabb hazai ár|1-2 raktáron, rugalmas|Korlátozott belföldi választottbírósági eljárás|kínai|Ön, egy ügynök vagy fuvarozó|Költségfeltárás, ismételt rendelések, csomagolás|
+|Szakkiállítások|Árajánlat alapú, kedvezmény nélkül|Helyszínen megbeszélve|Nincs, a bizalom személyesen épül fel|Vegyes, tolmácsok közösek|A szállító követi|Komplex alkatrészek, új beszállítói kapcsolatok|
+|Helyi piacok|Közepes, részvény alapú|1 db és feljebb|Nincs|kínai|Ön|Sürgős alkatrészek, használt alkatrészek, kis vegyes tételek|
 
 Két minta ugrik ki. Az Alibaba és az 1688 ugyanaz a gyár, más-más burkolattal. A kiállításokon és a helyi piacokon olyasmit árulnak, amit az internet nem tud: fizikai bizonyítékot. Egy vevő, aki ezt megérti, abbahagyja a vitát, hogy melyik csatorna az "olcsóbb", és elkezdi a csatornákat a feladatokhoz igazítani.
 
@@ -152,13 +152,13 @@ A kötelességek ezt hasznos módon rontják. Az illetéket a számla értékér
 
 A tapasztalt vásárlók ritkán választanak egyet ezek közül a csatornák közül. Egy sorozatot futtatnak. A sorrend két változótól függ: milyen messze van a sorrend, és mekkora kárt okozna egy hiba.
 
-| Стэн/ryzykowny | Peças de baixorisco (Acabamentos, Embalagens, Acessórios) | Pezzi di alto rischio (Freios, poduszki powietrzne, Sicherheit) |
+|Stádium / kockázat|Alacsony kockázatú alkatrészek (díszítés, csomagolás, tartozékok)|Nagy kockázatú alkatrészek (fékek, légzsákok, biztonság)|
 |---|---|---|
-| Дескоберта | Дата 1688 года на древнеанглийском языке, региональный торговый центр | Лучшее решение для Alibaba, Wiedervereinigungen von Handelsfeierlichkeiten |
-| Первше набице | 1688 г. с агентом Пети Лоте Мисто | Alibaba RTS vagy Trade Assurance, mint Menge Kunden |
-| Валидация | Vergleichen Sie, był Sie brauchen, prüfen Sie einmal | Test im Terceiro-Labor, Спецификация документации по материалам |
-| Скала | Код SKU Mova доступен в 1688 году и одобрен | Mantenha Trade Assurance és другие продукты |
-| Дрингенде Нотвендигкейт | Lokaler Markt, teuer ou teuer | Местный рынок с аутентичной документацией |
+|Felfedezés|1688-as keresés OE-szám alapján, helyi piaci szkennelés|Alibaba Ellenőrzött beszállítók, kiállítási találkozók|
+|Első rendelés|1688 ügynökkel, kis vegyes tétel|Alibaba RTS vagy Trade Assurance, egy minta tétel|
+|Érvényesítés|Hasonlítson össze három szállítót, egyszer csak|Harmadik féltől származó laboratóriumi teszt, dokumentált anyagspecifikáció|
+|Skála|Az ismétlődő cikkszámok áthelyezése 1688-ba, konszolidálás|Tartsa meg a Trade Assurance-t vagy egy hosszú távú auditált gyárat|
+|Sürgős szükség|Helyi piac, fizesse ki a prémiumot|Helyi piacon csak eredeti készletek papírokkal együtt|
 
 Egy gyakorlati példa teszi ezt konkrétsá. Egy eladó az 1688-as OE-szám keresésével megtalálta a megfelelő fékbetétet, de az első 200 darabot az Alibabán keresztül futotta a Trade Assurance segítségével. Lezárta az anyagspecifikációt és az ellenőrzési képeket. Miután a beszállító megbízhatónak bizonyult, az ismétlődő rendeléseket egy ügynökön keresztül 1688-ra helyezte át, és körülbelül 25%-ot takarított meg. Még mindig az 1688-as csomagolást vásárolja az első naptól kezdve, mert egy rossz doboz javítása nem kerül semmibe. Még mindig minden évben találkozik kulcsfontosságú beszállítójával az Automechanikán, mert ez a beszélgetés hozza létre a következő termékötletet.
 
@@ -178,7 +178,7 @@ Mindehhez nincs szükség oldalválasztásra. Ehhez tudnia kell, hogy az egyes b
 <details>
 <summary>Válasz</summary>
 
-Gyakran 20-50%-kal. Az Alibabán 12 dolláros áron jegyzett egyik autóalkatrész 7-8 dollárt mutathat az 1688-ason. A különbség azért van, mert az 1688 a hazai piac: nincs exportfelár, nincs angol értékesítési csapat, nincsenek Trade Assurance díjak. De ha egyszer hozzáad egy ügynököt, ellenőrzi és exportálja a fuvart, a leszállási költségek konvergálnak. Hasonlítsa össze ugyanazzal az Incoterms-szel.
+Gyakran 20-50%-kal. Az Alibabán 12 dolláros autóalkatrészek ára 7 és 8 dollár között szerepelhet az 1688-ason. A különbség azért van, mert az 1688 a hazai piac: nincs exportfelár, nincs angol értékesítési csapat, nincsenek Trade Assurance díjak. De ha egyszer hozzáad egy ügynököt, ellenőrzi és exportálja a fuvart, az Incopaterm azonos költségekkel jár.
 </details>
 
 **2. Vásárolhat-e egy külföldi vásárló közvetlenül az 1688-as számon?**
@@ -186,7 +186,7 @@ Gyakran 20-50%-kal. Az Alibabán 12 dolláros áron jegyzett egyik autóalkatré
 <details>
 <summary>Válasz</summary>
 
-Nem könnyen. A felület kínai, a fizetés RMB-ben történik, és az eladók csak Kínában szállítanak. A tengerentúli vásárlók a WorldFirst KJB-t (1688 World Pay) használják, amely egy határokon átnyúló vásárlási szolgáltatás, amelynek díja körülbelül 5–10%, vagy egy beszerzési ügynököt használnak. Az exportáláshoz szüksége van egy kínai raktárral rendelkező szállítmányozóra is.
+Nem könnyű. A felület kínai, a fizetés RMB-ben történik, az eladók pedig csak a szárazföldön belül szállítanak. A tengerentúli vásárlók a WorldFirst KJB-t (1688 World Pay), egy határokon átnyúló vásárlási szolgáltatást használnak, amely körülbelül 5–10%-os díjat számít fel, vagy egy beszerzési ügynököt. Szüksége van egy szállítmányozóra is kínai raktárral az exportáláshoz.
 </details>
 
 **3. Mit fedez valójában az Alibaba Trade Assurance?**
@@ -194,7 +194,7 @@ Nem könnyen. A felület kínai, a fizetés RMB-ben történik, és az eladók c
 <details>
 <summary>Válasz</summary>
 
-Fedezi a késedelmes szállítást és a minőségi nem megfelelőséget a platformon keresztül, a lefedett szállítóknál leadott és kifizetett rendeléseknél. A vállalati vásárlóknak általában 60 napos igénylési időszakuk van a szállítást követően. A követelés megnyeréséhez előzetesen dokumentálnia kell a specifikációkat és az ellenőrzési bizonyítékokat. Ez védelem, nem minőségi garancia.
+Fedezi a késedelmes szállítást és a minőségi nem megfelelőséget a platformon keresztül, a lefedett beszállítókkal együtt leadott és kifizetett rendeléseknél. A vállalati vásárlóknak általában 60 napos követelési időszakuk van a kiszállítást követően. A követelés megnyeréséhez előzetesen dokumentálnia kell a specifikációkat és az ellenőrzési bizonyítékokat. Ez védelmet jelent, nem pedig minőségi garanciát.
 </details>
 
 **4. Megéri a kiállításokat autóalkatrészek beszerzése miatt?**
@@ -202,7 +202,7 @@ Fedezi a késedelmes szállítást és a minőségi nem megfelelőséget a platf
 <details>
 <summary>Válasz</summary>
 
-Összetett vagy egyedi alkatrészek esetén igen. Az Automechanika Shanghai 2025 7465 kiállítót és 253 691 szakmai látogatót vonzott 190 országból. A személyes találkozók gyorsabban építik ki a bizalmat, mint az e-mail. De ha a költségvetése 300 000 CNY alatt van, vagy a csapata nem tud négy napot eltölteni, kezdje regionális műsorral vagy vásárlási kirándulással.
+"Bonyolult vagy egyedi alkatrészek esetében igen. Az Automechanika Shanghai 2025 7465 kiállítót és 253 691 szakmai látogatót vonzott 190 országból. A személyes találkozások gyorsabban építik ki a bizalmat, mint az e-mail. De ha költségvetése 300 000 jüan alatt van, vagy csapata nem tud négy napig maradni, kezdje egy regionális kirándulással vagy egy házigazdával.
 </details>
 
 **5. Melyik csatorna felel meg egy kis első rendelésnek?**
@@ -210,7 +210,7 @@ Fedezi a késedelmes szállítást és a minőségi nem megfelelőséget a platf
 <details>
 <summary>Válasz</summary>
 
-Az Alibaba RTS beszállítói 1-50 egységet fogadnak el 7-15 napon belüli kiszállítással. Az 1688-on az egyrészes dropshipping lehetővé teszi a mintavételezést MOQ nélkül. A helyi piacokon egyedi darabokat árulnak raktárról. A nagy gyárak általában 500 egységnél kezdődnek, így nem ez a megfelelő első állomás egy kis vásárló számára.
+Az Alibaba RTS beszállítói 1-50 darabot fogadnak el 7-15 napon belüli kiszállítással. 1688-on az egy darabos dropshipping lehetővé teszi a MOQ nélküli mintavételt. A helyi piacok egyedi darabokat árulnak raktárról. A nagy gyárak általában 500 darabtól kezdődnek, így nem ez a megfelelő első állomás egy kis vásárló számára.
 </details>
 
 **6. – Mi a valós költségkülönbség ezen csatornák között?**
@@ -218,7 +218,7 @@ Az Alibaba RTS beszállítói 1-50 egységet fogadnak el 7-15 napon belüli kisz
 <details>
 <summary>Válasz</summary>
 
-Az egységár csak egy sor. Körülbelül 120 dolláros költségvetés beszállítónként a mintákért, 5–8% ügynöki jutalék az 1688-on, plusz ellenőrzés és exportfuvar. Egy 10 dolláros FOB rész nagyon eltérő összegben landolhat az útvonaltól függően. Modell leszállási költség, nem gyári ár.
+Az egységár csak egy sor. Költségvetés beszállítónként körülbelül 120 dollár a mintákért, 5-8% ügynöki jutalék az 1688-on, plusz ellenőrzés és exportfuvar. A 10 dolláros FOB-alkatrész nagyon eltérő összegben szállhat le az útvonaltól függően. A modell leszállási költsége, nem a gyári ár.
 </details>
 
 **7. Használhatok egynél több csatornát egyszerre?**
@@ -226,7 +226,7 @@ Az egységár csak egy sor. Körülbelül 120 dolláros költségvetés beszáll
 <details>
 <summary>Válasz</summary>
 
-Igen, és a legtöbb tapasztalt vásárló megteszi. Futtassa le az első vagy kettőt az Alibabán a védelem érdekében, majd helyezze át az ismételt parancsokat 1688-ra, ha a specifikáció zárolva van. Használja az Alibaba-jegyzéseket ár-összehasonlításként. Kezdettől fogva vásároljon csomagolást és tartozékokat az 1688-ról, mivel ezek alacsony kockázatúak.
+Igen, és a legtöbb tapasztalt vásárló megteszi. Futtassa le az első vagy két megrendelést az Alibabán a védelem érdekében, majd helyezze át az ismételt rendeléseket 1688-ra, miután a specifikációt zárolták. Használja az Alibaba árajánlatokat az árak viszonyítási alapjaként. Csomagolást és tartozékokat vásároljon az 1688-ról kezdettől fogva, mivel azok alacsony kockázattal járnak.
 </details>
 
 **8. Hogyan ellenőrizhetek egy 1688-as beszállítót, ha nincs Trade Assurance?**
@@ -234,7 +234,7 @@ Igen, és a legtöbb tapasztalt vásárló megteszi. Futtassa le az első vagy k
 <details>
 <summary>Válasz</summary>
 
-Használja a 2025-ös összehasonlító eszközt: ellenőrizze az OE-számot, a vitatási arányt és az ellenőrzési címkét. A gyári ellenőrzési jelentéssel jelölt listáknál sokkal alacsonyabb a vitatott arány. Ellenőrizze a vállalkozási engedélyt, fizessen független szállítás előtti vizsgálatot, és tartsa a fizetést a dokumentált specifikációkhoz kötve. Az ügynök ezeket az ellenőrzéseket helyileg is lefuttathatja.
+Használja a 2025-ös összehasonlító eszközt: ellenőrizze az OE-számot, a vitatási arányt és az ellenőrzési címkét. A gyári ellenőrzési jelentéssel megjelölt listáknál sokkal alacsonyabb a vitatások aránya. Ellenőrizze a vállalkozási engedélyt, fizessen ki egy független szállítás előtti vizsgálatot, és tartsa a fizetést a dokumentált specifikációkhoz kötve. Az ügynök ezeket az ellenőrzéseket helyben is le tudja futtatni.
 </details>
 
 ## Kapcsolódó források

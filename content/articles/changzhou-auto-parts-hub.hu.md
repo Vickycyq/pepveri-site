@@ -1,7 +1,7 @@
 ---
-title: "Jiangsu autóalkatrészek központja: Changzhou karosszériaelemekhez és ütközési alkatrészekhez"
-description: "Miért épít Changzhou karosszériaelemeket, kárpitozást és ütközési cserealkatrészeket? Valódi OEM-adatok, felszerelési szabályok és MOQ-tartományok azon vásárlók számára, akik Kínában vásárolnak karosszériaelemeket."
-lead: "Miért épít Changzhou karosszériaelemeket, kárpitozást és ütközési cserealkatrészeket? Valódi OEM-adatok, felszerelési szabályok és MOQ-tartományok azon vásárlók számára, akik Kínában vásárolnak karosszériaelemeket."
+title: "Changzhou: autóalkatrész-központ Kínában"
+description: "Changzhou autóalkatrész-központ: karosszériaelemek, kárpit és ütközési alkatrészek – milyen beszállítók működnek itt és mit érdemes ellenőrizni?"
+lead: "Changzhou autóalkatrész-központ: karosszériaelemek, kárpit és ütközési alkatrészek – milyen beszállítók működnek itt és mit érdemes ellenőrizni?"
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Kínai autóalkatrészek beszerzésének alapjai"
@@ -72,14 +72,14 @@ A karambolos cserealkatrészek ütközés után kicserélt alkatrészek. Ide tar
 
 Az egyik Changzhou karosszéria-exportőr modellenként 20 darab MOQ-t sorol fel. A vásárlók összekeverhetik a modelleket egy tartály megtöltéséhez. A szállítás 15-30 napig tart. Piacai közé tartozik Oroszország, Kazahsztán, Fehéroroszország és más FÁK-országok. Egy másik helyi gyártó a japán modellekre összpontosít. Lámpákat, lökhárítókat, rácsokat, belső burkolatokat, tükröket, motorháztetőket és sárvédőket gyárt a Toyota, a Honda és a Nissan számára.
 
-| Termék | Tipikus MOQ | Fő kockázat | Csomagolási igény |
+|Termék|Jellemző MOQ|Fő kockázat|Csomagolási igény|
 |---|---|---|---|
-| Lökhárítók | 20-100 db | Illessze és festse a felületet | Hab sarkok, egymásra rakott állványok |
-| Sárvédők és motorháztetők | 20-100 db | Furatok igazítása | Élvédők, beágyazott csomagolás |
-| Ajtópanelek | 20-100 db | Zsanér és retesz illeszkedik | Elválasztók a panelek között |
-| Rácsok | 50-200 db | Clip törés | Osztott kartonok |
-| Lámpák | 50-200 db | Lencse karcolások | Egyedi zacskók, habszivacs |
-| Csomagtérajtók | 20-50 db | Üveg és kábelezési lehetőségek | Rekeszbe rakva, szükség esetén függőlegesen |
+|Lökhárítók|20-100 db|Illessze és festse a felületet|Hab sarkok, egymásra rakott állványok|
+|Sárvédők és motorháztetők|20-100 db|Furatok igazítása|Élvédők, beágyazott csomagolás|
+|Ajtópanelek|20-100 db|Zsanér és retesz illeszkedik|Elválasztók a panelek között|
+|Rácsok|50-200 db|Clip törés|Osztott kartonok|
+|Lámpák|50-200 db|Lencse karcolások|Egyedi zacskók, habszivacs|
+|Csomagtérajtók|20-50 db|Üveg és kábelezési lehetőségek|Rekeszbe rakva, szükség esetén függőlegesen|
 
 Egy vevő egyszer 200 sárvédőt rendelt vegyes színekben. A szállító laposra csomagolta őket elválasztó nélkül. A fele karcokkal érkezett. Az alkatrészek jók voltak. A csomagolás nem volt. Egy apró változtatás a specifikációban megmentette a következő rendelést. A csomagolást mindig írásban kell egyeztetni.
 
@@ -113,7 +113,7 @@ Changzhou munkatervet tett közzé új energetikai részek ökoszisztémájának
 
 A terv a kerületeket is megnevezte. Liyang és Jintan az akkumulátorokra összpontosít. Wujin ad otthont a Li Auto beszállítói parknak. A csúcstechnológiás zóna ad otthont a BYD központi alkatrészparkjának.
 
-Miért segít ez neked? Mert megmondja, hova kell menni. Ha akkumulátor alkatrészt vásárol, akkor nem a karosszéria-panel körzetben indul. Ha bélyegzőt vásárol, Wujin az első állomása. A térkép nyilvános. Használd.
+Miért segít ez Önnek? Mert megmondja, hova kell menni. Ha akkumulátor alkatrészt vásárol, akkor nem a karosszéria-panel körzetben indul. Ha bélyegzőt vásárol, Wujin az első állomása. A térkép nyilvános. Használd.
 
 Egy elektromos lámpát vásároló vásárló utazás előtt elolvasta a tervet. Találkozókat foglalt le a high-tech zónában és Wujinban, és teljesen kihagyta az akkumulátorkörzeteket. Megspórolt két napot. A helyi szabályzat olvasása nem unalmas. Ez szabad intelligencia.
 
@@ -121,12 +121,12 @@ Egy elektromos lámpát vásároló vásárló utazás előtt elolvasta a tervet
 
 Használja ezt a táblázatot annak eldöntésére, hogy az alkatrésze hova tartozik.
 
-| Kerékagy | Alaptermékek | Tipikus MOQ | Árszint | Legjobb vásárló | Erő |
+|Központ|Alaptermékek|Jellemző MOQ|Árszint|Legjobb vásárló|Erő|
 |---|---|---|---|---|---|
-| Changzhou | Karosszéria panelek, kárpitok, lámpák, ütközési alkatrészek | 20-200 db | Középső | Ütközés és karosszéria-vásárlók | OEM szerszámok és folyamatok |
-| Guangzhou | Vegyes alkatrészek, lámpák, kopó alkatrészek | 50-300 db | Közép-alacsony | Kereskedők, kis vásárlók | Sebesség és készlet |
-| Taizhou | Motorok, hajtóművek, motorkerékpárok | 100-1000 db | Alacsony-közép | Erőátviteli vásárlók | Mechanikai mélység |
-| Rui'an | Fékek, szűrők, lengéscsillapítók | 100-500 db | Alacsony-közép | Teljes körű nagykereskedők | Költségkereten viseljen alkatrészeket |
+|Changzhou|Karosszéria panelek, kárpitok, lámpák, ütközési alkatrészek|20-200 db|Közepes|Ütközés és karosszéria-vásárlók|OEM szerszámok és folyamatok|
+|Kanton|Vegyes alkatrészek, lámpák, kopó alkatrészek|50-300 db|Közép-alacsony|Kereskedők, kis vevők|Sebesség és készlet|
+|Taizhou|Motorok, hajtóművek, motorkerékpárok|100-1000 db|Alacsony-közép|Erőátviteli vásárlók|Mechanikai mélység|
+|Rui'an|Fékek, szűrők, lengéscsillapítók|100-500 db|Alacsony-közép|Teljes körű nagykereskedők|Költségkereten viseljen alkatrészeket|
 
 ### Amikor Changzhou nyer
 

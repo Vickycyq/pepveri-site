@@ -1,7 +1,7 @@
 ---
-title: "Gyakori kockázatok az autóalkatrészek kínai piacokról történő beszerzésekor és hogyan segít egy beszerző ügynök"
-description: "Az autóalkatrészek Kínából történő beszerzésének valós kockázatai – hamis beszállítók, csali és kapcsoló minősége, fizetési csalás és hamisított alkatrészek –, és az, hogy a beszerző ügynök hogyan csökkenti ezeket."
-lead: "Az autóalkatrészek Kínából történő beszerzésének valós kockázatai – hamis beszállítók, csali és kapcsoló minősége, fizetési csalás és hamisított alkatrészek –, és az, hogy a beszerző ügynök hogyan csökkenti ezeket."
+title: "Autóalkatrész-beszerzési kockázatok Kínában"
+description: "A kínai autóalkatrész-beszerzés valós kockázatai: hamis tanúsítvány, rossz minőség és rejtett díjak – így csökkentse őket helyi ügynökkel."
+lead: "A kínai autóalkatrész-beszerzés valós kockázatai: hamis tanúsítvány, rossz minőség és rejtett díjak – így csökkentse őket helyi ügynökkel."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Kínai autóalkatrészek beszerzésének alapjai"
@@ -143,11 +143,11 @@ Eddig minden kockázathoz ügynöki művelet kapcsolódik. Itt a teljes kép és
 
 ### A három díjmodell
 
-| Modell | Typisk 2026-sorozat | Bedst til | Pas på |
+|Modell|Tipikus 2026-os termékcsalád|Legjobb hozzá|Vigyázz|
 |---|---|---|---|
-| Kommission på ordreværdi | 5-10 %; 3-5 % a bolti gentagelsesordrer | De fleste produktionsordrer | Fragt og eftersyn faktureres külön |
-| Gyors projekthonorar | 300-2500 USD per. projekt | Første orderer, revisioner, termékdvikling | Tjenester i senere faser er ekskluderet |
-| Opbevaring + kommission | Omkring 500 USD/mån + 2-5% | Skalering af mærker med konstant volumen | Grundgebyret skal dække reelt arbejde |
+|Jutalék a rendelés értékére|5-10%; 3-5% nagy ismétlődő rendeléseknél|A legtöbb gyártási megrendelés|Szállítás és ellenőrzés külön számlázva|
+|Fix projektdíj|300–2500 dollár projektenként|Első megrendelések, auditok, termékfejlesztés|A későbbi szolgáltatásokat nem tartalmazza|
+|Tartós + jutalék|Körülbelül 500 USD/hó + 2–5%|Márkák skálázása egyenletes hangerővel|Az alapdíjnak fedeznie kell a valós munkát|
 
 Az árak a rendelés értékével változnak. Az 5000 dollár alatti megrendeléseknél 8-15% lehet. Az 5 000 és 50 000 dollár közötti megrendelések általában 5-8%-ot tesznek ki. Az 50 000 dollár feletti megrendelések gyakran 3-5%-ra számolnak. Az ellenőrzés általában külön történik, látogatásonként 150–400 USD.
 
@@ -184,15 +184,15 @@ Kérdezze meg közvetlenül az ügynököt, hogy milyen kifizetéseket kapnak a 
 
 Az Ön számára megfelelő modell a mennyiségtől, a nyelvtől és a kockázattűréstől függ.
 
-| Faktor | Beszerzési ügynök | Handelsselskab | DIY |
+|Tényező|Beszerzési ügynök|Kereskedelmi cég|DIY|
 |---|---|---|---|
-| Hvem de arbejder for | Dig, køberen | Deres egen margó | Dig, direkte |
-| Prisgennem sóhajtott | Originalt tilbud plus gebyrlinje | Skjult jelölés | Direkte citat |
-| Fabriksidentitet | Afsløret | Gyakran skjult | Afsløret |
-| Kvalitetskontrol | Besigtigelse arrangeret | Deres egen påstand | Du skal køre den |
-| Indskudsbeskyttelse | Stærk med csekk és letét | Varierer | Svag på første ordre |
-| Bedst til | Første til tiende orden, blandede SKU'er | Hurtige, enkle genbestillinger | Erfarne købere med QA færdigheder |
-| Hovedrisiko | Dårlig agent med tilbageslag | Overbetaler uden at vide det | Svig og monteringsfejl |
+|Kinek dolgoznak|Ön, a vevő|Saját margójuk|Ön, közvetlenül|
+|Az árak átláthatósága|Eredeti árajánlat plusz díj sor|Rejtett jelölés|Közvetlen árajánlat|
+|Gyári identitás|Nyilvánosságra hozva|Gyakran rejtve|Nyilvánosságra hozva|
+|Minőségellenőrzés|Ellenőrzés megszervezve|Saját állításuk|Futtatnod kell|
+|Betétvédelem|Erős csekkel és letéttel|Változó|Gyenge az első rendelésekre|
+|Legjobb hozzá|Elsőtől tizedikig, vegyes cikkszámok|Gyors, egyszerű utánrendelés|Tapasztalt vásárlók minőségbiztosítási készségekkel|
+|Fő kockázat|Rossz ügynök csúszópénzekkel|Túlfizetés anélkül, hogy tudná|Csalás és felszerelési hibák|
 
 A tapasztalt importőrök, akik hosszú gyári kapcsolatokkal rendelkeznek, néha feladják az ügynököt, és csak a független ellenőrzésért fizetnek. Ez ésszerű. Az első megrendelésnél, vagy amikor több piaccal és gyárral zsonglőrködik, egy ügynök általában azzal fizet, hogy megakadályoz egy rossz szállítmányt. A [látogatás Kínában útmutatónk](https://pepveri.com/hu/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) lefedi a személyes lehetőséget.
 

@@ -1,7 +1,7 @@
 ---
-title: "Incoterms autóalkatrészek importálásához: EXW, FOB, CIF, DAP és DDP"
-description: "Melyik Incoterm alkalmas a Kínából importált autóalkatrészekre? Hasonlítsa össze az EXW, FOB, CIF, DAP és DDP költségeket, kockázatokat és 2026-os vámszabályokat."
-lead: "Melyik Incoterm alkalmas a Kínából importált autóalkatrészekre? Hasonlítsa össze az EXW, FOB, CIF, DAP és DDP költségeket, kockázatokat és 2026-os vámszabályokat."
+title: "Incoterms autóalkatrész-importhoz"
+description: "Incoterms autóalkatrészek importálásához: EXW, FOB, CIF, DAP és DDP összehasonlítása – melyik feltétel védi legjobban a vásárlót?"
+lead: "Incoterms autóalkatrészek importálásához: EXW, FOB, CIF, DAP és DDP összehasonlítása – melyik feltétel védi legjobban a vásárlót?"
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Beszerzési szempontok"
@@ -19,7 +19,7 @@ faqs:
   - q: "Miért ajánlják a beszállítók az EXW-t?"
     a: "Az EXW a legalacsonyabb árat adja meg a terméknek, mert az eladó kizár minden logisztikát. A csapda az, hogy a külföldi vevő gyakran nem tud kiviteli engedélyt benyújtani Kínában. Az FCA általában tisztább választás konténeres vagy légi szállítás esetén."
   - q: "Mi a különbség a DAP és a DDP között?"
-    a: "A DAP alatt az eladó szállít a célállomásra, de te vámkezelést és illetéket fizetsz. DDP esetén az eladó vámkezel és fizet. A DDP egyszerűbbnek hangzik, de meg kell győződni arról, hogy az eladó vámkalkulációja aktuális."
+    a: "A DAP alatt az eladó szállít a célállomásra, de Ön vámkezelést és illetéket fizet. DDP esetén az eladó vámkezel és fizet. A DDP egyszerűbbnek hangzik, de meg kell győződni arról, hogy az eladó vámkalkulációja aktuális."
   - q: "Biztonságos-e a DDP az amerikai autóalkatrész-import számára 2026-ban?"
     a: "Lehet, de változtak a szabályok. A de minimis vámmentességet felfüggesztették, és 2026. július 24-én új, 12,5%-os 301. §-os vám lépett életbe. Kérje írásban a pontos HTS kódot és az illetékszámot, mielőtt elfogadja a DDP árat."
   - q: "Ki a rekordimportőr a DDP alatt?"
@@ -54,13 +54,13 @@ Az autóalkatrészek importálására vonatkozó Incoterms jog megszerzése azza
 
 A legtöbb autóalkatrész-rendelés a tizenegy szabály közül ötöt alkalmaz. Ez a táblázat azt mutatja, hogy ki mit fizet, és hová utalja át a kockázatot.
 
-| Термин | Депозит киберспорту | Директор делла Фрахт | Сикурецца | Версанд и Директейнфюр | Трансфер до Ришио |
+|Term|Export vámkezelés|Fő fuvar|Biztosítás|Import vámkezelés és vám|Kockázat átszállása|
 |---|---|---|---|---|---|
-| EXW | Порувняние | Порувняние | Порувняние | Порувняние | Установка от Verkäufer |
-| ЭНГАНАР | Спшедавка | Порувняние | Порувняние | Порувняние | Эйн-Бордо-о-Порто-де-Оригем |
-| СИФ | Спшедавка | Спшедавка | Анбитер, минимо | Порувняние | Эйн-Бордо-о-Порто-де-Оригем |
-| СОЛ | Спшедавка | Спшедавка | Пекадо-Компромис | Порувняние | Кейн Зиль, Liste pour baisser. |
-| ДДП | Спшедавка | Спшедавка | Пекадо-Компромис | Спшедавка | Кейн Зиль, Liste pour baisser. |
+|EXW|Vevő|Vevő|Vevő|Vevő|Az eladó telephelyén|
+|FOB|Eladó|Vevő|Vevő|Vevő|A származási kikötőben fedélzetre|
+|CIF|Eladó|Eladó|Eladó, minimális|Vevő|A származási kikötőben fedélzetre|
+|DAP|Eladó|Eladó|Nincs kötelezettség|Vevő|A célállomáson, kirakodásra készen|
+|DDP|Eladó|Eladó|Nincs kötelezettség|Eladó|A célállomáson, kirakodásra készen|
 
 Olvassa el kétszer a CIF sort. Az eladó a fuvardíjat a megnevezett célkikötőbe fizeti, de a kockázat átlép, amikor az áru átlépi a hajó sínét a kiindulási pontnál. A kifejezésben nem az a cél, ahol az Ön felelőssége kezdődik.
 
@@ -68,7 +68,7 @@ Olvassa el kétszer a CIF sort. Az eladó a fuvardíjat a megnevezett célkiköt
 
 Az FCA jobban megfelel a konténeres és légi fuvarozásnak, mint a FOB. A CPT és a CIP a CFR és a CIF multimodális unokatestvérei. A DPU olyan, mint a DAP, de az eladó kirakja. Ezekkel ritkábban fog találkozni, de kitöltik a hiányosságokat, amikor az áruk nem utaznak tengeren.
 
-## EXW: A legtöbb problémát okozó legalacsonyabb idézet
+## EXW: A legtöbb problémát okozó legalacsonyabb árajánlat
 
 Az EXW azt jelenti, hogy az eladó elérhetővé teszi az árukat a gyárában vagy raktárában. Ezt követően minden a tiéd: rakodás, kiviteli vámkezelés, teherszállítás a kikötőbe, fuvarozás, biztosítás és import.
 
@@ -94,13 +94,13 @@ Az Incoterms 2020 értelmében a CIF csak az Institute Cargo Clauses C-t, a legs
 
 Egy vevő szállított egy konténer könnyűfém keréktárcsákat CIF. A sósvízi károkat a minimális feltételek mellett kizárták. A veszteséget nem fedezték. Saját All Risks politikája a rakomány értékének körülbelül 0,4%-ába került volna.
 
-| Пергунта | ЭНГАНАР | СИФ |
+|kérdés|FOB|CIF|
 |---|---|---|
-| Est-ce que c'est la Barco-Reserve? | Ди | Спшедавка |
-| Est-ce que costet eine Reise nach Maritima? | Ди | Спшедавка |
-| Etait-ce passé, quand vous êtes sich auf den Weg machen? | Ао Каррегар | Ао Каррегар |
-| Чичи Асегура | Ди | Verkäufer, keine Mindestbestellmenge |
-| Другие города Мельгора | Il s'agit d'une stacji ładowania | Quero uma tarefa a menos |
+|Ki a hajót|Ön|Eladó|
+|Ki fizeti a tengeri fuvart|Ön|Eladó|
+|Mikor száll át a kockázat|Berakodáskor|Berakodáskor|
+|Ki biztosít|Ön|Eladó, csak minimális|
+|Akkor a legjobb|Van fuvari alkupozíciója|Egy feladattal kevesebbet akar|
 
 Ha szeretné tudni, hogy a szállítmány hogyan illeszkedik a teljes megrendeléshez, az [Kínai autóalkatrész-exportálási adatok és trendek 2026](https://pepveri.com/hu/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-export-data-trends/) kontextusba helyezi a szállítást.
 
@@ -137,18 +137,18 @@ Az árak továbbra is a pontos HS kódtól függenek. Erősítse meg a magáét 
 
 Az Incoterms megosztja a felelősséget. A leszállási költség mutatja az eredményt. Íme egy 2026-ban publikált példa: 12 köbméter fékbetét, kevesebb, mint konténeres rakomány, Shenzhen-Los Angeles, DDP.
 
-| линия командования | Ном |
+|Költségsor|Összeg|
 |---|---|
-| Продотто, вартошь FOB | 25 000 американских долларов |
-| Транспорт Веди, LCL з 12 куб.м. | 1,440 американских долларов |
-| Конфесионе о происхождении | 350 американских долларов |
-| Фрахт де Зильс | 450 американских долларов |
-| Арансель эстадуниденсе, 2,5% | 625 американских долларов |
-| Strafe aus Abschnitt 301, 25 % | 6.250 американских долларов |
-| Tariffa di trattamento delle merci, 0,3464 % | 86,60 американских долларов |
-| Фрахцихерхайт, 0,4% | 100 американских долларов |
-| Энтрега-Финал | Компрессия DDP |
-| **Общее место назначения** | **34 301,60 $** |
+|Termék, FOB érték|$25,000|
+|Tengeri fuvar, LCL 12 CBM|$1,440|
+|Származási díjak|$350|
+|Célállomási díjak|$450|
+|USA vám, 2,5%|$625|
+|301. szakasz vám, 25%|$6,250|
+|Árufeldolgozási díj, 0,3464%|$86.60|
+|Árubiztosítás, 0,4%|$100|
+|Végső kiszállítás|DDP-be foglalva|
+|**Teljes leszállási költség**|**$34,301.60**|
 
 Az óceán átkelése az összes 4,2%-át tette ki. A feladatok voltak az igazi sofőr. Az áruért kifizetett minden dollár után a vevő körülbelül 1,37 dollárt költött el, mire a konténert leszállították.
 
@@ -162,14 +162,14 @@ Az árufeldolgozási díjnak van egy padlója és egy felső határa, körülbel
 
 A választáshoz használja a vásárló tapasztalatát, a szállítási módot és a rakomány típusát. Nincs egyetlen legjobb kifejezés. Az autóalkatrész-importra vonatkozó megfelelő Incoterms attól függ, hogy Ön mit szabályozhat, és mit szeretne szívesebben átadni az eladónak. Egy bróker nélküli új vevőnek nem szabad ugyanazt a kifejezést választania, mint egy szállítmányozó csapattal rendelkező importőrnek.
 
-| Две ситуации | Мельхор пасуже | Перш |
+|Az Ön helyzete|Jobbés illeszkedés|Miért|
 |---|---|---|
-| Морская транспортировка, экспериментальный импортер. | ЭНГАНАР | Дайте вам возможность контролировать свои лучшие органы и возможности их использования. |
-| Морской транспорт, это приз. | DDP, ausgewählt | Un peu à l'inérieur, je dois mourir en mathématiques |
-| Odpowiedz au jeu, qui n'a qu'un только китайская одежда | FCA | Der Verkäufer autorisiert den Export; Держите контроль над автомобилем |
-| Это легкий урок, который позволяет Сенирти Дольче | СОЛ | Когда услуги по перевозке и транспортировке являются лучшими, вам необходимо помочь с транспорт. |
-| Primeiro pedido, маленький компрадор. | FOB lub DDP как агент | Vermeiden Sie den Versand az EXW-n |
-| Рикамбийская батарея или аккумулятор для автомобиля Perigosas | MANDO lub FCA | Мы работаем в сфере транспортных услуг и специального генерального директора |
+|Tengeri fuvarozás, tapasztalt importőr|FOB|Ön irányítja a fuvarozást és alkudhat|
+|Tengeri fuvarozás, egy árat kérek|DDP, ellenőrzött|Egy számla, de nézd meg az ügyelet matematikát|
+|Konténer vagy levegő, nincs kínai entitás|FCA|Az eladó engedélyezi az exportot; tartod a rakomány ellenőrzését|
+|Rakományt kell szállítani, majd tisztázza magát|DAP|Eladó intézi a szállítást, Ön intézi az importot|
+|Első rendelés, kis vásárló|FOB vagy DDP ügynökkel|Kerülje el az EXW exportcsapdát|
+|Akkumulátor vagy veszélyes autóalkatrészek|FOB vagy FCA|A speciális fuvarozás és a DG papírmunka az Öné|
 
 A lítium akkumulátorok és más szabályozott rakományok esetében tartsa saját ellenőrzése alatt a fuvarozási és veszélyes áruk okmányait. [Elektromos autóalkatrészek útmutatója](https://pepveri.com/hu/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/) elmagyarázza, miért van szükség speciális kezelésre ezeknek a szállítmányoknak. Ha segítségre van szüksége annak eldöntésében, hogy melyik feladatot ki viselje, az [ügynökérték útmutató](https://pepveri.com/hu/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) lebontja a helyi támogatás költségeit.
 
@@ -191,64 +191,55 @@ Párosítsa a futamidőt a szerződéssel és a számlával. A megrendelés és 
 <details>
 <summary><strong>1. Az Incoterms határozza meg, hogy ki fizeti a behozatali vámot?</strong></summary>
 
-Nem mindig. EXW, FOB, CIF és DAP esetén a vevő behozatali vámot fizet és vámkezelést végez. Csak a DDP teszi az eladót felelőssé a behozatali vámkezelésért és a vámkezelésért. Az Incoterm határozza meg, hogy ki kezelje; az árfolyam továbbra is a HS kódból származik.
-
+Nem mindig. EXW, FOB, CIF és DAP esetén a vevő fizet behozatali vámot és vámkezelést. Csak a DDP teszi az eladót felelőssé a behozatali vámkezelésért és vámkezelésért. Az Incoterm határozza meg, hogy ki kezelje; az árfolyam továbbra is az Ön HS kódjából származik.
 </details>
 
 <details>
 <summary><strong>2. Melyik Incoterm a legjobb a Kínából importált autóalkatrészekhez?</strong></summary>
 
-A tengeri fuvarozásnál a FOB az általános alapértelmezett, mivel a szállító kezeli a kiviteli vámkezelést, miközben Ön irányítja a fő szállítmányt. Ha egy leszállási árat szeretne, a DDP működik, de 2026-ban ellenőriznie kell, hogy a szállítmányozó helyesen árazta-e be az aktuális vámot.
-
+Tengeri fuvarozásnál a FOB az általános alapértelmezett, mivel a szállító kezeli az export vámkezelést, miközben Ön irányítja a fő szállítmányt. Ha egy kirakodási árat szeretne, a DDP működik, de 2026-ban ellenőriznie kell, hogy a szállítmányozó helyesen árazta-e be az aktuális vámot.
 </details>
 
 <details>
 <summary><strong>3. Mi a különbség a FOB és a CIF között?</strong></summary>
 
-Mindkét átruházás kockázata az áruk hajóra rakásakor. FOB alatt lefoglalja és kifizeti az óceáni fuvardíjat; CIF alapján az eladó megteszi. A CIF csak minimális rakománybiztosítást tartalmaz, az Institute C záradékokat, így sok vásárló továbbra is biztosít fedezetet.
-
+Mindkettő áthárítja a kockázatot, amikor az árukat felrakodják a hajóra. FOB esetén Ön lefoglalja és kifizeti a tengeri fuvardíjat; CIF esetén az eladó teszi. A CIF csak minimális rakománybiztosítást tartalmaz, az Institute C záradékai, így sok vevő továbbra is fedezetet ad.
 </details>
 
 <details>
 <summary><strong>4. Miért ajánlják a beszállítók az EXW-t?</strong></summary>
 
-Az EXW a legalacsonyabb jegyzett termékárat adja meg, mivel az eladó kizár minden logisztikát. A bökkenő az, hogy a külföldi vevő gyakran nem tud kiviteli engedélyt benyújtani Kínában. Az FCA általában tisztább választás konténeres vagy légi szállítmányokhoz.
-
+Az EXW a legalacsonyabb árat adja meg a terméknek, mert az eladó kizár minden logisztikát. A csapda az, hogy a külföldi vevő gyakran nem tud kiviteli engedélyt benyújtani Kínában. Az FCA általában tisztább választás konténeres vagy légi szállítás esetén.
 </details>
 
 <details>
 <summary><strong>5. Mi a különbség a DAP és a DDP között?</strong></summary>
 
-A DAP keretében az eladó szállít az Ön rendeltetési helyére, de Ön vámkezelést és illetéket fizet. A DDP keretében az eladó vámkezelést végez és vámot fizet. A DDP egyszerűbbnek hangzik, de ellenőriznie kell, hogy az eladó vámszámítása aktuális-e.
-
+A DAP alatt az eladó szállít a célállomásra, de Ön vámkezelést és illetéket fizet. DDP esetén az eladó vámkezel és fizet. A DDP egyszerűbbnek hangzik, de meg kell győződni arról, hogy az eladó vámkalkulációja aktuális.
 </details>
 
 <details>
 <summary><strong>6. Biztonságos-e a DDP az USA-beli autóalkatrész-importhoz 2026-ban?</strong></summary>
 
-Lehet, de a szabályok megváltoztak. A csekély összegű vámmentességet felfüggesztettük, és 2026. július 24-én új, 12,5%-os 301. § szerinti vám lépett életbe. Kérje írásban a pontos HTS kódot és az illetékszámot, mielőtt elfogadja a DDP árat.
-
+Lehet, de változtak a szabályok. A de minimis vámmentességet felfüggesztették, és 2026. július 24-én új, 12,5%-os 301. §-os vám lépett életbe. Kérje írásban a pontos HTS kódot és az illetékszámot, mielőtt elfogadja a DDP árat.
 </details>
 
 <details>
 <summary><strong>7. Ki az importőr a DDP alatt?</strong></summary>
 
-Ez a szállítmány beállításától függ. Számos DDP-megállapodásban a szállítmányozó vagy az eladó saját kötvényét használja, és az Ön nevében importál. Erősítse meg, hogy ki írja alá a bejegyzést, mert ez a fél viseli a megfelelőségi felelősséget.
-
+Ez a küldemény felállításától függ. Sok DDP-megállapodásban a szállítmányozó vagy az eladó saját kötvényét használja, és az Ön nevében importál. Erősítse meg, hogy ki írja alá a bejegyzést, mert ez a fél viseli a megfelelőségi felelősséget.
 </details>
 
 <details>
 <summary><strong>8. CIF vagy DAP rakománybiztosítást vegyek fel?</strong></summary>
 
-A CIF csak minimális fedezetre kötelezi az eladót. A DAP egyáltalán nem ró biztosítási kötelezettséget az eladóra. Mindkét esetben ellenőrizze saját maga a szabályzatot. A biztosítási költségek nagyjából a bejelentett érték 0,3-0,5%-a.
-
+A CIF csak minimális fedezetre kötelezi az eladót. A DAP egyáltalán nem ró biztosítási díjat az eladóra. Mindkét esetben ellenőrizze a kötvényt saját maga. A biztosítás költsége nagyjából a bejelentett érték 0,3-0,5%-a.
 </details>
 
 <details>
 <summary><strong>9. Mit írjak a megrendelésre, hogy elkerüljem az Incoterm vitát?</strong></summary>
 
-Nevezze meg a szabályt, a verziót és a pontos megnevezett helyet: például FOB Ningbo, Incoterms 2020. A megnevezett port vagy hely nélküli kifejezés nem egyértelmű, különösen a DAP és a DDP esetében.
-
+Nevezd meg a szabályt, a verziót és a pontos megnevezett helyet: például FOB Ningbo, Incoterms 2020. A megnevezett port vagy hely nélküli kifejezés kétértelmű, különösen a DAP és a DDP esetében.
 </details>
 
 ## Kapcsolódó források
@@ -269,4 +260,4 @@ Nevezze meg a szabályt, a verziót és a pontos megnevezett helyet: például F
 
 ## Dolgozzon beszerzési partnerrel
 
-Az idézeten lévő három betűnek nagy súlya van. Pepveri ellenőrzi, hogy az Incoterm illeszkedik-e az Ön rakományához, hogy a megnevezett hely egyértelmű-e, és hogy a DDP vámtétel megfelel-e az aktuális szabályoknak. Ha autóalkatrészeket importál Kínából, beszéljen velünk, mielőtt a szállítási határidőt a beszerzési megrendelésben rögzíti.
+Az árajánlatan lévő három betűnek nagy súlya van. Pepveri ellenőrzi, hogy az Incoterm illeszkedik-e az Ön rakományához, hogy a megnevezett hely egyértelmű-e, és hogy a DDP vámtétel megfelel-e az aktuális szabályoknak. Ha autóalkatrészeket importál Kínából, beszéljen velünk, mielőtt a szállítási határidőt a beszerzési megrendelésben rögzíti.

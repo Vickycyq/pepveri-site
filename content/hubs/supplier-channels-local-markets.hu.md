@@ -1,9 +1,9 @@
 ---
-title: "Szállítói csatornák és piacok"
+title: "Beszállítói csatornák és helyi piacok"
 layout: "hub"
 cat: "sourcing-considerations"
 accent: "Piacok"
-lead: "A gyárakat, a kereskedelmi vállalatokat, a nagykereskedelmi piacokat és az online platformokat összehasonlítják az egyes kockázatokkal."
+lead: "Autóalkatrész-beszerzési csatornák Kínában: online platformok, kiállítások, helyi piacok és beszerzési ügynök."
 url: "/hu/resources/sourcing-considerations/supplier-channels-local-markets/"
 weight: 4
 ---

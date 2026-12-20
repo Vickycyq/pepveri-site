@@ -1,7 +1,7 @@
 ---
-title: "Autóalkatrész-szerszámozás és öntőformagyártás Kínában: kockázatok, átfutási idő és tulajdonjog"
-description: "Kié az öntőforma, amiért Kínában fizetett? Valódi szerszámozási határidők, tulajdonosi záradékok, fizetési csapdák és hogyan lehet elkerülni a túszhelyzeteket."
-lead: "Kié az öntőforma, amiért Kínában fizetett? Valódi szerszámozási határidők, tulajdonosi záradékok, fizetési csapdák és hogyan lehet elkerülni a túszhelyzeteket."
+title: "Autóalkatrész-szerszámok és formák Kínában"
+description: "Szerszámok és formák autóalkatrészekhez Kínában: költség, átfutás, tulajdonjog és mintavizsgálat a gyártás megkezdése előtt."
+lead: "Szerszámok és formák autóalkatrészekhez Kínában: költség, átfutás, tulajdonjog és mintavizsgálat a gyártás megkezdése előtt."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Beszerzési szempontok"
@@ -23,7 +23,7 @@ faqs:
   - q: "– Az ingyenes szerszámozás jó üzlet?"
     a: "Néha, de olvassa el az apró betűs részt. Az amortizált rendszerben a gyár általában megtartja a törvényes tulajdonjogot, és a szerszámköltséget egy meghatározott mennyiségre, például 50 000 darabra osztja. Ha a darabár magas marad a mennyiség után, vagy mozgatni szeretné a formát, akkor kevés a tőkeáttétele. A szabad formákat is gyakran lágy acélból építik, sokkal rövidebb élettartammal."
   - q: "Milyen acélminőséget kell használni az autóalkatrész-formámban?"
-    a: "Isítsd össze az acélt a térfogattal és a gyantával. A P20 vagy 718 nagyjából 100 000-300 000 lövésnek felel meg; a 718H vagy NAK80 300 000 - 500 000; az edzett S136 vagy H13 500 000-től A.0000-ig,0000 l-ig vagy több A.sk. keménységérték, mert az idézetben szereplő minőség nem bizonyítja a blokkban lévő acélt."
+    a: "Isítsd össze az acélt a térfogattal és a gyantával. A P20 vagy 718 nagyjából 100 000-300 000 lövésnek felel meg; a 718H vagy NAK80 300 000 - 500 000; az edzett S136 vagy H13 500 000-től A.0000-ig,0000 l-ig vagy több A.sk. keménységérték, mert az árajánlatban szereplő minőség nem bizonyítja a blokkban lévő acélt."
   - q: "– Szállíthatom a formámat másik gyárba?"
     a: "Igen. A formákat a HS 8480.71 szerint deklarálták, és a tömörfa ládáknak ISPM 15-ös kezelésre van szükségük. Küldje el a tervfájlokat, acéltanúsítványokat, melegen futó dokumentumokat, a hűtési elrendezést, a pótalkatrészeket, a végleges méretjelentést és a jóváhagyott mintákat a szerszámmal együtt. Az új fröccsöntő saját első próbáját fogja futtatni ezekkel a referenciákkal."
   - q: "Mit kell ellenőriznem az első szerszámfizetés előtt?"
@@ -64,11 +64,11 @@ Soha ne utalja be aláíráskor a teljes szerszámdíjat. A 100%-os előrefizet�
 
 A piaci szabvány a fizikai bizonyítékokhoz kötött szakaszos kiadás.
 
-| Струтура | квадо паги | Апаланкаменто-дю-Компрадор | кабина онде |
+|Szerkezet|Mikor fizet|Vevői alkupozíció|Hol alkalmas|
 |---|---|---|---|
-| зазардзай 30/50/20 | Депо/мострас Т1/мостра-дорада-маис пилото | Альтернативный вариант | Ferramentas Personalnalisés, Meistens в 2Fällen |
-| вшисткие 40/30/30 | Pedido / Тест T1 / Endgültige Genehmigung | Средний | Gewöhnliche Kaufleute aus der Vergangenheit. |
-| 100% с аделантадо | Найлепей | Нингуно | Персональные настройки Trabalhos |
+|50/30/20 mérföldkő|Betét / T1 minták / aranyminta plusz pilot|Magas|Egyedi szerszámok, a legtöbb esetben|
+|40/30/30 mérföldkő|Megrendelés / T1 minták / végső jóváhagyás|Közepes|Ismétlődő vásárlók történelemmel|
+|100% előre|Megrendeléskor|Nincs|Kerülje az egyedi munkát|
 
 Köss minden szakaszt egy dokumentumhoz, ne egy ígérethez. Koordináta mérőgép jegyzőkönyvet kérni a T1-en. A végső fizetéskor kérjen aláírt átvételi jegyzőkönyvet. Az a beszállító, aki ezt üdvözli, komoly vásárlókhoz szokott.
 
@@ -97,14 +97,14 @@ Terv 10-16 hét végétől végéig.
 
 A szerszám típusa élesen megváltoztatja a számot.
 
-| Типо ди феррамента | Эспозиционе Т1 | Комплетный Вандервег | Тип использования |
+|Szerszám típusa|T1 minta|Teljes szerszámozási ciklus|Jellemző használat|
 |---|---|---|---|
-| Прототип с алюминием | с 7 по 15 дней | За 3 és 5 семестр | Regler zur Einstellung der Lautstärke |
-| Acciaio di una sola cavia | Даль 4 all'8 семестр | 6-8 семестр | 10 000-től 100 000-ig |
-| Vielfältig lub vertraut | Даль 5 és 9 семестра | семестр 8-10 | За 100 000 пецци |
-| Вельки самоход Мул | Далле 10, вшисткие 14 | Далле 10, вшисткие 14 | Парачоки, Таблерос |
-| Трокель Прогрессиво Семпличи | Даль 4 és 6 семестра | Даль 4 és 6 семестра | Wsparcie, клип |
-| Трокель де трансфера | Dall'8 в 12 семестрах | Dall'8 в 12 семестрах | Paineis de carrocería |
+|Prototípus alumínium|7-15 nap|3-5 hét|Fitness ellenőrzések, alacsony hangerő|
+|Együregű acél|4-8 hét|6-8 hét|10-100 ezer alkatrész|
+|Több üreg vagy család|5-9 hét|8-10 hét|100k+ alkatrész|
+|Nagy autóipari forma|10-14 hét|10-14 hét|Lökhárítók, műszerfalak|
+|Egyszerű progresszív kocka|4-6 hét|4-6 hét|Tartók, kapcsok|
+|Transzfer kocka|8-12 hét|8-12 hét|Teszt panelek|
 
 Három dolog feszegeti a menetrendet. Az A osztályú felületek ismételt kézi simítást igényelnek. Az edzett acélok lassan vágódnak és hőkezelést igényelnek. És a saját jóváhagyási sebessége is számít: egy hét elveszett várakozás a minta-kijelentkezésre egy hét, amit a gyár nem kap vissza.
 
@@ -135,17 +135,17 @@ Ha az alkatrésznek meg kell egyeznie egy eredeti referenciával, az [OE cikksz�
 
 Az acélminőség az, ahol az alacsony árajánlat általában elrejti megtakarításait. Illessze az acélt a térfogatához és a gyantához.
 
-| Грау д'Ако | Дурецца | соперничество | гмина Ужиткова | Воздействие без темпа ввода |
+|Acél minőség|Keménység|Várható élet|Közös használat|Átfutási idő hatása|
 |---|---|---|---|---|
-| Предшествующая модель P20/718 | 28-32 ЦДХ | 100 000 - 300 000 Диспарос | Каркасас, Пешас-де-Байшу-Том. | Опирач |
-| 718H/НАК80 | 30-40 HRС | 300 000-től 500 000 Диспарос | Peças Cosmetics de Alto Brilho | ООН плюс великий |
-| H13/8407 | 46-52 ЦДХ | 500 000–1 млн+ Диспарос | Трокелес де Продакшн, Релленос де Нагелон. | +15-20% |
-| S136 Невероятное действие | 48-52 ЦДХ | 500 000–1 млн+ Диспарос | Эценде Гарзе, Медикаменте. | +15-20% |
-| S50C с калошками | Венигер és 25 HRC | Insgesamt 20.000 przykładów | Bezpłatne znaczki promocyjne «bezpłatne» | Leben Sie schnell et kurz |
+|P20 / 718 előedzett|28-32 HRC|100-300 ezer felvétel|Házak, kis volumenű alkatrészek|Kiindulási érték|
+|718H / NAK80|30-40 HRC|300-500 ezer felvétel|Magas fényű kozmetikai alkatrészek|Kicsit hosszabb|
+|H13 / 8407|46–52 HRC|500k–1M+ felvétel|Gyártási szerszámok, töltött nylon|+15–20%|
+|S136 rozsdamentes|48–52 HRC|500k–1M+ felvétel|Maró gyanták, orvosi|+15–20%|
+|S50C puha|25 HRC alatt|Körülbelül 20 ezer löves|"Ingyenes" promóciós formák|Gyors, rövid élettartam|
 
 ### Hogyan minősítik le a beszállítók az acélt hazugság nélkül
 
-Az idézet megnevezhet egy fokozatot, és mégis valami lágyabbat adhat. A tényleges blokkokhoz kérjen malombizonyítványt. Kérjen keménységértéket a kész lapkán. Állítsa be a céléletet lövésekben, ne években.
+Az árajánlat megnevezhet egy fokozatot, és mégis valami lágyabbat adhat. A tényleges blokkokhoz kérjen malombizonyítványt. Kérjen keménységértéket a kész lapkán. Állítsa be a céléletet lövésekben, ne években.
 
 Egy dubai vevő a H13-at jelölte meg egy üveggel töltött házhoz. Az eszközt helyesen idézték, de 30 000 lövésnél melegedett. Egy keménységi teszt 34 HRC-t mutatott, nem azt a 48-at, amiért fizetett. A szállító kicserélte a betéteket, de csak miután a szerződési záradék kikényszerítette.
 
@@ -231,64 +231,55 @@ Az autóalkatrészek szerszámozásával és a szerszámkészítéssel kapcsolat
 <details>
 <summary><strong>1. Kinek van Kínában gyártott fröccsöntő szerszáma?</strong></summary>
 
-A vevő, de csak abban az esetben, ha a szerszámot birtokló cég által aláírt szerszámozási szerződés tulajdonosként a vevőt nevezi meg és a szerszám árát kifizetik. A kínai polgári törvénykönyv 783. cikke értelmében az öntőformagyártó, akinek fizetési kötelezettsége van, megtarthatja a kész formát, hacsak a szerződés ezt nem zárja ki. Helyezze be a záradékot az első befizetés előtt.
-
+A vevő, de csak abban az esetben, ha a szerszámot tartó cég által aláírt szerszámszerződésben a vevőt nevezik meg tulajdonosként, és a szerszám árát kifizették. A kínai polgári törvénykönyv 783. cikke értelmében az öntőformagyártó, akinek fizetni kell, megtarthatja a kész formát, hacsak a szerződés ezt nem zárja ki. Tegye a záradékot az első befizetés előtt.
 </details>
 
 <details>
 <summary><strong>2. Mennyi ideig tart az autóalkatrészek szerszámozása Kínában?</strong></summary>
 
-Terv 10-16 hét végétől végéig. Ez körülbelül egy hét az árajánlatoknál, egy az értékelésnél, 6-10 hét az eszköz elkészítésére, 1-2 hét a mintákra és a felülvizsgálatokra, és 1-6 hét a szállításra. Az alumínium T1 minták 7-15 napon belül megérkezhetnek; egy együregű acélforma 4-8 hétig tart; egy nagy autóipari forma 10-14 hét. Adjon hozzá két hetet, ha a projektje keresztezi a kínai újévet.
-
+Tervezz 10-16 hetet a végétől a végéig. Ez körülbelül egy hét az árajánlatokhoz, egy az értékeléshez, 6-10 hét az eszköz megépítéséhez, 1-2 hét a mintákhoz és a felülvizsgálatokhoz, és 1-6 hét a szállításhoz. Az alumínium T1 minták 7-15 napon belül megérkezhetnek; egy együregű acélöntvényhez 4-1 hét szükséges egy nagy gépkocsihoz 8 hétig. két hét, ha a projektje a kínai újévet érinti.
 </details>
 
 <details>
 <summary><strong>3. Mi az a T1 minta, és miben különbözik a T0-tól?</strong></summary>
 
-A T0 a gyár első belső próbaverziója, Ön nélkül fut, gyakran látható mosogatónyomokkal és vakuval. A T1 az első mintavétel a megadott gyantában, amelyet méretjelentéssel együtt küldünk Önnek. A T2 korrekciós futás, ha T1 kihagyja a nyomtatást. Az aranymintát csak a T1 vagy T2 méret és funkció átadása után írja alá.
-
+A T0 a gyári belső első próba, Ön nélkül fut, gyakran látható süllyedésnyomokkal és vakuval. A T1 az első mintavétel a megadott gyantában, és méretjelentéssel elküldjük Önnek. A T2 egy korrekciós futás, ha T1 kihagyja a nyomtatást. Az aranymintát csak a T1 vagy T2 méretek és funkció átadása után írja alá.
 </details>
 
 <details>
 <summary><strong>4. Mit jelent a túszul ejtés, és hogyan kerülhetem el?</strong></summary>
 
-Ez az, amikor a beszállító megtagadja a formáját ár- vagy minőségi vita során. Akadályozza meg ezt egy kifejezett tulajdonjogi záradékkal, egy fizikai eszközcímkével a cége nevével, egy meghatározott számú napon belüli feltétel nélküli eltávolítási joggal, valamint egy óvadékos záradékkal, amely szerint a gyár csak az Ön megrendeléseihez tartja meg az eszközt.
-
+Ez az, amikor a beszállító megtagadja a szerszám kiadását ár- vagy minőségi vita során. Akadályozza meg ezt egy kifejezett tulajdonjogi záradékkal, egy fizikai eszközcímkével a cég nevével, egy meghatározott számú napon belüli eltávolítási feltétel nélküli joggal, és egy óvadékos záradékkal, amely szerint a gyár csak az Ön megrendeléseire tartja kézben az eszközt.
 </details>
 
 <details>
 <summary><strong>5. Fizessek 100%-ot előre a szerszámozásért?</strong></summary>
 
-Nem. A teljes fizetés megszünteti a tőkeáttételt a mintavétel során. Általános struktúra a szerszámrendelés 50%-a, a jóváhagyott T1 minták 30%-a, az aranyminta és a próbaüzem után 20%. Kössön minden kifizetést egy objektív dokumentumhoz, például egy CMM-jelentéshez, ne pedig egy szóbeli ígérethez.
-
+Nem. A teljes fizetés eltávolítja a tőkeáttételt a mintavétel során. Általános struktúra: 50% letét a szerszámrendelésre, 30% a jóváhagyott T1 mintákra, és 20% az aranyminta és a próbaüzem után. Minden kifizetést objektív dokumentumhoz, például CMM-jelentéshez kell kötni, nem szóbeli ígérethez.
 </details>
 
 <details>
 <summary><strong>6. Az ingyenes szerszámozás jó ajánlat?</strong></summary>
 
-Néha, de olvassa el az apró betűs részt. Az amortizált rendszerben a gyár általában megtartja a törvényes tulajdonjogot, és a penészköltséget egy meghatározott mennyiségre, például 50 000 darabra osztja. Ha a darabár magas marad a mennyiség után, vagy mozgatni szeretné a formát, akkor kevés a tőkeáttétele. A szabad formákat gyakran lágy acélból építik, sokkal rövidebb élettartammal.
-
+Néha, de olvassa el az apró betűs részt. Az amortizált rendszerben a gyár általában megtartja a törvényes tulajdonjogot, és a szerszámköltséget egy meghatározott mennyiségre, például 50 000 darabra osztja. Ha a darabár magas marad a mennyiség után, vagy mozgatni szeretné a formát, akkor kevés a tőkeáttétele. A szabad formákat is gyakran lágy acélból építik, sokkal rövidebb élettartammal.
 </details>
 
 <details>
 <summary><strong>7. Milyen acélminőséget használjon az autóalkatrész-formám?</strong></summary>
 
-Illessze az acélt a térfogathoz és a gyantához. A P20 vagy 718 nagyjából 100 000-300 000 felvételhez alkalmas; 718H vagy NAK80 300 000 és 500 000 között használható; Az edzett S136 vagy H13 500 000 és 1 000 000 közötti vagy annál nagyobb méretre alkalmas. Kérje a malombizonyítványt és a keménységleírást, mert az árajánlaton szereplő minőség nem bizonyítja a blokk acélját.
-
+Isítsd össze az acélt a térfogattal és a gyantával. A P20 vagy 718 nagyjából 100 000-300 000 lövésnek felel meg; a 718H vagy NAK80 300 000 - 500 000; az edzett S136 vagy H13 500 000-től A.0000-ig,0000 l-ig vagy több A.sk. keménységérték, mert az árajánlatban szereplő minőség nem bizonyítja a blokkban lévő acélt.
 </details>
 
 <details>
 <summary><strong>8. Elküldhetem a formámat másik gyárba?</strong></summary>
 
-Igen. A formák a HS 8480.71 szabvány szerint vannak bejelentve, és a tömörfa ládák ISPM 15-ös kezelést igényelnek. A szerszámmal együtt küldje el a tervfájlokat, acéltanúsítványokat, hot-runner dokumentumokat, hűtési elrendezést, alkatrészeket, végleges méretjelentést és jóváhagyott mintákat. Az új fröccsöntő saját első próbaverzióját fogja futtatni ezekkel a referenciákkal.
-
+Igen. A formákat a HS 8480.71 szerint deklarálták, és a tömörfa ládáknak ISPM 15-ös kezelésre van szükségük. Küldje el a tervfájlokat, acéltanúsítványokat, melegen futó dokumentumokat, a hűtési elrendezést, a pótalkatrészeket, a végleges méretjelentést és a jóváhagyott mintákat a szerszámmal együtt. Az új fröccsöntő saját első próbáját fogja futtatni ezekkel a referenciákkal.
 </details>
 
 <details>
 <summary><strong>9. Mit kell ellenőriznem az első szerszámfizetés előtt?</strong></summary>
 
-Az öntőformát ténylegesen birtokló cég aláírt szerszámozási szerződése, annak üzleti engedélye, a megrendelésbe írt acélminőség és üregszám, jóváhagyott DFM és töltésszimuláció, valamint egyértelmű adattábla és eszközszám-terv. Ha a szállító ezeknek ellenáll, kezelje azt piros zászlóként.
-
+Aláírt szerszámozási szerződés attól a cégtől, amelyik ténylegesen birtokolja az öntőformát, annak üzleti engedélyét, a megrendelésbe írt acélminőséget és üregszámot, jóváhagyott DFM-et és töltési szimulációt, valamint egyértelmű adattáblát és eszközszám-tervet. Ha a beszállító ezeknek ellenáll, azt piros zászlóként kell kezelni.
 </details>
 
 ## Kapcsolódó források

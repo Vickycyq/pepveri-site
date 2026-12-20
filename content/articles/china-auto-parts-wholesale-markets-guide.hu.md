@@ -1,7 +1,7 @@
 ---
-title: "Útmutató a kínai autóalkatrész-nagykereskedelmi piacokhoz: melyik piac felel meg az Ön beszerzési igényeinek"
-description: "Vevői útmutató a kínai autóalkatrész-nagykereskedelmi piacokhoz. Mely piacok működnek még, mindegyik mit árul, és hogyan vásárolhat használt alkatrészeket, vegyes SKU-kat és elektromos jármű-alkatrészeket anélkül, hogy egy utazást elpazarolna."
-lead: "Vevői útmutató a kínai autóalkatrész-nagykereskedelmi piacokhoz. Mely piacok működnek még, mindegyik mit árul, és hogyan vásárolhat használt alkatrészeket, vegyes SKU-kat és elektromos jármű-alkatrészeket anélkül, hogy egy utazást elpazarolna."
+title: "Kínai autóalkatrész-nagykereskedelmi piacok"
+description: "Útmutató Kína autóalkatrész-nagykereskedelmi piacaihoz: melyik piac mire specializálódott, és hogyan tervezzen háromnapos beszerzési utat?"
+lead: "Útmutató Kína autóalkatrész-nagykereskedelmi piacaihoz: melyik piac mire specializálódott, és hogyan tervezzen háromnapos beszerzési utat?"
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Kínai autóalkatrészek beszerzésének alapjai"
@@ -80,7 +80,7 @@ A kínai autóalkatrészek nagykereskedelmi piaca itt verte meg a gyárakat. Egy
 
 A kopó alkatrészek dominálnak: szűrők, fékbetétek, szíjak, izzók, ablaktörlők. A MOQ alacsony, mert a készlet már létezik. Kérdezze meg, hogyan változik az ár 50, 100 és 500 darabnál. A mennyiségi szintek jobban mozgatják a számot, mint az alkudozás valaha.
 
-Egy dubai javítólánc-tulajdonos egyszer egy reggel sétált egy épületben Kantonban. Tizenegy idézetet gyűjtött össze. Három beszállítót választott, és egy konténert szállított. Ez a piac a javából.
+Egy dubai javítólánc-tulajdonos egyszer egy reggel sétált egy épületben Kantonban. Tizenegy árajánlatot gyűjtött össze. Három beszállítót választott, és egy konténert szállított. Ez a piac a javából.
 
 ### Haszongépjárművek és nehéz alkatrészek
 
@@ -98,25 +98,25 @@ Ehelyett ipari klaszterekből szerezze be az elektromos járművek alkatrészeit
 
 Használja ezt a táblázatot a kínai autóalkatrészek nagykereskedelmi piacainak szűrésére, nem pedig rangsorolására. Az „új” új alkatrészeket jelent. „Használt”: bontott raktárkészlet.
 
-| Piac | Város | Fő erőssége | Új / Használt | Tipikus MOQ | A legjobb |
+|Piac|Város|Fő erőssége|Új / Használt|Jellemző MOQ|Legjobb hozzá|
 |---|---|---|---|---|---|
-| Anhua Autóalkatrészek Park | Guangzhou | Teljes választék, export íróasztalok | Új | 50-300 db | Vegyes kis megrendelések |
-| Új Chen Tian | Kanton (Huadu) | Bontott luxus alkatrészek | Használt | 1 db+ | Ritka és régebbi modellek |
-| Wufangtianya | Peking | Német luxus szétszedve | Használt | 1 db+ | Európai autószakértők |
-| Wuzhong terület | Shanghai | Japán bontott alkatrészek | Használt | 1 db+ | Japán modellek |
-| Jintong | Hangzhou | Hazai autó bontott alkatrészek, 1300+ üzlet | Használt | 1 db+ | Kínai márkák |
-| Zhengzhou Autóalkatrészek Világa | Zhengzhou | 300 mu, 800 kereskedő, központi elosztás | Új | 100 db+ | Belföldi kínai forgalmazás |
-| Shiyan Autóalkatrészek városa | Shiyan | Haszonjármű alkatrészek | Új | 100 db+ | Teherautó- és buszvásárlók |
+|Anhua Autóalkatrészek Park|Kanton|Teljes választék, export íróasztalok|Új|50-300 db|Vegyes kis megrendelések|
+|Új Chen Tian|Kanton (Huadu)|Bontott luxus alkatrészek|Használt|1 pc+|Ritka és régebbi modellek|
+|Wufangtianya|Peking|Német luxus szétszedve|Használt|1 pc+|Európai autószakértők|
+|Wuzhong terület|Sanghaj|Japán bontott alkatrészek|Használt|1 pc+|Japán modellek|
+|Jintong|Hangzhou|Hazai autó bontott alkatrészek, 1300+ üzlet|Használt|1 pc+|Kínai márkák|
+|Zhengzhou Autóalkatrészek Világa|Zhengzhou|300 mu, 800 kereskedő, központi elosztás|Új|100 db+|Belföldi kínai forgalmazás|
+|Shiyan Autóalkatrészek városa|Shiyan|Haszonjármű alkatrészek|Új|100 db+|Teherautó- és buszvásárlók|
 
 Most párosítsa igényeit a megfelelő helyre:
 
-| Az Ön szükséglete | A legjobb piaci típus | Miért | Vigyázz |
+|Az Ön szükséglete|A legjobb piaci típus|Miért|Vigyázz|
 |---|---|---|---|
-| Ritka alkatrész egy régi autóhoz | Bontott udvar | Az állomány már nem reprodukálható | Kopás és ismeretlen történelem |
-| 20-500 vegyes kopóalkatrész | Nagykereskedelmi park | Alacsony MOQ, egyablakos betöltés | Kereskedési felárak |
-| Teherautó flotta karbantartás | Haszonjármű hub | Megfelelő nagy teherbírású specifikáció | Hosszú belföldi fuvarozás |
-| EV akkumulátor vagy érzékelő | Ipari klaszter | Tanúsítványok és tesztadatok | Nagyfeszültségű kezelés |
-| Egyedi vagy márkás alkatrész | Gyári klaszter | Szerszámozás és vezérlés | Magasabb MOQ |
+|Ritka alkatrész egy régi autóhoz|Bontott udvar|Az állomány már nem reprodukálható|Kopás és ismeretlen történelem|
+|20-500 vegyes kopóalkatrész|Nagykereskedelmi park|Alacsony MOQ, egyablakos betöltés|Kereskedési felárak|
+|Teherautó flotta karbantartás|Haszonjármű hub|Megfelelő nagy teherbírású specifikáció|Hosszú belföldi fuvarozás|
+|EV akkumulátor vagy érzékelő|Ipari klaszter|Tanúsítványok és tesztadatok|Nagyfeszültségű kezelés|
+|Egyedi vagy márkás alkatrész|Gyári klaszter|Szerszámozás és vezérlés|Magasabb MOQ|
 
 A Jangce-folyó deltája és a Pearl River-delta együttesen Kína alkatrészkereskedelmének több mint 60%-át bonyolítja. A legtöbb vásárló ott kezdődik. Ez ésszerű.
 

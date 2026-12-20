@@ -1,7 +1,7 @@
 ---
-title: "Miért dolgozzon kínai autóalkatrész-beszerzési ügynökkel az utángyártott és elektromos járművek alkatrészeiért"
-description: "A kínai autóalkatrész-beszerző ügynök egy helyi csapat, nem pedig felár. Tekintse meg a valódi díjlétrát, az ügynök kilenc feladatát, miért emeli a tétet az elektromos járművek tanúsítása, és mikor forduljon közvetlenül."
-lead: "A kínai autóalkatrész-beszerző ügynök egy helyi csapat, nem pedig felár. Tekintse meg a valódi díjlétrát, az ügynök kilenc feladatát, miért emeli a tétet az elektromos járművek tanúsítása, és mikor forduljon közvetlenül."
+title: "Miért érdemes beszerzési ügynökkel dolgozni?"
+description: "Miért dolgozzon kínai autóalkatrész-beszerzési ügynökkel: gyárkeresés, ellenőrzés, konszolidáció és átlátható ár az első rendeléstől."
+lead: "Miért dolgozzon kínai autóalkatrész-beszerzési ügynökkel: gyárkeresés, ellenőrzés, konszolidáció és átlátható ár az első rendeléstől."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Kínai autóalkatrészek beszerzésének alapjai"
@@ -36,32 +36,32 @@ A beszerzési ügynök kifejezés poggyászt hordoz. Sok vásárló hallja a "mi
 
 A különbség az, hogy kié a szerződés. Egy beszerzési ügynök szolgáltatási díjat számít fel, Ön pedig közvetlenül a gyárral köti meg az adásvételi szerződést. A számla, az áru jogcíme és a minőségi reklamációhoz vezető út mind egyértelmű marad. Egy kereskedelmi cég vásárol a gyárból, és felár ellenében továbbadja Önnek. A gyár el van rejtve, és az Ön keresete a kereskedőn keresztül fut.
 
-| Модель | Avec qui you Come Hai Firmato Un Contratto | Видимость использования | Преццо делла Струттура | Абдос Мельхор |
+|Modell|Kivel szerződik|Gyár látható|Árstruktúra|Legjobb hozzá|
 |---|---|---|---|---|
-| Директор фабрики | Уно ха выбор | Сим | Prix ​​d'usine, vous gérez tout | Große Wiederholungstäter, erfahrene Kaufleute |
-| Агент форнесименто | Uno ha scelto; агент по рекламе для вас | Сим | Il prezzo degli articoli не доступен в Aujourd'Hui | Primeiros педидос, SKU мисти, штуки EV |
-| Вербунг импрендитериале | Un'impresa-Werbespot | De nombreuses wybiera ne sont pas faites | Дополнительная цена с маркой zysku | Pequenas cestas mistas, Händler fragen nach einem Kontakt |
+|Közvetlen gyár|A gyár|Igen|Gyári ár, mindent Ön intéz|Nagy ismétlődő rendelések, tapasztalt vásárlók|
+|Beszerzési ügynök|A gyár; Ön által fizetett ügynök|Igen|Gyári ár plusz közzétett díj|Első rendelések, vegyes cikkszámok, elektromos járművek alkatrészek|
+|Kereskedelmi cég|A kereskedelmi társaság|gyakran nem|Egy csomagban lévő ár felárral|Kis vegyes kosarak, vevők keresnek egy kapcsolatot|
 
 Egy becsületes ügynök minden megrendelésnél megmondja, melyik szerepet tölti be. Ha egy "beszerzési ügynök" nem nevezi meg a gyárat, vagy nem mutatja meg az eredeti árajánlatot, akkor Ön egy barátságosabb címet használó kereskedővel áll szemben.
 
 ## A díj egy sor – itt van, amit vásárol
 
-Kérdezd meg bármelyik vásárlót, miért kerülik az ügynököket, és a válasz általában az ár. A díj valós, de úgy kell értelmezni, mint egy sort azon munkával szemben, amelyet egyébként külön végezne vagy fizetne.
+Kérdezze meg bármelyik vásárlót, miért kerülik az ügynököket, és a válasz általában az ár. A díj valós, de úgy kell értelmezni, mint egy sort azon munkával szemben, amelyet egyébként külön végezne vagy fizetne.
 
 ### Az árfolyamlétra és a rejtett visszarúgás-csapda
 
 A legtöbb ügynök a FOB rendelés értékének 3–10%-át számítja fel. Az arány a megrendelés növekedésével csökken, mivel a gyári auditok és a mintakoordináció állandó munkája több egységre terjed ki.
 
-| Valeur du colis (ФОБ) | Типо комиссии | Das ist im Grossen und Ganzen enthalten |
+|Rendelés értéke (FOB)|Jellemző jutalék|Mit szokott tartalmazni|
 |---|---|---|
-| Венигер за 5000 американских долларов | Дал'8 és 10% за квадрат от 500 до 800 американских долларов | Bitte prüfen Sie, ob Sie den Hersteller beucht e vor dem Versand überprüft haben |
-| От 5 000 до 50 000 американских долларов | 5 nap wszystko'8% | Vollständiger Leistungsumfang, Gutachten, Inspektion, Konsolidierung |
-| 50 000-től 100 000-ig американских долларов | 3 nap és 5% | Специальная координация, а также материалы и контрольная документация |
-| Пунта ди 100.000 $ США | 2-3%, доступно | Fortsetzung der Inhalte et Lautstärke |
+|5000 dollár alatt|8–10%, vagy 500–800 USD átalánydíj|Szállító keresés, egy gyárlátogatás, szállítás előtti ellenőrzés|
+|$5,000–$50,000|5–8%|Teljes beszállítói menedzsment, mintavétel, ellenőrzés, konszolidáció|
+|$50,000–$100,000|3–5%|Dedikált koordináció, több gyár, dokumentum ellenőrzés|
+|100 000 dollár felett|2-3%, alkuképes|Folyamatos számlavezetés, mennyiségi feltételek|
 
 Az 500 és 3000 dollár közötti fix projektdíjak általánosak kis vagy egyszeri megrendeléseknél, és az 500 és 3000 dollár közötti havi visszatartóztatások megfelelnek az állandó volumenű vásárlóknak. A százalékos modell összehangolja az ösztönzőket: ha az ügynök alacsonyabb egységárat köt ki, a költés csökken, és az ügynök méltányos díjat tart kisebb számért.
 
-A csapda az alsó végén található. Az „ingyenes” szolgáltatást vagy 1–2%-ot ajánló beszerzési ügynök általában 10–15%-ot szed be a gyáraktól, majd az egységár felfújásával visszaszerzi. Soha nem látod az eredeti idézetet. Az átlátszó ügynök három oszlopot mutat – gyári költség, jutalék és áthárítási költségek, például ellenőrzés és fuvarozás –, és megígéri, hogy nem tünteti fel a harmadik féltől származó szolgáltatásokat.
+A csapda az alsó végén található. Az „ingyenes” szolgáltatást vagy 1–2%-ot ajánló beszerzési ügynök általában 10–15%-ot szed be a gyáraktól, majd az egységár felfújásával visszaszerzi. Soha nem látod az eredeti árajánlatot. Az átlátszó ügynök három oszlopot mutat – gyári költség, jutalék és áthárítási költségek, például ellenőrzés és fuvarozás –, és megígéri, hogy nem tünteti fel a harmadik féltől származó szolgáltatásokat.
 
 Egy vevő egyszer összehasonlított két ajánlatot ugyanarra a fékrotorra. A „díjmentes” ügynök fejenként 18,50 dollárt adott. Az átlátszó ügynök 14,20 dolláros gyári árat és 6%-os jutalékot mutatott, és 15,05 dollár közelében landolt. Az ingyenes szolgáltatás egységenként 3,45 dollárral több volt. Egy 2000 darabos megrendelésnél ez közel 7000 dollár volt – a jutalék körülbelül tízszerese. Az ár lebontás nélkül nem jelent megtakarítást.
 
@@ -71,7 +71,7 @@ A díj egy munkaláncot takar, nem egy bemutatkozást. Egy alkalmas ügynök kil
 
 - **Beszállító keresése és első szűrése** az Ön specifikációi és célpiaca alapján.
 - **Gyári ellenőrzés** — üzleti engedély, gyártási kör, valódi helyszíni látogatás vagy élő videó.
-- **Idézet összehasonlítás** három-öt gyárban, normalizált feltételekkel, így összehasonlíthatod a hasonlót a hasonlóval.
+- **Árajánlat-összehasonlítás** három-öt gyárban, normalizált feltételekkel, így összehasonlíthatod a hasonlót a hasonlóval.
 - **Mintakezelés** — gyártás előtti minták rendelése, hibák dokumentálása, futár megszervezése.
 - **Beszerzési rendelések kezelése és a gyártás nyomon követése**, beleértve a mérföldkőnek számító frissítéseket.
 - **Minőségellenőrzések** a gyártás kezdetén, közepén és végén, egyeztetett mintavétellel.
@@ -151,7 +151,7 @@ Az őszinte teszt egyszerű. Írja le, hogy egyébként mit tenne saját maga �
 <details>
 <summary>Válasz</summary>
 
-A jó ügynök a helyi csapat. Ellenőrzik a gyárakat, összehasonlítják az árajánlatokat, kezelik a mintákat, megvizsgálják az árukat és konszolidálják a szállítmányokat – ez a munka, amit a tengerentúlról nehéz elvégezni. A sok SKU-val zsonglőrködő utángyártott vásárlók és azok számára, akik komplex tanúsítvánnyal rendelkező elektromos autóalkatrészeket vásárolnak, a kivédett hibák általában többe kerülnek, mint a díj.
+A jó ügynök a helyi csapat. Ellenőrzik a gyárakat, összehasonlítják az árajánlatokat, kezelik a mintákat, megvizsgálják az árukat és konszolidálják a szállítmányokat – olyan munkát, amelyet a tengerentúlról nehéz elvégezni. Az utángyártott vásárlók számára, akik sok cikkszámmal zsonglőrködnek, és azoknak, akik összetett tanúsítvánnyal rendelkező elektromos járműalkatrészeket vásárolnak, a kivédett hibák általában többe kerülnek, mint a díj.
 </details>
 
 **2. Mennyit kér egy kínai beszerzési ügynök az autóalkatrészekért?**
@@ -159,7 +159,7 @@ A jó ügynök a helyi csapat. Ellenőrzik a gyárakat, összehasonlítják az �
 <details>
 <summary>Válasz</summary>
 
-A legtöbben a FOB rendelés értékének 3–10%-át számítják fel. Az árak a rendelések növekedésével csökkennek: 5000 dollár alatt nagyjából 8-10%-kal, 5000 és 50000 dollár között 5-8%-kal, 50 000 dollár felett pedig 3-5%-kal. Az 500 és 3000 dollár közötti átalány projektdíjak kis megrendelések esetén gyakoriak. Kérjen tételes árajánlatot a gyári költség és a jutalék külön feltüntetésével.
+A legtöbben a FOB rendelés értékének 3-10%-át számítják fel. Az árak a rendelések növekedésével csökkennek: körülbelül 8-10% 5000 USD alatt, 5-8% 5000 és 50 000 USD között, 3-5% pedig 50 000 USD felett. Az 500 USD-tól 10 USD-ig terjedő átalány projektdíjak gyakoriak kis gyári rendelések esetén, valamint 3000 USD-os jutalék. külön-külön.
 </details>
 
 **3. – A beszerzési ügynök ugyanaz, mint egy kereskedelmi cég?**
@@ -167,7 +167,7 @@ A legtöbben a FOB rendelés értékének 3–10%-át számítják fel. Az árak
 <details>
 <summary>Válasz</summary>
 
-Nem. Az ügynök szolgáltatási díjat számít fel, és Ön közvetlenül a gyárral szerzõdhet – a számla, a jogcím és a minõségi igény egyértelmű marad. Egy kereskedelmi cég megvásárolja az árut, és felár ellenében továbbadja, így a gyárat gyakran elrejtik. Mindkettőnek megvan a helye, de jogilag más.
+Nem. Az ügynök szolgáltatási díjat számít fel, Ön pedig közvetlenül a gyárral szerződik – a számla, a jogcím és a minőségi igény egyértelmű marad. Egy kereskedelmi cég felár ellenében vásárolja meg az árut és továbbadja, így a gyár gyakran el van rejtve. Mindkettőnek van helye, de jogilag más.
 </details>
 
 **4. Mi az a rejtett visszarúgás, és hogyan kerülhetem el?**
@@ -175,7 +175,7 @@ Nem. Az ügynök szolgáltatási díjat számít fel, és Ön közvetlenül a gy
 <details>
 <summary>Válasz</summary>
 
-Egyes ügynökök „ingyenes” vagy 1–2%-os szolgáltatást ajánlanak, és 10–15%-ot vesznek el a gyáraktól, és visszaszerzik az egységár felfújásával. Kérje a gyár eredeti árajánlatát és külön bizományi sort. A 2025 októberétől hatályos, felülvizsgált kínai tisztességtelen versenyellenes törvény értelmében a nyilvánosságra nem hozott jutalékok kereskedelmi vesztegetésnek minősülhetnek.
+Egyes ügynökök "ingyenes" vagy 1–2%-os szolgáltatást ajánlanak, és 10–15%-ot vesznek el a gyáraktól, visszaszerezve azt az egységár felfújásával. Kérje a gyár eredeti árajánlatát és külön jutaléksort. Kína 2025 októberétől hatályos felülvizsgált tisztességtelen versenyellenes törvénye értelmében a nyilvánosságra nem hozott jutalékok kereskedelmi vesztegetésnek minősülhetnek.
 </details>
 
 **5. Miért nehezebb az elektromos járművek alkatrészeit beszerezni, mint az utángyártott alkatrészeket?**
@@ -183,7 +183,7 @@ Egyes ügynökök „ingyenes” vagy 1–2%-os szolgáltatást ajánlanak, és 
 <details>
 <summary>Válasz</summary>
 
-Tanúsítvány. A lítium akkumulátorhoz UN38.3 szabvány szükséges a szállításhoz, és IEC 62133 vagy UL 2054 a termékbiztonság érdekében – ezek különböző dokumentumok. A tanúsítvány cellamodelljének karakterenként meg kell egyeznie a rendeléseddel; Az „LP504060” és az „LP504060A” különböző cellák. Egy ügynök, aki ismeri ezeket az ellenőrzéseket, megakadályozza, hogy a szállítmány elakadjon a vámon.
+Tanúsítvány. A lítium akkumulátor UN38.3 szabványt igényel a szállításhoz és IEC 62133 vagy UL 2054 szabványt a termékbiztonság érdekében – ezek különböző dokumentumok. A tanúsítványon szereplő cellamodellnek karakterenként meg kell egyeznie a rendeléseddel; az "LP504060" és az "LP504060A" különböző cellák. Egy ügynök, aki ismeri ezeket az ellenőrzéseket.
 </details>
 
 **6. Az UN38.3 azt jelenti, hogy az akkumulátor biztonságosan használható?**
@@ -191,7 +191,7 @@ Tanúsítvány. A lítium akkumulátorhoz UN38.3 szabvány szükséges a száll�
 <details>
 <summary>Válasz</summary>
 
-Az UN38.3 számú fuvarokmány nyolc szállítási stressztesztet tartalmaz. Nem tanúsítja a termékbiztonságot. Ehhez IEC 62133, UL 1642 cellákhoz vagy UL 2054 csomagokhoz szükséges. Az a beszállító, aki csak UN38.3-at kínál, ha az Ön piacának biztonsági tanúsítványra van szüksége, problémát jelent.
+Az UN38.3 egy szállítási okmány, amely nyolc stressztesztet tartalmaz a szállításhoz. Nem tanúsítja a termékbiztonságot. Ehhez az IEC 62133, az UL 1642 a cellákhoz vagy az UL 2054 a csomagokhoz szükséges. Problémát jelent az a szállító, aki csak UN38.3-at kínál, ha az Ön piacának biztonsági tanúsítványra van szüksége.
 </details>
 
 **7. – Beszerezhetek ügynök nélkül?**
@@ -199,7 +199,7 @@ Az UN38.3 számú fuvarokmány nyolc szállítási stressztesztet tartalmaz. Nem
 <details>
 <summary>Válasz</summary>
 
-Igen, ha rendelkezik helyi nyelvtudással, minőségbiztosítási tapasztalattal és ideje a beszállítók auditálására. Egyetlen alacsony értékű platformmegrendelés esetén előfordulhat, hogy az ügynök nem fizeti meg magát. Egy első rendelés, több SKU vagy EV komponens esetén egy elkerült hiba általában évekig tartó díjakat fedez.
+Igen, ha rendelkezik helyi nyelvtudással, minőségbiztosítási tapasztalattal és ideje van a beszállítók auditálására. Egyetlen alacsony értékű platformmegrendelés esetén előfordulhat, hogy az ügynök nem fizeti meg magát. Első rendelésnél, több SKU-nál vagy EV-alkatrésznél, egy megakadályozott hiba általában több éves díjakat fedez.
 </details>
 
 **8. Mikor hagyjam abba az ügynök használatát, és hozzak létre saját céget?**
@@ -207,7 +207,7 @@ Igen, ha rendelkezik helyi nyelvtudással, minőségbiztosítási tapasztalattal
 <details>
 <summary>Válasz</summary>
 
-Sok vásárló felülvizsgálja ezt, amikor az éves vásárlás nagyjából 300 000 dollár felett stabilizálódik. Ekkor egy belső csapat igazolni tudja a fix költségét. Addig is egy átlátható ügynök helyi lefedettséget biztosít létszám nélkül.
+Sok vásárló felülvizsgálja ezt, amikor az éves beszerzés nagyjából 300 000 dollár felett stabilizálódik. Ekkor egy belső csapat igazolhatja a fix költségét. Addig egy átlátható ügynök biztosítja a helyi fedezetet létszám nélkül.
 </details>
 
 ## Kapcsolódó források

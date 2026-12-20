@@ -1,7 +1,7 @@
 ---
-title: "Mi az OE cikkszám és hogyan kell használni, amikor autóalkatrészeket vásárol Kínából"
-description: "Tanulja meg, mi az az OE cikkszám, hogyan olvassa el a márkaformátumokat, hogyan találja meg a megfelelő számot, hogyan kezelje a felülfutásokat és a kereszthivatkozásokat, és írjon egy kínai ajánlatkérést, amely megkapja a megfelelő alkatrészt."
-lead: "Tanulja meg, mi az az OE cikkszám, hogyan olvassa el a márkaformátumokat, hogyan találja meg a megfelelő számot, hogyan kezelje a felülfutásokat és a kereszthivatkozásokat, és írjon egy kínai ajánlatkérést, amely megkapja a megfelelő alkatrészt."
+title: "Mi az az OE cikkszám és hogyan használja?"
+description: "Az OE cikkszám jelentése és használata kínai autóalkatrész-beszerzésnél: gyártói formátumok, kereszthivatkozás és illeszkedés-ellenőrzés."
+lead: "Az OE cikkszám jelentése és használata kínai autóalkatrész-beszerzésnél: gyártói formátumok, kereszthivatkozás és illeszkedés-ellenőrzés."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Kínai autóalkatrészek beszerzésének alapjai"
@@ -56,14 +56,14 @@ Egy dubai importőr egyszer csak leírás alapján 400 szűrőkészletet rendelt
 
 Minden gyártó a saját formátumát használja. Nincs globális szabvány. Tanulja meg a mintát, és észrevesz egy elírást, mielőtt elküldi az ajánlatkérést.
 
-| Фабрика | Типово | Аперку | Виени в легжере |
+|Gyártó|Jellemző formátum|Példa|Hogyan olvassa|
 |---|---|---|---|
-| Тойоти/Лексуса | 5 Зифферн + 5 Цайхен | 90919-01253 | Премьер-номинант блока или искусства Песа |
-| Фольксваген/Ауди/Скоди | 3 + 3 + 3 + литр достаточно | 06H905611C | Ein Teil des Zwischenblocks und der Hauptgruppe (1 мотор, 3 Getriebekästen, 6 Freiläufer) |
-| БМВ/Мини | 11Цифферн | 31206795959 | Die ersten beiden Ziffern des Gruppenleiters (31 день, 34 библиотеки) |
-| Мерседес-Бенц | А+10 Зифферн | А2043200389 | 204 песца для серии Pro, 320 песцов для группы функций |
-| Ге | Рожне литеры и цифры | F01R00A039 | Формат варьируется во второй раз от семьи и пикколи |
-| Генеральный директор | Hauptsächlich 6–8 Ziffern | 12621258 | Подробная информация о том, что вам нужно найти |
+|Toyota / Lexus|5 számjegy + 5 karakter|90919-01253|Az első blokk az alkatrész típusát nevezi meg|
+|VW/Audi/Skoda|3 + 3 + 3 + utótag betűk|06H905611C|A középső blokk indítása a főcsoport (1 motor, 3 sebességváltó, 6 fék)|
+|BMW / Mini|11 számjegy|31206795959|Az első két számjegy a főcsoport (31 első tengely, 34 fék)|
+|Mercedes-Benz|A + 10 számjegy|A2043200389|A 204 a sorozat, a 320 a funkciócsoport|
+|Ford|Betű-számjegy keverék|F01R00A039|A formátum alkatrészcsaládonként eltérő|
+|GM|Többnyire 6-8 számjegyből áll|12621258|Rövidebb numerikus hivatkozás|
 
 ### A beszállítói kódok más rendszeren futnak
 
@@ -125,13 +125,13 @@ Kérdezze meg az eladót, hogy az árajánlaton szereplő minden szám mögött 
 
 Egyetlen fékbetét-készlet öt referenciát hordozhat. Mindegyiknek más a tulajdonosa és más a súlya a döntésben.
 
-| число Cyfruj | Quien lo émet | Das ist es, эпоха Sie Wissen | Конфискация для справедливости |
+|Szám típusa|Ki állítja ki|Mit mond el|Bízzon megfelelésben|
 |---|---|---|---|
-| Номер места происхождения | Херстеллера фон Фарцойгена | Публикация для просмотра | Дополнительный каталог VIN |
-| Номер института | Херстеллера фон Фарцойгена | Vorherige vagy Letzte Révision | Альт, бардзей универсальный |
-| Номер OES/Niveau 1 | Оригинальный Anbietera | Ваш Кодекс для моего Теила. | Идеальный доступ к приложениям |
-| Markennummer des Zubehörmarktes | Маркио Унико | un peça de repuesto | Nowe media, каталог зобача |
-| Кодекс внутреннего пользования | тканьнина Qualquer | Die Anzahl der werwendeten Stoffmodelle. | Среднио, сорвельо |
+|OE szám|Járműgyártó|Az adott járműhöz kiadott alkatrész|A fizet, VIN katalógusból|
+|Helyettesített szám|Járműgyártó|Rébbi vagy újabb változat|Magas, de egyirányú|
+|OES / 1. szintű szám|Eredeti szállító|A kódjuk ugyanarra a részre|Magas a megfelelő alkalmazáshoz|
+|Utángyártott márka száma|Független márka|Csere alkatrész|Közepestől magasig, katalógus szerint|
+|Gyári belső kód|Bármilyen gyár|A gyár saját modellszáma|Közepes, ellenőrzésig|
 
 Óvatosan kezelje az OES-számot. Egy Tier 1 beszállító építhet egy alkatrészt az összeszerelő sorhoz és egy másikat az utángyártott piacra. Mindkettőnek ugyanaz a márkája. Csak egy egyezik az eredeti rajzzal. Kérje a kereszthivatkozást és a pályázatot.
 
@@ -166,7 +166,7 @@ A fénykép csak azt bizonyítja, ami a mintán látható. Nem bizonyítja a sz�
 Figyeljen ezekre a jelekre:
 
 - Az eladó leírás alapján idéz, és nem hajlandó számot írni
-- Két idézet különböző OE hivatkozásokat használ ugyanarra a pozícióra
+- Két árajánlat különböző OE hivatkozásokat használ ugyanarra a pozícióra
 - A számnak nincs utótagja ott, ahol a katalógusban szerepel
 - A szállító nem nevezheti meg a saját kódja mögött az OE-referenciát
 - Az ár messze a piaci ár alatt van, és nincs magyarázat a minőségre
@@ -196,7 +196,7 @@ Ne tömje meg az oldalt változatokkal. Egy átlátszó szám, egy illesztőaszt
 <details>
 <summary>Válasz</summary>
 
-Ez a járműgyártó referenciája egy adott alkatrészre vonatkozóan. Tekintsd úgy, mint az alkatrész azonosító számát. Megmondja a szállítónak, hogy pontosan melyik termékre gondol, anélkül, hogy a terméknévre hagyatkozna, amely eladóról a másikra változik.
+Ez a járműgyártó referenciája egy adott alkatrészre. Tekintsd úgy, mint az alkatrész azonosítószámát. Pontosan megmondja a beszállítónak, hogy melyik cikkre gondolsz, anélkül, hogy a terméknévre hagyatkozna, amely egyik eladóról a másikra változik.
 </details>
 
 **2. Az OE-szám megegyezik az OEM-számmal?**
@@ -204,7 +204,7 @@ Ez a járműgyártó referenciája egy adott alkatrészre vonatkozóan. Tekintsd
 <details>
 <summary>Válasz</summary>
 
-A napi kereskedelemben az eladók mindkettőt használják a járműgyártó referenciaként. Szigorúan az OE eredeti felszerelést jelent, az OEM pedig az alkatrészt gyártó céget. Az autógyártó katalógusában szereplő szám az OE szám. A szállító saját kódja egy másik szám.
+A napi kereskedelemben az eladók mindkettőt a járműgyártó referenciájára használják. Szigorúan az OE az eredeti felszerelést, az OEM pedig az alkatrészt gyártó céget jelenti. Az autógyártó katalógusában szereplő szám az OE szám. A beszállító saját kódja egy másik szám.
 </details>
 
 **3. Hogyan találom meg az autóm OE számát?**
@@ -212,7 +212,7 @@ A napi kereskedelemben az eladók mindkettőt használják a járműgyártó ref
 <details>
 <summary>Válasz</summary>
 
-Dekódolja a VIN-t egy gyártói katalógusban vagy EPC-ben, olvassa el a régi alkatrészre bélyegzett számot, vagy kérdezze meg a kereskedőt. Használja a teljes karakterláncot, beleértve az utótag betűit is. Ezután rendelés előtt ellenőrizze az aktuális referenciát.
+Dekódolja a VIN-t egy gyártói katalógusban vagy EPC-ben, olvassa el a régi alkatrészre bélyegzett számot, vagy kérdezze meg a kereskedőt. Használja a teljes karakterláncot, beleértve az utótag betűit is. Ezután ellenőrizze az aktuális hivatkozást, mielőtt megrendeli.
 </details>
 
 **4. Használhatok egy OE számot, hogy olcsóbb alternatívát találjak?**
@@ -220,7 +220,7 @@ Dekódolja a VIN-t egy gyártói katalógusban vagy EPC-ben, olvassa el a régi 
 <details>
 <summary>Válasz</summary>
 
-Igen. Keresse meg a pontos számot egy utángyártott katalógusban, hogy megtalálja a kereszthivatkozásokat. Ezután ellenőrizze a méreteket, a csatlakozókat, az értékeket és a felszerelési megjegyzéseket. Egy hasonló leírás önmagában nem bizonyítja a felcserélhetőséget.
+Igen. Keresse meg a pontos számot egy utángyártott katalógusban, hogy kereszthivatkozásokat találjon. Ezután ellenőrizze a méreteket, a csatlakozókat, a minősítéseket és a felszerelési megjegyzéseket. Egy hasonló leírás önmagában nem bizonyítja a felcserélhetőséget.
 </details>
 
 **5. Mi az a helyettesített OE-szám?**
@@ -228,7 +228,7 @@ Igen. Keresse meg a pontos számot egy utángyártott katalógusban, hogy megtal
 <details>
 <summary>Válasz</summary>
 
-Ez egy régi hivatkozás, amelyet egy újabb váltott fel, miután a gyártó átdolgozta az alkatrészt. A csere gyakran csak egy módon működik. Vásárlás előtt keresse meg mindkét számot, és győződjön meg arról, hogy az új alkatrész megfelel a járművének.
+Ez egy régi referencia, amelyet egy újabbra cseréltek, miután a gyártó felülvizsgálta az alkatrészt. A csere gyakran csak egy módon működik. Vásárlás előtt keresse meg mindkét számot, és ellenőrizze, hogy az új alkatrész megfelel-e járművének.
 </details>
 
 **6. Miért vannak betűk a cikkszámom végén?**
@@ -236,7 +236,7 @@ Ez egy régi hivatkozás, amelyet egy újabb váltott fel, miután a gyártó á
 <details>
 <summary>Válasz</summary>
 
-Az utótag betűi általában egy átdolgozást vagy verziót jelölnek. A VW és Audi számok, például a 8K0407271AJ, AJ-re végződnek. Hagyja az utótagot, és megrendelheti az alkatrész régebbi vagy más változatát.
+Az utótag betűi általában egy átdolgozást vagy verziót jelölnek. A VW és Audi számok, például a 8K0407271AJ AJ-re végződnek. Hagyja el az utótagot, és megrendelheti az alkatrész régebbi vagy eltérő verzióját.
 </details>
 
 **7. Mi a különbség a VIN és az OE szám között?**
@@ -244,7 +244,7 @@ Az utótag betűi általában egy átdolgozást vagy verziót jelölnek. A VW é
 <details>
 <summary>Válasz</summary>
 
-A VIN egy jármű azonosítására szolgál. Az OE szám egy alkatrészt azonosít. Használja a VIN-t a katalógus szűkítéséhez, majd vegye ki az adott build OE-számát. Használja mindkettőt együtt a megbízható párosítás érdekében.
+A VIN egy járművet azonosít. Az OE szám egy alkatrészt azonosít. Használja a VIN-t a katalógus szűkítéséhez, majd vegye ki az adott konstrukció OE-számát. Használja mindkettőt együtt a megbízható párosítás érdekében.
 </details>
 
 **8. Minden azonos modellből és évjáratból származó autó ugyanazt az alkatrészszámot használja?**
@@ -252,7 +252,7 @@ A VIN egy jármű azonosítására szolgál. Az OE szám egy alkatrészt azonos�
 <details>
 <summary>Válasz</summary>
 
-Nem. A motor, a piac, a trimmelés és a gyártási dátum mind megváltoztatja a referenciát. Egy évközi felülvizsgálat vagy egy Gulf-spec build más részt is használhat. Ezért fontos a VIN-specifikus katalógus.
+Nem. A motor, a piac, a berendezés és a gyártási dátum mind megváltoztatja a referenciát. Egy évközi felülvizsgálat vagy egy Gulf-spec konstrukció más alkatrészt is használhat. Ezért számít a VIN-specifikus katalógus.
 </details>
 
 **9. A cikkszámról készült fénykép bizonyítja, hogy az alkatrész eredeti?**
@@ -260,7 +260,7 @@ Nem. A motor, a piac, a trimmelés és a gyártási dátum mind megváltoztatja 
 <details>
 <summary>Válasz</summary>
 
-Nem. Egy fénykép megerősíti, hogy mi látható a mintán. Nem igazolja a származást, a tételt vagy a szállító azonosságát. A biztonsági alkatrészekhez tartsa meg rendelésével együtt a számlát, a címkéket és a tételnyilvántartásokat.
+Nem. A fénykép megerősíti, hogy mi látható azon a mintán. Nem igazolja a származást, a tételt vagy a szállító azonosságát. A biztonsági alkatrészekhez őrizze meg a számlát, a címkéket és a tételnyilvántartásokat a rendelésével együtt.
 </details>
 
 ## Kapcsolódó források

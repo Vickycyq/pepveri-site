@@ -1,7 +1,7 @@
 ---
-title: "Guangdongi autóalkatrész-központok: Guangzhou, Foshan és Shenzhen"
-description: "Guangzhou, Foshan és Shenzhen három különböző autóalkatrész-piac. Ismerje meg, mit gyártanak az egyes hubok, valódi MOQ-tartományokat, és hogyan szerezhet be elektromos járműveket, elektronikát és módosító alkatrészeket."
-lead: "Guangzhou, Foshan és Shenzhen három különböző autóalkatrész-piac. Ismerje meg, mit gyártanak az egyes hubok, valódi MOQ-tartományokat, és hogyan szerezhet be elektromos járműveket, elektronikát és módosító alkatrészeket."
+title: "Guangdongi autóalkatrész-központok"
+description: "Guangdong autóalkatrész-központjai: Kanton, Foshan és Sencsen – melyik város mire specializálódott, és hogyan válasszon beszállítót?"
+lead: "Guangdong autóalkatrész-központjai: Kanton, Foshan és Sencsen – melyik város mire specializálódott, és hogyan válasszon beszállítót?"
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Kínai autóalkatrészek beszerzésének alapjai"
@@ -44,7 +44,7 @@ Gondolj úgy a három városra, mint három válaszra egy kérdésre.
 - **Foshan azt válaszolja: „Meg tudod építeni az én módszeremen?”** A gyárak egyedi szerszámokat, karbon elrendezést és karosszériakészleteket készítenek.
 - **Shenzhen azt válaszolja: "megfelel a specifikációnak?"** A beszállítók áramkörökkel, akkumulátorokkal, érzékelőkkel és tanúsítványokkal dolgoznak.
 
-Egy mexikói vásárló 400 fényszórót és 60 karbon légterelőt akart. Egy ajánlatkérést küldött Kantonba. A fejlámpa idézete éles volt. A spoiler árajánlat nem volt, mert a kereskedőnek alvállalkozásba kellett adnia. Felosztotta a sorrendet. Két hub, két idézet, egy szállító. A guangdong-i beszerzésnek így kell működnie.
+Egy mexikói vásárló 400 fényszórót és 60 karbon légterelőt akart. Egy ajánlatkérést küldött Kantonba. A fejlámpa árajánlata éles volt. A spoiler árajánlat nem volt, mert a kereskedőnek alvállalkozásba kellett adnia. Felosztotta a sorrendet. Két hub, két árajánlat, egy szállító. A guangdong-i beszerzésnek így kell működnie.
 
 Az országos képért olvassa el [Kínai autóalkatrész-ipari klaszterek áttekintését](https://pepveri.com/hu/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-industrial-clusters/).
 
@@ -71,7 +71,7 @@ A Guangzhou autóalkatrészek beszerzése megfelel a nagykereskedőknek, a flott
 
 Nem felel meg Önnek, ha mélyreható egyedi munkára vagy szigorú mérnöki támogatásra van szüksége. Sok bódé kereskedelmi társaság. Nem övék a penész. Nem módosíthatják a rajzot.
 
-Egy dubai vevőnek 300 vegyes karosszériaelemre volt szüksége egy javítólánchoz. Sétált egy épületben egy reggel, és tizenegy idézetet gyűjtött össze. Három beszállítót választott, és egy konténert szállított. Egy másik vásárló egyedi alumínium tartót szeretett volna új szerszámmal. Inkább Foshanba ment. Ugyanaz a tartomány, a megfelelő város.
+Egy dubai vevőnek 300 vegyes karosszériaelemre volt szüksége egy javítólánchoz. Sétált egy épületben egy reggel, és tizenegy árajánlatot gyűjtött össze. Három beszállítót választott, és egy konténert szállított. Egy másik vásárló egyedi alumínium tartót szeretett volna új szerszámmal. Inkább Foshanba ment. Ugyanaz a tartomány, a megfelelő város.
 
 Még egy dolog a Guangzhou autóalkatrész-kereskedelemmel kapcsolatban. A város évente két vásárt tart a kantoni vásár mellett. Azok a vásárlók, akik erre az időpontra látogatnak, több beszállítóval találkoznak három nap alatt, mint két hét e-mailben. Ha Guangzhou autóalkatrészeket szeretne a legjobb áron, foglalja le utazását a tavaszi vagy őszi időszakra. Írott specifikációt hozzon magával, ne csak termékfotót. Az eladók gyorsabban haladnak, ha valós cikkszámmal tudnak árajánlatot tenni.
 
@@ -85,11 +85,11 @@ Foshan az a hely, ahol Guangdong kreatívvá válik. A város szénszálas motor
 
 A szénszál-gyártásban két folyamat dominál. A különbség az árban és a visszatérési arányban jelenik meg.
 
-| Folyamat | Hogyan készül | Kinézet és súly | Árszint | A legjobb |
+|Folyamat|Hogyan készül|Kinézet és súly|Árszint|Legjobb hozzá|
 |---|---|---|---|---|
-| Prepreg | Hő és nyomás alatt térhálósított szénlemez | Tiszta szövés, következetes, könnyebb | Magas | Prémium márkák, bemutató autók |
-| Nedves fektetés | Száraz szövetre kézzel felhordott gyanta | Jó megjelenés, kicsit nehezebb | Középső | Utcai módosítás, hangerő |
-| Alumínium | Vágott és alakított fémlemez | Más anyagból, strapabíró | Alacsony-közép | Funkcionális alkatrészek, költségfókusz |
+|Prepreg|Hő és nyomás alatt térhálósított szénlemez|Tiszta szövés, következetes, könnyebb|Magas|Prémium márkák, bemutató autók|
+|Nedves rétegzés|Száraz szövetre kézzel felhordott gyanta|Jó megjelenés, kicsit nehezebb|Közepes|Utcai módosítás, hangerő|
+|Alumínium|Vágott és alakított fémlemez|Más anyagból, strapabíró|Alacsony-közép|Funkcionális alkatrészek, költségfókusz|
 
 Egy vevő egyszer összehasonlított két karbon burkolatot. Az egyik ára 180 USD, a másik 420 USD. Mindkettő jól nézett ki a fényképeken. Az olcsó vizes felrakás volt látható hullámokkal az átlátszó kabátban. A vevő eladta egy tuningüzletnek, és panaszt kapott. Kérjen keresztmetszetet a mintáról. Látni fogja a rétegeket és az üregeket.
 
@@ -127,11 +127,11 @@ A [tanúsítási útmutató](https://pepveri.com/hu/resources/sourcing-considera
 
 Használja ezt a táblázatot első szűrőként. Ez egy térkép, nem egy rangsor.
 
-| Kerékagy | Alaptermékek | Tipikus MOQ | Árszint | Legjobb vásárló | Fő erőssége |
+|Központ|Alaptermékek|Jellemző MOQ|Árszint|Legjobb vásárló|Fő erőssége|
 |---|---|---|---|---|---|
-| Guangzhou | Vegyes alkatrészek, világítás, kárpitok, kopó alkatrészek | 50-300 db | Közép-alacsony | Nagykereskedők, e-kereskedelem | Sebesség és készlet |
-| Foshan | Szénszálas, karosszériakészletek, egyedi alkatrészek | 100-1000 db | Középmagas | Tunerek, márkák | Egyedi munka |
-| Shenzhen | EV alkatrészek, érzékelők, akkumulátorok, elektronika | 200-1000 db | Középmagas | EV forgalmazók, OEM | Specifikációk és tanúsítványok |
+|Kanton|Vegyes alkatrészek, világítás, kárpitok, kopó alkatrészek|50-300 db|Közép-alacsony|Nagykereskedők, e-kereskedelem|Sebesség és készlet|
+|Foshan|Szénszálas, karosszériakészletek, egyedi alkatrészek|100-1000 db|Középmagas|Tunerek, márkák|Egyedi munka|
+|Sencsen|EV alkatrészek, érzékelők, akkumulátorok, elektronika|200-1000 db|Középmagas|EV forgalmazók, OEM|Specifikációk és tanúsítványok|
 
 ### Termék, MOQ, ár és vevő típusa szerint
 
@@ -148,12 +148,12 @@ Gyakori hiba, hogy városon keresztül hajszolják az árat. Egy Shenzhen érzé
 
 A fenti táblázat a folyamatokat mutatta be. Így válassz köztük.
 
-| A célod | Csákány | Miért |
+|A célod|Válasszon|Miért|
 |---|---|---|
-| Prémium márka imázs | Prepreg szén | Állandó szövés, kisebb súly |
-| Utcai építés, közepes költségvetés | Nedves fektetés | Jó befejezés fél áron |
-| Költség-első funkcionális rész | Alumínium | Olcsóbb, könnyebben javítható |
-| Mutasd az autót, nincs költségvetési korlát | Prepreg plusz egyedi szerszámok | A legjobb illeszkedés és kivitel |
+|Prémium márka imázs|Prepreg szén|Állandó szövés, kisebb súly|
+|Utcai építés, közepes költségvetés|Nedves rétegzés|Jó befejezés fél áron|
+|Költség-első funkcionális rész|Alumínium|Olcsóbb, könnyebben javítható|
+|Mutasd az autót, nincs költségvetési korlát|Prepreg plusz egyedi szerszámok|A legjobb illeszkedés és kivitel|
 
 ## Hogyan szerezzen forrást mindhárom guangdongi autóalkatrész-központból
 

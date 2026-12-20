@@ -1,7 +1,7 @@
 ---
-title: "Autóalkatrész-kiállítások és ajánlások: Hogyan szerezzünk be ellenőrzött beszállítókat Kínában"
-description: "Használja a kiállítói címtárat ingyenes előzetes képernyőként, rögzítse a megfelelő mezőket minden standon, és 48 órán belül ellenőrizzen minden leadet – ez a vevői útmutató a kiállításokhoz és ajánlásokhoz."
-lead: "Használja a kiállítói címtárat ingyenes előzetes képernyőként, rögzítse a megfelelő mezőket minden standon, és 48 órán belül ellenőrizzen minden leadet – ez a vevői útmutató a kiállításokhoz és ajánlásokhoz."
+title: "Autóalkatrész-kiállítások és ajánlások Kínában"
+description: "Kínai autóalkatrész-kiállítások és ajánlások: melyik rendezvény érdemes, és hogyan ellenőrizze a szerzett beszállítói kapcsolatokat?"
+lead: "Kínai autóalkatrész-kiállítások és ajánlások: melyik rendezvény érdemes, és hogyan ellenőrizze a szerzett beszállítói kapcsolatokat?"
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Kínai autóalkatrészek beszerzésének alapjai"
@@ -19,7 +19,7 @@ faqs:
   - q: "Hogyan igazolhatok be egy beszállítót, akivel egy kiállításon találkoztam?"
     a: "24–48 órán belül szerezze be a pontos kínai hivatalos nevet és a 18 számjegyű USCC-t, ellenőrizze a gsxt.gov.cn oldalon az aktív állapot és a gyártási hatókör tekintetében, ellenőrizze a bírósági és tisztességtelen adósok nyilvántartását, és ellenőrizze, hogy a proforma számlán szereplő kedvezményezett megegyezik-e az engedéllyel rendelkező szervezettel. Soha ne utaljon be letétet személyes számlára."
   - q: "– Egy nagy fülke azt jelenti, hogy a beszállító valódi gyár?"
-    a: "Nem. Egy standon látható, hogy a kiállító fizetett a helyért és a szállított árukért, ami hasznos olcsó szűrő, nem pedig a tulajdonjog igazolása. Kérdezd meg, hol van a gyár, kérj élő műhelyvideót és friss fuvarleveleket. Valódi gyártó üdvözli a bemutató utáni gyárlátogatást; egy kereskedelmi közvetítő kiáll."
+    a: "Nem. Egy standon látható, hogy a kiállító fizetett a helyért és a szállított árukért, ami hasznos olcsó szűrő, nem pedig a tulajdonjog igazolása. Kérdezze meg, hol van a gyár, kérj élő műhelyvideót és friss fuvarleveleket. Valódi gyártó üdvözli a bemutató utáni gyárlátogatást; egy kereskedelmi közvetítő kiáll."
   - q: "Megbízhatóak az ajánlások a beszállítók megtalálásához?"
     a: "Gyakran ők a legjobb leadek. Egy olyan ajánlása, aki már három megrendelést adott le egy szállítónál, felülmúlja a platform jelvényét. De tegyél fel egy konkrét kérdést – alkatrészkategóriát, MOQ-t és célpiacot –, ne \"tudsz-e jó beszállítót.\" És ugyanazon az ellenőrzőlistán keresztül ellenőrizze az ajánlást."
   - q: "– Találhatok egy versenytárs beszállítóját?"
@@ -46,7 +46,7 @@ Használd így.
 
 - Töltse le a hivatalos címtárat, és szűrjön termékkategória és ország szerint.
 - Minden egyező cégnek ugyanazt a technikai kérdést küldje el, amelyet egy platformon feltenne.
-- Kérdezd meg, melyik kiállításokon vesznek részt, és kérdezd meg a standszámukat.
+- Kérdezze meg, melyik kiállításokon vesznek részt, és kérdezd meg a standszámukat.
 - Ellenőrizze a választ a nyilvános könyvtárban. Egy szállító, aki azonnal megnevezi a csarnokot és a standot, könnyen ellenőrizhető. A homályos válaszból kérdés lesz, nem következtetés.
 
 Az Automechanika Shanghai Ázsia legmélyebb autóalkatrész-bemutatója. A 2025-ös kiadás november 26. és 29. között zajlott a sanghaji Nemzeti Kiállítási és Kongresszusi Központ mind a 15 termében – 383 000 négyzetméteren és 7 465 kiállítóval 44 országból. A 2026-os bemutató december 2-tól 5-ig tart, mintegy 46 000 négyzetméteren az új energiák és a csatlakozási lehetőségek számára. A kantoni vásár évente kétszer kerül megrendezésre, a járműalkatrészekkel az első fázisban. Könyvtára szélesebb és sekélyebb, de még mindig ingyenes. Az olyan speciális bemutatók, mint a Ruian Auto Parts Expo, egyszerre egy klaszter elé állítanak.
@@ -72,14 +72,14 @@ Az utazás előtt készítsen egy rövid beszerzési csomagot. Adja meg a pontos
 
 Negyven fülke után minden ugyanúgy néz ki. Írja rá a névjegykártyára a felvétel pillanatában – a standszámot és a benyomást. Ezután helyezzen be minden szállítót egy táblázatba, ugyanazokkal az oszlopokkal.
 
-| Кампо-цум-Ауфцайхнен | Хорошо, что это такое |
+|Rögzítendő adat|Miért számít|
 |---|---|
-| Зденце продукт | Unterscheidet später ähnlich aussehende Teile |
-| Карта контактов | Brauchen die Person, die Bestellung abwickelt, nicht den Standbegrüßer |
-| Preis an eine Menge gebunden | Цена недоступна, цена недоступна |
-| Mindestbestellmenge | Entscheidet, ob der Lieferant zu Ihrer ersten Bestellung past |
-| Темпи превести | Revela se eles mantêm estoque ou fazem schluchzen encomenda |
-| Твой командо | Fabrik oder Handel, schnell oder schnell, warten Sie, before Sie es beuchen oder nicht |
+|Termékfoto|Később megkülönbözteti a hasonló megjelenésű részeket|
+|Megnevezett kapcsolattartó kártyája|A rendelést intéző személy kell, nem a standon üdvözlő|
+|Az ár mennyiséghez kötött|Az ár mennyiség nélkül nem árajánlat|
+|MOQ|Eldönti, hogy a szállító megfelel-e az első megrendelésének|
+|Átfutási idő|Kiderül, hogy raktáron vannak-e vagy rendelésre készülnek|
+|Az Ön benyomása|Gyári vagy kereskedő, gyors vagy lassú, érdemes meglátogatni vagy sem|
 
 Törekedjen arra, hogy részenként három hiteles jelölt legyen. Küldjön el mindegyiknek egy mintakérést és egy hivatalos ajánlatkérést. Figyeld meg, ki válaszol először. Az a beszállító, aki lassú a rendelés előtt, ritkán válik gyors utána. A legjobb jelölt gyakran az, aki valódi, tételes árajánlatot küld, mielőtt bárki üldözné.
 
@@ -102,7 +102,7 @@ Egy vevő egyszer kapott egy csiszolt katalógust, egy folyékonyan beszélő an
 
 A stand mérete a költségvetést méri, nem a termelést. Egy kereskedelmi vállalat megvásárolhat egy kiváló helyet, és folyékony személyzetet vehet fel. A teszt az, ami a bemutató után történik.
 
-Kérdezd meg, hol található a gyár fizikailag. Kérjen élő videót a workshopról, a saját részével. Kérjen friss fuvarleveleket. Az eredeti alkatrészgyártók általában örömmel fogadják a bemutató utáni üzemlátogatást, különösen a Jangce folyó deltájában, ahol sokan rövid vonatútra ülnek Sanghajtól. A tiszta közvetítő elakad, titoktartásra hivatkozik, vagy másik találkozót ajánl a következő évre.
+Kérdezze meg, hol található a gyár fizikailag. Kérjen élő videót a workshopról, a saját részével. Kérjen friss fuvarleveleket. Az eredeti alkatrészgyártók általában örömmel fogadják a bemutató utáni üzemlátogatást, különösen a Jangce folyó deltájában, ahol sokan rövid vonatútra ülnek Sanghajtól. A tiszta közvetítő elakad, titoktartásra hivatkozik, vagy másik találkozót ajánl a következő évre.
 
 Ha a megrendelés elég nagy, vegyen fel egy független auditort, például az SGS-t, a Bureau Veritas-t vagy az Intertek-et, hogy ellenőrizze a kapacitást, a berendezéseket és a minőségi rendszereket. Hasonlítsa össze az audit költségét a rendelés értékével, ne a nullával. [Beszállítói átvilágítási útmutatónk](https://pepveri.com/hu/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/find-reliable-auto-parts-suppliers/) részletesebben ismerteti a dokumentumok ellenőrzését.
 
@@ -122,7 +122,7 @@ Kezelje az ajánlást meleg bevezetésként, ne kész döntésként. Futtassa le
 
 Itt van egy hidegebb, de erőteljes ólomforrás. Az Egyesült Államokban az import nyilvántartások nyilvánosak. Az olyan szolgáltatások, mint az ImportGenius, a Panjiva és az ImportYeti megmutatják, melyik tengerentúli gyárat szállítják egy adott márkához. Ha megcsodálja egy versenytárs termékét, gyakran megtalálhatja mögötte a gyárat – vagy a szomszédos gyárat, amely ugyanilyen képességekkel rendelkezik.
 
-Az Egyesült Királyság és az EU nem ugyanazt a szállítmányszintű adatokat tesz közzé, így ez a módszer leginkább az amerikai piacot kiszolgáló vásárlókat szolgálja ki. Használja az eredményt szűkített lista bejegyzésként. Ezután ellenőrizze a gyárat ugyanazon az ellenőrző listán keresztül, mint mindenki más. A versenytársat szállító vállalat a képesség jele, nem pedig a veled való együttműködési hajlandóság.
+Az Egyesült Királyság és az EU nem ugyanazt a szállítmányszintű adatokat tesz közzé, így ez a módszer leginkább az amerikai piacot kiszolgáló vásárlókat szolgálja ki. Használja az eredményt szűkített lista bejegyzésként. Ezután ellenőrizze a gyárat ugyanazon az ellenőrző listán keresztül, mint mindenki más. A versenytársat szállító vállalat a képesség jele, nem pedig a az Önnel való együttműködési hajlandóság.
 
 ## Piros zászlók a bemutató emeleten
 
@@ -156,7 +156,7 @@ A szakkiállítások és ajánlások jobb kiindulási pontokat kínálnak, mint 
 <details>
 <summary>Válasz</summary>
 
-Igen, egy ellenőrzött szűkített lista gyors összeállításához. Az Automechanika Shanghai 2025 7465 kiállítót vonzott 44 országból 383 000 négyzetméteren. Egy helyen megtekintheti a fizikai mintákat, megítélheti a műszaki mélységet, és több beszállítóval is találkozhat. Menjen a kiválasztott listával, ne csak útlevéllel.
+Igen, az ellenőrzött szűkített lista gyors elkészítéséhez. Az Automechanika Shanghai 2025 7465 kiállítót vonzott 44 országból 383 000 négyzetméteren. Megnézheti a fizikai mintákat, megítélheti a műszaki mélységet, és több beszállítóval találkozhat egy helyen. Ne csak útlevéllel, hanem rövid listával is.
 </details>
 
 **2. Használhatok egy kiállítási címjegyzéket részvétel nélkül?**
@@ -164,7 +164,7 @@ Igen, egy ellenőrzött szűkített lista gyors összeállításához. Az Autome
 <details>
 <summary>Válasz</summary>
 
-Igen. A kiállítók listája nyilvános. Töltse le a címtárat, szűrjön kategória és ország szerint, majd e-mailben küldje el a megfelelő cégeknek ugyanazt a technikai kérdést, amelyet egy platformon feltenne. Kérdezd meg, mely előadásokon vesznek részt, és a standszámukat. Ellenőrizheti a választ a hivatalos telefonkönyvben – a homályos válasz jelzés.
+Igen. A kiállítói listák nyilvánosak. Töltse le a címtárat, szűrje kategóriák és országok szerint, majd küldje el e-mailben az egyező cégeknek ugyanazt a technikai kérdést, amelyet egy platformon feltenne. Kérdezze meg, melyik kiállításon vesznek részt, és kérdezze meg a standszámukat. A választ a hivatalos címtárban ellenőrizheti – a homályos válasz jelzés.
 </details>
 
 **3. – Mit vegyek fel minden standnál?**
@@ -172,7 +172,7 @@ Igen. A kiállítók listája nyilvános. Töltse le a címtárat, szűrjön kat
 <details>
 <summary>Válasz</summary>
 
-Rögzítsen hat mezőt: termékfotó, annak a személynek a névjegykártyája, akivel ténylegesen foglalkozni fog, mennyiséghez kötött ár, MOQ, átfutási idő és benyomása – gyári vagy kereskedő, gyors vagy lassú. Negyven fülke után minden ugyanúgy néz ki. A megosztott táblázat őszintén tartja az összehasonlítást.
+Rögzítsen hat mezőt: termékfotó, annak a személynek a névjegykártyája, akivel ténylegesen foglalkozni fog, mennyiséghez kötött ár, MOQ, átfutási idő és benyomása – gyári vagy kereskedő, gyors vagy lassú. Negyven stand után minden ugyanúgy néz ki. Egy közös táblázat őszintén tartja az összehasonlítást.
 </details>
 
 **4. Hogyan igazolhatok be egy beszállítót, akivel egy kiállításon találkoztam?**
@@ -180,7 +180,7 @@ Rögzítsen hat mezőt: termékfotó, annak a személynek a névjegykártyája, 
 <details>
 <summary>Válasz</summary>
 
-24–48 órán belül szerezze be a pontos kínai hivatalos nevet és a 18 számjegyű USCC-t, ellenőrizze a gsxt.gov.cn oldalon az aktív állapot és a gyártási hatókör tekintetében, szűrje le a bírósági és tisztességtelen adós nyilvántartásait, és ellenőrizze, hogy a kedvezményezett a proforma számlán megegyezik-e az engedéllyel rendelkező entitással. Soha ne utaljon be betétet személyes számlára.
+24–48 órán belül szerezze be a pontos kínai hivatalos nevet és a 18 számjegyű USCC-t, ellenőrizze a gsxt.gov.cn oldalon az aktív állapot és a gyártási hatókör tekintetében, ellenőrizze a bírósági és tisztességtelen adósok nyilvántartását, és ellenőrizze, hogy a proforma számlán szereplő kedvezményezett megegyezik-e az engedéllyel rendelkező szervezettel. Soha ne utaljon be letétet személyes számlára.
 </details>
 
 **5. – Egy nagy fülke azt jelenti, hogy a beszállító valódi gyár?**
@@ -188,7 +188,7 @@ Rögzítsen hat mezőt: termékfotó, annak a személynek a névjegykártyája, 
 <details>
 <summary>Válasz</summary>
 
-Nem. Egy standon látható, hogy a kiállító fizetett a helyért és a szállított árukért, ami hasznos olcsó szűrő, nem pedig a tulajdonjog igazolása. Kérdezze meg, hol van a gyár, kérjen élő műhelyvideót és friss fuvarleveleket. Egy valódi gyártó üdvözli a bemutató utáni gyárlátogatást; egy kereskedelmi közvetítő standokon áll.
+Nem. Egy standon látható, hogy a kiállító fizetett a helyért és a szállított árukért, ami hasznos olcsó szűrő, nem pedig a tulajdonjog igazolása. Kérdezze meg, hol van a gyár, kérj élő műhelyvideót és friss fuvarleveleket. Valódi gyártó üdvözli a bemutató utáni gyárlátogatást; egy kereskedelmi közvetítő kiáll.
 </details>
 
 **6. Megbízhatóak az ajánlások a beszállítók megtalálásához?**
@@ -196,7 +196,7 @@ Nem. Egy standon látható, hogy a kiállító fizetett a helyért és a száll�
 <details>
 <summary>Válasz</summary>
 
-Gyakran ők a legjobb vezetők. Egy olyan ajánlása, aki már három rendelést adott le egy szállítónál, felülmúlja a platform jelvényét. De tegyél fel egy konkrét kérdést – egy alkatrészkategóriát, egy MOQ-t és egy célpiacot –, ne „tudsz-e jó beszállítót”. És ellenőrizze az ajánlást ugyanazon az ellenőrző listán keresztül.
+Gyakran ők a legjobb leadek. Egy olyan ajánlása, aki már három megrendelést adott le egy szállítónál, felülmúlja a platform jelvényét. De tegyél fel egy konkrét kérdést – alkatrészkategóriát, MOQ-t és célpiacot –, ne "tudsz-e jó beszállítót." És ugyanazon az ellenőrzőlistán keresztül ellenőrizze az ajánlást.
 </details>
 
 **7. – Találhatok egy versenytárs beszállítóját?**
@@ -204,7 +204,7 @@ Gyakran ők a legjobb vezetők. Egy olyan ajánlása, aki már három rendelést
 <details>
 <summary>Válasz</summary>
 
-Az Egyesült Államokban az import nyilvántartások nyilvánosak. Az olyan szolgáltatások, mint az ImportGenius, a Panjiva és az ImportYeti megmutatják, melyik tengerentúli gyár szállít egy márkát. Az Egyesült Királyság és az EU nem teszi közzé ugyanazokat a szállítmányszintű adatokat. Használja rövid lista összeállításához, majd önállóan ellenőrizze.
+Az Egyesült Államokban az importnyilvántartások nyilvánosak. Az olyan szolgáltatások, mint az ImportGenius, a Panjiva és az ImportYeti, megmutatják, melyik tengerentúli gyár szállít egy márkát. Az Egyesült Királyság és az EU nem tesz közzé ugyanazokat a szállítmányszintű adatokat. Használja ezeket a szűkített lista összeállításához, majd önállóan ellenőrizze.
 </details>
 
 **8. – Adjak le rendelést a kiállításon?**
@@ -212,7 +212,7 @@ Az Egyesült Államokban az import nyilvántartások nyilvánosak. Az olyan szol
 <details>
 <summary>Válasz</summary>
 
-Általában nem. Gyűjts árajánlatokat és mintákat, kapj írásos választ a kérdésedre, majd hasonlítsd össze, mielőtt elköteleznéd magad. Az a szállító, aki lassan válaszol a megrendelés előtt, ritkán gyorsít a megrendelés után. Szállítsa haza a mintákat futárral, és a próbarendelés előtt értékelje azokat a specifikációi alapján.
+Általában nem. Gyűjtse össze az árajánlatokat és mintákat, kapjon írásos választ a kérdéseire, majd hasonlítsa össze, mielőtt elkötelezi magát. Az a beszállító, aki lassan válaszol a megrendelés előtt, ritkán gyorsul fel. A mintákat futárral szállítja haza, és a próbarendelés előtt értékelje azokat a specifikációi alapján.
 </details>
 
 ## Kapcsolódó források

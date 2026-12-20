@@ -1,7 +1,7 @@
 ---
-title: "HS osztályozás, vám- és rejtett költségek a szénszálas kompozit autóalkatrészek esetében"
-description: "Melyik HS kód illik a szénszálas autóalkatrészekhez, a 6815 vagy a 8708? Hasonlítsa össze a vámtételeket, a 301. szakasz szerinti költségeket és az összetett import rejtett költségeit."
-lead: "Melyik HS kód illik a szénszálas autóalkatrészekhez, a 6815 vagy a 8708? Hasonlítsa össze a vámtételeket, a 301. szakasz szerinti költségeket és az összetett import rejtett költségeit."
+title: "HS-kód szénszálas autóalkatrészekhez"
+description: "Melyik HS-kód illik a szénszálas autóalkatrészekhez: 6815 vagy 8708? Vám, rejtett költségek és dokumentumok EU és USA importhoz."
+lead: "Melyik HS-kód illik a szénszálas autóalkatrészekhez: 6815 vagy 8708? Vám, rejtett költségek és dokumentumok EU és USA importhoz."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Beszerzési szempontok"
@@ -53,12 +53,12 @@ Az Incoterms dönti el, hogy ki fizeti az egyes szállítási költségeket. A l
 
 Az Egyesült Államok harmonizált tarifatáblázata elválasztja a szénszálas anyagokat a járműalkatrészektől. Itt van a két cím összehasonlítása.
 
-| Титул | Кобертура | Цифровый НМФ z EE.UU. | Артиколи типичи дель карбоне |
+|Címsor|Lefedettség|USA MFN vámtétel|Jellemző szénszálas termékek|
 |---|---|---|---|
-| 6815.11 | Фибра ди карбон | Безплатное | Фибра Круа, Эстопа |
-| 6815.12 | Тетти из волокон карбона. | Безплатное | Тело tejida, тело vorimprägniert |
-| 6815.13 | Outras-Faserhersteller Carbon. | Безплатное | Peças muffadas, vigas esttruturais. |
-| 8708 | Пецци и аксессуары для поездок и путешествий. | 2,5% | Pára-choques, Painéis de Carroceria, besondere Componenten |
+|6815.11|Szénszálak|Mentés|Nyersrost, kóc|
+|6815.12|Szövetek szénszálból|Mentés|Szövött szövet, prepreg szövet|
+|6815.13|Egyéb szénszálas áruk|Mentés|Öntött alkatrészek, szerkezeti gerendák|
+|8708|Gépjárművek alkatrészei és tartozékai|2.5%|Lökhárítók, karosszériaelemek, dedikált alkatrészek|
 
 A 6815 vtsz. alá kifejezetten tartoznak a szénszálak és a szénszálból készült, nem elektromos felhasználásra szánt áruk. A vámadatbázisok az ott bejelentett áruk közé sorolják a szénszálból öntött lökhárítókat, kerékpárvázakat és hőpajzsokat. Ez vonzó termékcsaládot kínál egy kompozit importőr számára.
 
@@ -79,13 +79,13 @@ Sorrendben dolgozza át a döntést. Kezdje az áru objektív állapotával, aho
 - Miből készült, és hogyan épül fel?
 - A bizonyítékok alátámasztják a bejelenteni kívánt címsort?
 
-| Увага | Понтос АБС. 6815 | Понти на 8708 |
+|Bizonyíték|6815-re mutat|8708-ra mutat|
 |---|---|---|
-| Absicht des Designs | Leistung der Lampe aus Carbonogenerischem. | Проект для модели с названием |
-| Документация | Соло для данных из своих материалов | Монтажное пианино и месса плаку иль перкорсо дель вейколо. |
-| Форма | Ролло, Тела, Тубо, Вига. | Парачоки, Пайнел луб Спойлер |
-| Порувняние | Hersteller lub Händler | Специальные элементы Fahrzeugs vagy Alt-Tunings |
-| Описание отворова вентиляционного | Vente de matériel et de tamanho. | Verkauf durch Marke, Modell und Jahr. |
+|Tervezési szándék|Általános szénprofil vagy lemez|Megnevezett modellhez szerszámozva|
+|Dokumentáció|Csak anyag adatlap|Szerelési rajz és jármű alkalmazása|
+|Űrlap|Tekercs, szövet, cső, gerenda|Kész lökhárító, panel vagy légterelő|
+|Vevő|Gyártó vagy forgalmazó|Járműtulajdonos vagy tuningüzlet|
+|Eladás leírása|Anyag és méret szerint eladó|Márka, modell és évszám szerint eladó|
 
 Egyetlen sor sem dönti el az ügyet. A bizonyítékok súlya igen. A jobb oldali négysoros rész erős járműalkatrész. A bal oldalon négyes rész egy karbon cikk.
 
@@ -101,16 +101,16 @@ Ez a cikk keretet ad, nem jogi következtetést. Csak ügynök vagy vámhatósá
 
 ## A 2026-ban ténylegesen fizetett vámtételek
 
-Az alapkamat csak az első sor. 2025 óta a további intézkedések jelentősen megváltoztatták a teljes összeget. Ezek a számok tervezési referenciák, nem idézetek. Az árfolyamok értesítésenként változnak, és az Ön tízjegyű kódja szabályozza az eredményt. A szénszálas autóalkatrészek HS-kódja határozza meg, hogy e sorok közül melyik érvényes, ezért a költségek modellezése előtt rendezze a besorolást.
+Az alapkamat csak az első sor. 2025 óta a további intézkedések jelentősen megváltoztatták a teljes összeget. Ezek a számok tervezési referenciák, nem árajánlatok. Az árfolyamok értesítésenként változnak, és az Ön tízjegyű kódja szabályozza az eredményt. A szénszálas autóalkatrészek HS-kódja határozza meg, hogy e sorok közül melyik érvényes, ezért a költségek modellezése előtt rendezze a besorolást.
 
-| Каргар | Опирач | Рысунек плану | Bitte bewerben Sie sich a |
+|Töltés|Alap|Tervezési ábra|Vonatkozik rá|
 |---|---|---|---|
-| Право NMF, 6815 | Общая ценность | Безплатное | Artigos de Carbone Fibre, EE. УУ. |
-| Деречо НМФ, 8708 | Общая ценность | 2,5% | Автомобильные транспортные средства, EE. УУ. |
-| Ładowarka do pracy w Forzoso | Общая ценность | 10% vagy 12,5% | Плюс де печатные издания в июле 2026 г. |
-| Абшнитт 301 де Китай | Общая ценность | Zweite Sekunde vagy Untertitel wechseln | Продукты Ursprüngliche Chinasische |
-| Импот-де-л'ЮЭ, 8708 | Тапферкейт cif | Альредедор свершился 2,7% промедио | Информация о UE |
-| IVA по импорту из ЕС | CIF битте безпосреднио | 17-27% по номиналу | Информация о UE |
+|MFN vám, 6815|Bejelentett érték|Mentés|Szénszálas cikkek, USA|
+|MFN vám, 8708|Bejelentett érték|2.5%|Gépjárműalkatrészek, USA|
+|Kényszermunka pótdíj|Bejelentett érték|10% vagy 12,5%|Sok származási ország 2026 júliusa óta|
+|Kína 301. szakasz|Bejelentett érték|Alfejezetenként változó|Kínai eredetű áruk|
+|EU vám, 8708|CIF érték|Átlagosan körülbelül2,7%.|EU importok|
+|EU import ÁFA|CIF plusz vám|tagországonként 17–27%.|EU importok|
 
 Az Egyesült Államokban 2026. július 24-én 10%-os pótdíj váltotta fel a korábbi, 122. szakasz szerinti intézkedést. Egyes származású országok, köztük Kína, a 12,5%-os szintbe tartoznak. A kínai eredetű árukra a 301. szakasz szerinti vámot is fel lehet rakni. A 6815-ös verzióban egy közzétett tervezési példa körülbelül 1250 USD felárat mutat egy 10 000 USD-s küldemény után a Kínára jellemző kiegészítő vám előtt.
 
@@ -186,64 +186,55 @@ Most adja hozzá a többi sort. A fuvarozás, a biztosítás, az MPF, a HMF, a k
 <details>
 <summary><strong>1. Milyen HS kódot használnak a szénszálas autóalkatrészekhez?</strong></summary>
 
-Általában két címsor érvényes. A nem elektromos felhasználásra szánt szénszálas cikkek a 6815.11–6815.13 alá tartoznak. A kifejezetten gépjárművekhez tervezett alkatrészek a 8708 alá eshetnek. A megfelelő kód az alkatrész funkciójától és felépítésétől függ, nem csak az anyagától.
-
+Általában két vámtarifaszám érvényes. A nem elektromos felhasználásra szánt szénszálas cikkek a 6815.11-6815.13 alá tartoznak. A kifejezetten gépjárművekhez tervezett alkatrészek a 8708 alá eshetnek. A megfelelő kód az alkatrész funkciójától és felépítésétől függ, nem csak az anyagától.
 </details>
 
 <details>
 <summary><strong>2. Vámmentes a szénszál az Egyesült Államokba?</strong></summary>
 
-A 6815,11 alatti MFN-kulcs ingyenes, a 8708 pedig 2,5%-ot hordoz. A Kínából származó árukra azonban a 301. szakasz szerinti további vámok vonatkozhatnak, és 2026 júliusa óta sok származásra 10%-os vagy 12,5%-os felárat alkalmaztak. Mielőtt árat döntene, ellenőrizze az aktuális számot.
-
+A 6815,11 alatti MFN-kulcs ingyenes, a 8708-as esetében pedig 2,5%. A Kínából származó termékekre azonban a 301. szakasz szerinti további vámok is vonatkozhatnak, és 2026 júliusa óta sok származásra 10%-os vagy 12,5%-os felárat alkalmaztak. Az ár megállapítása előtt ellenőrizze az aktuális számot.
 </details>
 
 <details>
 <summary><strong>3. A szénszálas légterelőt 6815 vagy 8708 alá soroljam?</strong></summary>
 
-Ez attól függ, hogy az alkatrészt kifejezetten egy adott járműcsaládhoz tervezték-e. Egy modell-specifikus karosszériaelem gyakran tartozik a 8708-ba; egy általános széncikk a 6815-ben maradhat. Ha kétségei vannak, kérjen kötelező érvényű ítéletet.
-
+Attól függ, hogy az alkatrészt kifejezetten egy adott járműsorozathoz tervezték-e. A modell-specifikus karosszériaelemek gyakran a 8708-as kategóriába tartoznak; az általános karbon cikk a 6815-ös kategóriába tartozik. Kétség esetén kérjen kötelező érvényű ítéletet.
 </details>
 
 <details>
 <summary><strong>4. Mi a szénszálas alkatrészek adóalapja az EU-ban?</strong></summary>
 
-Az EU CIF-értéket használ, amely magában foglalja az árukat, a fuvarozást és a biztosítást. A HS 8708 alkatrészek átlagosan körülbelül 2,7%-os vámot, és 17-27%-os import ÁFA-t számítanak fel a kifizetett értékre. Az ÁFA általában visszaigényelhető a bejegyzett vállalkozásoknál.
-
+Az EU CIF-értéket használ, amely magában foglalja az árukat, a fuvarozást és a biztosítást. A HS 8708-as alkatrészek átlagosan körülbelül 2,7%-os vámot vetnek ki, az illetékfizetési értékre pedig 17-27%-os import ÁFA kerül felszámításra. Az áfa általában visszaigényelhető a bejegyzett vállalkozásoknál.
 </details>
 
 <details>
 <summary><strong>5. Miért utasította el a vámhatóság a szénszálas besorolásomat?</strong></summary>
 
-A gyakori okok közé tartozik az anyagrészletek hiánya, egy dedikált járműalkatrész általános széncikkként való leírása, vagy a széntartalom és a specifikus modulus elhagyása. Az olyan nyilatkozatelemeknek, mint az összetétel és a használat, támogatniuk kell a kódot.
-
+A gyakori okok közé tartozik az anyagrészletek hiánya, egy dedikált járműalkatrész általános széncikkként való leírása, vagy a széntartalom és a specifikus modulus elhagyása. Az olyan nyilatkozatelemeknek, mint az összetétel és a felhasználás, alá kell támasztani a kódot.
 </details>
 
 <details>
 <summary><strong>6. A 301. szakasz vonatkozik a Kínából származó szénszálas alkatrészekre?</strong></summary>
 
-Lehet. A 6815 és 8708 alá tartozó kínai eredetű árukra a 301. szakasz szerinti további vám vonatkozik. A pontos árfolyam az alcímtől és az aktuális közleményektől függ, ezért inkább egyeztessen egy brókerrel, ne pedig feltételezze, hogy az anyagkód elkerüli.
-
+Lehet. A 6815 és a 8708 alatti kínai eredetű árukra a 301. szakasz szerinti további vám vonatkozik. A pontos mérték az alszámtól és az aktuális közleményektől függ, ezért inkább egyeztessen egy brókerrel, és ne feltételezze, hogy az anyagkód elkerüli.
 </details>
 
 <details>
 <summary><strong>7. Milyen dokumentumok támogatják az összetett alkatrészek besorolását?</strong></summary>
 
-Kereskedelmi számla az anyagokkal és felhasználással, csomagolási lista, fuvarlevél, származási bizonyítvány, anyagbizonyítványok, amelyek megnevezik a szálat és a gyantát, és adott esetben a jóváhagyott rajz vagy eltérési jelentés.
-
+Kereskedelmi számla az anyagokkal és a felhasználással, a csomagolási lista, a fuvarlevél, a származási bizonyítvány, a szálat és a gyantát megnevező anyagtanúsítványok, és adott esetben a jóváhagyott rajz vagy eltérési jelentés.
 </details>
 
 <details>
 <summary><strong>8. Használhatok kötelező érvényű határozatot a kockázat csökkentésére?</strong></summary>
 
-Igen. A kötelező érvényű tarifális felvilágosítási határozat írásos vámpozíciót ad egy meghatározott termékre vonatkozóan. Időbe telik, de olcsóbb, mint minden küldemény ismételt átminősítése és büntetés.
-
+Igen. A kötelező érvényű tarifális felvilágosítási határozat egy meghatározott termékre vonatkozóan írásos vámpozíciót ad. Ez időbe telik, de olcsóbb, mint minden szállítmánynál ismételt átsorolás és büntetés.
 </details>
 
 <details>
 <summary><strong>9. Hogyan kerülhetem el a meglepő költségeket szénszálas rendelés esetén?</strong></summary>
 
-Árajánlattétel előtt osztályozza, modellezze az összes halmozott feladatot, erősítse meg a piac illetékalapját, és adjon hozzá egy készenléti sort. Leszállási költség útmutatónk bemutatja, hogyan kell elkészíteni a teljes lapot.
-
+Osztályozzon, mielőtt árajánlatot adna, modellezze az összes halmozott feladatot, erősítse meg a piac szolgálati alapját, és adjon hozzá egy készenléti sort. Leszállási költség-útmutatónk megmutatja, hogyan kell összeállítani a teljes lapot.
 </details>
 
 ## Kapcsolódó források

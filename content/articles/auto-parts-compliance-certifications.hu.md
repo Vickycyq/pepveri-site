@@ -1,7 +1,7 @@
 ---
-title: "Autóalkatrészek megfelelőségi útmutató: IATF 16949, ECE, CCC és importszabályok"
-description: "Vevői útmutató az autóalkatrészek megfelelőségéhez: IATF 16949, ISO 9001, ECE R90, E-mark, CCC és DOT. Ismerje meg, melyik tanúsítvány melyik piachoz illik."
-lead: "Vevői útmutató az autóalkatrészek megfelelőségéhez: IATF 16949, ISO 9001, ECE R90, E-mark, CCC és DOT. Ismerje meg, melyik tanúsítvány melyik piachoz illik."
+title: "Autóalkatrész-tanúsítványok: IATF, ECE, CCC"
+description: "Autóalkatrész-tanúsítványok és ECE jóváhagyás Kínából: IATF 16949, ECE R90 és CCC – milyen dokumentumot kérjen a beszállítótól?"
+lead: "Autóalkatrész-tanúsítványok és ECE jóváhagyás Kínából: IATF 16949, ECE R90 és CCC – milyen dokumentumot kérjen a beszállítótól?"
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Beszerzési szempontok"
@@ -23,9 +23,9 @@ faqs:
   - q: "Mi a különbség az ECE R90 és az E-jel között?"
     a: "Az R90 a fékek súrlódó részeire vonatkozik. Az ENSZ előírása szerinti E-jelölés más kategóriákra is vonatkozik, mint például a világításra. Az előírás száma számít; az egyik kategória jelölése nem kerül át a másikra."
   - q: "Mi változott a CCC-tanúsítvánnyal 2026-ban?"
-    a: "A SAMR 57. számú közleménye hét autóalkatrész-kategóriát helyezett át az önbevallásból a harmadik fél általi tanúsításba. A pályázatokat 2026. július 1-jén nyitották meg, az átalakítás 2026. december 31-ig esedékes, a tanúsítvány és a jelölés 2027. január 1-jén válik kötelezővé."
+    a: "A SAMR 57. számú közleménye hét autóalkatrész-kategóriát helyezett át az önbevallásból a harmadik fél általi tanúsításba. A kérelmeket 2026. július 1-jétől fogadták, az átalakítás 2026. december 31-ig esedékes, a tanúsítvány és a jelölés 2027. január 1-jén válik kötelezővé."
   - q: "– Szükséges az autóalkatrészeknek DOT-jóváhagyás az Egyesült Államokban?"
-    a: "Az USA általában a gyártó öntanúsítását alkalmazza az FMVSS ellen, nem pedig egy típus-jóváhagyási rendszert. Az E-jelölésű alkatrész nem felel meg automatikusan az Egyesült Államokban. Kérdezd meg, hogy a szállító milyen szabvány szerint tanúsít."
+    a: "Az USA általában a gyártó öntanúsítását alkalmazza az FMVSS ellen, nem pedig egy típus-jóváhagyási rendszert. Az E-jelölésű alkatrész nem felel meg automatikusan az Egyesült Államokban. Kérdezze meg, hogy a szállító milyen szabvány szerint tanúsít."
   - q: "Milyen tanúsítványokat kell kérnem az első utángyártott rendelésnél?"
     a: "Kezdje az adott alkatrész piaci szabályaival. Kérje az IATF 16949 vagy ISO 9001 szabványt rendszerjelként, a rendeltetési helyre vonatkozó terméktanúsítványt és egy minta tesztjelentést. Fizetés előtt ellenőrizzen minden dokumentumot."
 ---
@@ -54,14 +54,14 @@ Inkább tegyél fel két külön kérdést. Melyik minőségbiztosítási rendsz
 
 Az ISO 9001 az általános minőségirányítási szabvány. Bármelyik iparág képes megbirkózni vele. Az IATF 16949 az autóipari bővítmény: az ISO 9001 szabványt követeli meg alapként, és autóipari specifikus követelményeket ad hozzá az ügyfél-specifikus követelményekhez, a termékbiztonsághoz, a hibaüzemmód-elemzéshez, az ellenőrzési tervekhez, a karbantartáshoz, a szerszámkezeléshez és a nyomon követhetőséghez.
 
-| | Норма ИСО 9001 | ИАТФ16949 |
+| |ISO 9001|IATF 16949|
 |---|---|---|
-| Альканс | Пшемысл Квалкер | Wartungs- und Produktionskosten für Kraftfahrzeuge. |
-| Грундворауссетцунг | Нингуно | Норма ISO 9001 соответствует стандарту. |
-| Исторический этюд о энтвиклунге | Не эрфордерлих | 12 месяцев до получения квалификации, либо карта отсрочки на покупку |
-| Tournée Presso l'Auditorium | 3 года темы | 3 латы венцей антипасто |
-| Высилка универсальная | Импорт органо акредитованного | Сертификационный орган имеет право на участие в IATF |
-| Кубертас | Система дистрибуции | Система обслуживания, специализирующаяся на автомобильной промышленности |
+|Hatály|Bármilyen ágazat|Autóipari gyártás és szerviz alkatrészek|
+|Alapkövetelmény|Nincs|Az ISO 9001 szabványnak a helyén kell lennie|
+|Teljesítménytörténet|Nem kötelező|12 hónap minőségi adat, vagy megfelelőségi levél, ha újabb|
+|Auditciklus|3 év plusz felügyelet|3 év plusz éves felügyelet|
+|Kiállító|Bármely akkreditált szervezet|Csak az IATF-vel szerződött tanúsító szervek|
+|Lefedi|Irányítási rendszer|Rendszer plusz gépjármű-specifikus követelmények|
 
 ### A 12 hónapos szabály, amely új gyárakat indít el
 
@@ -94,12 +94,12 @@ Ez nem jelzi, hogy az üzemnek van szabad kapacitása a megrendeléshez, hogy a 
 
 A termékjóváhagyás piacspecifikus, és itt történik a legtöbb autóalkatrész-megfelelőségi hiba. Ugyanaz a fékbetét más bizonyítékokat igényel Münchenben, Detroitban és Sanghajban.
 
-| Марке | Струтура | Пецци типичи шесьенне | Натуралецца |
+|Piac|Keretrendszer|Jellemző alkatrészek|Természet|
 |---|---|---|---|
-| Уния Европейская | Forma ECE, ONU, Marke E | Freiluftreibung (R90), Beleuchtung (R112, R148), Spiegel, Kristalle | Omologazione dei typi da parte di un tecnico |
-| Государственный университет | FMVSS, автоматическая сертификация | Beleuchtung, Freilicht, Neumatik, videók, Asiatique. | Der zertifizierte Hersteller wurde von der Agentur abgeholt |
-| Фарфор | CCC | Sicherheitskristalle, Sicherheitsringe, Beleuchtung, Spiegel, Reposacabezas, Tacógrafos, Refletiva-Sinalisierung | Сертификация Terceros, база данных в тематическом каталоге |
-| Гольфо, Роша, Бразилия | ОСГ, САО, ИНМЕТРО | Inne kategorie pojazdów | Региональная омологация |
+|Európai Unió|ENSZ EGB előírások, E-jel|Féksúrlódás (R90), világítás (R112, R148), tükrök, üveg|Műszaki szolgálat általi típusjóváhagyás|
+|Egyesült Államok|FMVSS, öntanúsítás|Világítás, fékek, gumik, üvegezés, ülések|A gyártó tanúsítja, az ügynökség érvényesít|
+|Kína|CCC|Biztonsági üveg, biztonsági övek, világítás, tükrök, fejtámlák, tachográfok, fényvisszaverő jelölések|Harmadik fél tanúsítása, katalógus alapú|
+|Öböl országai, Oroszország, Brazília|GSO, EAC, INMETRO|Széles járműkategóriák|Regionális típusengedély|
 
 ### A szabály, ami mindent eldönt
 
@@ -115,12 +115,12 @@ Az **ECE R90** a cserefék súrlódó alkatrészekre vonatkozik, azaz a betétek
 
 **Az E-mark** egy jelölés, amely az adott alkatrészre vonatkozó ENSZ-előírások szerint vonatkozik. A világítás a gyakori eset, a tükrök, az üvegek és a biztonsági övek mellett. A jel tartalmazza az előírás számát és a jóváhagyást kiadó országot.
 
-| | CEPE R90 | Marca E (außerhalb der Vorschriften) |
+| |ECE R90|E-jel (egyéb előírások)|
 |---|---|---|
-| Bitte bewerben Sie sich a | Пастильяс и Форрос де Фрио | Beleuchtung, Spiegel, Videók, Cinturões stb. плюс бис. |
-| Ротация организации | Проверка и техническое обслуживание Peça OE. | Homologacja par un Teil einer Nationalen Behörde |
-| Класификация | Номер Generico должен быть атрибутом соло-продукта, не связанного с имбалладжио. | Это номер в квартале, который является регулируемым порядком дня. |
-| ¿Transferível zu anderen Teilen? | Nicht mit Genehmigten Varianten verbunden | Nie, piuttosto che il типо омологато |
+|Vonatkozik rá|Fékbetétek és fékbetétek|Világítás, tükrök, üvegek, övek és egyebek|
+|Kiadási eljárás|Műszaki szerviz tesztek az OE alkatrészre|Nemzeti hatóság által adott típusjóváhagyás|
+|Jelölés|Engedélyezési szám a terméken vagy a csomagoláson|E és egy szám a körben, plusz a szabályozás|
+|Áthelyezhető más részekre?|Nem, a jóváhagyott változatokhoz kötve|Nem, a jóváhagyott típushoz kötve|
 
 ### A tanúsítvány, amely valódi, de nem fedi az Ön részét
 
@@ -183,15 +183,15 @@ A nyomon követhetőség a szokásos hiányosság. A tanúsítvány egy gyártá
 
 Dolgozd le az oszlopokat. A jobb oldali oszlop az egyetlen, amelyik lezárja a vitát.
 
-| Партия и марш | Ричиеста д'Аввокато | Десять документов, которые можно написать |
+|Alkatrész és piac|Igazolás kérésre|Dokumentum, amely valóban ezt bizonyítja|
 |---|---|---|
-| Pastiglie di fresco, UE | CEPE R90 | L'analisi dei prodotti генетические продукты, потому что они являются вариантами твоего тростника, sono legate all'imballaggio, преэмуствестудше эффекту. |
-| Белехтунг, UE | Marca E Baixo R112 vagy R148 | Genehmigung durch die Number der Regulierungsbehörde und des Landes |
-| Белеухтунг или Sicherheitsglas, Китай | CCC | Сертификат каталога CCC, начиная с 2027 года. |
-| Beleuchtung vagy Neumatik, EE. УУ. | Автоматический сертификат FMVSS | Запросите информацию на рынке DOT lub AS Benötigen |
-| Qu'importe quelle part, qu'importe quel Marché | ISO 9001 és IATF 16949. | Wpisz datę bazową dell'IATF, для местных организаций, так |
-| Pieza nueva, quel que soit le Marché. | PPAP — главный продукт | Bestellen Sie a Firmenpräsentation mit weiteren Informationen. |
-| хо чьесто в Видерхолен | Процесс отварзания | Letztes Jahr VDA 6.3 vagy Auditoriumbeziehung |
+|Fékbetétek, EU|ECE R90|Az Ön alkatrészeit megnevező jóváhagyási szám a dobozra nyomtatva|
+|Világítás, EU|E-jelölés R112 vagy R148 alatt|Jóváhagyás a rendelet számával és az engedélyező országgal|
+|Világítás vagy biztonsági üveg, Kína|CCC|Tanúsítvány a CCC katalógusban, érvényes 2027-től|
+|Világítás vagy gumiabroncsok, USA|FMVSS öntanúsítás|Tesztjelentés, valamint a szükséges DOT vagy AS jelölés|
+|Bármilyen alkatrész, bármilyen piac|ISO 9001 vagy IATF 16949|A gyártási helyet megnevező IATF adatbázis-bejegyzés|
+|Új alkatrész, bármilyen piac|PPAP vagy első cikk|Aláírt benyújtási engedély és méretjelentés|
+|Ismételje meg a rendelést|Folyamat audit|A legújabb VDA 6.3 vagy másodlagos audit jelentés|
 
 ### Öt kérdés, amelyek véget vetnek a legtöbb megfelelési érvnek
 
@@ -212,64 +212,55 @@ Tartsa meg a megfelelőségi mappát alkatrészenként: tanúsítvány, jóváha
 <details>
 <summary><strong>1. Mi a különbség az IATF 16949 és az ISO 9001 között?</strong></summary>
 
-Az ISO 9001 egy általános minőségirányítási szabvány bármely iparág számára. Az IATF 16949 autóipari specifikus követelményekkel épít rá. Egyik sem tanúsít egy terméket; mindkettő leírja, hogy egy gyár hogyan kezeli a minőséget.
-
+Az ISO 9001 egy általános minőségirányítási szabvány bármely iparág számára. Az IATF 16949 erre épül az autóiparra jellemző követelményekkel. Egyik sem tanúsít egy terméket; mindkettő leírja, hogyan kezeli a gyár a minőséget.
 </details>
 
 <details>
 <summary><strong>2. Kötelező az IATF 16949 az utángyártott autóalkatrészekhez?</strong></summary>
 
-Általában nem. A járműgyártók Tier 1 beszállítói számára ténylegesen szükséges. A tisztán utángyártott alkatrészek esetében ez önkéntes, bár egyes vásárlók ezt megkövetelik. Az ügyfélszerződések és a szállítói kézikönyvek döntenek.
-
+Általában nem. A járműgyártók Tier 1 beszállítóitól ténylegesen megkövetelik. A tisztán utángyártott alkatrészek esetében ez önkéntes, bár egyes vevők megkövetelik. Az ügyfélszerződések és a beszállítói kézikönyvek döntenek.
 </details>
 
 <details>
 <summary><strong>3. Az IATF 16949 tanúsítvány azt jelenti, hogy az alkatrészek jók?</strong></summary>
 
 Nem. Ez azt jelenti, hogy a gyár dokumentált autóipari minőségbiztosítási rendszert működtet. Továbbra is szüksége van termékszintű bizonyítékokra, például ECE R90-re a fékbetétek esetében, méretjelentésre vagy PPAP-ra egy adott alkatrészhez.
-
 </details>
 
 <details>
 <summary><strong>4. Hogyan ellenőrizhetem az IATF 16949 tanúsítványt?</strong></summary>
 
-Használja az IATF-tanúsítvány érvényességi ellenőrzését, győződjön meg arról, hogy a kiállító szerv szerződést kötött az IATF-fel, és ellenőrizze, hogy a hatály lefedi a tényleges gyártási helyet. A központban kiadott tanúsítvány nem vonatkozik egy másik város üzemére.
-
+Használja az IATF tanúsítvány érvényességi ellenőrzését, győződjön meg arról, hogy a kiállító szerv szerződést kötött az IATF-fel, és ellenőrizze, hogy a hatály lefedi a tényleges gyártási helyet. A központban lévő tanúsítvány nem vonatkozik egy másik város üzemére.
 </details>
 
 <details>
 <summary><strong>5. Mi az ECE R90, és mely alkatrészekre van szükség?</strong></summary>
 
-Az ECE R90 egy ENSZ-előírás az Európában értékesített cserefék-alkatrészekre. A tesztelés összehasonlítja a teljesítményt az eredeti alkatrészsel, beleértve a hideg teljesítményt, a sebességérzékenységet, a fakulást és helyreállítást, az összenyomhatóságot és a nyírószilárdságot.
-
+Az ECE R90 egy ENSZ-előírás az Európában értékesített cserefék-alkatrészekre. A tesztelés során összehasonlítják a teljesítményt az eredeti alkatrészekkel, beleértve a hidegteljesítményt, a sebességérzékenységet, a fakulást és helyreállítást, az összenyomhatóságot és a nyírószilárdságot.
 </details>
 
 <details>
 <summary><strong>6. Mi a különbség az ECE R90 és az E-mark között?</strong></summary>
 
-Az R90 a fék súrlódó alkatrészekre vonatkozik. Az ENSZ előírása szerinti E-jelölés más kategóriákra is vonatkozik, például a világításra. A rendelet száma számít; az egyik kategória jegye nem kerül át a másikba.
-
+Az R90 a fékek súrlódó részeire vonatkozik. Az ENSZ előírása szerinti E-jelölés más kategóriákra is vonatkozik, mint például a világításra. Az előírás száma számít; az egyik kategória jelölése nem kerül át a másikra.
 </details>
 
 <details>
 <summary><strong>7. Mi változott a CCC-tanúsítvánnyal 2026-ban?</strong></summary>
 
-A SAMR 57. közleménye hét autóalkatrész-kategóriát helyezett át az önbevallásról a harmadik fél általi tanúsításra. A pályázatok 2026. július 1-jén nyíltak meg, az átalakítás 2026. december 31-ig esedékes, a tanúsítvány és a védjegy 2027. január 1-jétől válik kötelezővé.
-
+A SAMR 57. számú közleménye hét autóalkatrész-kategóriát helyezett át az önbevallásból a harmadik fél általi tanúsításba. A kérelmeket 2026. július 1-jétől fogadták, az átalakítás 2026. december 31-ig esedékes, a tanúsítvány és a jelölés 2027. január 1-jén válik kötelezővé.
 </details>
 
 <details>
 <summary><strong>8. Szükséges az autóalkatrészek DOT jóváhagyása az Egyesült Államokban?</strong></summary>
 
-Az Egyesült Államok általában a gyártó öntanúsítását alkalmazza az FMVSS ellen, nem pedig típusjóváhagyási rendszert. Az E-jelöléssel ellátott alkatrész nem automatikusan megfelelő az Egyesült Államokban. Kérdezze meg, hogy a szállító milyen szabvány szerint tanúsítja.
-
+Az USA általában a gyártó öntanúsítását alkalmazza az FMVSS ellen, nem pedig egy típus-jóváhagyási rendszert. Az E-jelölésű alkatrész nem felel meg automatikusan az Egyesült Államokban. Kérdezze meg, hogy a szállító milyen szabvány szerint tanúsít.
 </details>
 
 <details>
 <summary><strong>9. Milyen tanúsítványokat kérjek az első utángyártott rendelésnél?</strong></summary>
 
-Kezdje az adott rész piaci szabályaival. Kérje az IATF 16949 vagy ISO 9001 szabványt rendszerjelként, a rendeltetési helyre vonatkozó terméktanúsítványt és a vizsgálati jelentés mintáját. Fizetés előtt ellenőrizzen minden dokumentumot.
-
+Kezdje az adott alkatrész piaci szabályaival. Kérje az IATF 16949 vagy ISO 9001 szabványt rendszerjelként, a rendeltetési helyre vonatkozó terméktanúsítványt és egy minta tesztjelentést. Fizetés előtt ellenőrizzen minden dokumentumot.
 </details>
 
 ## Kapcsolódó források

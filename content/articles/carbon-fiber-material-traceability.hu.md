@@ -1,7 +1,7 @@
 ---
-title: "Szénszálas anyagok nyomon követhetősége: a rosttételtől a kész alkatrészig"
-description: "Ellenőrizze a szénszálas anyagok nyomon követhetőségét a végétől a végéig. Kövesse a tételt a száltól a kész alkatrészig, keresse meg a töréseket, futtasson egy sorozatszám nyomkövetési tesztet, és olvassa le az MTR-eket és a CoC-kat."
-lead: "Ellenőrizze a szénszálas anyagok nyomon követhetőségét a végétől a végéig. Kövesse a tételt a száltól a kész alkatrészig, keresse meg a töréseket, futtasson egy sorozatszám nyomkövetési tesztet, és olvassa le az MTR-eket és a CoC-kat."
+title: "Szénszál-anyagok nyomon követhetősége"
+description: "A szénszál nyomon követhetősége a rosttételtől a kész alkatrészig: milyen dokumentumokat kérjen, és mit nem bizonyítanak önmagukban?"
+lead: "A szénszál nyomon követhetősége a rosttételtől a kész alkatrészig: milyen dokumentumokat kérjen, és mit nem bizonyítanak önmagukban?"
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Beszerzési szempontok"
@@ -46,14 +46,14 @@ A mélységnek meg kell egyeznie a kockázattal. Egy dekoratív belső díszít�
 
 Tekintsd a nyomon követhetőséget genealógiának. Minden szakasznak át kell adnia identitását a következőnek. Törj el egy láncszemet, és a lánc nem használható többé.
 
-| Энласар | Идентификация каттуратора | Das ist es, było Sie wissen müssen |
+|Link|Rögzítendő azonosító|Mit kell igazolnia|
 |---|---|---|
-| 1. Фазерн и Гарц | Херстеллер, Грау, Каррет или Лот де Резина | Завершенный материал. |
-| 2. Ролло Форимпрегнирт | Viele interne Daten, Herstellungsdaten, nützliches Leben. | Материал будет содержать данные и контролироваться. |
-| 3. Зестав ди корте | ID комплекта винколато неллько деи паэси | Les capas vinieron de cerollo. |
-| 4. Бандея | Ordem de trabalho, ángulos das capas, оператор, tempo de espera | Zur Verwendung vagy Genehmigung des Cronograms. |
-| 5. Эсекузионе делла кура | ID de lote, courbe decycle, Ferramenta, Vide | Вечеринка — это вечеринка велосипедного спорта. |
-| 6. Завершенная Песа | Номер серии, Prüfregister | Dies geschieht nurch Ihre eigenen Controllen. |
+|1. Rost és gyanta|Gyártó, minőség, orsó vagy gyanta tétel|Megérkezett a jóváhagyott anyag|
+|2. Prepreg tekercs|Belső tétel,gyártási dátum, eltarthatósági idő|Az anyag naprakész és ellenőrzött volt|
+|3. Vágókészlet|A készletazonosító a szülőtekercshez kapcsolva|A rétegek abból a tekercsből származtak|
+|4. Lerakás|Munkarend, rétegszögek, kezelő, túlidő|A jóváhagyott ütemterv felhasználásra|
+|5. Kúrafutás|Tételazonosító, ciklusgörbe, szerszám, vákuum|Az alkatrész látta a rögzített ciklust|
+|6. Kész rész|Sorozatszám, ellenőrzési jegyzőkönyv|Ez az egység átment a saját ellenőrzésein|
 
 Egy beszállító, aki végigvezeti Önt mind a haton, ellenőrzött folyamatot futtat. Az a beszállító, akinek csak a végén van egy doboz igazolás, utólag összeállít egy történetet.
 
@@ -90,7 +90,7 @@ A kompressziós fröccsöntéshez ugyanilyen fegyelemre van szükség. Jegyezze 
 
 A kész alkatrész sorozatszámmal vagy tételjellel van ellátva. Ez a jel az a kulcs, aminek fel kell nyitnia az egész történelmet. Ez nem garanciális matrica.
 
-A hasznos kérdés nem az, hogy "van sorozatszáma?" A legtöbb beszállító igen. Kérdezd meg: "mit tud letölteni egy?" Egy erős rendszer minden egységre válaszol:
+A hasznos kérdés nem az, hogy "van sorozatszáma?" A legtöbb beszállító igen. Kérdezze meg: "mit tud letölteni egy?" Egy erős rendszer minden egységre válaszol:
 
 - mely prepreg tételek kerültek a készletbe, eltarthatósági státusszal;
 - melyik formázási és kikeményedési cikluson ment keresztül az egység;
@@ -107,13 +107,13 @@ Egy európai vásárló ezt két szén-dioxid-beszállítón próbálta ki. Az e
 
 A szállítók magabiztos névvel küldik el a dokumentumokat. Tanuld meg a különbséget, mert mindegyik más kérdésre válaszol, és egyik sem bizonyítja önmagában az egész láncot. Az a vásárló, aki érti a szénszálas anyagok nyomon követhetőségét, ezeket a papírokat egyetlen rekord darabjaként olvassa, nem pedig teljes válaszként.
 
-| Документация | Quello treści | Это не эксперимент |
+|dokumentum|Mit tartalmaz|Mit nem igazol|
 |---|---|---|
-| MTR – Отчет о проверке материалов | Возможные варианты: Grad, Widestand, Modul, Tg, Testmethoden | C'est pour votre vie ce qui se passe |
-| CoC: Certifikat zgodności | Il s'agit d'une specifique du matériau. | Wertvolle Medikamente o Identitätsnachweis für Sie |
-| Сертификат подлинности – анализ сертификатов | Специальные тестеры для лучшего управления | Die Geschichte der Heilung und Manipulation von Peça. |
-| Реестрация кура | Температура, температура и ширина для ежедневных котировок | Que j'ai colocalise или matériel adéquat |
-| Informieren Sie sich über die Inspection | Abmessungen et Abmessungen eines Stücks или einer Menge. | Eine vollständige Genealogie des Prozesses. |
+|MTR – Anyagvizsgálati jelentés|Mért tulajdonságok: fokozat, szilárdság, modulus, Tg, vizsgálati módszerek|Hogy ez a tétel a te részedre került|
+|CoC – Megfelelőségi tanúsítvány|Nyilatkozat arról, hogy az anyag megfelel a megnevezett specifikációnak|Mért értékek vagy kötegazonosító önmagában|
+|COA – Elemzési Tanúsítvány|Egy adott tételhez kötött vizsgálati eredmények|Az alkatrész gyógyulási és kezelési története|
+|Gyógyulási rekord|A tényleges hőmérséklet, nyomás és vákuum egy futáshoz|Hogy a megfelelő anyagot rakták le|
+|Ellenőrzési jelentés|Alkatrész vagy tételméreti és hibái|A teljes folyamat genealógia|
 
 Minden dokumentum egy szeletet takar. A nyomon követhetőség a szeletek egyesítése. A megosztott tételszám nélküli tanúsítványköteg nem lánc.
 
@@ -137,12 +137,12 @@ Minden átadáshoz szabály kell. Ha az anyag elhagyja az üzemet, a rekordnak v
 
 Nem minden részhez kell ugyanaz a lemezcsomag. A túlzott specifikáció pénzt pazarol. Az alulspecifikáció kitetszik.
 
-| Типо ди песка | Профондер по торговле | Разан Типико |
+|Alkatrész típusa|Nyomon követhetőség mélysége|Jellemző ok|
 |---|---|---|
-| Внутреннее Rivestimento, Cubierta Cosmetica | Идентификатор материала, контроллер основного и функционального оборудования. | Aparência eo juste dominam |
-| Painéis de carroceria, peças aerodinâmicas | Materialmenge, Entsorgung, Kuriermenge, Inspection | Гарантия и правила. |
-| Полная структура, новая конфигурация | Vollständige Genealogie, Inspektion durch den Staat, Testsieg | Sicurezza e sicurezza без кампо |
-| Компоненты для полетов и лечения или медицины | Vollständige Genealogie, kontrollierte Überprüfung, verlängerte Aufbewahrung. | Регулярная безопасность и безопасность |
+|Belső kárpitozás, kozmetikai borítás|Anyagazonosító, kulcsellenőrzés, végső átvétel|A megjelenés és megfelelés dominál|
+|Karosszéria panelek, aeroalkatrészek|Anyagtétel, elrendezés, kötési tétel, ellenőrzés|Konzisztencia és garancia terjedelme|
+|Szerkezeti tartó, felfüggesztő rész|Teljes genealógia, egységenkénti ellenőrzés, tesztkapcsolat|Biztonság és terepi nyomon követhetőség|
+|Repülési vagy orvosi alkatrész|Teljes genealógia, ellenőrzött revíziók, hosszú megőrzés|Szabályozási és repülésbiztonság|
 
 Írja be a kívánt mélységet a megrendelésbe. Mondja el, milyen azonosítókra számít, és milyen gyorsan várja őket. Az a beszállító, aki az elején ismeri a követelményeket, beépíti a nyilvántartásokat a munkába. Aki a szállítás után megtanulja, rögtönöz. A [jóváhagyott szállítók listájának útmutatója](https://pepveri.com/hu/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/) bemutatja, hogyan tartható fenn ez a követelmény a jóváhagyás után.
 
@@ -153,8 +153,7 @@ Nem minden részhez kell ugyanaz a lemezcsomag. A túlzott specifikáció pénzt
 <details>
 <summary>Válasz</summary>
 
-Ez az a képesség, hogy rekonstruálják, hogyan készült egy kész alkatrész. Nyomon követhető nyilvántartás köti az alkatrészt a száltételhez, a gyantatételhez, az elrendezéshez, a kikeményedési ciklushoz és az ellenőrzési eredményhez. E lánc nélkül a tanúsítvány keveset bizonyít a kezében lévő konkrét részről.
-
+Ez az a képesség, hogy rekonstruálják, hogyan készült a kész alkatrész. Egy nyomon követhető nyilvántartás összekapcsolja az alkatrészt a szálakkal, a gyantatétellel, az elrendezéssel, a kikeményedési ciklussal és az ellenőrzési eredménnyel. E lánc nélkül a tanúsítvány keveset bizonyít az adott alkatrészről a kezében.
 </details>
 
 **2. – Mit áruljon el egy szénszálas tételszám?**
@@ -162,8 +161,7 @@ Ez az a képesség, hogy rekonstruálják, hogyan készült egy kész alkatrész
 <details>
 <summary>Válasz</summary>
 
-A tételszámnak meg kell nyitnia az adott köteg teljes történetét. Fel kell fednie a rostos tekercset és a gyanta tételt, az anyag elkészítésének időpontját, eltarthatóságát és a fagyasztás történetét, a felhasznált alkatrészeket, valamint az ezekhez az alkatrészekhez kapcsolódó gyógyulási és ellenőrzési jegyzőkönyveket.
-
+A tételszámnak meg kell nyitnia az adott tétel teljes történetét. Fel kell fednie a rostos tekercset és a gyanta tételt, az anyag elkészítésének időpontját, az eltarthatósági idejét és a fagyasztás történetét, a felhasznált alkatrészeket, valamint az ezekhez az alkatrészekhez kapcsolódó gyógyulási és ellenőrzési feljegyzéseket.
 </details>
 
 **3. Mi az a külső élet, és miért számít?**
@@ -171,8 +169,7 @@ A tételszámnak meg kell nyitnia az adott köteg teljes történetét. Fel kell
 <details>
 <summary>Válasz</summary>
 
-A túlélési idő az az idő, amelyet a prepreg a fagyasztóból kivéve tölthet, mielőtt fel kell használni vagy ki kell dobni. Az a tekercs, amely túl sokáig ült a padon, nem kötődik meg a specifikációnak megfelelően. A nyomon követhetőségnek meg kell mutatnia minden tekercs fagyasztóládáját és túllépési idejét, nem csak az érkezés dátumát.
-
+A túlélési idő az az idő, amelyet a prepreg a fagyasztóból eltölthet, mielőtt fel kell használni vagy ki kell dobni. Az a tekercs, amely túl sokáig ült a padon, nem éri el a specifikációt. A nyomon követhetőségnek meg kell mutatnia az egyes tekercsek fagyasztóládáját és a lejárati időt, nem csak az érkezés dátumát.
 </details>
 
 **4. Mi a különbség az MTR és a CoC között?**
@@ -180,8 +177,7 @@ A túlélési idő az az idő, amelyet a prepreg a fagyasztóból kivéve tölth
 <details>
 <summary>Válasz</summary>
 
-Az anyagvizsgálati jelentés felsorolja a mért tulajdonságokat, például a szálminőséget, a szakítószilárdságot és a modulust a megnevezett vizsgálati módszerekkel szemben. A megfelelőségi tanúsítvány kijelenti, hogy az anyag megfelel a specifikációnak. Az MTR tesztadatokat mutat; a CoC megfelelőségi nyilatkozat.
-
+Az anyagvizsgálati jelentés felsorolja a mért tulajdonságokat, mint például a szálminőség, a szakítószilárdság és a modulus a megnevezett vizsgálati módszerekhez képest. A megfelelőségi tanúsítvány kijelenti, hogy az anyag megfelel a specifikációnak. Az MTR vizsgálati adatokat mutat, a CoC a megfelelőségi nyilatkozat.
 </details>
 
 **5. Hogyan futhatok le nyomon követhetőségi tesztet egy szállítónál?**
@@ -189,8 +185,7 @@ Az anyagvizsgálati jelentés felsorolja a mért tulajdonságokat, például a s
 <details>
 <summary>Válasz</summary>
 
-Válasszon ki egy sorozatszámot a kész alkatrészről, és kérje meg a szállítót, hogy egy napon belül kérje le a teljes nyilvántartást. A válasznak meg kell neveznie az adott egység anyagtételét, formáját, kikeményedési folyamatát és vizsgálati eredményét. A lassú vagy általános válasz azt jelenti, hogy a rekordok nem élnek.
-
+Válassz egy sorozatszámot a kész alkatrészről, és kérd meg a beszállítót, hogy egy napon belül húzza le a teljes nyilvántartást. A válasznak meg kell neveznie az adott egység anyagtételét, formáját, kikeményítését és ellenőrzési eredményét. A lassú vagy általános válasz azt jelenti, hogy a rekordok nem élnek.
 </details>
 
 **6. Hol szokott megszakadni a szénszál nyomon követhetősége?**
@@ -198,8 +193,7 @@ Válasszon ki egy sorozatszámot a kész alkatrészről, és kérje meg a száll
 <details>
 <summary>Válasz</summary>
 
-Eltörik, ha a tekercset szétválasztják anélkül, hogy az alaptételt megtartanák, ha egy vágott készletet átcímkéznek, ha a maradék anyag azonosítatlanul kerül vissza a raktárba, vagy ha egy olyan lépést, mint a kikeményítés vagy a festés egy másik üzletbe küldenek. Minden átutalásnak meg kell őriznie az eredeti azonosságot.
-
+Eltörik, ha a tekercset szétválasztják anélkül, hogy megtartanák az alaptételt, ha a vágott készletet átcímkézték, ha a maradék anyag azonosítatlanul kerül vissza a raktárba, vagy ha egy olyan lépést, mint a kikeményítés vagy a festés egy másik üzletbe küldenek. Minden egyes áthelyezésnek meg kell őriznie az eredeti identitást.
 </details>
 
 **7. Szükségem van teljes nyomon követhetőségre minden karbon autóalkatrészhez?**
@@ -207,8 +201,7 @@ Eltörik, ha a tekercset szétválasztják anélkül, hogy az alaptételt megtar
 <details>
 <summary>Válasz</summary>
 
-Nem. Egy dekoratív díszítőelemnek kisebb mélységre van szüksége, mint egy szerkezeti vagy biztonsági résznek. Az autóipari, repülési és orvosi programok a legmélyebb feljegyzéseket követelik meg. A kozmetikai alkatrészek esetében általában elegendő az anyagazonosság, a kulcsfontosságú folyamatellenőrzés és a végső átvétel. Párosítsa a mélységet a kockázattal.
-
+Nem. Egy dekoratív díszítőelemnek kevesebb mélységre van szüksége, mint egy szerkezeti vagy biztonsági alkatrésznek. Az autóipar, a repülőgépipar és az orvosi programok a legmélyebb nyilvántartást követelik meg. A kozmetikai alkatrészek esetében általában elegendő az anyagazonosság, a kulcsfontosságú folyamatellenőrzés és a végső átvétel. Párosítsa a mélységet a kockázattal.
 </details>
 
 **8. Milyen szabványok vonatkoznak az anyagok nyomon követésére?**
@@ -216,8 +209,7 @@ Nem. Egy dekoratív díszítőelemnek kisebb mélységre van szüksége, mint eg
 <details>
 <summary>Válasz</summary>
 
-Az ISO 9001 8.5.2. pontja a gyártás során történő azonosításra és nyomon követhetőségre vonatkozik. Az autóipari programok hozzáadják az IATF 16949-et, és az űrkutatás gyakran AS9100D és NADCAP elvárásokat ad. A szabvány kevésbé számít, mint az, hogy a beszállító teljes nyilvántartást tud-e mutatni az Ön részéről.
-
+Az ISO 9001 8.5.2. pontja lefedi az azonosítást és a nyomon követhetőséget a gyártás során. Az autóipari programok hozzáadják az IATF 16949-et, az űrhajózási munkák pedig gyakran AS9100D és NADCAP elvárásokat. A szabvány kevésbé számít, mint az, hogy a beszállító teljes nyilvántartást tud-e mutatni az Ön részéről.
 </details>
 
 **9. – Valódi nyomon követhetőséget tud nyújtani egy kereskedő cég?**
@@ -225,8 +217,7 @@ Az ISO 9001 8.5.2. pontja a gyártás során történő azonosításra és nyomo
 <details>
 <summary>Válasz</summary>
 
-Ritkán. A nyomon követhetőség abban a növényben él, amely levágja, felrakja és meggyógyítja az alkatrészt. A kereskedő továbbíthatja a tanúsítványokat, de nem tudja rekonstruálni a gyógyulási folyamatot, és nem tudja azonosítani, hogy melyik tekercs került a laminátumba. Vásárolja meg a lemezeket birtokló gyártól.
-
+Ritkán. A nyomon követhetőség abban az üzemben él, amely levágja, felrakja és kikeményíti az alkatrészt. A kereskedő továbbíthatja a tanúsítványokat, de nem tudja rekonstruálni a kikeményedést, és nem tudja azonosítani, hogy melyik tekercs került a laminátumba. Vásárolja meg a rekordokat birtokló gyártól.
 </details>
 
 ## Kapcsolódó források

@@ -1,7 +1,7 @@
 ---
-title: "Kovácsolt vs öntött kerekek: Hogyan lehet megkülönböztetni a különbséget és a forrást Kínából"
-description: "A kovácsolt és az öntött kerekek összehasonlítása: mindegyik hogyan készül, mennyi súlyt és szilárdságot nyer, hogyan lehet észrevenni a hamis kovácsolt követelést, és mit kell ellenőrizni, mielőtt Kínában vásárolna."
-lead: "A kovácsolt és az öntött kerekek összehasonlítása: mindegyik hogyan készül, mennyi súlyt és szilárdságot nyer, hogyan lehet észrevenni a hamis kovácsolt követelést, és mit kell ellenőrizni, mielőtt Kínában vásárolna."
+title: "Kovácsolt vagy öntött kerekek Kínából"
+description: "Kovácsolt és öntött kerekek összehasonlítása: súly, szilárdság, ár és gyártási eljárás – melyik keréktípus való az Ön vásárlóinak?"
+lead: "Kovácsolt és öntött kerekek összehasonlítása: súly, szilárdság, ár és gyártási eljárás – melyik keréktípus való az Ön vásárlóinak?"
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Kínai autóalkatrészek beszerzésének alapjai"
@@ -58,15 +58,15 @@ Egy iparági becslés szerint a felosztás nagyjából 90 százalékban öntött
 
 A folyamat súlyban, erőben és árban is megmutatkozik. Kezelje a számokat tartományként. A tervezés és az ötvözet mozgatja őket.
 
-| Эйгентум | Эленко | удобный формат | Гефальшт |
+|Tulajdonság|Öntött|Áramlásos alakítású|Kovácsolt|
 |---|---|---|---|
-| Материальная часть | Фонд с алюминием | Фонд прессования басов | Феста Паланкила 6061-T6 |
-| Структура Грано | Алеатуар, Альго де Поросидаде | à Barrica verfeinert | плотный, мундур |
-| Песо х Сим | Опирач | Ungefähr zwischen 8 és 15 % Майсменге | Меню без еды 15% и 30% Mais |
-| Условия эксплуатации | Венцей możliwości в Эрфольге | так и есть | Widerstehen Sie der Beugung, Sie könnten agredir |
-| Волне проекты | ogranicz się do moho | умеренно | Могличе Хёэн и Тифен |
-| Опиека родзисельская | $ | $$ | $$$ |
-| Ачат типико | Journal du dirigeant, sostituzione OE | Entuzjasta com ein pressuposto | фисташка, рендименто, персонализация |
+|Kiindulási anyag|olvadt alumínium|alacsony nyomású öntés|tömör 6061-T6 tuskó|
+|Szemcseszerkezet|véletlenszerű, némi porozitás|hordóban finomítva|sűrű, egységes|
+|Súly az öntött höz képest|alapvonal|8-15%-kal könnyebb|gyakran 15-30%-kal könnyebb|
+|Ütésviselkedés|nagyobb valószínűséggel hajlik meg|a kettő között|ellenáll a hajlításnak, repedhet|
+|Tervezési szabadság|a penész korlátozza|mérsékelt|magas, mély homorú lehetséges|
+|Relatív költség|$|$$|$$$|
+|Jellemző vevő|napi sofőr, OE csere|lelkes a költségvetésben|pálya, teljesítmény, egyedi|
 
 A súly az a szám, amelyet a legtöbb vásárló üldöz. A könnyebb kerekek csökkentik a rugózatlan tömeget és a forgási tehetetlenséget. A felfüggesztés gyorsabban reagál, és az autó jobban érzi magát, hogy kanyarodjon és lassuljon. De a súly csak egy része a válasznak. A keréknek viselnie kell a tengelyterhelést és túl kell élnie a járdaszegélyes ütközést is. Hasonlítsa össze a súlyokat csak azonos terhelhetőség mellett, különben az összehasonlítás semmit sem jelent.
 
@@ -118,13 +118,13 @@ Egy dubai importőr 400 kereket rendelt megfelelő kialakítással, de feltétel
 
 Ne kérdezd, melyik kerék a legjobb. Kérdezze meg, melyik kerék illik a feladathoz. A kovácsolt és öntött kerekekre vonatkozó őszinte válasz attól függ, hogyan használja az autót, és mennyit hajlandó fizetni.
 
-| Узский клуб выкоржистай | Элегир | Перш |
+|Vevő vagy felhasználás|Válasszon|Miért|
 |---|---|---|
-| Flotta, spostamenti, sostituzione di OE | Эленко | Лучший выбор, адекватный стресс |
-| Entuzjasta, bel et bien sur la piste | удобный формат | Найлепши песо и модерационная цена. |
-| Pista, Ausführungskonstruktion и персонализация | Гефальшт | Plusz d'argent, ingyenes Gestaltungsfreiheit |
-| Le Käufer, der Sie mit der Frequenz Pintará order Mudará ruas ruas. | Эленко | Заменник Плыну Барато |
-| Veículos pesados​​​​​​​или carreteras com muitos baches. | Фонд или форум с высокой емкостью Скарико | Приоритет двух песо |
+|Flotta, ingázás, OE csere|Öntött|A legalacsonyabb költség, megfelelő szilárdság|
+|Lelkes, alkalmanként pályanap|Áramlásos alakítású|Jobb súly mérsékelt áron|
+|Nyomvonal, teljesítmény felépítés, egyedi szélesség|Kovácsolt|A legkisebb súly, a legnagyobb tervezési szabadság|
+|Vevő, aki gyakran fest vagy cseréli a kerekeket|Öntött|Olcsó a csere|
+|Nehéz járművek vagy kátyús utak|Öntött vagy kovácsolt nagy teherbírással|Részesítse előnyben az értékelést a súlynál|
 
 Az építési módot írja be a megrendelésbe. Ha a megrendelésben hamisított szerepel, a szállító nem tud csendben áramlási formát szállítani. Ha a megrendelés szerint öntött, ne fizessen hamisított prémiumot. Az egyértelmű specifikáció később eltávolítja az érvelést. Ugyanez a logika érvényes az [utópiaci minőségi szintek](https://pepveri.com/hu/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/) összehasonlításakor.
 
@@ -156,8 +156,7 @@ A kerekek és a kapcsolódó alkatrészek gyártási helyéről a [Kínai autóa
 <details>
 <summary>Válasz</summary>
 
-Az öntött kerekek a formába öntött olvadt alumíniumból indulnak ki. A kovácsolt kerekek tömör alumínium tuskóként indulnak, amelyet nagyon nagy erővel préselnek, majd megmunkálnak. A kovácsolás igazítja a fémszemcséket és eltávolítja a porozitást, így a kovácsolt kerék könnyebb és erősebb lehet azonos mérethez. Az öntés olcsóbb, és megfelel a legtöbb napi vezetésnek.
-
+Az öntött kerekek a formába öntött olvadt alumíniumból indulnak ki. A kovácsolt kerekek egy tömör alumínium tuskóként indulnak, amelyet nagyon nagy erővel préselnek, majd megmunkálnak. A kovácsolás egy vonalba hozza a fémszemcséket és eltávolítja a porozitást, így a kovácsolt kerék könnyebb és erősebb lehet azonos mérethez. Az öntés olcsóbb, és a legtöbb napi vezetésnek megfelel.
 </details>
 
 **2. – Az áramlással formált kerekek kovácsoltak vagy öntöttek?**
@@ -165,8 +164,7 @@ Az öntött kerekek a formába öntött olvadt alumíniumból indulnak ki. A kov
 <details>
 <summary>Válasz</summary>
 
-Az áramlásos formájú kerekek hibridek. Alacsony nyomású öntéssel kezdődnek, majd a hengert megpörgetik, és hő és hengerek hatására megnyomják, hogy nyújtsák és megerősítsék. Az arc öntött marad; a hordó kovácsoltszerű szemcsét nyer. Kisebb súlyúak és olcsóbbak, mint a teljesen kovácsolt kerekek, de nem teljesen kovácsoltak.
-
+Az átfolyósított kerekek hibridek. Alacsony nyomású öntvényként indulnak, majd a hengert megpörgetik, majd hő hatására megnyomják, hogy megnyújtsák és megerősítsék. A homloklap öntött marad; a hordó kovácsolt szemcsét kap. Kisebb súlyúak és olcsóbbak, mint a teljes kovácsolt kerekek, de nem teljesen kovácsoltak.
 </details>
 
 **3. – Honnan tudhatom meg, hogy a kerék valóban kovácsolt-e?**
@@ -174,8 +172,7 @@ Az áramlásos formájú kerekek hibridek. Alacsony nyomású öntéssel kezdőd
 <details>
 <summary>Válasz</summary>
 
-Használjon több nyomot együtt. A kovácsolt nyersdarabon megmunkálás előtt nincs küllőnyílás, ezért kérjen fényképeket a nyersdarabról és a présről. Keressen teljes CNC-megmunkált felületeket, kovácsolt jelölést és súlyt, amely összhangban van az ismert kovácsolt kerekekkel. A piaci árnál jóval alacsonyabb ár figyelmeztetés. Egyetlen otthoni teszt sem bizonyítja ezt.
-
+Használjon több nyomot együtt. A kovácsolt nyersdarabon nincs küllőnyílás a megmunkálás előtt, ezért kérjen fényképeket a nyersdarabról és a présről. Keresse a teljes CNC-megmunkálású felületeket, a KOVOLT jelölést és az ismert kovácsolt kerekekkel összhangban lévő súlyt. A piaci árnál jóval alacsonyabb ár figyelmeztetés. Ezt egyetlen otthoni teszt sem bizonyítja.
 </details>
 
 **4. – Megérik a kovácsolt kerekek a plusz pénzt?**
@@ -183,8 +180,7 @@ Használjon több nyomot együtt. A kovácsolt nyersdarabon megmunkálás előtt
 <details>
 <summary>Válasz</summary>
 
-Felhasználástól függ. Pályanapokon, teljesítménynöveléskor vagy azoknak a pilótáknak, akik a legalacsonyabb rugózatlan tömegre vágynak, a súlymegtakarításért és az erőért érdemes fizetni. A napi ingázáshoz egy jó öntött vagy áramlási formázású kerék sokkal olcsóbban végzi el a munkát. Fizessen azért a haszonért, amelyet ténylegesen érez.
-
+Ez a használattól függ. Pályanapokon, teljesítménynöveléskor vagy a legalacsonyabb rugózatlan súlyt igénylő pilótáknál érdemes fizetni a súlymegtakarításért és az erőért. A napi ingázáshoz egy jó öntvény vagy áramlási formázású kerék jóval olcsóbban elvégzi a munkát. Fizessen azért az előnyért, amelyet ténylegesen érez.
 </details>
 
 **5. – Mennyivel könnyebbek a kovácsolt kerekek, mint az öntött kerekek?**
@@ -192,8 +188,7 @@ Felhasználástól függ. Pályanapokon, teljesítménynöveléskor vagy azoknak
 <details>
 <summary>Válasz</summary>
 
-A kovácsolt kerék gyakran 15-30 százalékkal könnyebb, mint az azonos méretű és teherbírású öntött kerék. A pontos adat a kialakítástól, az ötvözettől és a gyártó által hagyott anyagtól függ. Mindig hasonlítsa össze az azonos terhelési besorolású kerekeket, mert az alacsonyabb besorolású könnyebb kerék nem tisztességes győzelem.
-
+Egy kovácsolt kerék gyakran 15-30 százalékkal könnyebb, mint egy azonos méretű és terhelhetőségű öntött kerék. A pontos adat a kialakítástól, az ötvözettől és a gyártó által hagyott anyagtól függ. Mindig azonos teherbírású kerekeket hasonlítsunk össze, mert az alacsonyabb besorolású könnyebb kerék nem tisztességes nyeremény.
 </details>
 
 **6. Miért nevezik egyes eladók kovácsoltnak az áramlási formájú kerekeket?**
@@ -201,8 +196,7 @@ A kovácsolt kerék gyakran 15-30 százalékkal könnyebb, mint az azonos méret
 <details>
 <summary>Válasz</summary>
 
-Mert a kovácsolt drágábban árul. Egyes listák olyan kifejezéseket használnak, mint a kovácsolt hordó, a forgó kovácsolt vagy az folyékony kovácsolt öntött kerék megerősített hengerrel. A folyamat valódi, de nem teljesen kovácsolt kerék. Kérdezd meg, hogyan készült az arc és a hordó, és kérd el az üres fényképet, mielőtt elfogadnád a követelést.
-
+Mert a kovácsolt többért árul. Egyes listákon olyan kifejezéseket használnak, mint a kovácsolt hordó, a forgó kovácsolt vagy a kovácsolt öntött kerék megerősített hordóval. A folyamat valódi, de ez nem teljesen kovácsolt kerék. Kérdezze meg, hogyan készül az előlap és a hordó, és kérje el az üres fényképet, mielőtt elfogadja a követelést.
 </details>
 
 **7. Milyen terhelhetőségre van szükségem az utángyártott kerekekhez?**
@@ -210,8 +204,7 @@ Mert a kovácsolt drágábban árul. Egyes listák olyan kifejezéseket használ
 <details>
 <summary>Válasz</summary>
 
-A névleges keréknek meg kell haladnia az adott tengely terhelését, és meg kell felelnie a jármű eredeti kerekének, vagy meg kell győznie azt. Ellenőrizze a belső hordón lévő bélyegzett minősítést, és hasonlítsa össze az OE specifikációival. A tengelyterhelés alatti besorolású könnyű kerék nem biztonságos, bármilyen konstrukció is legyen.
-
+A kerékbesorolásnak meg kell haladnia az adott tengely terhelését, és meg kell felelnie vagy meg kell vernie a jármű eredeti kerekét. Ellenőrizze a belső hengeren lévő pecsétes besorolást, és hasonlítsa össze az eredeti gyártási specifikációval. A tengelyterhelés alatti besorolású könnyű kerék nem biztonságos, bármilyen konstrukció is legyen.
 </details>
 
 **8. Mit kell ellenőriznem, mielőtt Kínából rendelek kerekeket?**
@@ -219,8 +212,7 @@ A névleges keréknek meg kell haladnia az adott tengely terhelését, és meg k
 <details>
 <summary>Válasz</summary>
 
-Erősítse meg az ötvözetet és a temperálást, a pontos rajzot ET-vel és PCD-vel, a terhelhetőséget és a vizsgálati szabványt. Kérjen folyamat bizonyítékot, kötegkódot és dinamikus mérleg jelentést. Hamisított követelés esetén kérjen fényképeket a tuskóról, a présről és az üresről. Teszteljen egy fizetett mintát, mielőtt kiengedi a tartályt.
-
+Erősítse meg az ötvözetet és a temperálást, a pontos rajzot ET-vel és PCD-vel, a terhelési besorolást és a vizsgálati szabványt. Kérjen folyamat bizonyítékot, tételkódot és dinamikus egyensúlyi jelentést. Hamisított követelés esetén kérjen fényképeket a tuskóról, a présről és a nyersdarabról. Mielőtt kiadja a tartályt, ellenőrizze a fizetett mintát.
 </details>
 
 **9. – A kovácsolt kerekek elgörbülnek vagy megrepednek?**
@@ -228,8 +220,7 @@ Erősítse meg az ötvözetet és a temperálást, a pontos rajzot ET-vel és PC
 <details>
 <summary>Válasz</summary>
 
-A kovácsolt kerekek jobban ellenállnak a hajlításnak, mint az öntött kerekek, és általában inkább megrepednek, mintsem deformálódnak egy erős ütközés során. Az öntött kerekek nagyobb valószínűséggel hajlanak meg erős ütközéskor. Egyik nagy kátyút sem éli meg érintetlenül. Ellenőrizze a terhelhetőséget, és vizsgáljon meg minden kereket súlyos ütközés után, függetlenül attól, hogy melyik módszerrel történt.
-
+A kovácsolt kerekek jobban ellenállnak a hajlításnak, mint az öntött kerekek, és általában inkább megrepednek, mint deformálódnak erős ütközéskor. Az öntött kerekek nagyobb valószínűséggel hajlanak meg erős ütközéskor. Egyikük sem éli túl érintetlenül a nagy kátyúkat. Ellenőrizze a terhelési besorolást, és vizsgáljon meg minden kereket súlyos ütközés után, bármelyik módszerrel is.
 </details>
 
 ## Kapcsolódó források

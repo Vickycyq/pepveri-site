@@ -1,7 +1,7 @@
 ---
-title: "Kínai autóalkatrész-exportálási adatok és trendek: amit a vásárlóknak tudniuk kell (2026)"
-description: "A kínai autóalkatrészek exportadatai dekódolva a vásárlók számára. Három adatdefiníció magyarázata, kategóriák bontása, elektromos járművek növekedése, tarifák és változó célállomások – azzal, hogy mit jelentenek az egyes trendek a beszerzés szempontjából."
-lead: "A kínai autóalkatrészek exportadatai dekódolva a vásárlók számára. Három adatdefiníció magyarázata, kategóriák bontása, elektromos járművek növekedése, tarifák és változó célállomások – azzal, hogy mit jelentenek az egyes trendek a beszerzés szempontjából."
+title: "Kínai autóalkatrész-export: adatok és trendek"
+description: "Kína autóalkatrész-exportjának adatai 2025-ből: fő kategóriák, tartományok és növekedési trendek a vásárlók számára értelmezve."
+lead: "Kína autóalkatrész-exportjának adatai 2025-ből: fő kategóriák, tartományok és növekedési trendek a vásárlók számára értelmezve."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Kínai autóalkatrészek beszerzésének alapjai"
@@ -40,11 +40,11 @@ Kezdje itt, mert a legtöbb cikk itt veszít hitelességéből.
 
 2025-ben három különböző adatot fog látni Kína autóalkatrész-exportjára vonatkozóan:
 
-| Czcionka | Sortowanie danych 2025 | Crescimento | O che conta |
+|Forrás|2025-ös ábra|Növekedés|Mit számít|
 |---|---|---|---|
-| CAAM/alfândega (ampli) | 95,1 miliardów dolarów amerykańskich | +2,4% | Prodotto dell'industria automobilistica, definicja ausführliche |
-| Les alfandegárias tradizionali | 95,7 miliardów dolarów amerykańskich | +2,6% | Autopeças tradicionais, escopo aduaneiro |
-| HS 8708 (estremo) | 59,1 miliardów dolarów amerykańskich | +4,07% | 15 kodyków na ces Ziffern: Sob 8708 |
+|CAAM / vám (széles)|95,1 milliárd dollár|+2.4%|Autóalkatrész termékek, széles definíció|
+|Vám hagyományos alkatrészek|95,7 milliárd dollár|+2.6%|Hagyományos autóalkatrészek, vámhatóság|
+|HS 8708 (keskeny)|59,1 milliárd dollár|+4.07%|15 hatjegyű kód a 8708 alatt|
 
 A szakadék nem hiba. Ez egy határ. A tág definíció magában foglalja a gumiabroncsokat, az üvegeket és az akkumulátorokat. A szűk HS 8708 hatókör a járműalkatrészek és tartozékok meghatározott készletét fedi le. Az egyik iparági szervezet a hagyományos alkatrészeket 95,73 milliárd dollárra teszi. Egy HS 8708-at használó kereskedelmi kamara 59,05 milliárd dollárról számol be. Mindkettő helyes ahhoz, amit mérnek.
 
@@ -88,15 +88,15 @@ A cserealkatrészek vásárlója számára ez nyílást hoz létre. Ugyanazok az
 
 A kategória szerinti bontásban a kínai autóalkatrész-export adatai hasznosak a beszerzéshez.
 
-| Kategoria | Esportazione 2025 | Compartilhar / adnotare |
+|Kategória|2025-ös exportérték|Megosztás / megjegyzés|
 |---|---|---|
-| Hauptmerkmale (Motoren, Freilauf, Fahrwerk) | 44,4 miliardów dolarów amerykańskich | 46,4% tradycyjnych dań |
-| Zubehör i Zubehör | 30,7 miliardów dolarów amerykańskich | 32,0% tradycyjnych dań |
-| Pneumatyka | 19,2 miliardów dolarów amerykańskich | +5,8% |
-| Samochód Vidro | 1,46 miliardów dolarów amerykańskich | +0,6% |
-| Teile des Unternehmens (HS 870829) | 10,0 miliardów dolarów amerykańskich | Hauptkategorie der Peça única |
-| Rendszer di raffreddamento (HS 870830) | 8,1 миллиард американских долларов | Второй мажор |
-| Система Родас (HS 870870) | 7,0 миллиардов американских долларов | Terzo większe |
+|Főbb alkatrészek (motorok, fékek, alváz)|44,4 milliárd dollár|A hagyományos alkatrészek 46,4%-a|
+|Tartozékok és szerelvények|30,7 milliárd dollár|A hagyományos alkatrészek 32,0%-a|
+|Gumiabroncsok|19,2 milliárd dollár|+5.8%|
+|Autóipari üveg|1,46 milliárd dollár|+0.6%|
+|Tesztrészek (HS 870829)|10,0 milliárd dollár|A legnagyobb egyrészes kategória|
+|Fékrendszerek (HS 870830)|8,1 milliárd dollár|A második legnagyobb|
+|Kerékrendszerek (HS 870870)|7,0 milliárd dollár|A harmadik legnagyobb|
 
 A kulcsfontosságú alkatrészek – különösen a vázak és a fékrendszerek – uralják a nagy értékű terméket. A karosszéria és a fékelemek a speciális kódokat vezetik. A leggyorsabban növekvő hagyományos kategória a klímaberendezések és kompresszorok voltak, mintegy 21,5%-kal.
 
@@ -159,11 +159,11 @@ Egy kompresszorvásárló ezt a logikát használta arra, hogy versenytársai el
 
 Az exporttérkép az ipari klaszterekkel sorakozik.
 
-| Провинция | Valor de eksportação (Jahr 2025 plus comme un an) | Форза |
+|tartomány|Exportérték (2025. október, egyetlen hónap)|Erő|
 |---|---|---|
-| Shandong | 9,9 miliardów juanów | Pneus, Composants Pesados |
-| Zhejiang | 8,7 miliardów RMB | Peças de desgaste, stampi, eletrônicos |
-| Jiangsu | 6,33 miliardów RMB | Schmerzen im Auto, Präzisionsschäden |
+|Sangtung|9,9 milliárd RMB|Gumiabroncsok, nehéz alkatrészek|
+|Csöcsiang|8,7 milliárd RMB|Kopó alkatrészek, formák, elektronika|
+|Csiangszu|6,33 milliárd RMB|Karosszéria panelek, precíziós alkatrészek|
 
 Ez a három a nemzeti alkatrészexport mintegy 49,5%-át tette ki abban a hónapban. A Jangce-delta önmagában rendszeresen meghaladja a 40%-ot. Ezért számít a klaszterismeret. Ha tudja, melyik tartomány vállalja a részét, tudja, hol kezdje el a keresést. A [Wenzhou és Rui'an útmutató](https://pepveri.com/hu/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) és a [Guangdong hubs Guide](https://pepveri.com/hu/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangdong-auto-parts-hubs/) a két legnagyobb régiót térképezi fel.
 
@@ -174,7 +174,7 @@ Ez a három a nemzeti alkatrészexport mintegy 49,5%-át tette ki abban a hónap
 <details>
 <summary>Válasz</summary>
 
-Ez a meghatározástól függ. A széles körű autóalkatrész-export elérte a 95,1 milliárd dollárt, ami 2,4%-os növekedés a CAAM vámhatósági adatai szerint. A szűkebb "hagyományos autóalkatrészek" adat 95,7 milliárd dollár volt, ami 2,6%-os növekedést jelent. A HS 8708 kategória 59,1 milliárd dollárt ért el, ami 4,07%-os növekedést jelent. A hiányosság statisztikai hatókör, nem hiba.
+Ez a definíciótól függ. A széles körű autóalkatrész-export elérte a 95,1 milliárd dollárt, ami 2,4%-os növekedés a CAAM vámhatósági adatai szerint. A szűkebb "hagyományos autóalkatrészek" adat 95,7 milliárd dollár volt, ami 2,6%-os növekedést jelent. A HS 8708 kategória 59,1 milliárd dollárt ért el, ami 4,07%-os növekedést jelent. A különbség nem statisztikai hiba.
 </details>
 
 **2. Miért különböznek ennyire a kínai autóalkatrész-export adatai?**
@@ -182,7 +182,7 @@ Ez a meghatározástól függ. A széles körű autóalkatrész-export elérte a
 <details>
 <summary>Válasz</summary>
 
-Mert a források különböző határokat használnak. A tág definíció magában foglalja a gumiabroncsokat, az üvegeket és az akkumulátorokat. Egy keskeny csak HS 8708 alkatrészeket számol. Egyik sem rossz, de nem adhatók össze. Mindig ellenőrizze, hogy egy szám melyik definíciót használja, mielőtt összehasonlítja.
+Mert a források különböző határokat használnak. A tág definíció magában foglalja a gumiabroncsokat, az üvegeket és az akkumulátorokat. A szűk definíció csak a HS 8708 alkatrészeket számítja. Egyik sem baj, de nem adhatók össze. Mindig ellenőrizze, hogy egy szám melyik definíciót használja, mielőtt összehasonlítja.
 </details>
 
 **3. – Növekszik vagy lassul az autóalkatrész-export?**
@@ -190,7 +190,7 @@ Mert a források különböző határokat használnak. A tág definíció magáb
 <details>
 <summary>Válasz</summary>
 
-Mindkettő, kategóriától függően. A hagyományos alkatrészek 2-4%-kal nőttek 2025-ben a korábbi kétszámjegyű növekedés után. 2026-ban az ütem az első nyolc hónapban mintegy 8%-ra tért vissza. A lassú kategóriák kiforrottak; a gyorsak új energia és intelligens alkatrészek.
+Mindkettő, kategóriától függően. A hagyományos alkatrészek 2-4%-kal nőttek 2025-ben, a korábbi kétszámjegyű növekedés után. 2026-ban az ütem az első nyolc hónapban körülbelül 8%-ra tért vissza. A lassú kategóriák kiforrottak, a gyorsak az új energiájú és intelligens alkatrészek.
 </details>
 
 **4. Mely autóalkatrészeket exportál leginkább Kína?**
@@ -198,7 +198,7 @@ Mindkettő, kategóriától függően. A hagyományos alkatrészek 2-4%-kal nőt
 <details>
 <summary>Válasz</summary>
 
-A karosszériaelemek 10 milliárd dollárral vezettek 2025-ben, ezt követték a fékrendszerek 8,1 milliárd dollárral, a kerékrendszerek pedig 7 milliárd dollárral. A gumiabroncsok 19,2 milliárd dollárral a fő kategória volt. A hagyományos alkatrészexport 46,4%-át a kulcsalkatrészek tették ki.
+2025-ben körülbelül 10 milliárd dollárral vezettek a karosszériaelemek, ezt követték a fékrendszerek 8,1 milliárd dollárral, a kerékrendszerek pedig 7 milliárd dollárral. A fő kategória 19,2 milliárd dollárral a gumiabroncsok voltak. A hagyományos alkatrészexport 46,4%-át a kulcsalkatrészek tették ki.
 </details>
 
 **5. Hogyan változtatják meg az elektromos járművek alkatrészei Kína exportmixét?**
@@ -206,7 +206,7 @@ A karosszériaelemek 10 milliárd dollárral vezettek 2025-ben, ezt követték a
 <details>
 <summary>Válasz</summary>
 
-Az új energetikai járművek alkatrészei 58,6%-kal, az intelligens alkatrészek pedig 72,4%-kal nőttek 2025-ben, ami messze meghaladja a hagyományos alkatrészeket. A lítium-ion akkumulátorok exportja elérte a 76,7 milliárd dollárt, az akkumulátorok 47,6 milliárd dollárt, és a globális piaci részesedés közel 70%-át.
+2025-ben az új energetikai járművek alkatrészei körülbelül 58,6%-kal, az intelligens alkatrészek pedig 72,4%-kal nőttek 2025-ben, ami jóval meghaladja a hagyományos alkatrészeket. A lítium-ion akkumulátorok exportja elérte a 76,7 milliárd dollárt, az akkumulátorok 47,6 milliárd dollárt és a globális piaci részesedés közel 70%-át.
 </details>
 
 **6. Hogyan befolyásolták az amerikai vámok a kínai autóalkatrész-exportot?**
@@ -214,7 +214,7 @@ Az új energetikai járművek alkatrészei 58,6%-kal, az intelligens alkatrésze
 <details>
 <summary>Válasz</summary>
 
-Az Egyesült Államok mintegy 25%-ra emelte az autóalkatrészekre kivetett vámokat, egyes kategóriák esetében pedig 47,5%-ra emelte az effektív tarifát. Kína részesedése az amerikai autóalkatrész-importban mintegy 20%-ról 7,4%-ra esett vissza. Az export nem omlott össze; Mexikó, Délkelet-Ázsia és a Közel-Kelet felé tolódtak el.
+Az Egyesült Államok mintegy 25%-ra emelte az autóalkatrészekre kivetett vámokat, egyes kategóriákban 47,5%-ra emelte az effektív kulcsot. Kína részesedése az Egyesült Államok autóalkatrész-importjából körülbelül 20%-ról 7,4%-ra esett vissza. Az export nem omlott össze; Mexikó, Délkelet-Ázsia és a Közel-Kelet felé tolódott el.
 </details>
 
 **7. Mely országok vásárolják a legtöbb kínai autóalkatrészt?**
@@ -230,7 +230,7 @@ Az Egyesült Államok mintegy 25%-ra emelte az autóalkatrészekre kivetett vám
 <details>
 <summary>Válasz</summary>
 
-Ez azt jelenti, hogy az ellátási bázis stabil, de változó. A hagyományos alkatrészek versenyképesek maradnak, míg az elektromos járművek és az intelligens komponensek képességei a leggyorsabban nőnek. Ellenőrizze a célállomás tarifáit, és ellenőrizze, hogy a szállító közvetlenül vagy tengerentúli üzemből exportál-e.
+Ez azt jelenti, hogy az ellátási bázis stabil, de változó. A hagyományos alkatrészek továbbra is versenyképesek maradnak, míg az elektromos járművek és az intelligens alkatrészek azok, ahol a képességek a leggyorsabban növekszenek. Ellenőrizze a tarifák kitettségét a célállomáson, és ellenőrizze, hogy a beszállító közvetlenül vagy tengerentúli üzemből exportál-e.
 </details>
 
 ## Kapcsolódó források

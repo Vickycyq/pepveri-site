@@ -1,7 +1,7 @@
 ---
-title: "Szénszálas autóalkatrészek termékfejlesztési munkafolyamata: 3D szkennelés, formázás, felrakás, kikeményedés"
-description: "Kövesse az egyedi szénszálas autóalkatrészeket a 3D-s szkenneléstől a CAD-ig, a formázásig, az elrendezésig, az autoklávban történő kikeményítésig és a vágásig. Ismerje meg, milyen bizonyítékokat kell ellenőrizni az egyes szakaszokban."
-lead: "Kövesse az egyedi szénszálas autóalkatrészeket a 3D-s szkenneléstől a CAD-ig, a formázásig, az elrendezésig, az autoklávban történő kikeményítésig és a vágásig. Ismerje meg, milyen bizonyítékokat kell ellenőrizni az egyes szakaszokban."
+title: "Szénszálas autóalkatrészek fejlesztése Kínában"
+description: "Szénszálas autóalkatrészek fejlesztése Kínában: 3D szkennelés, forma, rétegzés és kötés – hogyan ellenőrizze a gyárat lépésről lépésre."
+lead: "Szénszálas autóalkatrészek fejlesztése Kínában: 3D szkennelés, forma, rétegzés és kötés – hogyan ellenőrizze a gyárat lépésről lépésre."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Beszerzési szempontok"
@@ -44,12 +44,12 @@ Három különbség hajt mindent lefelé.
 - **A penész a felület.** A penész hibája minden darabon megjelenik, ami kikerül belőle.
 - **A Cure meghatározza a tulajdonságokat.** A hő, a nyomás és az idő dönti el, hogy milyen laminátumot kap.
 
-| Кенарий | Формула обработки тампонов | Zusamensetzung aus Kohlenstofffasern |
+|Színpad|Fröccsöntés vagy sajtolás|Szénszálas kompozit|
 |---|---|---|
-| Определенная форма | Кавида де Шиммель де Асо | Колок для стемппло и лечения по апре. |
-| Une Force Sedi de | Материал Grigio | Geben Sie die Faser an, richten Sie aus et bestellen Sie die Kappen. |
-| Темп де Фаррадс | Через минуту в поездке | Цикл боевых действий мойен в час. |
-| Пуой испирарти | Песа конечная | Джедер Таг, представьте себе Prozessregister. |
+|által meghatározott alakzat|Acél formaüreg|Formába, majd kikeményítjük|
+|Az erő onnan származik|Anyagminőség|Száltípus, irány és rétegrend|
+|Ciklusidő|Másodpercektől percekig|A kikeményedési ciklus órákban mérve|
+|Amit ellenőrizhetsz|Kész rész|Minden szakasz, plusz a folyamat rekordjai|
 
 Egy vevő egyszer megkérdezte, hogy miért kerül egy karbon elszívó ötszörösébe a műanyagnak, és ugyanúgy néz ki a polcon. A válasz a lépésekben volt, nem a polcon. A szerszámokat kézzel készítették el, és a gyógyulást feljegyezték. [Prepreg vs wet layup Guide](https://pepveri.com/hu/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-auto-parts-prepreg-wet-layup-dry-carbon/) ismerteti az anyag hátterét.
 
@@ -67,7 +67,7 @@ A nagyobb pontosság nem mindig jobb. Párosítsa a számot a munkával.
 - Valódi jellemzőkkel rendelkező alkatrész visszafejtése: **0,05–0,1 mm**.
 - Méretellenőrzés és szerszámozás: **0,01-0,05 mm**.
 
-A fényes vagy sötét felületekre szkennelés előtt matt permetre van szükség. Ez a bevonat vastagságot ad, ezred hüvelykben mérve. A laza stílusú részen zaj. Szigorú tolerancia mellett nem. Kérdezd meg, hogy a gyár csupaszra vagy bevonattal szkennelték-e, és mit tettek vele.
+A fényes vagy sötét felületekre szkennelés előtt matt permetre van szükség. Ez a bevonat vastagságot ad, ezred hüvelykben mérve. A laza stílusú részen zaj. Szigorú tolerancia mellett nem. Kérdezze meg, hogy a gyár csupaszra vagy bevonattal szkennelték-e, és mit tettek vele.
 
 A szkenner és a koordináta mérőgép különböző feladatokat lát el. A szkenner a teljes felületen felfedi a vetemedést és a visszaugrást. A CMM tanúsítja a néhány szűk tűrési tulajdonságot. Az egyik autóajtó-tanulmányban a CMM-nek négy óra mérésre volt szüksége, plusz több napos programozásra 400 funkcióhoz; a szkenner harminc percig tartott. A legjobb beállítás mindkettőt alkalmazta: először szkennelje le, majd mérje meg a kritikus pontokat.
 
@@ -126,7 +126,7 @@ Prepreg esetén az autokláv általában 120°C körül és 6 bar nyomáson műk
 
 ### Miért fontosabb a gyógyulási jegyzőkönyv, mint a bizonyítvány?
 
-A tanúsítvány szerint a gyár rendelkezik berendezésekkel. A gyógyulási jegyzőkönyv azt mondja, hogy mi történt veled. Kérje a diagramot a ciklusból: felfutás, tartás, nyomás és lehűtés.
+A tanúsítvány szerint a gyár rendelkezik berendezésekkel. A gyógyulási jegyzőkönyv azt mondja, hogy mi történt az Ön alkatrészével. Kérje a diagramot a ciklusból: felfutás, tartás, nyomás és lehűtés.
 
 A csak vákuummal végzett sütőkeményítés olcsóbb, és alkalmas kozmetikai burkolatra vagy kis terhelésű díszítőelemre. Nem éri el ugyanazt a száltérfogatot vagy hézagtartalmat, mint egy autokláv. Ez kompromisszum, nem csalás, ha a folyamat megfelel az alkatrész feladatának. A baj akkor kezdődik, amikor a vevő fizet az autoklávban történő kikeményedésért, és nyilvántartás nélkül megkapja a kemencében szárított alkatrészeket.
 
@@ -134,37 +134,37 @@ A composite brace for a track car looked fine but cracked at a mounting point wi
 
 ## 6. lépés – Bontsa ki, vágja le, fejezze be és ellenőrizze
 
-Az alkatrész durván jön ki a formából. Edges are trimmed, holes are drilled, surfaces are sanded and polished, and a clear coat goes on to protect against UV. Ezután az alkatrészt ellenőrizzük.
+Az alkatrész durván jön ki a formából. A széleket levágják, lyukakat fúrnak, a felületeket csiszolják és polírozzák, és egy átlátszó bevonat védi az UV-sugárzástól. Ezután az alkatrészt ellenőrizzük.
 
-This is where a buyer can finally see and measure the result, and where a good part can be spoiled. Az agresszív vágás letöri a szélét. Gyenge átlátszó szőrzet sárgák. A drilling jig placed wrong moves a mounting hole on every piece.
+Itt végre láthatja és lemérheti a vevő az eredményt, és itt ronthat el egy jó alkatrész. Az agresszív vágás letöri a szélét. Gyenge átlátszó szőrzet sárgák. A drilling jig placed wrong moves a mounting hole on every piece.
 
-| Кенарий | О, что предлагает фабрику | Был ли Sie vergleichen müssen | Фалло комум |
+|Színpad|Amit a gyár szállít|Mit kell ellenőrizni|Gyakori hiba|
 |---|---|---|---|
-| Эсканеар | Scan-Informationen et Anzahl der Brücken | Кобертура, Volumetrische Präzision | Fehler aufgrund oberflächlicher Brillanz, più Fehler |
-| КАНАЛЬЯ | Модельный КРОК клуб ИГЕС | Carte de desvio, espesor de parede. | Ricostruzione con il myo Absicht |
-| Мул де Трабальо | Остаточная версия | Оберфлехлих, фото | Марке-ди-феррамента, копирование после |
-| Формула продукции | Hergestellt aus Kohlenstoff lub alumínium. | Поверхностно, я все тестирую. | Defeito maestro наследие |
-| Бандея | Капа с мулем | Livre de capas, angoli di fibra. | Ausrichtung фальсо |
-| Курара | Ламинат-Курадо | График-Темп-Друк-Температура | Уэкос, Байша Консолидасан. |
-| Финализация | Peça aufgezeichnet und erholt | Джастаге, Песо, Акабадо, Абмессунген. | Bordas desconchadas, амариллафарбен. |
+|Scan|Pontfelhő és szkennelési jelentés|Lefedettség, térfogati pontosság|Fényes felület hiba, rossz varrás|
+|CAD|STEP vagy IGES modell|Eltérési térkép, falvastagság|Rossz szándékkal átépítették|
+|Működő forma|Kész mester|Felület, fényképek|A szerszámnyomokat később másolták|
+|Gyártási forma|Szén vagy alumínium szerszám|Felszíni, próbafelvételek|Öröklött mesterhiba|
+|Layup|Rétegek penészben|Rétegelt könyv, szálszögek|Rossz orientáció|
+|Gyógyítás|Kikeményedett laminált|Idő-nyomás-hőmérséklet diagram|Ürességek, alacsony konszolidáció|
+|Befejezés|Díszített, bevonatos rész|Illeszkedés, súly, kivitel, méretek|A szélek töredezettek, sárgulnak|
 
 For the machining side of trimming and drilling, our [CNC-vel megmunkált autóalkatrészek: Mik ezek, és hogyan lehet egyedi CNC alkatrészeket beszerezni Kínában](https://pepveri.com/hu/resources/auto-parts-sourcing-basics/auto-parts-terms/cnc-machined-auto-parts-sourcing-china/) explains what good in-house capability looks like. És ha továbbra is mérlegeli a szenet az üvegszálhoz, a [szén-üvegszál összehasonlítás](https://pepveri.com/hu/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-vs-fiberglass-auto-parts-differences/) az anyagra vonatkozó döntést az eljárási döntés elé állítja.
 
 ## Ahol a munkafolyamat megszakad – és hogyan lehet elkapni
 
-Three failure modes account for most bad outcomes. Egyik sem látszik egy kész fotón.
+A legtöbb rossz eredményt három hibamód okozza. Egyik sem látszik egy kész fotón.
 
 - **A vizsgálat alapértéke hibás volt.** A modellt egy fényképből, egy másik márka alkatrészéből vagy olyan szkennelésből építették, amelyből hiányzott a javított panel. Fogd meg úgy, hogy megkérdezed, hogy mi lett beolvasva, és megnézed az eltérési térképet.
 - **Egy fő hiba másolva.** Szerszámnyom vagy tompa polírozás a munkaformán átkerült a gyártóformába. Fogja meg úgy, hogy megvizsgálja a mestert, és jóváhagyja az első próbafelvételeket, nem csak egy mintát.
 - **Elhelyezés vagy kúra elsodródott.** A rétegeket a megszokás fektette le, vagy a gyógyulási táblázat nem létezik. Fogja meg úgy, hogy a szállítmány mellé kéri a rétegkönyvet és a ciklusnaplót.
 
-A buyer of carbon mirror caps got three perfect samples and a batch with weave distortion on half the pieces. A mintákat a legjobb kezelő készítette kézzel; a tétel egy másik műszakból érkezett. The fix was a written ply book and a first-article check on every shift.
+Egy karbon tükörkupak vásárlója három tökéletes mintát kapott, és egy tételt, amelyen a darabok felén szövés torzult. A mintákat a legjobb kezelő készítette kézzel; a tétel egy másik műszakból érkezett. A javítás egy írott rétegkönyv és egy első cikk-ellenőrzés volt minden műszakban.
 
-Az alakzatok forrása, aki a munkafolyamatot futtatja. Our [Hogyan találhatunk megbízható szénszálas kompozit gyárakat autóalkatrészek számára Kínában](https://pepveri.com/hu/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/carbon-fiber-composite-factories-china/) and the [Szénszálas autóalkatrészek nagykereskedelmi piacai és speciális kompozitgyárak](https://pepveri.com/hu/resources/auto-parts-sourcing-basics/industrial-clusters-markets/carbon-fiber-markets-vs-factories/) explain which shop type can run each stage.
+Az alakzatok forrása határozza meg, hogy ki futtatja a munkafolyamatot. A [Hogyan találhatunk megbízható szénszálas kompozit gyárakat autóalkatrészek számára Kínában](https://pepveri.com/hu/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/carbon-fiber-composite-factories-china/) és a [szénszálas autóalkatrészek nagykereskedelmi piacai és speciális kompozitgyárak](https://pepveri.com/hu/resources/auto-parts-sourcing-basics/industrial-clusters-markets/carbon-fiber-markets-vs-factories/) útmutatók elmagyarázzák, melyik üzlettípus képes az egyes szakaszok elvégzésére.
 
 ## Hogyan követheti saját részét a munkafolyamatban
 
-Nem kell összetett mérnöknek lenni. Szüksége van egy listára, hogy mit kell kérni minden kapunál. Send it before the first quote so the factory knows you will check.
+Nem kell összetett mérnöknek lenni. Szüksége van egy listára, hogy mit kell kérni minden kapunál. Küldje el az első árajánlat előtt, hogy a gyár tudja, hogy ellenőrizni fogja.
 
 - **At scan:** hogyan lett beolvasva az alkatrész, milyen pontosságot használtak, és az eltérési térképet.
 - **CAD-nál:** a STEP vagy IGES fájlt és a megállapodás szerinti falvastagságot.
@@ -173,81 +173,72 @@ Nem kell összetett mérnöknek lenni. Szüksége van egy listára, hogy mit kel
 - **Kúrakor:** az idő-nyomás-hőmérséklet rekord.
 - **Befejezéskor:** méretek, tömeg, az igazi autóra való illeszkedés és a kivitel szabványa.
 
-| Мост управления приобретением | Эксперименты и уборка | квадо интервир |
+|Vevői ellenőrzési pont|Kért bizonyítékot|Mikor avakozzon közbe|
 |---|---|---|
-| Первоначальный этап механизации | Scan-Information et Wegbeschreibung | Le principe de base не для вашего воитура |
-| Фор дер Херстеллунг. | Die Fotografen Maestras et Tomas de Teste. | Se aparecerem defeitos superficiais |
-| Prima di asseoir sur les ausführen | Hauptbuch és Kurierverfahren. | Подробное объяснение для |
-| Кейн Примейро Артиго | Tableau de la Währung, des Pesos et du Justagekontrolle. | Se non sei registrato |
-| Нет, лос | Informieren Sie sich über die Abmessungen et die Anpassung. | Seien Sie vorsichtig, prima Sie die Genehmigung erhalten |
+|A szerszámozás megkezdése előtt|Szkennelési jelentés és eltérési térkép|Ha az alap alkatrész nem az Ön autója|
+|A gyártás előtt penész|Mesterfotók és próbafelvételek|Ha felületi hibák jelentkeznek|
+|Mielőtt a köteg lefutna|Ply könyv és gyógymód|Ha nincs írott utasítás|
+|Első cikknél|Kötési diagram, súly, illeszkedés ellenőrzése|Ha a rekordok hiányoznak|
+|Szállításkor|Méretezési és befejezési jelentés|Ha az alkatrészek eltávolodnak a jóváhagyott mintától|
 
 Bármely egyedi alkatrész teljes kapukészletéhez a [termékfejlesztési munkafolyamat](https://pepveri.com/hu/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/) megmutatja, hol helyezkednek el ezek a szakaszok egy szélesebb programban.
 
-A szénszálas autóalkatrészek termékfejlesztési munkafolyamatában az a vevő, aki nyilvántartást kér, egészen más eredményt kap, mint az a vevő, aki csak mintákat hagy jóvá. Legyen rövid a kérdések. Kérdezd meg őket minden szakaszban. Írd le a válaszokat.
+A szénszálas autóalkatrészek termékfejlesztési munkafolyamatában az a vevő, aki nyilvántartást kér, egészen más eredményt kap, mint az a vevő, aki csak mintákat hagy jóvá. Legyen rövid a kérdések. Kérdezze meg őket minden szakaszban. Írd le a válaszokat.
 
 ## Gyakran Ismételt Kérdések
 
 <details>
 <summary><strong>1. Mi a munkafolyamat az egyedi szénszálas autóalkatrészek fejlesztéséhez?</strong></summary>
 
-A valódi jármű 3D-s szkennelésétől a szkenneléstől a CAD-re való visszafejtésig, a szerszámok megmunkálásán és a gyártási formákon, az előkészítő vágáson és az elrendezésen, a vákuumzacskózáson és az autoklávban történő kikeményítésen keresztül, majd a CNC-vágáson, kikészítésen és ellenőrzésen keresztül fut. Each stage produces evidence you can check before the next one begins.
-
+Ez egy valódi jármű 3D-s szkennelésétől, a szkenneléstől a CAD-re történő visszafejtésen át, a munkaforma és a gyártási forma, a prepreg vágás és az elrendezés, a vákuumzacskózás és az autoklávban történő keményítés, majd a CNC-vágás, a befejezés és az ellenőrzés, majd a CNC-vágás, befejezés és ellenőrzés. Minden szakasz bizonyítékot szolgáltat, amelyet ellenőrizhet a következő megkezdése előtt.
 </details>
 
 <details>
 <summary><strong>2. Miért kezdődnek a szénszálas alkatrészek 3D szkenneléssel?</strong></summary>
 
-Mert olyan alkatrészt, aminek követnie kell egy autó karosszéria vonalát, nem lehet fotókból vagy más márka mintájából megtervezni. A lézeres szkennelés a valós felületet rögzíti anélkül, hogy bármit eltávolítana vagy fúrna. Külső felszerelési munkáknál általában 0,1-0,5 mm körüli letapogatási pontosság a munkatartomány.
-
+Mert egy alkatrészt, aminek követnie kell az autó karosszéria vonalát, nem lehet fotóból vagy más márka mintájából megtervezni. A lézerszkennelés a valós felületet rögzíti anélkül, hogy bármit is eltávolítana vagy fúrna. Külső felszerelési munkáknál általában 0,1-0,5 mm körüli szkennelési pontosság a munkatartomány.
 </details>
 
 <details>
 <summary><strong>3. Mi a különbség a munkaforma és a gyártóforma között?</strong></summary>
 
-A munkaforma a mester, a jóváhagyott CAD-ból megmunkálva és kézzel megmunkálva. A gyártási forma ettől a mestertől készül, gyakran szénszálból vagy alumíniumból, és valójában ez alkotja az alkatrészeket. A munkaforma felületén lévő hibákat átmásolják a gyártóformába, majd az általa készített minden alkatrészbe.
-
+A munkaforma a mester, amelyet a jóváhagyott CAD alapján megmunkálnak és kézzel készítenek el. A gyártó öntőforma ebből a mesterből készül, gyakran szénszálból vagy alumíniumból, és ez az, ami valójában az Ön alkatrészeit képezi. A munkaforma felületén lévő hibákat átmásolják a gyártási formába, majd az általa készített minden alkatrészbe.
 </details>
 
 <details>
 <summary><strong>4. Mi az a réteges könyv, és miért kérjek ilyet?</strong></summary>
 
-Egy réteges könyv az elrendezési utasítás. Felsorolja az egyes rétegek anyagát, szálirányát és helyzetét a kötegben. A szálirány az, ahonnan a szilárdság származik, így két egyformának tűnő alkatrész nagyon eltérően viselkedhet, ha a rétegeket rossz sorrendben fektetik le. Kérje meg a réteges könyv megtekintését a maga részéről.
-
+A réteges könyv az elrendezési utasítás. Felsorolja az egyes rétegek anyagát, a szálak tájolását és helyzetét a kötegben. A szál iránya az, ahonnan a szilárdság származik, így két egyformának tűnő rész nagyon eltérően viselkedhet, ha a rétegeket rossz sorrendben rakták le. Kérje meg, hogy a saját részéért tekintse meg a rétegkönyvet.
 </details>
 
 <details>
 <summary><strong>5. Mi történik az autoklávban történő kikeményítés során?</strong></summary>
 
-A lefektetett részt vákuum alatt lezárják és autoklávba helyezik, jellemzően 120°C körüli hőmérsékleten és 6 bar nyomáson prepreg esetén. A hő és a nyomás megköti a rétegeket, eltávolítja az üregeket és beállítja a végső formát és tulajdonságait. Egy tipikus ciklus rögzítésre kerül és az alkatrészekkel együtt leszállításra kerül.
-
+A lefektetett részt vákuum alatt lezárják, és autoklávba helyezik, jellemzően 120°C körüli hőmérsékleten és 6 bar nyomáson prepreg esetén. A hő és a nyomás megköti a rétegeket, eltávolítja az üregeket, és beállítja a végső formát és tulajdonságait. Egy tipikus ciklust rögzítenek és szállítanak az alkatrészekkel együtt.
 </details>
 
 <details>
 <summary><strong>6. A sütőben való kikeményítés ugyanaz, mint az autoklávban való kikeményedés?</strong></summary>
 
-Nem. Az autokláv nyomást és hőt is alkalmaz, ami megszilárdítja a laminátumot és csökkenti az üregeket. A csak vákuummal végzett kemencés kikeményítés olcsóbb, és jó lehet kozmetikai vagy kis terhelésű alkatrészekhez, de nem éri el ugyanazt a száltérfogatot vagy üregtartalmat. Igazítsa a folyamatot az alkatrész feladatához.
-
+Nem. Az autokláv hő mellett nyomást is fejt ki, ami megszilárdítja a laminátumot és csökkenti az üregeket. A csak vákuummal végzett kemencés kikeményítés olcsóbb, és jó lehet kozmetikai vagy kis terhelésű alkatrészekhez, de nem éri el ugyanazt a száltérfogatot vagy hézagtartalmat. Igazítsa a folyamatot az alkatrész feladatához.
 </details>
 
 <details>
 <summary><strong>7. Mennyire pontos a szkennelés CAD-be egy szénszálas alkatrész esetében?</strong></summary>
 
-Ez függ a szkennertől, az alkatrész méretétől és felületétől, valamint a felhasználástól. A 0,1 mm körüli kézi szkennelés általános az utángyártott külső munkáknál; A visszafejtéshez gyakran 0,05–0,1 mm-re van szükség. A szám, ami számít, az eltérés a jellemzőknél, amelyeknek illeszkedniük kell, az eltérési térképen látható, nem a címlapolvasó specifikációja.
-
+Ez függ a szkennertől, az alkatrész méretétől és a felülettől, valamint a felhasználástól. A 0,1 mm körüli kézi szkennelés általános az utángyártott külső munkáknál; a visszafejtéshez gyakran 0,05-0,1 mm szükséges. A szám az eltérési térképen feltüntetett jellemzők eltérése, amelyhez illeszkedniük kell, nem pedig a címlapszkenner specifikációja.
 </details>
 
 <details>
 <summary><strong>8. Mennyi ideig tart az egyedi szénszálas alkatrészek fejlesztése?</strong></summary>
 
-Egy egyszerű kozmetikai darab néhány hét alatt megmozdulhat. Egy új munkaformát igénylő alkatrész, több felrakási próba és egy rögzített kikeményedési ciklus általában tovább tart. A szerszámozás a legnagyobb egyedi időblokk. Kérjen szakaszonkénti ütemtervet, minta dátummal minden kapunál.
-
+Egy egyszerű kozmetikai darab néhány hét alatt elköltözhet. Az alkatrész, amelyhez új működő formára, több felrakási próbára és egy rögzített kikeményedési ciklusra van szüksége, általában hosszabb ideig tart. A szerszámozás a legnagyobb időblokk. Kérjen szakaszonkénti ütemezést, minden kapunál minta dátummal.
 </details>
 
 <details>
 <summary><strong>9. Hogyan ellenőrizhetem a kész szénszálas alkatrész minőségét?</strong></summary>
 
-Ellenőrizze a méreteket a jóváhagyott CAD szerint, a súlyt a célhoz képest, a felületi minőséget a megegyezett szabvány szerint, és illeszkedjen a tényleges járműhöz. Szerkezeti részeknél kérje ki a gyógyulási jegyzőkönyvet és egy szakasz- vagy kupontesztet. A vizuális szövés önmagában nagyon keveset árul el az alatta lévő laminátumról.
-
+Ellenőrizze a méreteket a jóváhagyott CAD szerint, a súlyt a célponthoz képest, a felületkiképzést az egyeztetett szabványnak megfelelően, és illeszkedjen a tényleges járműhöz. Szerkezeti részek esetében kérje a kikeményedési jegyzőkönyvet és egy szakasz- vagy kupontesztet. A vizuális szövés önmagában nagyon keveset árul el az alatta lévő laminátumról.
 </details>
 
 ## Kapcsolódó források
@@ -260,7 +251,7 @@ Ellenőrizze a méreteket a jóváhagyott CAD szerint, a súlyt a célhoz képes
 - [Autoalkatrészek termékfejlesztése és testreszabása: Teljes munkafolyamat](https://pepveri.com/hu/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/) – ahol ezek a szakaszok egy szélesebb programban foglalnak helyet.
 - [Autóalkatrészek szerszámozása és öntőformagyártás Kínában: kockázatok, átfutási idő és tulajdonjog](https://pepveri.com/hu/resources/sourcing-considerations/product-development-customization/auto-parts-tooling-mold-making-china/) – a munkaszerszám mögötti szerződés.
 - [Szénszálas autóalkatrészek: Prepreg, Wet Layup, Dry Carbon](https://pepveri.com/hu/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-auto-parts-prepreg-wet-layup-dry-carbon/) – mit jelent a három folyamat.
-- [Hogyan találhatunk megbízható szénszálas kompozit gyárakat Kínában](https://pepveri.com/hu/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/carbon-fiber-composite-factories-china/) – válassza ki az egyes szakaszokat futtató üzletet.
+- [Hogyan találhatunk megbízható szénszálas kompozit gyárakat autóalkatrészek számára Kínában](https://pepveri.com/hu/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/carbon-fiber-composite-factories-china/) – válassza ki az egyes szakaszokat futtató üzletet.
 - [Kínai szénszálas és kompozit autóalkatrészek ipari klaszterei](https://pepveri.com/hu/resources/auto-parts-sourcing-basics/industrial-clusters-markets/carbon-fiber-auto-parts-clusters/) – ahol a rétegeket készítik.
 - [Szénszálas anyagok nyomon követhetősége: A rosttételtől a kész alkatrészig](https://pepveri.com/hu/resources/sourcing-considerations/supplier-verification-factory-audit/carbon-fiber-material-traceability/) – hogyan kapcsolják össze a rekordok a köteget egy alkatrészhez.
 - [CNC-vel megmunkált autóalkatrészek: beszerzés Kínából](https://pepveri.com/hu/resources/auto-parts-sourcing-basics/auto-parts-terms/cnc-machined-auto-parts-sourcing-china/) – a vágás és a fúrás szakasza.

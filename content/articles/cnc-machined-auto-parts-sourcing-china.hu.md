@@ -1,7 +1,7 @@
 ---
-title: "CNC-vel megmunkált autóalkatrészek: Mik ezek, és hogyan lehet egyedi CNC alkatrészeket beszerezni Kínában"
-description: "Ismerje meg, melyek a CNC-vel megmunkált autóalkatrészek, melyik folyamat illik az Ön tervéhez, hogyan kell rajzokat küldeni, megvizsgálni egy kínai beszállítót, és ellenőrizni a minőséget FAI és CMM jelentésekkel."
-lead: "Ismerje meg, melyek a CNC-vel megmunkált autóalkatrészek, melyik folyamat illik az Ön tervéhez, hogyan kell rajzokat küldeni, megvizsgálni egy kínai beszállítót, és ellenőrizni a minőséget FAI és CMM jelentésekkel."
+title: "CNC-megmunkált autóalkatrészek Kínából"
+description: "CNC-vel megmunkált autóalkatrészek beszerzése Kínából: folyamatok, anyagok, tűrések és ellenőrzési pontok egyedi rendelésekhez."
+lead: "CNC-vel megmunkált autóalkatrészek beszerzése Kínából: folyamatok, anyagok, tűrések és ellenőrzési pontok egyedi rendelésekhez."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Kínai autóalkatrészek beszerzésének alapjai"
@@ -50,14 +50,14 @@ Egy kaliforniai módosító márkának 300 alumínium távtartóra volt szüksé
 
 A legtöbb vásárló úgy mondja, hogy "CNC", mintha egyetlen folyamatról lenne szó. Ez a módszerek családja. Válassza ki a rosszat, és fizet a nem szükséges beállításokért.
 
-| Процессы | przyjdz do funzione | Лучший влач | Пецци Типичи |
+|Folyamat|Hogyan működik|Legjobb hozzá|Tipikus részek|
 |---|---|---|---|
-| Фресадо де 3 Эхеса | La Ferramenta si Sposta w X, Y és Z. | Карас Планас, Ранурас, Болсильос. | Суппорти, Плакас, Каркасас. |
-| Фресадо де 4 Эхеса | Agréga un giratorio. | Меркмале в различных категориях. | Колеторы, блоки криво |
-| Frais de 5 ODP | Die einzelnen Stahlbleche sind in einer einzigen Configuration aufgebaut | Oberflächen der Buchform, angepasste Geometrie | Импульсори, воли, форма. |
-| Торната ЧПУ | Der Arbeitsaufwand Liegt bei, die Bearbeitung Permanente és Gewährleistet | Caratteristica Redondas et Zylinder. | Эхеш, Пасадорес, Каскильос, Конекторес. |
-| Торнадо типо suíço | Apoie-se no ponto de corte. | Гранде, Гранде и Пикколо Дуршмессер. | Используйте миниатюрный формат, пожалуйста, убедитесь. |
-| Электроэрозия да Хило | Электрический шкаф или большой материал. | Metais duros, perfis finos. | Engranajes, Matrizen, Ranuras intrinsèques |
+|3 tengelyes marás|A szerszám X-en, Y-n és Z-n mozog|Lapos arcok, rések, zsebek|Tartók, lemezek, házak|
+|4 tengelyes marás|Hozzáad egy forgó tengelyt|Jellemzők több oldalon|Elosztók, íves blokkok|
+|5 tengelyes marás|A szerszám összetett szögeket ér el egy beállítással|Szabad formájú felületek, feszes geometria|Járókerekek, aeroalkatrészek, formák|
+|CNC esztergálás|A munkadarab forog, a szerszám fixen marad|Kerek és hengeres vonások|Tengelyek, csapok, perselyek, csatlakozók|
+|Svájci típusú esztergálás|Támasz a vágási ponton|Hosszú, vékony, kis átmérőjű részek|Miniatűr tengelyek, precíziós csapok|
+|Huzal EDM|Az elektromos kisülés levágja az edzett anyagot|Keményfémek, finom profilok|Fogaskerekek, matricák, bonyolult nyílások|
 
 ### A marás és esztergálás különböző problémákat old meg
 
@@ -79,13 +79,13 @@ A svájci típusú esztergagépek közvetlenül a vágónál támasztják meg a 
 
 Az anyagválasztás megváltoztatja a részvény árát és a vágás idejét is. Az alumínium 6061 könnyen megmunkálható és olcsó. A rozsdamentes 304 és 316L ellenáll a korróziónak, de keményedik. A Titanium Grade 5 erős és lassan vágható. Sárgaréz gépek gyorsan. A PEEK és POM ott szolgál, ahol a fém túl nehéz vagy vezetőképes.
 
-| Родзина материалув | Comuni di Grado | Nous sommes Käufer si éligants | Примечание о механизации |
+|Anyagi család|Közös osztályzatok|Miért választják a vevők|Megmunkálási megjegyzés|
 |---|---|---|---|
-| Аллюминио | 6061, 7075, 6082 | Лигеро, форте, анодиз бэм. | Schnelle Reinigung et Reduzierung der Bearbeitungszeit |
-| Acciaio inossidabile | 304, 316Л, 17-4ПХ | Corrosioni beständigkeit, Kraft. | Mais devagar, o trabalho se Agenta |
-| Титан | Гриджио 2, Гриджио 5 | Höhere Widerstandsfähigkeit gegenüber Peso | Garde d'outils lent et haut |
-| Latão et cuivre | С360, С110 | Кондотто, meccanica semplece. | Быстро, чипсы не принесут больше пользы |
-| Энгария-Кунстштофф | ПИК, ПОМ, Нагель | Луз, Widestandskraft Química. | Увага калорий и аллеранца. |
+|Alumínium|6061, 7075, 6082|Könnyű, erős, jól eloxál|Gyors, alacsony szerszámkopás|
+|Rozsdamentes acél|304, 316L, 17-4PH|Korrózióállóság, szilárdság|Lassabban, a munka megkeményedik|
+|Titán|2. évfolyam, 5. évfolyam|Nagy szilárdság/súly|Lassú, magas szerszámköltség|
+|Sárgaréz és réz|C360, C110|Vezetőképesség, könnyű megmunkálás|Gyors, a chipek kezelhetők|
+|Műszaki műanyag|PEEK, POM, nylon|Könnyű, vegyszerálló|Figyeld a hőséget és a toleranciát|
 
 A befejezés növeli a költségeket és az átfutási időt. Az eloxálás alumínium színt és felületvédelmet ad. A szemcseszórás eltávolítja a szerszámnyomokat. A passziválás védi a rozsdamentes acélt. A bevonat és a porfestés újabb lépést jelent, gyakran a gépműhelyen kívül.
 
@@ -95,7 +95,7 @@ Egy világítástechnikai márka 1500 eloxált házat rendelt. A részek fele m�
 
 ## Hogyan készítsünk rajzokat és fájlokat egy kínai CNC üzlethez
 
-Az Ön rajza a szerződés. A homályos rajz egy homályos idézetet és egy nem illő részt idéz elő. Küldjön 3D STEP vagy IGES fájlt egy 2D rajzzal együtt PDF vagy DWG formátumban. A CNC-vel megmunkált autóalkatrészek minősége itt kezdődik, jóval a gép futása előtt.
+Az Ön rajza a szerződés. A homályos rajz egy homályos árajánlatot és egy nem illő részt idéz elő. Küldjön 3D STEP vagy IGES fájlt egy 2D rajzzal együtt PDF vagy DWG formátumban. A CNC-vel megmunkált autóalkatrészek minősége itt kezdődik, jóval a gép futása előtt.
 
 Jelölje egyértelműen ezeket a tételeket:
 
@@ -132,14 +132,14 @@ A gyár vagy a kereskedő megváltoztatja az egyenletet. Egy gyár közvetlen m�
 
 A végső ellenőrzés rossz alkatrészeket talál a létezésük után. Addigra már egy egész tétel elsodródott. A szerszámkopás és a hő lassan mozog a méretekben futás közben. A gép még vágás közben is ellenőrizni kell.
 
-| Контроль | Куандо | Que адвокат |
+|Ellenőrzőpont|Mikor|Mit kérjen|
 |---|---|---|
-| Überarbeitung des Buchs et des DFM. | Prima della produkcja | Проблема сигналато, модель фертиггестеллт |
-| Контроль материалов | Легада де Эсток | Molino-, Lot- et Kalorienzertifizierung. |
-| Первая выставка | Hauptteil от 3 до 5 номеров | Информация о расчетах FAI о расчетах, связанных с CMM |
-| Процесс контроля | 25%, 50%, 75% по льготному тарифу | Тайле: Понтуа, SPC-Grafik |
-| Заключительные испытания | после поездки | Informieren Sie sich vollständig über die Abmessungen et die Oberflächenüberprüfung. |
-| zweryfikuj gli elements velanti | Prima di empacar | Информационная информация и информация о сборе имплантатов. |
+|Rajz és DFM áttekintés|Gyártás előtt|Megjelölt problémák, véglegesített modell|
+|Anyagellenőrzés|Anyag érkezésekor|Malombizonyítvány, tétel és hőszám|
+|Első cikkvizsgálat|Az első 3-5 rész|FAI jelentés hozzárendelve a rajzhoz, CMM adatokhoz|
+|Folyamat közbeni ellenőrzések|25%, 50%, 75% futás|Spot méretek, SPC táblázatok|
+|Végső ellenőrzés|A futtatás után|Teljes méretjelentés, felület ellenőrzés|
+|Kimenő csekk|Csomagolás előtt|Vizuális riport, csomagolás fotók|
 
 A FAI a legértékesebb lépés. A hangerő megkezdése előtt összehasonlít minden tűrésfeliratot egy valós résszel. Írásban hagyja jóvá a mintát. Ezután ragadja meg a szállítót.
 
@@ -181,7 +181,7 @@ Egy német vevő egyszer kihagyta a FAI-t, hogy egy hetet spóroljon az indulás
 <details>
 <summary>Válasz</summary>
 
-Ezek tömör fém- vagy műanyagtömbből számítógép-vezérelt eszközökkel vágott alkatrészek. Digitális program irányítja a vágót, így a forma, a tűrés és a felületi minőség nem a formából, hanem a rajzból származik. A CNC megfelel a szűk tűréseknek, az összetett geometriának és az alacsony és közepes térfogatoknak.
+Számítógép-vezérelt eszközökkel tömör fém- vagy műanyagtömbből kivágott alkatrészekről van szó. Digitális program irányítja a vágót, így a forma, a tűrés és a felületkiképzés nem a formából, hanem a rajzból származik. A CNC megfelel a szűk tűréseknek, a bonyolult geometriának és a kis és közepes térfogatoknak.
 </details>
 
 **2. Mikor használjak CNC-t öntés vagy bélyegzés helyett?**
@@ -189,7 +189,7 @@ Ezek tömör fém- vagy műanyagtömbből számítógép-vezérelt eszközökkel
 <details>
 <summary>Válasz</summary>
 
-Használjon CNC-t prototípusokhoz, kis mennyiségekhez, szűk tűrésekhez és gyakran cserélődő alkatrészekhez. A nagy mennyiségű, egyszerű formák öntése vagy sajtolása nyer, ha a szerszámozást kifizették. A szokásos megtérülési mutató a szerszámtól függően több száz és több ezer darab között mozog.
+Használjon CNC-t prototípusokhoz, kis mennyiségekhez, szűk tűrésekhez és gyakran cserélődő alkatrészekhez. A nagy mennyiségű egyszerű formák öntése vagy bélyegzése nyer, miután a szerszámokat kifizették. A szokásos nullszaldós érték a szerszámtól függően több száz és több ezer darab között mozog.
 </details>
 
 **3. Mi a különbség a CNC marás és a CNC esztergálás között?**
@@ -197,7 +197,7 @@ Használjon CNC-t prototípusokhoz, kis mennyiségekhez, szűk tűrésekhez és 
 <details>
 <summary>Válasz</summary>
 
-A marás megforgatja a szerszámot egy rögzített munkadarab körül, és lapos felületeket, hornyokat és zsebeket készít. Az esztergálás a munkadarabot egy rögzített szerszámhoz forgatja, és tengelyeket, csapokat és kör alakú elemeket készít. Sok alkatrésznek mindkettőre szüksége van, gyakran egy összeállításban.
+A marás megpörgeti a szerszámot egy rögzített munkadarab körül, és lapos felületeket, hornyokat és zsebeket készít. Az esztergálás a munkadarabot egy rögzített szerszámhoz forgatja, és tengelyeket, csapokat és kör alakú elemeket készít. Sok alkatrésznek mindkettőre szüksége van, gyakran egy összeállításban.
 </details>
 
 **4. Szükségem van 5 tengelyes CNC-re a magam részéről?**
@@ -205,7 +205,7 @@ A marás megforgatja a szerszámot egy rögzített munkadarab körül, és lapos
 <details>
 <summary>Válasz</summary>
 
-Csak ha a geometriának szüksége van rá. Az öttengelyes megmunkálás összetett felületeket ér el egy beállítással, és csökkenti a kezelési hibákat, de az óradíj magasabb. Egy egyszerű konzol egy 3 tengelyes gépen olcsóbb. Kérje meg a szállítót, hogy indokolja meg a tengelyszámot a rajzán.
+Csak ha a geometriának szüksége van rá. Az öttengelyes megmunkálás egy összeállításban eléri az összetett felületeket, és csökkenti a kezelési hibákat, de az óradíj magasabb. Egy egyszerű konzol egy 3 tengelyes gépen olcsóbb. Kérje meg a szállítót, hogy indokolja meg a tengelyszámot a rajzán.
 </details>
 
 **5. – Milyen toleranciát tud elviselni egy kínai CNC bolt?**
@@ -213,7 +213,7 @@ Csak ha a geometriának szüksége van rá. Az öttengelyes megmunkálás össze
 <details>
 <summary>Válasz</summary>
 
-Sok üzlet plusz-mínusz 0,01 mm-t ajánl szabványos gyártási képességként. A kiválasztott jellemzők elérhetik a 0,005 mm-t, a köszörülés pedig a 0,002 mm-t. Kérdezze meg, mely jellemzők tartják fenn a tűréshatárt, melyik anyagon, hogyan mérik és szabályozzák-e a hőmérsékletet.
+Sok üzletben plusz-mínusz 0,01 mm-t adnak meg szabványos gyártási képességként. A kiválasztott jellemzők elérhetik a 0,005 mm-t, a csiszolás pedig a 0,002 mm-t. Kérdezze meg, mely jellemzők tartják fenn a tűréshatárt, melyik anyagon, hogyan mérik és szabályozzák-e a hőmérsékletet.
 </details>
 
 **6. Mi az első cikkvizsgálat, és miért számít?**
@@ -221,7 +221,7 @@ Sok üzlet plusz-mínusz 0,01 mm-t ajánl szabványos gyártási képességként
 <details>
 <summary>Válasz</summary>
 
-A FAI az első rész vagy kis köteg teljes dimenziós ellenőrzése, amely a rajzon lévő minden kiemeléshez van hozzárendelve. A mennyiségi gyártás előtt észleli a hibákat. Kérjen FAI-jelentést a CMM-adatokkal, és hagyja jóvá a mintát, mielőtt a szállító folytatná.
+A FAI az első alkatrész vagy kis tétel teljes méretellenőrzése, amely a rajzon lévő minden felirathoz van hozzárendelve. A mennyiségi gyártás előtt észleli a hibákat. CMM-adatokat tartalmazó FAI-jelentést igényel, és hagyja jóvá a mintát, mielőtt a szállító folytatná.
 </details>
 
 **7. Hogyan igazolhatok egy CNC megmunkálási beszállítót Kínában?**
@@ -229,7 +229,7 @@ A FAI az első rész vagy kis köteg teljes dimenziós ellenőrzése, amely a ra
 <details>
 <summary>Válasz</summary>
 
-Ellenőrizze a vállalkozói engedélyt és az Egységes Társadalmi Hitelkódot az országos nyilvántartásban. Ellenőrizze, hogy a tanúsítvány hatálya kiterjed a CNC megmunkálásra az Ön alkatrészét gyártó helyszínen. A kötet elhelyezése előtt kérjen géplistát, CMM-jelentést és DFM-visszajelzést.
+Ellenőrizze a vállalkozási engedélyt és az Egységes Társadalmi Hitelkódot az országos nyilvántartásban. Ellenőrizze, hogy a tanúsítvány hatálya kiterjed a CNC-megmunkálásra az Ön részét készítő helyszínen. Kérjen géplistát, CMM-jelentést és DFM-visszajelzést a kötet elhelyezése előtt.
 </details>
 
 **8. Miért különbözik annyira két CNC árajánlat?**
@@ -237,7 +237,7 @@ Ellenőrizze a vállalkozói engedélyt és az Egységes Társadalmi Hitelkódot
 <details>
 <summary>Válasz</summary>
 
-Az árajánlat elrejtheti a különböző anyagokat, gépórákat, beállítási költségeket, felületeket és ellenőrzési kört. A mezőny alatti ár általában olcsóbb osztályzatot, kihagyott műveleteket vagy kevesebb ellenőrzést jelent. Az összehasonlítás előtt kérje le a sorok bontását.
+Az árajánlat különféle anyagokat, gépórákat, beállítási költségeket, felületeket és ellenőrzési kört rejthet el. A mezőny alatti ár általában olcsóbb minőséget, kihagyott műveleteket vagy kevesebb ellenőrzést jelent. Összehasonlítás előtt kérje le a tételek bontását.
 </details>
 
 **9. Milyen fájlokat kell küldenem CNC árajánlatért?**
@@ -245,7 +245,7 @@ Az árajánlat elrejtheti a különböző anyagokat, gépórákat, beállítási
 <details>
 <summary>Válasz</summary>
 
-Küldjön egy 3D STEP vagy IGES fájlt, valamint egy 2D rajzot PDF vagy DWG formátumban. Jelölje meg a tűréseket, az anyagot, a felületkezelést, az alappontokat és a bal vagy jobb tájolást. Az a szállító, aki kérdéseket tesz fel a rajzról, általában nagyobb biztonságban van, mint az, aki egy órán belül árajánlatot ad.
+Küldjön egy 3D STEP vagy IGES fájlt, valamint egy 2D rajzot PDF vagy DWG formátumban. Jelölje meg a tűréseket, az anyagot, a felületkezelést, a nullpontokat és bármilyen balra vagy jobbra tájolást. Az a beszállító, aki kérdéseket tesz fel a rajzról, általában nagyobb biztonságban van, mint az, aki egy órán belül árajánlatot ad.
 </details>
 
 ## Kapcsolódó források

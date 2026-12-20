@@ -1,7 +1,7 @@
 ---
-title: "Kínai szénszálas és kompozit autóalkatrészek ipari klaszterei"
-description: "A kínai szénszálas autóalkatrész-ipar három rétegből áll, nem egy piacból. Ismerje meg, melyik klaszter készít nyersszálat, módosító alkatrészeket és szerkezeti elemeket – és hogyan szerezheti be ezeket."
-lead: "A kínai szénszálas autóalkatrész-ipar három rétegből áll, nem egy piacból. Ismerje meg, melyik klaszter készít nyersszálat, módosító alkatrészeket és szerkezeti elemeket – és hogyan szerezheti be ezeket."
+title: "Szénszálas autóalkatrész-klaszterek Kínában"
+description: "Kína szénszálas és kompozit autóalkatrész-klaszterei: hol gyártanak szénszálas alkatrészt, és hogyan válasszon megbízható gyárat?"
+lead: "Kína szénszálas és kompozit autóalkatrész-klaszterei: hol gyártanak szénszálas alkatrészt, és hogyan válasszon megbízható gyárat?"
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Kínai autóalkatrészek beszerzésének alapjai"
@@ -68,7 +68,7 @@ A nedves szén nem rossz termék. A szénszálas autóalkatrészek, például a 
 
 ### Hogyan lehet észrevenni a különbséget
 
-Tegye fel ezeket a kérdéseket, mielőtt összehasonlítja az idézeteket:
+Tegye fel ezeket a kérdéseket, mielőtt összehasonlítja az árajánlatokat:
 
 - Az anyag **prepreg vagy nedves layup**? Írásban kapja meg a választ.
 - Van egy **autoclave** a helyszínen? Kérj róla fényképet.
@@ -77,12 +77,12 @@ Tegye fel ezeket a kérdéseket, mielőtt összehasonlítja az idézeteket:
 
 Az egyik vásárló összehasonlított két karbon burkolatot, amelyek a fényképeken egyformák voltak. Az egyik 6,2 kg volt. A másik 9,8 kg volt. Az olcsóbbnak tűnő változat valójában száraz szén volt. A nehezebb volt a nedves layup vastag átlátszó bevonattal. A fotók elrejtették a különbséget; a skála nem.
 
-| Írja be | Folyamat | Súly | Erő | Tipikus használat | Relatív ár |
+|Írja be|Folyamat|Súly|Erő|Jellemző használat|Relatív ár|
 |---|---|---|---|---|---|
-| Száraz szén (prepreg) | Autoklávban keményített prepreg | Legalacsonyabb | Legmagasabb | Teljesítmény, szerkezeti, prémium aero | $$$ |
-| Nedves szén | Kézi fektetés vagy infúzió | Közepes | Közepes | Vizuális alkatrészek, kárpitok, olcsó aero | $$ |
-| Kovácsolt szén | Vágott szálas préseléssel öntött | Közepes | Közepes | Belső díszítés, egyedi minták | $$ |
-| Karbon kinézetű műanyag | Nyomtatott vagy bélyegzett minta | N/A | Alacsony | Csak dekoráció | $ |
+|Száraz szén (prepreg)|Autoklávban keményített prepreg|Legalacsonyabb|Legmagasabb|Teljesítmény, szerkezeti, prémium aero|$$$|
+|Nedves szén|Kézi fektetés vagy infúzió|Közepes|Közepes|Vizuális alkatrészek, kárpitok, olcsó aero|$$|
+|Kovácsolt szén|Vágott szálas préseléssel öntött|Közepes|Közepes|Belső díszítés, egyedi minták|$$|
+|Karbon kinézetű műanyag|Nyomtatott vagy bélyegzett minta|N/A|Alacsony|Csak dekoráció|$|
 
 ## A szálminőségű vásárlóknak tudniuk kell
 
@@ -92,13 +92,13 @@ A szénszál nem egy anyag. Osztályokban van, és az osztály határozza meg az
 
 A "T" szám a szakítószilárdságra utal. A magasabb minőségűek erősebbek és merevebbek, és sokkal többe kerülnek.
 
-| Fokozat | kb. erő | Hol használják | Beszerzési megjegyzés |
+|évfolyam|kb. erőt|Hol használják|Beszerzési megjegyzés|
 |---|---|---|---|
-| T300 | Szabványos modulus | Megjelenési alkatrészek, belső kárpitozás, sok aeroalkatrész | Kína exportjának támasza, széles körben elérhető |
-| T700 | Nagy szilárdság | Teljesítményalkatrészek, némi szerkezeti felhasználás | Továbbra is erősen támaszkodik a japán és az amerikai kínálatra |
-| T800 | ≥6000 MPa | Repülés, csúcskategóriás autóipar | A kínai gyártók immár versenyképesek a specifikációk alapján |
-| T1000 / T1100 | Nagyon nagy szilárdságú | Légi és kozmikus eszközök elleni védelem | Korlátozott kínai kötet |
-| T1200 | A legmagasabb sorozatgyártású minőség | Élvonalbeli alkalmazások | A kínai gyártó a globális csúcserőt képviseli |
+|T300|Szabványos modulus|Megjelenési alkatrészek, belső kárpitozás, sok aeroalkatrész|Kína exportjának támasza, széles körben elérhető|
+|T700|Nagy szilárdság|Teljesítményalkatrészek, némi szerkezeti felhasználás|Továbbra is erősen támaszkodik a japán és az amerikai kínálatra|
+|T800|≥6000 MPa|Repülés, csúcskategóriás autóipar|A kínai gyártók immár versenyképesek a specifikációk alapján|
+|T1000 / T1100|Nagyon nagy szilárdságú|Repülés, védelem|Korlátozott kínai kötet|
+|T1200|A legmagasabb sorozatgyártású minőség|Élvonalbeli alkalmazások|A kínai gyártó a globális csúcserőt képviseli|
 
 A kínai gyártók valóban előrehaladást értek el. Egy cég elérte a T1200-as próbagyártást. Egy másik 6000 MPa feletti szakítószilárdságú és 380 GPa feletti modulusú T800-as szálról számolt be, amely bizonyos mércékben megegyezik egy jól ismert japán riválissal, vagy meg is veri azt. A japán és az amerikai vállalatok azonban továbbra is a T700 feletti piac mintegy 82%-át birtokolják. A kötegek konzisztenciája és tanúsítása ott tartja őket.
 
@@ -132,15 +132,15 @@ Válassza ezt a klasztert szerkezeti szénszálas autóalkatrészekhez, biztons�
 
 Az exportszámok azt mutatják, hogy milyen gyorsan fejlődik ez az ágazat.
 
-| Metrikus | 2025-ös ábra | Miért számít |
+|Metrikus|2025-ös ábra|Miért számít|
 |---|---|---|
-| Szénszálas autóalkatrészek exportja | 4,72 milliárd dollár, 31,6%-os növekedés | A külföldi kereslet gyorsan nő |
-| A globális kereskedelem részesedése | 22,8% | Kína jelentős beszállító, nem pedig rés |
-| Export Európába | az összes 42,5%-a | Az illeszkedés és az uniós szabályok számítanak |
-| Exportálás Észak-Amerikába | az összes 28,3%-a | A DOT és a helyi előírások érvényesek |
-| Alkalmazási penetráció | 6,9%, a 2023-as 4,1%-ról | Felgyorsul az örökbefogadás |
-| Autó-minőségű hozam | 82,7%, 9 pontos emelkedés két év alatt | A minőség javul, de nem tökéletes |
-| Átlagos exportár | 14,79 USD/kg | Az alacsony ár gyakran alacsonyabb minőségű szálat jelent |
+|Szénszálas autóalkatrészek exportja|4,72 milliárd dollár, 31,6%-os növekedés|A külföldi kereslet gyorsan nő|
+|A globális kereskedelem részesedése|22.8%|Kína jelentős beszállító, nem pedig rés|
+|Export Európába|az összes 42,5%-a|Az illeszkedés és az uniós szabályok számítanak|
+|Exportálás Észak-Amerikába|az összes 28,3%-a|A DOT és a helyi előírások érvényesek|
+|Alkalmazási penetráció|6,9%, a 2023-as 4,1%-ról|Felgyorsul az örökbefogadás|
+|Autó-minőségű hozam|82,7%, 9 pontos emelkedés két év alatt|A minőség javul, de nem tökéletes|
+|Átlagos exportár|$14.79/kg|Az alacsony ár gyakran alacsonyabb minőségű szálat jelent|
 
 Az új energia a növekedés motorja a kínai szénszálas autóalkatrészek számára. Az új energetikai járművek szénszálas alkatrészeinek exportja 41,2%-kal nőtt 2026 első negyedévében. Az akkumulátordobozok és a karbon hajtótengelyek adják a hazai kereslet több mint felét, és ez az arány folyamatosan növekszik. Amint az [EV-alkatrészek útmutatója](https://pepveri.com/hu/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/) elmagyarázza, a könnyű súly közvetlenül a hatótávolságot jelenti.
 

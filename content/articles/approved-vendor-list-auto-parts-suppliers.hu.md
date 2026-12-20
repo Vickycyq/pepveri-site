@@ -1,7 +1,7 @@
 ---
-title: "Az autóalkatrész-beszállítók rangsorolása és irányítása ellenőrzés után: Jóváhagyott szállítólista-stratégia"
-description: "Változtassa át a sikeres auditot folyamatos ellenőrzéssé. Készítsen jóváhagyott szállítói listát, értékelje a szállítókat, állítson be KPI-indítókat, futtasson CAPA-hurkokat, és melegen tartsa a biztonsági mentési forrást."
-lead: "Változtassa át a sikeres auditot folyamatos ellenőrzéssé. Készítsen jóváhagyott szállítói listát, értékelje a szállítókat, állítson be KPI-indítókat, futtasson CAPA-hurkokat, és melegen tartsa a biztonsági mentési forrást."
+title: "Jóváhagyott beszállítói lista autóalkatrészekhez"
+description: "Jóváhagyott beszállítói lista (AVL) autóalkatrészekhez: minősítés, éves audit és rendelési szabályok a kínai gyárak biztonságos kezeléséhez."
+lead: "Jóváhagyott beszállítói lista (AVL) autóalkatrészekhez: minősítés, éves audit és rendelési szabályok a kínai gyárak biztonságos kezeléséhez."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Beszerzési szempontok"
@@ -48,12 +48,12 @@ Azok a vásárlók, akik komoly AVL-t vezetnek, gyorsabban hoznak döntéseket. 
 
 A lapos névlista nem AVL. Ez egy címjegyzék. Az igazi AVL minden beszállítót minősít, és az osztályzathoz következményeket köt.
 
-| Класификация | Уручом поноуни | Пшеслий командосов | Повторз |
+|évfolyam|Állapot|Rendelési engedély|Felülvizsgálat|
 |---|---|---|---|
-| А – Затвердзенье | Rendimento estável és Totalement Qualifie | Vollständiger Band, программа на выбор. | Реаудитория-Ярбух |
-| Б-Бедингт | Eingeordnet mit einem Element des besseren Names | Normalerweise gibt es keine neuen Program. | Траттаменто 90 дней |
-| C – Доступ Либерте | Исправление проблем | Одна минута не автоматична | Mensuellement jusqu'au cierre |
-| Д-Энткалкт | Я свободен, если ты хочешь | Невозможно использовать только новый продукт | Ricalificar dede o passo um |
+|A – Jóváhagyva|Teljesen minősített, stabil teljesítmény|Teljes mennyiség, prioritási programok|Éves újraaudit|
+|B – Feltételes|Minősített, megnevezett fejlesztési feladattal|Normál rendelések, új programok nélkül|90 napos felülvizsgálat|
+|C – Próbaidőszak|Súlyos probléma javítása|Csak kis rendelések, automatikus kiadás nélkül|Havonta a lezárásig|
+|D – Kizárt|Nem felelt meg vagy önként kilépett|Nincs új beszerzési rendelés|Újra minősítés az első lépéstől|
 
 Írja be a hatókört minden sorba. A fékrotorokhoz jóváhagyott beszállítók nem kapnak automatikusan jóváhagyást a fékbetétekhez, és előfordulhat, hogy az utángyártott alkatrészek gyártására minősített üzem nem jogosult az OE-programra. Jegyezze fel az alkatrészcsaládot, a helyszínt, a jóváhagyás dátumát és azt a személyt, aki aláírta.
 
@@ -69,14 +69,14 @@ Egy lengyel vásárló egy négy oszlopot tartalmazó táblázatot vezetett ehhe
 
 A pontozókártya a lista motorja. A véleményeket számokká alakítja, amelyeket beszállítók és hónapok között összehasonlíthat.
 
-| Категория | Типико песо | Медида | Чционка |
+|Kategória|Jellemző súly|Mérőszám|Forrás|
 |---|---|---|---|
-| Якошч | 30% | PPM, Rückfalltaxa, Defizitflucht | Ispezione, Reklamationen. |
-| Энтрега | 25% | Insgesamt Pontualidade, вариация Einstiegstempos | Полецения д'ачат, рецепты |
-| Кот | 15% | Stabilität der Preise, Zahlungsbedingungen, Lagerverwahrung. | Cotações, Fatos |
-| Вражливосьц | 10% | Cotização-Tempo, Reaktionstempo, Проблема управления | Корреспонденция |
-| Кумпримементо | 10% | Статус сертификации, проверки, требования к аудиту | Документация, аудитор. |
-| Капазыт | 10% | Применение, помощь в вашей программе | Аудитория вместительности, Кронограмма |
+|Minőség|30%|PPM, visszatérési sebesség, hiba kilépés|Bejövő ellenőrzés, reklamáció|
+|Szállítás|25%|Pontos időben, átfutási idő eltérés|Megrendelések, nyugták|
+|Költség|15%|Árstabilitás, fizetési feltételek, szerszámköltség|Árajánlatok, számok|
+|Reagálás|10%|Árajánlatidő, válaszidő, problémakezelés|Levelezési napló|
+|Megfelelőség|10%|Tanúsítvány állapota, nyomon követhetőség, ellenőrzési megállapítások|Dokumentumok, auditok|
+|Kapacitás|10%|Kihasználás, tartalék a programodhoz|Kapacitás audit, ütemezés|
 
 A súlyok kiindulási pont, nem törvény. Ha biztonsági alkatrészeket importál, javítsa a minőséget és a megfelelőséget. Ha szezonális programot futtat, növelje a szállítást. Tartsa ugyanazt a súlyt egész évben, így a trend jelent valamit.
 
@@ -165,8 +165,7 @@ Egy holland vevő két megszökött hiba és az elszigetelési határidő elmula
 <details>
 <summary>Válasz</summary>
 
-Ez a beszállítók osztályozott nyilvántartása, akiktől vásárolni tudott. A jó jóváhagyott szállítók listája nem egy sima lista. Az egyes beszállítókat teljesítmény szerint rangsorolja, és meghatározza a rendelési korlátokat, a felülvizsgálati dátumokat és a listán maradás feltételeit. Az egyszeri ellenőrzést folyamatos ellenőrzéssé változtatja.
-
+Ez azon beszállítók osztályozott nyilvántartása, akiktől vásárolni tudott. A jó jóváhagyott szállítók listája nem egy sima lista. Minden beszállítót teljesítmény szerint rangsorol, és meghatározza a rendelési korlátokat, a felülvizsgálati dátumokat és a listán maradás feltételeit. Az egyszeri auditot folyamatos ellenőrzéssé változtatja.
 </details>
 
 **2. Mikor kell egy szállítót felvenni a jóváhagyott szállítók listájára?**
@@ -174,8 +173,7 @@ Ez a beszállítók osztályozott nyilvántartása, akiktől vásárolni tudott.
 <details>
 <summary>Válasz</summary>
 
-A dokumentumok után a fizetett minta, a próbatétel és a kapacitásellenőrzés mind átmennek. Egy audit önmagában nem elég. Jegyezze fel azt a hatókört, amelyre jóváhagyták őket, mert előfordulhat, hogy a konzolok gyártására képesített szállító nem rendelkezik megfelelő minősítéssel a biztonsági alkatrészekre.
-
+A dokumentumok után a fizetett minta, a próbatétel és a kapacitásellenőrzés mind átmennek. Egy audit önmagában nem elég. Jegyezze fel azt a kört, amelyre jóváhagyták, mert előfordulhat, hogy a konzolokra minősített beszállító nem képes biztonsági alkatrészekre.
 </details>
 
 **3. Mit kell mérnie az autóalkatrész-beszállító eredményjelzőjének?**
@@ -183,8 +181,7 @@ A dokumentumok után a fizetett minta, a próbatétel és a kapacitásellenőrz�
 <details>
 <summary>Válasz</summary>
 
-Minőség, szállítás, költség, válaszkészség, megfelelőség és kapacitás. A minőség általában PPM-et vagy megtérülési rátát jelent; a szállítás a teljes határidőre történő szállítást jelenti. Adjon súlyt minden kategóriának, húzzon ki számokat valós rekordokból, és minden hónapban ugyanabban az ütemezésben szerezzen pontszámot.
-
+Minőség, szállítás, költség, reakciókészség, megfelelőség és kapacitás. A minőség általában a PPM-et vagy a visszaküldési arányt jelenti; a szállítás azt jelenti, hogy a teljes határidőn belül történik. Adjon súlyt minden kategóriának, húzzon ki számokat a valós rekordokból, és minden hónapban ugyanabban az ütemezésben pontozza.
 </details>
 
 **4. Milyen KPI-küszöbértékeket kell meghatározniuk az importőröknek?**
@@ -192,8 +189,7 @@ Minőség, szállítás, költség, válaszkészség, megfelelőség és kapacit
 <details>
 <summary>Válasz</summary>
 
-Kezelje a figurákat útmutatóként, ne szabályokként. Sok vásárló figyeli a PPM-et, a beállított szint feletti időben történő kézbesítést és az összetett pontszámot, amely felülvizsgálatot indít el, ha az csökken. Állítsa be saját számait a kategóriájából és az előzményeiből, és írja be a kiváltó pontokat a szállítói szerződésbe.
-
+A számadatokat iránymutatásként kezelje, ne szabályokként. Sok vásárló figyeli a PPM-et, a beállított szint feletti időben történő szállítást és az összetett pontszámot, amely kiváltja a felülvizsgálatot, ha az csökken. Állítsa be saját számait a kategóriájából és az előzményeiből, és írja be a trigger pontokat a szállítói szerződésbe.
 </details>
 
 **5. Milyen gyakran kell felülvizsgálnom a beszállítói teljesítményt?**
@@ -201,8 +197,7 @@ Kezelje a figurákat útmutatóként, ne szabályokként. Sok vásárló figyeli
 <details>
 <summary>Válasz</summary>
 
-Havonta gyűjtsön adatokat, és negyedévente tartson hivatalos felülvizsgálatot. Évente, vagy súlyos meghibásodás után hamarabb végezzen ellenőrzést. Az a szállító, aki csak akkor hall rólad, ha valami elromlik, nem fog magától javulni.
-
+Havonta gyűjtsön adatokat, és negyedévente tartson hivatalos felülvizsgálatot. Évente, vagy komolyabb hiba után hamarabb végezzen ellenőrzést. Az a szállító, aki csak akkor hall rólad, ha valami elromlik, nem fog magától javulni.
 </details>
 
 **6. Mi az a CAPA vagy 8D jelentés?**
@@ -210,8 +205,7 @@ Havonta gyűjtsön adatokat, és negyedévente tartson hivatalos felülvizsgála
 <details>
 <summary>Válasz</summary>
 
-Korrekciós és megelőző intézkedések. Hiba után a szállító dokumentálja a problémát, a kiváltó okot, az elszigetelést, a végleges javítást, a tulajdonost és a dátumot. A hurok csak akkor záródik be, ha ellenőrzi, hogy a javítás a későbbi kötegeken működött. Egy jelentés önmagában nem zárja le.
-
+Javító és megelőző intézkedés. Meghibásodás után a szállító dokumentálja a problémát, a kiváltó okot, az elszigetelést, a végleges javítást, a tulajdonost és a dátumot. A hurok csak akkor zár be, ha ellenőrzi, hogy a javítás a későbbi tételeken működött. Egy jelentés önmagában nem zárja le.
 </details>
 
 **7. – Miért van szükségem egy második forrásra ugyanahhoz a részhez?**
@@ -219,8 +213,7 @@ Korrekciós és megelőző intézkedések. Hiba után a szállító dokumentálj
 <details>
 <summary>Válasz</summary>
 
-Minden beszállítónak van rossz negyedéve. A megnevezett biztonsági mentés megvéd egy olyan üzemtől, amely megtelik egy nagyobb vevővel, elveszíti a kulcskezelőt vagy meghibásodik a szerszám. Tartsa melegen a biztonsági másolatot kis rendelésekkel, hogy a vonaluk és a rajzod naprakész maradjon.
-
+Minden beszállítónak van rossz negyede. A megnevezett tartalék megvéd egy olyan üzemtől, amely megtelik egy nagyobb vevővel, elveszíti a kulcskezelőt vagy meghibásodik a szerszám. Tartsa melegen a tartalékot kis rendelésekkel, hogy a soruk és a rajzod naprakész maradjon.
 </details>
 
 **8. Minek kell kiváltania a beszállítói leminősítést?**
@@ -228,8 +221,7 @@ Minden beszállítónak van rossz negyedéve. A megnevezett biztonsági mentés 
 <details>
 <summary>Válasz</summary>
 
-Ismételt mulasztások dokumentált figyelmeztetés, vevőhöz eljutó hiba, lejárt tanúsítvány vagy nem jóváhagyott alvállalkozóváltás után. Adjon egyértelmű fejlesztési ablakot. Helyezze át az új rendeléseket magasabb fokozatba, amíg javítják.
-
+Ismétlődő mulasztások dokumentált figyelmeztetés, az ügyfelet elérő hiba, lejárt tanúsítvány vagy nem jóváhagyott alvállalkozóváltás után. Adjon egyértelmű javítási ablakot. Az új rendeléseket magasabb fokozatba helyezze, amíg kijavítják.
 </details>
 
 **9. Hogyan távolíthatok el egy szállítót az ellátás megszakítása nélkül?**
@@ -237,8 +229,7 @@ Ismételt mulasztások dokumentált figyelmeztetés, vevőhöz eljutó hiba, lej
 <details>
 <summary>Válasz</summary>
 
-Először minősítse az alternatívát, majd a hangerőt fokozatosan, ne egyszerre. Tartsa élesben a kimenő szállítót, amíg a csere át nem megy az első tételen. Dokumentálja az okot. A tiszta kilépés megvédi a készletet és a tőkeáttételt a többi szállítóval szemben.
-
+Először minősítse az alternatívát, majd váltsa a mennyiséget lépésenként, ne egyszerre. Tartsa a kimenő beszállítót élesben mindaddig, amíg a csere át nem haladja az első tételt. Dokumentálja az okot. A tiszta kilépés megvédi mind a készletet, mind pedig a tőkeáttételt a többi szállítóval szemben.
 </details>
 
 ## Kapcsolódó források

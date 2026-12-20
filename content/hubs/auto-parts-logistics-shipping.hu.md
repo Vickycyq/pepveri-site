@@ -1,9 +1,9 @@
 ---
-title: "Logisztika és Szállítás"
+title: "Autóalkatrészek szállítása Kínából"
 layout: "hub"
 cat: "sourcing-considerations"
 accent: "Szállítás"
-lead: "LCL versus FCL, konszolidáció, csomagolási szabványok és a rendeltetési vámnál érvényes dokumentumok."
+lead: "Autóalkatrészek szállítása Kínából: tengeri, légi, vasúti fuvar, csomagolás, költségek és dokumentumok importőröknek."
 url: "/hu/resources/sourcing-considerations/auto-parts-logistics-shipping/"
 weight: 9
 ---
