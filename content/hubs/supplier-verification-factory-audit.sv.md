@@ -1,9 +1,9 @@
 ---
-title: "Leverantörsrevision och verifiering"
+title: "Leverantörsverifiering och fabriksaudit"
 layout: "hub"
 cat: "sourcing-considerations"
 accent: "Kontroll"
-lead: "Hur man bekräftar att företaget som citerar dig faktiskt kan göra delen — dokument, videorevisioner och de röda flaggorna som avslutar konversationen."
+lead: "Verifiera kinesiska leverantörer av bildelar med fabriksaudit, kapacitetskontroll och certifieringar."
 url: "/sv/resources/sourcing-considerations/supplier-verification-factory-audit/"
 weight: 5
 ---

@@ -1,7 +1,7 @@
 ---
-title: "Taizhou Auto Parts Cluster: Motorer, motorcyklar och växlar"
-description: "Inuti Zhejiangs Taizhou bildelar kluster. Yuhuans 4 000 leverantörer, Wenlings växlar, Qianjiang-motorcyklar, riktig exportdata och hur man hämtar det."
-lead: "Inuti Zhejiangs Taizhou bildelar kluster. Yuhuans 4 000 leverantörer, Wenlings växlar, Qianjiang-motorcyklar, riktig exportdata och hur man hämtar det."
+title: "Taizhous bildelskluster"
+description: "Taizhou bildelskluster: motorer, transmission och formsprutning. Fördelar, nackdelar och hur ni hittar rätt fabrik där."
+lead: "Taizhou bildelskluster: motorer, transmission och formsprutning. Fördelar, nackdelar och hur ni hittar rätt fabrik där."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Grunderna för att köpa bildelar i Kina"
@@ -28,7 +28,7 @@ faqs:
     a: "Yuhuan ligger nära Taizhou Port och Ningbo-Zhoushan Port. Sjövägar når Sydostasien, Mellanöstern och Latinamerika på 7 till 15 dagar. Vissa leverantörer använder även utländska lager för snabbare påfyllning."
 ---
 
-Taizhous inköp av bildelar är inte en marknad. Det är en grupp län i Zhejiang, var och en med en hård specialitet. Yuhuan tillverkar motorer, bromsar och chassidelar. Wenling tillverkar växlar, växellådor och nav. Qianjiang bygger motorcyklar som tävlar på världsnivå. Xianju tillverkar sälar. Staden har mer än 6 000 bildelsföretag och 415 reglerade sådana. Om du köper delar till drivlinan, motorcyklar eller växlar förtjänar detta kluster en resa. Den här guiden visar vad varje län gör, vad exportdata säger och hur man köper bra.
+Taizhous inköp av bildelar är inte en marknad. Det är en grupp län i Zhejiang, var och en med en hård specialitet. Yuhuan tillverkar motorer, bromsar och chassidelar. Wenling tillverkar växlar, växellådor och nav. Qianjiang bygger motorcyklar som tävlar på världsnivå. Xianju tillverkar sälar. Staden har mer än 6 000 bildelsföretag och 415 reglerade sådana. Om ni köper delar till drivlinan, motorcyklar eller växlar förtjänar detta kluster en resa. Den här guiden visar vad varje län gör, vad exportdata säger och hur man köper bra.
 
 Siffrorna är starka. Yuhuan-industrin för bil- och motorcykeldelar exporterade 10,45 miljarder CNY under de första åtta månaderna 2025, en ökning med 15,88 %. Taizhous motorcykelexportbas har mer än 130 företag och exporterade 8,71 miljarder CNY 2025, en ökning med 8,5%. På den 139:e kantonmässan skrev Taizhous motorcykelsektor på 56,4 miljoner USD i avsedda affärer, en ökning med 247,7 %. Det här är ett kluster som rör sig uppåt, inte ett lågprisbakvatten.
 
@@ -93,7 +93,7 @@ Staden tar nu in köpare snarare än att bara skicka ut säljare. I ett matchmak
 
 ### Vad detta betyder för en redskapsköpare
 
-Köper du växlar eller transmissionskomponenter ger Wenling dig djup. Tio leverantörer i en stad kommer att citera ett växelämne, en färdig växel och en hel axelenhet. Du kan jämföra processkapacitet personligen.
+Köper ni växlar eller transmissionskomponenter ger Wenling er djup. Tio leverantörer i en stad kommer att citera ett växelämne, en färdig växel och en hel axelenhet. Ni kan jämföra processkapacitet personligen.
 
 En köpare av växellådsaxlar till en eftermarknadslinje bad om prover från tre Wenling-leverantörer. Man skickade ett perfekt prov men kunde inte hålla tolerans vid volym. En annan hade lägre pris och två veckor längre ledtid. Den tredje erbjöd ett mellanpris med en statistisk processkontrollrapport. Han valde den tredje. Rapporten betydde mer än urvalet.
 
@@ -113,25 +113,25 @@ Företaget säger att det använder racerbeprövad teknik i massmarknadscyklar. 
 
 Taizhou är en nationell transformationsbas för utrikeshandeln för motorcyklar och delar. Basen har mer än 130 företag. Exporten nådde 8,71 miljarder CNY 2025, en ökning med 8,5 %. Köpare kommer från Sydamerika, Afrika och Europa.
 
-Föreställ dig detta. Du distribuerar motorcyklar i Västafrika och behöver både kompletta enheter och reservmotorer. En Taizhou-leverantör kan citera båda. Du inspekterar löpande bandet och går sedan till motorfabriken bredvid. En container bär cyklar och servicedelar tillsammans.
+Föreställ er detta. Ni distribuerar motorcyklar i Västafrika och behöver både kompletta enheter och reservmotorer. En Taizhou-leverantör kan citera båda. Ni inspekterar löpande bandet och går sedan till motorfabriken bredvid. En container bär cyklar och servicedelar tillsammans.
 
-Detta är ett annat förslag än att köpa billiga skotrar från ett handelsföretag. Du köper in dig i ett varumärke med tävlingsvalidering och en motorplattform.
+Detta är ett annat förslag än att köpa billiga skotrar från ett handelsföretag. Ni köper in er i ett varumärke med tävlingsvalidering och en motorplattform.
 
 ## Huangyan-formar: verktygsbasen bakom delarna
 
-Du kan inte förstå Taizhous reservdelsindustri utan dess formbas. Huangyan-distriktet är känt över hela landet som Mold City. Den sitter inne i Taizhou och levererar verktyg till de omgivande länen.
+Ni kan inte förstå Taizhous reservdelsindustri utan dess formbas. Huangyan-distriktet är känt över hela landet som Form City. Den sitter inne i Taizhou och levererar verktyg till de omgivande länen.
 
 ### Där delarna får sin start
 
 Ett nytt växelhus, en stötfångare, en lamplins eller en motorcykelskärm börjar ofta som en form i Huangyan. Lokala butiker designar och skär formsprutor för bilar, motorcyklar och apparater. Många kör CAD-, CAM- och CAE-system. De simulerar mögelflöde innan de skär stål för att förutsäga defekter.
 
-En fabrik i Huangyan tillverkar formsprutningsformar av plast för stötfångare, galler, dörrar, lampor, hjälmar och fendrar. Den exporterar verktyg till Tyskland, USA, Korea och Japan. Den använder Moldflow-analys för inloppsdesign, kylning och deldeformation. Det är samma tekniska stack som du kan förvänta dig av en leverantör med högre kostnader.
+En fabrik i Huangyan tillverkar formsprutningsformar av plast för stötfångare, galler, dörrar, lampor, hjälmar och fendrar. Den exporterar verktyg till Tyskland, USA, Korea och Japan. Den använder Moldflow-analys för inloppsdesign, kylning och deldeformation. Det är samma tekniska stack som ni kan förvänta er av en leverantör med högre kostnader.
 
-En köpare från Brasilien ville ha en anpassad motorcykelskärm. Han tog med sig en ritning till en formbutik i Huangyan och en reservdelsfabrik i Yuhuan. Formbutiken citerade verktyget. Reservdelsfabriken citerade produktionskörningen. Han handlade med två grannar, inte två kontinenter. Formen skars i Huangyan och de första 2 000 stänkskärmarna formades i Yuhuan månaden därpå.
+En köpare från Brasilien ville ha en anpassad motorcykelskärm. Han tog med sig en ritning till en formbutik i Huangyan och en reservdelsfabrik i Yuhuan. Formbutiken angav verktyget. Reservdelsfabriken angav produktionskörningen. Han handlade med två grannar, inte två kontinenter. Formen skars i Huangyan och de första 2 000 stänkskärmarna formades i Yuhuan månaden därpå.
 
-**Varför detta spelar roll:** när du utvecklar en ny del i Taizhou, sitter verktyg och produktion i samma stadsgrupp. Förändringar tar dagar, inte veckor.
+**Varför detta spelar roll:** när ni utvecklar en ny del i Taizhou, sitter verktyg och produktion i samma stadsgrupp. Förändringar tar dagar, inte veckor.
 
-[Planera en verktygsresa med vår Ningbo och Yuyao formguide](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/ningbo-yuyao-mold-sourcing/) om din del behöver precisionsplastarbete. Taizhou och Ningbo ligger båda i Zhejiang och ligger inom en kort bilresa.
+[Planera en verktygsresa med vår Ningbo och Yuyao formguide](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/ningbo-yuyao-mold-sourcing/) om er del behöver precisionsplastarbete. Taizhou och Ningbo ligger båda i Zhejiang och ligger inom en kort bilresa.
 
 ### Leverantörsnätverket i antal
 
@@ -144,28 +144,28 @@ Taizhous 11 börsnoterade bilföretag har alla elbilsverksamhet. Flera leder sin
 
 Xianjus gummi- och plastföretag gick från dörrtätningar till lätta EV-tätningar och ökade med cirka 22 % per år. Skiftet är verkligt. Men lokala rapporter säger också att övergången är ojämn. Stora företag investerar. Små butiker väntar.
 
-[Läs hur kvaliteten varierar mellan leverantörer](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/) innan du väljer fabrik.
+[Läs hur kvaliteten varierar mellan leverantörer](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/) innan ni väljer fabrik.
 
 ## Taizhou kontra Yuhuan kontra Wenling kontra andra kluster
 
 Använd den här tabellen för att planera.
 
-| Beliggenhed | Керн өнімі | Typiske Mindestbestellmenge | Приснивео | Парас Кауф | Хоvedmarkiert |
+|Plats|kärna produkter|Typical MOQ|prisnivå|Bästa köparen|Huvudmarknad|
 |---|---|---|---|---|---|
-| Юхуан | Мотор, Bremser, Fahrwerk, 6.000 Variante | 100–1 000 Stk | Лав-мидт | Махантуя, Гросшандлер | ЛатАм, Меллеммостен, Asien |
-| Вэнлин | Ausrüstung, Getriebekasser, Навигация, Vinduesviskere | 200–1 000 Stk | Мидт | Kaufen Sie Getriebe және Antriebsaggregate | Венея, Еуропа |
-| Цяньцзян | Моторрадфахрер, ​​Моторфарер | 20-100 Enheder | Mellem høy | Вертриебшандлер, Хандлер | Латын Америкасы, Африка, Еуропа |
-| Сианджу | Gummi- und Kunststoffverpackungen | 500+ Stk | Лав | Segl köpare | Indenlandsk және E-Sport |
-| Руиан (Zsecsiang) | Бремсе, Суодатин, Стод | 100-500 Stk | Лав-мидт | Fuldsortimentsgrossister | Maailmanlaajuinen |
-| Гуандун | Modifikáció, Klang, Elektronik | 50–1 000 Stk | Мидт | Handlende, elbilköpere | Maailmanlaajuinen |
+|Yuhuan|Motorer, bromsar, chassi, 6,000 -varianter|100–1,000 pcs|Låg-mellan|Importörer, grossister|Latinamerika, Mellanöstern, Asien|
+|Wenling|Kugghjul, växellådor, nav, torkare|200–1,000 pcs|Mitt|Köpare av växlar och drivlinor|Ryssland, Europa|
+|Qianjiang|Motorcyklar, motorer|20–100 units|Mellanhög|Distributörer, flotta köpare|Latinamerika, Afrika, Europa|
+|Xianju|Gummi och plast tätningar|500 + st|Låg|Seal buyers|Inrikes och export|
+|Rui’an (Zhejiang)|Bromsar, filter, stötdämpare|100–500 pcs|Låg-mellan|Fullsortimentsgrossister|Global|
+|Guangdong|Modifiering, kol, elektronik|50–1,000 pcs|Mitt|Traders, EV buyers|Global|
 
 ### När Taizhou slår alternativen
 
-Välj Taizhou om du köper växlar, motorer, transmissioner, motorcyklar eller gjutgods. Välj Rui'an om du vill ha ett brett utbud av slitdelar från en stad. Välj Guangdong om du behöver modifiering eller elektronik.
+Välj Taizhou om ni köper växlar, motorer, transmissioner, motorcyklar eller gjutgods. Välj Rui’an om ni vill ha ett brett utbud av slitdelar från en stad. Välj Guangdong om ni behöver modifiering eller elektronik.
 
 En köpare ville ha både motorcyklar och reservmotorer. Han kontaktade först en Guangzhou-handlare. Offerten omfattade cyklar men inte motorer till ett användbart pris. Han kom till Taizhou och lade båda i en container. Enbart fraktbesparingen betalade resan.
 
-[Jämför Zhejiangs Wenzhou- och Rui'an-kluster](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/).
+[Jämför Zhejiangs Wenzhou- och Rui’an-kluster](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/).
 
 ## Hur man hämtar från Taizhou-klustret
 
@@ -179,13 +179,13 @@ Skicka inte en offertförfrågan till hela Taizhou.
 - Tätningar och gummidelar: Xianju
 - Formar för nya delar: Huangyan
 
-Fem citat från rätt län slog tjugo från hela staden. Du får jämförbara svar och riktiga prisband.
+Fem offert från rätt län slog tjugo från hela staden. Ni får jämförbara svar och riktiga prisband.
 
 ### Steg 2: Granska den mindre fabriken
 
-De flesta Taizhou-leverantörer är små. Det är inget problem om du kontrollerar rätt saker.
+De flesta Taizhou-leverantörer är små. Det är inget problem om ni kontrollerar rätt saker.
 
-- Be om en live-workshopvideo innan du reser
+- Be om en live-workshopvideo innan ni reser
 - Matcha företagslicensen med bankkontonamnet
 - Begär rapporten om processkapacitet, inte bara ett exempel
 - Fråga vem som värmebehandlar växlarna och var
@@ -209,7 +209,7 @@ Boktolkar som kan mekaniska termer. En allmän översättare kanske inte vet ski
 
 Taizhou förändras. Alla 11 börsnoterade bilföretag har elbilsverksamhet. Yinlun vann mer än 2,4 miljarder CNY i nya beställningar på energivärmehantering 2025. Shuanghuan Gear gör elväxlar som en kärnvinstkälla. Xianjus gummi- och plastföretag går från dörrtätningar till lätta EV-tätningar, med en årlig tillväxt på 22 %.
 
-Ändå är skiftet ojämnt. Ledare investerar och växer. Många små butiker tillverkar fortfarande traditionella delar. När du köper elbilskomponenter här, fråga hur mycket av fabrikens produktion som redan är för nya energifordon. Svaret säger om leverantören anpassar sig eller bara pratar.
+Ändå är skiftet ojämnt. Ledare investerar och växer. Många små butiker tillverkar fortfarande traditionella delar. När ni köper elbilskomponenter här, fråga hur mycket av fabrikens produktion som redan är för nya energifordon. Svaret säger om leverantören anpassar sig eller bara pratar.
 
 [Se vår EV-delsguide](https://pepveri.com/sv/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/) för produktkategorier och standarder.
 
@@ -284,29 +284,29 @@ Yuhuan ligger nära Taizhou Port och Ningbo-Zhoushan Port. Sjövägar når Sydos
 - [Kolfiber vs glasfiberbilsdelar: visuella och kvalitetsskillnader](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-vs-fiberglass-auto-parts-differences/) — tala om kol från glasfiber.
 - [Bildelar i kolfiber: prepreg, våtuppläggning och torrt kolfiber](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-auto-parts-prepreg-wet-layup-dry-carbon/) — hur de tre kolprocesserna skiljer sig åt.
 - [CNC-bearbetade bildelar: Inköp från Kina](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/cnc-machined-auto-parts-sourcing-china/) – hur man köper specialbearbetade delar.
-- [Inköp av eftermarknadsdelar från Kina: Kvalitetsnivåer och misstag](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/) – nämn betyget innan du köper.
-- [Vad är ett OE-artikelnummer och hur man använder det i China Sourcing](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-part-number-sourcing-auto-parts-china/) – hitta och använd rätt referens.
+- [Inköp av eftermarknadsdelar från Kina: Kvalitetsnivåer och misstag](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/) – nämn betyget innan ni köper.
+- [Vad är ett OE-artikelnummer och hur man använder det i inköp i Kina](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-part-number-sourcing-auto-parts-china/) – hitta och använd rätt referens.
 - [OE-, OEM-, VIN-, original- och eftermarknadsdelar förklaras](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-oem-vin-genuine-aftermarket-parts-difference/) – avkoda etiketterna som köparna blandar ihop.
-- [Hitta tillförlitliga kolfiberkompositfabriker i Kina](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/carbon-fiber-composite-factories-china/) — klassificera kolleverantörer innan du väljer ut dem.
+- [Hitta tillförlitliga kolfiberkompositfabriker i Kina](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/carbon-fiber-composite-factories-china/) — klassificera kolleverantörer innan ni väljer ut dem.
 - [Varför arbeta med en inköpsagent för bildelar i Kina](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) — värde, avgifter och elbilsdelar.
 - [Verifiera leverantörer av bildelar före bulkbeställningar](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) — checklistan för djupgående due diligence.
 - [Bildelsmässor och remisser](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/auto-parts-trade-shows-referrals/) — källverifierade leverantörer i Kina.
 - [Inköp av bildelar på Alibaba & 1688](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/sourcing-auto-parts-alibaba-1688/) — praktiska tips för eftermarknadsköpare.
 - [Kinas kanaler för inköp av bildelar jämfördes](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-sourcing-channels/) — Alibaba, 1688, program och marknader.
-- [Skillnader mellan fabrik, handlare, distributör och grossist](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/) — vilken leverantörstyp som passar din beställning.
+- [Skillnader mellan fabrik, handlare, distributör och grossist](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/) — vilken leverantörstyp som passar er beställning.
 - [Kina bildelar exporterar data och trender 2026](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-export-data-trends/) — siffrorna avkodade för köpare.
 - [Hur man hittar pålitliga leverantörer av bildelar i Kina](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/find-reliable-auto-parts-suppliers/) — hela leverantörsupptäckts- och kontrollprocessen.
 - [Kolfibermarknader kontra specialiserade fabriker](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/carbon-fiber-markets-vs-factories/) — vilken inköpsväg passar.
 - [Kluster av kolfiber och kompositbilar i Kina](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/carbon-fiber-auto-parts-clusters/) — fiber, modifiering och strukturella delar.
 - [OEM vs eftermarknad vs begagnade bildelar](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/oem-aftermarket-used-auto-parts/) — tre kategorier, tre inköpsmetoder.
 - [Vanliga risker att köpa bildelar och hur en agent hjälper](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/) — undvik bedrägerier och dåliga leveranser.
-- [Besök Kinas marknader och fabriker för bildelar](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) – planera din personliga inköpsresa.
-- [Guide för grossistmarknader för bildelar i Kina](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-wholesale-markets-guide/) – välj rätt marknad innan du flyger.
+- [Besök Kinas marknader och fabriker för bildelar](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) – planera er personliga inköpsresa.
+- [Guide för grossistmarknader för bildelar i Kina](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-wholesale-markets-guide/) – välj rätt marknad innan ni flyger.
 
 - [Översikt över Kinas bildelars industrikluster](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-industrial-clusters/) — den nationella kartan.
 - [Changzhou kroppspaneler och krockdelar nav](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/changzhou-auto-parts-hub/) — OEM-klassade kroppsdelar.
 - [Inköp av mögel från Ningbo och Yuyao](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/ningbo-yuyao-mold-sourcing/) — den tre dagar långa verktygsvägen.
-- [Wenzhou & Rui'an eftermarknadskluster](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) — slitdelar och komplett utbud.
+- [Wenzhou & Rui’an eftermarknadskluster](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) — slitdelar och komplett utbud.
 - [Sichuan & Chongqing bildelar kluster](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/sichuan-chongqing-auto-parts-cluster/) — motorer och elbilsdelar.
 - [Huv för bildelar i Guangdong](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangdong-auto-parts-hubs/) — Guangzhou, Foshan, Shenzhen.
 - [Kinas guide för leveranskedjan för bildelar](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/) — från material till export.
@@ -319,8 +319,8 @@ Yuhuan ligger nära Taizhou Port och Ningbo-Zhoushan Port. Sjövägar når Sydos
 
 ## Arbeta med en Pepveri inköpspartner
 
-Vi matchar din del till rätt län och granskar fabriken innan du betalar.
+Vi matchar er del till rätt län och granskar fabriken innan ni betalar.
 
 Pepveri källor över Taizhous bildelar län och konsoliderar leveranser för köpare i 80+ länder. Vi kontrollerar underleverantörer, inspekterar prover och hanterar frakten.
 
-[Prata med vårt team om din nästa försändelse](https://pepveri.com/sv/contact/#rfq)
+[Prata med vårt team om er nästa försändelse](https://pepveri.com/sv/contact/#rfq)

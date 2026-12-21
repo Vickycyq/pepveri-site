@@ -1,9 +1,9 @@
 ---
-title: "Kategori Sourcing Guider"
+title: "Guider per kategori av bildelar"
 layout: "hub"
 cat: "sourcing-considerations"
 accent: "Inköpsguider"
-lead: "Vad du ska tänka på när du köper bromsar, fjädring, filter, belysning, karossdelar och motorkomponenter."
+lead: "Kategoriguider för bildelar: bromsar, fjädring, elbilsdelar och kolfiber, med råd om inköp per deltyp."
 url: "/sv/resources/sourcing-considerations/category-auto-parts-sourcing-guides/"
 weight: 7
 ---

@@ -1,7 +1,7 @@
 ---
-title: "Kina Bildelar: Skillnad mellan fabrik, handlare, distributör och grossist"
-description: "Fabrik, handelsbolag, distributör eller grossist? Fyra leverantörstyper förklaras med verkliga kostnadsexempel, beställningsverkligheten med 30 delar och en matris för att välja rätt."
-lead: "Fabrik, handelsbolag, distributör eller grossist? Fyra leverantörstyper förklaras med verkliga kostnadsexempel, beställningsverkligheten med 30 delar och en matris för att välja rätt."
+title: "Fabrik, handlare eller grossist? Bildelar i Kina"
+description: "Skillnad mellan fabrik, handlare, distributör och grossist för bildelar i Kina. Vem ni bör köpa av och hur ni kontrollerar det."
+lead: "Skillnad mellan fabrik, handlare, distributör och grossist för bildelar i Kina. Vem ni bör köpa av och hur ni kontrollerar det."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Grunderna för att köpa bildelar i Kina"
@@ -13,24 +13,24 @@ faqs:
   - q: "Vad är skillnaden mellan en fabrik, en handlare och en grossist?"
     a: "En fabrik tillverkar delen i sin egen fabrik. Ett handelsföretag köper från flera fabriker och säljer vidare under ett kontrakt. En lagerförsäljare äger lager och skickar från lager. En inköpsagent arbetar för köparen och tar ut en avgift. Var och en löser olika problem."
   - q: "Är ett handelsföretag alltid dyrare än en fabrik?"
-    a: "På enhetspris, vanligtvis ja — en handlare lägger till ungefär 5% till 30%. Men fabriksrutten kräver volym och mer arbete. På en liten eller blandad order kan handlaren vara billigare totalt sett eftersom du inte kan få fabrikspriset för den kvantiteten."
+    a: "På enhetspris, vanligtvis ja — en handlare lägger till ungefär 5% till 30%. Men fabriksrutten kräver volym och mer arbete. På en liten eller blandad order kan handlaren vara billigare totalt sett eftersom ni inte kan få fabrikspriset för den kvantiteten."
   - q: "Varför kallar sig de flesta leverantörer på Alibaba för tillverkare?"
-    a: "För att \"fabrik\" lockar köpare. Många är handelsföretag med goda fabriksrelationer. Det är inte automatiskt dåligt. Problemet är felaktig framställning — att betala en fabriksprisförväntning till en mellanhand, eller att aldrig veta vem som kontrollerar kvaliteten."
+    a: "”För att ”fabrik” lockar köpare. Många är handelsföretag med goda fabriksrelationer. Det är inte automatiskt dåligt. Problemet är felaktig framställning — att betala en fabriksprisförväntning till en mellanhand, eller att aldrig veta vem som kontrollerar kvaliteten.”"
   - q: "Hur kan jag skilja en riktig fabrik från ett handelsföretag?"
     a: "Kontrollera affärslicensen. Tillverkning inom affärsområdet föreslår en fabrik; försäljning och import-export föreslår en handlare. Ställ en teknisk fråga som bara en producent känner till, till exempel maskintonnage. En livevideo av produktionslinjen är det starkaste beviset."
   - q: "Vad är en lagerhållningsgrossist?"
     a: "Ett företag som köper färdiga delar i volym och säljer från lager. Det erbjuder omedelbar tillgänglighet, små kvantiteter och äkta märkesdelar. Enhetspriset är högre - ofta runt 20% över importkostnaden - och det finns ingen anpassning."
   - q: "När ska jag använda en inköpsagent istället för att köpa direkt?"
-    a: "När du saknar lokal närvaro, språk eller QC-kapacitet. En agent hittar leverantörer, verifierar dem, inspekterar varor och konsoliderar försändelser för en provision, ofta 2% till 10%. För en första beställning eller ett litet team kan ett förhindrat misstag överstiga avgiften."
+    a: "När ni saknar lokal närvaro, språk eller QC-kapacitet. En agent hittar leverantörer, verifierar dem, inspekterar varor och konsoliderar försändelser för en provision, ofta 2% till 10%. För en första beställning eller ett litet team kan ett förhindrat misstag överstiga avgiften."
   - q: "Kostar en mellanhands uppmärkning verkligen mer än den ser ut?"
     a: "Ja, när tullar gäller. Tullar debiteras på fakturavärdet. På en 25 % tulllinje blir en handelsmarginal på 15 % ca 18,75 % extra landad kostnad. Modellera alltid den landade kostnaden, inte bara priset fritt fabrik."
   - q: "Kan jag börja med ett handelsföretag och byta till fabriken senare?"
-    a: "Ja, och det gör många köpare. Använd en handlare för att testa flera SKU:er i små kvantiteter. När ett artikelnummer visar att det säljer i volym, kontakta fabriken direkt. Du har då data och hävstång för att motivera en direkt relation."
+    a: "Ja, och det gör många köpare. Använd en handlare för att testa flera SKU:er i små kvantiteter. När ett artikelnummer visar att det säljer i volym, kontakta fabriken direkt. Ni har då data och hävstång för att motivera en direkt relation."
 ---
 
 ---
 
-Skillnaden mellan en fabrik, handlare, distributör och grossist i Kina förändrar ditt pris, din minimiorder och vem som svarar när något går fel. Nästan varje leverantör kallar sig en fabrik. Vissa är det. Många är det inte. En köpare som tror att han förhandlar med en tillverkare men pratar med en mellanhand kommer att felbedöma alla tre. Den här guiden skiljer de fyra rollerna åt, visar vad var och en kostar och ger dig ett tydligt sätt att välja rätt för din beställning.
+Skillnaden mellan en fabrik, handlare, distributör och grossist i Kina förändrar ert pris, er minimiorder och vem som svarar när något går fel. Nästan varje leverantör kallar sig en fabrik. Vissa är det. Många är det inte. En köpare som tror att han förhandlar med en tillverkare men pratar med en mellanhand kommer att felbedöma alla tre. Den här guiden skiljer de fyra rollerna åt, visar vad var och en kostar och ger er ett tydligt sätt att välja rätt för er beställning.
 
 ## Fyra leverantörstyper, inte två
 
@@ -38,16 +38,16 @@ De flesta guider diskuterar fabriker och handelsföretag. Den verkliga marknaden
 
 ### En definition av varje roll
 
-| 안녕하세요 | ああ、이트ゥ・얀・테르자디 | 아르카 | 아카라니 |
+|Type|What it does|Strength|Begränsa|
 |---|---|---|---|
-| 카프리카 | . | Moins cher Unitaire 볼륨、контроль техники、собственная марка | Höchste Mindestbestellmenge(Mindestbestellmenge) еท l'automne, celui qui meurt de l'automne est |
-| 판두안 펭나 | Zdobędź rożnorodne rzeczy ฉ้่ine nabyj je w unikalnym vantaggio | Bạn có thể làm điều đó、bạn có thể làm điều đó、bạn có thể làm điều đó dan làm đi bó | 티다크 아다 얀 비사 디라크칸、탄파 반트안 콘스르탄 |
-| 아타카디스트 데스톡 | Mantém Stoque och Vendi da Partir de Stoque | 차르, 앨런 멘젠, 비스니스 | Prix​egységi díj plusz haut,limité à l'estoque |
-| 참고로 | 펜팅, 펜팅, 그리고 펜팅 | Anda yang Perlu Diperhatikan의 기능 | Kualitas dan Layanan Bervariasi; 마살라 코무니카시 |
+|Tillverkare|Tillverkar delar i sin egen anläggning|Lägsta enhet pris vid volym, teknisk kontroll, private label|Hög MOQ per del, smalt intervall|
+|handelsbolag|Köper från flera fabriker, säljer på ett kontrakt|Wide range, flexible MOQ, one shipment and documents|En marginal på fabrik pris, ingen produktionskontroll|
+|Stockholding wholesaler|Lagerhåller och säljer från lager|Omedelbar tillgänglighet, små kvantiteter, märkesdelar|Högre enhetspris, begränsad till lager|
+|inköpsagent|Hittar, verifierar och konsoliderar åt köparen|Works for you, transparent pricing if honest|Service kvalitet varies; some are traders in disguise|
 
-Ingen av dessa är dålig. Problemet är felaktig framställning. En handlare som påstår sig vara en fabrik, eller en agent som döljer en marginal, leder dig till fel förväntningar. Ett bra handelsföretag kan vara det bästa valet för en liten köpare. En dålig fabrik kan slösa bort en container.
+Ingen av dessa är dålig. Problemet är felaktig framställning. En handlare som påstår sig vara en fabrik, eller en agent som döljer en marginal, leder er till fel förväntningar. Ett bra handelsföretag kan vara det bästa valet för en liten köpare. En dålig fabrik kan slösa bort en container.
 
-Vår [sourcing risk guide](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/) täcker vad som händer när typen är dold.
+Vår [inköp risk guide](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/) täcker vad som händer när typen är dold.
 
 ## Data som förklarar varför mellanhänder existerar
 
@@ -61,17 +61,17 @@ De flesta fabriker kommer inte att öppna en produktionskörning för det. En pr
 
 Det är därför mellanskiktet finns. Ett handelsföretag samlar beställningar från många små köpare och uppfyller fabrikens minimum. En grossist äger redan lagret. De är inte parasitära som standard. De löser ett kvantitetsproblem.
 
-Föreställ dig detta. En liten distributör i Chile ville ha 40 generatorer, 25 vattenpumpar och 30 sensorer för tre olika bilmodeller. Ingen enskild fabrik tillverkar alla tre. Ett handelsföretag med rätt relationer lägger dem i en container, med en faktura och en uppsättning dokument. Distributören betalade mer per del. Han fick fortfarande beställningen gjord på en vecka. Att gå direkt från fabriken skulle ha inneburit tre länder, tre minimikrav och tre försändelser.
+Föreställ er detta. En liten distributör i Chile ville ha 40 generatorer, 25 vattenpumpar och 30 sensorer för tre olika bilmodeller. Ingen enskild fabrik tillverkar alla tre. Ett handelsföretag med rätt relationer lägger dem i en container, med en faktura och en uppsättning dokument. Distributören betalade mer per del. Han fick fortfarande beställningen gjord på en vecka. Att gå direkt från fabriken skulle ha inneburit tre länder, tre minimikrav och tre försändelser.
 
-Den ärliga frågan är inte "är detta ett handelsföretag?" Det är "ger denna mellanhand mig mer värde än vad marginalen kostar mig?"
+Den ärliga frågan är inte ”är detta ett handelsföretag?” Det är ”ger denna mellanhand mig mer värde än vad marginalen kostar mig?”
 
 ### När ett handelsbolag är rätt svar
 
-Handelsföretag får ett dåligt namn, men de löser verkliga problem. Använd en när din beställning har dessa egenskaper:
+Handelsföretag får ett dåligt namn, men de löser verkliga problem. Använd en när er beställning har dessa egenskaper:
 
 - **Många kategorier.** Ingen enskild anläggning tillverkar sensorer, bromsskivor och strålkastare. En handlare med starka fabriksrelationer lägger dem i en container.
-- **Små kvantiteter.** En handlare samlar ihop flera köpare för att uppfylla fabriksminimum. Dina 200 bitar blir en del av en 2 000-bitars körning.
-- **Inget exportbord.** Om ditt team inte kan hantera dokument, tullar och engelska förhandlingar, säljer en handlare dig den förmågan.
+- **Små kvantiteter.** En handlare samlar ihop flera köpare för att uppfylla fabriksminimum. Era 200 bitar blir en del av en 2 000-bitars körning.
+- **Inget exportbord.** Om ert team inte kan hantera dokument, tullar och engelska förhandlingar, säljer en handlare er den förmågan.
 - **Need for speed.** En handlare med lager eller nära fabriksanknytning kan skicka på dagar, medan en fabrik planerar produktion i veckor.
 
 En säljare av jordbruksutrustning behövde 60 delar i fem kategorier för ett servicekontrakt i Afrika. Tre fabriker i två provinser var inblandade. En handlare hanterade hela ordern med en faktura. Att sköta dessa fabriker direkt skulle ha kostat mer personaltid än marginalen. Bra mellanhänder tjänar sitt stöd. [guiden för inköpsrisker](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/) visar hur man skiljer en bra från en dålig.
@@ -86,71 +86,71 @@ Handelsföretag lägger vanligtvis till 5 % till 30 % över fabrikspriset, med 1
 
 Följ en enhet genom tre vägar. Antag ett fabrikspris på 10 USD FOB, minst 3 000 stycken, 25 % tull och 0,50 USD per enhet för frakt och hantering.
 
-| 탬민 | ednostka 크리미 | 바구스 | 페티쉬 | 경찰서 | 돈까스 |
+|Väg|Unit pris|tullavgift|frakt|landad kostnad|Skick|
 |---|---|---|---|---|---|
-| 라야난・페랑간 | 10,00 야 | 2,50 주타 | 0,50 주타 | 13,00 야 | лончна Илошь 3 000 đô la |
-| 펨바야란 켐발리(줌라 15%) | 11 잼 50 메니트 | 2,88 쥬타 | 0,50 주타 | 14,88 miljoner kronor | 정신적 |
-| 츄・르・치・티우 (25 %) | 16 juni 25. | 톰 클러스 | 톰 클러스 | 16 juni 25. | 티다크 비사、티다크 비사 |
+|Direkt från fabriken|$10.00|$2.50|$0.50|$13.00|Behöver 3,000  stycken|
+|handelsbolag (15% margin)|$11.50|$2.88|$0.50|$14.88|Lägre MOQ|
+|US wholesaler (25% margin)|$16.25|included|included|$16.25|Från lager, nej vänta|
 
 Direktvinster med $1,88 mot handlaren och $3,25 mot grossisten - men bara över fabriksminimum. På en första beställning på 300 stycken kommer fabriken inte att sälja för $10, eller alls. De andra två vägarna är de enda som skickas.
 
-Två detaljer gömmer sig inuti dessa siffror. Handelsmarginalen är osynlig på fakturan. Du lär dig bara dess storlek genom att få en fabriksoffert för samma specifikation. Och tull tas ut på fakturavärdet. På en 25 % tulllinje blir en 15 % marginal cirka 18,75 % extra landad kostnad. Vår [exportdataguide](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-export-data-trends/) förklarar hur handelsregler formar dessa siffror.
+Två detaljer gömmer sig inuti dessa siffror. Handelsmarginalen är osynlig på fakturan. Ni lär er bara dess storlek genom att få en fabriksoffert för samma specifikation. Och tull tas ut på fakturavärdet. På en 25 % tulllinje blir en 15 % marginal cirka 18,75 % extra landad kostnad. Vår [exportdataguide](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-export-data-trends/) förklarar hur handelsregler formar dessa siffror.
 
 Frakt lägger till ytterligare ett lager som är lätt att missa. Ett lågt fakturavärde kan innebära en lägre tull, men transportörerna tar fortfarande betalt i volym och vikt. Bildelar är skrymmande. En leverans av karosserier kan kosta mer att flytta än vad delarna är värda på pappret. Att konsolidera flera SKU:er i en container sprider den fasta kostnaden. Det är här en partner med lasterfarenhet sparar riktiga pengar, oavsett vilken roll de spelar i affären.
 
-Be om hela kostnadsbladet innan du skriver under. Den bör ange produktpriset, marginalen, tullunderlaget, frakt, försäkring och lokal hantering. En leverantör som inte kommer att separera dessa linjer gör jämförelse omöjlig. En som vill berättar hur affären verkligen fungerar.
+Be om hela kostnadsbladet innan ni skriver under. Den bör ange produktpriset, marginalen, tullunderlaget, frakt, försäkring och lokal hantering. En leverantör som inte kommer att separera dessa linjer gör jämförelse omöjlig. En som vill berättar hur affären verkligen fungerar.
 
 ## Distributör eller grossist: En anteckning om namn
 
-Köpare använder "distributör" och "grossist" som om de menar samma sak. I praktiken appliceras orden löst, och distinktionen är värd att veta.
+Köpare använder ”distributör” och ”grossist” som om de menar samma sak. I praktiken appliceras orden löst, och distinktionen är värd att veta.
 
-En lagergrossist köper färdiga varor och säljer från lager. Det har vanligtvis inte ett exklusivt territorium eller ett formellt varumärkesavtal. Dess värde är tillgänglighet: du beställer idag och varorna går imorgon. En distributör har ofta en auktoriserad relation med ett varumärke eller en region. Den kan också ha lager, men den har också den kommersiella relationen – garantihantering, rabatter och en definierad kundbas.
+En lagergrossist köper färdiga varor och säljer från lager. Det har vanligtvis inte ett exklusivt territorium eller ett formellt varumärkesavtal. Dess värde är tillgänglighet: ni beställer idag och varorna går imorgon. En distributör har ofta en auktoriserad relation med ett varumärke eller en region. Den kan också ha lager, men den har också den kommersiella relationen – garantihantering, rabatter och en definierad kundbas.
 
-För en utländsk köpare är den praktiska skillnaden liten. Båda säljer befintliga aktier med marginal. Båda erbjuder små kvantiteter och ingen anpassning. Det som är viktigare än etiketten är om företaget äger varorna det säljer och kan skicka dem nu. Ställ två frågor: "Finns detta i lager?" och "Vem är den juridiska säljaren på fakturan?" Svaren berättar vad du behöver veta.
+För en utländsk köpare är den praktiska skillnaden liten. Båda säljer befintliga aktier med marginal. Båda erbjuder små kvantiteter och ingen anpassning. Det som är viktigare än etiketten är om företaget äger varorna det säljer och kan skicka dem nu. Ställ två frågor: ”Finns detta i lager?” och ”Vem är den juridiska säljaren på fakturan?” Svaren berättar vad ni behöver veta.
 
 Inuti Kina är detta lager enormt. Mer än 180 000 företag var involverade i reservdelsdistribution i slutet av 2024. De flesta verkar med tunna marginaler och snabb omsättning. En butiksägare jämför priser på en telefon, så den gamla modellen av informationsasymmetri bleknar. För en utländsk köpare innebär det bättre service från de överlevande och mer risk från de svaga.
 
-## Vilken leverantörstyp passar din beställning?
+## Vilken leverantörstyp passar er beställning?
 
 Använd denna matris som ett första filter.
 
-| ありがとござい마스 | 멜히르 파수제 | 퍼터 |
+|Your situation|Bäst passform|Why|
 |---|---|---|
-| Viele Zahlen von Hunden 및 Zehn Jahre 대체 | Affär - 게샤후트하우스 | 비스니스 라야난 페랑간 คุhen دن |
-| Semua Zahlen von Hunderttausenden의 散文. | 카프리카 | 아파카 안다 비사 메라크칸냐? |
-| 스스로 움직이는 것 | Hersteller vagy Händler dan Handelsregister eingetragen-ben | 안다 아칸 멘다팟트칸 바냐크 인포마시 얀 아칸 멘가시르칸 콘트로르 |
-| 펫트 오리지날리 단 마르키오 디 베이코로 | 아타카디스트 데스톡 | Tuy nhiên、bạn、sản xuất không cần phải làm gì cả、bạn không cần phải làm gì cả |
-| 페디드 미스트 푸티、프라트세 단 슈넬 | 아파・얀・안다・라크칸・운트ゥ크・메라크칸・하르・이니? | Estoque dan Konsolidierung übertrafen ต뚜 Vorlaufzeit der Produksition |
-| 안다 티다크 다팟트 메라크칸 아파푼、안다 다팟트 메라크칸 아 쌼 안다 | 참고로 | 카트 쿠레짓트와 카트 쿠레짓트 |
-| やあ | 카프리카 | Tidak Ada Kontribusi 와 P&D |
+|Många artikelnummer, några dussin vardera|handelsbolag or wholesaler|They absorb the fabrik MOQ across buyers|
+|Några delnummer, hundratals eller tusentals vardera|Tillverkare|Volume justifies direct pricing|
+|Your own brand and packaging|Tillverkare, eller en handlare med ett privat märkesregister|You need control over specifikation|
+|Originaldelar till ett fordonsmärke|Stockholding wholesaler|eftermarknadsfabriker säljer inte äkta delar|
+|Small mixed order, need it fast|Wholesaler or handelsbolag|lager and consolidation beat production ledtid|
+|Inget lokalt team, ingen QC-kapacitet|inköpsagent|They verify, inspect and consolidate for you|
+|Specialverktyg eller ny design|Tillverkare|Endast fabriken kontrollerar formar och FoU|
 
 En köpare som matchar beställningen till typen sparar tid. En som insisterar på en fabrik för en blandad beställning på 30 delar tillbringar veckor med att få avslag. Vår [MOQ och ledtidsguide](https://pepveri.com/sv/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/) ger kvantitetsintervallen bakom dessa beslut.
 
 ## Fabrik eller handlare? Hur man berättar
 
-Om du bestämmer dig för att du behöver en fabrik, kontrollera att du har en.
+Om ni bestämmer er för att ni behöver en fabrik, kontrollera att ni har en.
 
 ### Licensen, frågan, videon
 
 Tre kontroller avgör det i de flesta fall:
 
 - **Business license.** Varje kinesiskt företag har en med en 18-siffrig Unified Social Credit Code. Tillverkning inom affärsområdet föreslår en fabrik. Försäljning, grossist och import-export föreslår en handlare. Verifiera det på det nationella kreditsystemet.
-- **En teknisk fråga.** Fråga vilket presstonnage de använder eller vilken tolerans de har på en dimension. En fabrik svarar med ett nummer. En handlare säger "vi kan anpassa."
+- **En teknisk fråga.** Fråga vilket presstonnage de använder eller vilken tolerans de har på en dimension. En fabrik svarar med ett nummer. En handlare säger ”vi kan anpassa.”
 - **En livevideo.** Be om en oredigerad promenad på golvet: maskiner, mögelaffär, QC-labb. En riktig fabrik kan göra det samma dag. En handlare erbjuder broschyrer.
 
 Kontrollera att certifikatadressen matchar licensadressen. Ett IATF 16949-certifikat i ett systerföretags namn är en varning. Vår [guide för hitta leverantörer](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/find-reliable-auto-parts-suppliers/) utökar dessa kontroller till en fullständig rutin.
 
-En köpare frågade en "fabrik" om dess ugnstemperaturprofil för en gummidel. Säljaren lovade att kolla och svarade aldrig. En andra leverantör beskrev cykeln i siffror och skickade en video av ugnsloggen. Den andra leverantören var fabriken. Frågan gjorde jobbet.
+En köpare frågade en ”fabrik” om dess ugnstemperaturprofil för en gummidel. Säljaren lovade att kolla och svarade aldrig. En andra leverantör beskrev cykeln i siffror och skickade en video av ugnsloggen. Den andra leverantören var fabriken. Frågan gjorde jobbet.
 
 ## Den smarta vägen: Börja brett, gå direkt senare
 
 De mest effektiva köparna använder båda. De börjar med ett handelsföretag eller grossist för att testa flera SKU:er i små mängder. De ser vilka artikelnummer som upprepas. När man bevisar att det säljer i volym, kontaktar de fabriken direkt. På den punkten har de data och hävstångseffekt.
 
-Detta är inte illojalitet. Det är så moget sourcing fungerar. En handlare tjänar testordern. En fabrik får produktionsordern. Båda har en plats.
+Detta är inte illojalitet. Det är så moget inköp fungerar. En handlare tjänar testordern. En fabrik får produktionsordern. Båda har en plats.
 
 Här är mönstret i praktiken. En distributör i Spanien testade tolv filter-SKU:er genom ett handelsföretag och köpte 30 av varje. Fem såldes stadigt. Han tog de fem till fabriken bakom handlaren, visade försäljningsdata och förhandlade fram ett direkt pris på ett minimum på 2 000 stycken. Hans enhetskostnad sjönk med 14%. De sju långsamma SKU:erna stannade hos handlaren, där låg volym var bra. Han övergav inte någon. Han matchade varje del till rätt kanal.
 
-Mönstret skyddar dig också. En del som misslyckas i ett 30-delat test kostar lite. Samma del som misslyckas i en fabrik med 3 000 delar kostar en container. Låt den lilla beställningen hitta problemet först.
+Mönstret skyddar er också. En del som misslyckas i ett 30-delat test kostar lite. Samma del som misslyckas i en fabrik med 3 000 delar kostar en container. Låt den lilla beställningen hitta problemet först.
 
 ## Det kinesiska distributionslagret i sammanhang
 
@@ -160,7 +160,7 @@ Kina hade mer än 180 000 distributionsföretag för bildelar i slutet av 2024. 
 
 Det auktoriserade återförsäljarsystemet håller fortfarande cirka 55 % av eftermarknadsvärdet och tar ungefär 80 % av vinsten. Fristående butiker hanterar resten av volymen med tunnare marginaler. Industrins prognoser tyder på att antalet reservdelsdistributörer kan sjunka under 100 000 år 2030.
 
-Vad betyder det för en utländsk köpare? Två saker. För det första blir de goda mellanhänderna bättre – de måste bli det. För det andra försvinner de svaga, ibland i mellanordning. Verifiera den partner du väljer och behåll en andra källa. [grossistmarknadsguiden](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-wholesale-markets-guide/) visar hur det fysiska lagret fungerar på marken.
+Vad betyder det för en utländsk köpare? Två saker. För det första blir de goda mellanhänderna bättre – de måste bli det. För det andra försvinner de svaga, ibland i mellanordning. Verifiera den partner ni väljer och behåll en andra källa. [grossistmarknadsguiden](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-wholesale-markets-guide/) visar hur det fysiska lagret fungerar på marken.
 
 ## Vanliga frågor
 
@@ -169,7 +169,7 @@ Vad betyder det för en utländsk köpare? Två saker. För det första blir de 
 <details>
 <summary>Svar</summary>
 
-En fabrik tillverkar delen i sin egen fabrik. Ett handelsföretag köper från flera fabriker och säljer vidare under ett kontrakt. En lagergrossist äger inventarier och skickar från lager. En inköpsagent arbetar för köparen och tar ut en avgift. Var och en löser olika problem.
+En fabrik tillverkar delen i sin egen fabrik. Ett handelsföretag köper från flera fabriker och säljer vidare under ett kontrakt. En lagerförsäljare äger lager och skickar från lager. En inköpsagent arbetar för köparen och tar ut en avgift. Var och en löser olika problem.
 </details>
 
 **2. Är ett handelsföretag alltid dyrare än en fabrik?**
@@ -177,7 +177,7 @@ En fabrik tillverkar delen i sin egen fabrik. Ett handelsföretag köper från f
 <details>
 <summary>Svar</summary>
 
-På enhetspriset, vanligtvis ja - en handlare lägger till ungefär 5% till 30%. Men fabriksvägen kräver volym och mer arbete. På en liten eller blandad order kan handlaren vara billigare totalt sett eftersom du inte kan få fabrikspriset för den kvantiteten.
+På enhetspris, vanligtvis ja — en handlare lägger till ungefär 5% till 30%. Men fabriksrutten kräver volym och mer arbete. På en liten eller blandad order kan handlaren vara billigare totalt sett eftersom ni inte kan få fabrikspriset för den kvantiteten.
 </details>
 
 **3. Varför kallar sig de flesta leverantörer på Alibaba för tillverkare?**
@@ -185,7 +185,7 @@ På enhetspriset, vanligtvis ja - en handlare lägger till ungefär 5% till 30%.
 <details>
 <summary>Svar</summary>
 
-Eftersom "fabrik" lockar köpare. Många är handelsföretag med goda fabriksrelationer. Det är inte automatiskt dåligt. Problemet är felaktig framställning - att betala en fabriksprisförväntning till en mellanhand, eller att aldrig veta vem som kontrollerar kvaliteten.
+”För att ”fabrik” lockar köpare. Många är handelsföretag med goda fabriksrelationer. Det är inte automatiskt dåligt. Problemet är felaktig framställning — att betala en fabriksprisförväntning till en mellanhand, eller att aldrig veta vem som kontrollerar kvaliteten.”
 </details>
 
 **4. Hur kan jag skilja en riktig fabrik från ett handelsföretag?**
@@ -193,7 +193,7 @@ Eftersom "fabrik" lockar köpare. Många är handelsföretag med goda fabriksrel
 <details>
 <summary>Svar</summary>
 
-Kontrollera företagslicensen. Tillverkning inom affärsområdet föreslår en fabrik; försäljning och import-export föreslår en handlare. Ställ en teknisk fråga som bara en producent känner till, till exempel maskintonnage. En livevideo av produktionslinjen är det starkaste beviset.
+Kontrollera affärslicensen. Tillverkning inom affärsområdet föreslår en fabrik; försäljning och import-export föreslår en handlare. Ställ en teknisk fråga som bara en producent känner till, till exempel maskintonnage. En livevideo av produktionslinjen är det starkaste beviset.
 </details>
 
 **5. Vad är en lagerhållningsgrossist?**
@@ -201,7 +201,7 @@ Kontrollera företagslicensen. Tillverkning inom affärsområdet föreslår en f
 <details>
 <summary>Svar</summary>
 
-Ett företag som köper färdiga delar i volym och säljer från lager. Den erbjuder omedelbar tillgänglighet, små kvantiteter och äkta märkesdelar. Enhetspriset är högre – ofta runt 20 % över importkostnaden – och det finns ingen anpassning.
+Ett företag som köper färdiga delar i volym och säljer från lager. Det erbjuder omedelbar tillgänglighet, små kvantiteter och äkta märkesdelar. Enhetspriset är högre - ofta runt 20% över importkostnaden - och det finns ingen anpassning.
 </details>
 
 **6. När ska jag använda en inköpsagent istället för att köpa direkt?**
@@ -209,7 +209,7 @@ Ett företag som köper färdiga delar i volym och säljer från lager. Den erbj
 <details>
 <summary>Svar</summary>
 
-När du saknar lokal närvaro, språk eller QC-kapacitet. En agent hittar leverantörer, verifierar dem, inspekterar varor och konsoliderar försändelser för en provision, ofta 2% till 10%. För en första beställning eller ett litet team kan ett förhindrat misstag överstiga avgiften.
+När ni saknar lokal närvaro, språk eller QC-kapacitet. En agent hittar leverantörer, verifierar dem, inspekterar varor och konsoliderar försändelser för en provision, ofta 2% till 10%. För en första beställning eller ett litet team kan ett förhindrat misstag överstiga avgiften.
 </details>
 
 **7. Kostar en mellanhands uppmärkning verkligen mer än den ser ut?**
@@ -217,7 +217,7 @@ När du saknar lokal närvaro, språk eller QC-kapacitet. En agent hittar levera
 <details>
 <summary>Svar</summary>
 
-Ja, när skyldigheter gäller. Tull debiteras på fakturavärdet. På en 25 % tulllinje blir en 15 % handelsmarginal cirka 18,75 % extra landad kostnad. Modellera alltid den landade kostnaden, inte bara priset fritt fabrik.
+Ja, när tullar gäller. Tullar debiteras på fakturavärdet. På en 25 % tulllinje blir en handelsmarginal på 15 % ca 18,75 % extra landad kostnad. Modellera alltid den landade kostnaden, inte bara priset fritt fabrik.
 </details>
 
 **8. Kan jag börja med ett handelsföretag och byta till fabriken senare?**
@@ -225,7 +225,7 @@ Ja, när skyldigheter gäller. Tull debiteras på fakturavärdet. På en 25 % tu
 <details>
 <summary>Svar</summary>
 
-Ja, och det gör många köpare. Använd en handlare för att testa flera SKU:er i små kvantiteter. När ett artikelnummer visar att det säljer i volym, kontakta fabriken direkt. Du har då data och inflytande för att motivera en direkt relation.
+Ja, och det gör många köpare. Använd en handlare för att testa flera SKU:er i små kvantiteter. När ett artikelnummer visar att det säljer i volym, kontakta fabriken direkt. Ni har då data och hävstång för att motivera en direkt relation.
 </details>
 
 ## Relaterade resurser
@@ -239,14 +239,14 @@ Ja, och det gör många köpare. Använd en handlare för att testa flera SKU:er
 - [Bildelar Produktutveckling och anpassning från Kina: Fullständigt arbetsflöde](https://pepveri.com/sv/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/) — hela utvecklingsarbetsflödet.
 - [Spårbarhet av kolfibermaterial: från fiberparti till färdig del](https://pepveri.com/sv/resources/sourcing-considerations/supplier-verification-factory-audit/carbon-fiber-material-traceability/) — verifiera materialkedjan.
 - [Rankning och hantering av leverantörer av bildelar efter revision: AVL-strategi](https://pepveri.com/sv/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/) — rangordna och hantera leverantörer efter revision.
-- [Auto Part Factory Capacity Audit: Kan din leverantör leverera din volym?](https://pepveri.com/sv/resources/sourcing-considerations/supplier-verification-factory-audit/factory-capacity-audit-auto-parts/) — verifiera att de kan leverera din volym.
-- [Virtuell fabriksrevision för bildelar: Vad du ska kontrollera utan att besöka Kina](https://pepveri.com/sv/resources/sourcing-considerations/supplier-verification-factory-audit/virtual-factory-audit-auto-parts/) — kontrollera vem som verkligen är på samtalet.
+- [Auto Part Fabrik Capacity Audit: Kan er leverantör leverera er volym?](https://pepveri.com/sv/resources/sourcing-considerations/supplier-verification-factory-audit/factory-capacity-audit-auto-parts/) — verifiera att de kan leverera er volym.
+- [Virtuell fabriksrevision för bildelar: Vad ni ska kontrollera utan att besöka Kina](https://pepveri.com/sv/resources/sourcing-considerations/supplier-verification-factory-audit/virtual-factory-audit-auto-parts/) — kontrollera vem som verkligen är på samtalet.
 - [Smidda kontra gjutna fälgar: skillnader och inköp från Kina](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/forged-vs-cast-wheels-sourcing-china/) — utvärdera hjulkonstruktionen.
 - [Kolfiber vs glasfiberbilsdelar: visuella och kvalitetsskillnader](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-vs-fiberglass-auto-parts-differences/) — tala om kol från glasfiber.
 - [Bildelar i kolfiber: Prepreg, Wet Layup & Dry Carbon](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-auto-parts-prepreg-wet-layup-dry-carbon/) — hur de tre kolprocesserna skiljer sig åt.
 - [CNC-bearbetade bildelar: Inköp från Kina](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/cnc-machined-auto-parts-sourcing-china/) — som kontrollerar bearbetningslinjen.
 - [Inköp av eftermarknadsdelar från Kina: Kvalitetsnivåer och misstag](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/) — vilken leverantör som sitter bakom varje nivå.
-- [Vad är ett OE-artikelnummer och hur man använder det i China Sourcing](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-part-number-sourcing-auto-parts-china/) — vilken leverantör som läser numret.
+- [Vad är ett OE-artikelnummer och hur man använder det i inköp i Kina](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-part-number-sourcing-auto-parts-china/) — vilken leverantör som läser numret.
 - [OE, OEM, VIN, äkta och eftermarknadsbildelar förklaras](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-oem-vin-genuine-aftermarket-parts-difference/) — vilken leverantörstyp som sitter bakom varje etikett.
 - [Hitta pålitliga kolfiberkompositfabriker i Kina](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/carbon-fiber-composite-factories-china/) — de tre leverantörstyperna i en kategori.
 - [Varför arbeta med en inköpsagent för bildelar i Kina](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) — värde, avgifter och elbilsdelar.
@@ -270,8 +270,8 @@ Ja, och det gör många köpare. Använd en handlare för att testa flera SKU:er
 
 ## Arbeta med en Pepveri inköpspartner
 
-Rätt partner är den som passar din beställning, inte den med den bästa etiketten.
+Rätt partner är den som passar er beställning, inte den med den bästa etiketten.
 
 Pepveri fungerar på alla fyra leverantörstyperna. Vi verifierar fabriker, granskar handlare, köper in lagerdelar och konsoliderar leveranser för köpare i över 80 länder. Vi berättar vilken roll vi spelar på varje beställning.
 
-[Prata med vårt team om din nästa beställning](https://pepveri.com/sv/contact/#rfq)
+[Prata med vårt team om er nästa beställning](https://pepveri.com/sv/contact/#rfq)

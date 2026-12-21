@@ -1,7 +1,7 @@
 ---
-title: "Inköp av bildelar på Alibaba & 1688: Tips för eftermarknadsköpare"
-description: "En praktisk guide för att köpa eftermarknadsdelar på Alibaba och 1688 — matcha efter OE-nummer, filtrera bort ånglager, använd plattformsverktyg och verifiera fabrik och del innan du betalar."
-lead: "En praktisk guide för att köpa eftermarknadsdelar på Alibaba och 1688 — matcha efter OE-nummer, filtrera bort ånglager, använd plattformsverktyg och verifiera fabrik och del innan du betalar."
+title: "Inköp av bildelar på Alibaba och 1688"
+description: "Inköp av bildelar på Alibaba och 1688: priser, vapor lager, verifiering och när Ni bör gå vidare till en fabrik direkt."
+lead: "Inköp av bildelar på Alibaba och 1688: priser, vapor lager, verifiering och när Ni bör gå vidare till en fabrik direkt."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Grunderna för att köpa bildelar i Kina"
@@ -14,46 +14,46 @@ faqs:
     a: "Använd båda. Alibaba är enklare för en första beställning: engelska, Trade Assurance och exportklara leverantörer. Det har också en prispremiär och massor av handlare utan riktiga lager. 1688 visar närmare fabrikspriserna, men det är endast kinesiska och behöver en agent eller köptjänst. Många köpare riktmärker på Alibaba, köp sedan upprepade SKU:er på 1688."
   - q: "Hur ser jag till att en del passar fordonet?"
     a: "Börja med OE-numret, inte ett foto. Lägg till VIN, årsmodellen och marknadsvarianten. Bekräfta strukturella specifikationer skriftligen - gängstorlek, packningsdiameter och bypasstryck för ett filter; tandantal och längdkonvention för ett bälte. Be leverantören att bekräfta monteringen mot en oberoende katalog innan provtagning."
-  - q: "\"Vad är \"vapor stock\" på Alibaba?"
-    a: "Anteckningar som ser rikliga ut men som stöds av lite verkligt lager. För en kinesisk SUV fanns det hundratals listor, men bara tre eller fyra exportörer hade verifierad lagerbestånd och kunskap om montering. Testet är en livelagervideo med dina specifika SKU:er och en aktuell tidsstämpel. Handlare kan inte producera det, aktieägare kan."
+  - q: "””Vad är ”vapor lager” på Alibaba?”"
+    a: "Anteckningar som ser rikliga ut men som stöds av lite verkligt lager. För en kinesisk SUV fanns det hundratals listor, men bara tre eller fyra exportörer hade verifierad lagerbestånd och kunskap om montering. Testet är en livelagervideo med era specifika SKU:er och en aktuell tidsstämpel. Handlare kan inte producera det, aktieägare kan."
   - q: "Hur använder jag 1688:s prisjämförelseverktyg?"
     a: "Sök efter OE-numret eller en kombination av märke och plusdelar. Öppna jämförelsepanelen för att se enhetspris, MOQ, betalningsvillkor och den senaste tvistfrekvensen för varje leverantör. Plattformens genomsnittliga tvistfrekvens är cirka 2,9%. Leverantörer med ett revisionsmärke på plats kör mycket lägre. Välj inte det lägsta enhetspriset om MOQ och tvistfrekvensen är sämre."
   - q: "Vilka 1688 märken betyder egentligen något?"
     a: "Verifiering på plats innebär att en tredje part kontrollerade anläggningen. Fabriksdirektör online betyder snabb videorespons – dessa fabriker svarar inom fem minuter ungefär 91 % av tiden. Gränsöverskridande leveranser innebär att exportkvalifikationer har granskats. Anxinbuy erbjuder återbetalningar och straffavgifter för förfalskningar. Märken minskar buller; de ersätter inte inspektion."
   - q: "Behöver jag en inspektion före leverans?"
-    a: "Ja, särskilt på en första beställning. Kräv bilder eller video av din referensdel, mätt mot din spec, innan slutbetalning. För bilelektronik är att hoppa över en fabrikskontroll kopplat till en tvistfrekvens på runt 23 %, långt över plattformsgenomsnittet. En inköpsagent kan utföra revisionen och inspektionen lokalt."
+    a: "Ja, särskilt på en första beställning. Kräv bilder eller video av er referensdel, mätt mot er spec, innan slutbetalning. För bilelektronik är att hoppa över en fabrikskontroll kopplat till en tvistfrekvens på runt 23 %, långt över plattformsgenomsnittet. En inköpsagent kan utföra revisionen och inspektionen lokalt."
   - q: "Vilka certifieringar bör en reservdelsleverantör på eftermarknaden ha?"
     a: "För fordonsklass är IATF 16949 viktigare än generisk ISO 9001. För EU, kontrollera E-märke och REACH; för USA, DOT eller SAE på säkerhetsdelar. Verifiera alltid certifikatnumret, dess omfattning och den batch det omfattar. Produkter utan ett E-märkesnummer står inför en hög tullkvot i Europa."
   - q: "Hur ska en första provorder se ut?"
-    a: "Håll den runt $1 500 till $2 000 över 12 till 20 SKU:er — filter, bromsning, kylning och en kollisionsdel. Skicka med flyg för att komprimera återkopplingsslingan. Kontrollera montering, material och förpackning vid ankomst. En liten, mätt pilot lär dig mer än en stor optimistisk order."
+    a: "Håll den runt $1 500 till $2 000 över 12 till 20 SKU:er — filter, bromsning, kylning och en kollisionsdel. Skicka med flyg för att komprimera återkopplingsslingan. Kontrollera montering, material och förpackning vid ankomst. En liten, mätt pilot lär er mer än en stor optimistisk order."
 ---
 
-Att köpa bildelar på Alibaba och 1688 belönar köpare som förbereder sig. Plattformarna rymmer tusentals leverantörer, men samma OE-nummer kan leda till tre olika delar, och endast en får passa ditt fordon. Eftermarknadsköpare står inför ett specifikt problem: ett foto är inte en specifikation. Den här guiden ger dig arbetsmetoden — matcha efter OE-nummer, läs plattformssignalerna, verifiera fabriken och delen innan betalning, och börja med en pilotorder i storleken för att lära dig, inte att spela.
+Att köpa bildelar på Alibaba och 1688 belönar köpare som förbereder sig. Plattformarna rymmer tusentals leverantörer, men samma OE-nummer kan leda till tre olika delar, och endast en får passa ert fordon. Eftermarknadsköpare står inför ett specifikt problem: ett foto är inte en specifikation. Den här guiden ger er arbetsmetoden — matcha efter OE-nummer, läs plattformssignalerna, verifiera fabriken och delen innan betalning, och börja med en pilotorder i storleken för att lära er, inte att spela.
 
 ## Börja med OE-numret, inte fotot
 
 Nya köpare söker med en bild eller ett delnamn. Det är det snabbaste sättet att beställa fel komponent. Två bromsbelägg kan se identiska ut och bära olika friktionsblandningar. Två oljefilter kan dela en gänga men använder olika bypassventiler. Ett bälte med rätt längd kan fortfarande ha fel tandprofil.
 
-Originalutrustningsnumret är den starkaste identifieraren du har. Samla fyra saker innan du skickar ett enda meddelande:
+Originalutrustningsnumret är den starkaste identifieraren ni har. Samla fyra saker innan ni skickar ett enda meddelande:
 
 - OE-numret, kopierat exakt, inklusive bokstäver och inledande nollor
 - VIN eller fordonets årtal, marknad och motorvariant
 - Foton av den gamla delen, dess markeringar och dess kontakter
 - Läget: vänster eller höger, med eller utan sensor, före eller efter ansiktslyftning
 
-Be sedan leverantören skriftligen bekräfta monteringen mot en oberoende reservdelskatalog. En säljare som säger "ja, det passar" utan att kolla varianten berättar vad du vill höra. Det klassiska eftermarknadsmisslyckandet är en del för fel marknadsversion - samma modellnamn, olika monteringspunkter.
+Be sedan leverantören skriftligen bekräfta monteringen mot en oberoende reservdelskatalog. En säljare som säger ”ja, det passar” utan att kolla varianten berättar vad ni vill höra. Det klassiska eftermarknadsmisslyckandet är en del för fel marknadsversion - samma modellnamn, olika monteringspunkter.
 
 ### De strukturella specifikationerna som avgör montering
 
-För varje kategori har vissa siffror större betydelse än priset. Lär dig den lilla listan för din del.
+För varje kategori har vissa siffror större betydelse än priset. Lär er den lilla listan för er del.
 
-| 케테르브칸情報 | Statistik Terbaik Sie den ข้א คมม | 크로워르를 사랑합니다 |
+|Delkategori|Bekräfta skriftligt|What goes wrong if you skip it|
 |---|---|---|
-| 사진 masla/ar | 타만호・다・로스카、디아메트로・다・준타、오토르、프레스・데・콘 | Memastikan 피르타는 、不常에 안전하지 않습니다. |
-| 인틴 | Komprimierung、Schaden、Zahnansteckung、โปrไ์hol | Schließen Sie den Zahn falsch an、enfernen Sie ihn o enfernen Sie ihn |
-| 레비 란주트(Lebih Lanjut) | 탬버린, 덴버 | Руидо、schnellstmöglich los oder ein Licht der Werbung、das Jetzt auf dich wartet |
-| 카티탄 | ฟ์ตต มช्ชมูซ้, 이니 아다라 서프 | ECU 단바라 에라드 |
-| Браччо-di-Созпенсионе | ладо, компост де Буча, диаметр внты эсferика | 안다 티다크 비사 메라크칸 아파아파라기 |
+|Olje/luftfilter|Thread size, gasket diameter, height, bypass pressure|Passar fysiskt, misslyckas med filtrering eller orsakar flödesbegränsning|
+|Bälte|Längdkonvention, bredd, tandantal, profil|Wrong tooth engagement, slips or strips|
+|bromsbelägg|Friktionsblandning, tjocklek, sensorledningar|Buller, snabbt slitage eller en varningslampa som aldrig slocknar|
+|Sensor|kontaktform, signaltyp, temperaturområde|Pluggen passar men ECU:n läser av fel värde|
+|fjädring arm|Side, bushing compound, ball-joint diameter|Will not bolt up or wears out early|
 
 En köpare köpte en gång 400 filter genom att endast matcha fotot. Tråden passade. Bypasstrycket gjorde det inte. Motorn gick fint i stan och svalt på höga varv. Specifikationen fanns hela tiden i leverantörens datablad — ingen bad om den.
 
@@ -61,28 +61,28 @@ En köpare köpte en gång 400 filter genom att endast matcha fotot. Tråden pas
 
 Bildsökning har sin plats. När OE-numret är oläsligt eller delen är ett icke-standardfäste, kan uppladdning av ett foto komma fram till den korrekta generiska formen. 1688 konverterade bildsökning bättre än sökordssökning för icke-standardiserade delar. Behandla det som ett upptäcktsverktyg och bekräfta sedan matchningen med en OE-korsreferens. Låt aldrig en visuell matchning ersätta en skriftlig spec.
 
-## Alibaba: Filtrera bort "Vapor Stock"
+## Alibaba: Filtrera bort ”Vapor Lager”
 
 Alibaba ser riklig ut. Det överflödet är delvis verkligt och delvis en illusion. Säljare listar liknande artikelnummer, ibland från samma lager, för att se större ut. På en kinesisk SUV-marknad fanns det hundratals listor för en enda modell. Endast tre eller fyra oberoende exportörer hade verifierat lagerlager och genuin kunskap om montering. Resten var dubbletter av skyltfönster och handlare som köper efter att ordern landar.
 
-Detta är viktigt eftersom en aktieägare skickar idag. En handlare utan lagerkällor, producerar eller konsoliderar efter att du har betalat - lägger till 7 till 30 dagar och ett lager av osäkerhet.
+Detta är viktigt eftersom en aktieägare skickar idag. En handlare utan lagerkällor, producerar eller konsoliderar efter att ni har betalat - lägger till 7 till 30 dagar och ett lager av osäkerhet.
 
 ### Förtroendet signaler som förutspår en riktig aktieägare
 
 Använd plattformssignaler som hårda filter, inte dekoration.
 
 - **TrustPass eller medlemsår.** I kategorin eftermarknad för bilar visar leverantörer med OEM-certifiering och mer än fem års ställning mycket lägre tvister om efterlevnad än marknadsgenomsnittet. Livslängd är inget bevis, men kort historia plus en ny butik är en signal.
-- **OEM- eller ODM-kapacitet listad.** En leverantör som säger att den kan bygga efter din ritning är mer sannolikt att kontrollera produktionen än en ren återförsäljare.
+- **OEM- eller ODM-kapacitet listad.** En leverantör som säger att den kan bygga efter er ritning är mer sannolikt att kontrollera produktionen än en ren återförsäljare.
 - **Närvaro i lager.** En adress i Guangzhou eller Pearl River Delta innebär ofta närhet till verklig reservdelsdistribution.
-- **Multi-brand range.** En säljare som citerar Chery, MG och GWM delar tillsammans har vanligtvis infrastrukturen för att stödja det. En smal handlare stannar eller agerar förvånad när du frågar.
+- **Multi-brand range.** En säljare som anger Chery, MG och GWM delar tillsammans har vanligtvis infrastrukturen för att stödja det. En smal handlare stannar eller agerar förvånad när ni frågar.
 
 ### Kör lagervideotestet
 
-Be om en live lagervideo som visar dina exakta SKU:er på hyllan, med en tidsstämpel i ramen. En aktieägare kan gå till soptunnan och dra lådan. En näringsidkare kan inte, eftersom varorna inte finns där.
+Be om en live lagervideo som visar era exakta SKU:er på hyllan, med en tidsstämpel i ramen. En aktieägare kan gå till soptunnan och dra lådan. En näringsidkare kan inte, eftersom varorna inte finns där.
 
 En köpare skickade en lista med tolv artikelnummer och bad om en video. Sex leverantörer blev tysta. Två skickade gamla reklamfilmer. En gick i gången, öppnade en låda och läste etiketten. Den leverantören fick beställningen. Testet mätte inte priset. Den mätte verkligheten.
 
-Ställ ytterligare två frågor i samma samtal: vad är din återgång till korrekt upplösningstid, och kan du konsolidera delar från tre märken i en container. Vaga svar avslöjar mellanhänder snabbt.
+Ställ ytterligare två frågor i samma samtal: vad är er återgång till korrekt upplösningstid, och kan ni konsolidera delar från tre märken i en container. Vaga svar avslöjar mellanhänder snabbt.
 
 ## 1688: Använd plattformens egna screeningverktyg
 
@@ -95,7 +95,7 @@ Ställ ytterligare två frågor i samma samtal: vad är din återgång till korr
 1. Sök efter OE-numret, eller en kombination som ett varumärke plus artikelnummer.
 2. Öppna jämförelsepanelen på resultatsidan.
 3. Läs fyra kolumner sida vid sida: enhetspris, MOQ, betalningsvillkor och aktuell tvistfrekvens.
-4. Kontrollera revisionstaggen och leveransresultatet innan du bestämmer dig.
+4. Kontrollera revisionstaggen och leveransresultatet innan ni bestämmer er.
 
 Plattformens genomsnittliga tvistfrekvens är cirka 2,9 %. Leverantörer med en fabriksrevisionsetikett kör mycket lägre. En leveranspoäng över 90 betyder vanligtvis att delen lämnas inom 72 timmar. Mer än 2 000 certifierade reservdelsfabriker länkar sina system till verktyget och priserna uppdateras inom cirka 15 minuter.
 
@@ -105,29 +105,29 @@ Bild tre offerter för samma OE-nummer. Leverantör A tar ut lite mer men har la
 
 ### Märken som sänker tvistfrekvensen
 
-1688 fäster verifierade etiketter till leverantörer. Lär dig vilka som bär vikt.
+1688 fäster verifierade etiketter till leverantörer. Lär er vilka som bär vikt.
 
-| 셀레토레/필트로 | 안다 티다크 다팟트 메라크칸냐 | 이트・바구스・세카리 |
+|Märke / filter|What it means|Why it helps|
 |---|---|---|
-| 데마라즈의 목표 | 세베사르 80 % | Шелл-Вазиас의 파일 커넥터 |
-| 스프라우트, | 라야난 펜바야란 단 펜바야란 | Die meisten Streitigkeiten wurden noch vor Kurzem überprüft |
-| линейный dirректор по производству товаров | 안다 다팟트 메라크칸 하르 얀 사마 덴간 오란 레인 | ответ och настоячий ответ для вас |
-| 안다 다팟트 메라크칸냐 | 비스니스 | 펜기리만 단 펜바야란 디 라야난 페랑간 단 라야난 |
-| 비스니스 | Reembolisos und Strafen, jesli Mercadorias non den Beschreibungen entsprechen | Fügen Sie einen Reklamationsweg zu Qualitätsproblemen hinzu |
+|Hitta en fabrik|fabriksprofilen måste vara minst 80% komplett|Filtrerar bort listor med tomma skal|
+|Verifiering på plats|En tredje part kontrollerade anläggningen och utrustningen|Verified suppliers show much lower disputes|
+|fabrik direktör online|Live videosvar, ofta inom fem minuter|Snabba svar och en riktig rad att se|
+|Gränsöverskridande utbud|Exportkvalifikationer granskas|Minskar efterlevnadsrisken på exportorder|
+|Anxinbuy|Återbetalningar och straffavgifter när varor inte är som beskrivs|Lägger till en skadesökväg för kvalitetsproblem|
 
 Märken minskar buller. De ersätter inte ett prov och en inspektion, särskilt inte på säkerhetsdelar.
 
-## Verifiera fabriken och delen innan du betalar
+## Verifiera fabriken och delen innan ni betalar
 
-Betalning är det ögonblick risken hoppar. Innan det kan du fortfarande gå undan billigt. Efter det hanterar du en tvist. Flytta verifieringen tidigare.
+Betalning är det ögonblick risken hoppar. Innan det kan ni fortfarande gå undan billigt. Efter det hanterar ni en tvist. Flytta verifieringen tidigare.
 
 ### Förskottsbetalningskontrollen i tre steg
 
 Kör dessa tre steg i ordning.
 
-- **Kontrollera licensen.** I Kina, verifiera företagslicensen i det nationella kreditinformationssystemet. Verksamhetens omfattning måste omfatta tillverkning av din delkategori, inte bara försäljning. En säljare av bromsaggregat utan den omfattningen är inte en legitim tillverkare.
+- **Kontrollera licensen.** I Kina, verifiera företagslicensen i det nationella kreditinformationssystemet. Verksamhetens omfattning måste omfatta tillverkning av er delkategori, inte bara försäljning. En säljare av bromsaggregat utan den omfattningen är inte en legitim tillverkare.
 - **Köp ett prov.** De flesta 1688 bildelar kostar under 50 yuan. Känn på materialet, mät måtten, jämför finishen. Köpare som tar prover visar upprepningsfrekvenser 30% till 40% högre, eftersom de fångar problem innan skalan.
-- **Kräv en testrapport.** För elektronik och säkerhetsdelar, be om en tredjepartsrapport kopplad till din batch. 1688 kan en köpare begära en kvalitetsrapport med beställningen, och plattformen erbjuder kompensation när varorna inte uppfyller de angivna specifikationerna.
+- **Kräv en testrapport.** För elektronik och säkerhetsdelar, be om en tredjepartsrapport kopplad till er batch. 1688 kan en köpare begära en kvalitetsrapport med beställningen, och plattformen erbjuder kompensation när varorna inte uppfyller de angivna specifikationerna.
 
 En onlinecheck räcker inte för en stor beställning. Tredjepartsrevisorer som SGS, Bureau Veritas eller TÜV kan bekräfta anläggningsstorlek, utrustning och kvalitetssystem. Be om en levande fabrikspromenad, inte ett inspelat klipp. Återvinningsmaterial är vanligt bland falska leverantörer.
 
@@ -136,20 +136,20 @@ En onlinecheck räcker inte för en stor beställning. Tredjepartsrevisorer som 
 En certifikatlogotyp på en lista betyder lite. Tre detaljer gör det verkligt.
 
 - Certifikatnumret måste vara synligt och verifierbart med det utfärdande organet.
-- Omfattningen måste omfatta din del familj, inte bara företaget i allmänhet.
-- Rapporten bör referera till den batch du köper, med testvärden som matchar din specifikation.
+- Omfattningen måste omfatta er del familj, inte bara företaget i allmänhet.
+- Rapporten bör referera till den batch ni köper, med testvärden som matchar er specifikation.
 
 För eftermarknadssäkerhetsdelar väger IATF 16949 tyngre än generisk ISO 9001. Att insistera på det filtrerar bort många svaga leverantörer innan förhandling, eftersom en falsk operation inte kan upprätthålla de årliga revisionerna.
 
 ## Efterlevnad, MOQ och pilotordern
 
-Efterlevnad är där billiga delar blir dyra. I Europa behöver belysnings- och säkerhetsdelar E-märkt godkännande och material behöver REACH-dokumentation. I USA, kontrollera DOT- eller SAE-märkningar. En branschrapport från 2025 fann att en stor andel av produkterna utan ett giltigt E-märkesnummer hölls hos den europeiska tullen. Verifiera certifikatnumret och bekräfta att din exakta konfiguration täcks.
+Efterlevnad är där billiga delar blir dyra. I Europa behöver belysnings- och säkerhetsdelar E-märkt godkännande och material behöver REACH-dokumentation. I USA, kontrollera DOT- eller SAE-märkningar. En branschrapport från 2025 fann att en stor andel av produkterna utan ett giltigt E-märkesnummer hölls hos den europeiska tullen. Verifiera certifikatnumret och bekräfta att er exakta konfiguration täcks.
 
 Att ignorera detta sparar inga pengar. Det flyttar kostnaden till hamnen.
 
 Eftermarknads-MOQ är vänligare än vad många köpare förväntar sig. Katalogdelar som filter och slitage har vanligtvis 100 till 500 stycken per SKU. Många källfabriker accepterar 50 till 100 stycken på generiska formar, och vissa erbjuder kreditvillkor på 7 till 30 dagar. Köpare som går direkt till källfabriker rapporterade en mediannedgång på cirka 27,8 % i kostnad per order i ett 2025-plattformsprov.
 
-Håll den första ordern liten nog att lära av. En fungerande pilot kör $1 500 till $2 000 över 12 till 20 SKU:er - filter, bromsning, kylning och en kollisionsdel. Skicka med flyg för att förkorta återkopplingsslingan. Vid ankomst, kontrollera montering, material och förpackning mot ditt prov och din skriftliga spec. Målet är information, inte marginal.
+Håll den första ordern liten nog att lära av. En fungerande pilot kör $1 500 till $2 000 över 12 till 20 SKU:er - filter, bromsning, kylning och en kollisionsdel. Skicka med flyg för att förkorta återkopplingsslingan. Vid ankomst, kontrollera montering, material och förpackning mot ert prov och er skriftliga spec. Målet är information, inte marginal.
 
 Gör poäng på varje rad när varorna landar. Märk passform, finish, material och förpackning på ett enkelt ark. En del som klarar fyra kontroller får en upprepad order. En som misslyckas med montering sjunker även om priset var attraktivt. En verkstad körde denna poängsättning över tre pilotpartier och behöll bara nio av tjugo SKU:er. De nio fortsatte med hela säsongen. Avslagen kostar några hundra dollar att hitta. Att hitta dem i en full behållare skulle ha kostat mycket mer.
 
@@ -159,16 +159,16 @@ För pappersarbetet bakom detta steg, se vår [importguide](https://pepveri.com/
 
 Använd den här tabellen för att bestämma var varje steg hör hemma. Det är ett arbetsflöde, inte en dom.
 
-| 카레르 | 앨리차타 | 1688. |
+|Task|Alibaba|1688|
 |---|---|---|
-| 이디오마 단 슬로바 | 펜기리만, 카르테스 단 트란스파, 앗시크라트오네 코마샤르 | Чиньский, ùань, аgent по обслуживания клубов Kaufservice 、 конвенуто |
-| 이스 챈들과 sich um einen Fornecedor | Schauen et überprüfen Sie es mit dem video | Cerca il 番号 OE と использовать конфронтациу |
-| 카타탄 디 신나 | 제품 카미, OEM, 제품 자디 | Überprüfung nicht vor Ort, نไlinen-Verwaltung, grenzüberschreitende Prüfung |
-| 테리마 카시 바냐크 | 아파・얀・하르스・디라크칸・서트・이니? | 피앗타포르마 단 베르그트옹스베르하르트니스、Cobertura mais fraca |
-| 베들로드 베들로드 | Włęcznie erstklassiger Xuất khẩudienstleistungen | 미국 立레・프류스・바賞 |
-| 이니・아다라・하르・얀・펜팅 | 國際教育機関에는 Erste Schritte가 있습니다. | 멘감프르칸 하르가, 멘감프르칸 셈아 바란 얀 레비 바냐크, 아티켈 닰 인 |
+|Språk och betalning|Engelska, kort och tråd, Trade Assurance|Kinesiska, RMB, köptjänst eller agent behövs|
+|Att hitta en leverantör|Search, then verify lager with video|Search by OE number, use comparison tool|
+|Trust signals|Medlemsår, OEM-kapacitet, lagervideo|Verifiering på plats, direktör online, gränsöverskridande leverans|
+|Köparskydd|Trade Assurance on covered orders|Plattformsrapport och ersättning, svagare täckning|
+|Typical pris|Högre, exporttjänster ingår|Lägre, inhemska fabrikspriser|
+|Bästa användningen|Första beställningar, anpassade specifikationer, gränsöverskridande support|pris riktmärken, återkommande SKU:er, tillbehör och förpackningar|
 
-De två arbetar tillsammans. Använd Alibaba-citat som ett gratis riktmärke. Om gapet är tillräckligt stort, flytta den upprepade SKU:n till 1688 genom en agent och behåll besparingarna. Vår [guide för kanaljämförelse](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-sourcing-channels/) täcker kostnadsstrukturen bakom detta val.
+De två arbetar tillsammans. Använd Alibaba-offert som ett gratis riktmärke. Om gapet är tillräckligt stort, flytta den upprepade SKU:n till 1688 genom en agent och behåll besparingarna. Vår [guide för kanaljämförelse](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-sourcing-channels/) täcker kostnadsstrukturen bakom detta val.
 
 Inget av stegen i den här artikeln är komplicerat. Alla är specifika. Det är poängen. Eftermarknadsförsäljning belönar köparen som skriver ner specen, kontrollerar aktien och vägrar att betala på ett foto. Gör det konsekvent och plattformarna blir användbara verktyg istället för ett lotteri.
 
@@ -179,7 +179,7 @@ Inget av stegen i den här artikeln är komplicerat. Alla är specifika. Det är
 <details>
 <summary>Svar</summary>
 
-Använd båda. Alibaba är lättare för en första beställning: engelska, Trade Assurance och exportklara leverantörer. Det har också en prispremie och massor av handlare utan riktiga aktier. 1688 visar närmare fabrikspriserna, men den är endast kinesisk och behöver en agent eller köptjänst. Många köpare riktmärker på Alibaba och köper sedan upprepade SKU:er på 1688.
+Använd båda. Alibaba är enklare för en första beställning: engelska, Trade Assurance och exportklara leverantörer. Det har också en prispremiär och massor av handlare utan riktiga lager. 1688 visar närmare fabrikspriserna, men det är endast kinesiska och behöver en agent eller köptjänst. Många köpare riktmärker på Alibaba, köp sedan upprepade SKU:er på 1688.
 </details>
 
 **2. Hur ser jag till att en del passar fordonet?**
@@ -187,15 +187,15 @@ Använd båda. Alibaba är lättare för en första beställning: engelska, Trad
 <details>
 <summary>Svar</summary>
 
-Börja med OE-numret, inte ett foto. Lägg till VIN, årsmodellen och marknadsvarianten. Bekräfta strukturella specifikationer skriftligt - gängstorlek, packningsdiameter och bypasstryck för ett filter; tandräkning och längdkonvention för ett bälte. Be leverantören bekräfta passningen mot en oberoende katalog före provtagning.
+Börja med OE-numret, inte ett foto. Lägg till VIN, årsmodellen och marknadsvarianten. Bekräfta strukturella specifikationer skriftligen - gängstorlek, packningsdiameter och bypasstryck för ett filter; tandantal och längdkonvention för ett bälte. Be leverantören att bekräfta monteringen mot en oberoende katalog innan provtagning.
 </details>
 
-**3. \"Vad är \"vapor stock\" på Alibaba?**
+**3. ””Vad är ”vapor lager” på Alibaba?”**
 
 <details>
 <summary>Svar</summary>
 
-Listor som ser rikliga ut men som backas upp av lite verklig inventering. För en kinesisk SUV fanns det hundratals listor, men bara tre eller fyra exportörer hade verifierat lagerlager och kunskap om montering. Testet är en livelagervideo med dina specifika SKU:er och en aktuell tidsstämpel. Handlare kan inte producera det; aktieägare kan.
+Anteckningar som ser rikliga ut men som stöds av lite verkligt lager. För en kinesisk SUV fanns det hundratals listor, men bara tre eller fyra exportörer hade verifierad lagerbestånd och kunskap om montering. Testet är en livelagervideo med era specifika SKU:er och en aktuell tidsstämpel. Handlare kan inte producera det, aktieägare kan.
 </details>
 
 **4. Hur använder jag 1688:s prisjämförelseverktyg?**
@@ -203,7 +203,7 @@ Listor som ser rikliga ut men som backas upp av lite verklig inventering. För e
 <details>
 <summary>Svar</summary>
 
-Sök efter OE-numret eller en kombination av varumärke och plusdelar. Öppna jämförelsepanelen för att se enhetspris, MOQ, betalningsvillkor och den senaste tvistfrekvensen för varje leverantör. Plattformens genomsnittliga tvistfrekvens är cirka 2,9 %. Leverantörer med ett revisionsmärke på plats går mycket lägre. Välj inte det lägsta enhetspriset om MOQ och tvistfrekvensen är sämre.
+Sök efter OE-numret eller en kombination av märke och plusdelar. Öppna jämförelsepanelen för att se enhetspris, MOQ, betalningsvillkor och den senaste tvistfrekvensen för varje leverantör. Plattformens genomsnittliga tvistfrekvens är cirka 2,9%. Leverantörer med ett revisionsmärke på plats kör mycket lägre. Välj inte det lägsta enhetspriset om MOQ och tvistfrekvensen är sämre.
 </details>
 
 **5. Vilka 1688 märken betyder egentligen något?**
@@ -211,7 +211,7 @@ Sök efter OE-numret eller en kombination av varumärke och plusdelar. Öppna j�
 <details>
 <summary>Svar</summary>
 
-Verifiering på plats innebär att en tredje part kontrollerade anläggningen. Factory director online betyder snabb videorespons — dessa fabriker svarar inom fem minuter, cirka 91 % av gångerna. Gränsöverskridande leveranser innebär att exportkvalifikationerna granskades. Anxinbuy erbjuder återbetalningar och straffavgifter för förfalskningar. Märken minskar ljud; de ersätter inte inspektion.
+Verifiering på plats innebär att en tredje part kontrollerade anläggningen. Fabriksdirektör online betyder snabb videorespons – dessa fabriker svarar inom fem minuter ungefär 91 % av tiden. Gränsöverskridande leveranser innebär att exportkvalifikationer har granskats. Anxinbuy erbjuder återbetalningar och straffavgifter för förfalskningar. Märken minskar buller; de ersätter inte inspektion.
 </details>
 
 **6. Behöver jag en inspektion före leverans?**
@@ -219,7 +219,7 @@ Verifiering på plats innebär att en tredje part kontrollerade anläggningen. F
 <details>
 <summary>Svar</summary>
 
-Ja, speciellt på en första order. Kräv foton eller video av din referensdel, mätt mot dina specifikationer, innan slutbetalning. För bilelektronik är att hoppa över en fabrikskontroll kopplat till en tvistfrekvens på runt 23 %, långt över plattformsgenomsnittet. En inköpsagent kan utföra revisionen och inspektionen lokalt.
+Ja, särskilt på en första beställning. Kräv bilder eller video av er referensdel, mätt mot er spec, innan slutbetalning. För bilelektronik är att hoppa över en fabrikskontroll kopplat till en tvistfrekvens på runt 23 %, långt över plattformsgenomsnittet. En inköpsagent kan utföra revisionen och inspektionen lokalt.
 </details>
 
 **7. Vilka certifieringar bör en reservdelsleverantör på eftermarknaden ha?**
@@ -227,7 +227,7 @@ Ja, speciellt på en första order. Kräv foton eller video av din referensdel, 
 <details>
 <summary>Svar</summary>
 
-För fordonsklass är IATF 16949 viktigare än generisk ISO 9001. För EU, kontrollera E-märket och REACH; för USA, DOT eller SAE på säkerhetsdelar. Verifiera alltid certifikatnumret, dess omfattning och den batch det omfattar. Produkter utan e-märkesnummer står inför en hög tullkvot i Europa.
+För fordonsklass är IATF 16949 viktigare än generisk ISO 9001. För EU, kontrollera E-märke och REACH; för USA, DOT eller SAE på säkerhetsdelar. Verifiera alltid certifikatnumret, dess omfattning och den batch det omfattar. Produkter utan ett E-märkesnummer står inför en hög tullkvot i Europa.
 </details>
 
 **8. Hur ska en första provorder se ut?**
@@ -235,7 +235,7 @@ För fordonsklass är IATF 16949 viktigare än generisk ISO 9001. För EU, kontr
 <details>
 <summary>Svar</summary>
 
-Håll det runt $1 500 till $2 000 över 12 till 20 SKU:er - filter, bromsning, kylning och en kollisionsdel. Skicka med flyg för att komprimera återkopplingsslingan. Kontrollera montering, material och förpackning vid ankomst. En liten, mätt pilot lär dig mer än en stor optimistisk ordning.
+Håll den runt $1 500 till $2 000 över 12 till 20 SKU:er — filter, bromsning, kylning och en kollisionsdel. Skicka med flyg för att komprimera återkopplingsslingan. Kontrollera montering, material och förpackning vid ankomst. En liten, mätt pilot lär er mer än en stor optimistisk order.
 </details>
 
 ## Relaterade resurser
@@ -249,14 +249,14 @@ Håll det runt $1 500 till $2 000 över 12 till 20 SKU:er - filter, bromsning, k
 - [Bildelar Produktutveckling och anpassning från Kina: Fullständigt arbetsflöde](https://pepveri.com/sv/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/) — hela utvecklingsarbetsflödet.
 - [Spårbarhet av kolfibermaterial: från fiberparti till färdig del](https://pepveri.com/sv/resources/sourcing-considerations/supplier-verification-factory-audit/carbon-fiber-material-traceability/) — verifiera materialkedjan.
 - [Rankning och hantering av leverantörer av bildelar efter revision: AVL-strategi](https://pepveri.com/sv/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/) — rangordna och hantera leverantörer efter revision.
-- [Auto Part Factory Capacity Audit: Kan din leverantör leverera din volym?](https://pepveri.com/sv/resources/sourcing-considerations/supplier-verification-factory-audit/factory-capacity-audit-auto-parts/) — verifiera att de kan leverera din volym.
-- [Virtuell fabriksrevision för bildelar: Vad du ska kontrollera utan att besöka Kina](https://pepveri.com/sv/resources/sourcing-considerations/supplier-verification-factory-audit/virtual-factory-audit-auto-parts/) — verifiera leverantören utan att flyga.
+- [Auto Part Fabrik Capacity Audit: Kan er leverantör leverera er volym?](https://pepveri.com/sv/resources/sourcing-considerations/supplier-verification-factory-audit/factory-capacity-audit-auto-parts/) — verifiera att de kan leverera er volym.
+- [Virtuell fabriksrevision för bildelar: Vad ni ska kontrollera utan att besöka Kina](https://pepveri.com/sv/resources/sourcing-considerations/supplier-verification-factory-audit/virtual-factory-audit-auto-parts/) — verifiera leverantören utan att flyga.
 - [Smidda kontra gjutna fälgar: skillnader och inköp från Kina](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/forged-vs-cast-wheels-sourcing-china/) — utvärdera hjulkonstruktionen.
 - [Kolfiber vs glasfiberbilsdelar: visuella och kvalitetsskillnader](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-vs-fiberglass-auto-parts-differences/) — tala om kol från glasfiber.
 - [Bildelar i kolfiber: Prepreg, Wet Layup & Dry Carbon](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-auto-parts-prepreg-wet-layup-dry-carbon/) — hur de tre kolprocesserna skiljer sig åt.
 - [CNC-bearbetade bildelar: Inköp från Kina](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/cnc-machined-auto-parts-sourcing-china/) – hur man köper specialbearbetade delar.
 - [Inköp av eftermarknadsdelar från Kina: Kvalitetsnivåer och misstag](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/) — hitta nivån på plattformslistor.
-- [Vad är ett OE-artikelnummer och hur man använder det i China Sourcing](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-part-number-sourcing-auto-parts-china/) — läs siffrorna på plattformslistorna.
+- [Vad är ett OE-artikelnummer och hur man använder det i inköp i Kina](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-part-number-sourcing-auto-parts-china/) — läs siffrorna på plattformslistorna.
 - [OE-, OEM-, VIN-, original- och eftermarknadsdelar förklaras](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-oem-vin-genuine-aftermarket-parts-difference/) – läs listningsvillkoren på plattformarna.
 - [Hitta pålitliga kolfiberkompositfabriker i Kina](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/carbon-fiber-composite-factories-china/) — bortom plattformsmärken på en teknisk del.
 - [Varför arbeta med en inköpsagent för bildelar i Kina](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) — värde, avgifter och elbilsdelar.
@@ -265,7 +265,7 @@ Håll det runt $1 500 till $2 000 över 12 till 20 SKU:er - filter, bromsning, k
 
 - [Kinas kanaler för inköp av bildelar jämfördes](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-sourcing-channels/) — Alibaba, 1688, program och marknader.
 - [Hur man hittar pålitliga leverantörer av bildelar i Kina](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/find-reliable-auto-parts-suppliers/) — upptäckt och granskning.
-- [Skillnader mellan fabrik, handlare, distributör och grossist](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/) — vilken leverantörstyp som passar din beställning.
+- [Skillnader mellan fabrik, handlare, distributör och grossist](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/) — vilken leverantörstyp som passar er beställning.
 - [Kina bildelar exporterar data och trender 2026](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-export-data-trends/) — siffrorna avkodade.
 - [Vanliga inköpsrisker och hur en agent hjälper](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/) — undvik bedrägerier och dåliga försändelser.
 - [OEM vs eftermarknad vs begagnade bildelar](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/oem-aftermarket-used-auto-parts/) — tre inköpskategorier.
@@ -278,6 +278,6 @@ Håll det runt $1 500 till $2 000 över 12 till 20 SKU:er - filter, bromsning, k
 
 ## Arbeta med en Pepveri inköpspartner
 
-Plattformarna ger dig tusentals listor. De berättar inte vilken leverantör som har ett riktigt lager eller vilken del som faktiskt passar. Det kräver fortfarande lokalt arbete.
+Plattformarna ger er tusentals listor. De berättar inte vilken leverantör som har ett riktigt lager eller vilken del som faktiskt passar. Det kräver fortfarande lokalt arbete.
 
-Pepveri hämtar eftermarknadsdelar på både Alibaba och 1688. Vi verifierar lager med tidsstämplade videor, korsreferenser delar efter OE-nummer, kör plattformsscreeningsverktygen och inspekterar varor före leverans. Om du vill ha en verifierad kortlista och en ren första beställning, prata med oss.
+Pepveri hämtar eftermarknadsdelar på både Alibaba och 1688. Vi verifierar lager med tidsstämplade videor, korsreferenser delar efter OE-nummer, kör plattformsscreeningsverktygen och inspekterar varor före leverans. Om ni vill ha en verifierad kortlista och en ren första beställning, prata med oss.

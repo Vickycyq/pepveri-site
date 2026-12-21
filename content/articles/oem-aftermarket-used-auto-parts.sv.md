@@ -1,7 +1,7 @@
 ---
-title: "OEM vs eftermarknad vs begagnade bildelar: Inköpsskillnader på Kinas marknad"
-description: "OEM, eftermarknad och begagnade bildelar är tre olika verksamheter. Lär dig hur var och en tillverkas, prissätts och hämtas i Kina — med verklig marknadsdata och en guide för köparens beslut."
-lead: "OEM, eftermarknad och begagnade bildelar är tre olika verksamheter. Lär dig hur var och en tillverkas, prissätts och hämtas i Kina — med verklig marknadsdata och en guide för köparens beslut."
+title: "OEM, eftermarknad och begagnade bildelar"
+description: "OEM versus eftermarknad och begagnade bildelar: när varje alternativ är rimligt och vilka risker som följer med."
+lead: "OEM versus eftermarknad och begagnade bildelar: när varje alternativ är rimligt och vilka risker som följer med."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Grunderna för att köpa bildelar i Kina"
@@ -15,12 +15,12 @@ faqs:
   - q: "Är eftermarknadsdelar lägre kvalitet än OEM?"
     a: "Inte alltid. Många eftermarknadsmärken är också OEM-leverantörer och säljer samma del i generiska förpackningar till ett lägre pris. Kvaliteten varierar, så kontrollera certifikatet, materialspecifikationen och monteringsdata snarare än etiketten."
   - q: "Vad är begagnade eller demonterade bildelar?"
-    a: "Begagnade delar tas bort från skrot- eller olycksfordon och säljs vidare. De kostar cirka 30% till 50% av nya delar och passar äldre fordon där en ny del inte är värd pengarna. Skick och garanti varierar, så inspektera innan du köper."
+    a: "Begagnade delar tas bort från skrot- eller olycksfordon och säljs vidare. De kostar cirka 30% till 50% av nya delar och passar äldre fordon där en ny del inte är värd pengarna. Skick och garanti varierar, så inspektera innan ni köper."
   - q: "Vad är renoverade bildelar?"
     a: "Återtillverkade delar byggs om till originalspecifikationer från använda kärnor, med slitna komponenter utbytta och testade. Kinas återtillverkningsproduktion passerade 40 miljarder CNY 2025, men den är under 10 % av eftermarknaden, jämfört med över 70 % på mogna västerländska marknader."
   - q: "Vad är OE-numret och varför spelar det någon roll?"
-    a: "OE-numret är originalutrustningens artikelnummer. Det är det mest pålitliga sättet att matcha en del till ett fordon. Foton kan vilseleda, men ett OE-nummer plus VIN låter en leverantör bekräfta den exakta versionen innan du beställer."
-  - q: "Varför är \"original\" delar så mycket dyrare i Kina?"
+    a: "OE-numret är originalutrustningens artikelnummer. Det är det mest pålitliga sättet att matcha en del till ett fordon. Foton kan vilseleda, men ett OE-nummer plus VIN låter en leverantör bekräfta den exakta versionen innan ni beställer."
+  - q: "Varför är ”original” delar så mycket dyrare i Kina?"
     a: "En del av gapet är förhållandet mellan delar och hela fordon, som överstiger 400 % för många modeller. En del av det är branding: OE-koden tillhör ofta kontraktsfabriken, inte biltillverkaren. Samma del kan säljas för mycket mindre i generiska förpackningar."
   - q: "Hanteras elbilsdelar på samma sätt på eftermarknaden?"
     a: "Nej. Reparation av elektriska drivlinor domineras av biltillverkare och auktoriserade nätverk genom OTA-lås, dataåtkomst och diagnostiska verktyg. Oberoende eftermarknadsbutiker kämpar för att komma in i en djupgående reparation av elbilar. Köp EV-komponenter från certifierade kluster istället."
@@ -28,16 +28,16 @@ faqs:
     a: "Börja med eftermarknadsslitdelar för små blandade beställningar. Använd begagnade delar för äldre eller sällsynta modeller. Reservera OEM-specifika delar för köpare med volym och leverantörsrelation. En inköpsagent kan verifiera vilken kategori en leverantör faktiskt säljer."
 ---
 
-OEM vs eftermarknad vs begagnade bildelar - termerna kastas löst runt. En säljare kallar en del "original". En köpare antar att den kom från löpande bandet. Det gjorde den inte. Att förstå skillnaden mellan dessa tre kategorier är det första steget för att hitta dem väl i Kina. De är inte en pristrappa. Det är tre olika verksamheter, med olika fabriker, olika kunder och olika regler. Den här guiden skiljer dem åt och visar hur du köper var och en.
+OEM vs eftermarknad vs begagnade bildelar - termerna kastas löst runt. En säljare kallar en del ”original”. En köpare antar att den kom från löpande bandet. Det gjorde den inte. Att förstå skillnaden mellan dessa tre kategorier är det första steget för att hitta dem väl i Kina. De är inte en pristrappa. Det är tre olika verksamheter, med olika fabriker, olika kunder och olika regler. Den här guiden skiljer dem åt och visar hur ni köper var och en.
 
 ## Tre kategorier, tre olika företag
 
-Innan du skickar en förfrågan, vet vilken kategori du faktiskt köper.
+Innan ni skickar en förfrågan, vet vilken kategori ni faktiskt köper.
 
 ### Den enradiga definitionen av varje
 
 - **OEM (Original Equipment Manufacturer)** delar tillverkas enligt biltillverkarens specifikationer och levereras till monteringslinjen under tillverkning av nya fordon.
-- **Aftermarket** delar tillverkas av alla tillverkare för reparations- och utbytesmarknaden. De är nya, men de säljs inte via biltillverkarens kanal.
+- **Eftermarknad** delar tillverkas av alla tillverkare för reparations- och utbytesmarknaden. De är nya, men de säljs inte via biltillverkarens kanal.
 - **Used** delar tas bort från skrot- eller olycksfordon och säljs vidare. Återtillverkade delar är använda kärnor ombyggda till originalspecifikationer och testade.
 
 En rad skiljer OEM från resten: vem definierar specen och vem köper volymen. OEM innebär att biltillverkaren sätter ritningen och förbinder sig till ett flerårigt leveransavtal. Eftermarknad innebär att tillverkaren gissar efterfrågan, täcker så många modeller som möjligt och säljer via distributörer.
@@ -46,7 +46,7 @@ En rad skiljer OEM från resten: vem definierar specen och vem köper volymen. O
 
 Varje kategori belönar olika färdigheter. OEM belönar certifiering och relationer. Eftermarknaden belönar modelltäckning och pris. Begagnade delar belönar inspektions- och inköpsnätverk.
 
-En köpare som behandlar alla tre lika kommer att betala för mycket eller köpa fel sak. Föreställ dig detta. En verkstadsägare ber ett stall i Guangzhou om "original" strålkastare. Säljaren visar honom en del i generisk förpackning med samma OE-nummer som återförsäljardelen. Det är en eftermarknadsdel tillverkad av samma kontraktsfabrik. Köparen blir inte lurad, men han köper inte vad han tycker. Att känna till kategorin ändrar priset han ska betala.
+En köpare som behandlar alla tre lika kommer att betala för mycket eller köpa fel sak. Föreställ er detta. En verkstadsägare ber ett stall i Guangzhou om ”original” strålkastare. Säljaren visar honom en del i generisk förpackning med samma OE-nummer som återförsäljardelen. Det är en eftermarknadsdel tillverkad av samma kontraktsfabrik. Köparen blir inte lurad, men han köper inte vad han tycker. Att känna till kategorin ändrar priset han ska betala.
 
 [Kinas guide för leveranskedjan för bildelar](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/) förklarar hur dessa kanaler sitter i det bredare systemet.
 
@@ -60,7 +60,7 @@ OEM-modellen går på synkron utveckling. En leverantör samarbetar med biltillv
 
 Kostnaden för inträde är hög. Leverantörer finansierar ofta verktyg, mätare och fixturer i förväg. De får betalt tillbaka genom produktionsvolymer. En form kan bli sexsiffrig innan den första delen skickas. Det är därför OEM-leverantörer bevakar sina kontrakt och därför är byteskostnaden hög.
 
-För en köpare betyder det två saker. För det första har en äkta OEM-del ett spårbart förhållande till ett fordonsprogram, och OEM-delar byggs för löpande band. För det andra vill de flesta OEM-fabriker inte ha din beställning på 200 delar. Deras linjer är bokade ett år framåt.
+För en köpare betyder det två saker. För det första har en äkta OEM-del ett spårbart förhållande till ett fordonsprogram, och OEM-delar byggs för löpande band. För det andra vill de flesta OEM-fabriker inte ha er beställning på 200 delar. Deras linjer är bokade ett år framåt.
 
 ### Varför OEM-delar läcker in på eftermarknaden
 
@@ -72,19 +72,19 @@ Kinas export av bildelar steg från cirka 75,6 miljarder USD 2022 till 95,8 milj
 
 ## Eftermarknadsdelar: Den bredaste kategorin
 
-Eftermarknadsdelarkategorin är där de flesta köpare faktiskt handlar, även när de säger "OEM".
+Eftermarknadsdelarkategorin är där de flesta köpare faktiskt handlar, även när de säger ”OEM”.
 
-### Äkta, märke, kopia och "samma kvalitet" delar
+### Äkta, märke, kopia och ”samma kvalitet” delar
 
 Kinesiska köpare använder fem etiketter som inte stämmer överens med engelska. Att sortera ut dem är viktigt:
 
-| 중국 라벨 | 일반적으로 의미하는 것 | 가장 가까운 카테고리 |
+|kinesisk etikett|What it usually means|Närmaste kategori|
 |---|---|---|
-| 原厂件(위안창지엔) | 자동차 제조업체의 채널에서 판매되는 부품, 종종 계약 공장에서 제조됨 | OEM leverantör |
-| 품牌件(핀파이 지안) | 알려진 브랜드, 종종 자체 이름으로 판매하는 OEM 공급업체 | 애프터마켓, 정품 |
-| 副厂件(부창지엔) | 독립 메이커, 폭넓은 품질 범위 | 애프터마켓, 가변적 |
-| 同质件(동치지엔) | 원본과 "동일한 품질" 주장, 검증되지 않음 | 애프터마켓, 청구만 가능 |
-| 再 제조사造件 (zaizhizao jian) | 사양에 맞춰 중고 코어를 재구축하고 테스트함 | 재생산됨 |
+|原厂件 (yuanchang jian)|Del säljs i biltillverkarens kanal, ofta tillverkad av en kontraktsfabrik|OEM kanal|
+|品牌件 (pinpai jian)|Känt varumärke, ofta en OEM-leverantör som säljer i eget namn|eftermarknad, äkta|
+|副厂件 (fuchang jian)|Oberoende tillverkare, brett kvalitetssortiment|eftermarknad, variabel|
+|同质件 (tongzhi jian)|Hävdade ”samma kvalitet” som originalet, ej verifierat|eftermarknad, endast anspråk|
+|再制造件 (zaizhizao jian)|Begagnad kärna ombyggd till spec och testad|Omtillverkade|
 
 En märkesdel från Bosch, Mann eller Mahle kan vara identisk med återförsäljardelen och kosta mycket mindre i generiska förpackningar. En kopia del kan se likadan ut och misslyckas i drift. Bara etiketten säger väldigt lite. OE-numret, materialspecifikationen och testrapporten berättar mer.
 
@@ -94,7 +94,7 @@ Varför den stora klyftan? Kinas förhållande mellan delar och hela fordon – 
 
 En vanlig jämförelse: samma stötfångare kan kosta 2 000 CNY hos en 4S-återförsäljare, 800 CNY som en eftermarknadsdel och under 500 CNY som en begagnad del. Originaldelen kan bära en premie på 300 % till 800 % över vad kontraktsfabriken tar ut.
 
-En köpare i Guangzhou fann att den "original" strålkastaren och eftermarknadsstrålkastaren hade samma batchkod. Skillnaden var lådan. Det är eftermarknaden i ett nötskal. Vår [grossistmarknadsguide](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-wholesale-markets-guide/) visar var dessa delar säljs.
+En köpare i Guangzhou fann att den ”original” strålkastaren och eftermarknadsstrålkastaren hade samma batchkod. Skillnaden var lådan. Det är eftermarknaden i ett nötskal. Vår [grossistmarknadsguide](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-wholesale-markets-guide/) visar var dessa delar säljs.
 
 ## Begagnade och återtillverkade delar: Det tredje alternativet
 
@@ -106,7 +106,7 @@ Begagnade bildelar kommer från skrot- och olycksfordon. De säljer för ungefä
 
 På marknader som nya Chen Tian i Guangzhou eller Wufangtianya i Peking hittar köpare delar till bilar som inte längre tillverkas. En återställare hittade en spegel för en 2014-modell som återförsäljaren inte kunde köpa till vilket pris som helst. Den begagnade delen kostade en bråkdel av en ny motsvarighet. Han kontrollerade fortfarande kontakten stift för stift innan han installerade den.
 
-Skicket varierar. Fråga om källan, körsträckan och eventuell garanti. Begagnade delar bör inspekteras för sprickor, korrosion och slitage. Vår [kvalitetsguide](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/) täcker inspektionssteg som du kan tillämpa.
+Skicket varierar. Fråga om källan, körsträckan och eventuell garanti. Begagnade delar bör inspekteras för sprickor, korrosion och slitage. Vår [kvalitetsguide](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/) täcker inspektionssteg som ni kan tillämpa.
 
 ### Återtillverkning — Kinas underutvecklade blå hav
 
@@ -122,15 +122,15 @@ För en köpare erbjuder renoverade delar en medelväg: nästan ny prestanda til
 
 Lägg etiketterna sida vid sida och bilden blir tydlig.
 
-| 구매자 필요 | 최고의 카테고리 | 일반 가격 대 새 제품 | MOQ | 키체크 |
+|Köparens behov|Bästa kategorin|Typical pris vs new|MOQ|Nyckelkontroll|
 |---|---|---|---|---|
-| 보증이 적용되는 새 차 | OEM leverantör | 100 %(참고) | 딜러 채널 | 딜러 송장 |
-| 일상복 부분, 자체 예산 | 애프터마켓, 정품 브랜드 | 30~70 % | 50~500개 | OE 번호 + 브랜드 |
-| 오래되었거나 희귀한 차량 | 중고/해체 | 30~50 % | 1개+ | 상태와 핏 |
-| 엔진, 변속기, EV 드라이브 | 재생산됨 | 40~70 % | 1개+ | 보증 및 테스트 보고서 |
-| 맞춤형 또는 개인 라벨 | 애프터마켓 제조업체 | 다양함 | 500+ PC | 툴링 및 IP 용어 |
+|Ny bil under garanti|OEM kanal|100% (referens)|Återförsäljarkanal|Återförsäljarens faktura|
+|Rutinmässig slitdel, egen budget|eftermarknad, äkta märke|30–70%|50–500 pcs|OE number + varumärke|
+|Gammalt eller sällsynt fordon|Used / dismantled|30–50%|1  st+|Skick och passform|
+|Motor, växellåda, EV-drift|Omtillverkade|40–70%|1  st+|garanti and testrapport|
+|Custom eller private label|eftermarknad tillverkare|Varies|500 + st|verktyg and IP terms|
 
-Mönstret är enkelt. Ju mer specifik och säkerhetskritisk del, desto mer bör du investera i verifiering. Ett torkarblad behöver en passningskontroll. En krockkudde behöver ett certifikat och en spårbar kanal.
+Mönstret är enkelt. Ju mer specifik och säkerhetskritisk del, desto mer bör ni investera i verifiering. Ett torkarblad behöver en passningskontroll. En krockkudde behöver ett certifikat och en spårbar kanal.
 
 ## Kinas marknad är inte den globala marknaden
 
@@ -142,11 +142,11 @@ Globala genomsnitt vilseleder köpare som köper i Kina. Strukturen här är ann
 
 Det är dock ikapp. Kinas eftermarknadsandel ökade med 4,1 poäng på fyra år, mer än tre gånger den globala takten. Föraren är fordonsflottan. Kina hade 78 miljoner bilar 2010 och 366 miljoner 2025, en sammansatt tillväxt på cirka 10,9 % per år. Mer än hälften av personbilarna är nu över sju år gamla, och det är den ålder då ersättningsefterfrågan tar fart.
 
-| 시장 | OEM 점유율 2025 | 애프터마켓 점유율 2025 | 방향 |
+|Marknadsföra|OEM aktie 2025|eftermarknad aktie 2025|Riktning|
 |---|---|---|---|
-| 글로벌 | 62,4 % | 37,6 % | 애프터마켓은 천천히 성장 중 |
-| 중국 | 69,3 % | 30,7 % | 애프터마켓은 3배 더 빠르게 성장 |
-| 성숙한 서부 시장 | 낮추다 | 40% 이상 | AM의 70% 이상 재제조 |
+|Global|62.4%|37.6%|eftermarknad vinner långsamt|
+|Kina|69.3%|30.7%|eftermarknad vinner 3 × snabbare|
+|Mogna västerländska marknader|Lägre|Över 40%|Återtillverkning över 70% av AM|
 
 Kina går också mot ny energi snabbare än någon annanstans. Penetrationen av ny energi passerade 53 % 2025, och delar av ny energi utgör redan 41,4 % av den inhemska marknaden. Analytiker förväntar sig att delar av ny energi kommer att gå om bensindelar till 2027, sex till sju år före den globala prognosen.
 
@@ -154,28 +154,28 @@ Kina går också mot ny energi snabbare än någon annanstans. Penetrationen av 
 
 Varje kategori har fällor. Att känna till dem är en del av att köpa väl.
 
-- **"Original" är inte alltid original.** OE-koden tillhör ofta kontraktsfabriken, inte biltillverkaren. Ett branschtest fann att delar med en originaletikett provades med 10 %, medan samma linjes märkesetikettsdelar provades med 30 %.
+- **”Original” är inte alltid original.** OE-koden tillhör ofta kontraktsfabriken, inte biltillverkaren. Ett branschtest fann att delar med en originaletikett provades med 10 %, medan samma linjes märkesetikettsdelar provades med 30 %.
 - **Billiga kopior kan vara farliga.** Statliga medier avslöjade en kontrollarm gjord av lägre kvalitet av gjutjärn som maskerade sig som segjärn. Utmattningsstyrkan minskade med 60 %. En falsk syresensor orsakade ett ECU-fel och en 40% ökning av bränsleanvändningen.
-- **Certifikaten måste kontrolleras.** Verifiera IATF 16949 på det utfärdande organets webbplats. Bekräfta att adressen matchar fabriken du köper från.
-- **Fitment slår priset.** Matcha OE-numret först och sedan VIN. Provpassa ett prov före en behållare.
+- **Certifikaten måste kontrolleras.** Verifiera IATF 16949 på det utfärdande organets webbplats. Bekräfta att adressen matchar fabriken ni köper från.
+- **Passform slår priset.** Matcha OE-numret först och sedan VIN. Provpassa ett prov före en behållare.
 
 En flottaköpare sparade 200 CNY på en uppsättning sensorer och förlorade mycket mer i bränsle och stillestånd. Den billiga delen var den dyra. Vår [guide för inköpsrisker](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/) går djupare in på bedrägerier och kvalitetsfel.
 
-## Vilken kategori ska du hämta?
+## Vilken kategori ska ni hämta?
 
 Använd detta som en utgångspunkt, inte en regel.
 
 - **Små blandade beställningar:** slitdelar på eftermarknaden. Låg MOQ, brett lager, snabba prover. Börja här.
 - **Gamla eller sällsynta fordon:** begagnade och demonterade delar. Kontrollera skick och passform personligen eller med video.
 - **Motorer, växellådor, EV-drev:** återtillverkade delar med en skriftlig garanti och en testrapport.
-- **Volym och en leverantörsrelation:** OEM-specifika delar. Du behöver certifiering och en produktionsplats.
-- **Custom eller private label:** en eftermarknadstillverkare med verktyg du äger.
+- **Volym och en leverantörsrelation:** OEM-specifika delar. Ni behöver certifiering och en produktionsplats.
+- **Custom eller private label:** en eftermarknadstillverkare med verktyg ni äger.
 
 EV-förbehållet spelar roll. Reparation av elektriska drivlinor domineras av biltillverkare och auktoriserade nätverk. De använder OTA-lås, stängda data och proprietär diagnostik för att kontrollera djup reparation. Oberoende eftermarknadsbutiker kämpar för att komma in. Käll EV-komponenter från certifierade industriella kluster, som vår [EV-delsguide](https://pepveri.com/sv/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/) förklarar.
 
-Om du fortfarande är osäker på vilken skopa en leverantör tillhör, fråga direkt. En bra fabrik kommer att berätta vilka fordonsprogram den tillhandahåller och vilken kanal den säljer genom. Ett vagt svar är din signal att leta vidare. Vår [guide för leverantörskontroll](https://pepveri.com/sv/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/) visar vad du ska begära.
+Om ni fortfarande är osäker på vilken skopa en leverantör tillhör, fråga direkt. En bra fabrik kommer att berätta vilka fordonsprogram den tillhandahåller och vilken kanal den säljer genom. Ett vagt svar är er signal att leta vidare. Vår [guide för leverantörskontroll](https://pepveri.com/sv/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/) visar vad ni ska begära.
 
-Här är ett scenario som binder ihop det. En distributör i Polen behövde 300 bromsbelägg till en fem år gammal sedan. Han behövde ingen monteringslinjespecifikation, och bilen var fortfarande vanlig på vägen. Han köpte äkta eftermarknadsdynor från en Wenzhou-fabrik till ungefär halva återförsäljarpriset, med ett IATF 16949-certifikat och en OE-korsreferens. Sex månader senare behövde han en sällsynt ECU för en utgående modell. Ingen fabrik gjorde den ny. Han hittade en testad begagnad enhet genom en demonteringsmaskin och inspekterade den med video innan han köpte den. Samma köpare, två kategorier, två metoder. Förmågan är att veta vilken som passar ordningen framför dig.
+Här är ett scenario som binder ihop det. En distributör i Polen behövde 300 bromsbelägg till en fem år gammal sedan. Han behövde ingen monteringslinjespecifikation, och bilen var fortfarande vanlig på vägen. Han köpte äkta eftermarknadsdynor från en Wenzhou-fabrik till ungefär halva återförsäljarpriset, med ett IATF 16949-certifikat och en OE-korsreferens. Sex månader senare behövde han en sällsynt ECU för en utgående modell. Ingen fabrik gjorde den ny. Han hittade en testad begagnad enhet genom en demonteringsmaskin och inspekterade den med video innan han köpte den. Samma köpare, två kategorier, två metoder. Förmågan är att veta vilken som passar ordningen framför er.
 
 ## Vanliga frågor
 
@@ -200,7 +200,7 @@ Inte alltid. Många eftermarknadsmärken är också OEM-leverantörer och sälje
 <details>
 <summary>Svar</summary>
 
-Begagnade delar tas bort från skrot- eller olycksfordon och säljs vidare. De kostar cirka 30% till 50% av nya delar och passar äldre fordon där en ny del inte är värd pengarna. Skick och garanti varierar, så inspektera innan du köper.
+Begagnade delar tas bort från skrot- eller olycksfordon och säljs vidare. De kostar cirka 30% till 50% av nya delar och passar äldre fordon där en ny del inte är värd pengarna. Skick och garanti varierar, så inspektera innan ni köper.
 </details>
 
 **4. Vad är renoverade bildelar?**
@@ -216,10 +216,10 @@ Begagnade delar tas bort från skrot- eller olycksfordon och säljs vidare. De k
 <details>
 <summary>Svar</summary>
 
-OE-numret är originalutrustningens artikelnummer. Det är det mest pålitliga sättet att matcha en del till ett fordon. Foton kan vilseleda, men ett OE-nummer plus VIN låter en leverantör bekräfta den exakta versionen innan du beställer.
+OE-numret är originalutrustningens artikelnummer. Det är det mest pålitliga sättet att matcha en del till ett fordon. Foton kan vilseleda, men ett OE-nummer plus VIN låter en leverantör bekräfta den exakta versionen innan ni beställer.
 </details>
 
-**6. Varför är \"original\" delar så mycket dyrare i Kina?**
+**6. Varför är ”original” delar så mycket dyrare i Kina?**
 
 <details>
 <summary>Svar</summary>
@@ -249,15 +249,15 @@ Börja med eftermarknadsslitdelar för små blandade beställningar. Använd beg
 - [Bildelar i kolfiber: prepreg, våtuppläggning och torrt kolfiber](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-auto-parts-prepreg-wet-layup-dry-carbon/) — hur de tre kolprocesserna skiljer sig åt.
 - [CNC-bearbetade bildelar: Inköp från Kina](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/cnc-machined-auto-parts-sourcing-china/) – hur man köper specialbearbetade delar.
 - [Inköp av eftermarknadsdelar från Kina: Kvalitetsnivåer och misstag](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/) — hur eftermarknadsnivån går sönder.
-- [Vad är ett OE-artikelnummer och hur man använder det i Kinas inköp](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-part-number-sourcing-auto-parts-china/) — använd numret för att jämföra betyg.
+- [Vad är ett OE-artikelnummer och hur man använder det i Kinas inköp](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-part-number-sourcing-auto-parts-china/) — använd numret för att jämföra kvalitetsnivå.
 - [OE, OEM, VIN, originaldelar och eftermarknadsdelar förklarade](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-oem-vin-genuine-aftermarket-parts-difference/) — en närmare titt på de två inköpskvaliteterna.
-- [Hitta tillförlitliga kolfiberkompositfabriker i Kina](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/carbon-fiber-composite-factories-china/) — klassificera kolleverantörer innan du väljer ut dem.
+- [Hitta tillförlitliga kolfiberkompositfabriker i Kina](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/carbon-fiber-composite-factories-china/) — klassificera kolleverantörer innan ni väljer ut dem.
 - [Varför arbeta med en inköpsagent för bildelar i Kina](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) — värde, avgifter och elbilsdelar.
 - [Verifiera leverantörer av bildelar före bulkbeställningar](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) — checklistan för djupgående due diligence.
 - [Bildelsmässor och remisser](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/auto-parts-trade-shows-referrals/) — källverifierade leverantörer i Kina.
 - [Inköp av bildelar på Alibaba & 1688](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/sourcing-auto-parts-alibaba-1688/) — praktiska tips för eftermarknadsköpare.
 - [Kinas kanaler för inköp av bildelar jämfördes](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-sourcing-channels/) — Alibaba, 1688, program och marknader.
-- [Skillnader mellan fabrik, handlare, distributör och grossist](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/) — vilken leverantörstyp som passar din beställning.
+- [Skillnader mellan fabrik, handlare, distributör och grossist](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/) — vilken leverantörstyp som passar er beställning.
 - [Kina bildelar exporterar data och trender 2026](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-export-data-trends/) — siffrorna avkodade för köpare.
 - [Hur man hittar pålitliga leverantörer av bildelar i Kina](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/find-reliable-auto-parts-suppliers/) — hela leverantörsupptäckts- och kontrollprocessen.
 - [Kolfibermarknader kontra specialiserade fabriker](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/carbon-fiber-markets-vs-factories/) — vilken inköpsväg passar.
@@ -269,7 +269,7 @@ Börja med eftermarknadsslitdelar för små blandade beställningar. Använd beg
 - [Vanliga inköpsrisker och hur en agent hjälper](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/) — undvik bedrägerier och dåliga försändelser.
 - [Besök Kinas marknader och fabriker för bildelar](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) — planera en personlig resa.
 - [Guangzhous grossistmarknader för bildelar](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangzhou-wholesale-auto-parts-markets/) — en tredagarsrutt.
-- [Wenzhou & Rui'an eftermarknadskluster](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) — slitdelar i skala.
+- [Wenzhou & Rui’an eftermarknadskluster](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) — slitdelar i skala.
 - [Changzhou kroppspaneler och krockdelar](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/changzhou-auto-parts-hub/) — OEM-klassade kroppsdelar.
 - [Huv för bildelar i Guangdong](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangdong-auto-parts-hubs/) — Guangzhou, Foshan och Shenzhen.
 - [Hur vet man leverantörer av bildelar i Kina](https://pepveri.com/sv/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/) — revisioner och prover.
@@ -284,4 +284,4 @@ Rätt kategori sparar pengar. Fel kostar en kund.
 
 Pepveri verifierar vilken kanal en leverantör verkligen säljer genom, kontrollerar OE-numret och certifikatet och konsoliderar försändelser för köpare i 80+ länder. Vi köper via OEM, eftermarknad och begagnade kanaler med transparent prissättning.
 
-[Prata med vårt team om din nästa beställning av bildelar](https://pepveri.com/sv/contact/#rfq)
+[Prata med vårt team om er nästa beställning av bildelar](https://pepveri.com/sv/contact/#rfq)

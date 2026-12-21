@@ -1,9 +1,9 @@
 ---
-title: "Logistik och frakt"
+title: "Logistik och frakt av bildelar"
 layout: "hub"
 cat: "sourcing-considerations"
 accent: "Frakt"
-lead: "LCL kontra FCL, konsolidering, förpackningsstandarder och de dokument som håller sig vid destinationstullen."
+lead: "Frakt, förpackning, tull och landad kostnad — samlat på ett ställe för den som importerar bildelar."
 url: "/sv/resources/sourcing-considerations/auto-parts-logistics-shipping/"
 weight: 9
 ---

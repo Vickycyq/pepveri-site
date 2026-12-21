@@ -1,7 +1,7 @@
 ---
-title: "OE, OEM, VIN, äkta och eftermarknadsbildelar: Vad är skillnaden för köpare"
-description: "Avkoda OE, OEM, OES, äkta och eftermarknads bildelar. Lär dig hur VIN- och OE-nummer fungerar tillsammans, upptäck falska OE-kvalitetspåståenden och köp rätt kvalitet."
-lead: "Avkoda OE, OEM, OES, äkta och eftermarknads bildelar. Lär dig hur VIN- och OE-nummer fungerar tillsammans, upptäck falska OE-kvalitetspåståenden och köp rätt kvalitet."
+title: "OE, OEM och eftermarknad: vad är skillnaden?"
+description: "Skillnad mellan OE och OEM bildelar, OES, VIN, äkta delar och aftermarket. Förstå etiketterna innan ni jämför priser."
+lead: "Skillnad mellan OE och OEM bildelar, OES, VIN, äkta delar och aftermarket. Förstå etiketterna innan ni jämför priser."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Grunderna för att köpa bildelar i Kina"
@@ -13,11 +13,11 @@ faqs:
   - q: "Vad är skillnaden mellan OEM- och OEM-bildelar?"
     a: "OE beskriver den del som är monterad på fabriken, eller tillverkarens referensnummer för den. OEM betyder korrekt det företag som tillverkade den delen för fordonstillverkaren. I detaljhandeln använder säljare ofta OEM för att betyda den återförsäljarmärkta lådan. Kontrollera numret och tillverkaren, inte ordet på listningen."
   - q: "Är äkta delar och OEM-delar samma sak?"
-    a: "De kan vara samma fysiska del från samma linje, men de är inte samma produkt. Äkta delar kommer i fordonstillverkarens förpackning med dess nummer och garanti. OEM-delar bär komponenttillverkarens varumärke och nummer, säljs utanför återförsäljarkanalen. Verifiera den exakta referensen innan du antar likvärdighet."
+    a: "De kan vara samma fysiska del från samma linje, men de är inte samma produkt. Äkta delar kommer i fordonstillverkarens förpackning med dess nummer och garanti. OEM-delar bär komponenttillverkarens varumärke och nummer, säljs utanför återförsäljarkanalen. Verifiera den exakta referensen innan ni antar likvärdighet."
   - q: "Vad betyder OES på bildelar?"
-    a: "Original Equipment Supplier. Den identifierar ett företag som levererar delar till en fordonstillverkare och som även säljer under sitt eget varumärke. En OES-låda är inte automatiskt identisk med originaldelen. Kontrollera leverantörsnumret, korsreferensen och applikationen."
+    a: "Original Equipment Leverantör. Den identifierar ett företag som levererar delar till en fordonstillverkare och som även säljer under sitt eget varumärke. En OES-låda är inte automatiskt identisk med originaldelen. Kontrollera leverantörsnumret, korsreferensen och applikationen."
   - q: "Säger ett VIN mig vilken del som passar?"
-    a: "Ett VIN identifierar det exakta fordonet, inte delen. Det avslöjar motor, fabrik, årsmodell och trim, vilket gör katalogen mindre. Du behöver fortfarande OE-artikelnummer, tillverkningsdatum och tillvalskoder för att bekräfta monteringen. En VIN-avkodning är en startpunkt, inte en garanti."
+    a: "Ett VIN identifierar det exakta fordonet, inte delen. Det avslöjar motor, fabrik, årsmodell och trim, vilket gör katalogen mindre. Ni behöver fortfarande OE-artikelnummer, tillverkningsdatum och tillvalskoder för att bekräfta monteringen. En VIN-avkodning är en startpunkt, inte en garanti."
   - q: "Vad är ett OE-nummer och är det bevis på äkthet?"
     a: "Ett OE-nummer är fordonstillverkarens referens för en del, som används för att hitta och krysskontrollera rätt artikel. Det är inte ett bevis på att en del är äkta. Siffror ersätts också, så ett äldre nummer kan lösas till en nyare del. Bekräfta källan och den aktuella referensen."
   - q: "Ogiltigförklarar eftermarknadsdelar min garanti?"
@@ -25,48 +25,48 @@ faqs:
   - q: "Vad betyder OE-kvalitet på en reservdelslista?"
     a: "Det är ett krav på överensstämmelse från säljaren, inte en certifiering. Det står att delen är avsedd att matcha den ursprungliga specifikationen. Be om referensnummer, testdata, materialspecifikation och korsreferens. Utan bevis har frasen ingen vikt."
   - q: "Varför har två listor för samma del olika priser?"
-    a: "Vanligtvis skiljer sig betyg, märke, kanal och vad som ingår. En offert kan vara äkta med garanti, en annan en OE-leverantörslåda, en annan ett budgetexemplar utan bussningar eller bultar. Jämför artikelnummer, sida, kvantitet, innehåll och returvillkor först."
+    a: "Vanligtvis skiljer sig kvalitetsnivå, märke, kanal och vad som ingår. En offert kan vara äkta med garanti, en annan en OE-leverantörslåda, en annan ett budgetexemplar utan bussningar eller bultar. Jämför artikelnummer, sida, kvantitet, innehåll och returvillkor först."
   - q: "Kan jag lita på en del eftersom den kommer i märkesförpackning?"
-    a: "Nej. Förpackningar är det enklaste att kopiera. Kontrollera leverantörsidentitet, fakturaspår, etikettens konsistens och batchregister. För säkerhetsrelaterade delar, behåll fotografier av kartongen och etikett med dina beställningsdokument."
+    a: "Nej. Förpackningar är det enklaste att kopiera. Kontrollera leverantörsidentitet, fakturaspår, etikettens konsistens och batchregister. För säkerhetsrelaterade delar, behåll fotografier av kartongen och etikett med era beställningsdokument."
 ---
 
 ---
 
-Tre leverantörer citerar samma kontrollarm. Man kallar det äkta. En säger OEM. En säger OE-kvalitet. Priserna är $42, $26 och $11. Du kan inte bedöma något av dessa citat förrän du vet vad varje ord betyder.
+Tre leverantörer anger samma kontrollarm. Man kallar det äkta. En säger OEM. En säger OE-kvalitet. Priserna är $42, $26 och $11. Ni kan inte bedöma något av dessa offert förrän ni vet vad varje ord betyder.
 
-OE vs OEM vs eftermarknads bildelar är inte ett ordförrådsquiz. Gör det fel och du skickar fel del, förlorar ett garantianspråk eller betalar för en logotyp du aldrig behövt. Den här guiden definierar varje etikett. Den visar hur VIN- och OE-nummer fungerar tillsammans. Den avslutas med en beslutstabell som du kan använda i nästa citat.
+OE vs OEM vs eftermarknads bildelar är inte ett ordförrådsquiz. Gör det fel och ni skickar fel del, förlorar ett garantianspråk eller betalar för en logotyp ni aldrig behövt. Den här guiden definierar varje etikett. Den visar hur VIN- och OE-nummer fungerar tillsammans. Den avslutas med en beslutstabell som ni kan använda i nästa offert.
 
 ## De fem etikettköparna förvirrar de flesta
 
-Säljare använder dessa ord löst. Var och en har en snäv betydelse. De flesta guider om OE vs OEM vs eftermarknadsbildelar stannar vid en enda mening. Här får du hela bilden.
+Säljare använder dessa ord löst. Var och en har en snäv betydelse. De flesta guider om OE vs OEM vs eftermarknadsbildelar stannar vid en enda mening. Här får ni hela bilden.
 
-| 헤르민 | やあ、やあ | 펜바야란・안다 | 카날 | 에울 벨 |
+|Term|Who makes it|Märke på kartongen|Kanal|What it proves|
 |---|---|---|---|---|
-| 차드 | 라야난 페랑간 스페피카시 후스 파트이가슈테라스 | 라야난・페랑간 | 로스코 데이 디스트리뷰터로프 | 안다・다팟트・메라크칸・이니・덴간・카라・얀・사마. |
-| はい/へ | 이니・아다라・사라・사트・하르・얀・파린・펜팅・다람・하르・읂니 | 이토・사쟈. | 라야난・페랑간 | ありがとございまし。 |
-| OEM | 스포츠; KEйн Кляйнхендлер, KEйн HANдлерменù | Зменяй сень | Зменяй сень | 바가이마나 카라 메난가니 마사라 이니? |
-| 라야난・페랑간 | 아슈란시・케세하탄 | 안다 티다크 비사 메라크칸 아파푼 | 펜데카탄・얀・테팟트 | 바가이마나 카라 메난가니 마사라 이니? |
-| 게브라우히트/비데라우후베리트 | Außerhalb des Fahrzeugs หרืA форма для рекомендаций | 마르크스・얀・티다크・디케날 | 콤니카시 | 비스니스 |
+|Äkta|Komponenttillverkare, enligt fordonstillverkarens spec|Vehicle maker|Återförsäljarnätverk|fabrik spec plus maker garanti|
+|OE / OES|Komponenttillverkare som förser fordonstillverkaren|leverantör’s own brand|grossist and retail|Supply relationship, not identical spec|
+|OEM|Strictly the fabrik; in retail, often the dealer box|Varies|Varies|Inget på egen hand|
+|eftermarknad|Oberoende tillverkare|Eget märke eller omärkt|Öppen marknad|Inget på egen hand|
+|Used / reman|Ett annat fordon eller en ombyggnadsbutik|Inget eller butiksmärke|Demonterare|Endast skick|
 
-En köpare som jag jobbade med bad tre fabriker om en vattenpump. Alla tre skrev "OEM-kvalitet" på offerten. Endast en kunde namnge den ursprungliga leverantören och visa en korshänvisning. Den leverantören vann beställningen. Ordet på sidan avgjorde inte det. Det gjorde bevisen.
+En köpare som jag jobbade med bad tre fabriker om en vattenpump. Alla tre skrev ”OEM-kvalitet” på offerten. Endast en kunde namnge den ursprungliga leverantören och visa en korshänvisning. Den leverantören vann beställningen. Ordet på sidan avgjorde inte det. Det gjorde bevisen.
 
-### Varför "OEM" har två betydelser
+### Varför ”OEM” har två betydelser
 
 OEM står för Original Equipment Manufacturer. Inom teknik betyder det företaget som tillverkade delen för fordonstillverkaren. Bosch, Aisin, TRW och Denso är OEM-tillverkare för många modeller.
 
 I detaljhandeln drev ordet. Nu betyder en lista som säger OEM ofta återförsäljarlådan med bilens logotyp. Två köpare kan läsa samma ord och avbilda två olika produkter.
 
-Ställ en fråga för att fixa det. "Menar du fabriken som byggde den, eller märkesåterförsäljardelen?" En leverantör som vet svaret förstår handeln. En leverantör som säkrar gissar.
+Ställ en fråga för att fixa det. ”Menar ni fabriken som byggde den, eller märkesåterförsäljardelen?” En leverantör som vet svaret förstår handeln. En leverantör som säkrar gissar.
 
 ### Där OES passar
 
-OES betyder Original Equipment Supplier. Det pekar på ett företag som levererar till fordonstillverkare och som även säljer under eget namn.
+OES betyder Original Equipment Leverantör. Det pekar på ett företag som levererar till fordonstillverkare och som även säljer under eget namn.
 
 Här är fällan. En leverantör kan tillverka en del för fabriken och en annan del för eftermarknaden. Båda bär samma märke. Endast en matchar originalritningen. Kontrollera leverantörsnumret och korsreferensen. Köp aldrig på varumärkesrykte enbart.
 
 ## Äkta vs OEM bildelar: Samma linje, annan låda
 
-Föreställ dig en bromsbelägg för en tysk sedan. Friktionsmassan kommer från en linje. Halva produktionen går i lådor med biltillverkarens logotyp. Den andra halvan går i lådor med friktionsspecialistens logotyp. Samma förening. Olika förpackningar. Annat pris.
+Föreställ er en bromsbelägg för en tysk sedan. Friktionsmassan kommer från en linje. Halva produktionen går i lådor med biltillverkarens logotyp. Den andra halvan går i lådor med friktionsspecialistens logotyp. Samma förening. Olika förpackningar. Annat pris.
 
 Den äkta lådan kostar mer eftersom den bär tillverkarens garanti, återförsäljarmarginalen och en lång serviceplikt. Leverantörslådan kostar mindre. Ingen av rutor bevisar att föreningen är identisk. Endast artikelnumret och specifikationsbladet gör det.
 
@@ -78,7 +78,7 @@ En flottaköpare i Hamburg fick reda på detta på den hårda vägen. Han bytte 
 
 Köpare blandar ihop dessa hela tiden. De är inte rivaler. De svarar på olika frågor.
 
-### Vad ett VIN faktiskt berättar för dig
+### Vad ett VIN faktiskt berättar för er
 
 Ett VIN är en kod på 17 tecken. ISO 3779 definierar dess struktur. Den identifierar ett fordon, inte en del. De tre första karaktärerna visar skaparen och regionen. Tecken fyra till nio beskriver karossen, motorn och fasthållningssystemet. De sista åtta har årsmodell, fabrik och serienummer.
 
@@ -86,11 +86,11 @@ US National Highway Traffic Safety Administration driver en offentlig dekoder. D
 
 Tänk på en sedan 2019 med två motoralternativ och tre bromsinställningar. VIN-koden separerar dessa builds. Den kan inte säga vilken bromsok som finns på bilen idag. En tidigare ägare kan ha ändrat den.
 
-### Vad ett OE-nummer säger dig
+### Vad ett OE-nummer säger er
 
 Ett OE-nummer identifierar en delreferens. Det begränsar katalogen till ett objekt. Det bevisar inte att delen i lådan är verklig.
 
-Siffrorna förändras också. Tillverkare ersätter en gammal referens när de reviderar en komponent. Ett 2015-nummer kan nu lösas till en 2019-del. Om din katalog visar en ersättning, följ kedjan innan du beställer.
+Siffrorna förändras också. Tillverkare ersätter en gammal referens när de reviderar en komponent. Ett 2015-nummer kan nu lösas till en 2019-del. Om er katalog visar en ersättning, följ kedjan innan ni beställer.
 
 En verkstad beställde 30 sensorer efter det antal som var tryckt på den gamla enheten. Tillverkaren hade ersatt den siffran två år tidigare. De nya sensorerna kom med en annan kontakt. Verkstaden var tvungen att lämna tillbaka alla 30. En fem minuters katalogkontroll skulle ha fångat det.
 
@@ -104,22 +104,22 @@ Använd denna beställning varje gång:
 4. Kontrollera aktuella ersättningar.
 5. Matcha leverantörens korsreferens med det numret.
 6. Läs monteringsanvisningarna för vänster, höger, fram och bak.
-7. Fotografera den gamla delen bredvid den nya innan du installerar.
+7. Fotografera den gamla delen bredvid den nya innan ni installerar.
 
-Hoppa över steg fyra och du köper en del som inte längre finns i tillverkarens system. Hoppa över steg sex och du köper rätt del till fel sida av bilen.
+Hoppa över steg fyra och ni köper en del som inte längre finns i tillverkarens system. Hoppa över steg sex och ni köper rätt del till fel sida av bilen.
 
-VIN-avkodning är en utgångspunkt. Artikelnumret är mållinjen. Om du vill ha ett bredare inköpskontext, läs vår [guide för att hitta pålitliga leverantörer](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/find-reliable-auto-parts-suppliers/).
+VIN-avkodning är en utgångspunkt. Artikelnumret är mållinjen. Om ni vill ha ett bredare inköpskontext, läs vår [guide för att hitta pålitliga leverantörer](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/find-reliable-auto-parts-suppliers/).
 
 ## Varför OE-kvalitet är ett påstående, inte ett certifikat
 
-Varannan notering säger OE-kvalitet. Frasen betyder att säljaren avser att delen ska matcha originalspecifikationen. Det är inte ett betyg. Det är inte ett godkännande. Det är ett adjektiv.
+Varannan notering säger OE-kvalitet. Frasen betyder att säljaren avser att delen ska matcha originalspecifikationen. Det är inte ett kvalitetsnivå. Det är inte ett godkännande. Det är ett adjektiv.
 
 Testa påståendet med fyra frågor:
 
 - Vilket OE-nummer ersätter denna del?
 - Vilken fabrik tillverkade den?
 - Vilken testrapport stöder specifikationen?
-- Vilken korsreferens använder du?
+- Vilken korsreferens använder ni?
 
 En leverantör med riktiga data svarar i ett meddelande. En leverantör utan data skickar en broschyr.
 
@@ -143,11 +143,11 @@ Fråga efter den ursprungliga marknaden för fordonet. Fråga efter byggdatum. M
 
 Köpare fruktar att alla delar som inte är återförsäljare dödar garantin. I USA är den rädslan felplacerad.
 
-Magnuson-Moss Warranty Act säger att en tillverkare inte kan ogiltigförklara en garanti bara för att du använt en eftermarknad eller återvunnen del. Tillverkaren måste visa att delen orsakat skadan innan den förnekar ett krav. Andra marknader sätter sina egna regler. Kontrollera lokal lagstiftning innan du antar samma skydd.
+Magnuson-Moss Warranty Act säger att en tillverkare inte kan ogiltigförklara en garanti bara för att ni använt en eftermarknad eller återvunnen del. Tillverkaren måste visa att delen orsakat skadan innan den förnekar ett krav. Andra marknader sätter sina egna regler. Kontrollera lokal lagstiftning innan ni antar samma skydd.
 
-Försäkring och säkerhet fungerar annorlunda. En försäkringsgivare kan kräva originaldelar för strukturell reparation. Ett hyresavtal kan specificera återförsäljardelar. Läs policyn innan du källa.
+Försäkring och säkerhet fungerar annorlunda. En försäkringsgivare kan kräva originaldelar för strukturell reparation. Ett hyresavtal kan specificera återförsäljardelar. Läs policyn innan ni källa.
 
-För bromsar, styrning, krockkuddar och högspänningsdelar, höj din bevisstång. En billig etikett spelar mindre roll än en spårbar tillverkare, en testrapport och en tydlig applikation. Vår [guide för verifiering av massbeställningar](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) visar hur man samlar in dessa bevis.
+För bromsar, styrning, krockkuddar och högspänningsdelar, höj er bevisstång. En billig etikett spelar mindre roll än en spårbar tillverkare, en testrapport och en tydlig applikation. Vår [guide för verifiering av massbeställningar](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) visar hur man samlar in dessa bevis.
 
 ## Förfalskningar: Boxen bevisar ingenting
 
@@ -160,27 +160,27 @@ Kontrollera fyra saker istället:
 - **Etikettkonsistens.** Matchar artikelnumret, batchkoden och teckensnittet tillverkarens format?
 - **Batch records.** För säkerhetsdelar, fråga efter produktionspartiet.
 
-Spara bilder på kartongen och etikett med din beställning. Om ett påstående uppstår månader senare är dessa bilder ditt bevis.
+Spara bilder på kartongen och etikett med er beställning. Om ett påstående uppstår månader senare är dessa bilder ert bevis.
 
 Förfalskningsrisken ökar med populära delar. En bromsbelägg som säljs i enorm volym lockar copycats. En sällsynt parentes gör det ofta inte. Pris långt under marknaden är den äldsta signalen i boken.
 
-## Vilken klass ska du köpa?
+## Vilken klass ska ni köpa?
 
 Matcha betyget till jobbet. Använd denna tabell som utgångspunkt. Det förvandlar OE vs OEM vs eftermarknadsbildelar från ett namnspel till ett köpbeslut.
 
-| 비스니스 | 이니・아다라・하르・얀・페링・펜팅 | 퍼터 |
+|Situation|Sensible starting point|Why|
 |---|---|---|
-| 안다 티다크 다팟트 메라크칸냐. | 안다 티다크 다팟트 메라크칸냐 | 아파카 안다 비사 메라크칸냐?비스니스 |
-| 멘가파・안다・하르스・메라크칸냐? | 아파 얀 하르스 디라크칸 지카 안다 인긴 메라크칸 하르 얀 사마 | 문킨 비사 디스아이칸、야 |
-| 카라・얀・무다・운트쿠・멘가타시・마사라・이니 | Оригинальный, совместимый с с VIN | La Kodifizierung et l'Uberarbeitung ม่ ทุม้ม่ม्ให้ มืม้ |
-| 카라・멘가타시・마사라・이니 | Fornecedor Originale lub OE rastreável | 最高のを楽しましょushi |
-| Moldura hoặc aus dem 카탈로그 스타멘데스 Fahrzeug | 산갓트 베르그나 | 카카크 피우 |
-| 비다가베노일々 | 라야난 단 라야난 마르크스 | Die Absicht ist, ต้ Etiket mieux zu gestalten |
-| 카라・멘가타시・마사라・이니 | Hersteller von Möglichkeiten gemäß Vos の説明 | 안다・다팟트・메라크칸냐. |
+|Ny bil under garanti|Äkta eller återförsäljare kanal|Håller anspråksvägen enkel|
+|Rutinservicedel|kvalitet OE -leverantör eller beprövad eftermarknad|Samma passform, lägre kostnad|
+|Komplex elektronisk modul|Äkta, matchad till VIN|Kodning och revisioner har betydelse|
+|Safety-critical component|Traceable genuine or OE-leverantör|Felkostnaden överstiger besparingen|
+|Utgående trim eller karosspanel|Used genuine part|Ingen ny lager finns|
+|Prestandauppgradering|Dokumenterad specialist eftermarknad|Designavsikten slår etiketten|
+|Private-label program|eftermarknad maker med din spec|You control the ritning|
 
 En liten vagnparksoperatör i Polen använde detta bord för en blandning av filter, bromsskivor och spegelhus. Han köpte filter från ett eftermarknadsmärke, skivor från en OE-leverantör och begagnade speglar. Han behöll äkta delar till de elektroniska modulerna. Hans årliga reservdelsräkning sjönk med 22 procent utan en ökning av garantianspråk.
 
-Om du behöver hjälp med att välja leveranskanal bakom varje klass, bryter vår [jämförelse av fabriker, handlare och grossister](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/) ner det.
+Om ni behöver hjälp med att välja leveranskanal bakom varje klass, bryter vår [jämförelse av fabriker, handlare och grossister](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/) ner det.
 
 ## Total kostnad, inte enhetspris
 
@@ -195,7 +195,7 @@ Lägg till dessa kostnader:
 - Returfrakt på en tung eller överdimensionerad del
 - Driftstopp när fordonet är av vägen
 
-En kontrollarm på $26 som behöver en andra passform kostar mer än en $42 som passar första gången. Internationell avkastning kan radera ut hela prisgapet. Fråga om returvillkor innan du beställer, inte efter.
+En kontrollarm på $26 som behöver en andra passform kostar mer än en $42 som passar första gången. Internationell avkastning kan radera ut hela prisgapet. Fråga om returvillkor innan ni beställer, inte efter.
 
 För en bredare kostnadsbild, läs våra [anteckningar om MOQ, ledtid och prissättning](https://pepveri.com/sv/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/).
 
@@ -206,7 +206,7 @@ För en bredare kostnadsbild, läs våra [anteckningar om MOQ, ledtid och priss�
 <details>
 <summary>Svar</summary>
 
-OE beskriver den del som är monterad på fabriken, eller tillverkarens referensnummer för den. OEM betyder korrekt det företag som tillverkade den delen för fordonstillverkaren. I detaljhandeln använder säljare ofta OEM för att betyda återförsäljarens låda. Kontrollera numret och tillverkaren, inte ordet på listan.
+OE beskriver den del som är monterad på fabriken, eller tillverkarens referensnummer för den. OEM betyder korrekt det företag som tillverkade den delen för fordonstillverkaren. I detaljhandeln använder säljare ofta OEM för att betyda den återförsäljarmärkta lådan. Kontrollera numret och tillverkaren, inte ordet på listningen.
 </details>
 
 **2. Är äkta delar och OEM-delar samma sak?**
@@ -214,7 +214,7 @@ OE beskriver den del som är monterad på fabriken, eller tillverkarens referens
 <details>
 <summary>Svar</summary>
 
-De kan vara samma fysiska del från samma linje, men de är inte samma produkt. Äkta delar kommer i fordonstillverkarens förpackning med dess nummer och garanti. OEM-delar bär komponenttillverkarens varumärke och nummer, säljs utanför återförsäljarkanalen. Verifiera den exakta referensen innan du antar likvärdighet.
+De kan vara samma fysiska del från samma linje, men de är inte samma produkt. Äkta delar kommer i fordonstillverkarens förpackning med dess nummer och garanti. OEM-delar bär komponenttillverkarens varumärke och nummer, säljs utanför återförsäljarkanalen. Verifiera den exakta referensen innan ni antar likvärdighet.
 </details>
 
 **3. Vad betyder OES på bildelar?**
@@ -222,7 +222,7 @@ De kan vara samma fysiska del från samma linje, men de är inte samma produkt. 
 <details>
 <summary>Svar</summary>
 
-Leverantör av originalutrustning. Den identifierar ett företag som levererar delar till en fordonstillverkare och som även säljer under sitt eget varumärke. En OES-box är inte automatiskt identisk med den äkta delen. Kontrollera leverantörsnummer, korsreferens och ansökan.
+Original Equipment Leverantör. Den identifierar ett företag som levererar delar till en fordonstillverkare och som även säljer under sitt eget varumärke. En OES-låda är inte automatiskt identisk med originaldelen. Kontrollera leverantörsnumret, korsreferensen och applikationen.
 </details>
 
 **4. Säger ett VIN mig vilken del som passar?**
@@ -230,7 +230,7 @@ Leverantör av originalutrustning. Den identifierar ett företag som levererar d
 <details>
 <summary>Svar</summary>
 
-Ett VIN identifierar det exakta fordonet, inte delen. Den avslöjar motor, anläggning, årsmodell och trim, vilket minskar katalogen. Du behöver fortfarande OE-artikelnummer, tillverkningsdatum och tillvalskoder för att bekräfta monteringen. En VIN-avkodning är en utgångspunkt, inte en garanti.
+Ett VIN identifierar det exakta fordonet, inte delen. Det avslöjar motor, fabrik, årsmodell och trim, vilket gör katalogen mindre. Ni behöver fortfarande OE-artikelnummer, tillverkningsdatum och tillvalskoder för att bekräfta monteringen. En VIN-avkodning är en startpunkt, inte en garanti.
 </details>
 
 **5. Vad är ett OE-nummer och är det bevis på äkthet?**
@@ -246,7 +246,7 @@ Ett OE-nummer är fordonstillverkarens referens för en del, som används för a
 <details>
 <summary>Svar</summary>
 
-I USA, nej. Enligt Magnuson-Moss Warranty Act upphäver inte garantin automatiskt att använda eftermarknadsdelar eller återvunna delar. Tillverkaren måste visa att delen orsakade felet innan ett påstående avslås. Reglerna skiljer sig åt på andra marknader.
+I USA, nej. Enligt Magnuson-Moss Warranty Act upphäver användningen av eftermarknadsdelar eller återvunna delar inte automatiskt en garanti. Tillverkaren måste visa att delen orsakade felet innan ett anspråk nekas. Reglerna skiljer sig åt på andra marknader.
 </details>
 
 **7. Vad betyder OE-kvalitet på en reservdelslista?**
@@ -254,7 +254,7 @@ I USA, nej. Enligt Magnuson-Moss Warranty Act upphäver inte garantin automatisk
 <details>
 <summary>Svar</summary>
 
-Det är ett krav på efterlevnad av säljaren, inte ett intyg. Det står att delen är avsedd att matcha originalspecifikationen. Fråga efter referensnummer, testdata, materialspecifikation och korsreferens. Utan bevis har frasen ingen vikt.
+Det är ett krav på överensstämmelse från säljaren, inte en certifiering. Det står att delen är avsedd att matcha den ursprungliga specifikationen. Be om referensnummer, testdata, materialspecifikation och korsreferens. Utan bevis har frasen ingen vikt.
 </details>
 
 **8. Varför har två listor för samma del olika priser?**
@@ -262,7 +262,7 @@ Det är ett krav på efterlevnad av säljaren, inte ett intyg. Det står att del
 <details>
 <summary>Svar</summary>
 
-Oftast skiljer sig betyg, varumärke, kanal och vad som ingår. En offert kan vara äkta med garanti, en annan en OE-leverantörslåda, en annan en budgetkopia utan bussningar eller bultar. Jämför först artikelnummer, sida, kvantitet, innehåll och returvillkor.
+Vanligtvis skiljer sig kvalitetsnivå, märke, kanal och vad som ingår. En offert kan vara äkta med garanti, en annan en OE-leverantörslåda, en annan ett budgetexemplar utan bussningar eller bultar. Jämför artikelnummer, sida, kvantitet, innehåll och returvillkor först.
 </details>
 
 **9. Kan jag lita på en del eftersom den kommer i märkesförpackning?**
@@ -270,7 +270,7 @@ Oftast skiljer sig betyg, varumärke, kanal och vad som ingår. En offert kan va
 <details>
 <summary>Svar</summary>
 
-Nej. Förpackningar är det enklaste att kopiera. Kontrollera leverantörsidentitet, fakturaspår, etikettkonsistens och batchregister. För säkerhetsrelaterade delar, behåll fotografier av kartongen och etikett med dina beställningsdokument.
+Nej. Förpackningar är det enklaste att kopiera. Kontrollera leverantörsidentitet, fakturaspår, etikettens konsistens och batchregister. För säkerhetsrelaterade delar, behåll fotografier av kartongen och etikett med era beställningsdokument.
 </details>
 
 ## Relaterade resurser
@@ -284,16 +284,16 @@ Nej. Förpackningar är det enklaste att kopiera. Kontrollera leverantörsidenti
 - [Bildelar Produktutveckling och anpassning från Kina: Fullständigt arbetsflöde](https://pepveri.com/sv/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/) — hela utvecklingsarbetsflödet.
 - [Spårbarhet av kolfibermaterial: från fiberparti till färdig del](https://pepveri.com/sv/resources/sourcing-considerations/supplier-verification-factory-audit/carbon-fiber-material-traceability/) — verifiera materialkedjan.
 - [Rankning och hantering av leverantörer av bildelar efter revision: AVL-strategi](https://pepveri.com/sv/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/) — rangordna och hantera leverantörer efter revision.
-- [Auto Part Factory Capacity Audit: Kan din leverantör leverera din volym?](https://pepveri.com/sv/resources/sourcing-considerations/supplier-verification-factory-audit/factory-capacity-audit-auto-parts/) — verifiera att de kan leverera din volym.
-- [Virtuell fabriksrevision för bildelar: Vad du ska kontrollera utan att besöka Kina](https://pepveri.com/sv/resources/sourcing-considerations/supplier-verification-factory-audit/virtual-factory-audit-auto-parts/) — verifiera leverantören utan att flyga.
+- [Auto Part Fabrik Capacity Audit: Kan er leverantör leverera er volym?](https://pepveri.com/sv/resources/sourcing-considerations/supplier-verification-factory-audit/factory-capacity-audit-auto-parts/) — verifiera att de kan leverera er volym.
+- [Virtuell fabriksrevision för bildelar: Vad ni ska kontrollera utan att besöka Kina](https://pepveri.com/sv/resources/sourcing-considerations/supplier-verification-factory-audit/virtual-factory-audit-auto-parts/) — verifiera leverantören utan att flyga.
 - [Smidda kontra gjutna fälgar: skillnader och inköp från Kina](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/forged-vs-cast-wheels-sourcing-china/) — utvärdera hjulkonstruktionen.
 - [Kolfiber vs glasfiberbilsdelar: visuella och kvalitetsskillnader](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-vs-fiberglass-auto-parts-differences/) — tala om kol från glasfiber.
 - [Bildelar i kolfiber: prepreg, våtuppläggning och torrt kolfiber](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-auto-parts-prepreg-wet-layup-dry-carbon/) — hur de tre kolprocesserna skiljer sig åt.
 - [CNC-bearbetade bildelar: Inköp från Kina](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/cnc-machined-auto-parts-sourcing-china/) – hur man köper specialbearbetade delar.
 - [Inköp av eftermarknadsdelar från Kina: Kvalitetsnivåer och misstag](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/) — de fyra kvalitetsklasserna förklaras.
-- [Vad är ett OE-artikelnummer och hur man använder det i China Sourcing](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-part-number-sourcing-auto-parts-china/) — läs numret på en riktig del.
+- [Vad är ett OE-artikelnummer och hur man använder det i inköp i Kina](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-part-number-sourcing-auto-parts-china/) — läs numret på en riktig del.
 
-- [OEM vs eftermarknad vs begagnade bildelar](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/oem-aftermarket-used-auto-parts/) — vilken kanal passar din beställning.
+- [OEM vs eftermarknad vs begagnade bildelar](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/oem-aftermarket-used-auto-parts/) — vilken kanal passar er beställning.
 - [Hur man hittar pålitliga leverantörer av bildelar i Kina](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/find-reliable-auto-parts-suppliers/) — grunderna för upptäckt och granskning.
 - [Verifiera leverantörer före massbeställningar](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) — PPAP, Cpk och betalningsmilstolpar.
 - [Skillnader mellan fabriker, handlare, distributörer och grossister](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/) — leverantörstyper jämförda.
@@ -310,4 +310,4 @@ Nej. Förpackningar är det enklaste att kopiera. Kontrollera leverantörsidenti
 
 Etiketter är billiga. Bevis kostar tid. OE vs OEM vs eftermarknadsbildelar spelar bara roll när någon avkodar VIN, jagar det aktuella OE-numret, läser korsreferensen och bekräftar vilken fabrik som byggde delen.
 
-Pepveri fungerar det på marken. Vi verifierar leverantören, matchar referenser till den exakta fordonskonstruktionen och samlar in dokumenten innan du förbinder dig. Om du jämför offerter som alla säger OEM, prata med oss.
+Pepveri fungerar det på marken. Vi verifierar leverantören, matchar referenser till den exakta fordonskonstruktionen och samlar in dokumenten innan ni förbinder er. Om ni jämför offerter som alla säger OEM, prata med oss.

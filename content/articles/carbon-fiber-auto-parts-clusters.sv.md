@@ -1,7 +1,7 @@
 ---
-title: "Kina kolfiber & komposit bildelar industriella kluster"
-description: "Kinas kolfiber bildelar industri är tre lager, inte en marknad. Lär dig vilket kluster som tillverkar råfiber, modifieringsdelar och strukturella komponenter – och hur man köper var och en."
-lead: "Kinas kolfiber bildelar industri är tre lager, inte en marknad. Lär dig vilket kluster som tillverkar råfiber, modifieringsdelar och strukturella komponenter – och hur man köper var och en."
+title: "Kinas kluster för kolfiberbildelar"
+description: "Kinas kolfiberindustri för bildelar består av tre lager. Lär er vilket kluster som passar er produkt, hur ni jämför fabriker och undviker fel val."
+lead: "Kinas kolfiberindustri för bildelar består av tre lager. Lär er vilket kluster som passar er produkt, hur ni jämför fabriker och undviker fel val."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Grunderna för att köpa bildelar i Kina"
@@ -13,7 +13,7 @@ faqs:
   - q: "Var tillverkas bildelar i kolfiber i Kina?"
     a: "Olika lager sitter på olika ställen. Modifiering och flygdelar samlas i Foshan och Pearl River Delta. Rå kolfiber och kompositer är starka i Shandong, inklusive Weihai. Strukturella delar och varmformning sitter nära biltillverkare i Yangtzedeltat."
   - q: "Vad är skillnaden mellan torrt kol och vått kol?"
-    a: "Torrt kol använder prepreg-tyg härdat i en autoklav. Den är lättare, starkare och dyrare. Vått kol använder tyg som lagts för hand med harts. Det är billigare och tyngre men bra för många visuella delar. Fråga vilken process en fabrik använder innan du jämför priser."
+    a: "Torrt kol använder prepreg-tyg härdat i en autoklav. Den är lättare, starkare och dyrare. Vått kol använder tyg som lagts för hand med harts. Det är billigare och tyngre men bra för många visuella delar. Fråga vilken process en fabrik använder innan ni jämför priser."
   - q: "Hur kan jag skilja äkta kolfiber från en falsk look?"
     a: "Äkta kol visar en konsekvent väv under klarlack på alla ytor, inklusive kanter och baksida. Falska delar använder ett tryckt eller klistermärkemönster över plast. Be om ett foto på baksidan och tvärsnittet, inte bara det färdiga ansiktet."
   - q: "Vad betyder T700 i kolfiber?"
@@ -23,16 +23,16 @@ faqs:
   - q: "Är kolfiberdelar från Kina av god kvalitet?"
     a: "Kvaliteten varierar beroende på process och fabrik. Utbytet av kolfiber för bilar nådde cirka 82,7 % 2025, en ökning med nio enheter på två år. Fråga efter processen, fiberkvaliteten, ISO 9001 och en passningskontroll. Säkerhets- eller strukturdelar behöver starkare certifiering."
   - q: "Är kolfiberdelar gatulagliga?"
-    a: "Utseende delar är vanligtvis lagliga när de monteras på ett säkert sätt. Allt som ändrar struktur, belysning eller emissioner kan misslyckas med lokala regler. Kontrollera marknadens fordonsregler innan du importerar, särskilt för flygdelar som förlänger karossen."
+    a: "Utseende delar är vanligtvis lagliga när de monteras på ett säkert sätt. Allt som ändrar struktur, belysning eller emissioner kan misslyckas med lokala regler. Kontrollera marknadens fordonsregler innan ni importerar, särskilt för flygdelar som förlänger karossen."
   - q: "Varför är kinesiska kolfiberdelar billigare?"
     a: "Lägre råvarukostnad, täta leverantörsnätverk, snabba verktyg och korta ledtider. Exportdata visar att Kinas genomsnittliga exportpris var cirka 14,79 USD per kilo 2025, långt under det genomsnittliga importpriset på 23,04 USD. Lågt pris återspeglar ofta fiber av lägre kvalitet, inte enbart bättre effektivitet."
 ---
 
-Kina kolfiber bildelar kommer från flera olika ställen, och köpare av kolfiber bildelar tittar ofta på fel. Landet har inte en enda "kolfiberstad". Den har en kedja. Råfiber kommer från en region, delar med modifierat utseende från en annan och strukturella komponenter från en tredje. Att veta vilket lager du behöver sparar veckors sökning och förhindrar ett kostsamt specmisstag. Den här guiden kartlägger bildelsklustren i kolfiber i Kina och visar hur du köper från varje lager.
+Kina kolfiber bildelar kommer från flera olika ställen, och köpare av kolfiber bildelar tittar ofta på fel. Landet har inte en enda ”kolfiberstad”. Den har en kedja. Råfiber kommer från en region, delar med modifierat utseende från en annan och strukturella komponenter från en tredje. Att veta vilket lager ni behöver sparar veckors sökning och förhindrar ett kostsamt specmisstag. Den här guiden kartlägger bildelsklustren i kolfiber i Kina och visar hur ni köper från varje lager.
 
 ## En bransch, tre lager – och köpare förvirrar dem
 
-Det första man ska förstå är att "kolfiberdelar" omfattar väldigt olika produkter.
+Det första man ska förstå är att ”kolfiberdelar” omfattar väldigt olika produkter.
 
 ### Råfiber → prepreg → färdig del
 
@@ -42,19 +42,19 @@ Branschen har tre lager:
 - **Midstream:** färdiga delar. Fabriker lägger upp eller pressar in materialet i huvar, spoilers, lister och paneler.
 - **Nedströms:** fordonsprogram. Biltillverkare och Tier 1-leverantörer specificerar struktur- och prestandadelar för produktionsmodeller.
 
-De flesta köpare av Kinas kolfiberdelar ser bara mellanskiktet. De söker efter en fabrik som tillverkar en huva. De frågar aldrig var fibern kom ifrån eller hur den härdats. Det är därför två "kolfiberhuvar" kan se likadana ut och skilja sig åt med halva priset och flera kilo.
+De flesta köpare av Kinas kolfiberdelar ser bara mellanskiktet. De söker efter en fabrik som tillverkar en huva. De frågar aldrig var fibern kom ifrån eller hur den härdats. Det är därför två ”kolfiberhuvar” kan se likadana ut och skilja sig åt med halva priset och flera kilo.
 
-### Varför din produkt bestämmer din stad
+### Varför er produkt bestämmer er stad
 
-Varje lager samlas på en annan plats. Om du säljer delar av kolfiberutseende till tuners, vill du ha Pearl River Delta. Om du behöver råfiber- eller kompositexpertis tittar du på Shandong. Om du vill ha konstruktionsdelar med fordonscertifiering går du nära biltillverkarna i Yangtzedeltat.
+Varje lager samlas på en annan plats. Om ni säljer delar av kolfiberutseende till tuners, vill ni ha Pearl River Delta. Om ni behöver råfiber- eller kompositexpertis tittar ni på Shandong. Om ni vill ha konstruktionsdelar med fordonscertifiering går ni nära biltillverkarna i Yangtzedeltat.
 
-Föreställ dig detta. En köpare i Tyskland ville ha 200 spegelkåpor i kolfiber till en BMW. Han kontaktade en råfiberproducent i Shandong. Företaget tillverkade utmärkt fiber men inga färdiga bildelar. Det tog honom tre veckor att hitta rätt fabrik i Foshan. En köpare som förstod lagren skulle ha börjat där dag ett. Vår [industriella klusteröversikt](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-industrial-clusters/) sätter alla kluster i sitt sammanhang.
+Föreställ er detta. En köpare i Tyskland ville ha 200 spegelkåpor i kolfiber till en BMW. Han kontaktade en råfiberproducent i Shandong. Företaget tillverkade utmärkt fiber men inga färdiga bildelar. Det tog honom tre veckor att hitta rätt fabrik i Foshan. En köpare som förstod lagren skulle ha börjat där dag ett. Vår [industriella klusteröversikt](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-industrial-clusters/) sätter alla kluster i sitt sammanhang.
 
 ## Torrt kol vs vått kol: Prisdelningen
 
-Detta är det enskilt viktigaste att veta innan du köper. Två delar kan både vara "kolfiber" och vara helt olika produkter.
+Detta är det enskilt viktigaste att veta innan ni köper. Två delar kan både vara ”kolfiber” och vara helt olika produkter.
 
-### Prepreg och autoklav: the real thing
+### Prepreg och autoklav: real thing
 
 Torrt kol börjar med prepreg - koltyg som redan är impregnerat med en kontrollerad mängd harts. Arbetare lägger den i en form, försluter den i en vakuumpåse och härdar den i en autoklav under värme och tryck. Resultatet är tätt, lätt och konsekvent. Den bär en synlig, jämn väv.
 
@@ -64,11 +64,11 @@ Det är också dyrt. Materialet kostar mer, utrustningen kostar mer och cykeln �
 
 Wet layup använder torrt koltyg och flytande harts som appliceras för hand eller genom infusion. Det finns ingen autoklav. Verktyget är billigt och ledtiden är kort. Delen är tyngre och kan variera mer från del till del.
 
-Vått kol är ingen dålig produkt. För bildelar i kolfiber som spegelkåpor och trim spelar viktskillnaden knappt någon roll. Problemet börjar när en säljare citerar våt layup till torra kolpriser, eller när en köpare förväntar sig strukturell prestanda från en visuell del.
+Vått kol är ingen dålig produkt. För bildelar i kolfiber som spegelkåpor och trim spelar viktskillnaden knappt någon roll. Problemet börjar när en säljare anger våt layup till torra kolpriser, eller när en köpare förväntar sig strukturell prestanda från en visuell del.
 
 ### Hur man ser skillnaden
 
-Ställ dessa frågor innan du jämför offerter:
+Ställ dessa frågor innan ni jämför offerter:
 
 - Är materialet **prepreg eller wet layup**? Få svaret skriftligt.
 - Finns det en **autoclave** på plats? Be om ett foto på det.
@@ -77,12 +77,12 @@ Ställ dessa frågor innan du jämför offerter:
 
 En köpare jämförde två kolhuvar som såg identiska ut på bilder. En vägde 6,2 kg. Den andra vägde 9,8 kg. Den som såg billigare ut var faktiskt torr kol. Den tyngre var våt layup med en tjock klarlack. Bilderna dolde skillnaden; det gjorde inte vågen.
 
-| Typ | Behandla | Vikt | Styrka | Typisk användning | Relativt pris |
+|Type|Behandla|Weight|Strength|Typical use|Relativt pris|
 |---|---|---|---|---|---|
-| Torrt kol (prepreg) | Autoklavhärdad prepreg | Lägst | Högsta | Prestanda, strukturell, premium aero | $$$ |
-| Blöt kol | Handuppläggning eller infusion | Medium | Medium | Visuella delar, trim, budget aero | $$ |
-| Smidd kol | Hackad fiber formpressad | Medium | Medium | Inredning, unika mönster | $$ |
-| Carbon-look plast | Tryckt eller stämplat mönster | N/A | Låg | Endast dekoration | $ |
+|torr kolfiber (prepreg)|autoklav-härdad prepreg|Lägst|Högsta|Prestanda, strukturell, premium aero|$$$|
+|Wet carbon|Handlaminering eller infusion|Medium|Medium|Visual parts, trims, budget aero|$$|
+|lite kol|Hackad fiber kompression formgjuten|Medium|Medium|Inredning, unika mönster|$$|
+|Carbon-look plast|Tryckt eller stämplat mönster|N/A|Låg|Endast dekoration|$|
 
 ## Fiberkvalitetsköpare bör veta
 
@@ -90,23 +90,23 @@ Kolfiber är inte ett material. Den kommer i kvaliteter, och betyget sätter pri
 
 ### T300 till T1200, mappad till verkliga delar
 
-"T"-talet hänvisar till draghållfasthet. Högre kvaliteter är starkare och styvare, och de kostar mycket mer.
+”T”-talet hänvisar till draghållfasthet. Högre kvaliteter är starkare och styvare, och de kostar mycket mer.
 
-| Kvalitet | Ca. styrka | Där den används | Inköpsanteckning |
+|Kvalitet|Ca. styrka|Where it is used|inköp note|
 |---|---|---|---|
-| T300 | Standardmodul | Utseende delar, inredning, många aero delar | Kinas export stöttepelare, allmänt tillgänglig |
-| T700 | Hög styrka | Prestandadelar, viss strukturell användning | Fortfarande starkt beroende av japanska och amerikanska utbudet |
-| T800 | ≥6 000 MPa | Flyg, avancerad bil | Kinesiska tillverkare är nu konkurrenskraftiga på spec |
-| T1000 / T1100 | Mycket hög hållfasthet | Flyg, försvar | Begränsad kinesisk volym |
-| T1200 | Högsta serietillverkade kvalitet | Banbrytande applikationer | Kinesisk tillverkare hävdar global toppstyrka |
+|T300|Standard modulus|Utseende delar, inredning, många aero delar|Kinas export stöttepelare, allmänt tillgänglig|
+|T700|Hög styrka|Prestandadelar, viss strukturell användning|Still relies heavily on Japanese and US supply|
+|T800|≥6,000 MPa|Flyg, avancerad bil|Kinesiska tillverkare är nu konkurrenskraftiga på spec|
+|T1000 / T1100|Very high strength|Flyg, försvar|Begränsad kinesisk volym|
+|T1200|Högsta serietillverkade kvalitet|Banbrytande applikationer|Kinesisk tillverkare hävdar global toppstyrka|
 
 Kinesiska tillverkare har gjort verkliga framsteg. Ett företag nådde T1200 pilotproduktion. En annan rapporterade T800-fiber med draghållfasthet över 6 000 MPa och en modul över 380 GPa, som matchade eller slog en välkänd japansk rival på vissa mått. Men japanska och amerikanska företag har fortfarande cirka 82 % av marknaden över T700. Batchkonsistens och certifiering håller dem där.
 
-Handelsdata berättar samma historia. År 2025 var Kinas genomsnittliga exportpris för kolfiber cirka 14,79 USD per kilo, mot ett genomsnittligt importpris på 23,04 USD. Kina exporterar mestadels T300 och lägre kvaliteter. Den importerar det avancerade materialet. För en kolhuv är T300 bra. För en strukturell krockkomponent är det inte det. Vår [kvalitetsguide](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/) beskriver hur du verifierar vad du faktiskt får.
+Handelsdata berättar samma historia. År 2025 var Kinas genomsnittliga exportpris för kolfiber cirka 14,79 USD per kilo, mot ett genomsnittligt importpris på 23,04 USD. Kina exporterar mestadels T300 och lägre kvaliteter. Den importerar det avancerade materialet. För en kolhuv är T300 bra. För en strukturell krockkomponent är det inte det. Vår [kvalitetsguide](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/) beskriver hur ni verifierar vad ni faktiskt får.
 
-## Klusterkartan: Var du ska hämta varje lager
+## Klusterkartan: Var ni ska hämta varje lager
 
-De tre lagren sitter i olika regioner. Här är var du ska leta.
+De tre lagren sitter i olika regioner. Här är var ni ska leta.
 
 ### Foshan & Pearl River Delta — modifiering och flygdelar
 
@@ -120,27 +120,27 @@ Detta kluster är den snabbaste källan för bildelar i kolfiber riktade till e-
 
 Shandong är uppströmsbasen. Weihai är värd för stora kompositföretag, inklusive en kolfiberproducent som hjälpte till att organisera den nationella kompositkonferensen. Regionen tillverkar råfiber, prepreg och industriella kompositprodukter.
 
-Den lokala expertisen visar sig också i färdiga produkter. Weihais Rongcheng-område är en av Kinas största baser för fritidsfordon, som producerar 15 000 enheter 2025 och exporterar cirka 60 % av den nationella totalen. Lokala byggare använder glasfiber, sandwichpaneler och kolfiber, med kolkroppar som skär vikten med cirka 25 %. Behöver du materialkunskap eller en sammansatt partner för en ny produkt är detta regionen att besöka.
+Den lokala expertisen visar sig också i färdiga produkter. Weihais Rongcheng-område är en av Kinas största baser för fritidsfordon, som producerar 15 000 enheter 2025 och exporterar cirka 60 % av den nationella totalen. Lokala byggare använder glasfiber, sandwichpaneler och kolfiber, med kolkroppar som skär vikten med cirka 25 %. Behöver ni materialkunskap eller en sammansatt partner för en ny produkt är detta regionen att besöka.
 
 ### Changzhou och Yangtzedeltat — strukturella delar
 
 Yangtzedeltat ligger nära stora biltillverkare. Changzhou, i synnerhet, har vuxit runt fordonstillverkning, med växter som tillverkar karosspaneler och varmformade strukturer. Leverantörer där arbetar efter fordonsstandarder och servar såväl monteringslinjer som eftermarknaden.
 
-Välj detta kluster för strukturella bildelar i kolfiber, säkerhetsrelaterade komponenter eller när du behöver IATF 16949 och en spårbar process. För rena utseendedelar är Pearl River Delta vanligtvis snabbare och billigare. Vår [Changzhou navguide](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/changzhou-auto-parts-hub/) täcker dess OEM-styrkor.
+Välj detta kluster för strukturella bildelar i kolfiber, säkerhetsrelaterade komponenter eller när ni behöver IATF 16949 och en spårbar process. För rena utseendedelar är Pearl River Delta vanligtvis snabbare och billigare. Vår [Changzhou navguide](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/changzhou-auto-parts-hub/) täcker dess OEM-styrkor.
 
 ## Kina kolfiber delar i ett ögonkast
 
 Exportsiffrorna visar hur snabbt denna sektor rör sig.
 
-| Metrisk | 2025 siffra | Varför det spelar roll |
+|Metrisk|2025 -siffra|Why it matters|
 |---|---|---|
-| Export av kolfiber bildelar | 4,72 miljarder dollar, en ökning med 31,6 % | Efterfrågan utomlands växer snabbt |
-| Andel av global handel | 22,8 % | Kina är en stor leverantör, inte en nisch |
-| Exportera till Europa | 42,5 % av totalt | Passform och EU-regler spelar roll |
-| Exportera till Nordamerika | 28,3 % av totalt | DOT och lokala bestämmelser gäller |
-| Applikationspenetration | 6,9 %, från 4,1 % 2023 | Adoptionen accelererar |
-| Avkastning i bilklass | 82,7 %, en ökning med 9 punkter på två år | Kvaliteten förbättras men inte perfekt |
-| Genomsnittligt exportpris | 14,79 USD/kg | Lågt pris innebär ofta fiber av lägre kvalitet |
+|kolfiber bildelar export|$4.72  miljarder, upp 31.6%|Efterfrågan utomlands växer snabbt|
+|Share of global trade|22.8%|Kina är en stor leverantör, inte en nisch|
+|Exportera till Europa|42.5% av totalt|pass och EU-regler har betydelse|
+|Exportera till Nordamerika|28.3% av totalt|DOT och lokala bestämmelser gäller|
+|Applikationspenetration|6.9%, från 4.1% till 2023|Adoptionen accelererar|
+|Avkastning i bilklass|82.7%, upp 9  poäng på två år|Kvaliteten förbättras men inte perfekt|
+|Genomsnittlig exportpris|TO/kg|Lågt pris betyder ofta lägre fiber|
 
 Ny energi är tillväxtmotorn för bildelar i kolfiber i Kina. Exporten av kolfiberdelar till nya energifordon steg med 41,2 % under första kvartalet 2026. Batterilådor och kolfiberaxlar utgör mer än hälften av den inhemska efterfrågan, och den andelen fortsätter att stiga. Som vår [Guide till elbilsdelar](https://pepveri.com/sv/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/) förklarar, översätts lätt vikt direkt till räckvidd.
 
@@ -176,9 +176,9 @@ Kolfiber är inget magiskt material, och den kinesiska industrin har verkliga lu
 - **Falskt kol finns överallt.** En tryckt väv på plast ser övertygande ut på ett listfoto. Fråga efter baksidan och tvärsnittet.
 - **Alla delar bör inte vara kolfiber.** För en inredning med lågt värde, kanske viktbesparingen inte motiverar kostnaden.
 
-Den rätta frågan är inte "är kolfiber bättre." Det är "vilken process och kvalitet som passar den här delen, till detta pris, på den här marknaden." En köpare som ställer den frågan får användbara svar från en leverantör. Den som frågar efter "det billigaste kolet" får ett pussel med dolda bitar.
+Den rätta frågan är inte ”är kolfiber bättre.” Det är ”vilken process och kvalitet som passar den här delen, till detta pris, på den här marknaden.” En köpare som ställer den frågan får användbara svar från en leverantör. Den som frågar efter ”det billigaste kolet” får ett pussel med dolda bitar.
 
-Ytterligare en trend är värd att titta på. Återvunnen kolfiber flyttas från labbet till produktion. År 2025 utgjorde återvunnen fiber cirka 6,9 % av de icke-strukturella delarna, och prognoser visar att den siffran är nära 14,5 % till 2030. Nya regler i Europa tvingar biltillverkare att ta hänsyn till en dels hela livslängd. Kina svarar med nya patent inom snabbhärdning och återvinning, och kinesiska leverantörer av bildelar av kolfiber börjar erbjuda alternativ för återvunnet fiber för interiöra och icke-bärande komponenter. Om du säljer till Europa, fråga om en leverantör har en återvunnen fiberlinje. Det kan ha betydelse för efterlevnaden tidigare än du förväntar dig.
+Ytterligare en trend är värd att titta på. Återvunnen kolfiber flyttas från labbet till produktion. År 2025 utgjorde återvunnen fiber cirka 6,9 % av de icke-strukturella delarna, och prognoser visar att den siffran är nära 14,5 % till 2030. Nya regler i Europa tvingar biltillverkare att ta hänsyn till en dels hela livslängd. Kina svarar med nya patent inom snabbhärdning och återvinning, och kinesiska leverantörer av bildelar av kolfiber börjar erbjuda alternativ för återvunnet fiber för interiöra och icke-bärande komponenter. Om ni säljer till Europa, fråga om en leverantör har en återvunnen fiberlinje. Det kan ha betydelse för efterlevnaden tidigare än ni förväntar er.
 
 ## Vanliga frågor
 
@@ -195,7 +195,7 @@ Olika lager sitter på olika ställen. Modifiering och flygdelar samlas i Foshan
 <details>
 <summary>Svar</summary>
 
-Torrt kol använder prepreg-tyg härdat i en autoklav. Den är lättare, starkare och dyrare. Vått kol använder tyg som lagts för hand med harts. Det är billigare och tyngre men bra för många visuella delar. Fråga vilken process en fabrik använder innan du jämför priser.
+Torrt kol använder prepreg-tyg härdat i en autoklav. Den är lättare, starkare och dyrare. Vått kol använder tyg som lagts för hand med harts. Det är billigare och tyngre men bra för många visuella delar. Fråga vilken process en fabrik använder innan ni jämför priser.
 </details>
 
 **3. Hur kan jag skilja äkta kolfiber från en falsk look?**
@@ -235,7 +235,7 @@ Kvaliteten varierar beroende på process och fabrik. Utbytet av kolfiber för bi
 <details>
 <summary>Svar</summary>
 
-Utseende delar är vanligtvis lagliga när de monteras på ett säkert sätt. Allt som ändrar struktur, belysning eller emissioner kan misslyckas med lokala regler. Kontrollera marknadens fordonsregler innan du importerar, särskilt för flygdelar som förlänger karossen.
+Utseende delar är vanligtvis lagliga när de monteras på ett säkert sätt. Allt som ändrar struktur, belysning eller emissioner kan misslyckas med lokala regler. Kontrollera marknadens fordonsregler innan ni importerar, särskilt för flygdelar som förlänger karossen.
 </details>
 
 **8. Varför är kinesiska kolfiberdelar billigare?**
@@ -251,16 +251,16 @@ Lägre råvarukostnad, täta leverantörsnätverk, snabba verktyg och korta ledt
 - [Kolfiber kontra glasfiber i bildelar: visuella och kvalitetsmässiga skillnader](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-vs-fiberglass-auto-parts-differences/) — vilken fiber varje kluster tillverkar.
 - [Bildelar i kolfiber: prepreg, våtuppläggning och torrt kolfiber](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-auto-parts-prepreg-wet-layup-dry-carbon/) — vilken process varje kluster använder.
 - [CNC-bearbetade bildelar: Inköp från Kina](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/cnc-machined-auto-parts-sourcing-china/) – hur man köper specialbearbetade delar.
-- [Inköp av eftermarknadsdelar från Kina: Kvalitetsnivåer och misstag](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/) – nämn betyget innan du köper.
-- [Vad är ett OE-artikelnummer och hur man använder det i China Sourcing](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-part-number-sourcing-auto-parts-china/) – hitta och använd rätt referens.
+- [Inköp av eftermarknadsdelar från Kina: Kvalitetsnivåer och misstag](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/) – nämn betyget innan ni köper.
+- [Vad är ett OE-artikelnummer och hur man använder det i inköp i Kina](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-part-number-sourcing-auto-parts-china/) – hitta och använd rätt referens.
 - [OE-, OEM-, VIN-, original- och eftermarknadsdelar förklaras](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-oem-vin-genuine-aftermarket-parts-difference/) – avkoda etiketterna som köparna blandar ihop.
-- [Hitta tillförlitliga kolfiberkompositfabriker i Kina](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/carbon-fiber-composite-factories-china/) — klassificera kolleverantörer innan du väljer ut dem.
+- [Hitta tillförlitliga kolfiberkompositfabriker i Kina](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/carbon-fiber-composite-factories-china/) — klassificera kolleverantörer innan ni väljer ut dem.
 - [Varför arbeta med en inköpsagent för bildelar i Kina](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) — värde, avgifter och elbilsdelar.
 - [Verifiera leverantörer av bildelar före bulkbeställningar](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) — checklistan för djupgående due diligence.
 - [Bildelsmässor och remisser](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/auto-parts-trade-shows-referrals/) — källverifierade leverantörer i Kina.
 - [Inköp av bildelar på Alibaba & 1688](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/sourcing-auto-parts-alibaba-1688/) — praktiska tips för eftermarknadsköpare.
 - [Kinas kanaler för inköp av bildelar jämfördes](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-sourcing-channels/) — Alibaba, 1688, program och marknader.
-- [Skillnader mellan fabrik, handlare, distributör och grossist](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/) — vilken leverantörstyp som passar din beställning.
+- [Skillnader mellan fabrik, handlare, distributör och grossist](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/) — vilken leverantörstyp som passar er beställning.
 - [Kina bildelar exporterar data och trender 2026](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-export-data-trends/) — siffrorna avkodade för köpare.
 - [Hur man hittar pålitliga leverantörer av bildelar i Kina](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/find-reliable-auto-parts-suppliers/) — hela leverantörsupptäckts- och kontrollprocessen.
 - [Kolfibermarknader kontra specialiserade fabriker](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/carbon-fiber-markets-vs-factories/) — vilken inköpsväg passar.
@@ -286,4 +286,4 @@ Rätt kluster och rätt process gör skillnaden mellan en premiumdel och ett kos
 
 Pepveri hämtar kolfiberdelar över Pearl River Delta, Shandong och Yangtzedeltat. Vi kontrollerar processen, fiberkvaliteten och monteringen, och konsoliderar sedan leveranser för köpare i 80+ länder.
 
-[Prata med vårt team om din nästa beställning av kolfiber](https://pepveri.com/sv/contact/#rfq)
+[Prata med vårt team om er nästa beställning av kolfiber](https://pepveri.com/sv/contact/#rfq)

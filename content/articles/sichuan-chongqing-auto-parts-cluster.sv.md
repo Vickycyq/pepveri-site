@@ -1,7 +1,7 @@
 ---
-title: "Sichuan & Chongqing bildelarkluster: tunga, elbilar och motorkomponenter"
-description: "Inuti Chengdu-Chongqing bildelar klustret. Vad varje stad tillverkar, den lokala inköpshastigheten på 80 %, verklig leveranskedjasdata och hur man köper tunga delar och elbilsdelar där."
-lead: "Inuti Chengdu-Chongqing bildelar klustret. Vad varje stad tillverkar, den lokala inköpshastigheten på 80 %, verklig leveranskedjasdata och hur man köper tunga delar och elbilsdelar där."
+title: "Bildelarkluster i Sichuan och Chongqing"
+description: "Bildelarkluster i Sichuan och Chongqing: motorer, axlar och kommersiella fordon. Lär er vad regionen är stark på."
+lead: "Bildelarkluster i Sichuan och Chongqing: motorer, axlar och kommersiella fordon. Lär er vad regionen är stark på."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Grunderna för att köpa bildelar i Kina"
@@ -11,13 +11,13 @@ date: "2026-12-11"
 draft: false
 faqs:
   - q: "Är Chongqing ett bra ställe att köpa bildelar?"
-    a: "Ja, om du behöver motorer, transmissioner, tunga delar eller EV-komponenter. Chongqing har 19 fordonstillverkare och över 1 200 reglerade reservdelsleverantörer. Klustret registrerade 2,78 miljoner fordon 2025."
+    a: "Ja, om ni behöver motorer, transmissioner, tunga delar eller EV-komponenter. Chongqing har 19 fordonstillverkare och över 1 200 reglerade reservdelsleverantörer. Klustret registrerade 2,78 miljoner fordon 2025."
   - q: "Hur skiljer sig Chengdu-Chongqing bilklustret från kustnav?"
     a: "Den är uppdelad i två provinser. Chongqing bygger fordon och motorer. Sichuan levererar batterier och specialdelar. Regional inköp överstiger 80 %, så en försörjningskedja täcker båda sidor."
   - q: "Var tillverkas elbilsbatterier i detta kluster?"
     a: "Mestadels i Yibin, Sichuan. CATL-anläggningen där nådde en kapacitet på 175,9 GWh 2025. En av tio batterier som tillverkas över hela världen kommer från Yibin. Chengdu och Yibin är också värd för stora batteri- och solid-state-projekt."
   - q: "Vilka bildelar är Sichuan känt för?"
-    a: "Sichuan är starkt inom kraftbatterier, motoraxlar, differentialhus och mjukvara. Neijiang tillverkar motoraxlar, Guang'an tillverkar differentialhus och Mianyang arbetar med transmissionssolenoider."
+    a: "Sichuan är starkt inom kraftbatterier, motoraxlar, differentialhus och mjukvara. Neijiang tillverkar motoraxlar, Guang’an tillverkar differentialhus och Mianyang arbetar med transmissionssolenoider."
   - q: "Kan jag köpa tunga lastbilsdelar i Chongqing?"
     a: "Ja. Chongqing har en stark bas för kommersiella fordon. Qingling exporterar till 35 länder och samarbetar med Isuzu på elbilsmodeller som säljs på 28 marknader. Regionen är också ett nav för batteribyte av elektriska lastbilar."
   - q: "Hur skickar jag bildelar från Kinas inland?"
@@ -28,11 +28,11 @@ faqs:
     a: "Börja med en inköpspartner. Leveranskedjan är spridd över flera städer och många fabriker fokuserar på OEM-volym. En partner kan kombinera delar från flera städer till en försändelse."
 ---
 
-Inköp av bildelar i Sichuan och Chongqing fungerar annorlunda än någon annanstans i Kina. Du besöker inte en stad. Du använder en försörjningskedja som sträcker sig över två provinser. Chongqing bygger fordonen och motorerna. Sichuan bygger batterierna och ett överraskande utbud av precisionsdelar. Tillsammans registrerade de mer än 2,78 miljoner fordon 2025 och ett klustervärde över 800 miljarder CNY. Om du köper tunga delar, motorer eller elbilskomponenter är detta en region du inte kan ignorera. Den här guiden visar hur det passar ihop och hur du köper från det.
+Inköp av bildelar i Sichuan och Chongqing fungerar annorlunda än någon annanstans i Kina. Ni besöker inte en stad. Ni använder en försörjningskedja som sträcker sig över två provinser. Chongqing bygger fordonen och motorerna. Sichuan bygger batterierna och ett överraskande utbud av precisionsdelar. Tillsammans registrerade de mer än 2,78 miljoner fordon 2025 och ett klustervärde över 800 miljarder CNY. Om ni köper tunga delar, motorer eller elbilskomponenter är detta en region ni inte kan ignorera. Den här guiden visar hur det passar ihop och hur ni köper från det.
 
 De flesta inköpsguider stannar vid kusten. De pratar om Guangzhou, Ningbo och Shanghai. Det utelämnar den snabbast växande bilregionen i landet. Chongqing tog tillbaka titeln som Kinas största fordonsproducerande stad 2025. Dess produktion av nya energifordon ökade med 36 % till 1,296 miljoner enheter. Fordonsexporten ökade med 28,7 % till 614 000 enheter. Inlandsklustret kommer inte ikapp. Det är ledande.
 
-Många köpare förknippar fortfarande Sichuan och Chongqing bildelar med gamla lastbilar och grundläggande motorer. Den bilden är inaktuell. Regionen bygger nu några av de mest avancerade fordonen i Kina. Seres och Huawei producerar varumärket Aito här, med ett genomsnittligt transaktionspris runt 400 000 CNY. Changan fick landets första L3 autonoma körplatta. Om du köper Sichuan och Chongqing bildelar idag, har du att göra med en modern leveranskedja, inte en äldre.
+Många köpare förknippar fortfarande Sichuan och Chongqing bildelar med gamla lastbilar och grundläggande motorer. Den bilden är inaktuell. Regionen bygger nu några av de mest avancerade fordonen i Kina. Seres och Huawei producerar varumärket Aito här, med ett genomsnittligt transaktionspris runt 400 000 CNY. Changan fick landets första L3 autonoma körplatta. Om ni köper Sichuan och Chongqing bildelar idag, har ni att göra med en modern leveranskedja, inte en äldre.
 
 ## Ett kluster, två provinser – hur Chengdu-Chongqing faktiskt fungerar
 
@@ -44,15 +44,15 @@ Chongqing är fordons- och ingenjörscentrum. Det har 19 fordonstillverkare och 
 
 Sichuan är energi- och precisionscentrum. Yibin tillverkar batterier. Chengdu tillverkar fordon och mjukvara. Mindre städer tillverkar axlar, hus och solenoider. En lokal fras sammanfattar det. Chongqing bygger bilen. Yibin ger den kraft.
 
-Ett verkligt exempel visar splittringen. Batteriet till ett Seres-fordon kommer från CATLs fabrik i Yibin. Bakaxelaggregatet och bakramen kommer från en leverantör i Sichuans Jian'an. Kabelstammen kommer från Sichuan Fan Hua. Bilen är monterad i Chongqing. Inget av detta går över en provinsgräns i gammal mening. Det är en sammanhängande kedja.
+Ett verkligt exempel visar splittringen. Batteriet till ett Seres-fordon kommer från CATLs fabrik i Yibin. Bakaxelaggregatet och bakramen kommer från en leverantör i Sichuans Jian’an. Kabelstammen kommer från Sichuan Fan Hua. Bilen är monterad i Chongqing. Inget av detta går över en provinsgräns i gammal mening. Det är en sammanhängande kedja.
 
 ### Regeln om 80 % lokal inköp
 
 Här är siffran som betyder något. Chengdu-Chongqing-klustret har över 1 900 reglerade bildelsföretag. Mer än 80 % av komponenterna kommer från regionen. Enbart Chongqing har en lokal inköpsgrad över 45 % över 3 kärnsystem, 12 större sammansättningar och 56 delkategorier.
 
-Changan köper ungefär en tredjedel av sina delar från Sichuan. Den handeln är värd mer än 20 miljarder CNY per år. När du källa här, jagar du inte efter utspridda fabriker. Du går in i en kedja som redan vet hur man samarbetar.
+Changan köper ungefär en tredjedel av sina delar från Sichuan. Den handeln är värd mer än 20 miljarder CNY per år. När ni källa här, jagar ni inte efter utspridda fabriker. Ni går in i en kedja som redan vet hur man samarbetar.
 
-**Vad detta betyder för dig:** en revision kan täcka flera nivåer. Fråga din leverantör vem som tillverkar delkomponenterna. Du kan hitta tre nivåer inom en 50-kilometers radie.
+**Vad detta betyder för er:** en revision kan täcka flera nivåer. Fråga er leverantör vem som tillverkar delkomponenterna. Ni kan hitta tre nivåer inom en 50-kilometers radie.
 
 För den fullständiga nationella bilden, läs vår [översikt över Kinas industrikluster för bildelar](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-industrial-clusters/).
 
@@ -66,7 +66,7 @@ Före EV-boomen byggde denna region motorer och växellådor i stor skala. Qings
 
 Bishan blev den första tillverkningsbasen för bil- och motorcykeldelar i centrala och västra Kina redan 2009. Lokala företag bygger chassisystem, växellådor, transmissioner, motorblock och lampor. Kunskapen inom gjutning och bearbetning försvann inte när elbilar anlände. Det flyttade in i nya delar.
 
-Föreställ dig detta. Du förser en reparationskedja i Mellanöstern med motorkomponenter till äldre kinesiska pickuper. En Chongqing-fabrik tillverkar fortfarande cylinderblocket och växellådshuset. Verktyget finns. Kvalitetsdata finns. Du har inte att göra med en workshop som lär dig en del för första gången.
+Föreställ er detta. Ni förser en reparationskedja i Mellanöstern med motorkomponenter till äldre kinesiska pickuper. En Chongqing-fabrik tillverkar fortfarande cylinderblocket och växellådshuset. Verktyget finns. Kvalitetsdata finns. Ni har inte att göra med en workshop som lär er en del för första gången.
 
 ### Den nya basen: 624 EV-komponentleverantörer
 
@@ -92,7 +92,7 @@ Yibin är hem för CATL:s Sichuan-anläggning. Kapaciteten växte från 8,8 GWh 
 
 Den lokala kedjan går bortom celler. Yibin har projekt inom material, cellproduktion och återvinning. Sju forskningsplattformar för solid-state batterier verkar där. Halvfasta batterier har kommit in i pilotproduktion. En fullständig solid-state pilotlinje planeras.
 
-Varför är detta viktigt för en reservdelsköpare? Batteridelar och elbilskomponenter flyttar till Kinas inland. Om du köper batterimoduler, termiska delar eller elbilsspecifika komponenter hör Yibin till din lista. Fråga om cellbetyg och testrapporter. Batterikvalitet är inget att gissa.
+Varför är detta viktigt för en reservdelsköpare? Batteridelar och elbilskomponenter flyttar till Kinas inland. Om ni köper batterimoduler, termiska delar eller elbilsspecifika komponenter hör Yibin till er lista. Fråga om cellbetyg och testrapporter. Batterikvalitet är inget att gissa.
 
 ### Chengdu och de specialiserade länen
 
@@ -101,32 +101,32 @@ Chengdus ekonomiska utvecklingszon registrerade 902 000 fordon 2025 och 137 milj
 De mindre städerna har skarpa specialiteter:
 
 - **Neijiang:** motoraxlar och rotoraxlar. Ett företag gick från motorvevaxlar till EV-motoraxlar och levererar prover på tre månader.
-- **Guang'an:** differentialhus och säkerhetsbältesband, levereras till Chongqings integratörer innan de når Changan och BYD.
+- **Guang’an:** differentialhus och säkerhetsbältesband, levereras till Chongqings integratörer innan de når Changan och BYD.
 - **Mianyang:** transmissionssolenoider, utvecklade tillsammans med Chongqings Qingshan-industri genom vinter- och sommartester.
 - **Jiangjin:** pressgjutningsformar, höghållfasta fästelement och termiska aluminiumrör.
 
 En köpare av tunga lastbilsdelar kan köpa bromskomponenter i en stad och gjutgods i en annan. En enda partner kan kombinera dem. Det är det praktiska värdet av en tät regional kedja.
 
-[Vår kvalitetsguide förklarar hur du testar en leverantör innan du skalar](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/).
+[Vår kvalitetsguide förklarar hur ni testar en leverantör innan ni skalar](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/).
 
 ## Chengdu vs Chongqing vs Coastal Hubs: En jämförelse
 
-Använd den här tabellen för att avgöra om Sichuan och Chongqing bildelar klustret passar dig.
+Använd den här tabellen för att avgöra om Sichuan och Chongqing bildelar klustret passar er.
 
-| 지역 | 주요강점 | 대표적인 제품 | 현지 소싱 | 최고의 구매자 | 주요 노선 |
+|Område|Huvudstyrka|Typical products|Lokal inköp|Bästa köparen|Huvudväg|
 |---|---|---|---|---|---|
-| 충칭 | 차량, 엔진, 변속기 | 엔진 블록, 기어박스, EV 드라이브, 중량 부품 | 45 %+ | 엔진 및 중장비 구매자 | 철도 바다, 중국-유럽 |
-| 사천어(이빈) | 전원 배터리 | 셀, 모듈, 배터리 부품 | 40 %(배터리 체인) | EV 및 에너지 저장 | 철도와 항구로 가는 도로 |
-| 쓰촨성(청두) | 차량, 소프트웨어, 어셈블리 | 파워트레인, 섀시, 인테리어 | 42 % | EV 유통업체 | 철도 바다 |
-| 쓰촨(현) | 정밀부품 | 모터 샤프트, 차동 장치, 솔레노이드 | 80% 지역의 일부 | 부품 구매자 | 충칭으로 가는 길 |
-| 광동 | 무역과 개조 | 혼합 부품, 카본, 전자 제품 | 더 낮고 트레이더가 많음 | 소규모 구매자, 상인 | 해상운송 |
-| 저장성/뤼안 | 마모 부품, 전체 범위 | 브레이크, 필터, 충격 | 현지에서는 매우 높음 | 도매업자 | 해상운송 |
+|Chongqing|Vehicles, engines, transmissions|Motorblock, växellådor, EV-drift, tunga delar|45%+|Motor och tung-tullavgift köpare|Järnväg-havet, Kina-Europa|
+|Sichuan (Yibin)|Ström batterier|Celler, moduler, batteridelar|40% (batterikedja)|EV och energilagring|Järnväg och väg till hamn|
+|Sichuan (Chengdu)|Vehicles, software, assemblies|Drivlina, chassi, inredning|42%|EV distributörer|Järnväg-hav|
+|Sichuan (counties)|Precisionskomponenter|Motoraxlar, differentialer, solenoider|En del av 80%-regionen|Komponentköpare|Vägen till Chongqing|
+|Guangdong|Trade and modification|Blandade delar, kol, elektronik|Lägre, handlartung|Small buyers, traders|Sea frakt|
+|Zhejiang / Rui’an|Wear parts, full range|Bromsar, filter, stötdämpare|Very high locally|Wholesalers|Sea frakt|
 
 ### När inlandsklustret är vettigt
 
-Välj Sichuan och Chongqing om du köper motorer, transmissioner, tunga delar eller EV-komponenter. Välj kusten om du behöver tusentals blandade SKU:er i små mängder. Inlandsklustret är byggt kring tillverkningsdjup. Kusten är byggd kring handelshastighet.
+Välj Sichuan och Chongqing om ni köper motorer, transmissioner, tunga delar eller EV-komponenter. Välj kusten om ni behöver tusentals blandade SKU:er i små mängder. Inlandsklustret är byggt kring tillverkningsdjup. Kusten är byggd kring handelshastighet.
 
-För en jämförelse av Guangdongs tre nav, se [Guangdong auto parts nav](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangdong-auto-parts-hubs/).
+För en jämförelse av Guangdongs tre nav, se [Guangdong auto delar nav](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangdong-auto-parts-hubs/).
 
 ## Inlandslogistikfrågan och varför det fungerar
 
@@ -136,7 +136,7 @@ Den första invändningen är alltid avstånd. Chongqing ligger långt från hav
 
 I januari 2026 lämnade årets första järnvägs- och sjötåg Chongqings hamn Guoyuan. Den transporterade 108 nya energifordon. Den nådde Nanshas hamn i Guangzhou på 48 timmar och bytte sedan till ett fartyg för Mellanöstern. Rutten kallas rail-sea express. Den kopplar samman inlandsfabriker till sjöfrakt utan långa lastbilstransporter.
 
-För en reservdelsköpare ändrar detta planeringen. En container från Chongqing kan nå en kusthamn på två dagar med järnväg. Lägg till sjöfrakt och du har en fungerande ledtid till Europa eller Amerika.
+För en reservdelsköpare ändrar detta planeringen. En container från Chongqing kan nå en kusthamn på två dagar med järnväg. Lägg till sjöfrakt och ni har en fungerande ledtid till Europa eller Amerika.
 
 ### Kina-Europa järnväg och land-havskorridoren
 
@@ -148,7 +148,7 @@ En exportör berättade för oss att hans gamla rutt krävde en tre dagars bilre
 
 ## Hur man hämtar från Chengdu-Chongqing-klustret
 
-Du behöver en annan spelbok än den du använder på en grossistmarknad.
+Ni behöver en annan spelbok än den ni använder på en grossistmarknad.
 
 ### Steg 1: Kartlägg delen till staden
 
@@ -157,10 +157,10 @@ Skicka inte en offertförfrågan till hela regionen. Matcha delen till platsen.
 - Motorer och transmissioner: Chongqing och Bishan
 - Kraftiga och kommersiella delar: Chongqing, Jiangjin
 - Batterimoduler och celler: Yibin
-- Motoraxlar och differentialhus: Neijiang och Guang'an
+- Motoraxlar och differentialhus: Neijiang och Guang’an
 - Programvara och smarta komponenter: Chengdu
 
-Skicka ditt OE-nummer, ritning och årsvolym till leverantörer i en stad. Jämför gilla med gilla. Fem citat från Chongqing lär dig mer än tjugo från fyra provinser.
+Skicka ert OE-nummer, ritning och årsvolym till leverantörer i en stad. Jämför gilla med gilla. Fem offert från Chongqing lär er mer än tjugo från fyra provinser.
 
 ### Steg 2: Granska leveranskedjan, inte en fabrik
 
@@ -169,7 +169,7 @@ I detta kluster kan en slutmontör vara beroende av flera underleverantörer. Fr
 - Be om en livevideo av workshopen, inte ett inspelat klipp
 - Matcha företagslicensen med bankkontonamnet
 - Begär IATF 16949 och relevanta marknadscertifikat
-- Fråga vem som levererar din dels råvara
+- Fråga vem som levererar er dels råvara
 - Beställ prover från två leverantörer
 
 En europeisk köpare godkände en gång en Chongqings växellådsleverantör efter en videorevision. Proverna gick igenom. Sedan misslyckades en brådskande beställning eftersom en liten värmebehandlingsbutik ändrade sin process. Han hade inte granskat underleverantören. I det här klustret är nivå två lika viktig som nivå ett.
@@ -178,14 +178,14 @@ En europeisk köpare godkände en gång en Chongqings växellådsleverantör eft
 
 ### Steg 3: Planera inlandsfrakt tidigt
 
-Berätta för din speditör ursprungsstaden innan du godkänner Incoterms. Ett fabrikspris från Yibin och ett från Chongqing inkluderar inte samma inlandsben.
+Berätta för er speditör ursprungsstaden innan ni godkänner Incoterms. Ett fabrikspris från Yibin och ett från Chongqing inkluderar inte samma inlandsben.
 
 - Kombinera gods från flera städer på ett järnvägsnav
 - Be om en samlad packlista
 - Jämför järnvägssjö med väg till en kusthamn
 - Lägg till tid för farligt gods pappersarbete på batterier
 
-[Läs vår importprocessguide](https://pepveri.com/sv/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/) innan du gör den första beställningen.
+[Läs vår importprocessguide](https://pepveri.com/sv/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/) innan ni gör den första beställningen.
 
 ## Vem bör källa här, och vem bör inte
 
@@ -193,21 +193,21 @@ Det här är en ärlig lista.
 
 **Källa här om:**
 
-- Du köper motorer, transmissioner eller tunga komponenter
-- Du behöver elbil eller batteridelar med korrekt dokumentation
-- Du vill ha leverantörer med verkligt ingenjörsdjup
-- Du kan arbeta med en partner som granskar underleverantörer
+- Ni köper motorer, transmissioner eller tunga komponenter
+- Ni behöver elbil eller batteridelar med korrekt dokumentation
+- Ni vill ha leverantörer med verkligt ingenjörsdjup
+- Ni kan arbeta med en partner som granskar underleverantörer
 
 **Titta någon annanstans om:**
 
-- Du behöver 50 blandade SKU:er för en liten verkstad
-- Du vill gå på marknader och köpa på plats
-- Du behöver mode- eller modifieringsdelar i små partier
-- Du kan inte stödja en längre planeringscykel
+- Ni behöver 50 blandade SKU:er för en liten verkstad
+- Ni vill gå på marknader och köpa på plats
+- Ni behöver mode- eller modifieringsdelar i små partier
+- Ni kan inte stödja en längre planeringscykel
 
 En liten köpare bad en gång en Chongqing-motorfabrik om 30 enheter. Fabriken debiterade en verktygsavgift. Köparen trodde att han blev överdebiterad. Det var han inte. Anläggningen prissatte en produktionskörning. För 30 enheter var ett marknadsstånd i Guangzhou det rätta svaret.
 
-Sichuan och Chongqing bildelar belönar köpare som planerar. Ta reda på din årliga volym innan du kontaktar en fabrik. Ta med en ritning, inte en beskrivning. Och acceptera att den första offerten är en utgångspunkt, inte ett slutpris. Gör det och denna region kommer att ge dig utbudsdjup som kustmarknaderna inte kan matcha.
+Sichuan och Chongqing bildelar belönar köpare som planerar. Ta reda på er årliga volym innan ni kontaktar en fabrik. Ta med en ritning, inte en beskrivning. Och acceptera att den första offerten är en utgångspunkt, inte ett slutpris. Gör det och denna region kommer att ge er utbudsdjup som kustmarknaderna inte kan matcha.
 
 ## Vanliga frågor
 
@@ -216,7 +216,7 @@ Sichuan och Chongqing bildelar belönar köpare som planerar. Ta reda på din å
 <details>
 <summary>Svar</summary>
 
-Ja, om du behöver motorer, transmissioner, tunga delar eller EV-komponenter. Chongqing har 19 fordonstillverkare och över 1 200 reglerade reservdelsleverantörer. Klustret registrerade 2,78 miljoner fordon 2025.
+Ja, om ni behöver motorer, transmissioner, tunga delar eller EV-komponenter. Chongqing har 19 fordonstillverkare och över 1 200 reglerade reservdelsleverantörer. Klustret registrerade 2,78 miljoner fordon 2025.
 </details>
 
 **2. Hur skiljer sig Chengdu-Chongqing bilklustret från kustnav?**
@@ -240,7 +240,7 @@ Mestadels i Yibin, Sichuan. CATL-anläggningen där nådde en kapacitet på 175,
 <details>
 <summary>Svar</summary>
 
-Sichuan är starkt inom kraftbatterier, motoraxlar, differentialhus och mjukvara. Neijiang tillverkar motoraxlar, Guang'an tillverkar differentialhus och Mianyang arbetar med transmissionssolenoider.
+Sichuan är starkt inom kraftbatterier, motoraxlar, differentialhus och mjukvara. Neijiang tillverkar motoraxlar, Guang’an tillverkar differentialhus och Mianyang arbetar med transmissionssolenoider.
 </details>
 
 **5. Kan jag köpa tunga lastbilsdelar i Chongqing?**
@@ -280,28 +280,28 @@ Börja med en inköpspartner. Leveranskedjan är spridd över flera städer och 
 - [Kolfiber vs glasfiberbilsdelar: visuella och kvalitetsskillnader](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-vs-fiberglass-auto-parts-differences/) — tala om kol från glasfiber.
 - [Bildelar i kolfiber: prepreg, våtuppläggning och torrt kolfiber](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-auto-parts-prepreg-wet-layup-dry-carbon/) — hur de tre kolprocesserna skiljer sig åt.
 - [CNC-bearbetade bildelar: Inköp från Kina](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/cnc-machined-auto-parts-sourcing-china/) – hur man köper specialbearbetade delar.
-- [Inköp av eftermarknadsdelar från Kina: Kvalitetsnivåer och misstag](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/) – nämn betyget innan du köper.
-- [Vad är ett OE-artikelnummer och hur man använder det i China Sourcing](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-part-number-sourcing-auto-parts-china/) – hitta och använd rätt referens.
+- [Inköp av eftermarknadsdelar från Kina: Kvalitetsnivåer och misstag](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/) – nämn betyget innan ni köper.
+- [Vad är ett OE-artikelnummer och hur man använder det i inköp i Kina](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-part-number-sourcing-auto-parts-china/) – hitta och använd rätt referens.
 - [OE-, OEM-, VIN-, original- och eftermarknadsdelar förklaras](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-oem-vin-genuine-aftermarket-parts-difference/) – avkoda etiketterna som köparna blandar ihop.
-- [Hitta tillförlitliga kolfiberkompositfabriker i Kina](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/carbon-fiber-composite-factories-china/) — klassificera kolleverantörer innan du väljer ut dem.
+- [Hitta tillförlitliga kolfiberkompositfabriker i Kina](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/carbon-fiber-composite-factories-china/) — klassificera kolleverantörer innan ni väljer ut dem.
 - [Varför arbeta med en inköpsagent för bildelar i Kina](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) — värde, avgifter och elbilsdelar.
 - [Verifiera leverantörer av bildelar före bulkbeställningar](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) — checklistan för djupgående due diligence.
 - [Bildelsmässor och remisser](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/auto-parts-trade-shows-referrals/) — källverifierade leverantörer i Kina.
 - [Inköp av bildelar på Alibaba & 1688](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/sourcing-auto-parts-alibaba-1688/) — praktiska tips för eftermarknadsköpare.
 - [Kinas kanaler för inköp av bildelar jämfördes](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-sourcing-channels/) — Alibaba, 1688, program och marknader.
-- [Skillnader mellan fabrik, handlare, distributör och grossist](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/) — vilken leverantörstyp som passar din beställning.
+- [Skillnader mellan fabrik, handlare, distributör och grossist](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/) — vilken leverantörstyp som passar er beställning.
 - [Kina bildelar exporterar data och trender 2026](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-export-data-trends/) — siffrorna avkodade för köpare.
 - [Hur man hittar pålitliga leverantörer av bildelar i Kina](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/find-reliable-auto-parts-suppliers/) — hela leverantörsupptäckts- och kontrollprocessen.
 - [Kolfibermarknader kontra specialiserade fabriker](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/carbon-fiber-markets-vs-factories/) — vilken inköpsväg passar.
 - [Kluster av kolfiber och kompositbilar i Kina](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/carbon-fiber-auto-parts-clusters/) — fiber, modifiering och strukturella delar.
 - [OEM vs eftermarknad vs begagnade bildelar](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/oem-aftermarket-used-auto-parts/) — tre kategorier, tre inköpsmetoder.
 - [Vanliga risker att köpa bildelar och hur en agent hjälper](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/) — undvik bedrägerier och dåliga leveranser.
-- [Besök Kinas marknader och fabriker för bildelar](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) – planera din personliga inköpsresa.
-- [Guide för grossistmarknader för bildelar i Kina](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-wholesale-markets-guide/) – välj rätt marknad innan du flyger.
+- [Besök Kinas marknader och fabriker för bildelar](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) – planera er personliga inköpsresa.
+- [Guide för grossistmarknader för bildelar i Kina](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-wholesale-markets-guide/) – välj rätt marknad innan ni flyger.
 
 - [Översikt över Kinas bildelars industrikluster](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-industrial-clusters/) — den fullständiga nationella kartan över inköpshubbar.
 - [Changzhou kroppspaneler och krockdelar nav](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/changzhou-auto-parts-hub/) — OEM-klassade kroppsdelar.
-- [Wenzhou & Rui'an: Zhejiangs kompletta eftermarknadskluster](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) — bromsar, filter och sensorer.
+- [Wenzhou & Rui’an: Zhejiangs kompletta eftermarknadskluster](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) — bromsar, filter och sensorer.
 - [Huv för bildelar i Guangdong: Guangzhou, Foshan och Shenzhen](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangdong-auto-parts-hubs/) — EV, elektronik och modifiering.
 - [Guangzhous grossistmarknader för bildelar: en 3-dagarsrutt](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangzhou-wholesale-auto-parts-markets/) — distrikt för distrikt.
 - [Ningbo och Yuyao verktygsresa](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/ningbo-yuyao-mold-sourcing/) — den tre dagar långa mögelvägen.
@@ -315,12 +315,12 @@ Börja med en inköpspartner. Leveranskedjan är spridd över flera städer och 
 - [Skicka bildelar från Kina](https://pepveri.com/sv/resources/sourcing-considerations/incoterms-landed-cost-payment/shipping-auto-parts-from-china/) — fraktlägen och transittider.
 - [Autodelar HS-koder och importtullar](https://pepveri.com/sv/resources/sourcing-considerations/incoterms-landed-cost-payment/hs-code-carbon-fiber-auto-parts/) — klassificering och tull efter destination.
 - [EV-delar och komponenter från Kina](https://pepveri.com/sv/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/) — kategorier och standarder.
-- [OEM vs eftermarknadsdelar](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-oem-vin-genuine-aftermarket-parts-difference/) — vilken väg som passar ditt företag.
+- [OEM vs eftermarknadsdelar](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-oem-vin-genuine-aftermarket-parts-difference/) — vilken väg som passar ert företag.
 
 ## Arbeta med en Pepveri inköpspartner
 
-Vi kartlägger din del till rätt stad innan vi skickar en enda RFQ.
+Vi kartlägger er del till rätt stad innan vi skickar en enda RFQ.
 
 Pepveri källor över Chengdu-Chongqing-klustret och konsoliderar leveranser för köpare i över 80 länder. Vi granskar fabriker, kontrollerar underleverantörer och hanterar inlandsfrakt.
 
-[Prata med vårt team om din nästa försändelse](https://pepveri.com/sv/contact/#rfq)
+[Prata med vårt team om er nästa försändelse](https://pepveri.com/sv/contact/#rfq)

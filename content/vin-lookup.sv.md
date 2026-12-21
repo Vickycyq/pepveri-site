@@ -1,5 +1,5 @@
 ---
 title: "Hitta bildelar av VIN eller OE-nummer"
 layout: "vin-lookup"
-description: "En manuell monteringsgenomgång för importörer, grossister och reparationsnätverk. Vi läser bevisen du skickar, visar vad som fortfarande är oklart och kommer överens om nästa kontroll innan en massbes"
+description: "Hitta rätt del via VIN eller OE-nummer. Vi kontrollerar referenser, passform och pris innan ni beställer bildelar från Kina."
 ---

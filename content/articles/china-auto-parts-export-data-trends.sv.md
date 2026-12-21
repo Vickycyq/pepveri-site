@@ -1,7 +1,7 @@
 ---
-title: "Kinas bildelar exporterar data och trender: vad köpare bör veta (2026)"
-description: "Exportdata för kinesiska bildelar avkodad för köpare. Tre datadefinitioner förklaras, kategorifördelningar, EV-tillväxt, tariffer och skiftande destinationer – med vad varje trend betyder för inköp."
-lead: "Exportdata för kinesiska bildelar avkodad för köpare. Tre datadefinitioner förklaras, kategorifördelningar, EV-tillväxt, tariffer och skiftande destinationer – med vad varje trend betyder för inköp."
+title: "Kinas export av bildelar: data och trender"
+description: "Kinas export av bildelar i siffror: värde, tillväxt och marknader. Förstå vad siffrorna betyder för er som köper bildelar från Kina."
+lead: "Kinas export av bildelar i siffror: värde, tillväxt och marknader. Förstå vad siffrorna betyder för er som köper bildelar från Kina."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Grunderna för att köpa bildelar i Kina"
@@ -11,9 +11,9 @@ date: "2026-12-11"
 draft: false
 faqs:
   - q: "Hur mycket exporterade Kina i bildelar 2025?"
-    a: "Det beror på definitionen. Bred export av bildelar nådde cirka 95,1 miljarder dollar, en ökning med 2,4 % enligt CAAM-data från tullen. Den smalare siffran för \"traditionella bildelar\" var 95,7 miljarder dollar, en ökning med 2,6%. HS 8708-kategorin kom in på 59,1 miljarder dollar, en ökning med 4,07%. Skillnaden är inte ett statistiskt fel."
+    a: "Det beror på definitionen. Bred export av bildelar nådde cirka 95,1 miljarder dollar, en ökning med 2,4 % enligt CAAM-data från tullen. Den smalare siffran för ”traditionella bildelar” var 95,7 miljarder dollar, en ökning med 2,6%. HS 8708-kategorin kom in på 59,1 miljarder dollar, en ökning med 4,07%. Skillnaden är inte ett statistiskt fel."
   - q: "Varför skiljer sig exportsiffrorna för Kinas bildelar så mycket?"
-    a: "Eftersom källor använder olika gränser. En bred definition omfattar däck, glas och batterier. En smal räknar bara HS 8708 delar. Ingetdera är fel, men de kan inte läggas ihop. Kontrollera alltid vilken definition ett nummer använder innan du jämför det."
+    a: "Eftersom källor använder olika gränser. En bred definition omfattar däck, glas och batterier. En smal räknar bara HS 8708 delar. Ingetdera är fel, men de kan inte läggas ihop. Kontrollera alltid vilken definition ett nummer använder innan ni jämför det."
   - q: "Växar eller saktar exporten av bildelar?"
     a: "Båda, beroende på kategori. Traditionella delar växte 2-4 % 2025, efter tvåsiffrig tillväxt tidigare. 2026 återhämtade sig takten till cirka 8 % under de första åtta månaderna. De långsamma kategorierna är mogna; de snabba är ny energi och smarta komponenter."
   - q: "Vilka bildelar exporterar Kina mest?"
@@ -25,12 +25,12 @@ faqs:
   - q: "Vilka länder köper flest kinesiska bildelar?"
     a: "USA förblev den största enskilda marknaden 2025 med cirka 18 %, följt av Mexiko med 7,6 % och Japan med 7,4 %. Mexiko gick om Japan och Tyskland när kinesiska leverantörer byggde fabriker där för att betjäna Nordamerika."
   - q: "Vad betyder denna information för en köpare som köper från Kina?"
-    a: "Det betyder att leveransbasen är stabil men förändras. Traditionella delar förblir konkurrenskraftiga, medan elbilar och smarta komponenter är där kapaciteten växer snabbast. Kontrollera tullexponeringen för din destination och verifiera om en leverantör exporterar direkt eller från en utomeuropeisk anläggning."
+    a: "Det betyder att leveransbasen är stabil men förändras. Traditionella delar förblir konkurrenskraftiga, medan elbilar och smarta komponenter är där kapaciteten växer snabbast. Kontrollera tullexponeringen för er destination och verifiera om en leverantör exporterar direkt eller från en utomeuropeisk anläggning."
 ---
 
 ---
 
-Exportdata och trender för Kinas bildelar berättar en historia som de flesta rubriker får fel. Summan är stor men växer knappt. Kategorierna inuti den splittras isär. Vissa är platta, andra blomstrar. Tullarna har ritat om kartan över vart varorna går. Om du studerar exportdata för Kinas bildelar är dessa siffror inte trivia. De berättar var priserna är stabila, var kapaciteten förbättras och var din försändelse kan möta en vägg. Den här guiden läser informationen på det sätt som en köpare behöver.
+Exportdata och trender för Kinas bildelar berättar en historia som de flesta rubriker får fel. Summan är stor men växer knappt. Kategorierna inuti den splittras isär. Vissa är platta, andra blomstrar. Tullarna har ritat om kartan över vart varorna går. Om ni studerar exportdata för Kinas bildelar är dessa siffror inte trivia. De berättar var priserna är stabila, var kapaciteten förbättras och var er försändelse kan möta en vägg. Den här guiden läser informationen på det sätt som en köpare behöver.
 
 ## Siffrorna och varför tre källor inte håller med
 
@@ -38,21 +38,21 @@ Börja här, för det är här de flesta artiklar tappar trovärdighet.
 
 ### Tre definitioner, tre totaler
 
-För 2025 kommer du att se tre olika siffror för Kinas export av bildelar:
+För 2025 kommer ni att se tre olika siffror för Kinas export av bildelar:
 
-| 그게 다야 | 타푼2025 | 베른슈타인 | 단・라이냐 |
+|Source|2025 -siffra|Tillväxt|What it counts|
 |---|---|---|---|
-| CAAM/아르판데가(ขม्त) | 95,1잼 | +2,4 % | 자동 차량용 의류 제품, 제품 |
-| 아르판데가리아스 베날 | 95,7 kronor | +2,6 % | Autopeças tradicionais, escopo aduaneiro |
-| HS 8708 (웨스트) | 59,1하리 | +4,07 % | 15 år: 8708 |
+|CAAM / tull (bred)|$95.1  miljarder|+2.4%|Bildelar produkter, bred definition|
+|tull traditionella delar|$95.7  miljarder|+2.6%|Traditional auto parts, tull scope|
+|HS 8708  (smal)|$59.1  miljarder|+4.07%|15  sexsiffriga koder under 8708|
 
 Gapet är inte ett misstag. Det är en gräns. Den breda definitionen omfattar däck, glas och batterier. Den smala HS 8708 omfattningen täcker en definierad uppsättning fordonsdelar och tillbehör. En branschorganisation uppskattar traditionella delar till 95,73 miljarder dollar. En handelskammare som använder HS 8708 rapporterar 59,05 miljarder dollar. Båda är korrekta för vad de mäter.
 
-Föreställ dig detta. En köpare läser att Kina exporterade 95 miljarder dollar i bildelar. Han säger till sitt team att marknaden är enorm. En annan artikel säger 59 miljarder dollar. Hans lag tror att den första siffran var uppblåst. Ingen av dem förstod att de två artiklarna mätte olika saker. Att känna till definitionen är en del av att använda data.
+Föreställ er detta. En köpare läser att Kina exporterade 95 miljarder dollar i bildelar. Han säger till sitt team att marknaden är enorm. En annan artikel säger 59 miljarder dollar. Hans lag tror att den första siffran var uppblåst. Ingen av dem förstod att de två artiklarna mätte olika saker. Att känna till definitionen är en del av att använda data.
 
 ### Vad ska man göra med avvikelsen
 
-Välj en definition och håll dig till den. För en köpare av fysiska delar är HS 8708-siffran ofta den mest relevanta. För en överblick över hela leveranskedjan, använd det breda numret. Lägg dem aldrig ihop. Jämför aldrig en bred siffra från ett år med en smal siffra från ett annat.
+Välj en definition och håll er till den. För en köpare av fysiska delar är HS 8708-siffran ofta den mest relevanta. För en överblick över hela leveranskedjan, använd det breda numret. Lägg dem aldrig ihop. Jämför aldrig en bred siffra från ett år med en smal siffra från ett annat.
 
 Denna vana är viktigare än en artikel. Vår [industriella klusteröversikt](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-industrial-clusters/) använder samma disciplin när den kartlägger var delar tillverkas.
 
@@ -60,7 +60,7 @@ Denna vana är viktigare än en artikel. Vår [industriella klusteröversikt](ht
 
 Årstalet döljer ett säsongsmönster som påverkar köparna. År 2025 var januari den starkaste månaden. Februari sjönk kraftigt på grund av vårfesten, då fabrikerna stänger i veckor. Oktober sjönk också oväntat. Det första kvartalet 2026 var också ojämnt – mars föll med 5,7 % från februari, men kvartalet växte fortfarande med 3,7 % totalt sett.
 
-En köpare planerade en fabriksrevision i slutet av januari och kunde inte förstå varför alla leverantörer inte var tillgängliga. Han hade landat mitt i semestern. En titt på det månatliga exportmönstret skulle ha sagt att han skulle komma i mars istället. Om du planerar en inköpsresa eller en provbeställning, bygg runt kalendern. [besök Kina-guiden](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) täcker timing mer i detalj.
+En köpare planerade en fabriksrevision i slutet av januari och kunde inte förstå varför alla leverantörer inte var tillgängliga. Han hade landat mitt i semestern. En titt på det månatliga exportmönstret skulle ha sagt att han skulle komma i mars istället. Om ni planerar en inköpsresa eller en provbeställning, bygg runt kalendern. [besök Kina-guiden](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) täcker timing mer i detalj.
 
 ## Rubriken: Måttlig tillväxt, inte en högkonjunktur
 
@@ -88,15 +88,15 @@ För en köpare av reservdelar skapar detta en öppning. Samma komponenttillverk
 
 Kategoriuppdelningen är där exportdata för Kinas bildelar blir användbar för inköp.
 
-| 더 많은 것 | 타푼2025 | 콘파르티할/아드노타레 |
+|Kategori|2025  exportvärde|Share / note|
 |---|---|---|
-| โพท์แ์์์ม 몸 (โโตตตต, ไฟ्र्तฟ, ฟar์แwar์ค) | 44,4 드르AS | 46,4% 디테리마 |
-| 판두안 비스니스 | 30,7 dr 아메리칸 스키치 | 펜다파탄 32,0 % |
-| 감사합니다 | 19.2MAR AS | +5,8 % |
-| 케테르브칸情報 | 1,46 miljoner AS | +0,6 % |
-| HS 870829 | 10,0 | 카테고리 페사・우니카 |
-| 렌자콘티(HS 870830) | 8.1 틴다칸・얀・디라크칸 | 베트로이 마조르 |
-| 마 HS 870870) | 7.0하리 | 비스니스 |
+|Nyckeldelar (motorer, bromsar, chassi)|$44.4  miljarder|46.4% av traditionella delar|
+|Tillbehör och beslag|$30.7  miljarder|32.0% av traditionella delar|
+|Tires|$19.2  miljarder|+5.8%|
+|Bilglas|$1.46  miljarder|+0.6%|
+|Kroppsdelar ( HS 870829 )|$10.0  miljarder|Största kategorin för enskilda delar|
+|Bromssystem ( HS 870830 )|$8.1  miljarder|Second largest|
+|Wheel systems (HS 870870)|$7.0  miljarder|Third largest|
 
 Nyckeldelar - ramar och bromssystem i synnerhet - dominerar den högvärdiga delen. Kaross och bromsdelar leder de specifika koderna. Luftkonditioneringsapparater och kompressorer var den snabbast växande traditionella kategorin med cirka 21,5 %.
 
@@ -114,7 +114,7 @@ Ny energi och smarta delar står nu för mer än hälften av Kinas exportvärde 
 
 ### Vad det betyder för köpare
 
-Om du köper traditionella slitdelar, förvänta dig ett stabilt utbud och hård priskonkurrens. Om du köper elbilar eller smarta komponenter, förvänta dig snabba förbättringar och en brantare inlärningskurva. Certifiering och tekniska data är mycket viktigare i den andra gruppen.
+Om ni köper traditionella slitdelar, förvänta er ett stabilt utbud och hård priskonkurrens. Om ni köper elbilar eller smarta komponenter, förvänta er snabba förbättringar och en brantare inlärningskurva. Certifiering och tekniska data är mycket viktigare i den andra gruppen.
 
 En distributör i Polen köpte inredningsdetaljer för en bensinmodell i åratal på enbart pris. När han lade till en EV-modell misslyckades samma tillvägagångssätt. Köparen ville ha termisk data, spänningsklasser och en testrapport. Den gamla leverantören hade ingen. Han var tvungen att kvalificera en ny fabrik som gjorde det. Marknaden hade förändrats snabbare än hans process.
 
@@ -134,7 +134,7 @@ Under de första nio månaderna av 2025 ledde USA fortfarande med cirka 18 % av 
 
 Ryssland gick åt andra hållet. Exporten dit sjönk med cirka 26 % 2025 under geopolitisk press. En marknad stängde när andra öppnade.
 
-För en köpare är den praktiska lektionen enkel. Kontrollera taxebehandlingen av din destination innan du låser ett pris. En del som är konkurrenskraftig in i Europa kan få en helt annan landkostnad i USA. Vår [inköpsriskguide](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/) täcker hur man skyddar en affär när reglerna ändras.
+För en köpare är den praktiska lektionen enkel. Kontrollera taxebehandlingen av er destination innan ni låser ett pris. En del som är konkurrenskraftig in i Europa kan få en helt annan landkostnad i USA. Vår [inköpsriskguide](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/) täcker hur man skyddar en affär när reglerna ändras.
 
 ## Från leverans av delar till byggnadskapacitet
 
@@ -142,16 +142,16 @@ En strukturell förändring sitter under destinationsdata. Kinesiska leverantör
 
 År 2025 översteg kinesiska fordonstillverkares investeringar utomlands för första gången inhemska investeringar. Reservdelsleverantörer följde efter. Fabriker i Mexiko, Thailand och Ungern betjänar nu lokala kunder direkt. Europa importerade cirka 8,2 miljarder euro av bildelar från Kina 2025 och ytterligare 5 miljarder euro under första halvåret 2026, en ökning med 23 % jämfört med föregående år.
 
-Detta ändrar vad "sourcing från Kina" betyder. Företaget kan vara kinesiskt, processen kan vara densamma, men försändelsen kan avgå från Monterrey eller Bangkok. Fråga en leverantör varifrån varorna fysiskt skickas. Det påverkar ledtid, arbetsuppgifter och din dokumentation. [hur man importerar guiden](https://pepveri.com/sv/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/) förklarar pappersarbetet.
+Detta ändrar vad ”inköp från Kina” betyder. Företaget kan vara kinesiskt, processen kan vara densamma, men försändelsen kan avgå från Monterrey eller Bangkok. Fråga en leverantör varifrån varorna fysiskt skickas. Det påverkar ledtid, arbetsuppgifter och er dokumentation. [hur man importerar guiden](https://pepveri.com/sv/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/) förklarar pappersarbetet.
 
 ### Förvandla trenddata till ett inköpsbeslut
 
-Exportdata för Kinas bildelar är bara användbar om den ändrar vad du gör. Så här applicerar du det.
+Exportdata för Kinas bildelar är bara användbar om den ändrar vad ni gör. Så här applicerar ni det.
 
 - **För mogna kategorier** som tillbehör och glas är tillväxten långsam och konkurrensen hård. Räkna med stabila priser och tryck på service, förpackning och MOQ istället för att vänta på ett stort fall.
 - **För växande kategorier** som kroppspaneler och kompressorer ökar kapaciteten. Kvalificera två leverantörer tidigt, eftersom de bästa linjerna fylls upp.
 - **För elbilar och smarta komponenter**, betala för teknisk verifiering. Tillväxten är reell, men det är också variationen i kvalitet mellan fabrikerna.
-- **För tullexponerade destinationer**, modellera den landade kostnaden innan du förhandlar om priset fritt fabrik. En tull på 47,5 % raderar en besparing som såg attraktiv ut på papperet.
+- **För tullexponerade destinationer**, modellera den landade kostnaden innan ni förhandlar om priset fritt fabrik. En tull på 47,5 % raderar en besparing som såg attraktiv ut på papperet.
 
 En köpare av kompressorer använde denna logik för att gå före sina konkurrenter. Han såg en kategoritillväxt på 21,5 %, tecknade en andra leverantör medan priserna fortfarande var rimliga och behöll utbudet när efterfrågan stramades åt. Kinas exporttrender för bildelar belönar köpare som agerar efter riktning, inte bara på dagens offert. För kontrollerna bakom data, se vår [guide för leverantörskontroll](https://pepveri.com/sv/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/).
 
@@ -159,13 +159,13 @@ En köpare av kompressorer använde denna logik för att gå före sina konkurre
 
 Exportkartan stämmer överens med industriklustren.
 
-| 프루빈제이 | Giá trị thể thao (Jahr 2025 pras comme un an) | 아르카 |
+|Provins|Exportvärde (okt till en månad)|Strength|
 |---|---|---|
-| 모리셔스 | 9,9 브란 쥬아노우 | 프네우스, 콘포산 페사드스 |
-| 네. | 8,7하리 | Peças de desgaste、temi、điên tử |
-| 비스니스 | 6.33메니트 | Schmerzen im Auto, 프레츄온스시덴 |
+|Shandong|RMB 9.9  miljarder|Tires, heavy components|
+|Zhejiang|RMB 8.7  miljarder|Wear parts, formar, elektronik|
+|Jiangsu|RMB 6.33  miljarder|Kroppspaneler, precisionsdelar|
 
-Dessa tre stod för cirka 49,5 % av den nationella exporten av delar under den månaden. Enbart Yangtze River Delta överstiger regelbundet 40 %. Det är därför klusterkunskap är viktigt. Om du vet vilken provins som gör din del vet du var du ska börja leta. [Wenzhou och Rui'an-guiden](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) och [Guangdong-navguiden](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangdong-auto-parts-hubs/) kartlägger två av de största regionerna.
+Dessa tre stod för cirka 49,5 % av den nationella exporten av delar under den månaden. Enbart Yangtze River Delta överstiger regelbundet 40 %. Det är därför klusterkunskap är viktigt. Om ni vet vilken provins som gör er del vet ni var ni ska börja leta. [Wenzhou och Rui’an-guiden](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) och [Guangdong-navguiden](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangdong-auto-parts-hubs/) kartlägger två av de största regionerna.
 
 ## Vanliga frågor
 
@@ -174,7 +174,7 @@ Dessa tre stod för cirka 49,5 % av den nationella exporten av delar under den m
 <details>
 <summary>Svar</summary>
 
-Det beror på definitionen. Den breda exporten av bildelar nådde cirka 95,1 miljarder dollar, en ökning med 2,4 % enligt CAAM-data från tullen. Den smalare siffran för "traditionella bildelar" var 95,7 miljarder dollar, en ökning med 2,6%. HS 8708-kategorin kom in på 59,1 miljarder dollar, en ökning med 4,07%. Gapet är statistisk omfattning, inte ett fel.
+Det beror på definitionen. Bred export av bildelar nådde cirka 95,1 miljarder dollar, en ökning med 2,4 % enligt CAAM-data från tullen. Den smalare siffran för ”traditionella bildelar” var 95,7 miljarder dollar, en ökning med 2,6%. HS 8708-kategorin kom in på 59,1 miljarder dollar, en ökning med 4,07%. Skillnaden är inte ett statistiskt fel.
 </details>
 
 **2. Varför skiljer sig exportsiffrorna för Kinas bildelar så mycket?**
@@ -182,7 +182,7 @@ Det beror på definitionen. Den breda exporten av bildelar nådde cirka 95,1 mil
 <details>
 <summary>Svar</summary>
 
-Eftersom källor använder olika gränser. En bred definition omfattar däck, glas och batterier. En smal räknar bara HS 8708 delar. Ingetdera är fel, men de kan inte läggas ihop. Kontrollera alltid vilken definition ett tal använder innan du jämför det.
+Eftersom källor använder olika gränser. En bred definition omfattar däck, glas och batterier. En smal räknar bara HS 8708 delar. Ingetdera är fel, men de kan inte läggas ihop. Kontrollera alltid vilken definition ett nummer använder innan ni jämför det.
 </details>
 
 **3. Växar eller saktar exporten av bildelar?**
@@ -190,7 +190,7 @@ Eftersom källor använder olika gränser. En bred definition omfattar däck, gl
 <details>
 <summary>Svar</summary>
 
-Båda, beroende på kategori. Traditionella delar växte 2-4% 2025, efter tvåsiffrig tillväxt tidigare. 2026 återhämtade sig takten till cirka 8 % under de första åtta månaderna. De långsamma kategorierna är mogna; de snabba är ny energi och smarta komponenter.
+Båda, beroende på kategori. Traditionella delar växte 2-4 % 2025, efter tvåsiffrig tillväxt tidigare. 2026 återhämtade sig takten till cirka 8 % under de första åtta månaderna. De långsamma kategorierna är mogna; de snabba är ny energi och smarta komponenter.
 </details>
 
 **4. Vilka bildelar exporterar Kina mest?**
@@ -198,7 +198,7 @@ Båda, beroende på kategori. Traditionella delar växte 2-4% 2025, efter tvåsi
 <details>
 <summary>Svar</summary>
 
-Kroppsdelar ledde till cirka 10 miljarder dollar 2025, följt av bromssystem på 8,1 miljarder dollar och hjulsystem på 7 miljarder dollar. Däck var en stor kategori med 19,2 miljarder dollar. Nyckeldelar utgjorde 46,4 % av exporten av traditionella delar.
+Krossdelar ledde till cirka 10 miljarder USD 2025, följt av bromssystem till 8,1 miljarder USD och hjulsystem till 7 miljarder USD. Däck var en stor kategori med 19,2 miljarder USD. Nyckeldelar utgjorde 46,4 % av exporten av traditionella delar.
 </details>
 
 **5. Hur förändrar elbilskomponenter Kinas exportmix?**
@@ -214,7 +214,7 @@ Nya energifordonsdelar växte med cirka 58,6 % och smarta komponenter 72,4 % 202
 <details>
 <summary>Svar</summary>
 
-USA höjde tullarna på bildelar till cirka 25 %, vilket höjde den effektiva räntan för vissa kategorier till 47,5 %. Kinas andel av USA:s import av bildelar sjönk från cirka 20 % till 7,4 %. Exporten kollapsade inte; de skiftade mot Mexiko, Sydostasien och Mellanöstern.
+USA höjde tullarna på bildelar till cirka 25 %, vilket höjde den effektiva räntan för vissa kategorier till 47,5%. Kinas andel av importen av bildelar från USA sjönk från cirka 20 % till 7,4%. Exporten kollapsade inte, den skiftade mot Mexiko, Sydostasien och Mellanöstern.
 </details>
 
 **7. Vilka länder köper flest kinesiska bildelar?**
@@ -222,7 +222,7 @@ USA höjde tullarna på bildelar till cirka 25 %, vilket höjde den effektiva r�
 <details>
 <summary>Svar</summary>
 
-USA förblev den största enskilda marknaden 2025 med cirka 18 %, följt av Mexiko med 7,6 % och Japan med 7,4 %. Mexiko gick om Japan och Tyskland när kinesiska leverantörer byggde anläggningar där för att tjäna Nordamerika.
+USA förblev den största enskilda marknaden 2025 med cirka 18 %, följt av Mexiko med 7,6 % och Japan med 7,4 %. Mexiko gick om Japan och Tyskland när kinesiska leverantörer byggde fabriker där för att betjäna Nordamerika.
 </details>
 
 **8. Vad betyder denna information för en köpare som köper från Kina?**
@@ -230,7 +230,7 @@ USA förblev den största enskilda marknaden 2025 med cirka 18 %, följt av Mexi
 <details>
 <summary>Svar</summary>
 
-Det betyder att försörjningsbasen är stabil men förändras. Traditionella delar förblir konkurrenskraftiga, medan EV och smarta komponenter är där kapaciteten växer snabbast. Kontrollera tullexponeringen för din destination och verifiera om en leverantör exporterar direkt eller från en utomeuropeisk anläggning.
+Det betyder att leveransbasen är stabil men förändras. Traditionella delar förblir konkurrenskraftiga, medan elbilar och smarta komponenter är där kapaciteten växer snabbast. Kontrollera tullexponeringen för er destination och verifiera om en leverantör exporterar direkt eller från en utomeuropeisk anläggning.
 </details>
 
 ## Relaterade resurser
@@ -244,22 +244,22 @@ Det betyder att försörjningsbasen är stabil men förändras. Traditionella de
 - [Bildelar Produktutveckling och anpassning från Kina: Fullständigt arbetsflöde](https://pepveri.com/sv/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/) — hela utvecklingsarbetsflödet.
 - [Spårbarhet av kolfibermaterial: från fiberparti till färdig del](https://pepveri.com/sv/resources/sourcing-considerations/supplier-verification-factory-audit/carbon-fiber-material-traceability/) — verifiera materialkedjan.
 - [Rankning och hantering av leverantörer av bildelar efter revision: AVL-strategi](https://pepveri.com/sv/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/) — rangordna och hantera leverantörer efter revision.
-- [Auto Part Factory Capacity Audit: Kan din leverantör leverera din volym?](https://pepveri.com/sv/resources/sourcing-considerations/supplier-verification-factory-audit/factory-capacity-audit-auto-parts/) — verifiera att de kan leverera din volym.
-- [Virtuell fabriksrevision för bildelar: Vad du ska kontrollera utan att besöka Kina](https://pepveri.com/sv/resources/sourcing-considerations/supplier-verification-factory-audit/virtual-factory-audit-auto-parts/) — verifiera leverantören utan att flyga.
+- [Auto Part Fabrik Capacity Audit: Kan er leverantör leverera er volym?](https://pepveri.com/sv/resources/sourcing-considerations/supplier-verification-factory-audit/factory-capacity-audit-auto-parts/) — verifiera att de kan leverera er volym.
+- [Virtuell fabriksrevision för bildelar: Vad ni ska kontrollera utan att besöka Kina](https://pepveri.com/sv/resources/sourcing-considerations/supplier-verification-factory-audit/virtual-factory-audit-auto-parts/) — verifiera leverantören utan att flyga.
 - [Smidda kontra gjutna fälgar: skillnader och inköp från Kina](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/forged-vs-cast-wheels-sourcing-china/) — utvärdera hjulkonstruktionen.
 - [Kolfiber vs glasfiberbilsdelar: visuella och kvalitetsskillnader](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-vs-fiberglass-auto-parts-differences/) — tala om kol från glasfiber.
 - [Bildelar i kolfiber: Prepreg, Wet Layup & Dry Carbon](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-auto-parts-prepreg-wet-layup-dry-carbon/) — hur de tre kolprocesserna skiljer sig åt.
 - [CNC-bearbetade bildelar: Inköp från Kina](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/cnc-machined-auto-parts-sourcing-china/) – hur man köper specialbearbetade delar.
 - [Inköp av eftermarknadsdelar från Kina: Kvalitetsnivåer och misstag](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/) — kvalitetsblandning på exportmarknaden.
-- [Vad är ett OE-artikelnummer och hur man använder det i China Sourcing](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-part-number-sourcing-auto-parts-china/) – hitta och använd rätt referens.
+- [Vad är ett OE-artikelnummer och hur man använder det i inköp i Kina](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-part-number-sourcing-auto-parts-china/) – hitta och använd rätt referens.
 - [OE-, OEM-, VIN-, original- och eftermarknadsdelar förklaras](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-oem-vin-genuine-aftermarket-parts-difference/) – avkoda etiketterna som köparna blandar ihop.
-- [Hitta tillförlitliga kolfiberkompositfabriker i Kina](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/carbon-fiber-composite-factories-china/) — klassificera kolleverantörer innan du väljer ut dem.
+- [Hitta tillförlitliga kolfiberkompositfabriker i Kina](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/carbon-fiber-composite-factories-china/) — klassificera kolleverantörer innan ni väljer ut dem.
 - [Varför arbeta med en inköpsagent för bildelar i Kina](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) — värde, avgifter och elbilsdelar.
 - [Verifiera leverantörer av bildelar före bulkbeställningar](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) — checklistan för djupgående due diligence.
 - [Bildelsmässor och remisser](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/auto-parts-trade-shows-referrals/) — källverifierade leverantörer i Kina.
 - [Inköp av bildelar på Alibaba & 1688](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/sourcing-auto-parts-alibaba-1688/) — praktiska tips för eftermarknadsköpare.
 - [Kinas kanaler för inköp av bildelar jämfördes](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-sourcing-channels/) — Alibaba, 1688, program och marknader.
-- [Skillnader mellan fabrik, handlare, distributör och grossist](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/) — vilken leverantörstyp som passar din beställning.
+- [Skillnader mellan fabrik, handlare, distributör och grossist](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/) — vilken leverantörstyp som passar er beställning.
 
 - [Kinas guide för leveranskedjan för bildelar](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/) — från material till export.
 - [Översikt över Kinas bildelars industrikluster](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-industrial-clusters/) — den nationella kartan.
@@ -272,12 +272,12 @@ Det betyder att försörjningsbasen är stabil men förändras. Traditionella de
 - [Hur man importerar bildelar från Kina](https://pepveri.com/sv/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/) — hela processen.
 - [Skicka bildelar från Kina](https://pepveri.com/sv/resources/sourcing-considerations/incoterms-landed-cost-payment/shipping-auto-parts-from-china/) — fraktalternativ.
 - [Certifieringar för bildelar: IATF 16949, DOT, E-Mark](https://pepveri.com/sv/resources/sourcing-considerations/supplier-verification-factory-audit/auto-parts-compliance-certifications/) — certifikat per marknad.
-- [Wenzhou & Rui'an eftermarknadskluster](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) — slitdelar i skala.
+- [Wenzhou & Rui’an eftermarknadskluster](https://pepveri.com/sv/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) — slitdelar i skala.
 
 ## Arbeta med en Pepveri inköpspartner
 
-Uppgifterna pekar på var möjligheten finns. En bra partner tar dig dit.
+Uppgifterna pekar på var möjligheten finns. En bra partner tar er dit.
 
-Pepveri köper in bildelar över Kinas exportnav och övervakar reglerna som formar kostnaderna för land. Vi verifierar leverantörer, planerar leveranser till din destination och konsoliderar last för köpare i 80+ länder.
+Pepveri köper in bildelar över Kinas exportnav och övervakar reglerna som formar kostnaderna för land. Vi verifierar leverantörer, planerar leveranser till er destination och konsoliderar last för köpare i 80+ länder.
 
-[Prata med vårt team om din nästa inköpsplan](https://pepveri.com/sv/contact/#rfq)
+[Prata med vårt team om er nästa inköpsplan](https://pepveri.com/sv/contact/#rfq)
