@@ -168,7 +168,10 @@ summaryLength = 30
   languageName = "Қазақша"
   languageCode = "kk-KZ"
   weight = 19
-  title = "Pepveri Автобөлшектер | Қытайдан B2B жеткізуші"
+  title = "Pepveri | Қытай автобөлшектерін жеткізуші"
+
+[languages.kk.params]
+  description = "Pepveri — Қытай автобөлшектерін жеткізуші: автобөлшектер көтерме Қытайдан, OE сәйкестігі, сапа тексеруі және біріктірілген жөнелту. Импорттаушылар мен дистрибьюторларға."
 
 [languages.uz]
   languageName = "Oʻzbekcha"
