@@ -25,10 +25,7 @@
 {{/* ---------- 1. WHO WE ARE ---------- */}}
 <section class="section">
   <div class="container">
-    <div class="split">
-      <div class="split-media reveal">
-        <img src="{{ "images/about-warehouse.jpg" | relURL }}" alt="{{ T "ab.imgAlt" }}" width="1920" height="1440">
-      </div>
+    <div class="split split--single">
       <div class="reveal">
         <span class="eyebrow">{{ T "ab.whoEyebrow" }}</span>
         <h2>{{ T "ab.whoTitle" | replaceRE `\*\*(.+?)\*\*` `<em class="hl">$1</em>` | safeHTML }}</h2>
