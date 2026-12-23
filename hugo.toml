@@ -116,6 +116,9 @@ summaryLength = 30
   weight = 10
   title = "Pepveri อะไหล่รถยนต์ | ซัพพลายเออร์ B2B จากจีน"
 
+[languages.th.params]
+  description = "Pepveri ซัพพลายเออร์อะไหล่รถยนต์จากจีน ขายส่งอะไหล่รถยนต์ ตรวจสอบหมายเลข OE และความเข้ากันได้ รวมคำสั่งผสมและจัดส่งถึงไทยสำหรับผู้นำเข้าและผู้จัดจำหน่าย"
+
 [languages.vi]
   languageName = "Tiếng Việt"
   languageCode = "vi-VN"
