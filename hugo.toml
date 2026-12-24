@@ -125,6 +125,9 @@ summaryLength = 30
   weight = 11
   title = "Pepveri Phụ tùng ô tô | Nhà cung cấp B2B từ Trung Quốc"
 
+[languages.vi.params]
+  description = "Pepveri là nhà cung cấp phụ tùng ô tô từ Trung Quốc dành cho nhà nhập khẩu và nhà bán sỉ: tìm nguồn, đối chiếu mã OE, kiểm định và xuất khẩu phụ tùng ô tô Trung Quốc."
+
 [languages.id]
   languageName = "Bahasa Indonesia"
   languageCode = "id-ID"

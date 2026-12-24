@@ -1,7 +1,7 @@
 ---
-title: "Rủi ro thường gặp khi tìm nguồn cung ứng phụ tùng ô tô từ thị trường Trung Quốc và cách đại lý tìm nguồn cung ứng trợ giúp"
-description: "Những rủi ro thực sự của việc tìm nguồn cung ứng phụ tùng ô tô từ Trung Quốc - nhà cung cấp giả, chất lượng mồi nhử, gian lận thanh toán và phụ tùng giả - và cách đại lý tìm nguồn cung ứng giảm thiểu từng rủi ro."
-lead: "Những rủi ro thực sự của việc tìm nguồn cung ứng phụ tùng ô tô từ Trung Quốc - nhà cung cấp giả, chất lượng mồi nhử, gian lận thanh toán và phụ tùng giả - và cách đại lý tìm nguồn cung ứng giảm thiểu từng rủi ro."
+title: "Rủi ro nhập khẩu phụ tùng từ Trung Quốc"
+description: "Rủi ro nhập khẩu phụ tùng từ Trung Quốc: nhà cung cấp giả, mồi nhử chất lượng và gian lận thanh toán; cách đại lý tìm nguồn giảm thiểu từng rủi ro."
+lead: "Rủi ro nhập khẩu phụ tùng từ Trung Quốc: nhà cung cấp giả, mồi nhử chất lượng và gian lận thanh toán; cách đại lý tìm nguồn giảm thiểu từng rủi ro."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Khái niệm cơ bản về tìm nguồn cung ứng phụ tùng ô tô Trung Quốc"
@@ -13,22 +13,22 @@ faqs:
   - q: "Rủi ro lớn nhất khi tìm nguồn cung ứng phụ tùng ô tô từ Trung Quốc là gì?"
     a: "Rủi ro chính là nhà cung cấp giả mạo, chất lượng mồi nhử, gian lận thanh toán, lắp đặt sai và các bộ phận giả mạo hoặc không được chứng nhận. Dữ liệu trong ngành cho thấy 3-5% nhà cung cấp được liệt kê là lừa đảo, tăng lên 8-12% trong số các nhà cung cấp đăng ký dưới hai năm."
   - q: "Làm cách nào để biết nhà cung cấp phụ tùng ô tô có hợp pháp hay không?"
-    a: "Kiểm tra giấy phép kinh doanh trên gsxt.gov.cn, xác minh chứng chỉ IATF 16949 với cơ quan cấp và yêu cầu tham quan nhà máy trực tiếp. Đại lý tìm nguồn cung ứng có thể thực hiện các bước kiểm tra này tại địa phương trước khi bạn gửi tiền đặt cọc."
+    a: "Kiểm tra giấy phép kinh doanh trên gsxt.gov.cn, xác minh chứng chỉ IATF 16949 với cơ quan cấp và yêu cầu tham quan nhà máy trực tiếp. Đại lý tìm nguồn cung ứng có thể thực hiện các bước kiểm tra này tại địa phương trước khi Quý khách gửi tiền đặt cọc."
   - q: "Một đại lý tìm nguồn cung ứng Trung Quốc tính phí bao nhiêu?"
     a: "Hầu hết các đại lý đều tính phí hoa hồng 5-10% trên giá trị đơn hàng, với tỷ lệ giảm xuống 3-5% đối với các đơn hàng lặp lại lớn. Phí dự án cố định khoảng 300-2.500 USD. Việc kiểm tra thường được tính phí riêng ở mức 150-400 USD mỗi lần khám."
   - q: "Đại lý tìm nguồn cung ứng có ngăn chặn được lừa đảo không?"
-    a: "Một đại lý tốt sẽ giảm thiểu rủi ro bằng cách xác minh nhà cung cấp, kiểm tra chi tiết ngân hàng và kiểm tra hàng hóa trước khi vận chuyển. Nhưng các đại lý có rủi ro riêng của họ. Tránh bất kỳ ai đưa ra \"hoa hồng 0%\", thường được thu hồi thông qua việc tăng giá ẩn hoặc lại quả của nhà cung cấp."
+    a: "Một đại lý tốt sẽ giảm thiểu rủi ro bằng cách xác minh nhà cung cấp, kiểm tra chi tiết ngân hàng và kiểm tra hàng hóa trước khi vận chuyển. Nhưng các đại lý có rủi ro riêng của họ. Tránh bất kỳ ai đưa ra “hoa hồng 0%”, thường được thu hồi thông qua việc tăng giá ẩn hoặc lại quả của nhà cung cấp."
   - q: "Mồi và chuyển đổi trong tìm nguồn cung ứng là gì?"
     a: "Nhà cung cấp gửi mẫu hoàn hảo, sau đó thay thế vật liệu rẻ hơn trong sản xuất số lượng lớn. Ngăn chặn điều đó bằng tiêu chuẩn mẫu đã ký, kiểm tra nội tuyến ở mức 50% và 75% sản lượng và kiểm tra trước khi giao hàng so với mẫu ban đầu."
   - q: "Thanh toán qua Alibaba Trade Assurance có an toàn hơn không?"
     a: "Trade Assurance giữ tiền cho đến khi giao hàng và giải quyết các tranh chấp về chất lượng và không giao hàng đối với các đơn đặt hàng được bảo hiểm. Nó không phải là bảo vệ gian lận đầy đủ. Đối với các đơn đặt hàng trực tiếp tại nhà máy, hãy sử dụng đại lý đã được xác minh, thanh toán cho pháp nhân có tên trong hợp đồng và xác nhận thay đổi ngân hàng qua điện thoại."
   - q: "Chất nhúng kép là gì?"
-    a: "Một đại lý tính phí dịch vụ cho bạn và bí mật nhận lại 5-15% từ nhà máy. Điều này làm tăng đơn giá của bạn và làm hỏng việc lựa chọn nhà cung cấp. Yêu cầu có điều khoản không lại quả bằng văn bản và quyền xem hóa đơn gốc của nhà máy."
+    a: "Một đại lý tính phí dịch vụ cho Quý khách và bí mật nhận lại 5-15% từ nhà máy. Điều này làm tăng đơn giá của Quý khách và làm hỏng việc lựa chọn nhà cung cấp. Yêu cầu có điều khoản không lại quả bằng văn bản và quyền xem hóa đơn gốc của nhà máy."
   - q: "Tôi có thể tìm nguồn hàng an toàn mà không cần đại lý không?"
-    a: "Có, nếu bạn có kỹ năng tiếng Trung, kinh nghiệm QA và thời gian kiểm tra nhà cung cấp. Hầu hết người mua lần đầu và người mua cỡ trung đều sử dụng đại lý vì một lô hàng bị ngăn chặn có thể phải trả phí nhiều năm."
+    a: "Có, nếu Quý khách có kỹ năng tiếng Trung, kinh nghiệm QA và thời gian kiểm tra nhà cung cấp. Hầu hết người mua lần đầu và người mua cỡ trung đều sử dụng đại lý vì một lô hàng bị ngăn chặn có thể phải trả phí nhiều năm."
 ---
 
-Tìm nguồn cung ứng phụ tùng ô tô từ Trung Quốc có thể cắt giảm chi phí của bạn xuống một phần ba. Nó cũng có thể khiến bạn mất một thùng phế liệu và mất một khách hàng. Khoảng cách giữa hai kết quả đó là quản lý rủi ro. Hướng dẫn này đề cập đến những rủi ro khi tìm nguồn cung ứng phụ tùng ô tô từ thị trường Trung Quốc - bằng những con số thực - và chỉ ra chính xác cách một đại lý tìm nguồn cung ứng giảm thiểu từng rủi ro. Nó cũng bao gồm những rủi ro mà tác nhân tạo ra, bởi vì một tác nhân xấu còn tệ hơn là không có tác nhân.
+Tìm nguồn cung ứng phụ tùng ô tô từ Trung Quốc có thể cắt giảm chi phí của Quý khách xuống một phần ba. Nó cũng có thể khiến Quý khách mất một thùng phế liệu và mất một khách hàng. Khoảng cách giữa hai kết quả đó là quản lý rủi ro. Hướng dẫn này đề cập đến những rủi ro khi tìm nguồn cung ứng phụ tùng ô tô từ thị trường Trung Quốc - bằng những con số thực - và chỉ ra chính xác cách một đại lý tìm nguồn cung ứng giảm thiểu từng rủi ro. Nó cũng bao gồm những rủi ro mà tác nhân tạo ra, bởi vì một tác nhân xấu còn tệ hơn là không có tác nhân.
 
 ## Những con số đằng sau những rủi ro
 
@@ -60,30 +60,30 @@ Công ty ma có website, gian hàng và giấy phép kinh doanh nhưng không c�
 
 Một người mua đã đặt mua 500 rôto phanh từ một "nhà sản xuất". Khi anh ấy yêu cầu được xem xưởng đúc, nhà cung cấp đã đưa ra một cuốn album ảnh. Video hướng dẫn trực tiếp đã bị từ chối. Anh bước đi. Người mua thứ hai đã trả tiền đặt cọc và sau đó được biết hàng hóa đến từ ba xưởng khác nhau không có tiêu chuẩn chất lượng chung.
 
-### Cách đại lý xác minh trước khi bạn thanh toán
+### Cách đại lý xác minh trước khi Quý khách thanh toán
 
 Một đại lý cục bộ kiểm tra những gì màn hình không thể hiển thị:
 
 - Giấy phép kinh doanh trên **gsxt.gov.cn**, hệ thống tín dụng quốc gia. Xác nhận tình trạng, phạm vi và hồ sơ hàng năm.
 - Chứng chỉ **IATF 16949** hoặc ISO 9001 trên trang web của cơ quan cấp. Một giấy chứng nhận mượn phải mất vài phút để nắm bắt.
 - Người thụ hưởng ngân hàng. Nó phải phù hợp với pháp nhân trên hợp đồng.
-- Một video trực tiếp, chưa chỉnh sửa về khu vực bán hàng với lộ trình bạn chọn.
+- Một video trực tiếp, chưa chỉnh sửa về khu vực bán hàng với lộ trình Quý khách chọn.
 
 Kiểm tra pháp lý là rẻ. Chi 1–2% giá trị đơn hàng cho việc thẩm định là một quy tắc chung. Với đơn hàng trị giá 50.000 USD, tức là từ 500 USD đến 1.000 USD. [Hướng dẫn kiểm tra nhà cung cấp](https://pepveri.com/vi/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/) của chúng tôi liệt kê các tài liệu cần yêu cầu.
 
 ## Rủi ro 2 - Chất lượng mồi và chuyển đổi
 
-Rủi ro thứ hai xuất hiện sau khi bạn phê duyệt mẫu.
+Rủi ro thứ hai xuất hiện sau khi Quý khách phê duyệt mẫu.
 
 ### Mẫu nằm đó
 
-Mồi và chuyển đổi rất đơn giản. Nhà cung cấp gửi mẫu hoàn hảo, thường được chọn thủ công. Bạn chấp nhận nó và đặt hàng số lượng lớn. Trong quá trình sản xuất, vật liệu rẻ hơn sẽ được đưa vào. Độ hoàn thiện sẽ khác nhau. Các thành phần bị thiếu. Về mặt kỹ thuật, hàng hóa “khớp thông số kỹ thuật” trên giấy tờ, vì thông số kỹ thuật rất mơ hồ.
+Mồi và chuyển đổi rất đơn giản. Nhà cung cấp gửi mẫu hoàn hảo, thường được chọn thủ công. Quý khách chấp nhận nó và đặt hàng số lượng lớn. Trong quá trình sản xuất, vật liệu rẻ hơn sẽ được đưa vào. Độ hoàn thiện sẽ khác nhau. Các thành phần bị thiếu. Về mặt kỹ thuật, hàng hóa “khớp thông số kỹ thuật” trên giấy tờ, vì thông số kỹ thuật rất mơ hồ.
 
 Một nhà nhập khẩu Hoa Kỳ đã đặt hàng 1.000 bộ phận với giá 8 USD mỗi bộ. Các mẫu đều hoàn hảo. Số lượng lớn đến với nhựa kém hơn bị nứt. Anh ta đã mất 280.000 đô la tiền trả lại và hoàn lại tiền. Một người mua khác nhận thấy trình điều khiển loa rẻ hơn 0,30 USD so với quy định và pin 1.800mAh thay vì 2.500mAh. Séc của bên thứ ba đã phát hiện được nó trước khi giao hàng và anh ấy đã thương lượng giảm giá 45% cho các đơn vị được chấp nhận.
 
 ### Kiểm tra ở mức 50% và 75%
 
-Bạn dừng việc mồi và chuyển đổi trong quá trình sản xuất chứ không phải ở cảng.
+Quý khách dừng việc mồi và chuyển đổi trong quá trình sản xuất chứ không phải ở cảng.
 
 - Ký một tiêu chuẩn mẫu **** kèm theo ngày tháng. Nêu rõ rằng mẫu được phê duyệt xác định chất lượng số lượng lớn.
 - Chỉ định tài liệu bằng văn bản, xuống lớp. "Nhựa" không phải là một thông số kỹ thuật. "PC+ABS, cấp X" là.
@@ -94,7 +94,7 @@ Một đặc vụ trên mặt đất thực hiện việc kiểm tra này thư�
 
 ## Rủi ro 3 — Gian lận thanh toán và chuyển hướng tài khoản
 
-Rủi ro thứ ba tấn công vào tài khoản ngân hàng của bạn chứ không phải kho hàng của bạn.
+Rủi ro thứ ba tấn công vào tài khoản ngân hàng của Quý khách chứ không phải kho hàng của Quý khách.
 
 ### Vụ cướp email
 
@@ -107,7 +107,7 @@ Một nhà nhập khẩu Canada đã làm việc với một nhà máy ở Ninh 
 Quy tắc rất đơn giản và nhàm chán. Hãy theo dõi nó mọi lúc:
 
 - Chỉ thanh toán cho pháp nhân có tên trong hợp đồng. Không bao giờ là tài khoản cá nhân.
-- Xác nhận bất kỳ thay đổi ngân hàng nào bằng cách gọi điện thoại ** đến số bạn đã có**, không phải số điện thoại trong email.
+- Xác nhận bất kỳ thay đổi ngân hàng nào bằng cách gọi điện thoại ** đến số Quý khách đã có**, không phải số điện thoại trong email.
 - Sử dụng phê duyệt kênh đôi: email cộng với cuộc gọi thoại cho mọi hướng dẫn thanh toán.
 - Đối với đơn hàng đầu tiên, hãy sử dụng ký quỹ hoặc bảo vệ nền tảng. Trade Assurance giữ tiền cho đến khi giao hàng và giải quyết các tranh chấp về chất lượng và không giao hàng đối với các đơn đặt hàng được bảo hiểm.
 
@@ -117,25 +117,25 @@ Quy tắc rất đơn giản và nhàm chán. Hãy theo dõi nó mọi lúc:
 
 Một bộ phận có thể là hàng thật, được làm tốt nhưng vẫn có thể sai sót. Các lỗi lắp đặt âm thầm ăn mòn lợi nhuận thông qua việc trả lại và làm lại.
 
-Dữ liệu ngành đặt độ chính xác khớp các bộ phận dưới 55%. Con số đó sẽ thay đổi cách bạn mua. Hai phần có thể trông giống hệt nhau và được lắp đặt khác nhau. Một chiếc ốp lưng cho một mẫu xe năm nay sẽ không vừa với mẫu xe tiếp theo.
+Dữ liệu ngành đặt độ chính xác khớp các bộ phận dưới 55%. Con số đó sẽ thay đổi cách Quý khách mua. Hai phần có thể trông giống hệt nhau và được lắp đặt khác nhau. Một chiếc ốp lưng cho một mẫu xe năm nay sẽ không vừa với mẫu xe tiếp theo.
 
 Một người mua đã vận chuyển 400 cần gạt nước trước khi kiểm tra thông số kỹ thuật dẫn động bên trái. Cánh tay đã được làm tốt. Góc lắp đặt không phù hợp với thị trường của anh ấy. Anh ta đã bán chúng với giá lỗ. Một lần thử phù hợp duy nhất sẽ bắt được nó.
 
-Việc bào chữa là một quá trình bằng văn bản. Khớp số OE trước. Gửi số VIN và ảnh của phụ tùng cũ khi bạn không có. Yêu cầu tham khảo chéo bằng văn bản. Chạy thử một mẫu trên xe thật trước khi vào container. Đại lý có thể giữ mẫu đó, kiểm tra tại địa phương và chụp ảnh sự phù hợp trước khi giao hàng. [Hướng dẫn về chợ bán buôn](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-wholesale-markets-guide/) của chúng tôi đề cập đến quy tắc tương tự đối với việc mua hàng tại chợ.
+Việc bào chữa là một quá trình bằng văn bản. Khớp số OE trước. Gửi số VIN và ảnh của phụ tùng cũ khi Quý khách không có. Yêu cầu tham khảo chéo bằng văn bản. Chạy thử một mẫu trên xe thật trước khi vào container. Đại lý có thể giữ mẫu đó, kiểm tra tại địa phương và chụp ảnh sự phù hợp trước khi giao hàng. [Hướng dẫn về chợ bán sỉ](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-wholesale-markets-guide/) của chúng tôi đề cập đến quy tắc tương tự đối với việc mua hàng tại chợ.
 
 Một nhà phân phối đã học được cái giá phải trả nếu bỏ qua bước này. Anh ấy đã đặt mua 900 chiếc đèn pha cho một chiếc sedan châu Âu dựa trên một bức ảnh từ danh mục. Nhà ở phù hợp. Ổ cắm điện dành cho một thị trường khác. Cả lô hàng nằm trong kho của anh ấy trong khi anh ấy tìm kiếm một bộ chuyển đổi. Một đại lý tìm nguồn cung ứng đã đề nghị kiểm tra phích cắm với xe thật với một khoản phí nhỏ. Anh ấy đã từ chối. Quyết định đó khiến anh phải trả giá đắt hơn nhiều so với tấm séc. Khi rủi ro khi tìm nguồn cung ứng phụ tùng ô tô từ thị trường Trung Quốc là cụ thể như vậy, thông số kỹ thuật bằng văn bản sẽ rẻ hơn so với phỏng đoán.
 
 ## Rủi ro 5 - Tiếp xúc với IP, công cụ và hàng giả
 
-Rủi ro thứ năm là rủi ro mà người mua nhận thấy cuối cùng. Bạn phát triển một bộ phận, chia sẻ một thiết kế và tìm thấy nó trên trang web của đối thủ cạnh tranh sáu tháng sau đó.
+Rủi ro thứ năm là rủi ro mà người mua nhận thấy cuối cùng. Quý khách phát triển một bộ phận, chia sẻ một thiết kế và tìm thấy nó trên trang web của đối thủ cạnh tranh sáu tháng sau đó.
 
-### Bảo vệ thiết kế và khuôn mẫu của bạn
+### Bảo vệ thiết kế và khuôn mẫu của Quý khách
 
-NDA tiêu chuẩn thường yếu ở Trung Quốc. Thỏa thuận **NNN** — không tiết lộ, không sử dụng, không gian lận — là điều mà các nhà sản xuất công cụ ở đó hiểu. Nó ngăn nhà máy sử dụng thiết kế của bạn hoặc đi vòng quanh bạn để đến với khách hàng.
+NDA tiêu chuẩn thường yếu ở Trung Quốc. Thỏa thuận **NNN** — không tiết lộ, không sử dụng, không gian lận — là điều mà các nhà sản xuất công cụ ở đó hiểu. Nó ngăn nhà máy sử dụng thiết kế của Quý khách hoặc đi vòng quanh Quý khách để đến với khách hàng.
 
-Dụng cụ cần được chăm sóc tương tự. Ghi rõ trong hợp đồng rằng tất cả khuôn mẫu, hồ sơ thiết kế và mẫu đều thuộc về bạn. Thêm điều khoản nhả khuôn theo yêu cầu. Một người mua đã học được điều này một cách khó khăn: nhà máy của anh ta từ chối tung ra một công cụ trị giá 20.000 đô la vì hợp đồng không bao giờ cho biết ai sở hữu nó.
+Dụng cụ cần được chăm sóc tương tự. Ghi rõ trong hợp đồng rằng tất cả khuôn mẫu, hồ sơ thiết kế và mẫu đều thuộc về Quý khách. Thêm điều khoản nhả khuôn theo yêu cầu. Một người mua đã học được điều này một cách khó khăn: nhà máy của anh ta từ chối tung ra một công cụ trị giá 20.000 đô la vì hợp đồng không bao giờ cho biết ai sở hữu nó.
 
-Tội phạm sở hữu trí tuệ gây ra hậu quả thực sự. ICE đã thực hiện 434 vụ bắt giữ và nhận được 327 cáo trạng về tội phạm sở hữu trí tuệ trong năm tài chính 2023. Một đại lý có phạm vi hoạt động tại địa phương có thể đăng ký sớm nhãn hiệu của bạn, kiểm tra các dây chuyền trái phép tại các nhà máy và xác minh rằng khuôn của bạn có mang ID dụng cụ đã đánh dấu của bạn.
+Tội phạm sở hữu trí tuệ gây ra hậu quả thực sự. ICE đã thực hiện 434 vụ bắt giữ và nhận được 327 cáo trạng về tội phạm sở hữu trí tuệ trong năm tài chính 2023. Một đại lý có phạm vi hoạt động tại địa phương có thể đăng ký sớm nhãn hiệu của Quý khách, kiểm tra các dây chuyền trái phép tại các nhà máy và xác minh rằng khuôn của Quý khách có mang ID dụng cụ đã đánh dấu của Quý khách.
 
 ## Đại lý tìm nguồn cung ứng thực sự làm gì - và chi phí là bao nhiêu
 
@@ -143,19 +143,19 @@ Cho đến nay, mọi rủi ro đều có hành động của tác nhân kèm th
 
 ### Ba mô hình phí
 
-| Người mẫu | Phạm vi 2026 điển hình | Tốt nhất cho | coi chừng |
-|---|---|---|---|
-| Hoa hồng trên giá trị đơn hàng | 5–10%; 3–5% cho các đơn hàng lặp lại lớn | Hầu hết các đơn đặt hàng sản xuất | Vận chuyển hàng hóa và kiểm tra được thanh toán riêng |
+| dòng xe | Phạm vi 2026 điển hình | phù hợp nhất cho | coi chừng |
+| --- | --- | --- | --- |
+| Hoa hồng trên giá trị đơn hàng | 5–10%; 3–5% cho các đơn hàng lặp lại lớn | Hầu hết các đơn đặt hàng sản xuất | cước vận chuyển và kiểm tra được tính phí riêng |
 | Phí dự án cố định | 300–2.500 USD mỗi dự án | Đơn đặt hàng đầu tiên, kiểm toán, phát triển sản phẩm | Đã loại trừ các dịch vụ ở giai đoạn sau |
-| Tiền trả trước + hoa hồng | Khoảng $500/tháng + 2–5% | Mở rộng thương hiệu với khối lượng ổn định | Phí cơ bản phải bao gồm công việc thực tế |
+| Tiền trả trước + hoa hồng | Khoảng $500/tháng + 2–5% | Mở rộng quy mô thương hiệu với mức ổn định số lượng | Phí cơ bản phải bao gồm công việc thực tế |
 
 Giá di chuyển theo giá trị đơn hàng. Các đơn đặt hàng dưới 5.000 USD có thể có 8–15%. Các đơn đặt hàng từ 5.000 USD đến 50.000 USD thường chạy 5–8%. Các đơn đặt hàng trên 50.000 đô la thường thanh toán ở mức 3–5%. Việc kiểm tra thường riêng biệt, ở mức 150–400 USD mỗi lần khám.
 
 ### Những gì nên có bên trong phí
 
-Đại lý minh bạch cung cấp ba tài liệu riêng biệt: báo giá gốc của nhà máy, dòng phí của đại lý và hóa đơn kiểm tra của bên thứ ba. Hãy yêu cầu những điều này trước khi bạn ký tên.
+Đại lý minh bạch cung cấp ba tài liệu riêng biệt: báo giá gốc của nhà máy, dòng phí của đại lý và hóa đơn kiểm tra của bên thứ ba. Hãy yêu cầu những điều này trước khi Quý khách ký tên.
 
-Phí này sẽ bao gồm tìm nguồn cung ứng nhà cung cấp, so sánh báo giá, điều phối mẫu, theo dõi sản xuất và điều phối hậu cần cơ bản. Việc thử nghiệm, dụng cụ và vận chuyển thường được chuyển giao theo chi phí ròng. [Hướng dẫn về MOQ và thời gian giao hàng](https://pepveri.com/vi/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/) của chúng tôi giúp bạn lập kế hoạch quy mô đơn hàng phù hợp với từng bậc giá.
+Phí này sẽ bao gồm tìm nguồn cung ứng nhà cung cấp, so sánh báo giá, điều phối mẫu, theo dõi sản xuất và điều phối hậu cần cơ bản. Việc thử nghiệm, dụng cụ và vận chuyển thường được chuyển giao theo chi phí ròng. [Hướng dẫn về MOQ và thời gian giao hàng](https://pepveri.com/vi/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/) của chúng tôi giúp Quý khách lập kế hoạch quy mô đơn hàng phù hợp với từng bậc giá.
 
 ## Rủi ro của người đại diện - Khi người trợ giúp là vấn đề
 
@@ -169,32 +169,32 @@ Một người mua đã chọn một đại lý vì phí bằng 0. Đơn giá c�
 
 ### Đánh dấu nhúng kép và ẩn
 
-Nhúng hai lần có nghĩa là đại lý sẽ tính phí cho bạn và bí mật nhận lại khoản hoàn lại 5–15% từ nhà máy. Điều này làm hỏng khuyến nghị. Người đại diện hướng bạn đến nhà máy trả nhiều tiền nhất chứ không phải nhà máy sản xuất bộ phận tốt nhất.
+Nhúng hai lần có nghĩa là đại lý sẽ tính phí cho Quý khách và bí mật nhận lại khoản hoàn lại 5–15% từ nhà máy. Điều này làm hỏng khuyến nghị. Người đại diện hướng Quý khách đến nhà máy trả nhiều tiền nhất chứ không phải nhà máy sản xuất bộ phận tốt nhất.
 
 Bảo vệ bản thân bằng các điều khoản hợp đồng:
 
 - Điều khoản **no-kickback** được viết bằng văn bản với việc chấm dứt ngay lập tức và hoàn lại phí nếu vi phạm.
 - Quyền kiểm tra **hóa đơn gốc của nhà máy** bất kỳ lúc nào.
 - Hoa hồng được tính trên giá sản phẩm **ex-works**, không bao giờ tính trên cước vận chuyển, dụng cụ hoặc thuế.
-- Tất cả tên nhà máy và địa chỉ liên hệ đều thuộc về bạn với điều khoản không gian lận.
+- Tất cả tên nhà máy và địa chỉ liên hệ đều thuộc về Quý khách với điều khoản không gian lận.
 
 Hỏi trực tiếp đại lý xem họ nhận được khoản thanh toán nào từ nhà cung cấp. Một câu trả lời trung thực là một dấu hiệu tốt. Im lặng thì không.
 
 ## Đại lý tìm nguồn cung ứng vs Công ty thương mại vs DIY
 
-Mô hình nào phù hợp với bạn tùy thuộc vào khối lượng, ngôn ngữ và khả năng chấp nhận rủi ro.
+Mô hình nào phù hợp với Quý khách tùy thuộc vào khối lượng, ngôn ngữ và khả năng chấp nhận rủi ro.
 
-| Nhân tố | Đại lý tìm nguồn cung ứng | Công ty thương mại | tự làm lấy |
-|---|---|---|---|
-| Họ làm việc cho ai | Bạn, người mua | Biên độ riêng của họ | Bạn, trực tiếp |
-| Minh bạch về giá | Báo giá gốc cộng với dòng phí | Đánh dấu ẩn | Báo giá trực tiếp |
-| Nhận dạng nhà máy | Tiết lộ | Thường bị ẩn | Tiết lộ |
-| Kiểm soát chất lượng | Sắp xếp kiểm tra | Yêu cầu riêng của họ | Bạn phải chạy nó |
-| Bảo vệ tiền gửi | Mạnh mẽ với séc và ký quỹ | Khác nhau | Yếu trong đơn đặt hàng đầu tiên |
-| Tốt nhất cho | Đơn hàng đầu tiên đến thứ mười, SKU hỗn hợp | Đặt hàng lại nhanh chóng, đơn giản | Người mua có kinh nghiệm với kỹ năng QA |
-| Rủi ro chính | Đại lý tồi với tiền lại quả | Trả quá nhiều tiền mà không biết | Lỗi gian lận và lắp đặt |
+| Yếu tố | đại lý tìm nguồn | công ty thương mại | tự làm |
+| --- | --- | --- | --- |
+| Họ làm việc cho ai | Quý khách, người mua | Biên độ riêng của họ | Quý khách, trực tiếp |
+| giá minh bạch | Bản gốc báo giá cộng với dòng phí | Đánh dấu ẩn | Trực tiếp báo giá |
+| danh tính nhà máy | Tiết lộ | Thường bị ẩn | Tiết lộ |
+| kiểm soát chất lượng | kiểm tra đã sắp xếp | Yêu cầu riêng của họ | Quý khách phải chạy nó |
+| tiền đặt cọc bảo vệ | Mạnh mẽ với séc và ký quỹ | Khác nhau | Yếu trong đơn đặt hàng đầu tiên |
+| phù hợp nhất cho | Thứ nhất đến thứ mười đơn hàng, SKU hỗn hợp | Đặt hàng lại nhanh chóng, đơn giản | Người mua có kinh nghiệm với kỹ năng QA |
+| rủi ro chính | Đại lý tồi với tiền lại quả | Trả quá nhiều tiền mà không biết | Gian lận và lỗi độ tương thích lắp đặt |
 
-Các nhà nhập khẩu có kinh nghiệm với mối quan hệ lâu dài với nhà máy đôi khi bỏ đại lý và chỉ trả tiền cho việc kiểm tra độc lập. Điều đó là hợp lý. Đối với đơn hàng đầu tiên, hoặc khi bạn đang xử lý một số thị trường và nhà máy, đại lý thường tự trả tiền bằng cách ngăn chặn một lô hàng xấu. [Hướng dẫn ghé thăm Trung Quốc](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) của chúng tôi đề cập đến lựa chọn gặp mặt trực tiếp.
+Các nhà nhập khẩu có kinh nghiệm với mối quan hệ lâu dài với nhà máy đôi khi bỏ đại lý và chỉ trả tiền cho việc kiểm tra độc lập. Điều đó là hợp lý. Đối với đơn hàng đầu tiên, hoặc khi Quý khách đang xử lý một số thị trường và nhà máy, đại lý thường tự trả tiền bằng cách ngăn chặn một lô hàng xấu. [Hướng dẫn ghé thăm Trung Quốc](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) của chúng tôi đề cập đến lựa chọn gặp mặt trực tiếp.
 
 ## Câu hỏi thường gặp
 
@@ -204,6 +204,7 @@ Các nhà nhập khẩu có kinh nghiệm với mối quan hệ lâu dài với 
 <summary>Trả lời</summary>
 
 Rủi ro chính là nhà cung cấp giả mạo, chất lượng mồi nhử, gian lận thanh toán, lắp đặt sai và các bộ phận giả mạo hoặc không được chứng nhận. Dữ liệu trong ngành cho thấy 3-5% nhà cung cấp được liệt kê là lừa đảo, tăng lên 8-12% trong số các nhà cung cấp đăng ký dưới hai năm.
+
 </details>
 
 **2. Làm cách nào để biết nhà cung cấp phụ tùng ô tô có hợp pháp hay không?**
@@ -211,7 +212,8 @@ Rủi ro chính là nhà cung cấp giả mạo, chất lượng mồi nhử, gi
 <details>
 <summary>Trả lời</summary>
 
-Kiểm tra giấy phép kinh doanh trên gsxt.gov.cn, xác minh chứng chỉ IATF 16949 với cơ quan cấp và yêu cầu tham quan nhà máy trực tiếp. Đại lý tìm nguồn cung ứng có thể thực hiện các bước kiểm tra này tại địa phương trước khi bạn gửi tiền đặt cọc.
+Kiểm tra giấy phép kinh doanh trên gsxt.gov.cn, xác minh chứng chỉ IATF 16949 với cơ quan cấp và yêu cầu tham quan nhà máy trực tiếp. Đại lý tìm nguồn cung ứng có thể thực hiện các bước kiểm tra này tại địa phương trước khi Quý khách gửi tiền đặt cọc.
+
 </details>
 
 **3. Một đại lý tìm nguồn cung ứng Trung Quốc tính phí bao nhiêu?**
@@ -220,6 +222,7 @@ Kiểm tra giấy phép kinh doanh trên gsxt.gov.cn, xác minh chứng chỉ IA
 <summary>Trả lời</summary>
 
 Hầu hết các đại lý đều tính phí hoa hồng 5-10% trên giá trị đơn hàng, với tỷ lệ giảm xuống 3-5% đối với các đơn hàng lặp lại lớn. Phí dự án cố định khoảng 300-2.500 USD. Việc kiểm tra thường được tính phí riêng ở mức 150-400 USD mỗi lần khám.
+
 </details>
 
 **4. Đại lý tìm nguồn cung ứng có ngăn chặn được lừa đảo không?**
@@ -227,7 +230,8 @@ Hầu hết các đại lý đều tính phí hoa hồng 5-10% trên giá trị 
 <details>
 <summary>Trả lời</summary>
 
-Một đại lý tốt sẽ giảm thiểu rủi ro bằng cách xác minh nhà cung cấp, kiểm tra chi tiết ngân hàng và kiểm tra hàng hóa trước khi vận chuyển. Nhưng các đại lý có rủi ro riêng của họ. Tránh bất kỳ ai đưa ra "hoa hồng 0%", thường được thu hồi thông qua việc tăng giá ẩn hoặc lại quả của nhà cung cấp.
+Một đại lý tốt sẽ giảm thiểu rủi ro bằng cách xác minh nhà cung cấp, kiểm tra chi tiết ngân hàng và kiểm tra hàng hóa trước khi vận chuyển. Nhưng các đại lý có rủi ro riêng của họ. Tránh bất kỳ ai đưa ra “hoa hồng 0%”, thường được thu hồi thông qua việc tăng giá ẩn hoặc lại quả của nhà cung cấp.
+
 </details>
 
 **5. Mồi và chuyển đổi trong tìm nguồn cung ứng là gì?**
@@ -236,6 +240,7 @@ Một đại lý tốt sẽ giảm thiểu rủi ro bằng cách xác minh nhà 
 <summary>Trả lời</summary>
 
 Nhà cung cấp gửi mẫu hoàn hảo, sau đó thay thế vật liệu rẻ hơn trong sản xuất số lượng lớn. Ngăn chặn điều đó bằng tiêu chuẩn mẫu đã ký, kiểm tra nội tuyến ở mức 50% và 75% sản lượng và kiểm tra trước khi giao hàng so với mẫu ban đầu.
+
 </details>
 
 **6. Thanh toán qua Alibaba Trade Assurance có an toàn hơn không?**
@@ -244,6 +249,7 @@ Nhà cung cấp gửi mẫu hoàn hảo, sau đó thay thế vật liệu rẻ h
 <summary>Trả lời</summary>
 
 Trade Assurance giữ tiền cho đến khi giao hàng và giải quyết các tranh chấp về chất lượng và không giao hàng đối với các đơn đặt hàng được bảo hiểm. Nó không phải là bảo vệ gian lận đầy đủ. Đối với các đơn đặt hàng trực tiếp tại nhà máy, hãy sử dụng đại lý đã được xác minh, thanh toán cho pháp nhân có tên trong hợp đồng và xác nhận thay đổi ngân hàng qua điện thoại.
+
 </details>
 
 **7. Chất nhúng kép là gì?**
@@ -251,7 +257,8 @@ Trade Assurance giữ tiền cho đến khi giao hàng và giải quyết các t
 <details>
 <summary>Trả lời</summary>
 
-Một đại lý tính phí dịch vụ cho bạn và bí mật nhận lại 5-15% từ nhà máy. Điều này làm tăng đơn giá của bạn và làm hỏng việc lựa chọn nhà cung cấp. Yêu cầu có điều khoản không lại quả bằng văn bản và quyền xem hóa đơn gốc của nhà máy.
+Một đại lý tính phí dịch vụ cho Quý khách và bí mật nhận lại 5-15% từ nhà máy. Điều này làm tăng đơn giá của Quý khách và làm hỏng việc lựa chọn nhà cung cấp. Yêu cầu có điều khoản không lại quả bằng văn bản và quyền xem hóa đơn gốc của nhà máy.
+
 </details>
 
 **8. Tôi có thể tìm nguồn hàng an toàn mà không cần đại lý không?**
@@ -259,7 +266,8 @@ Một đại lý tính phí dịch vụ cho bạn và bí mật nhận lại 5-1
 <details>
 <summary>Trả lời</summary>
 
-Có, nếu bạn có kỹ năng tiếng Trung, kinh nghiệm QA và thời gian kiểm tra nhà cung cấp. Hầu hết người mua lần đầu và người mua cỡ trung đều sử dụng đại lý vì một lô hàng bị ngăn chặn có thể phải trả phí nhiều năm.
+Có, nếu Quý khách có kỹ năng tiếng Trung, kinh nghiệm QA và thời gian kiểm tra nhà cung cấp. Hầu hết người mua lần đầu và người mua cỡ trung đều sử dụng đại lý vì một lô hàng bị ngăn chặn có thể phải trả phí nhiều năm.
+
 </details>
 
 ## Tài nguyên liên quan
@@ -270,13 +278,13 @@ Có, nếu bạn có kỹ năng tiếng Trung, kinh nghiệm QA và thời gian 
 - [Tìm nguồn cung ứng phụ tùng ô tô hậu mãi từ Trung Quốc: Cấp độ chất lượng và sai lầm](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/) — tránh nhầm loại.
 - [Mã bộ phận OE là gì và cách sử dụng nó khi tìm nguồn cung ứng ở Trung Quốc](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-part-number-sourcing-auto-parts-china/) — tránh giao nhầm bộ phận.
 - [Giải thích về phụ tùng ô tô OE, OEM, VIN, Chính hãng và hậu mãi](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-oem-vin-genuine-aftermarket-parts-difference/) — giải mã các nhãn mà người mua nhầm lẫn.
-- [Tìm các nhà máy composite sợi carbon đáng tin cậy ở Trung Quốc](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/carbon-fiber-composite-factories-china/) — phân loại các nhà cung cấp carbon trước khi đưa bạn vào danh sách rút gọn.
+- [Tìm các nhà máy composite sợi carbon đáng tin cậy ở Trung Quốc](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/carbon-fiber-composite-factories-china/) — phân loại các nhà cung cấp carbon trước khi đưa Quý khách vào danh sách rút gọn.
 - [Tại sao phải làm việc với đại lý tìm nguồn cung ứng phụ tùng ô tô Trung Quốc](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) — giá trị, phí và phụ tùng xe điện.
 - [Xác minh nhà cung cấp phụ tùng ô tô trước khi đặt hàng số lượng lớn](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) — danh sách kiểm tra thẩm định sâu sắc.
 - [Triển lãm và giới thiệu thương mại phụ tùng ô tô](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/auto-parts-trade-shows-referrals/) — nhà cung cấp được xác minh nguồn tại Trung Quốc.
 - [Tìm nguồn cung ứng phụ tùng ô tô trên Alibaba & 1688](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/sourcing-auto-parts-alibaba-1688/) — những lời khuyên thiết thực dành cho người mua hàng hậu mãi.
 - [So sánh các kênh tìm nguồn cung ứng phụ tùng ô tô tại Trung Quốc](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-sourcing-channels/) — Alibaba, 1688, chương trình và thị trường.
-- [Sự khác biệt giữa nhà máy, thương nhân, nhà phân phối và nhà bán buôn](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/) — loại nhà cung cấp nào phù hợp với đơn đặt hàng của bạn.
+- [Sự khác biệt giữa nhà máy, thương nhân, nhà phân phối và nhà bán sỉ](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/) — loại nhà cung cấp nào phù hợp với đơn đặt hàng của Quý khách.
 - [Dữ liệu & xu hướng xuất khẩu phụ tùng ô tô của Trung Quốc năm 2026](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-export-data-trends/) — những con số được giải mã cho người mua.
 - [Cách tìm nhà cung cấp phụ tùng ô tô đáng tin cậy ở Trung Quốc](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/find-reliable-auto-parts-suppliers/) — toàn bộ quy trình tìm kiếm và kiểm tra nhà cung cấp.
 - [Thị trường sợi carbon và các nhà máy chuyên dụng](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/industrial-clusters-markets/carbon-fiber-markets-vs-factories/) — lộ trình tìm nguồn cung ứng nào phù hợp.
@@ -289,9 +297,9 @@ Có, nếu bạn có kỹ năng tiếng Trung, kinh nghiệm QA và thời gian 
 - [Cách nhập phụ tùng ô tô từ Trung Quốc](https://pepveri.com/vi/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/) — toàn bộ quy trình.
 - [Moq phụ tùng ô tô, thời gian giao hàng và giá cả](https://pepveri.com/vi/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/) — số lượng và giá cả.
 - [Tham quan các chợ và nhà máy phụ tùng ô tô Trung Quốc](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) — lên kế hoạch cho chuyến đi trực tiếp.
-- [Hướng dẫn thị trường bán buôn phụ tùng ô tô Trung Quốc](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-wholesale-markets-guide/) — chọn đúng thị trường.
+- [Hướng dẫn thị trường bán sỉ phụ tùng ô tô Trung Quốc](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-wholesale-markets-guide/) — chọn đúng thị trường.
 - [Tổng quan về cụm công nghiệp phụ tùng ô tô Trung Quốc](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-industrial-clusters/) — bản đồ quốc gia.
-- [Chợ bán buôn phụ tùng ô tô Quảng Châu](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangzhou-wholesale-auto-parts-markets/) — lộ trình ba ngày.
+- [Chợ bán sỉ phụ tùng ô tô Quảng Châu](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangzhou-wholesale-auto-parts-markets/) — lộ trình ba ngày.
 - [Trung tâm phụ tùng ô tô Quảng Đông](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangdong-auto-parts-hubs/) — Quảng Châu, Phật Sơn và Thâm Quyến.
 - [Cụm thị trường hậu mãi Ôn Châu và Rui'an](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) — phụ tùng hao mòn trên quy mô lớn.
 - [Các tấm thân xe và bộ phận va chạm Thường Châu](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/industrial-clusters-markets/changzhou-auto-parts-hub/) — Các bộ phận thân xe cấp OEM.
@@ -303,6 +311,6 @@ Có, nếu bạn có kỹ năng tiếng Trung, kinh nghiệm QA và thời gian 
 
 Đơn hàng rẻ nhất là đơn hàng không sai sót.
 
-Pepveri xác minh nhà cung cấp, kiểm tra chi tiết ngân hàng, kiểm tra sản xuất ở mức 50% và 75%, đồng thời tổng hợp các lô hàng cho người mua ở hơn 80 quốc gia. Chúng tôi làm việc với mức phí minh bạch với báo giá ban đầu của nhà máy và hóa đơn kiểm tra mà bạn có thể xem.
+Pepveri xác minh nhà cung cấp, kiểm tra chi tiết ngân hàng, kiểm tra sản xuất ở mức 50% và 75%, đồng thời tổng hợp các lô hàng cho người mua ở hơn 80 quốc gia. Chúng tôi làm việc với mức phí minh bạch với báo giá ban đầu của nhà máy và hóa đơn kiểm tra mà Quý khách có thể xem.
 
-[Hãy trao đổi với nhóm của chúng tôi về đơn đặt hàng phụ tùng ô tô tiếp theo của bạn](https://pepveri.com/vi/contact/#rfq)
+[Hãy trao đổi với nhóm của chúng tôi về đơn đặt hàng phụ tùng ô tô tiếp theo của Quý khách](https://pepveri.com/vi/contact/#rfq)

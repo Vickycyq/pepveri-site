@@ -1,7 +1,7 @@
 ---
-title: "OEM vs Aftermarket vs Phụ tùng ô tô đã qua sử dụng: Sự khác biệt về nguồn cung ứng tại thị trường Trung Quốc"
-description: "OEM, hậu mãi và phụ tùng ô tô đã qua sử dụng là ba hoạt động kinh doanh khác nhau. Tìm hiểu cách sản xuất, định giá và tìm nguồn gốc ở Trung Quốc — với dữ liệu thị trường thực tế và hướng dẫn quyết định của người mua."
-lead: "OEM, hậu mãi và phụ tùng ô tô đã qua sử dụng là ba hoạt động kinh doanh khác nhau. Tìm hiểu cách sản xuất, định giá và tìm nguồn gốc ở Trung Quốc — với dữ liệu thị trường thực tế và hướng dẫn quyết định của người mua."
+title: "OEM vs aftermarket phụ tùng ô tô và hàng đã qua sử dụng"
+description: "OEM vs aftermarket phụ tùng ô tô cùng phụ tùng đã qua sử dụng: khác biệt về sản xuất, định giá và nguồn hàng tại Trung Quốc."
+lead: "OEM vs aftermarket phụ tùng ô tô cùng phụ tùng đã qua sử dụng: khác biệt về sản xuất, định giá và nguồn hàng tại Trung Quốc."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Khái niệm cơ bản về tìm nguồn cung ứng phụ tùng ô tô Trung Quốc"
@@ -19,8 +19,8 @@ faqs:
   - q: "Phụ tùng ô tô tái sản xuất là gì?"
     a: "Các bộ phận được tái sản xuất được xây dựng lại theo thông số kỹ thuật ban đầu từ các lõi đã qua sử dụng, với các bộ phận bị mòn được thay thế và thử nghiệm. Sản lượng tái sản xuất của Trung Quốc đã vượt 40 tỷ CNY vào năm 2025, nhưng chỉ bằng 10% thị trường hậu mãi, so với trên 70% ở các thị trường phương Tây trưởng thành."
   - q: "Số OE là gì và tại sao nó lại quan trọng?"
-    a: "Số OE là số bộ phận thiết bị gốc. Đó là cách đáng tin cậy nhất để kết hợp một bộ phận với một chiếc xe. Hình ảnh có thể gây nhầm lẫn, nhưng số OE cộng với số VIN cho phép nhà cung cấp xác nhận phiên bản chính xác trước khi bạn đặt hàng."
-  - q: "Tại sao phụ tùng \"chính hãng\" ở Trung Quốc lại đắt hơn nhiều?"
+    a: "Số OE là số bộ phận thiết bị gốc. Đó là cách đáng tin cậy nhất để kết hợp một bộ phận với một chiếc xe. Hình ảnh có thể gây nhầm lẫn, nhưng số OE cộng với số VIN cho phép nhà cung cấp xác nhận phiên bản chính xác trước khi Quý khách đặt hàng."
+  - q: "Tại sao phụ tùng “chính hãng” ở Trung Quốc lại đắt hơn nhiều?"
     a: "Một phần của khoảng cách là tỷ lệ giữa các bộ phận trên toàn bộ xe, vượt quá 400% đối với nhiều mẫu xe. Một phần là do thương hiệu: mã OE thường thuộc về nhà máy hợp đồng chứ không phải nhà sản xuất ô tô. Bộ phận tương tự có thể được bán với giá thấp hơn nhiều trong bao bì chung."
   - q: "Các bộ phận xe điện có được xử lý theo cách tương tự ở thị trường hậu mãi không?"
     a: "Không. Việc sửa chữa hệ thống truyền động điện bị chi phối bởi các nhà sản xuất ô tô và mạng lưới được ủy quyền thông qua khóa OTA, công cụ chẩn đoán và truy cập dữ liệu. Các cửa hàng hậu mãi độc lập đang gặp khó khăn trong việc tiến sâu vào lĩnh vực sửa chữa xe điện. Thay vào đó, hãy tìm nguồn thành phần EV từ các cụm được chứng nhận."
@@ -28,11 +28,11 @@ faqs:
     a: "Bắt đầu với các bộ phận hao mòn hậu mãi cho các đơn hàng hỗn hợp nhỏ. Sử dụng các bộ phận đã qua sử dụng cho các mẫu cũ hoặc hiếm. Đặt trước các bộ phận có thông số kỹ thuật OEM cho người mua với số lượng lớn và mối quan hệ với nhà cung cấp. Một đại lý tìm nguồn cung ứng có thể xác minh loại nhà cung cấp thực sự bán."
 ---
 
-OEM, hậu mãi và phụ tùng ô tô đã qua sử dụng - các thuật ngữ này được đưa ra một cách lỏng lẻo. Người bán gọi một bộ phận là "nguyên bản". Người mua cho rằng nó ra khỏi dây chuyền lắp ráp. Nó đã không. Hiểu được sự khác biệt giữa ba loại này là bước đầu tiên để tìm nguồn cung ứng tốt ở Trung Quốc. Chúng không phải là một cái thang giá. Họ là ba doanh nghiệp khác nhau, với các nhà máy khác nhau, khách hàng khác nhau và các quy tắc khác nhau. Hướng dẫn này tách chúng ra và chỉ cho bạn cách mua từng cái.
+OEM, hậu mãi và phụ tùng ô tô đã qua sử dụng - các thuật ngữ này được đưa ra một cách lỏng lẻo. Người bán gọi một bộ phận là "nguyên bản". Người mua cho rằng nó ra khỏi dây chuyền lắp ráp. Nó đã không. Hiểu được sự khác biệt giữa ba loại này là bước đầu tiên để tìm nguồn cung ứng tốt ở Trung Quốc. Chúng không phải là một cái thang giá. Họ là ba doanh nghiệp khác nhau, với các nhà máy khác nhau, khách hàng khác nhau và các quy tắc khác nhau. Hướng dẫn này tách chúng ra và chỉ cho Quý khách cách mua từng cái.
 
 ## Ba hạng mục, ba doanh nghiệp khác nhau
 
-Trước khi bạn gửi yêu cầu, hãy biết bạn thực sự đang mua loại sản phẩm nào.
+Trước khi Quý khách gửi yêu cầu, hãy biết Quý khách thực sự đang mua loại sản phẩm nào.
 
 ### Định nghĩa một dòng của mỗi
 
@@ -58,9 +58,9 @@ OEM là danh mục khép kín nhất. Đây cũng là điều người mua hiể
 
 Mô hình OEM chạy trên sự phát triển đồng bộ. Một nhà cung cấp làm việc với nhà sản xuất ô tô trong khi mẫu xe mới vẫn còn trên bản vẽ. Sau đó, nhà sản xuất ô tô sẽ nêu tên nhà cung cấp đó cho một bộ phận, với cam kết cung cấp có thể kéo dài nhiều năm. Việc đầu vào yêu cầu chứng nhận IATF 16949 cộng với các cuộc kiểm tra dành riêng cho nhà sản xuất như VDA hoặc QSB.
 
-Chi phí đầu vào cao. Các nhà cung cấp thường tài trợ trước cho các công cụ, đồng hồ đo và đồ đạc. Họ được trả lại thông qua khối lượng sản xuất. Một khuôn có thể có sáu hình trước khi phần đầu tiên được xuất xưởng. Đó là lý do tại sao các nhà cung cấp OEM bảo vệ hợp đồng của họ và tại sao chi phí chuyển đổi lại cao.
+Chi phí đầu vào cao. Các nhà cung cấp thường tài trợ trước cho các công cụ, đồng hồ đo và độ tương thích. Họ được trả lại thông qua khối lượng sản xuất. Một khuôn có thể có sáu hình trước khi phần đầu tiên được xuất xưởng. Đó là lý do tại sao các nhà cung cấp OEM bảo vệ hợp đồng của họ và tại sao chi phí chuyển đổi lại cao.
 
-Đối với người mua, điều này có nghĩa là hai điều. Đầu tiên, một bộ phận OEM thực sự có mối quan hệ có thể theo dõi được với chương trình xe và các bộ phận OEM được chế tạo cho dây chuyền lắp ráp. Thứ hai, hầu hết các nhà máy OEM đều không muốn đơn hàng 200 chiếc của bạn. Đường dây của họ được đặt trước một năm.
+Đối với người mua, điều này có nghĩa là hai điều. Đầu tiên, một bộ phận OEM thực sự có mối quan hệ có thể theo dõi được với chương trình xe và các bộ phận OEM được chế tạo cho dây chuyền lắp ráp. Thứ hai, hầu hết các nhà máy OEM đều không muốn đơn hàng 200 chiếc của Quý khách. Đường dây của họ được đặt trước một năm.
 
 ### Tại sao các bộ phận OEM bị rò rỉ vào thị trường hậu mãi
 
@@ -78,15 +78,15 @@ Danh mục linh kiện hậu mãi là nơi hầu hết người mua thực sự 
 
 Người mua Trung Quốc sử dụng năm nhãn không rõ ràng bằng tiếng Anh. Sắp xếp chúng ra quan trọng:
 
-| ป้ายจีน | มันมักจะหมายถึงอะไร | หมวดหมู่ที่ใกล้ที่สุด |
-|---|---|---|
-| 原厂件 (หยวนฉาง เจี้ยน) | ชิ้นส่วนที่ขายในช่องทางของผู้ผล ิตรถยนต์มักผลิตโดยโรงงานตามสัญญา | OEM |
-| 品牌件 (ปินไป่ เจี้ยน) | แบรนด์ที่เป็นที่รู้จัก OEM ที่ขายในชื่อของตัวเอง | หลังการขายของแท้ |
-| 副厂件 (ฝูฉาง เจี้ยน) | ผู้ผลิตอิสระ มีหลากหลายคุณภาพ | หลังการขาย, bạn ơi |
-| 同质件 (ตงจื้อ เจี้ยน) | อ้างว่า "คุณภาพเดียวกัน" เหมือนต้นฉบับ ไม่ได้รับการยืนยัน | หลังการขาย เคลมเท่านั้น |
-| 再制造件 (ไจจื้อเจียน) | แกนที่ใช้แล้วสร้างขึ้น ใหม่ตามข้อกำหนดและทดสอบ | ผลิตซ้ำ |
+| Tiếng Trung nhãn | Nó thường có nghĩa là gì | Danh mục gần nhất |
+| --- | --- | --- |
+| 原厂件 (yuanchang jian) | Một phần được bán trong kênh của nhà sản xuất ô tô, thường được thực hiện theo hợp đồng nhà máy | OEM kênh |
+| 品牌件 (pinpai jian) | Được biết đến thương hiệu, thường là OEM nhà cung cấp bán dưới tên riêng của nó | aftermarket, chính hãng |
+| 副厂件 (fuchang jian) | Nhà sản xuất độc lập, phạm vi rộng chất lượng | aftermarket, biến |
+| 同质件 (tongzhi jian) | Đã xác nhận "giống chất lượng" là bản gốc, chưa được xác minh | aftermarket, chỉ yêu cầu |
+| 再制造件 (zaizhizao jian) | Lõi đã qua sử dụng được xây dựng lại theo thông số kỹ thuật và đã thử nghiệm | tái chế |
 
-Một bộ phận thương hiệu của Bosch, Mann hoặc Mahle có thể giống hệt bộ phận của đại lý và có giá đóng gói chung thấp hơn nhiều. Một bộ phận sao chép có thể trông giống nhau và không hoạt động được. Chỉ riêng nhãn cho bạn biết rất ít. Số OE, thông số kỹ thuật của vật liệu và báo cáo thử nghiệm sẽ cho bạn biết nhiều thông tin hơn.
+Một bộ phận thương hiệu của Bosch, Mann hoặc Mahle có thể giống hệt bộ phận của đại lý và có giá đóng gói chung thấp hơn nhiều. Một bộ phận sao chép có thể trông giống nhau và không hoạt động được. Chỉ riêng nhãn cho Quý khách biết rất ít. Số OE, thông số kỹ thuật của vật liệu và báo cáo thử nghiệm sẽ cho Quý khách biết nhiều thông tin hơn.
 
 ### Thang giá được giải thích
 
@@ -94,7 +94,7 @@ Tại sao khoảng cách lớn? Tỷ lệ linh kiện trên toàn bộ xe của 
 
 Một so sánh phổ biến: cùng một chiếc ốp lưng có thể có giá 2.000 CNY tại đại lý 4S, 800 CNY đối với bộ phận hậu mãi của thương hiệu và dưới 500 CNY đối với bộ phận đã qua sử dụng. Bộ phận ban đầu có thể có mức phí bảo hiểm từ 300% đến 800% so với mức phí của nhà máy theo hợp đồng.
 
-Một người mua ở Quảng Châu phát hiện ra rằng đèn pha "nguyên bản" và đèn pha hậu mãi có cùng một mã lô. Sự khác biệt là cái hộp. Tóm lại đó là hậu mãi. [Hướng dẫn thị trường bán buôn](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-wholesale-markets-guide/) của chúng tôi cho biết nơi bán những bộ phận này.
+Một người mua ở Quảng Châu phát hiện ra rằng đèn pha "nguyên bản" và đèn pha hậu mãi có cùng một mã lô. Sự khác biệt là cái hộp. Tóm lại đó là hậu mãi. [Hướng dẫn thị trường bán sỉ](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-wholesale-markets-guide/) của chúng tôi cho biết nơi bán những bộ phận này.
 
 ## Phụ tùng đã qua sử dụng và tái sản xuất: Lựa chọn thứ ba
 
@@ -106,7 +106,7 @@ Phụ tùng ô tô đã qua sử dụng có nguồn gốc từ phế liệu và 
 
 Tại các khu chợ như Chen Tian mới ở Quảng Châu hay Wufangtianya ở Bắc Kinh, người mua tìm thấy các bộ phận của ô tô không còn được sản xuất. Một người phục chế đã tìm thấy một chiếc gương cho mẫu xe năm 2014 mà đại lý không thể tìm được bằng bất cứ giá nào. Bộ phận đã qua sử dụng có giá chỉ bằng một phần nhỏ so với bộ phận mới tương đương. Anh vẫn kiểm tra từng chốt đầu nối trước khi lắp vào.
 
-Tình trạng khác nhau. Hỏi về nguồn gốc, quãng đường và bất kỳ chế độ bảo hành nào. Các bộ phận đã qua sử dụng phải được kiểm tra xem có vết nứt, ăn mòn và mòn không. [Hướng dẫn chất lượng](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/) của chúng tôi bao gồm các bước kiểm tra mà bạn có thể áp dụng.
+Tình trạng khác nhau. Hỏi về nguồn gốc, quãng đường và bất kỳ chế độ bảo hành nào. Các bộ phận đã qua sử dụng phải được kiểm tra xem có vết nứt, ăn mòn và mòn không. [Hướng dẫn chất lượng](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/) của chúng tôi bao gồm các bước kiểm tra mà Quý khách có thể áp dụng.
 
 ### Tái sản xuất – Đại dương xanh kém phát triển của Trung Quốc
 
@@ -122,15 +122,15 @@ Các vùng thí điểm cho thấy nó hoạt động như thế nào. Tại Ng�
 
 Đặt các nhãn cạnh nhau và hình ảnh sẽ trở nên rõ ràng.
 
-| ความต้องการของผู้ซื้อ | หมวดหมู่ที่ดีที่สุด | ราคาปกติเทียบกับของใหม่ | ขั้นต่ำ | เช็คกุญแจ |
-|---|---|---|---|---|
-| รถใหม่อยู่ในประกัน | OEM | 100% (อ้างอิง) | ช่องทางตัวแทนจำหน่าย | ใบแจ้งหนี้ของตัวแทนจำหน่าย |
-| ส่วนการสวมใส่ประจำ งบประมาณของตัวเอง | หลังการขายแบรนด์แท้ | 30–70% | 50–500 đô la | หมายเลข OE + แบรนด์ |
-| รถเก่าหรือหายาก | ใช้แล้ว/รื้อ | 30–50% | 1 cái+ | สภาพและความพอดี |
-| Tôi có thể mua xe điện EV | ผลิตซ้ำ | 40–70% | 1 cái+ | รายงานการรับประกันและการทดสอบ |
-| ฉลากที่กำหนดเองหรือส่วนตัว | ผู้ผลิตหลังการขาย | แตกต่างกันไป | 500+ | Địa chỉ IP |
+| người mua cần | Thể loại tốt nhất | Điển hình giá so với mới | số lượng đặt hàng tối thiểu | Kiểm tra chìa khóa |
+| --- | --- | --- | --- | --- |
+| Xe mới dưới bảo hành | OEM kênh | 100% (tham khảo) | Đại lý kênh | Hóa đơn đại lý |
+| Phần mặc định kỳ, ngân sách riêng | aftermarket, chính hãng thương hiệu | 30–70% | 50–500 chiếc | số OE + thương hiệu |
+| Cũ hay hiếm xe | Đã sử dụng/tháo dỡ | 30–50% | 1 cái+ | Tình trạng và phù hợp |
+| động cơ, hộp số, dẫn động EV | tái chế | 40–70% | 1 cái+ | bảo hành và báo cáo thử nghiệm |
+| Tùy chỉnh hoặc nhãn riêng | aftermarket nhà sản xuất | Khác nhau | Hơn 500 chiếc | khuôn mẫu và đồ gá và điều khoản IP |
 
-Mô hình rất đơn giản. Phần càng cụ thể và quan trọng về mặt an toàn thì bạn càng nên đầu tư vào việc xác minh. Lưỡi gạt nước cần được kiểm tra độ vừa vặn. Túi khí cần có chứng chỉ và kênh có thể theo dõi.
+Mô hình rất đơn giản. Phần càng cụ thể và quan trọng về mặt an toàn thì Quý khách càng nên đầu tư vào việc xác minh. Lưỡi gạt nước cần được kiểm tra độ vừa vặn. Túi khí cần có chứng chỉ và kênh có thể theo dõi.
 
 ## Thị trường Trung Quốc không phải là thị trường toàn cầu
 
@@ -142,11 +142,11 @@ Vào năm 2025, nguồn cung OEM chiếm 69,3% thị trường linh kiện của
 
 Tuy nhiên, nó đang bắt kịp. Thị phần hậu mãi của Trung Quốc đã tăng 4,1 điểm trong 4 năm, gấp hơn ba lần tốc độ toàn cầu. Người điều khiển là đội xe. Trung Quốc có 78 triệu ô tô vào năm 2010 và 366 triệu vào năm 2025, mức tăng trưởng kép khoảng 10,9% một năm. Hơn một nửa số xe du lịch hiện nay đã trên 7 tuổi và đó là độ tuổi mà nhu cầu thay thế tăng cao.
 
-| ตลาด | OEM cho năm 2025 | năm 2025 | ทิศทาง |
-|---|---|---|---|
-| ทั่วโลก | 62,4% | 37,6% | หลังการขายเพิ่มขึ้นอย่างช้าๆ |
-| bạn | 69,3% | 30,7% | 3 phần 3 |
-| ตลาดตะวันตกที่เป็นผู้ใหญ่ | ต่ำกว่า | tỷ lệ 40% | การผลิตซ้ำมากกว่า 70% vào buổi sáng |
+| thị trường | OEM chia sẻ 2025 | aftermarket chia sẻ 2025 | Hướng |
+| --- | --- | --- | --- |
+| Toàn cầu | 62,4% | 37,6% | aftermarket tăng chậm |
+| Trung Quốc | 69,3% | 30,7% | aftermarket tăng nhanh hơn gấp 3 lần |
+| Thị trường phương Tây trưởng thành | Thấp hơn | Trên 40% | Tái sản xuất trên 70% AM |
 
 Trung Quốc cũng đang chuyển hướng sang năng lượng mới nhanh hơn bất cứ nơi nào khác. Tỷ lệ thâm nhập năng lượng mới đã vượt qua 53% vào năm 2025 và các bộ phận năng lượng mới đã chiếm 41,4% thị trường nội địa. Các nhà phân tích kỳ vọng các bộ phận năng lượng mới sẽ vượt qua các bộ phận xăng dầu vào năm 2027, sớm hơn sáu đến bảy năm so với dự báo toàn cầu.
 
@@ -156,26 +156,26 @@ Thể loại nào cũng có bẫy. Biết họ là một phần của việc tì
 
 - **"Bản gốc" không phải lúc nào cũng là bản gốc.** Mã OE thường thuộc về nhà máy hợp đồng chứ không phải hãng xe. Một thử nghiệm trong ngành cho thấy các bộ phận có nhãn gốc được lấy mẫu ở mức 10%, trong khi các bộ phận có nhãn hiệu của cùng dòng được lấy mẫu ở mức 30%.
 - **Bản sao rẻ tiền có thể nguy hiểm.** Truyền thông nhà nước đã tiết lộ một cánh tay điều khiển được làm bằng gang cấp thấp giả dạng là sắt dẻo. Sức mạnh mệt mỏi giảm 60%. Cảm biến oxy giả gây ra lỗi ECU và mức tiêu thụ nhiên liệu tăng 40%.
-- **Các chứng chỉ cần kiểm tra.** Xác minh IATF 16949 trên trang web của cơ quan cấp. Xác nhận địa chỉ khớp với nhà máy bạn đang mua.
-- **Fitment đánh bại giá.** Khớp số OE trước, sau đó là số VIN. Thử lắp mẫu trước thùng chứa.
+- **Các chứng chỉ cần kiểm tra.** Xác minh IATF 16949 trên trang web của cơ quan cấp. Xác nhận địa chỉ khớp với nhà máy Quý khách đang mua.
+- **Fitment đánh bại giá.** Khớp số OE trước, sau đó là số VIN. Thử lắp mẫu trước container.
 
 Một người mua đội xe đã tiết kiệm được 200 CNY cho một bộ cảm biến và mất nhiều hơn về nhiên liệu cũng như thời gian ngừng hoạt động. Phần rẻ lại là phần đắt. [Hướng dẫn về rủi ro tìm nguồn cung ứng](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/) của chúng tôi đi sâu hơn về gian lận và sai sót về chất lượng.
 
-## Bạn nên tìm nguồn danh mục nào?
+## Quý khách nên tìm nguồn danh mục nào?
 
 Sử dụng điều này như một điểm khởi đầu, không phải là một quy tắc.
 
 - **Các đơn đặt hàng hỗn hợp nhỏ:** các bộ phận hao mòn hậu mãi. MOQ thấp, kho rộng, mẫu nhanh. Bắt đầu ở đây.
 - **Xe cũ, hiếm:** đã qua sử dụng và tháo dỡ phụ tùng. Kiểm tra tình trạng và sự phù hợp trực tiếp hoặc bằng video.
 - **Động cơ, hộp số, bộ truyền động EV:** các bộ phận được tái sản xuất có bảo hành bằng văn bản và báo cáo thử nghiệm.
-- **Khối lượng và mối quan hệ nhà cung cấp:** Các bộ phận có thông số kỹ thuật OEM. Bạn cần chứng nhận và một vị trí sản xuất.
-- **Nhãn hiệu tùy chỉnh hoặc riêng:** một nhà sản xuất hậu mãi với công cụ do bạn sở hữu.
+- **Khối lượng và mối quan hệ nhà cung cấp:** Các bộ phận có thông số kỹ thuật OEM. Quý khách cần chứng nhận và một vị trí sản xuất.
+- **Nhãn hiệu tùy chỉnh hoặc riêng:** một nhà sản xuất hậu mãi với công cụ do Quý khách sở hữu.
 
 Sự cảnh báo về EV rất quan trọng. Việc sửa chữa hệ thống truyền động điện bị chi phối bởi các nhà sản xuất ô tô và mạng lưới được ủy quyền. Họ sử dụng khóa OTA, dữ liệu đóng và chẩn đoán độc quyền để kiểm soát việc sửa chữa sâu. Các cửa hàng hậu mãi độc lập đấu tranh để thâm nhập. Tìm nguồn linh kiện EV từ các cụm công nghiệp được chứng nhận, như [Hướng dẫn về linh kiện EV](https://pepveri.com/vi/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/) của chúng tôi giải thích.
 
-Nếu bạn vẫn không chắc nhà cung cấp thuộc nhóm nào, hãy hỏi trực tiếp. Một nhà máy tốt sẽ cho bạn biết họ cung cấp chương trình xe nào và bán qua kênh nào. Một câu trả lời mơ hồ là tín hiệu để bạn nhìn xa hơn. [Hướng dẫn kiểm tra nhà cung cấp](https://pepveri.com/vi/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/) của chúng tôi cho biết những gì cần yêu cầu.
+Nếu Quý khách vẫn không chắc nhà cung cấp thuộc nhóm nào, hãy hỏi trực tiếp. Một nhà máy tốt sẽ cho Quý khách biết họ cung cấp chương trình xe nào và bán qua kênh nào. Một câu trả lời mơ hồ là tín hiệu để Quý khách nhìn xa hơn. [Hướng dẫn kiểm tra nhà cung cấp](https://pepveri.com/vi/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/) của chúng tôi cho biết những gì cần yêu cầu.
 
-Đây là một kịch bản gắn kết nó lại với nhau. Một nhà phân phối ở Ba Lan cần 300 má phanh cho một chiếc sedan đã 5 năm tuổi. Anh ta không cần thông số kỹ thuật của dây chuyền lắp ráp và chiếc xe vẫn được sử dụng phổ biến trên đường. Anh ta tìm nguồn đệm lót hậu mãi có thương hiệu chính hãng từ một nhà máy ở Ôn Châu với giá chỉ bằng một nửa giá đại lý, có chứng chỉ IATF 16949 và tài liệu tham khảo chéo OE. Sáu tháng sau, anh ấy cần một ECU hiếm cho một mẫu xe đã ngừng sản xuất. Không có nhà máy nào làm nó mới. Anh ta tìm thấy một thiết bị đã qua sử dụng đã được thử nghiệm thông qua một người tháo dỡ và kiểm tra nó bằng video trước khi mua. Cùng một người mua, hai loại, hai phương pháp. Kỹ năng là biết cái nào phù hợp với thứ tự trước mặt bạn.
+Đây là một kịch bản gắn kết nó lại với nhau. Một nhà phân phối ở Ba Lan cần 300 má phanh cho một chiếc sedan đã 5 năm tuổi. Anh ta không cần thông số kỹ thuật của dây chuyền lắp ráp và chiếc xe vẫn được sử dụng phổ biến trên đường. Anh ta tìm nguồn đệm lót hậu mãi có thương hiệu chính hãng từ một nhà máy ở Ôn Châu với giá chỉ bằng một nửa giá đại lý, có chứng chỉ IATF 16949 và tài liệu tham khảo chéo OE. Sáu tháng sau, anh ấy cần một ECU hiếm cho một mẫu xe đã ngừng sản xuất. Không có nhà máy nào làm nó mới. Anh ta tìm thấy một thiết bị đã qua sử dụng đã được thử nghiệm thông qua một người tháo dỡ và kiểm tra nó bằng video trước khi mua. Cùng một người mua, hai loại, hai phương pháp. Kỹ năng là biết cái nào phù hợp với thứ tự trước mặt Quý khách.
 
 ## Câu hỏi thường gặp
 
@@ -185,6 +185,7 @@ Nếu bạn vẫn không chắc nhà cung cấp thuộc nhóm nào, hãy hỏi t
 <summary>Trả lời</summary>
 
 Các bộ phận OEM được sản xuất theo thông số kỹ thuật của nhà sản xuất xe và cung cấp cho dây chuyền lắp ráp. Các bộ phận hậu mãi được sản xuất bởi bất kỳ nhà sản xuất nào để bán trên thị trường sửa chữa. Một bộ phận hậu mãi có thể đáp ứng hoặc đánh bại thông số kỹ thuật ban đầu, nhưng nó không được cung cấp qua kênh của nhà sản xuất ô tô.
+
 </details>
 
 **2. Các bộ phận hậu mãi có chất lượng thấp hơn OEM?**
@@ -193,6 +194,7 @@ Các bộ phận OEM được sản xuất theo thông số kỹ thuật của n
 <summary>Trả lời</summary>
 
 Không phải lúc nào cũng vậy. Nhiều thương hiệu hậu mãi cũng là nhà cung cấp OEM và bán bộ phận tương tự trong bao bì chung với giá thấp hơn. Chất lượng khác nhau, vì vậy hãy kiểm tra chứng chỉ, thông số vật liệu và dữ liệu lắp đặt thay vì nhãn.
+
 </details>
 
 **3. Phụ tùng ô tô đã qua sử dụng hoặc tháo dỡ là gì?**
@@ -201,6 +203,7 @@ Không phải lúc nào cũng vậy. Nhiều thương hiệu hậu mãi cũng l�
 <summary>Trả lời</summary>
 
 Các bộ phận đã qua sử dụng được lấy ra khỏi xe phế liệu hoặc xe bị tai nạn và bán lại. Chúng có giá khoảng 30% đến 50% các bộ phận mới và phù hợp với những chiếc xe cũ mà bộ phận mới không đáng tiền. Tình trạng và bảo hành khác nhau, vì vậy hãy kiểm tra trước khi mua.
+
 </details>
 
 **4. Phụ tùng ô tô tái sản xuất là gì?**
@@ -209,6 +212,7 @@ Các bộ phận đã qua sử dụng được lấy ra khỏi xe phế liệu h
 <summary>Trả lời</summary>
 
 Các bộ phận được tái sản xuất được xây dựng lại theo thông số kỹ thuật ban đầu từ các lõi đã qua sử dụng, với các bộ phận bị mòn được thay thế và thử nghiệm. Sản lượng tái sản xuất của Trung Quốc đã vượt 40 tỷ CNY vào năm 2025, nhưng chỉ bằng 10% thị trường hậu mãi, so với trên 70% ở các thị trường phương Tây trưởng thành.
+
 </details>
 
 **5. Số OE là gì và tại sao nó lại quan trọng?**
@@ -216,15 +220,17 @@ Các bộ phận được tái sản xuất được xây dựng lại theo thô
 <details>
 <summary>Trả lời</summary>
 
-Số OE là số bộ phận thiết bị gốc. Đó là cách đáng tin cậy nhất để kết hợp một bộ phận với một chiếc xe. Hình ảnh có thể gây nhầm lẫn, nhưng số OE cộng với số VIN cho phép nhà cung cấp xác nhận phiên bản chính xác trước khi bạn đặt hàng.
+Số OE là số bộ phận thiết bị gốc. Đó là cách đáng tin cậy nhất để kết hợp một bộ phận với một chiếc xe. Hình ảnh có thể gây nhầm lẫn, nhưng số OE cộng với số VIN cho phép nhà cung cấp xác nhận phiên bản chính xác trước khi Quý khách đặt hàng.
+
 </details>
 
-**6. Tại sao phụ tùng \"chính hãng\" ở Trung Quốc lại đắt hơn nhiều?**
+**6. Tại sao phụ tùng “chính hãng” ở Trung Quốc lại đắt hơn nhiều?**
 
 <details>
 <summary>Trả lời</summary>
 
 Một phần của khoảng cách là tỷ lệ giữa các bộ phận trên toàn bộ xe, vượt quá 400% đối với nhiều mẫu xe. Một phần là do thương hiệu: mã OE thường thuộc về nhà máy hợp đồng chứ không phải nhà sản xuất ô tô. Bộ phận tương tự có thể được bán với giá thấp hơn nhiều trong bao bì chung.
+
 </details>
 
 **7. Các bộ phận xe điện có được xử lý theo cách tương tự ở thị trường hậu mãi không?**
@@ -233,6 +239,7 @@ Một phần của khoảng cách là tỷ lệ giữa các bộ phận trên to
 <summary>Trả lời</summary>
 
 Không. Việc sửa chữa hệ thống truyền động điện bị chi phối bởi các nhà sản xuất ô tô và mạng lưới được ủy quyền thông qua khóa OTA, công cụ chẩn đoán và truy cập dữ liệu. Các cửa hàng hậu mãi độc lập đang gặp khó khăn trong việc tiến sâu vào lĩnh vực sửa chữa xe điện. Thay vào đó, hãy tìm nguồn thành phần EV từ các cụm được chứng nhận.
+
 </details>
 
 **8. Người mua nhỏ nên tìm nguồn hàng nào từ Trung Quốc?**
@@ -241,6 +248,7 @@ Không. Việc sửa chữa hệ thống truyền động điện bị chi phố
 <summary>Trả lời</summary>
 
 Bắt đầu với các bộ phận hao mòn hậu mãi cho các đơn hàng hỗn hợp nhỏ. Sử dụng các bộ phận đã qua sử dụng cho các mẫu cũ hoặc hiếm. Đặt trước các bộ phận có thông số kỹ thuật OEM cho người mua với số lượng lớn và mối quan hệ với nhà cung cấp. Một đại lý tìm nguồn cung ứng có thể xác minh loại nhà cung cấp thực sự bán.
+
 </details>
 
 ## Tài nguyên liên quan
@@ -251,13 +259,13 @@ Bắt đầu với các bộ phận hao mòn hậu mãi cho các đơn hàng h�
 - [Tìm nguồn cung ứng phụ tùng ô tô hậu mãi từ Trung Quốc: Cấp độ chất lượng và sai lầm](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/) — cấp độ hậu mãi bị phá vỡ như thế nào.
 - [Mã bộ phận OE là gì và cách sử dụng nó khi tìm nguồn cung ứng ở Trung Quốc](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-part-number-sourcing-auto-parts-china/) — sử dụng số này để so sánh các cấp độ.
 - [Giải thích về phụ tùng ô tô OE, OEM, VIN, Chính hãng và Hậu mãi](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-oem-vin-genuine-aftermarket-parts-difference/) — xem xét kỹ hơn về hai cấp độ tìm nguồn cung ứng.
-- [Tìm các nhà máy composite sợi carbon đáng tin cậy ở Trung Quốc](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/carbon-fiber-composite-factories-china/) — phân loại các nhà cung cấp carbon trước khi đưa bạn vào danh sách rút gọn.
+- [Tìm các nhà máy composite sợi carbon đáng tin cậy ở Trung Quốc](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/carbon-fiber-composite-factories-china/) — phân loại các nhà cung cấp carbon trước khi đưa Quý khách vào danh sách rút gọn.
 - [Tại sao phải làm việc với đại lý tìm nguồn cung ứng phụ tùng ô tô Trung Quốc](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) — giá trị, phí và phụ tùng xe điện.
 - [Xác minh nhà cung cấp phụ tùng ô tô trước khi đặt hàng số lượng lớn](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) — danh sách kiểm tra thẩm định sâu sắc.
 - [Triển lãm và giới thiệu thương mại phụ tùng ô tô](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/auto-parts-trade-shows-referrals/) — nhà cung cấp được xác minh nguồn tại Trung Quốc.
 - [Tìm nguồn cung ứng phụ tùng ô tô trên Alibaba & 1688](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/sourcing-auto-parts-alibaba-1688/) — những lời khuyên thiết thực dành cho người mua hàng hậu mãi.
 - [So sánh các kênh tìm nguồn cung ứng phụ tùng ô tô tại Trung Quốc](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-sourcing-channels/) — Alibaba, 1688, chương trình và thị trường.
-- [Sự khác biệt giữa nhà máy, thương nhân, nhà phân phối và nhà bán buôn](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/) — loại nhà cung cấp nào phù hợp với đơn đặt hàng của bạn.
+- [Sự khác biệt giữa nhà máy, thương nhân, nhà phân phối và nhà bán sỉ](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/) — loại nhà cung cấp nào phù hợp với đơn đặt hàng của Quý khách.
 - [Dữ liệu & xu hướng xuất khẩu phụ tùng ô tô của Trung Quốc năm 2026](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-export-data-trends/) — những con số được giải mã cho người mua.
 - [Cách tìm nhà cung cấp phụ tùng ô tô đáng tin cậy ở Trung Quốc](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/find-reliable-auto-parts-suppliers/) — toàn bộ quy trình tìm kiếm và kiểm tra nhà cung cấp.
 - [Thị trường sợi carbon và các nhà máy chuyên dụng](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/industrial-clusters-markets/carbon-fiber-markets-vs-factories/) — lộ trình tìm nguồn cung ứng nào phù hợp.
@@ -265,10 +273,10 @@ Bắt đầu với các bộ phận hao mòn hậu mãi cho các đơn hàng h�
 
 - [Hướng dẫn chuỗi cung ứng phụ tùng ô tô Trung Quốc](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/) — từ nguyên liệu đến xuất khẩu.
 - [Tổng quan về cụm công nghiệp phụ tùng ô tô Trung Quốc](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-industrial-clusters/) — bản đồ quốc gia.
-- [Hướng dẫn thị trường bán buôn phụ tùng ô tô Trung Quốc](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-wholesale-markets-guide/) — chọn đúng thị trường.
+- [Hướng dẫn thị trường bán sỉ phụ tùng ô tô Trung Quốc](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/industrial-clusters-markets/china-auto-parts-wholesale-markets-guide/) — chọn đúng thị trường.
 - [Rủi ro tìm nguồn cung ứng thường gặp và cách đại lý trợ giúp](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/) — tránh lừa đảo và giao hàng sai.
 - [Tham quan các chợ và nhà máy phụ tùng ô tô Trung Quốc](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) — lên kế hoạch cho chuyến đi trực tiếp.
-- [Chợ bán buôn phụ tùng ô tô Quảng Châu](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangzhou-wholesale-auto-parts-markets/) — lộ trình ba ngày.
+- [Chợ bán sỉ phụ tùng ô tô Quảng Châu](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangzhou-wholesale-auto-parts-markets/) — lộ trình ba ngày.
 - [Cụm thị trường hậu mãi Ôn Châu và Rui'an](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/industrial-clusters-markets/wenzhou-ruan-auto-parts-clusters/) — phụ tùng hao mòn trên quy mô lớn.
 - [Các tấm thân xe và bộ phận va chạm Thường Châu](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/industrial-clusters-markets/changzhou-auto-parts-hub/) — Các bộ phận thân xe cấp OEM.
 - [Trung tâm phụ tùng ô tô Quảng Đông](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/industrial-clusters-markets/guangdong-auto-parts-hubs/) — Quảng Châu, Phật Sơn và Thâm Quyến.
@@ -284,4 +292,4 @@ Bắt đầu với các bộ phận hao mòn hậu mãi cho các đơn hàng h�
 
 Pepveri xác minh nhà cung cấp thực sự bán hàng qua kênh nào, kiểm tra số OE và chứng chỉ, đồng thời tổng hợp các lô hàng cho người mua ở hơn 80 quốc gia. Chúng tôi cung cấp nguồn hàng trên các kênh OEM, hậu mãi và đã qua sử dụng với mức giá minh bạch.
 
-[Hãy trao đổi với nhóm của chúng tôi về đơn đặt hàng phụ tùng ô tô tiếp theo của bạn](https://pepveri.com/vi/contact/#rfq)
+[Hãy trao đổi với nhóm của chúng tôi về đơn đặt hàng phụ tùng ô tô tiếp theo của Quý khách](https://pepveri.com/vi/contact/#rfq)

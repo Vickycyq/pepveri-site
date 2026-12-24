@@ -1,9 +1,9 @@
 ---
-title: "Hướng dẫn tìm nguồn cung ứng phụ tùng ô tô Trung Quốc"
+title: "Hướng dẫn tìm nguồn phụ tùng ô tô từ Trung Quốc"
 layout: "hub"
 cat: "auto-parts-sourcing-basics"
 accent: "Hướng dẫn tìm nguồn cung ứng"
-lead: "Trình tự thực tế cho đơn hàng đầu tiên: xác định bộ phận, đưa vào danh sách rút gọn các nhà máy, kiểm tra đồ đạc, sau đó mở thùng chứa."
+lead: "Hướng dẫn tìm nguồn phụ tùng ô tô từ Trung Quốc: cách nhập khẩu, kênh tìm nguồn, xác minh nhà máy và báo giá."
 url: "/vi/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/"
 weight: 2
 ---

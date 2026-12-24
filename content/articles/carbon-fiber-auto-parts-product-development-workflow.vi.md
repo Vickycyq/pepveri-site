@@ -1,7 +1,7 @@
 ---
-title: "Quy trình phát triển sản phẩm phụ tùng ô tô bằng sợi carbon: Quét 3D, Khuôn mẫu, Xếp chồng, Chữa bệnh"
-description: "Thực hiện theo bộ phận ô tô bằng sợi carbon tùy chỉnh từ quét 3D đến CAD, khuôn mẫu, bố trí, xử lý và cắt bằng nồi hấp. Tìm hiểu những bằng chứng cần kiểm tra ở từng giai đoạn."
-lead: "Thực hiện theo bộ phận ô tô bằng sợi carbon tùy chỉnh từ quét 3D đến CAD, khuôn mẫu, bố trí, xử lý và cắt bằng nồi hấp. Tìm hiểu những bằng chứng cần kiểm tra ở từng giai đoạn."
+title: "Phát triển phụ tùng sợi carbon: từ quét 3D đến khuôn"
+description: "Quy trình phát triển phụ tùng sợi carbon: quét 3D sang CAD, thiết kế khuôn mẫu, xếp lớp, đóng rắn trong autoclave và kiểm tra thành phẩm."
+lead: "Quy trình phát triển phụ tùng sợi carbon: quét 3D sang CAD, thiết kế khuôn mẫu, xếp lớp, đóng rắn trong autoclave và kiểm tra thành phẩm."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Cân nhắc tìm nguồn cung ứng"
@@ -10,46 +10,46 @@ weight: 30
 date: "2026-12-11"
 draft: false
 faqs:
-  - q: "Quy trình phát triển phụ tùng ô tô bằng sợi carbon tùy chỉnh là gì?"
-    a: "Nó diễn ra từ việc quét 3D một chiếc xe thật, thông qua kỹ thuật đảo ngược từ quét sang CAD, khuôn làm việc và khuôn sản xuất, cắt và sắp xếp sơ bộ, đóng bao chân không và xử lý bằng nồi hấp, sau đó cắt CNC, hoàn thiện và kiểm tra. Mỗi giai đoạn tạo ra bằng chứng mà bạn có thể kiểm tra trước khi bắt đầu giai đoạn tiếp theo."
+  - q: "Quy trình làm việc để phát triển phụ tùng ô tô bằng sợi carbon tùy chỉnh là gì?"
+    a: "Nó chạy từ quét 3D một chiếc xe thật, thông qua kỹ thuật đảo ngược quét sang CAD, khuôn làm việc và khuôn sản xuất, cắt và xếp lớp sơ chế, đóng bao chân không và xử lý bằng nồi hấp, sau đó cắt CNC, hoàn thiện và kiểm tra. Mỗi giai đoạn tạo ra bằng chứng mà Quý khách có thể kiểm tra trước khi bắt đầu giai đoạn tiếp theo."
   - q: "Tại sao các bộ phận bằng sợi carbon lại bắt đầu bằng quá trình quét 3D?"
-    a: "Bởi vì một bộ phận phải tuân theo đường nét thân xe không thể được thiết kế từ ảnh hoặc mẫu của thương hiệu khác. Máy quét laser sẽ chụp được bề mặt thật mà không cần loại bỏ hay khoan bất cứ thứ gì. Đối với công việc lắp đặt bên ngoài, độ chính xác quét thường khoảng 0,1 đến 0,5 mm là phạm vi hoạt động."
+    a: "Bởi vì một bộ phận phải theo đường nét thân xe thì không thể thiết kế từ ảnh hay mẫu của hãng khác. Quét laser sẽ chụp được bề mặt thực mà không cần loại bỏ hoặc khoan bất cứ thứ gì. Đối với công việc lắp đặt bên ngoài, độ chính xác quét khoảng 0,1 đến 0,5 mm thường là phạm vi làm việc."
   - q: "Sự khác biệt giữa khuôn làm việc và khuôn sản xuất là gì?"
-    a: "Khuôn làm việc là khuôn mẫu chính, được gia công từ CAD đã được phê duyệt và hoàn thiện bằng tay. Khuôn sản xuất được làm từ khuôn mẫu đó, thường bằng sợi carbon hoặc nhôm, và là thứ thực sự tạo nên các bộ phận của bạn. Bất kỳ sai sót nào trên bề mặt khuôn làm việc đều được sao chép vào khuôn sản xuất và sau đó vào mọi bộ phận mà nó tạo ra."
+    a: "Khuôn làm việc là khuôn chính, được gia công từ CAD đã được phê duyệt và hoàn thiện bằng tay. Khuôn sản xuất được làm từ bản gốc đó, thường bằng sợi carbon hoặc nhôm và là thứ thực sự tạo nên các bộ phận của Quý khách. Bất kỳ khuyết tật nào trên bề mặt khuôn làm việc đều được sao chép vào khuôn sản xuất và sau đó vào mọi bộ phận mà nó tạo ra."
   - q: "Sách nhiều lớp là gì và tại sao tôi nên yêu cầu một cuốn?"
-    a: "Sách xếp lớp là hướng dẫn xếp chồng. Nó liệt kê vật liệu của từng lớp, hướng sợi và vị trí trong chồng. Hướng của sợi là nơi tạo ra sức bền, vì vậy hai phần trông giống hệt nhau có thể hoạt động rất khác nhau nếu các lớp được đặt sai thứ tự. Hãy yêu cầu xem sổ xếp lớp cho phần của bạn."
+    a: "Một cuốn sách ply là hướng dẫn layup. Nó liệt kê vật liệu, hướng sợi và vị trí của từng lớp trong ngăn xếp. Hướng sợi là nơi tạo ra sức mạnh, vì vậy hai phần trông giống hệt nhau có thể hoạt động rất khác nhau nếu các lớp được đặt sai thứ tự. Yêu cầu xem sổ sách cho phần của Quý khách."
   - q: "Điều gì xảy ra trong quá trình xử lý bằng nồi hấp?"
-    a: "Bộ phận đã bố trí được niêm phong trong chân không và đặt trong nồi hấp, thường ở nhiệt độ khoảng 120°C và 6 bar cho prereg. Nhiệt và áp suất liên kết các lớp, loại bỏ các khoảng trống và thiết lập hình dạng và đặc tính cuối cùng. Một chu trình điển hình được ghi lại và phân phối cùng với các bộ phận."
-  - q: "Phương pháp xử lý bằng lò nướng có giống phương pháp xử lý bằng nồi hấp không?"
-    a: "Không. Nồi hấp áp dụng áp suất cũng như nhiệt, giúp củng cố lớp gỗ và giảm khoảng trống. Xử lý bằng lò chân không chỉ rẻ hơn và có thể phù hợp với các bộ phận mỹ phẩm hoặc tải trọng thấp, nhưng nó sẽ không đạt được cùng khối lượng sợi hoặc hàm lượng khoảng trống. Hãy kết hợp quy trình với công việc của bộ phận."
-  - q: "Quét sang CAD cho một bộ phận bằng sợi carbon chính xác đến mức nào?"
-    a: "Nó phụ thuộc vào máy quét, kích thước bộ phận, bề mặt và cách sử dụng. Quét cầm tay khoảng 0,1 mm là phổ biến đối với công việc bên ngoài hậu mãi; kỹ thuật đảo ngược thường cần 0,05 đến 0,1 mm. Con số quan trọng là độ lệch ở các tính năng phải phù hợp, được hiển thị trên bản đồ độ lệch chứ không phải thông số kỹ thuật của máy quét tiêu đề."
+    a: "Phần đã bố trí được niêm phong trong điều kiện chân không và đặt trong nồi hấp, thường ở nhiệt độ khoảng 120°C và 6 bar đối với prereg. Nhiệt và áp suất liên kết các lớp, loại bỏ các khoảng trống và thiết lập hình dạng và tính chất cuối cùng. Một chu trình điển hình được ghi lại và phân phối cùng với các bộ phận."
+  - q: "Đóng rắn trong lò có giống như đóng rắn trong autoclave không?"
+    a: "Không. Nồi hấp áp dụng áp suất cũng như nhiệt, giúp củng cố lớp màng và giảm khoảng trống. Chỉ xử lý bằng lò chân không sẽ rẻ hơn và có thể tốt cho các bộ phận mỹ phẩm hoặc tải trọng thấp, nhưng nó sẽ không đạt được cùng khối lượng sợi hoặc hàm lượng rỗng. Hãy kết hợp quy trình với công việc của bộ phận đó."
+  - q: "Độ chính xác của việc quét sang CAD đối với bộ phận bằng sợi carbon là bao nhiêu?"
+    a: "Nó phụ thuộc vào máy quét, kích thước bộ phận, bề mặt và cách sử dụng. Quét cầm tay khoảng 0,1 mm là phổ biến cho công việc bên ngoài hậu mãi; kỹ thuật đảo ngược thường cần 0,05 đến 0,1 mm. Con số quan trọng là độ lệch ở các tính năng phải phù hợp, được hiển thị trên bản đồ độ lệch, chứ không phải thông số kỹ thuật của máy quét tiêu đề."
   - q: "Quá trình phát triển bộ phận sợi carbon tùy chỉnh mất bao lâu?"
-    a: "Một sản phẩm mỹ phẩm đơn giản có thể được vận chuyển trong vài tuần. Một bộ phận cần một khuôn làm việc mới, một số thử nghiệm xếp lớp và chu trình xử lý được ghi lại thường mất nhiều thời gian hơn. Gia công dụng cụ là khoảng thời gian lớn nhất. Hãy yêu cầu lịch trình theo từng giai đoạn với ngày lấy mẫu ở mỗi cổng."
+    a: "Một món mỹ phẩm đơn giản có thể di chuyển trong vài tuần. Một bộ phận cần một khuôn làm việc mới, một số lần thử nghiệm bố trí và một chu trình xử lý được ghi lại thường mất nhiều thời gian hơn. Công cụ là khối thời gian lớn nhất. Yêu cầu lịch trình theo từng giai đoạn với ngày mẫu tại mỗi cổng."
   - q: "Làm cách nào để kiểm tra chất lượng của bộ phận sợi carbon thành phẩm?"
-    a: "Kiểm tra kích thước so với CAD đã được phê duyệt, trọng lượng so với mục tiêu, độ hoàn thiện bề mặt so với tiêu chuẩn đã thỏa thuận và độ vừa vặn trên xe thực tế. Đối với các bộ phận kết cấu, hãy yêu cầu hồ sơ xử lý và kiểm tra từng phần hoặc phiếu giảm giá. Chỉ riêng kiểu dệt trực quan cho bạn biết rất ít về lớp gỗ bên dưới."
+    a: "Kiểm tra kích thước so với CAD đã được phê duyệt, trọng lượng so với mục tiêu, độ hoàn thiện bề mặt so với tiêu chuẩn đã thỏa thuận và độ phù hợp trên xe thực tế. Đối với các bộ phận kết cấu, hãy yêu cầu hồ sơ bảo dưỡng và phần kiểm tra hoặc phiếu kiểm tra. Chỉ dệt trực quan cho Quý khách biết rất ít về lớp laminate bên dưới."
 ---
 
 Bộ chia nằm ngang với tấm cản không bao giờ được rút ra khỏi ảnh. Một nhà máy quét chiếc xe thật và đọc trực tiếp bề mặt. Quá trình quét đó trở thành mô hình, mô hình trở thành khuôn và khuôn sẽ định hình mọi bộ phận tiếp theo. Đây là quy trình phát triển sản phẩm phụ tùng ô tô bằng sợi carbon và sai sót ở bước đầu tiên sẽ dẫn đến thành phẩm hoàn thiện.
 
-Hầu hết người mua chỉ nhìn thấy phần sáng bóng ở cuối và so sánh kiểu dệt và giá cả. Các điểm kiểm soát thực sự nằm ở trước đó, theo các bước mà họ không bao giờ nhìn thấy. Hướng dẫn này sẽ trình bày từng giai đoạn và chỉ ra những bằng chứng cần yêu cầu trước khi bạn thanh toán cho giai đoạn tiếp theo.
+Hầu hết người mua chỉ nhìn thấy phần sáng bóng ở cuối và so sánh kiểu dệt và giá cả. Các điểm kiểm soát thực sự nằm ở trước đó, theo các bước mà họ không bao giờ nhìn thấy. Hướng dẫn này sẽ trình bày từng giai đoạn và chỉ ra những bằng chứng cần yêu cầu trước khi Quý khách thanh toán cho giai đoạn tiếp theo.
 
 ## Tại sao sợi carbon lại đi theo con đường khác với nhựa hoặc kim loại
 
-Quy trình làm việc trong hướng dẫn này không phải là một biến thể của ép phun. Đó là một trình tự khác vì vật liệu hoạt động khác. Với chất liệu nhựa, máy tạo hình chỉ trong vài giây. Trong vật liệu tổng hợp, lớp đắp tạo nên độ bền và việc xử lý đồng thời tạo ra hình dạng. Bạn không thể kiểm tra một bộ phận đúc hoàn thiện và cho rằng quy trình đã đúng.
+Quy trình làm việc trong hướng dẫn này không phải là một biến thể của ép phun. Đó là một trình tự khác vì vật liệu hoạt động khác. Với chất liệu nhựa, máy tạo hình chỉ trong vài giây. Trong vật liệu tổng hợp, lớp đắp tạo nên độ bền và việc xử lý đồng thời tạo ra hình dạng. Quý khách không thể kiểm tra một bộ phận đúc hoàn thiện và cho rằng quy trình đã đúng.
 
 Ba sự khác biệt đẩy mọi thứ đi xuống.
 
 - **Hướng sợi là độ bền.** Cùng một loại vải được đặt ở một góc khác sẽ tạo ra một phần khác.
 - **Khuôn là bề mặt.** Một lỗ hổng trong khuôn xuất hiện trên mọi chi tiết thoát ra khỏi khuôn.
-- **Cure thiết lập các đặc tính.** Nhiệt độ, áp suất và thời gian quyết định loại laminate bạn thực sự có được.
+- **Cure thiết lập các đặc tính.** Nhiệt độ, áp suất và thời gian quyết định loại laminate Quý khách thực sự có được.
 
-| เคนนารี | ฟอร์มูลา โอบราบอตกี ทัมปปอนโนฟ | Bạn có thể làm điều đó một cách dễ dàng. |
-|---|---|---|
-| อธิบาย форма | Bạn có thể làm điều đó | Bạn có thể làm điều đó và làm điều đó. |
-| อูเน ฟอร์ซ เซดี เด | วัสดุ กรีจิโอ | Geben Sie ตาย Faser และร่ำรวย Sie aus และขายดี Sie ตาย Kappen |
-| เทมป เดอ ฟาร์ราดส | Через минуту в поездке | bạn có thể làm được điều đó. |
-| ปุยอิสปอร์ต | เปซาโคเนเชเนีย | Nếu bạn muốn, hãy đăng ký Prozessregister. |
+| sân khấu | Ép phun hoặc dập | sợi carbon tổng hợp |
+| --- | --- | --- |
+| Hình dạng được xác định bởi | Khoang thép khuôn mẫu | Xếp thành khuôn mẫu, sau đó đóng rắn |
+| Sức mạnh đến từ | Chất liệu cấp | Loại sợi, hướng và lớp đơn hàng |
+| Thời gian chu kỳ | Giây đến phút | Chu kỳ đóng rắn tính bằng giờ |
+| Những gì Quý khách có thể kiểm tra | Phần hoàn thiện | Mỗi giai đoạn, cộng với hồ sơ quy trình |
 
 Một người mua từng hỏi tại sao mui xe bằng carbon có giá gấp 5 lần mui xe bằng nhựa và trông giống nhau trên kệ. Câu trả lời nằm ở những bậc thang chứ không phải ở cái kệ. Dụng cụ được hoàn thiện bằng tay và quá trình xử lý được ghi lại. [Hướng dẫn bố trí prepreg và ướt](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-auto-parts-prepreg-wet-layup-dry-carbon/) của chúng tôi giải thích về nền tảng vật liệu.
 
@@ -57,7 +57,7 @@ Một người mua từng hỏi tại sao mui xe bằng carbon có giá gấp 5 
 
 Một bộ phận lắp đặt phải đi theo cơ thể mà nó đặt lên. Hình ảnh bị bóp méo. Mẫu của thương hiệu khác có dung sai cho phép của thương hiệu đó. Trong quy trình phát triển sản phẩm phụ tùng ô tô bằng sợi carbon, quá trình quét laser sẽ ghi lại bề mặt thực tế mà không cần tháo chốt, khoan hoặc chạm vào ô tô.
 
-Người vận hành di chuyển máy quét qua bảng điều khiển và phần mềm sẽ ghép các điểm thành mô hình. Đối với một bảng điều khiển lớn, độ chính xác về thể tích quan trọng hơn số tiêu đề. Lỗi tăng theo kích thước quét, do đó, máy quét được trích dẫn ở mức 0,020 mm cộng với 0,040 mm trên mét hoạt động rất khác trên nắp ca-pô hai mét so với trên giá đỡ nhỏ.
+Người vận hành di chuyển máy quét qua bảng điều khiển và phần mềm sẽ ghép các điểm thành mô hình. Đối với một bảng điều khiển lớn, độ chính xác về thể tích quan trọng hơn số tiêu đề. Lỗi tăng theo kích thước quét, do đó, máy quét được ghi ở mức 0,020 mm cộng với 0,040 mm trên mét hoạt động rất khác trên nắp ca-pô hai mét so với trên giá đỡ nhỏ.
 
 ### Độ chính xác thực sự quan trọng đối với một bộ phận lắp ráp
 
@@ -71,7 +71,7 @@ Bề mặt sáng bóng hoặc tối màu cần phun mờ trước khi quét. L�
 
 Máy quét và máy đo tọa độ thực hiện các công việc khác nhau. Máy quét phát hiện hiện tượng cong vênh và đàn hồi trên toàn bộ bề mặt. CMM chứng nhận một số tính năng có dung sai chặt chẽ. Trong một nghiên cứu về cửa ô tô, CMM cần bốn giờ đo cộng với nhiều ngày lập trình cho 400 tính năng; máy quét mất ba mươi phút. Cách thiết lập tốt nhất sử dụng cả hai: quét trước, sau đó đo các điểm quan trọng.
 
-## Bước 2 - Quét sang CAD Biến điểm thành mô hình mà bạn có thể sản xuất
+## Bước 2 - Quét sang CAD Biến điểm thành mô hình mà Quý khách có thể sản xuất
 
 Quét là một đám mây điểm. Nó không phải là một tập tin CAD mà thợ làm khuôn có thể cắt thép từ đó. Ai đó phải biến bề mặt thành dạng hình học có thể sử dụng được và bước đó quyết định bộ phận sẽ được tạo ra như thế nào.
 
@@ -89,7 +89,7 @@ Một người phục chế đã gửi một chiếc khung bezel bị mòn đi �
 
 Đây là giai đoạn mà người mua hiểu ít nhất và là giai đoạn gây ra thiệt hại thầm lặng nhất trong quy trình phát triển sản phẩm phụ tùng ô tô bằng sợi carbon. Khuôn được gia công từ CAD là khuôn làm việc hoặc khuôn chính. Nó được cắt trên máy CNC, thường từ Ureol hoặc nhôm, sau đó được hoàn thiện bằng tay. Một số bậc thầy mất nhiều ngày xay xát; những cái lớn mất hơn mười.
 
-Khuôn làm việc không tạo ra các bộ phận của bạn. Nó tạo ra khuôn sản xuất, thường là từ sợi carbon hoặc nhôm, thực sự tạo thành từng mảnh và phải tồn tại trong nhiệt độ và áp suất nồi hấp mà không di chuyển.
+Khuôn làm việc không tạo ra các bộ phận của Quý khách. Nó tạo ra khuôn sản xuất, thường là từ sợi carbon hoặc nhôm, thực sự tạo thành từng mảnh và phải tồn tại trong nhiệt độ và áp suất nồi hấp mà không di chuyển.
 
 ### Tại sao bề mặt của bản gốc sao chép vào mọi phần
 
@@ -105,11 +105,11 @@ Bây giờ vải trở thành một phần. Prepreg, vải carbon được tẩm
 
 Bước này chống lại sự tự động hóa. Một người sẽ quyết định xem mỗi lớp có phẳng hay không và liệu sợi dệt có thẳng hàng hay không. Hai bộ phận có thể sử dụng cùng một loại vải và khuôn nhưng vẫn khác nhau vì cách bố trí khác nhau.
 
-### Cuốn sách nhiều lớp cho bạn biết điều gì - và tại sao phải yêu cầu nó
+### Cuốn sách nhiều lớp cho Quý khách biết điều gì - và tại sao phải yêu cầu nó
 
 Cuốn sách ply là hướng dẫn layup. Nó liệt kê vật liệu, hướng sợi và vị trí của từng lớp trong ngăn xếp. Một trình tự điển hình có thể đặt một lớp màn che bề mặt trước tiên để tạo vẻ ngoài, sau đó là các lớp cấu trúc ở góc 0 và 90 độ, sau đó là lõi, sau đó là các lớp nền. Mệnh lệnh quyết định sức mạnh nằm ở đâu.
 
-Nếu một giá đỡ được thiết kế để chịu tải dọc theo chiều dài của nó và các lớp được đặt ngang qua nó thì bộ phận đó có thể trông hoàn hảo và sớm bị hỏng. Yêu cầu cuốn sách lớp cho phần của bạn. Bạn không cần phải đọc từng dòng. Bạn cần biết cái đó tồn tại và nhà máy tuân theo nó.
+Nếu một giá đỡ được thiết kế để chịu tải dọc theo chiều dài của nó và các lớp được đặt ngang qua nó thì bộ phận đó có thể trông hoàn hảo và sớm bị hỏng. Yêu cầu cuốn sách lớp cho phần của Quý khách. Quý khách không cần phải đọc từng dòng. Quý khách cần biết cái đó tồn tại và nhà máy tuân theo nó.
 
 - Vật liệu lớp và trọng lượng.
 - Góc sợi cho mỗi lớp.
@@ -126,29 +126,29 @@ Layup một mình không phải là một phần. Các lớp phải hợp nhất
 
 ### Tại sao hồ sơ chữa bệnh lại quan trọng hơn giấy chứng nhận
 
-Giấy chứng nhận cho biết nhà máy sở hữu thiết bị. Hồ sơ chữa bệnh cho biết điều gì đã xảy ra với phần của bạn. Yêu cầu biểu đồ của chu trình: tăng tốc, giữ, áp suất và hạ nhiệt.
+Giấy chứng nhận cho biết nhà máy sở hữu thiết bị. Hồ sơ chữa bệnh cho biết điều gì đã xảy ra với phần của Quý khách. Yêu cầu biểu đồ của chu trình: tăng tốc, giữ, áp suất và hạ nhiệt.
 
 Chỉ xử lý bằng lò chân không sẽ rẻ hơn và có thể phù hợp với vỏ mỹ phẩm hoặc miếng trang trí tải trọng thấp. Nó sẽ không đạt được cùng khối lượng sợi hoặc hàm lượng rỗng như nồi hấp. Đó là một sự đánh đổi chứ không phải gian lận nếu quy trình phù hợp với công việc của bộ phận đó. Rắc rối bắt đầu khi người mua trả tiền cho việc xử lý bằng nồi hấp và nhận các bộ phận được xử lý bằng lò mà không có hồ sơ.
 
 Một thanh giằng composite cho một chiếc xe đua trông vẫn ổn nhưng bị nứt ở điểm lắp trong vòng một mùa giải. Không có biểu đồ chữa bệnh. Tấm laminate không bao giờ đạt đến độ cố kết hoàn toàn. [Hướng dẫn truy xuất nguồn gốc](https://pepveri.com/vi/resources/sourcing-considerations/supplier-verification-factory-audit/carbon-fiber-material-traceability/) của chúng tôi cho biết cách các bản ghi liên kết một lô với một bộ phận.
 
-## Bước 6 - Demold, Trim, Finish và Kiểm tra
+## Bước 6 - Tháo khuôn, cắt tỉa, hoàn thiện và kiểm tra
 
 Phần ra khỏi khuôn thô. Các cạnh được cắt tỉa, khoan lỗ, chà nhám và đánh bóng bề mặt, đồng thời phủ một lớp sơn trong suốt để bảo vệ khỏi tia cực tím. Sau đó, phần được kiểm tra.
 
 Đây là nơi người mua cuối cùng có thể nhìn thấy và đo lường kết quả, đồng thời là nơi một bộ phận tốt có thể bị hư hỏng. Tích cực cắt tỉa chip cạnh. Lớp lông trong suốt kém màu vàng. Một dụng cụ khoan được đặt sai sẽ di chuyển một lỗ lắp trên mỗi chi tiết.
 
-| เคนนารี | tốt, bạn có thể làm điều đó | Был ли Sie Vergleichen Müssen | ฟอลโล คอมมูม |
-|---|---|---|---|
-| Эсканеар | ข้อมูลสแกนและ Anzahl der Brücken | Кобертура, Volumetrische Präzision | เฟห์เลอร์ เอาฟกรุนด์ โอเบอร์เฟลชลิเชอร์ บริลลานซ์, ปิอู เฟห์เลอร์ |
-| คานอาเลช | Модельный KRОК клуб ИГЕС | Carte de desvio, espesor de parede | Ricostruzione và Absicht |
-| Мул де Трабальо | Остаточная версия | Оберфлехлих, ภาพถ่าย | Марке-di-феррамента, копирование после |
-| ฟอร์มูลา พรีโดวคซิอิ | Hergestellt aus Kohlenstoff lub อะลูมิเนียม | Chắc chắn rồi, tôi sẽ làm như vậy. | Defeito Maestro นั่นเอง |
-| บันเดยา | กาปาซมูเลม | ลิฟเรเดอคาปาส แองโกลีดิไฟบรา | ออสริชตุง ฟาลโซ |
-| คูรารา | เลมินัท-คูราโด | กราฟิค-เทมเป-Друк-เทมเปอร์ราเทอรา | Bạn có thể làm điều đó. |
-| การเงิน | Peça aufgezeichnet und erholt | Джастаге, PEсо, Акабадо, Абмессунген. | Bordas desconchadas, bạn biết đấy. |
+| sân khấu | nhà máy mang lại điều gì | Những gì Quý khách nên kiểm tra | Thất bại chung |
+| --- | --- | --- | --- |
+| Quét | Báo cáo quét và đám mây điểm | Độ bao phủ, độ chính xác thể tích | Lỗi bề mặt sáng bóng, đường may kém |
+| CAD | BƯỚC hoặc IGES dòng xe | Bản đồ độ lệch, độ dày của tường | Xây dựng lại với mục đích sai trái |
+| Đang hoạt động khuôn mẫu | Đã hoàn thành chủ | Bề mặt, hình ảnh | Công cụ đánh dấu sau này được sao chép |
+| Sản xuất khuôn mẫu | Dụng cụ bằng carbon hoặc nhôm | Bề mặt, ảnh chụp thử | Lỗi chính được kế thừa |
+| bố trí | Tham gia vào khuôn mẫu | Sách nhiều lớp, góc sợi | Định hướng sai |
+| đóng rắn | Tấm laminate đã được xử lý | Biểu đồ thời gian-áp suất-nhiệt độ | Khoảng trống, thấp gom hàng |
+| Kết thúc | Phần cắt tỉa, tráng | Phù hợp, trọng lượng, hoàn thiện, kích thước | Các cạnh bị sứt mẻ, ố vàng |
 
-Đối với khía cạnh gia công cắt tỉa và khoan, [hướng dẫn tìm nguồn cung ứng CNC](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/auto-parts-terms/cnc-machined-auto-parts-sourcing-china/) của chúng tôi giải thích khả năng nội bộ tốt trông như thế nào. Và nếu bạn vẫn đang cân carbon so với sợi thủy tinh, thì [so sánh carbon và sợi thủy tinh](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-vs-fiberglass-auto-parts-differences/) sẽ đưa ra quyết định về vật liệu trước quyết định về quy trình.
+Đối với khía cạnh gia công cắt tỉa và khoan, [hướng dẫn tìm nguồn cung ứng CNC](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/auto-parts-terms/cnc-machined-auto-parts-sourcing-china/) của chúng tôi giải thích khả năng nội bộ tốt trông như thế nào. Và nếu Quý khách vẫn đang cân carbon so với sợi thủy tinh, thì [so sánh carbon và sợi thủy tinh](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-vs-fiberglass-auto-parts-differences/) sẽ đưa ra quyết định về vật liệu trước quyết định về quy trình.
 
 ## Quy trình làm việc bị gián đoạn ở đâu - và cách khắc phục
 
@@ -160,26 +160,26 @@ Ba dạng thất bại gây ra hầu hết các kết quả xấu. Không ai tro
 
 Một người mua mũ gương carbon đã nhận được ba mẫu hoàn hảo và một lô bị biến dạng trên một nửa số mảnh. Các mẫu được người vận hành giỏi nhất thực hiện bằng tay; lô đến từ một ca khác. Cách khắc phục là viết một cuốn sổ và kiểm tra bài viết đầu tiên trong mỗi ca làm việc.
 
-Nơi bạn tìm nguồn sẽ định hình người điều hành quy trình làm việc. [Hướng dẫn lựa chọn nhà máy](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/carbon-fiber-composite-factories-china/) và [so sánh thị trường và nhà máy](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/industrial-clusters-markets/carbon-fiber-markets-vs-factories/) của chúng tôi giải thích loại cửa hàng nào có thể chạy từng giai đoạn.
+Nơi Quý khách tìm nguồn sẽ định hình người điều hành quy trình làm việc. [Hướng dẫn lựa chọn nhà máy](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/carbon-fiber-composite-factories-china/) và [so sánh thị trường và nhà máy](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/industrial-clusters-markets/carbon-fiber-markets-vs-factories/) của chúng tôi giải thích loại cửa hàng nào có thể chạy từng giai đoạn.
 
-## Cách theo dõi phần của riêng bạn thông qua quy trình làm việc
+## Cách theo dõi phần của riêng Quý khách thông qua quy trình làm việc
 
-Bạn không cần phải là một kỹ sư tổng hợp. Bạn cần một danh sách những gì cần yêu cầu ở mỗi cổng. Gửi nó trước báo giá đầu tiên để nhà máy biết bạn sẽ kiểm tra.
+Quý khách không cần phải là một kỹ sư tổng hợp. Quý khách cần một danh sách những gì cần yêu cầu ở mỗi cổng. Gửi nó trước báo giá đầu tiên để nhà máy biết Quý khách sẽ kiểm tra.
 
 - **Lúc quét:** cách bộ phận được quét, độ chính xác được sử dụng và bản đồ độ lệch.
 - **Tại CAD:** tệp STEP hoặc IGES và độ dày thành đã thỏa thuận.
 - **Tại công cụ:** ảnh của bản gốc đã hoàn thiện và thử nghiệm khuôn sản xuất.
-- **At layup:** sổ sách cho phần của bạn.
+- **At layup:** sổ sách cho phần của Quý khách.
 - **Lúc chữa bệnh:** ghi lại thời gian-áp suất-nhiệt độ.
 - **Khi hoàn thiện:** kích thước, trọng lượng, vừa vặn với xe thật và tiêu chuẩn hoàn thiện.
 
-| Мост управления приобретением | Эксперименты và уборка | квадо интервир |
-|---|---|---|
-| Первоначальный этап механизации | ข้อมูลการสแกนและ Wegbeschreibung | Le Principe de Base không phải là điều quan trọng |
-| Tôi sẽ làm điều đó. | Die Fotografen Maestras và Tomas de Teste | Se aparecerem defeitos superficiais |
-| Bạn có thể làm điều đó một cách dễ dàng. | Tôi nghĩ bạn có thể làm điều đó. | Подробное объяснение для |
-| ไคน์ พรีเมียโร อาร์ติโก | Tableau de la Währung, Peso và Justagekontrolle | ลงทะเบียนเลย |
-| bạn ơi, bạn ơi | Informieren Sie sich über die Abmessungen และ die Anpassung. | Seien Sie vorsichtig, พรีมา Sie ตาย Genehmigung erhalten |
+| trạm kiểm soát người mua | Bằng chứng để yêu cầu | Khi nào cần can thiệp |
+| --- | --- | --- |
+| Trước khi khuôn mẫu và đồ gá bắt đầu | Quét báo cáo và bản đồ sai lệch | Nếu phần cơ bản không phải là ô tô của Quý khách |
+| Trước khi sản xuất khuôn mẫu | Ảnh gốc và ảnh chụp thử | Nếu bề mặt khuyết tật xuất hiện |
+| Trước khi chạy đợt | Xếp chồng sách và thủ tục đóng rắn | Nếu không có hướng dẫn bằng văn bản |
+| Ở bài viết đầu tiên | Biểu đồ đóng rắn, trọng lượng, kiểm tra độ vừa vặn | Nếu hồ sơ bị thiếu |
+| Tại giao hàng | Báo cáo kích thước và kết thúc | Nếu các bộ phận lệch khỏi mức mẫu đã được phê duyệt |
 
 Đối với bộ cổng đầy đủ trên bất kỳ phần tùy chỉnh nào, [quy trình phát triển sản phẩm](https://pepveri.com/vi/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/) cho biết vị trí của các giai đoạn này trong một chương trình rộng hơn.
 
@@ -190,7 +190,7 @@ Trong quy trình phát triển sản phẩm phụ tùng ô tô bằng sợi carb
 <details>
 <summary><strong>1. Quy trình làm việc để phát triển phụ tùng ô tô bằng sợi carbon tùy chỉnh là gì?</strong></summary>
 
-Nó chạy từ quét 3D một chiếc xe thật, thông qua kỹ thuật đảo ngược quét sang CAD, khuôn làm việc và khuôn sản xuất, cắt và xếp lớp sơ chế, đóng bao chân không và xử lý bằng nồi hấp, sau đó cắt CNC, hoàn thiện và kiểm tra. Mỗi giai đoạn tạo ra bằng chứng mà bạn có thể kiểm tra trước khi bắt đầu giai đoạn tiếp theo.
+Nó chạy từ quét 3D một chiếc xe thật, thông qua kỹ thuật đảo ngược quét sang CAD, khuôn làm việc và khuôn sản xuất, cắt và xếp lớp sơ chế, đóng bao chân không và xử lý bằng nồi hấp, sau đó cắt CNC, hoàn thiện và kiểm tra. Mỗi giai đoạn tạo ra bằng chứng mà Quý khách có thể kiểm tra trước khi bắt đầu giai đoạn tiếp theo.
 
 </details>
 
@@ -204,14 +204,14 @@ Bởi vì một bộ phận phải theo đường nét thân xe thì không th�
 <details>
 <summary><strong>3. Sự khác biệt giữa khuôn làm việc và khuôn sản xuất là gì?</strong></summary>
 
-Khuôn làm việc là khuôn chính, được gia công từ CAD đã được phê duyệt và hoàn thiện bằng tay. Khuôn sản xuất được làm từ bản gốc đó, thường bằng sợi carbon hoặc nhôm và là thứ thực sự tạo nên các bộ phận của bạn. Bất kỳ khuyết tật nào trên bề mặt khuôn làm việc đều được sao chép vào khuôn sản xuất và sau đó vào mọi bộ phận mà nó tạo ra.
+Khuôn làm việc là khuôn chính, được gia công từ CAD đã được phê duyệt và hoàn thiện bằng tay. Khuôn sản xuất được làm từ bản gốc đó, thường bằng sợi carbon hoặc nhôm và là thứ thực sự tạo nên các bộ phận của Quý khách. Bất kỳ khuyết tật nào trên bề mặt khuôn làm việc đều được sao chép vào khuôn sản xuất và sau đó vào mọi bộ phận mà nó tạo ra.
 
 </details>
 
 <details>
 <summary><strong>4. Sách nhiều lớp là gì và tại sao tôi nên yêu cầu một cuốn?</strong></summary>
 
-Một cuốn sách ply là hướng dẫn layup. Nó liệt kê vật liệu, hướng sợi và vị trí của từng lớp trong ngăn xếp. Hướng sợi là nơi tạo ra sức mạnh, vì vậy hai phần trông giống hệt nhau có thể hoạt động rất khác nhau nếu các lớp được đặt sai thứ tự. Yêu cầu xem sổ sách cho phần của bạn.
+Một cuốn sách ply là hướng dẫn layup. Nó liệt kê vật liệu, hướng sợi và vị trí của từng lớp trong ngăn xếp. Hướng sợi là nơi tạo ra sức mạnh, vì vậy hai phần trông giống hệt nhau có thể hoạt động rất khác nhau nếu các lớp được đặt sai thứ tự. Yêu cầu xem sổ sách cho phần của Quý khách.
 
 </details>
 
@@ -223,7 +223,7 @@ Phần đã bố trí được niêm phong trong điều kiện chân không và
 </details>
 
 <details>
-<summary><strong>6. Chữa bằng lò có giống như chữa bằng nồi hấp không?</strong></summary>
+<summary><strong>6. Đóng rắn trong lò có giống như đóng rắn trong autoclave không?</strong></summary>
 
 Không. Nồi hấp áp dụng áp suất cũng như nhiệt, giúp củng cố lớp màng và giảm khoảng trống. Chỉ xử lý bằng lò chân không sẽ rẻ hơn và có thể tốt cho các bộ phận mỹ phẩm hoặc tải trọng thấp, nhưng nó sẽ không đạt được cùng khối lượng sợi hoặc hàm lượng rỗng. Hãy kết hợp quy trình với công việc của bộ phận đó.
 
@@ -246,14 +246,14 @@ Một món mỹ phẩm đơn giản có thể di chuyển trong vài tuần. M�
 <details>
 <summary><strong>9. Làm cách nào để kiểm tra chất lượng của bộ phận sợi carbon thành phẩm?</strong></summary>
 
-Kiểm tra kích thước so với CAD đã được phê duyệt, trọng lượng so với mục tiêu, độ hoàn thiện bề mặt so với tiêu chuẩn đã thỏa thuận và độ phù hợp trên xe thực tế. Đối với các bộ phận kết cấu, hãy yêu cầu hồ sơ bảo dưỡng và phần kiểm tra hoặc phiếu kiểm tra. Chỉ dệt trực quan cho bạn biết rất ít về lớp laminate bên dưới.
+Kiểm tra kích thước so với CAD đã được phê duyệt, trọng lượng so với mục tiêu, độ hoàn thiện bề mặt so với tiêu chuẩn đã thỏa thuận và độ phù hợp trên xe thực tế. Đối với các bộ phận kết cấu, hãy yêu cầu hồ sơ bảo dưỡng và phần kiểm tra hoặc phiếu kiểm tra. Chỉ dệt trực quan cho Quý khách biết rất ít về lớp laminate bên dưới.
 
 </details>
 
 ## Tài nguyên liên quan
 - [Phân loại HS, nghĩa vụ và chi phí ẩn cho phụ tùng ô tô bằng sợi carbon tổng hợp](https://pepveri.com/vi/resources/sourcing-considerations/incoterms-landed-cost-payment/hs-code-carbon-fiber-auto-parts/) — từ quá trình quét đến thành phần hoàn thiện.
 - [Điều khoản thanh toán cho các đơn đặt hàng phụ tùng ô tô tại Trung Quốc: T/T, L/C, ký quỹ và rủi ro thương mại](https://pepveri.com/vi/resources/sourcing-considerations/incoterms-landed-cost-payment/payment-terms-china-auto-parts/) — T/T, L/C và ký quỹ cho các đơn đặt hàng tại Trung Quốc.
-- [Cách tính chi phí cập bến cho phụ tùng ô tô nhập khẩu từ Trung Quốc](https://pepveri.com/vi/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/) — thuế, phí và chi phí thực tế trên mỗi đơn vị.
+- [Cách tính tổng chi phí nhập khẩu cho phụ tùng ô tô nhập khẩu từ Trung Quốc](https://pepveri.com/vi/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/) — thuế, phí và chi phí thực tế trên mỗi đơn vị.
 - [Incoterms dành cho nhập khẩu phụ tùng ô tô: EXW, FOB, CIF, DAP & DDP](https://pepveri.com/vi/resources/sourcing-considerations/incoterms-landed-cost-payment/incoterms-for-auto-parts-import/) — EXW, FOB, CIF, DAP và DDP dành cho nhập khẩu phụ tùng ô tô.
 - [Tìm nguồn cung ứng phụ tùng ô tô EV từ Trung Quốc: Tuân thủ, vận chuyển & lắp đặt](https://pepveri.com/vi/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/) — UN38.3, vận chuyển và lắp đặt phần mềm cho các bộ phận EV.
 
@@ -269,4 +269,4 @@ Kiểm tra kích thước so với CAD đã được phê duyệt, trọng lư�
 
 ## Làm việc với đối tác phát triển tổng hợp
 
-Báo giá về sợi carbon chỉ là một con số cho đến khi bạn nhìn thấy quy trình làm việc đằng sau nó. Pepveri theo dõi chi tiết thông qua quét, CAD, gia công, sắp xếp, xử lý và hoàn thiện, đồng thời yêu cầu bằng chứng ở mỗi bước. Nói chuyện với chúng tôi trước khi chủ nhân bị cắt. Giai đoạn rẻ nhất để khắc phục sự cố luôn là giai đoạn đầu tiên.
+Báo giá về sợi carbon chỉ là một con số cho đến khi Quý khách nhìn thấy quy trình làm việc đằng sau nó. Pepveri theo dõi chi tiết thông qua quét, CAD, gia công, sắp xếp, xử lý và hoàn thiện, đồng thời yêu cầu bằng chứng ở mỗi bước. Nói chuyện với chúng tôi trước khi chủ nhân bị cắt. Giai đoạn rẻ nhất để khắc phục sự cố luôn là giai đoạn đầu tiên.

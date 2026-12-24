@@ -1,9 +1,9 @@
 ---
-title: "Hậu cần và vận chuyển"
+title: "Vận chuyển và gom hàng phụ tùng ô tô"
 layout: "hub"
 cat: "sourcing-considerations"
 accent: "vận chuyển"
-lead: "LCL so với FCL, hợp nhất, tiêu chuẩn đóng gói và các tài liệu lưu giữ tại hải quan điểm đến."
+lead: "Vận chuyển phụ tùng ô tô từ Trung Quốc: Incoterms, đóng gói, tính tổng chi phí nhập khẩu và điều khoản thanh toán."
 url: "/vi/resources/sourcing-considerations/auto-parts-logistics-shipping/"
 weight: 9
 ---

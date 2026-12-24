@@ -1,9 +1,9 @@
 ---
-title: "Hướng dẫn tìm nguồn cung ứng danh mục"
+title: "Hướng dẫn tìm nguồn theo danh mục phụ tùng"
 layout: "hub"
 cat: "sourcing-considerations"
 accent: "Hướng dẫn tìm nguồn cung ứng"
-lead: "Những điều cần lưu ý khi tìm nguồn cung ứng phanh, hệ thống treo, bộ lọc, hệ thống chiếu sáng, bộ phận thân xe và linh kiện động cơ."
+lead: "Hướng dẫn tìm nguồn phụ tùng xe điện từ Trung Quốc, sợi carbon, gia công CNC và linh kiện bán sỉ theo danh mục."
 url: "/vi/resources/sourcing-considerations/category-auto-parts-sourcing-guides/"
 weight: 7
 ---

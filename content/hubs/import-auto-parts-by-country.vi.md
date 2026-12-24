@@ -1,9 +1,9 @@
 ---
-title: "Hướng dẫn nhập khẩu quốc gia"
+title: "Nhập khẩu phụ tùng ô tô từ Trung Quốc sang Việt Nam"
 layout: "hub"
 cat: "auto-parts-sourcing-services"
 accent: "Hướng dẫn nhập khẩu"
-lead: "Sự khác biệt về thuế, chứng nhận và tài liệu làm thay đổi những gì bạn mua và cách bạn vận chuyển."
+lead: "Nhập khẩu phụ tùng ô tô từ Trung Quốc sang Việt Nam và các thị trường khác: thông quan, thuế và chứng nhận."
 url: "/vi/resources/auto-parts-sourcing-services/import-auto-parts-by-country/"
 weight: 13
 ---

@@ -1,7 +1,7 @@
 ---
-title: "Số bộ phận OE là gì và cách sử dụng nó khi tìm nguồn cung ứng phụ tùng ô tô từ Trung Quốc"
-description: "Tìm hiểu số bộ phận OE là gì, cách đọc định dạng thương hiệu, tìm số phù hợp, xử lý các phần thay thế và tham chiếu chéo, đồng thời viết RFQ Trung Quốc có phần chính xác."
-lead: "Tìm hiểu số bộ phận OE là gì, cách đọc định dạng thương hiệu, tìm số phù hợp, xử lý các phần thay thế và tham chiếu chéo, đồng thời viết RFQ Trung Quốc có phần chính xác."
+title: "Tìm phụ tùng theo số OE tại Trung Quốc"
+description: "Số phụ tùng OE là gì và cách tìm phụ tùng theo số OE: đọc mã theo hãng, tham chiếu chéo và viết RFQ chính xác."
+lead: "Số phụ tùng OE là gì và cách tìm phụ tùng theo số OE: đọc mã theo hãng, tham chiếu chéo và viết RFQ chính xác."
 layout: "article"
 category: "auto-parts-sourcing-basics"
 categoryTitle: "Khái niệm cơ bản về tìm nguồn cung ứng phụ tùng ô tô Trung Quốc"
@@ -11,32 +11,32 @@ date: "2026-12-11"
 draft: false
 faqs:
   - q: "Số bộ phận OE là gì?"
-    a: "Đây là tài liệu tham khảo của nhà sản xuất ô tô cho một bộ phận cụ thể. Hãy coi nó như số nhận dạng của bộ phận đó. Nó cho nhà cung cấp biết chính xác bạn muốn nói đến mặt hàng nào mà không cần dựa vào tên sản phẩm thay đổi từ người bán này sang người bán khác."
+    a: "Đây là tài liệu tham khảo của nhà sản xuất xe cho một bộ phận cụ thể. Hãy nghĩ về nó như số nhận dạng của một phần. Nó cho nhà cung cấp biết chính xác mặt hàng mà Quý khách muốn nói mà không cần dựa vào tên sản phẩm thay đổi từ người bán này sang người bán khác."
   - q: "Số OE có giống số OEM không?"
-    a: "Trong giao dịch hàng ngày, người bán sử dụng cả hai để tham khảo của nhà sản xuất ô tô. Nói đúng ra, OE có nghĩa là thiết bị gốc và OEM có nghĩa là công ty sản xuất bộ phận đó. Số trên danh mục của nhà sản xuất ô tô là số OE. Mã riêng của nhà cung cấp là một số khác."
+    a: "Trong giao dịch hàng ngày, người bán sử dụng cả hai để nhà sản xuất xe tham khảo. Nói đúng ra, OE có nghĩa là thiết bị gốc và OEM có nghĩa là công ty sản xuất bộ phận đó. Số trên catalog của hãng xe là số OE. Mã riêng của nhà cung cấp là một số khác."
   - q: "Làm cách nào để tìm số OE cho ô tô của tôi?"
-    a: "Giải mã số VIN trong danh mục của nhà sản xuất hoặc EPC, đọc số được đóng dấu trên bộ phận cũ hoặc hỏi đại lý. Sử dụng chuỗi hoàn chỉnh, bao gồm cả các chữ cái hậu tố. Sau đó, hãy kiểm tra tham chiếu hiện tại trước khi bạn đặt hàng."
+    a: "Giải mã số VIN trong danh mục của nhà sản xuất hoặc EPC, đọc số được đóng dấu trên bộ phận cũ hoặc hỏi đại lý. Sử dụng chuỗi hoàn chỉnh, bao gồm cả các chữ cái hậu tố. Sau đó kiểm tra tài liệu tham khảo hiện tại trước khi Quý khách đặt hàng."
   - q: "Tôi có thể sử dụng số OE để tìm giải pháp thay thế rẻ hơn không?"
-    a: "Có. Tìm kiếm con số chính xác trong danh mục sản phẩm hậu mãi để tìm tài liệu tham khảo chéo. Sau đó xác minh kích thước, đầu nối, xếp hạng và ghi chú lắp đặt. Chỉ mô tả tương tự thôi không chứng minh được khả năng thay thế cho nhau."
+    a: "Đúng. Tìm kiếm con số chính xác trong danh mục hậu mãi để tìm tài liệu tham khảo chéo. Sau đó xác minh kích thước, đầu nối, xếp hạng và ghi chú lắp đặt. Chỉ mô tả tương tự không chứng minh được khả năng thay thế lẫn nhau."
   - q: "Số OE thay thế là gì?"
-    a: "Đó là tài liệu tham khảo cũ được thay thế bằng tài liệu tham khảo mới hơn sau khi nhà sản xuất sửa lại bộ phận đó. Việc thay thế thường chỉ hoạt động theo một chiều. Hãy tìm kiếm cả hai số và xác nhận bộ phận mới phù hợp với xe của bạn trước khi mua."
+    a: "Đó là một tài liệu tham khảo cũ được thay thế bằng một tài liệu tham khảo mới hơn sau khi nhà sản xuất sửa đổi bộ phận đó. Việc thay thế thường chỉ hoạt động một chiều. Tìm kiếm cả hai số và xác nhận bộ phận mới phù hợp với xe của Quý khách trước khi mua."
   - q: "Tại sao số bộ phận của tôi lại có chữ cái ở cuối?"
-    a: "Các chữ cái hậu tố thường đánh dấu một bản sửa đổi hoặc phiên bản. Các số VW và Audi như 8K0407271AJ kết thúc bằng AJ. Bỏ hậu tố và bạn có thể đặt hàng phiên bản cũ hơn hoặc khác của bộ phận đó."
+    a: "Các chữ cái hậu tố thường đánh dấu một bản sửa đổi hoặc phiên bản. Các số VW và Audi như 8K0407271AJ kết thúc bằng AJ. Bỏ hậu tố và Quý khách có thể yêu cầu phiên bản cũ hơn hoặc phiên bản khác của bộ phận đó."
   - q: "Sự khác biệt giữa số VIN và số OE là gì?"
-    a: "Số VIN xác định một chiếc xe. Số OE xác định một bộ phận. Sử dụng số VIN để thu hẹp danh mục, sau đó lấy số OE cho mẫu xe đó. Sử dụng cả hai cùng nhau để có kết quả khớp đáng tin cậy."
+    a: "Số VIN xác định một chiếc xe. Số OE xác định một phần. Sử dụng số VIN để thu hẹp danh mục, sau đó lấy số OE cho bản dựng đó. Sử dụng cả hai cùng nhau cho một trận đấu đáng tin cậy."
   - q: "Có phải tất cả các ô tô cùng mẫu mã và cùng năm sản xuất đều sử dụng cùng một số bộ phận không?"
-    a: "Không. Động cơ, thị trường, trang trí và ngày sản xuất đều thay đổi tham chiếu. Bản sửa đổi giữa năm hoặc bản sản xuất theo thông số vùng Vịnh có thể sử dụng một bộ phận khác. Đó là lý do tại sao danh mục dành riêng cho số VIN lại quan trọng."
+    a: "Không. Động cơ, thị trường, trang trí và ngày sản xuất đều thay đổi tham chiếu. Bản sửa đổi giữa năm hoặc bản dựng theo thông số vùng Vịnh có thể sử dụng một bộ phận khác. Đó là lý do tại sao danh mục dành riêng cho số VIN lại quan trọng."
   - q: "Ảnh chụp số bộ phận có chứng minh bộ phận đó là hàng thật không?"
-    a: "Không. Một bức ảnh xác nhận những gì có thể nhìn thấy trên mẫu đó. Nó không chứng minh nguồn gốc, lô hàng hoặc danh tính nhà cung cấp. Đối với các bộ phận an toàn, hãy giữ hóa đơn, dán nhãn ảnh và hồ sơ lô cùng với đơn đặt hàng của bạn."
+    a: "Không. Một bức ảnh xác nhận những gì có thể nhìn thấy trên mẫu đó. Nó không chứng minh nguồn gốc, lô hàng hoặc danh tính nhà cung cấp. Đối với các bộ phận an toàn, hãy giữ hóa đơn, dán nhãn ảnh và hồ sơ lô cùng với đơn đặt hàng của Quý khách."
 ---
 
 ---
 
 Một người mua gửi cho một nhà máy Trung Quốc một bức ảnh về máy bơm nước và yêu cầu báo giá. Nhà máy trả lời với ba mức giá vì ba máy bơm khác nhau phù hợp với động cơ đó. Không có gì sai trái với nhà máy. Người mua không bao giờ gửi số bộ phận OE.
 
-Số bộ phận OE loại bỏ phỏng đoán đó. Đây là tài liệu tham khảo duy nhất cho nhà cung cấp biết bạn muốn nói đến thành phần nào. Hướng dẫn này chỉ cho bạn cách đọc, tìm, kiểm tra và đưa vào yêu cầu báo giá. Hãy sử dụng nó và bạn sẽ đặt mua đúng sản phẩm thường xuyên hơn và ít bị trả lại hơn.
+Số bộ phận OE loại bỏ phỏng đoán đó. Đây là tài liệu tham khảo duy nhất cho nhà cung cấp biết Quý khách muốn nói đến thành phần nào. Hướng dẫn này chỉ cho Quý khách cách đọc, tìm, kiểm tra và đưa vào yêu cầu báo giá. Hãy sử dụng nó và Quý khách sẽ đặt mua đúng sản phẩm thường xuyên hơn và ít bị trả lại hơn.
 
-Nếu bạn chưa quen với các nhãn xung quanh chủ đề này, trước tiên hãy đọc [OE, OEM, VIN, chính hãng và hậu mãi nghĩa là gì](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-oem-vin-genuine-aftermarket-parts-difference/). Trang này đi sâu hơn về chính con số đó.
+Nếu Quý khách chưa quen với các nhãn xung quanh chủ đề này, trước tiên hãy đọc [OE, OEM, VIN, chính hãng và hậu mãi nghĩa là gì](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-oem-vin-genuine-aftermarket-parts-difference/). Trang này đi sâu hơn về chính con số đó.
 
 ## Số phần OE là gì? ID phần được xác định
 
@@ -48,22 +48,22 @@ Hãy nghĩ về nó như một số nhận dạng cho một bộ phận. Ngườ
 
 Một thành phần có thể mang nhiều hơn một số. Một nhà cung cấp sản xuất một bộ phận cho hai mẫu ô tô. Mỗi mô hình có tài liệu tham khảo riêng của mình. Cả hai con số đều trỏ đến cùng một mục vật lý.
 
-Điều ngược lại cũng xảy ra. Một con số có thể bao trùm một tổ hợp có nhiều mảnh bên trong. Người mua đặt hàng theo số lượng mong đợi một bụi cây duy nhất và nhận được một cánh tay đầy đủ. Luôn kiểm tra những gì tài liệu tham khảo bao gồm trước khi bạn trả tiền.
+Điều ngược lại cũng xảy ra. Một con số có thể bao trùm một tổ hợp có nhiều mảnh bên trong. Người mua đặt hàng theo số lượng mong đợi một bụi cây duy nhất và nhận được một cánh tay đầy đủ. Luôn kiểm tra những gì tài liệu tham khảo bao gồm trước khi Quý khách trả tiền.
 
-Một nhà nhập khẩu ở Dubai từng đặt mua 400 bộ lọc chỉ theo mô tả. Một nửa số hộp chỉ chứa bộ lọc. Nửa còn lại giữ con dấu và giá đỡ. Nhà cung cấp đã trích dẫn hai số bộ phận OE khác nhau dưới một tên sản phẩm. Con số sẽ giải quyết nó trong một dòng.
+Một nhà nhập khẩu ở Dubai từng đặt mua 400 bộ lọc chỉ theo mô tả. Một nửa số hộp chỉ chứa bộ lọc. Nửa còn lại giữ con dấu và giá đỡ. Nhà cung cấp đã nêu hai số phụ tùng OE khác nhau dưới một tên sản phẩm. Con số sẽ giải quyết nó trong một dòng.
 
 ## Cách đọc số bộ phận OE theo thương hiệu
 
-Mỗi nhà sản xuất sử dụng định dạng riêng của mình. Không có tiêu chuẩn toàn cầu. Tìm hiểu mẫu và bạn có thể phát hiện lỗi đánh máy trước khi gửi RFQ.
+Mỗi nhà sản xuất sử dụng định dạng riêng của mình. Không có tiêu chuẩn toàn cầu. Tìm hiểu mẫu và Quý khách có thể phát hiện lỗi đánh máy trước khi gửi RFQ.
 
-| ฟาบริกา | ทิปโปโว | แอพเปอร์คู | Виени в легжере |
-|---|---|---|---|
-| Тойоти/Leксуса | 5 đô la + 5 đô la | 90919-01253 | Премьер-номинант блока hoặc искусства Песа |
-| Фольксваген/Ауди/Скоди | 3 + 3 + 3 + литр достаточно | 06H905611C | Ein Teil des Zwischenblocks und der Hauptgruppe (1 năm, 3 Getriebekästen, 6 Freiläufer) |
-| บีเอ็มวี/มินนิ | 11 ngày | 31206795959 | Die ersten beiden Ziffern des Gruppenleiters (31 ngày, 34 библиотеки) |
-| Мерседес-Бенц | А+10 ซิเฟอร์น | А2043200389 | 204 песца для серии Pro, 320 песцов для группы функций |
-| เก | Рожне литеры và цифры | F01R00A039 | Bạn có thể làm điều đó với bạn và bạn có thể làm điều đó |
-| Генеральный директор | phần 6–8 phần 6–8 phần | 12621258 | Bạn có thể làm được điều đó, nhưng bạn không thể làm được điều đó |
+| Người tạo | Định dạng điển hình | Ví dụ | Làm thế nào để đọc nó |
+| --- | --- | --- | --- |
+| Toyota / Lexus | 5 chữ số + 5 ký tự | 90919-01253 | Khối đầu tiên đặt tên cho loại bộ phận |
+| VW / Audi / Skoda | 3 + 3 + 3 + chữ cái hậu tố | 06H905611C | Khối khởi động ở giữa là nhóm chính (1 động cơ, 3 hộp số, 6 phanh) |
+| BMW / Mini | 11 chữ số | 31206795959 | Hai chữ số đầu tiên là nhóm chính (31 trục trước, 34 phanh) |
+| Mercedes-Benz | A + 10 chữ số | A2043200389 | 204 là dãy, 320 là nhóm chức năng |
+| Ford | Trộn chữ-chữ số | F01R00A039 | Định dạng thay đổi theo nhóm phụ tùng |
+| GM | Chủ yếu là 6 đến 8 chữ số | 12621258 | Tham chiếu số ngắn hơn |
 
 ### Mã nhà cung cấp chạy trên một hệ thống khác
 
@@ -78,7 +78,7 @@ Một quy tắc hữu ích: khối ở giữa trong số VW gợi ý nhóm bộ 
 Sử dụng một trong bốn tuyến đường. Đầu tiên là mạnh nhất.
 
 1. **Danh mục dựa trên VIN hoặc EPC.** Giải mã số VIN gồm 17 ký tự, sau đó mở danh mục linh kiện của nhà sản xuất. EPC hiển thị sơ đồ và tài liệu tham khảo chính xác cho bản dựng đó.
-2. **Phần cũ.** Hãy tìm số được đóng dấu, đúc hoặc in. Kiểm tra nhãn, bề mặt kim loại và hộp đựng. Chụp ảnh toàn bộ dấu hiệu, không chỉ các chữ số bạn mong đợi.
+2. **Phần cũ.** Hãy tìm số được đóng dấu, đúc hoặc in. Kiểm tra nhãn, bề mặt kim loại và hộp đựng. Chụp ảnh toàn bộ dấu hiệu, không chỉ các chữ số Quý khách mong đợi.
 3. **Đại lý hoặc mạng lưới dịch vụ.** Cung cấp cho họ số VIN và vị trí bộ phận. Họ có thể đọc tài liệu tham khảo từ hệ thống của họ.
 4. ** Cơ sở dữ liệu của bên thứ ba.** Hữu ích cho việc kiểm tra chéo và cho các mô hình cũ hơn. Hãy coi nó như sự hỗ trợ chứ không phải là lời cuối cùng.
 
@@ -90,15 +90,15 @@ Một xưởng đã xử lý chiếc sedan 2019 với hai lựa chọn động c
 
 ## Luôn sử dụng số đầy đủ: Hậu tố và bẫy định dạng
 
-Các chữ cái hậu tố mang ý nghĩa. Một tham chiếu Audi như 8K0407271AJ kết thúc bằng AJ. Hậu tố đó đánh dấu một bản sửa đổi. Hãy bỏ nó đi và bạn có thể nhận được một phiên bản cũ hơn trông giống nhau và không vừa vặn lắm.
+Các chữ cái hậu tố mang ý nghĩa. Một tham chiếu Audi như 8K0407271AJ kết thúc bằng AJ. Hậu tố đó đánh dấu một bản sửa đổi. Hãy bỏ nó đi và Quý khách có thể nhận được một phiên bản cũ hơn trông giống nhau và không vừa vặn lắm.
 
 Định dạng gây ra loạt vấn đề tiếp theo. Các nhà cung cấp viết cùng một số theo nhiều cách. Dấu cách, dấu gạch ngang và chữ in hoa không thay đổi gì cả. Chữ O và 0 trông giống nhau. Tôi và 1 cũng vậy.
 
-Chuẩn hóa số trước khi bạn tìm kiếm:
+Chuẩn hóa số trước khi Quý khách tìm kiếm:
 
 - Xóa dấu cách và dấu gạch ngang
 - Giữ mọi chữ cái, đặc biệt là ở cuối
-- Đọc O là chữ cái và 0 là chữ số khi định dạng thương hiệu cho bạn biết
+- Đọc O là chữ cái và 0 là chữ số khi định dạng thương hiệu cho Quý khách biết
 - So sánh chuỗi đầy đủ, không phải năm ký tự đầu tiên
 
 Một người bán phụ tùng ở Phật Sơn nhận được yêu cầu về một cảm biến VW bị thiếu hai chữ cái cuối. Anh ấy đã xuất xưởng phiên bản cơ sở. Cáp ngắn 40 mm. Người mua trả lại 60 miếng. Một kiểm tra hậu tố duy nhất sẽ ngăn chặn nó.
@@ -111,7 +111,7 @@ Hai quy trình khiến người mua bối rối hơn bất cứ điều gì khá
 
 Nhà sản xuất sửa lại một bộ phận và cấp mã số bộ phận OE mới. Tài liệu tham khảo cũ được thay thế. Danh mục bây giờ trỏ đến sự thay thế.
 
-Mối quan hệ thường chỉ diễn ra theo một hướng. Phần mới có thể thay thế phần cũ. Bộ phận cũ có thể không phù hợp với xe được chế tạo cho xe mới. Tìm kiếm cả hai tài liệu tham khảo. Đọc ghi chú. Xác nhận sự thay thế phù hợp với chiếc xe bạn có.
+Mối quan hệ thường chỉ diễn ra theo một hướng. Phần mới có thể thay thế phần cũ. Bộ phận cũ có thể không phù hợp với xe được chế tạo cho xe mới. Tìm kiếm cả hai tài liệu tham khảo. Đọc ghi chú. Xác nhận sự thay thế phù hợp với chiếc xe Quý khách có.
 
 Một đội đã mua 30 cảm biến bằng cách sử dụng một con số được in trên các thiết bị cũ. Nhà sản xuất đã thay thế con số đó hai năm trước đó. Các cảm biến mới xuất hiện với một đầu nối khác. Hạm đội đã trả lại tất cả 30 chiếc. Kiểm tra danh mục kéo dài 5 phút sẽ phát hiện ra nó.
 
@@ -123,15 +123,15 @@ Hỏi người bán xem tham chiếu OE nào nằm sau mỗi con số trên báo
 
 ## Năm con số trên một phần - và những con số nào đáng tin cậy
 
-Một bộ má phanh đơn có thể mang theo năm tài liệu tham khảo. Mỗi người có một chủ sở hữu khác nhau và có trọng lượng khác nhau trong quyết định của bạn.
+Một bộ má phanh đơn có thể mang theo năm tài liệu tham khảo. Mỗi người có một chủ sở hữu khác nhau và có trọng lượng khác nhau trong quyết định của Quý khách.
 
-| ชิสโล ไซฟรุจ | bạn có thể làm điều đó | Das ist es, эпоха Sie Wissen | Người quản lý tài chính |
-|---|---|---|---|
-| Người quản lý tài chính | เฮอร์สเตลเลรา โฟน ฟาร์ซัวเกนนา | Публикация для просмотра | Дополнительный каталог VIN |
-| Номер института | เฮอร์สเตลเลรา โฟน ฟาร์ซัวเกนนา | Vorherige vagy Letzte Révision | Альт, бардзей универсальный |
-| ชื่อ OES/Niveau 1 | ออริจินัลนาไลน์ อันบีเทรา | Bạn có thể làm điều đó. | Идеальный доступ к приложениям |
-| Markennummer des Zubehormarktes | มาร์คิโอ ชนิโค | ไม่ peça de repuesto | ตอนนี้สื่อ каталог зобача |
-| Người quản lý tài chính | тканьнина Qualquer | ตาย Anzahl der werwendeten Stoffmodelle | Среднио, сорвельо |
+| Loại số | Ai phát hành nó | Nó nói gì với Quý khách | Tin tưởng vào độ tương thích lắp đặt |
+| --- | --- | --- | --- |
+| số OE | nhà sản xuất xe | Phần được phát hành cho điều đó xe | Cao nhất, từ danh mục VIN |
+| Số thay thế | nhà sản xuất xe | Bản sửa đổi cũ hơn hoặc mới hơn | Cao nhưng một chiều |
+| số OES / cấp 1 | Bản gốc nhà cung cấp | Mã của họ cho cùng một phần | Cao cho ứng dụng phù hợp |
+| số aftermarket thương hiệu | Độc lập thương hiệu | Một bộ phận thay thế | Trung bình đến cao, theo danh mục |
+| nhà máy mã nội bộ | Bất kỳ nhà máy nào | Số dòng xe của riêng nhà máy | Trung bình, cho đến khi được kiểm tra |
 
 Hãy cẩn thận với số OES. Nhà cung cấp Cấp 1 có thể xây dựng một bộ phận cho dây chuyền lắp ráp và một bộ phận khác cho thị trường hậu mãi. Cả hai đều mang cùng một thương hiệu. Chỉ có một cái phù hợp với bản vẽ gốc. Yêu cầu tham khảo chéo và ứng dụng.
 
@@ -153,9 +153,9 @@ Bao gồm điều này trong mỗi dòng:
 
 Đây là dòng có thể sử dụng: "OE 8K0407271AJ, Audi A4 B8 2.0 TDI, tay điều khiển phía trước bên trái, 200 chiếc, có lắp ống lót, cấp OES, gửi bản vẽ và ảnh mẫu."
 
-Câu nói đó mang lại cho nhà máy mọi thứ nó cần. Nó cũng cho bạn biết ai đang đọc cẩn thận. Một nhà cung cấp nghiêm túc trả lời bằng một con số và một câu hỏi. Một thương nhân gửi một bảng giá.
+Câu nói đó mang lại cho nhà máy mọi thứ nó cần. Nó cũng cho Quý khách biết ai đang đọc cẩn thận. Một nhà cung cấp nghiêm túc trả lời bằng một con số và một câu hỏi. Một thương nhân gửi một bảng giá.
 
-Bạn có thể đọc thêm về [xác minh nhà cung cấp trước khi đặt hàng số lượng lớn](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) và về [sự khác biệt giữa nhà máy và thương nhân](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/).
+Quý khách có thể đọc thêm về [xác minh nhà cung cấp trước khi đặt hàng số lượng lớn](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) và về [sự khác biệt giữa nhà máy và thương nhân](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/).
 
 ## Xác minh trước khi thanh toán: Danh mục, hình ảnh và cờ đỏ
 
@@ -167,27 +167,27 @@ Theo dõi những tín hiệu này:
 
 - Người bán báo giá theo mô tả và từ chối viết số
 - Hai dấu ngoặc kép sử dụng các tham chiếu OE khác nhau cho cùng một vị trí
-- Số này không có hậu tố khi danh mục của bạn hiển thị một hậu tố
+- Số này không có hậu tố khi danh mục của Quý khách hiển thị một hậu tố
 - Nhà cung cấp không thể đặt tên tham chiếu OE đằng sau mã riêng của họ
 - Giá thấp hơn nhiều so với thị trường và không có lời giải thích về đẳng cấp
 
-Một người mua so sánh năm báo giá cho một cảm biến ABS. Bốn trích dẫn tài liệu tham khảo đầy đủ. Rẻ nhất trích dẫn một phiên bản ngắn và sẽ không cung cấp hậu tố. Anh ta đã trả tiền cho toàn bộ số lượng ở nơi khác. Số tiền tiết kiệm sẽ không đủ cho một lần hoàn trả.
+Một người mua so sánh năm báo giá cho một cảm biến ABS. Bốn báo giá tài liệu tham khảo đầy đủ. Rẻ nhất nêu một phiên bản ngắn và sẽ không cung cấp hậu tố. Anh ta đã trả tiền cho toàn bộ số lượng ở nơi khác. Số tiền tiết kiệm sẽ không đủ cho một lần hoàn trả.
 
 Danh sách nền tảng thêm một lớp tiếng ồn khác. [Hướng dẫn về Alibaba và 1688](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/sourcing-auto-parts-alibaba-1688/) của chúng tôi cho thấy ý nghĩa thực sự của các huy hiệu.
 
-## Tại sao số bộ phận OE mang lại lưu lượng truy cập có ý định cao cho cửa hàng của bạn
+## Tại sao số bộ phận OE mang lại lưu lượng truy cập có ý định cao cho cửa hàng của Quý khách
 
-Người tìm kiếm gõ một số biết họ muốn gì. Họ không duyệt. Trong thương mại bán buôn Trung Quốc, người mua thường xuyên tìm kiếm theo số OE vì nó cắt ngang tên sản phẩm cạnh tranh. Khách truy cập đến một trang phù hợp với con số đó sẽ có nhu cầu cụ thể.
+Người tìm kiếm gõ một số biết họ muốn gì. Họ không duyệt. Trong thương mại bán sỉ Trung Quốc, người mua thường xuyên tìm kiếm theo số OE vì nó cắt ngang tên sản phẩm cạnh tranh. Khách truy cập đến một trang phù hợp với con số đó sẽ có nhu cầu cụ thể.
 
 Đặt số mà cả Google và người mua hàng đều có thể đọc được:
 
 - Sử dụng tài liệu tham khảo đầy đủ trong tiêu đề sản phẩm
-- Thêm nó dưới dạng trường có thể tìm kiếm trong dữ liệu sản phẩm của bạn
+- Thêm nó dưới dạng trường có thể tìm kiếm trong dữ liệu sản phẩm của Quý khách
 - Đưa nó vào URL khi thực tế
 - Lặp lại nó trong phần mô tả và trong câu trả lời Câu hỏi thường gặp
 - Đánh dấu dữ liệu sản phẩm bằng dữ liệu có cấu trúc
 
-Đừng nhồi nhét trang với nhiều biến thể. Một con số rõ ràng, được hỗ trợ bởi một bảng đồ đạc, sẽ phục vụ người mua tốt hơn. Công cụ tìm kiếm thưởng cho trang trả lời truy vấn một lần và trả lời tốt.
+Đừng nhồi nhét trang với nhiều biến thể. Một con số rõ ràng, được hỗ trợ bởi một bảng độ tương thích, sẽ phục vụ người mua tốt hơn. Công cụ tìm kiếm thưởng cho trang trả lời truy vấn một lần và trả lời tốt.
 
 ## Câu hỏi thường gặp
 
@@ -196,7 +196,8 @@ Người tìm kiếm gõ một số biết họ muốn gì. Họ không duyệt.
 <details>
 <summary>Trả lời</summary>
 
-Đây là tài liệu tham khảo của nhà sản xuất xe cho một bộ phận cụ thể. Hãy nghĩ về nó như số nhận dạng của một phần. Nó cho nhà cung cấp biết chính xác mặt hàng mà bạn muốn nói mà không cần dựa vào tên sản phẩm thay đổi từ người bán này sang người bán khác.
+Đây là tài liệu tham khảo của nhà sản xuất xe cho một bộ phận cụ thể. Hãy nghĩ về nó như số nhận dạng của một phần. Nó cho nhà cung cấp biết chính xác mặt hàng mà Quý khách muốn nói mà không cần dựa vào tên sản phẩm thay đổi từ người bán này sang người bán khác.
+
 </details>
 
 **2. Số OE có giống số OEM không?**
@@ -205,6 +206,7 @@ Người tìm kiếm gõ một số biết họ muốn gì. Họ không duyệt.
 <summary>Trả lời</summary>
 
 Trong giao dịch hàng ngày, người bán sử dụng cả hai để nhà sản xuất xe tham khảo. Nói đúng ra, OE có nghĩa là thiết bị gốc và OEM có nghĩa là công ty sản xuất bộ phận đó. Số trên catalog của hãng xe là số OE. Mã riêng của nhà cung cấp là một số khác.
+
 </details>
 
 **3. Làm cách nào để tìm số OE cho ô tô của tôi?**
@@ -212,7 +214,8 @@ Trong giao dịch hàng ngày, người bán sử dụng cả hai để nhà s�
 <details>
 <summary>Trả lời</summary>
 
-Giải mã số VIN trong danh mục của nhà sản xuất hoặc EPC, đọc số được đóng dấu trên bộ phận cũ hoặc hỏi đại lý. Sử dụng chuỗi hoàn chỉnh, bao gồm cả các chữ cái hậu tố. Sau đó kiểm tra tài liệu tham khảo hiện tại trước khi bạn đặt hàng.
+Giải mã số VIN trong danh mục của nhà sản xuất hoặc EPC, đọc số được đóng dấu trên bộ phận cũ hoặc hỏi đại lý. Sử dụng chuỗi hoàn chỉnh, bao gồm cả các chữ cái hậu tố. Sau đó kiểm tra tài liệu tham khảo hiện tại trước khi Quý khách đặt hàng.
+
 </details>
 
 **4. Tôi có thể sử dụng số OE để tìm giải pháp thay thế rẻ hơn không?**
@@ -221,6 +224,7 @@ Giải mã số VIN trong danh mục của nhà sản xuất hoặc EPC, đọc 
 <summary>Trả lời</summary>
 
 Đúng. Tìm kiếm con số chính xác trong danh mục hậu mãi để tìm tài liệu tham khảo chéo. Sau đó xác minh kích thước, đầu nối, xếp hạng và ghi chú lắp đặt. Chỉ mô tả tương tự không chứng minh được khả năng thay thế lẫn nhau.
+
 </details>
 
 **5. Số OE thay thế là gì?**
@@ -228,7 +232,8 @@ Giải mã số VIN trong danh mục của nhà sản xuất hoặc EPC, đọc 
 <details>
 <summary>Trả lời</summary>
 
-Đó là một tài liệu tham khảo cũ được thay thế bằng một tài liệu tham khảo mới hơn sau khi nhà sản xuất sửa đổi bộ phận đó. Việc thay thế thường chỉ hoạt động một chiều. Tìm kiếm cả hai số và xác nhận bộ phận mới phù hợp với xe của bạn trước khi mua.
+Đó là một tài liệu tham khảo cũ được thay thế bằng một tài liệu tham khảo mới hơn sau khi nhà sản xuất sửa đổi bộ phận đó. Việc thay thế thường chỉ hoạt động một chiều. Tìm kiếm cả hai số và xác nhận bộ phận mới phù hợp với xe của Quý khách trước khi mua.
+
 </details>
 
 **6. Tại sao số bộ phận của tôi lại có chữ cái ở cuối?**
@@ -236,7 +241,8 @@ Giải mã số VIN trong danh mục của nhà sản xuất hoặc EPC, đọc 
 <details>
 <summary>Trả lời</summary>
 
-Các chữ cái hậu tố thường đánh dấu một bản sửa đổi hoặc phiên bản. Các số VW và Audi như 8K0407271AJ kết thúc bằng AJ. Bỏ hậu tố và bạn có thể yêu cầu phiên bản cũ hơn hoặc phiên bản khác của bộ phận đó.
+Các chữ cái hậu tố thường đánh dấu một bản sửa đổi hoặc phiên bản. Các số VW và Audi như 8K0407271AJ kết thúc bằng AJ. Bỏ hậu tố và Quý khách có thể yêu cầu phiên bản cũ hơn hoặc phiên bản khác của bộ phận đó.
+
 </details>
 
 **7. Sự khác biệt giữa số VIN và số OE là gì?**
@@ -245,6 +251,7 @@ Các chữ cái hậu tố thường đánh dấu một bản sửa đổi hoặ
 <summary>Trả lời</summary>
 
 Số VIN xác định một chiếc xe. Số OE xác định một phần. Sử dụng số VIN để thu hẹp danh mục, sau đó lấy số OE cho bản dựng đó. Sử dụng cả hai cùng nhau cho một trận đấu đáng tin cậy.
+
 </details>
 
 **8. Có phải tất cả các ô tô cùng mẫu mã và cùng năm sản xuất đều sử dụng cùng một số bộ phận không?**
@@ -253,6 +260,7 @@ Số VIN xác định một chiếc xe. Số OE xác định một phần. Sử 
 <summary>Trả lời</summary>
 
 Không. Động cơ, thị trường, trang trí và ngày sản xuất đều thay đổi tham chiếu. Bản sửa đổi giữa năm hoặc bản dựng theo thông số vùng Vịnh có thể sử dụng một bộ phận khác. Đó là lý do tại sao danh mục dành riêng cho số VIN lại quan trọng.
+
 </details>
 
 **9. Ảnh chụp số bộ phận có chứng minh bộ phận đó là hàng thật không?**
@@ -260,33 +268,34 @@ Không. Động cơ, thị trường, trang trí và ngày sản xuất đều t
 <details>
 <summary>Trả lời</summary>
 
-Không. Một bức ảnh xác nhận những gì có thể nhìn thấy trên mẫu đó. Nó không chứng minh nguồn gốc, lô hàng hoặc danh tính nhà cung cấp. Đối với các bộ phận an toàn, hãy giữ hóa đơn, dán nhãn ảnh và hồ sơ lô cùng với đơn đặt hàng của bạn.
+Không. Một bức ảnh xác nhận những gì có thể nhìn thấy trên mẫu đó. Nó không chứng minh nguồn gốc, lô hàng hoặc danh tính nhà cung cấp. Đối với các bộ phận an toàn, hãy giữ hóa đơn, dán nhãn ảnh và hồ sơ lô cùng với đơn đặt hàng của Quý khách.
+
 </details>
 
 ## Tài nguyên liên quan
 - [Phân loại HS, thuế và chi phí ẩn cho phụ tùng ô tô bằng sợi carbon tổng hợp](https://pepveri.com/vi/resources/sourcing-considerations/incoterms-landed-cost-payment/hs-code-carbon-fiber-auto-parts/) — 6815 so với 8708 và mức thuế.
 - [Điều khoản thanh toán cho các đơn đặt hàng phụ tùng ô tô tại Trung Quốc: T/T, L/C, ký quỹ và rủi ro thương mại](https://pepveri.com/vi/resources/sourcing-considerations/incoterms-landed-cost-payment/payment-terms-china-auto-parts/) — T/T, L/C và ký quỹ cho các đơn đặt hàng tại Trung Quốc.
-- [Cách tính chi phí cập bến cho phụ tùng ô tô nhập khẩu từ Trung Quốc](https://pepveri.com/vi/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/) — thuế, phí và chi phí thực tế trên mỗi đơn vị.
+- [Cách tính tổng chi phí nhập khẩu cho phụ tùng ô tô nhập khẩu từ Trung Quốc](https://pepveri.com/vi/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/) — thuế, phí và chi phí thực tế trên mỗi đơn vị.
 - [Incoterms dành cho nhập khẩu phụ tùng ô tô: EXW, FOB, CIF, DAP & DDP](https://pepveri.com/vi/resources/sourcing-considerations/incoterms-landed-cost-payment/incoterms-for-auto-parts-import/) — EXW, FOB, CIF, DAP và DDP dành cho nhập khẩu phụ tùng ô tô.
 - [Tìm nguồn cung ứng phụ tùng ô tô EV từ Trung Quốc: Tuân thủ, vận chuyển & lắp đặt](https://pepveri.com/vi/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/) — UN38.3, vận chuyển và lắp đặt phần mềm cho các bộ phận EV.
-- [Quy trình phát triển sản phẩm phụ tùng ô tô bằng sợi carbon: Quét 3D, Khuôn mẫu, Bố cục, Chữa bệnh](https://pepveri.com/vi/resources/sourcing-considerations/product-development-customization/carbon-fiber-auto-parts-product-development-workflow/) — viết tài liệu tham khảo vào bản quét tóm tắt.
+- [Quy trình phát triển sản phẩm phụ tùng ô tô bằng sợi carbon: Quét 3D, Khuôn mẫu, Bố cục, Đóng rắn](https://pepveri.com/vi/resources/sourcing-considerations/product-development-customization/carbon-fiber-auto-parts-product-development-workflow/) — viết tài liệu tham khảo vào bản quét tóm tắt.
 - [Chế tạo khuôn & dụng cụ phụ tùng ô tô ở Trung Quốc: Rủi ro, thời gian thực hiện và quyền sở hữu](https://pepveri.com/vi/resources/sourcing-considerations/product-development-customization/auto-parts-tooling-mold-making-china/) — viết tài liệu tham khảo vào RFQ về dụng cụ.
 - [Phát triển và tùy chỉnh sản phẩm phụ tùng ô tô từ Trung Quốc: Quy trình làm việc đầy đủ](https://pepveri.com/vi/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/) — khớp một bộ phận tùy chỉnh với bản gốc.
 - [Truy xuất nguồn gốc vật liệu sợi carbon: Từ lô sợi đến bộ phận hoàn thiện](https://pepveri.com/vi/resources/sourcing-considerations/supplier-verification-factory-audit/carbon-fiber-material-traceability/) — xác minh chuỗi nguyên liệu.
 - [Xếp hạng & Quản lý các nhà cung cấp phụ tùng ô tô sau khi kiểm tra: Chiến lược AVL](https://pepveri.com/vi/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/) — xếp hạng và quản lý các nhà cung cấp sau khi kiểm tra.
-- [Kiểm tra năng lực nhà máy phụ tùng ô tô: Nhà cung cấp của bạn có thể giao khối lượng cho bạn không?](https://pepveri.com/vi/resources/sourcing-considerations/supplier-verification-factory-audit/factory-capacity-audit-auto-parts/) — xác minh rằng họ có thể cung cấp khối lượng cho bạn.
+- [Kiểm tra năng lực nhà máy phụ tùng ô tô: Nhà cung cấp của Quý khách có thể giao khối lượng cho Quý khách không?](https://pepveri.com/vi/resources/sourcing-considerations/supplier-verification-factory-audit/factory-capacity-audit-auto-parts/) — xác minh rằng họ có thể cung cấp khối lượng cho Quý khách.
 - [Kiểm tra nhà máy ảo đối với phụ tùng ô tô: Những điều cần kiểm tra khi không đến Trung Quốc](https://pepveri.com/vi/resources/sourcing-considerations/supplier-verification-factory-audit/virtual-factory-audit-auto-parts/) — điền đúng số vào yêu cầu kiểm tra.
 - [Bánh xe rèn và bánh xe đúc: Sự khác biệt & Tìm nguồn cung ứng từ Trung Quốc](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/auto-parts-terms/forged-vs-cast-wheels-sourcing-china/) — đánh giá kết cấu bánh xe.
 - [Phụ tùng ô tô sợi carbon và sợi thủy tinh: Sự khác biệt về hình ảnh và chất lượng](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-vs-fiberglass-auto-parts-differences/) — phân biệt carbon với sợi thủy tinh.
 - [Phụ tùng ô tô bằng sợi carbon: Prepreg, Wet Layup & Dry Carbon](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-auto-parts-prepreg-wet-layup-dry-carbon/) — ba quá trình carbon khác nhau như thế nào.
 - [Phụ tùng ô tô được gia công bằng CNC: Tìm nguồn cung ứng từ Trung Quốc](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/auto-parts-terms/cnc-machined-auto-parts-sourcing-china/) — cách tìm nguồn các bộ phận được gia công tùy chỉnh.
-- [Tìm nguồn cung ứng phụ tùng ô tô hậu mãi từ Trung Quốc: Cấp độ chất lượng và sai lầm](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/) — chấm điểm phụ tùng sau khi bạn tìm thấy số.
+- [Tìm nguồn cung ứng phụ tùng ô tô hậu mãi từ Trung Quốc: Cấp độ chất lượng và sai lầm](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/) — chấm điểm phụ tùng sau khi Quý khách tìm thấy số.
 
 - [Giải thích về OE, OEM, VIN, phụ tùng chính hãng và hậu mãi](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-oem-vin-genuine-aftermarket-parts-difference/) — nhãn đằng sau con số.
 - [OEM, hậu mãi và phụ tùng ô tô đã qua sử dụng](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/industrial-clusters-markets/oem-aftermarket-used-auto-parts/) — phân loại theo nguồn.
 - [Cách tìm nhà cung cấp phụ tùng ô tô đáng tin cậy ở Trung Quốc](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/find-reliable-auto-parts-suppliers/) — những điều cơ bản về khám phá và kiểm tra.
 - [Xác minh nhà cung cấp trước khi đặt hàng số lượng lớn](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) — PPAP, Cpk và các mốc thanh toán.
-- [Sự khác biệt giữa nhà máy, thương nhân, nhà phân phối và nhà bán buôn](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/) — so sánh các loại nhà cung cấp.
+- [Sự khác biệt giữa nhà máy, thương nhân, nhà phân phối và nhà bán sỉ](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/) — so sánh các loại nhà cung cấp.
 - [Tìm nguồn cung ứng trên Alibaba và 1688](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/sourcing-auto-parts-alibaba-1688/) — các công cụ và giới hạn của nền tảng.
 - [So sánh các kênh tìm nguồn cung ứng phụ tùng ô tô](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-sourcing-channels/) — nơi mỗi kênh hoạt động.
 - [Triển lãm và giới thiệu phụ tùng ô tô](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/auto-parts-trade-shows-referrals/) — gặp gỡ trực tiếp các nhà cung cấp.
@@ -298,4 +307,4 @@ Không. Một bức ảnh xác nhận những gì có thể nhìn thấy trên m
 
 Một con số trên một trang không giống như một phần trong một ô. Ai đó phải giải mã số VIN, kiểm tra phiên thay thế, đọc tham chiếu chéo và xác nhận mẫu trước khi tiền di chuyển.
 
-Pepveri tính năng này có hoạt động thực tế ở Trung Quốc không. Chúng tôi khớp các tham chiếu OE với bản dựng chính xác, so sánh mã nhà cung cấp và thu thập tài liệu trước khi bạn cam kết. Nếu bạn gửi RFQ kèm theo số bộ phận và nhận được nhiều câu trả lời khác nhau, hãy liên hệ với chúng tôi.
+Pepveri tính năng này có hoạt động thực tế ở Trung Quốc không. Chúng tôi khớp các tham chiếu OE với bản dựng chính xác, so sánh mã nhà cung cấp và thu thập tài liệu trước khi Quý khách cam kết. Nếu Quý khách gửi RFQ kèm theo số bộ phận và nhận được nhiều câu trả lời khác nhau, hãy liên hệ với chúng tôi.

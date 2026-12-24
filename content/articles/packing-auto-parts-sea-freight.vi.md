@@ -1,7 +1,7 @@
 ---
-title: "Đóng gói phụ tùng ô tô cho vận tải đường biển: Cách tránh hư hỏng khi vận chuyển"
-description: "Cách đóng gói phụ tùng ô tô để vận chuyển đường biển: thùng ISPM 15, chất chống gỉ VCI, chất hút ẩm và các quy tắc xác nhận quyền quyết định ai sẽ trả tiền khi đóng gói không thành công."
-lead: "Cách đóng gói phụ tùng ô tô để vận chuyển đường biển: thùng ISPM 15, chất chống gỉ VCI, chất hút ẩm và các quy tắc xác nhận quyền quyết định ai sẽ trả tiền khi đóng gói không thành công."
+title: "Đóng gói phụ tùng ô tô vận chuyển biển"
+description: "Đóng gói phụ tùng ô tô vận chuyển biển: thùng gỗ ISPM 15, chống gỉ VCI, chất hút ẩm và quy định trách nhiệm khi có hư hỏng."
+lead: "Đóng gói phụ tùng ô tô vận chuyển biển: thùng gỗ ISPM 15, chống gỉ VCI, chất hút ẩm và quy định trách nhiệm khi có hư hỏng."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Cân nhắc tìm nguồn cung ứng"
@@ -11,32 +11,32 @@ date: "2026-12-12"
 draft: false
 faqs:
   - q: "Tại sao phụ tùng ô tô cần đóng gói đặc biệt khi vận chuyển đường biển?"
-    a: "Một container phải trải qua 25 đến 40 ngày với nhiệt độ thay đổi, độ ẩm trên 70%, ngưng tụ và rung lắc liên tục. Bao bì vận hành trên xe tải thường bị hỏng trên biển. Các tông sóng có thể mất khoảng một nửa cường độ nén ở độ ẩm cao."
-  - q: "IPM 15 là gì và tôi có cần nó không?"
-    a: "Đó là tiêu chuẩn quốc tế cho bao bì bằng gỗ. Thùng, pallet và vật chèn lót bằng gỗ nguyên khối phải được xử lý nhiệt ở nhiệt độ 56°C trong 30 phút và mang tem IPPC. Gỗ không tuân thủ có thể bị từ chối hoặc khử trùng bằng chi phí của bạn."
-  - q: "Làm cách nào để ngăn chặn các bộ phận ô tô bị rỉ sét trong thùng chứa?"
-    a: "Sử dụng ba lớp cùng nhau: Giấy hoặc màng VCI gần bề mặt kim loại, lớp chống ẩm xung quanh bộ phận và chất hút ẩm bên trong vỏ. Chỉ dầu thôi là không đủ trong một chuyến đi biển dài và dây đai thép có thể gây rỉ sét."
+    a: "Một container phải trải qua 25 đến 40 ngày nhiệt độ thay đổi, độ ẩm trên 70%, ngưng tụ và rung lắc liên tục. Bao bì hoạt động trên xe tải thường bị hỏng trên biển. Tấm tôn có thể mất khoảng một nửa cường độ nén ở độ ẩm cao."
+  - q: "ISPM 15 là gì và tôi có cần nó không?"
+    a: "Đây là tiêu chuẩn quốc tế về bao bì bằng gỗ. Các thùng, pallet và vật chèn lót bằng gỗ đặc phải được xử lý nhiệt ở nhiệt độ 56°C trong 30 phút và mang tem IPPC. Gỗ không tuân thủ có thể bị từ chối hoặc khử trùng bằng chi phí của Quý khách."
+  - q: "Làm cách nào để ngăn chặn các bộ phận ô tô bị rỉ sét trong container?"
+    a: "Sử dụng ba lớp cùng nhau: Giấy hoặc màng VCI gần bề mặt kim loại, lớp chống ẩm xung quanh bộ phận và chất hút ẩm bên trong vỏ. Chỉ dầu thôi là chưa đủ trong một chuyến đi biển dài ngày và dây đai thép có thể gây rỉ sét."
   - q: "Mưa container là gì và làm cách nào để ngăn chặn nó?"
-    a: "Đó là hiện tượng ngưng tụ hình thành khi container nguội đi vào ban đêm và hơi ẩm trong không khí nhỏ giọt vào hàng hóa. Kiểm soát nó bằng chất hút ẩm, tải khô, rào cản độ ẩm và thẻ chỉ báo độ ẩm. Một container 40ft thường cần 12 đến 14 kg chất hút ẩm canxi clorua."
+    a: "Đó là sự ngưng tụ hình thành khi một container nguội đi vào ban đêm và hơi ẩm trong không khí nhỏ giọt vào hàng hóa. Kiểm soát nó bằng chất hút ẩm, tải khô, rào cản độ ẩm và thẻ chỉ báo độ ẩm. Một container 40ft thường cần 12 đến 14 kg chất hút ẩm canxi clorua."
   - q: "Tôi có thể yêu cầu bồi thường nếu xảy ra hư hỏng bao bì không?"
-    a: "Thường chỉ một phần. Các hãng vận chuyển và công ty bảo hiểm loại trừ việc đóng gói không đầy đủ và trách nhiệm pháp lý thường được giới hạn cho mỗi gói hàng, chẳng hạn như 666,67 SDR theo các quy định liên quan. Một bộ phận có giá trị cao bị hư hỏng do đóng gói kém có thể khiến bạn phải gánh chịu phần lớn tổn thất."
-  - q: "Hộp, thùng hoặc pallet, tôi nên sử dụng cái nào?"
-    a: "Các bộ phận nhẹ dưới khoảng 15 kg có thể di chuyển trong các thùng carton chắc chắn. Các thiết bị điện tử dễ vỡ cần được bảo vệ bằng xốp và chống tĩnh điện. Các bộ phận nặng trên khoảng 150 lbs cần thùng ISPM 15 có giằng bên trong. Các đơn đặt hàng số lượng lớn sẽ được đặt trên pallet có màng bọc căng."
+    a: "Thường chỉ một phần. Các hãng vận chuyển và công ty bảo hiểm loại trừ việc đóng gói không đầy đủ và trách nhiệm pháp lý thường được giới hạn cho mỗi kiện hàng, ví dụ: 666,67 SDR theo các quy tắc liên quan. Một bộ phận có giá trị cao bị hư hỏng do đóng gói kém có thể khiến Quý khách phải chịu phần lớn tổn thất."
+  - q: "Tôi nên sử dụng hộp, thùng hoặc pallet nào?"
+    a: "Các bộ phận nhẹ dưới khoảng 15 kg có thể vận chuyển trong thùng carton chắc chắn. Các thiết bị điện tử dễ vỡ cần có lớp xốp và lớp bảo vệ chống tĩnh điện. Các đơn vị nặng trên khoảng 150 lbs cần thùng ISPM 15 có giằng bên trong. Đơn đặt hàng số lượng lớn sẽ được đóng trên pallet có màng bọc căng."
   - q: "Tôi cần bao nhiêu chất hút ẩm?"
-    a: "Nó phụ thuộc vào kích cỡ container và chiều dài chuyến đi. Một container 20ft thường sử dụng 6 đến 8 kg canxi clorua; một container 40ft sử dụng 12 đến 14 kg. Đặt cột trên tường và túi lên trên hàng hóa, đồng thời thêm thẻ chống ẩm bên trong gói kín."
+    a: "Nó phụ thuộc vào kích thước container và chiều dài chuyến đi. Một container 20ft thường sử dụng từ 6 đến 8 kg canxi clorua; 40ft sử dụng 12 đến 14 kg. Đặt cột lên tường và túi lên trên hàng hóa, đồng thời gắn thẻ độ ẩm bên trong gói kín."
   - q: "Tôi nên nói gì với nhà cung cấp của mình về việc đóng gói trước khi sản xuất?"
-    a: "Chỉ định phương pháp đóng gói trong đơn đặt hàng, yêu cầu gỗ ISPM 15 nếu được sử dụng, yêu cầu chụp ảnh lúc đóng gói và ràng buộc khoản thanh toán cuối cùng với việc kiểm tra đóng gói. Thông số kỹ thuật còn lại bằng lời nói là thông số kỹ thuật mà bạn không thể yêu cầu."
+    a: "Chỉ định phương pháp đóng gói trong đơn đặt hàng, yêu cầu gỗ ISPM 15 nếu được sử dụng, yêu cầu chụp ảnh lúc đóng gói và ràng buộc khoản thanh toán cuối cùng với việc kiểm tra đóng gói. Thông số kỹ thuật còn lại bằng lời nói là thông số kỹ thuật mà Quý khách không thể yêu cầu."
   - q: "Làm cách nào để kiểm tra bao bì mà không cần đến nhà máy?"
-    a: "Yêu cầu video trực tiếp về dây chuyền đóng gói, ảnh bên trong thùng trước khi đóng, chất hút ẩm và VCI được sử dụng cũng như tem IPPC. Hướng dẫn kiểm tra ảo của chúng tôi chỉ ra cách thực hiện kiểm tra đó."
+    a: "Yêu cầu video trực tiếp về dây chuyền đóng gói, hình ảnh bên trong thùng trước khi đóng, chất hút ẩm và VCI được sử dụng cũng như tem IPPC. Hướng dẫn kiểm tra ảo của chúng tôi chỉ ra cách chạy kiểm tra đó."
 ---
 
-Một nhà nhập khẩu ở Rotterdam đã mở một container để tìm một hộp đựng vi sai có tai lắp bị nứt. Chiếc thùng trông chắc chắn khi nhà máy gửi ảnh. Dây đai thép đã cọ xát vào một góc, vật đúc bị dịch chuyển theo chuyển động của con tàu và 1.850 đô la một bộ phận đã trở thành phế liệu. Người vận chuyển viện lý do đóng gói và từ chối. Công ty bảo hiểm trích dẫn điều khoản tương tự. Đề nghị giải quyết lên tới 666,67 SDR, khoảng 900 đô la, và thậm chí số tiền đó còn phải đấu tranh.
+Một nhà nhập khẩu ở Rotterdam đã mở một container để tìm một hộp đựng vi sai có tai lắp bị nứt. Chiếc thùng trông chắc chắn khi nhà máy gửi ảnh. Dây đai thép đã cọ xát vào một góc, vật đúc bị dịch chuyển theo chuyển động của con tàu và 1.850 đô la một bộ phận đã trở thành phế liệu. Người vận chuyển viện lý do đóng gói và từ chối. Công ty bảo hiểm viện dẫn điều khoản tương tự. Đề nghị giải quyết lên tới 666,67 SDR, khoảng 900 đô la, và thậm chí số tiền đó còn phải đấu tranh.
 
-Đóng gói phụ tùng ô tô để vận chuyển bằng đường biển không phải là công việc bọc băng dính và bong bóng. Đó là kỹ thuật rủi ro. Container sẽ thực hiện những việc cụ thể đối với hàng hóa của bạn trong vòng 25 đến 40 ngày và giấy tờ bạn ký sẽ quyết định ai sẽ trả tiền khi thực hiện việc đó. Hướng dẫn này đề cập đến cả hai phần: cách đóng gói và cách các quy tắc xác nhận quyền sở hữu định hình ý nghĩa thực sự của "đủ tốt".
+Đóng gói phụ tùng ô tô để vận chuyển bằng đường biển không phải là công việc bọc băng dính và bong bóng. Đó là kỹ thuật rủi ro. Container sẽ thực hiện những việc cụ thể đối với hàng hóa của Quý khách trong vòng 25 đến 40 ngày và giấy tờ Quý khách ký sẽ quyết định ai sẽ trả tiền khi thực hiện việc đó. Hướng dẫn này đề cập đến cả hai phần: cách đóng gói và cách các quy tắc xác nhận quyền sở hữu định hình ý nghĩa thực sự của "đủ tốt".
 
-## Công dụng thực sự của hộp đựng đối với bao bì của bạn
+## Công dụng thực sự của hộp đựng đối với bao bì của Quý khách
 
-Một container không phải là một nhà kho di chuyển. Nó là một chiếc hộp thép có thời tiết riêng và nó chịu được năm áp lực cùng một lúc đối với bất cứ thứ gì bạn chế tạo để đóng gói phụ tùng ô tô cho vận tải đường biển.
+Một container không phải là một nhà kho di chuyển. Nó là một chiếc hộp thép có thời tiết riêng và nó chịu được năm áp lực cùng một lúc đối với bất cứ thứ gì Quý khách chế tạo để đóng gói phụ tùng ô tô cho vận tải đường biển.
 
 - **Nhiệt độ** dao động từ khoảng -5°C vào mùa đông ở Bắc Đại Tây Dương đến 65°C trên boong ở vùng nhiệt đới. Các bộ phận nở ra và co lại, các vòng đệm cứng lại, chất kết dính bị bong ra.
 - **Độ ẩm** nằm trong khoảng từ 70% đến 95% trong hầu hết hành trình. Các tông mềm đi, nhãn bong ra, thép trần bắt đầu bị oxy hóa sau vài ngày.
@@ -50,32 +50,32 @@ Tấm tôn mất khoảng một nửa cường độ nén khi độ ẩm tương
 
 Đây là phần mà hầu hết các sản phẩm đóng gói đều bỏ qua, và đó là lý do tại sao việc đóng gói phụ tùng ô tô để vận chuyển bằng đường biển xứng đáng có một thông số kỹ thuật bằng văn bản hơn là hướng dẫn bằng lời nói. Khi hàng hóa bị hư hỏng đến nơi, ba bên sẽ xem xét việc đóng gói trước khi xem xét bộ phận.
 
-Trách nhiệm của người vận chuyển bị hạn chế. Theo giới hạn kiểu Hague-Visby áp dụng ở nhiều khu vực pháp lý, bao gồm Bộ luật Hàng hải của Trung Quốc, mức bồi thường được giới hạn cho mỗi gói hàng hoặc mỗi kg, tùy theo mức nào cao hơn, với con số cho mỗi gói hàng thường là khoảng 666,67 SDR. Điều đó chuyển đổi thành khoảng 900 đô la. Nếu gói của bạn chứa một bộ tăng áp trị giá 2.000 đô la, giới hạn sẽ thấp hơn mức lỗ.
+Trách nhiệm của người vận chuyển bị hạn chế. Theo giới hạn kiểu Hague-Visby áp dụng ở nhiều khu vực pháp lý, bao gồm Bộ luật Hàng hải của Trung Quốc, mức bồi thường được giới hạn cho mỗi gói hàng hoặc mỗi kg, tùy theo mức nào cao hơn, với con số cho mỗi gói hàng thường là khoảng 666,67 SDR. Điều đó chuyển đổi thành khoảng 900 đô la. Nếu gói của Quý khách chứa một bộ tăng áp trị giá 2.000 đô la, giới hạn sẽ thấp hơn mức lỗ.
 
 Công ty bảo hiểm hàng hóa loại trừ việc đóng gói không đầy đủ. Các điều khoản về hàng hóa tiêu chuẩn đề cập đến những hiểm nguy trên biển chứ không phải hậu quả của một chiếc thùng được đóng từ gỗ xanh có hai chiếc đinh trên mỗi tấm ván. Người khảo sát sẽ chụp ảnh chiếc thùng, lưu ý rằng không có thanh giằng và suy giảm.
 
-Gánh nặng đè lên người gửi hàng. Bạn phải chứng minh việc đóng gói là đầy đủ, điều này rất khó khi bằng chứng là một đống mảnh vụn.
+Gánh nặng đè lên người gửi hàng. Quý khách phải chứng minh việc đóng gói là đầy đủ, điều này rất khó khi bằng chứng là một đống mảnh vụn.
 
-### Chạy phép tính trước khi bạn tiết kiệm được 30 đô la
+### Chạy phép tính trước khi Quý khách tiết kiệm được 30 đô la
 
-Hãy tưởng tượng một bộ phận lắp ráp chính xác trị giá 2.000 đô la, một gói hàng, bị hư hỏng do tải trọng dịch chuyển. Giới hạn trách nhiệm của nhà cung cấp dịch vụ gần 900 đô la. Công ty bảo hiểm từ chối vì lý do đóng gói. Bạn lấy lại được 900 và mất 1.100, cộng với cước vận chuyển, cộng với đơn đặt hàng lại của khách hàng. Việc nâng cấp bao bì lẽ ra có thể ngăn chặn được điều đó, một chiếc thùng được gia cố bằng lớp xốp chặn, có thể có giá 60 đô la.
+Hãy tưởng tượng một bộ phận lắp ráp chính xác trị giá 2.000 đô la, một gói hàng, bị hư hỏng do tải trọng dịch chuyển. Giới hạn trách nhiệm của nhà cung cấp dịch vụ gần 900 đô la. Công ty bảo hiểm từ chối vì lý do đóng gói. Quý khách lấy lại được 900 và mất 1.100, cộng với cước vận chuyển, cộng với đơn đặt hàng lại của khách hàng. Việc nâng cấp bao bì lẽ ra có thể ngăn chặn được điều đó, một chiếc thùng được gia cố bằng lớp xốp chặn, có thể có giá 60 đô la.
 
-Sự bất đối xứng đó là toàn bộ lập luận. Bao bì không phải là dòng chi phí mà bạn tối ưu hóa. Đây là phần duy nhất của rủi ro vận chuyển mà bạn hoàn toàn kiểm soát được.
+Sự bất đối xứng đó là toàn bộ lập luận. Bao bì không phải là dòng chi phí mà Quý khách tối ưu hóa. Đây là phần duy nhất của rủi ro vận chuyển mà Quý khách hoàn toàn kiểm soát được.
 
 ### "Đóng gói đầy đủ" phải như thế nào
 
-Cơ quan hải quan và giám định viên áp dụng một phép thử sơ bộ: liệu một người gửi hàng hợp lý, biết rõ hàng hóa và lộ trình, có đóng gói theo cách này hay không. Trong thực tế, điều đó có nghĩa là một phương pháp được ghi lại, vật liệu phù hợp với trọng lượng và các hạn chế bên trong để bộ phận không thể di chuyển. Một thông số kỹ thuật bằng văn bản trên đơn đặt hàng sẽ biến yêu cầu phán quyết thành hiện thực. Không có nó, mọi tranh chấp sẽ trở thành một cuộc tranh luận mà bạn thua về kinh nghiệm.
+Cơ quan hải quan và giám định viên áp dụng một phép thử sơ bộ: liệu một người gửi hàng hợp lý, biết rõ hàng hóa và lộ trình, có đóng gói theo cách này hay không. Trong thực tế, điều đó có nghĩa là một phương pháp được ghi lại, vật liệu phù hợp với trọng lượng và các hạn chế bên trong để bộ phận không thể di chuyển. Một thông số kỹ thuật bằng văn bản trên đơn đặt hàng sẽ biến yêu cầu phán quyết thành hiện thực. Không có nó, mọi tranh chấp sẽ trở thành một cuộc tranh luận mà Quý khách thua về kinh nghiệm.
 
 ## Bốn khía cạnh bảo vệ mà mọi kế hoạch đóng gói xuất khẩu đều đề cập đến
 
 Bao bì xuất khẩu tốt cho phụ tùng ô tô xử lý được bốn rủi ro cùng một lúc. Hầu hết các thất bại trong việc đóng gói phụ tùng ô tô cho vận tải đường biển đều đến từ việc che đậy một phần và bỏ qua phần còn lại.
 
-| อับเมสเซนเกน | ฟอนเท เชฟ เดอ ริชโก | центральный Спьяджа | ฟอลโล ทิปิโก้ |
-|---|---|---|---|
-| Уморе | 70–95% ЧСС, вдох, длинный выдох | Película barrera, seca, содержание seco. | Floração de ossido, moho, etykieta disueltas. |
-| Choque là vậy | บาร์โค-, Манехо- es คาร์เรเทรา-เบเวกุนโก. | Sperrblock, Suspendierung, không. | Địa chỉ: Unzulänglichkeiten, Unzulänglichkeiten, gereizte Oberflächen |
-| คอสโรซ่า | Humedad mais acero เปลือยเปล่า, Metais Mixtos | การ์ดหรือแผ่น VCI, huile, sans feuilles d'aço | Cojinetes agarrotados, caras mecanizadas picadas |
-| แอพพิลาโดและเจลเล่ | Песо арриба, Роло де контеудо | Кайшас-de-Cartan, Месас-de-Borda, Плано-de-kargara คลาสสิฟิคาโด | Capa inférieure aplastada, Paleta colapsada |
+| Kích thước | nguồn rủi ro chính | Cốt lõi hành động | Thất bại điển hình |
+| --- | --- | --- | --- |
+| Độ ẩm | 70–95% RH, container mưa, tải ướt | Màng chắn, hút ẩm, khô container | Rỉ sét nở hoa, khuôn mẫu, nhãn hòa tan |
+| Sốc và rung | Chuyển động tàu, xử lý, chân đường | Chặn bọt, hệ thống treo, không có không gian trống | Vật đúc bị nứt, giá đỡ bị cong, bề mặt bị trầy xước |
+| Ăn mòn | Độ ẩm cộng với thép trần, kim loại hỗn hợp | VCI giấy hoặc màng, dầu, không đóng đai thép | Vòng bi bị kẹt, mặt gia công rỗ |
+| Xếp chồng và tải | Trọng lượng trên, cuộn container | Thùng carton định mức, bảng cạnh, kế hoạch tải | Lớp dưới bị nát, sập pallet |
 
 ### Chiến thắng giá rẻ và nền kinh tế sai lầm
 
@@ -85,13 +85,13 @@ Các tấm cạnh có giá bằng xu và ngăn chặn hầu hết các thiệt h
 
 Không có hộp phổ quát. Hãy ghép gói hàng phù hợp với trọng lượng, độ dễ vỡ và độ nhạy bề mặt của bộ phận.
 
-| Типо ди Pакоте | Типико ди Коут | Шуцниво | лучший влач |
-|---|---|---|---|
-| การ์ด | ไบโช | พื้นฐาน | Filterro, Sensore, Пиккола Форма, 15 кг-клейнтейле. |
-| Caixa con schuma lub แค่โมเดลลาโต | Бассо và медио | เบเน | ECU, Antriebe, Beleuchtung, PräzisionskomComponenten |
-| Bạn có thể kiếm được nhiều tiền hơn | เครดนี | Альтернативный вариант | bạn, บอมบี, เทอร์โบสเปรซากี, การ์ซาส เมกานิซาดาส |
-| Bạn có thể làm điều đó bằng cách sử dụng nó. | Мойен, я в | ลินคา | Самая большая книга из 150 книг, леерлауфгевичте, Гевичте |
-| Самые популярные và кантонские фильмы | Бассо на одном месте | เครดนี | Cajas và Granel, Pedidos và SKU Mixtos |
+| Loại gói | Điển hình chi phí | Mức độ bảo vệ | phù hợp nhất cho |
+| --- | --- | --- | --- |
+| Tường đôi thùng carton | Thấp | Cơ bản | lọc, cảm biến, chi tiết trang trí nhỏ, các bộ phận dưới 15 kg |
+| thùng carton có lớp đệm xốp hoặc khuôn đúc | Thấp đến trung bình | Tốt | ECU, bộ truyền động, đèn chiếu sáng, cụm lắp ráp chính xác |
+| Ván ép thùng gỗ | Trung bình | Cao | Đúc, máy bơm, bộ tăng áp, vỏ gia công |
+| Gỗ thùng gỗ có giằng bên trong | Trung bình đến cao | Rất cao | Các đơn vị trên 150 lbs, tấm thân xe, trục |
+| pallet cộng với màng co giãn và ván cạnh | Thấp trên mỗi đơn vị | Trung bình | Thùng carton số lượng lớn, đơn hàng hỗn hợp SKU |
 
 ### Quy tắc áp dụng cho các danh mục
 
@@ -113,13 +113,13 @@ Việc điều trị là cụ thể. Xử lý nhiệt đến nhiệt độ lõi 
 
 ### Điều gì xảy ra khi con dấu bị mất
 
-Việc kiểm tra điểm đến phát hiện thấy gỗ nguyên khối không được đánh dấu và các lựa chọn đều đắt tiền. Khử trùng hoặc tái xuất khẩu theo chi phí của bạn, thường là 100 đến 300 đô la cho mỗi lô hàng trước khi lưu kho, cộng với sự chậm trễ. Một số cảng chỉ từ chối gỗ và yêu cầu hàng hóa phải đóng gói lại, điều này còn tệ hơn.
+Việc kiểm tra điểm đến phát hiện thấy gỗ nguyên khối không được đánh dấu và các lựa chọn đều đắt tiền. Khử trùng hoặc tái xuất khẩu theo chi phí của Quý khách, thường là 100 đến 300 đô la cho mỗi lô hàng trước khi lưu kho, cộng với sự chậm trễ. Một số cảng chỉ từ chối gỗ và yêu cầu hàng hóa phải đóng gói lại, điều này còn tệ hơn.
 
 Một người mua vận chuyển các khung nhôm gia công trong một thùng gỗ thông không nhãn mác đã biết được điều này sau đơn đặt hàng trị giá 12.000 đô la. Cái thùng có giá 40 đô la. Việc khử trùng và bảo quản bốn ngày có giá 460.
 
 ### Con đường hợp pháp xung quanh gỗ
 
-Gỗ công nghiệp được miễn: ván ép, OSB, ván dăm và MDF đều được xử lý như đã qua xử lý và không cần nhãn IPPC, miễn là chúng không chứa các thành phần gỗ nguyên khối. Thùng nhựa và tấm tổ ong hạng nặng cũng được miễn. Nếu nhà cung cấp của bạn đóng thùng từ gỗ dán và ván ép, bạn sẽ bỏ qua hoàn toàn ISPM 15 và thường nhận được hộp nhẹ hơn, chắc chắn hơn.
+Gỗ công nghiệp được miễn: ván ép, OSB, ván dăm và MDF đều được xử lý như đã qua xử lý và không cần nhãn IPPC, miễn là chúng không chứa các thành phần gỗ nguyên khối. Thùng nhựa và tấm tổ ong hạng nặng cũng được miễn. Nếu nhà cung cấp của Quý khách đóng thùng từ gỗ dán và ván ép, Quý khách sẽ bỏ qua hoàn toàn ISPM 15 và thường nhận được hộp nhẹ hơn, chắc chắn hơn.
 
 Hỏi họ sử dụng cái nào trước khi sản xuất. “Chúng tôi luôn sử dụng gỗ” không phải là một câu trả lời. [Hướng dẫn phân loại HS](https://pepveri.com/vi/resources/sourcing-considerations/incoterms-landed-cost-payment/hs-code-carbon-fiber-auto-parts/) là lời nhắc hữu ích rằng vật liệu đóng gói cũng có thể thay đổi cách khai báo lô hàng, đặc biệt khi vật liệu gỗ hoặc composite chiếm ưu thế trong tải trọng.
 
@@ -127,13 +127,13 @@ Hỏi họ sử dụng cái nào trước khi sản xuất. “Chúng tôi luôn
 
 Mưa container là sự ngưng tụ chứ không phải rò rỉ. Không khí ẩm ấm bên trong hộp gặp trần thép lạnh lẽo vào ban đêm, nước hình thành và rơi xuống. Hàng hóa bên dưới hấp thụ nó. Chính sự thất bại đã phục kích những người mua lần đầu đóng gói phụ tùng ô tô để vận chuyển bằng đường biển vào mùa đông.
 
-Bạn chiến đấu với nó trên ba mặt trận cùng một lúc: loại bỏ nguồn ẩm, làm chậm quá trình truyền và bảo vệ bề mặt kim loại.
+Quý khách chiến đấu với nó trên ba mặt trận cùng một lúc: loại bỏ nguồn ẩm, làm chậm quá trình truyền và bảo vệ bề mặt kim loại.
 
-| bạn | Дешешант (Клоруро де Кальчо) | โคลอคาซ่า | แอร์เกนซุงเกน |
-|---|---|---|---|
-| 20 ngày | Da 6 và 8 килограммов | Posti di parede và sacs de laga nella parte Superiore | 2 сказочных сообщения |
-| 40 ngày | ตอบกลับ 12 đến 14 килограммов | Bài đăng ngang hàng, túi siêu nhân, túi đổ le Final du Porta | tỷ số 3-4 |
-| 40 Тортас Акк, Марго Виахе | 14-18 tháng Giêng | Gott, więcej một người khác trên Piso-Niveau | แบร์เรไรรา เดอ ฟิลม์ โซเบรต พาเลตาส |
+| container | Chất hút ẩm (canxi clorua) | Vị trí | Tiện ích bổ sung |
+| --- | --- | --- | --- |
+| 20ft | 6–8 kg | Cột tường cộng với túi đựng hàng hóa trên cùng | 2 thẻ chỉ báo độ ẩm |
+| 40ft | 12–14 kg | Cột tường, túi trên, túi cuối cửa | 3–4 thẻ |
+| 40ft HC, hành trình dài | 14–18 kg | Giống nhau, cộng với các căn ở tầng trệt | Phim rào cản trên pallet |
 
 ### Hệ thống ba phần VCI
 
@@ -143,7 +143,7 @@ Chất ức chế ăn mòn dễ bay hơi không phải là chất phủ. Nó gi�
 2. **Một túi chắn hoặc thùng carton có lót** để giữ hơi xung quanh bộ phận.
 3. **Chất hút ẩm bên trong rào chắn** để làm khô không khí bị mắc kẹt.
 
-Bỏ qua rào cản và VCI trốn thoát. Bỏ qua chất hút ẩm và rào cản giữ độ ẩm thay vì loại trừ nó. Bỏ qua cả hai và bạn có giấy đắt tiền.
+Bỏ qua rào cản và VCI trốn thoát. Bỏ qua chất hút ẩm và rào cản giữ độ ẩm thay vì loại trừ nó. Bỏ qua cả hai và Quý khách có giấy đắt tiền.
 
 ### Dây đai thép là nguồn gây rỉ sét
 
@@ -166,7 +166,7 @@ Sự kiềm chế bên trong là thứ ngăn cách một cái thùng tồn tại
 
 ### Kỷ luật pallet
 
-Sử dụng một dấu chân: 1200×800 EUR, 1200×1000 công nghiệp hoặc 1016×1219 Bắc Mỹ. Không có phần nhô ra, vì phần nhô ra là thứ bị xé ra trong thùng chứa. Bảng góc trên cả bốn cạnh thẳng đứng. Một nhà cung cấp vận chuyển các pallet 1.250 mm vào một tấm pallet tiêu chuẩn 1.200 mm sẽ lãng phí không gian sàn cho mỗi lần tải, vì vậy hãy ghi dấu vết vào thông số kỹ thuật.
+Sử dụng một dấu chân: 1200×800 EUR, 1200×1000 công nghiệp hoặc 1016×1219 Bắc Mỹ. Không có phần nhô ra, vì phần nhô ra là thứ bị xé ra trong container. Bảng góc trên cả bốn cạnh thẳng đứng. Một nhà cung cấp vận chuyển các pallet 1.250 mm vào một tấm pallet tiêu chuẩn 1.200 mm sẽ lãng phí không gian sàn cho mỗi lần tải, vì vậy hãy ghi dấu vết vào thông số kỹ thuật.
 
 ### Đánh dấu trọng tâm
 
@@ -179,13 +179,13 @@ Dấu hiệu không phải là vật trang trí. Đó là cách container đư�
 - **Mã vận chuyển** phải khớp chính xác với danh sách đóng gói: người nhận hàng, số PO, số lượng thùng carton, số bộ phận, tổng trọng lượng và trọng lượng tịnh.
 - **ISO 780 xử lý các ký hiệu** đối với đồ dễ vỡ, cách này lên trên, giữ khô ráo và hạn chế xếp chồng. Thanh tra đọc chúng và nhân viên kho cũng vậy.
 - **GHS labels** trong đó một bộ phận có chứa chất được quản lý, chẳng hạn như một số loại pin, bình xịt và chất lỏng.
-- **ISTA Báo cáo thử nghiệm 1A hoặc 3A** nếu bạn bán hàng thông qua cửa hàng bán lẻ hoặc thị trường yêu cầu xác thực bao bì.
+- **ISTA Báo cáo thử nghiệm 1A hoặc 3A** nếu Quý khách bán hàng thông qua cửa hàng bán lẻ hoặc thị trường yêu cầu xác thực bao bì.
 
 ### Sự không phù hợp có giá một tuần
 
 Một thùng carton được đánh dấu 24 miếng trên một danh sách đóng gói hiển thị 26 bộ kích hoạt. Thùng hàng bị giữ lại, kho lưu trữ tốn 100 đến 300 đô la một ngày và cách khắc phục là một cuộc điện thoại trước khi xếp hàng. Chụp ảnh nhãn pallet và số lượng thùng carton khi xếp hàng.
 
-## Danh sách kiểm tra đóng gói trước khi giao hàng cho nhà cung cấp của bạn
+## Danh sách kiểm tra đóng gói trước khi giao hàng cho nhà cung cấp của Quý khách
 
 Gửi cái này dưới dạng tài liệu, không phải tin nhắn. Yêu cầu bằng chứng hình ảnh đối với mỗi dòng.
 
@@ -204,7 +204,7 @@ Gửi cái này dưới dạng tài liệu, không phải tin nhắn. Yêu cầu
 
 Cuộc gọi video trực tiếp bao gồm hầu hết những điều này. Đi qua dây chuyền đóng gói, yêu cầu công nhân lắc thùng carton, nhìn vào bên trong thùng trước khi đóng thùng, yêu cầu đóng dấu IPPC và đếm số túi hút ẩm trên camera. Hướng dẫn của chúng tôi về [kiểm tra nhà máy ảo](https://pepveri.com/vi/resources/sourcing-considerations/supplier-verification-factory-audit/virtual-factory-audit-auto-parts/) cung cấp kịch bản đầy đủ, bao gồm các câu hỏi trình bày hướng dẫn từng bước.
 
-Đối với đơn hàng đầu tiên, hãy thêm phần kiểm tra trước khi giao hàng kèm theo ảnh của từng SKU đối chiếu với phần tham chiếu của nó. Các vấn đề về đóng gói và các vấn đề về sản phẩm đều giống nhau khi hàng đến và bạn muốn biết mình có cái nào trước khi container khởi hành.
+Đối với đơn hàng đầu tiên, hãy thêm phần kiểm tra trước khi giao hàng kèm theo ảnh của từng SKU đối chiếu với phần tham chiếu của nó. Các vấn đề về đóng gói và các vấn đề về sản phẩm đều giống nhau khi hàng đến và Quý khách muốn biết mình có cái nào trước khi container khởi hành.
 
 ## Câu hỏi thường gặp
 
@@ -218,12 +218,12 @@ Một container phải trải qua 25 đến 40 ngày nhiệt độ thay đổi, 
 <details>
 <summary><strong>2. ISPM 15 là gì và tôi có cần nó không?</strong></summary>
 
-Đây là tiêu chuẩn quốc tế về bao bì bằng gỗ. Các thùng, pallet và vật chèn lót bằng gỗ đặc phải được xử lý nhiệt ở nhiệt độ 56°C trong 30 phút và mang tem IPPC. Gỗ không tuân thủ có thể bị từ chối hoặc khử trùng bằng chi phí của bạn.
+Đây là tiêu chuẩn quốc tế về bao bì bằng gỗ. Các thùng, pallet và vật chèn lót bằng gỗ đặc phải được xử lý nhiệt ở nhiệt độ 56°C trong 30 phút và mang tem IPPC. Gỗ không tuân thủ có thể bị từ chối hoặc khử trùng bằng chi phí của Quý khách.
 
 </details>
 
 <details>
-<summary><strong>3. Làm cách nào để ngăn chặn các bộ phận ô tô bị rỉ sét trong thùng chứa?</strong></summary>
+<summary><strong>3. Làm cách nào để ngăn chặn các bộ phận ô tô bị rỉ sét trong container?</strong></summary>
 
 Sử dụng ba lớp cùng nhau: Giấy hoặc màng VCI gần bề mặt kim loại, lớp chống ẩm xung quanh bộ phận và chất hút ẩm bên trong vỏ. Chỉ dầu thôi là chưa đủ trong một chuyến đi biển dài ngày và dây đai thép có thể gây rỉ sét.
 
@@ -239,7 +239,7 @@ Sử dụng ba lớp cùng nhau: Giấy hoặc màng VCI gần bề mặt kim lo
 <details>
 <summary><strong>5. Tôi có thể yêu cầu bồi thường nếu xảy ra hư hỏng bao bì không?</strong></summary>
 
-Thường chỉ một phần. Các hãng vận chuyển và công ty bảo hiểm loại trừ việc đóng gói không đầy đủ và trách nhiệm pháp lý thường được giới hạn cho mỗi kiện hàng, ví dụ: 666,67 SDR theo các quy tắc liên quan. Một bộ phận có giá trị cao bị hư hỏng do đóng gói kém có thể khiến bạn phải chịu phần lớn tổn thất.
+Thường chỉ một phần. Các hãng vận chuyển và công ty bảo hiểm loại trừ việc đóng gói không đầy đủ và trách nhiệm pháp lý thường được giới hạn cho mỗi kiện hàng, ví dụ: 666,67 SDR theo các quy tắc liên quan. Một bộ phận có giá trị cao bị hư hỏng do đóng gói kém có thể khiến Quý khách phải chịu phần lớn tổn thất.
 
 </details>
 
@@ -260,7 +260,7 @@ Nó phụ thuộc vào kích thước container và chiều dài chuyến đi. M
 <details>
 <summary><strong>8. Tôi nên nói gì với nhà cung cấp của mình về việc đóng gói trước khi sản xuất?</strong></summary>
 
-Chỉ định phương pháp đóng gói trong đơn đặt hàng, yêu cầu gỗ ISPM 15 nếu được sử dụng, yêu cầu chụp ảnh lúc đóng gói và ràng buộc khoản thanh toán cuối cùng với việc kiểm tra đóng gói. Thông số kỹ thuật còn lại bằng lời nói là thông số kỹ thuật mà bạn không thể yêu cầu.
+Chỉ định phương pháp đóng gói trong đơn đặt hàng, yêu cầu gỗ ISPM 15 nếu được sử dụng, yêu cầu chụp ảnh lúc đóng gói và ràng buộc khoản thanh toán cuối cùng với việc kiểm tra đóng gói. Thông số kỹ thuật còn lại bằng lời nói là thông số kỹ thuật mà Quý khách không thể yêu cầu.
 
 </details>
 
@@ -272,17 +272,17 @@ Yêu cầu video trực tiếp về dây chuyền đóng gói, hình ảnh bên 
 </details>
 
 ## Tài nguyên liên quan
-- [Vận chuyển phụ tùng ô tô từ Trung Quốc: Tùy chọn vận chuyển hàng hóa cho nhà nhập khẩu](https://pepveri.com/vi/resources/sourcing-considerations/incoterms-landed-cost-payment/shipping-auto-parts-from-china/) — khối lượng đóng gói thay đổi số tiền bạn phải trả như thế nào.
-- [Cách tính chi phí cập bến cho phụ tùng ô tô nhập khẩu từ Trung Quốc](https://pepveri.com/vi/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/) — trong đó chi phí đóng gói và hư hỏng nằm trong biên lợi nhuận của bạn.
-- [Incoterms dành cho nhập khẩu phụ tùng ô tô: EXW, FOB, CIF, DAP & DDP](https://pepveri.com/vi/resources/sourcing-considerations/incoterms-landed-cost-payment/incoterms-for-auto-parts-import/) — điểm mà rủi ro đóng gói sẽ thuộc về bạn.
+- [Vận chuyển phụ tùng ô tô từ Trung Quốc: Tùy chọn vận chuyển hàng hóa cho nhà nhập khẩu](https://pepveri.com/vi/resources/sourcing-considerations/incoterms-landed-cost-payment/shipping-auto-parts-from-china/) — khối lượng đóng gói thay đổi số tiền Quý khách phải trả như thế nào.
+- [Cách tính tổng chi phí nhập khẩu cho phụ tùng ô tô nhập khẩu từ Trung Quốc](https://pepveri.com/vi/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/) — trong đó chi phí đóng gói và hư hỏng nằm trong biên lợi nhuận của Quý khách.
+- [Incoterms dành cho nhập khẩu phụ tùng ô tô: EXW, FOB, CIF, DAP & DDP](https://pepveri.com/vi/resources/sourcing-considerations/incoterms-landed-cost-payment/incoterms-for-auto-parts-import/) — điểm mà rủi ro đóng gói sẽ thuộc về Quý khách.
 - [Phân loại HS, Thuế & Chi phí ẩn cho phụ tùng ô tô bằng sợi carbon tổng hợp](https://pepveri.com/vi/resources/sourcing-considerations/incoterms-landed-cost-payment/hs-code-carbon-fiber-auto-parts/) — khai báo chính xác bao bì bằng gỗ và composite.
 - [Kiểm tra nhà máy ảo dành cho phụ tùng ô tô](https://pepveri.com/vi/resources/sourcing-considerations/supplier-verification-factory-audit/virtual-factory-audit-auto-parts/) — chạy kiểm tra đóng gói bằng video.
 - [Kiểm tra năng lực nhà máy phụ tùng ô tô](https://pepveri.com/vi/resources/sourcing-considerations/supplier-verification-factory-audit/factory-capacity-audit-auto-parts/) — xác nhận dây chuyền có thể đóng gói theo thông số kỹ thuật ở khối lượng.
 - [Chiến lược danh sách nhà cung cấp được phê duyệt dành cho nhà cung cấp phụ tùng ô tô](https://pepveri.com/vi/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/) — theo dõi hiệu suất đóng gói dưới dạng KPI của nhà cung cấp.
 - [Chế tạo khuôn & dụng cụ phụ tùng ô tô tại Trung Quốc](https://pepveri.com/vi/resources/sourcing-considerations/product-development-customization/auto-parts-tooling-mold-making-china/) — cách đóng gói các bộ phận cho lô hàng đầu tiên.
 - [Tìm nguồn cung ứng phụ tùng ô tô EV từ Trung Quốc](https://pepveri.com/vi/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/) — đóng gói hàng hóa nguy hiểm cho pin.
-- [Xác minh nhà cung cấp phụ tùng ô tô Trung Quốc trước khi đặt hàng số lượng lớn](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) — kiểm tra nhà máy trước khi bạn tin tưởng vào việc đóng gói.
+- [Xác minh nhà cung cấp phụ tùng ô tô Trung Quốc trước khi đặt hàng số lượng lớn](https://pepveri.com/vi/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) — kiểm tra nhà máy trước khi Quý khách tin tưởng vào việc đóng gói.
 
 ## Ngừng đoán khi đóng gói
 
-Hầu hết các yêu cầu bồi thường thiệt hại đều bị mất trước khi container được chất lên: không có thông số kỹ thuật bằng văn bản, không có bằng chứng hình ảnh, không có màng chắn, không có chất hút ẩm. Pepveri ghi thông số kỹ thuật đóng gói vào đơn đặt hàng, quan sát dây chuyền đóng gói, chụp ảnh bên trong thùng và tem IPPC, đồng thời kiểm tra sàn container trước khi cửa đóng lại. Hãy cho chúng tôi biết bạn đang vận chuyển những gì và chúng tôi sẽ gửi lại kế hoạch đóng gói mà nhà cung cấp của bạn thực sự có thể tuân theo.
+Hầu hết các yêu cầu bồi thường thiệt hại đều bị mất trước khi container được chất lên: không có thông số kỹ thuật bằng văn bản, không có bằng chứng hình ảnh, không có màng chắn, không có chất hút ẩm. Pepveri ghi thông số kỹ thuật đóng gói vào đơn đặt hàng, quan sát dây chuyền đóng gói, chụp ảnh bên trong thùng và tem IPPC, đồng thời kiểm tra sàn container trước khi cửa đóng lại. Hãy cho chúng tôi biết Quý khách đang vận chuyển những gì và chúng tôi sẽ gửi lại kế hoạch đóng gói mà nhà cung cấp của Quý khách thực sự có thể tuân theo.

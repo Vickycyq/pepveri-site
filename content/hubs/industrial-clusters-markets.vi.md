@@ -1,9 +1,9 @@
 ---
-title: "Cụm công nghiệp và thị trường địa phương"
+title: "Cụm công nghiệp và chợ bán sỉ phụ tùng ô tô"
 layout: "hub"
 cat: "auto-parts-sourcing-basics"
 accent: "Thị trường địa phương"
-lead: "Phụ tùng ô tô Trung Quốc thực sự được sản xuất ở đâu và lý do cụm sau báo giá giải thích về giá, moq và thời gian giao hàng."
+lead: "Cụm công nghiệp phụ tùng ô tô tại Trung Quốc và chợ bán sỉ phụ tùng ô tô Quảng Châu, Quảng Đông, Thái Châu, Ôn Châu."
 url: "/vi/resources/auto-parts-sourcing-basics/industrial-clusters-markets/"
 weight: 1
 ---
