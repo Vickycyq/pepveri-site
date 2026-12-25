@@ -184,3 +184,12 @@ summaryLength = 30
   languageCode = "uz-UZ"
   weight = 20
   title = "Pepveri Avto ehtiyot qismlar | Xitoydan B2B yetkazib beruvchi"
+
+[languages.ar]
+  languageName = "العربية"
+  languageCode = "ar"
+  weight = 21
+  title = "مورد قطع غيار سيارات من الصين | Pepveri"
+
+[languages.ar.params]
+  description = "مورد قطع غيار سيارات من الصين للمستوردين وتجار الجملة: توريد وضبط OE وفحص الجودة وتجميع الشحنات من مصانع معتمدة."
