@@ -50,6 +50,11 @@
 "cat.9d" = "Hovedlykter, baklykter, tåkelys, LED-oppgraderinger og speilblinklys med E-merking eller DOT-dokumentasjon."
 "cat.link" = "Spør om pris"
 
+"vcat.1" = "Personbiler og pickuper"
+"vcat.2" = "Nyttekjøretøy og anleggskjøretøy"
+"vcat.3" = "EV- og elbildeler"
+"vcat.4" = "Motorsykler og elscootere"
+
 "ev.eyebrow" = "Prioritert løype"
 "ev.title" = "Engrosinnkjøp av EV- og hybriddeler"
 "ev.sub" = "Send en OE-liste, en BOM med blandede SKU-er eller kjøretøydata for BYD, Tesla, MG/SAIC, GWM/Haval og andre EV- eller hybridmodeller. Vi bekrefter passform og omfang per forespørsel."

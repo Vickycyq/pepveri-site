@@ -50,6 +50,11 @@
 "cat.9d" = "Strålkastare, baklyktor, dimljus, LED-uppgraderingar och spegelblinkers med E-märkning eller DOT-dokumentation."
 "cat.link" = "Fråga om pris"
 
+"vcat.1" = "Personbilar & pickuper"
+"vcat.2" = "Kommersiella fordon & byggfordon"
+"vcat.3" = "EV- & elbilsdelar"
+"vcat.4" = "Motorcyklar & el-scootrar"
+
 "ev.eyebrow" = "Prioriterad väg"
 "ev.title" = "Grossistinköp av EV- och hybriddelar"
 "ev.sub" = "Skicka en OE-lista, en BOM med blandade SKU eller fordonsdata för BYD, Tesla, MG/SAIC, GWM/Haval och andra EV- eller hybridmodeller. Vi bekräftar passformsunderlag och omfattning per förfrågan."

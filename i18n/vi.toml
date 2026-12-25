@@ -50,6 +50,11 @@
 "cat.9d" = "Đèn pha, đèn hậu, đèn sương mù, nâng cấp LED và xi-nhan gương, kèm chứng từ E-mark hoặc DOT."
 "cat.link" = "Hỏi giá"
 
+"vcat.1" = "Xe du lịch & xe bán tải"
+"vcat.2" = "Xe thương mại & xe công trình"
+"vcat.3" = "Phụ tùng xe điện (EV)"
+"vcat.4" = "Xe máy & xe tay ga điện"
+
 "ev.eyebrow" = "Nhóm ưu tiên"
 "ev.title" = "Cung ứng bán buôn phụ tùng EV và hybrid"
 "ev.sub" = "Gửi danh sách OE, BOM nhiều SKU hoặc thông tin áp dụng xe cho BYD, Tesla, MG/SAIC, GWM/Haval và các mẫu EV hoặc hybrid khác. Chúng tôi xác nhận dữ liệu tương thích và phạm vi cung ứng cho từng yêu cầu."

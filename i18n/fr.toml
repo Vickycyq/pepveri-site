@@ -50,6 +50,11 @@
 "cat.9d" = "Phares, feux arrière, antibrouillards, kits LED et clignotants de rétroviseur, fournis avec documentation E-mark ou DOT."
 "cat.link" = "Demander un prix"
 
+"vcat.1" = "Voitures particulières et pickups"
+"vcat.2" = "Véhicules utilitaires et de chantier"
+"vcat.3" = "Pièces pour véhicules électriques (VE)"
+"vcat.4" = "Motos et scooters électriques"
+
 "ev.eyebrow" = "Filière prioritaire"
 "ev.title" = "Sourcing en gros de pièces EV et hybrides"
 "ev.sub" = "Envoyez une liste OE, une nomenclature multi-références ou une application véhicule pour BYD, Tesla, MG/SAIC, GWM/Haval et autres modèles EV ou hybrides. Nous confirmons les données de compatibilité et le périmètre par demande."

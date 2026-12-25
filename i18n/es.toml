@@ -50,6 +50,11 @@
 "cat.9d" = "Faros, pilotos traseros, antinieblas, conversiones LED e intermitentes de espejo con documentación E-mark o DOT."
 "cat.link" = "Solicitar precio"
 
+"vcat.1" = "Automóviles de pasajeros y pickups"
+"vcat.2" = "Vehículos comerciales y de construcción"
+"vcat.3" = "Repuestos para vehículos eléctricos (EV)"
+"vcat.4" = "Motocicletas y scooters eléctricos"
+
 "ev.eyebrow" = "Ruta prioritaria"
 "ev.title" = "Abastecimiento mayorista de piezas EV e híbridas"
 "ev.sub" = "Envíe una lista OE, un BOM multimarca o la aplicación del vehículo para BYD, Tesla, MG/SAIC, GWM/Haval y otros modelos EV o híbridos. Confirmamos datos de aplicación y alcance por cada RFQ."

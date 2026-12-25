@@ -50,6 +50,11 @@
 "cat.9d" = "Reflektory, lampy tylne, światła przeciwmgielne, modernizacje LED i kierunkowskazy w lusterkach z dokumentacją E-mark lub DOT."
 "cat.link" = "Zapytaj o cenę"
 
+"vcat.1" = "Samochody osobowe i pickupy"
+"vcat.2" = "Pojazdy użytkowe i budowlane"
+"vcat.3" = "Części do pojazdów elektrycznych (EV)"
+"vcat.4" = "Motocykle i skutery elektryczne"
+
 "ev.eyebrow" = "Ścieżka priorytetowa"
 "ev.title" = "Hurtowy sourcing części EV i hybrydowych"
 "ev.sub" = "Wyślij listę OE, BOM z mieszanymi SKU lub aplikację pojazdu dla BYD, Tesla, MG/SAIC, GWM/Haval i innych modeli EV lub hybrydowych. Potwierdzamy dane dopasowania i zakres dla każdego zapytania."

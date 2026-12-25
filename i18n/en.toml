@@ -50,6 +50,11 @@
 "cat.9d" = "Headlamps, tail lamps, fog lights, LED upgrades and mirror indicators, supplied with E-mark or DOT documentation."
 "cat.link" = "Request pricing"
 
+"vcat.1" = "Passenger Cars & Pickups"
+"vcat.2" = "Commercial & Construction Vehicles"
+"vcat.3" = "EV & Electric Vehicle Parts"
+"vcat.4" = "Motorcycles & E-scooters"
+
 "ev.eyebrow" = "Priority route"
 "ev.title" = "Wholesale EV & hybrid parts sourcing"
 "ev.sub" = "Send an OE list, a mixed-SKU BOM or a vehicle application for BYD, Tesla, MG/SAIC, GWM/Haval and other EV or hybrid models. We confirm fitment inputs and sourcing scope for each RFQ."

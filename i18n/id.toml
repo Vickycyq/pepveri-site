@@ -50,6 +50,11 @@
 "cat.9d" = "Lampu depan, lampu belakang, lampu kabut, upgrade LED dan lampu sein spion dengan dokumen E-mark atau DOT."
 "cat.link" = "Tanya harga"
 
+"vcat.1" = "Mobil penumpang & pikap"
+"vcat.2" = "Kendaraan niaga & konstruksi"
+"vcat.3" = "Suku cadang kendaraan listrik (EV)"
+"vcat.4" = "Sepeda motor & skuter listrik"
+
 "ev.eyebrow" = "Jalur prioritas"
 "ev.title" = "Sourcing grosir part EV & hybrid"
 "ev.sub" = "Kirim daftar OE, BOM multi-SKU, atau aplikasi kendaraan untuk BYD, Tesla, MG/SAIC, GWM/Haval dan model EV atau hybrid lain. Kami memastikan data kecocokan dan cakupan sourcing per permintaan."

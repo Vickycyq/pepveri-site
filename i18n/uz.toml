@@ -50,6 +50,11 @@
 "cat.9d" = "Old shamlar, orqa chiroqlar, tuman chiroqlari, LED yangilanishlari va oyna burilish chiroqlari — E-mark yoki DOT hujjatlari bilan."
 "cat.link" = "Narxni soʻrash"
 
+"vcat.1" = "Yengil avtomobillar va pikap"
+"vcat.2" = "Tijorat va qurilish avtomobillari"
+"vcat.3" = "EV va elektr avtomobil qismlari"
+"vcat.4" = "Mototsikl va elektr skuterlar"
+
 "ev.eyebrow" = "Ustuvor yoʻnalish"
 "ev.title" = "EV va gibrid qismlarini ulgurji yetkazib berish"
 "ev.sub" = "BYD, Tesla, MG/SAIC, GWM/Haval va boshqa EV yoki gibrid modellari uchun OE roʻyxati, aralash SKU BOM yoki avtomobil qoʻllanishini yuboring. Har bir soʻrov boʻyicha moslik va taʼminot hajmini tasdiqlaymiz."

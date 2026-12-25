@@ -50,6 +50,11 @@
 "cat.9d" = "Ajovalot, takavalot, sumuvalot, LED-päivitykset ja peilivilkut E-hyväksynnällä tai DOT-dokumentaatiolla."
 "cat.link" = "Kysy hinta"
 
+"vcat.1" = "Henkilöautot ja pickupit"
+"vcat.2" = "Hyötyajoneuvot ja rakennusajoneuvot"
+"vcat.3" = "EV- ja sähköautonosat"
+"vcat.4" = "Moottoripyörät ja sähköpotkulaudat"
+
 "ev.eyebrow" = "Ensisijainen väylä"
 "ev.title" = "Sähkö- ja hybridiosien tukkuhankinta"
 "ev.sub" = "Lähetä OE-lista, usean SKU:n BOM tai ajoneuvosovellus BYD-, Tesla-, MG/SAIC-, GWM/Haval- ja muille EV- tai hybridimalleille. Vahvistamme sopivuustiedot ja hankinnan laajuuden pyyntökohtaisesti."

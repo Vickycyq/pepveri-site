@@ -50,6 +50,11 @@
 "cat.9d" = "Fényszórók, hátsó lámpák, ködlámpák, LED-fejlesztések és tükörindexek E-jelöléssel vagy DOT-igazolással."
 "cat.link" = "Ár kérése"
 
+"vcat.1" = "Személyautók és pickupok"
+"vcat.2" = "Haszongépjárművek és építőipari járművek"
+"vcat.3" = "Elektromos járművek (EV) alkatrészei"
+"vcat.4" = "Motorok és elektromos rollerek"
+
 "ev.eyebrow" = "Kiemelt útvonal"
 "ev.title" = "EV- és hibrid alkatrészek nagykereskedelmi beszerzése Kínából"
 "ev.sub" = "Küldjön OE-listát, több SKU-s BOM-ot vagy járműalkalmazást BYD, Tesla, MG/SAIC, GWM/Haval és más EV vagy hibrid modellekhez. Minden kérésnél megerősítjük az illeszkedési adatokat és a beszerzési kört."

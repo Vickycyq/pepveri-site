@@ -47,6 +47,11 @@
 "cat.9" = "Illuminazione"
 "cat.9d" = "Fari anteriori, fanali posteriori, fendinebbia, upgrade LED e indicatori retrovisore con documentazione E-mark o DOT."
 "cat.link" = "Richiede prezzo"
+
+"vcat.1" = "Auto passeggeri e pickup"
+"vcat.2" = "Veicoli commerciali e da cantiere"
+"vcat.3" = "Ricambi per veicoli elettrici (EV)"
+"vcat.4" = "Moto e scooter elettrici"
 "ev.eyebrow" = "Canale prioritario"
 "ev.title" = "Ricambi EV e ibridi all’ingrosso dalla Cina"
 "ev.sub" = "Invia una lista OE, una BOM multi-SKU o l’applicazione del veicolo per BYD, Tesla, MG/SAIC, GWM/Haval e altri modelli EV o ibridi. Confermiamo i dati di applicazione e il perimetro per ogni richiesta."

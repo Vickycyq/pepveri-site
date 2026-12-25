@@ -50,6 +50,11 @@
 "cat.9d" = "Scheinwerfer, Rückleuchten, Nebelscheinwerfer, LED-Upgrades und Spiegelblinker mit E-Kennzeichnung oder DOT-Dokumentation."
 "cat.link" = "Preis anfragen"
 
+"vcat.1" = "Pkw & Pickups"
+"vcat.2" = "Nutzfahrzeuge & Baustellenfahrzeuge"
+"vcat.3" = "EV- & Elektrofahrzeugteile"
+"vcat.4" = "Motorräder & E-Scooter"
+
 "ev.eyebrow" = "Priorisierter Weg"
 "ev.title" = "Großhandel: EV- und Hybridteile"
 "ev.sub" = "Senden Sie eine OE-Liste, eine gemischte BOM oder eine Fahrzeuganwendung für BYD, Tesla, MG/SAIC, GWM/Haval und weitere EV- oder Hybridmodelle. Wir prüfen Passungsdaten und Beschaffungsumfang pro Anfrage."

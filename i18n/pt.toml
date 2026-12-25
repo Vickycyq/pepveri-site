@@ -50,6 +50,11 @@
 "cat.9d" = "Faróis, lanternas, faróis de neblina, upgrades em LED e setas de retrovisor com documentação E-mark ou DOT."
 "cat.link" = "Solicitar preço"
 
+"vcat.1" = "Carros de passeio e picapes"
+"vcat.2" = "Veículos comerciais e de construção"
+"vcat.3" = "Peças para veículos elétricos (EV)"
+"vcat.4" = "Motocicletas e scooters elétricos"
+
 "ev.eyebrow" = "Rota prioritária"
 "ev.title" = "Fornecimento de peças EV e híbridas no atacado"
 "ev.sub" = "Envie uma lista OE, um BOM multimarca ou a aplicação do veículo para BYD, Tesla, MG/SAIC, GWM/Haval e outros modelos EV ou híbridos. Confirmamos dados de aplicação e escopo por RFQ."

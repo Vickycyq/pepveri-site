@@ -37,6 +37,34 @@
   </div>
 </section>
 
+{{/* ---------- VEHICLE CATEGORIES (main segments) ---------- */}}
+{{ $vcatURL := "products/" | relLangURL }}
+<section class="section seg-section" id="vehicle-categories">
+  <div class="container">
+    <div class="seg-grid">
+      {{ $segs := slice
+        (dict "img" "veh-passenger-cars.jpg" "n" (T "vcat.1") "href" (printf "%s#categories" $vcatURL))
+        (dict "img" "veh-commercial-vehicles.jpg" "n" (T "vcat.2") "href" (printf "%s#categories" $vcatURL))
+        (dict "img" "veh-ev-parts.jpg" "n" (T "vcat.3") "href" (printf "%s#ev-hybrid" $vcatURL))
+        (dict "img" "veh-motorcycles.jpg" "n" (T "vcat.4") "href" (printf "%s#categories" $vcatURL))
+      }}
+      {{ range $segs }}
+      <a class="seg-card reveal" href="{{ .href }}">
+        <div class="seg-media">
+          <img src="{{ printf "images/%s" .img | relURL }}" alt="{{ .n }}" width="1200" height="900" loading="lazy">
+        </div>
+        <div class="seg-foot">
+          <h3>{{ .n }}</h3>
+          <span class="seg-ar" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M12 6l6 6-6 6"/></svg>
+          </span>
+        </div>
+      </a>
+      {{ end }}
+    </div>
+  </div>
+</section>
+
 {{/* ---------- CATEGORIES ---------- */}}
 <section class="section" id="categories">
   <div class="container">

@@ -468,6 +468,52 @@ a.quick-item:focus-visible { outline: 2px solid var(--orange); outline-offset: -
 .cat-link .ar { transition: transform .2s ease; }
 .cat-card:hover .cat-link .ar { transform: translateX(4px); }
 
+/* ---------- Vehicle categories (home, 4 main segments) ---------- */
+.seg-section { padding: 84px 0 0; }
+.seg-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+.seg-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  transition: transform .22s ease, border-color .22s ease, box-shadow .22s ease;
+}
+.seg-card:hover, .seg-card:focus-visible { transform: translateY(-4px); border-color: rgba(242, 106, 33, .5); box-shadow: var(--shadow); }
+.seg-card:focus-visible { outline: 2px solid var(--orange); outline-offset: 3px; }
+.seg-media {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: var(--card-2);
+  border-bottom: 1px solid var(--line);
+}
+.seg-media img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s cubic-bezier(.22, .61, .36, 1); }
+.seg-card:hover .seg-media img { transform: scale(1.04); }
+.seg-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex: 1;
+  padding: 16px 18px;
+}
+.seg-foot h3 {
+  margin: 0;
+  font-size: 16.5px;
+  line-height: 1.3;
+  letter-spacing: -.01em;
+  transition: color .18s ease;
+}
+.seg-card:hover .seg-foot h3 { color: var(--orange-2); }
+.seg-ar { flex: none; display: inline-flex; color: var(--orange); transition: transform .2s ease; }
+.seg-ar svg { width: 18px; height: 18px; }
+.seg-card:hover .seg-ar { transform: translateX(4px); }
+
 /* ---------- EV banner ---------- */
 .ev-banner {
   display: grid;
@@ -887,6 +933,7 @@ a.quick-item:focus-visible { outline: 2px solid var(--orange); outline-offset: -
   .header-inner { gap: 16px; }
   .nav a { padding: 9px 11px; font-size: 14.5px; }
   .cat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .seg-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   /* 9 cards in a 2-col grid: centre the odd one instead of leaving it stranded left */
   .cat-grid > .cat-card:last-child {
     grid-column: 1 / -1;
@@ -973,6 +1020,10 @@ a.quick-item:focus-visible { outline: 2px solid var(--orange); outline-offset: -
   }
   .hero::after { height: 120px; }
   .cat-grid { grid-template-columns: 1fr; }
+  .seg-section { padding: 56px 0 0; }
+  .seg-grid { grid-template-columns: minmax(0, 1fr); }
+  .seg-foot { padding: 14px 16px; }
+  .seg-foot h3 { font-size: 16px; }
   .svc-row { grid-template-columns: 1fr; gap: 20px; padding: 18px; }
   .svc-row--flip .svc-row-media { order: 0; }
   .svc-row-body, .svc-row--flip .svc-row-body { padding: 2px 4px 6px; }
@@ -2022,6 +2073,8 @@ label.upload input { position: absolute; width: 1px; height: 1px; opacity: 0; po
 [dir="rtl"] .quick-item:last-child { padding-right: 34px; padding-left: 0; }
 [dir="rtl"] .quick-ar { transform: scaleX(-1); }
 [dir="rtl"] .cat-idx { left: auto; right: 12px; }
+[dir="rtl"] .seg-ar { transform: scaleX(-1); }
+[dir="rtl"] .seg-card:hover .seg-ar { transform: scaleX(-1) translateX(4px); }
 [dir="rtl"] .svc-n { margin-right: 0; margin-left: 4px; }
 [dir="rtl"] .proc-timeline::before { left: auto; right: 33px; }
 [dir="rtl"] .wa-float { right: auto; left: 22px; }
