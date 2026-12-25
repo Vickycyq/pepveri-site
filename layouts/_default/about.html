@@ -38,6 +38,14 @@
         </ul>
       </div>
     </div>
+
+    <div class="ab-gallery reveal">
+      {{ range (slice "about-warehouse-1.jpg" "about-warehouse-2.jpg" "about-warehouse-3.jpg") }}
+      <a class="ab-gallery-item" href="{{ printf "images/%s" . | relURL }}" target="_blank" rel="noopener">
+        <img src="{{ printf "images/%s" . | relURL }}" alt="{{ T "ab.galleryAlt" }}" width="900" height="1200" loading="lazy">
+      </a>
+      {{ end }}
+    </div>
   </div>
 </section>
 
