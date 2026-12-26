@@ -1,7 +1,7 @@
 ---
-title: "Pengepakan Suku Cadang Mobil untuk Pengiriman Laut: Cara Menghindari Kerusakan dalam Perjalanan"
-description: "Cara mengemas suku cadang mobil untuk angkutan laut: peti ISPM 15, pencegahan karat VCI, pengering dan aturan klaim yang menentukan siapa yang membayar jika pengemasan gagal."
-lead: "Cara mengemas suku cadang mobil untuk angkutan laut: peti ISPM 15, pencegahan karat VCI, pengering dan aturan klaim yang menentukan siapa yang membayar jika pengemasan gagal."
+title: "Pengemasan Suku Cadang Mobil untuk Kirim Laut"
+description: "Peti ISPM 15, pencegahan karat VCI, desikan, dan aturan klaim yang menentukan siapa menanggung kerusakan saat suku cadang dikirim lewat laut."
+lead: "Peti ISPM 15, pencegahan karat VCI, desikan, dan aturan klaim yang menentukan siapa menanggung kerusakan saat suku cadang dikirim lewat laut."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Pertimbangan Sumber"
@@ -14,7 +14,7 @@ faqs:
     a: "Sebuah kontainer melewati perubahan suhu selama 25 hingga 40 hari, kelembapan di atas 70%, kondensasi, dan getaran konstan. Pengemasan yang dilakukan di atas truk sering kali gagal di laut. Papan bergelombang dapat kehilangan sekitar setengah kekuatan kompresinya pada kelembapan tinggi."
   - q: "Apa itu ISPM 15 dan apakah saya memerlukannya?"
     a: "Ini adalah standar internasional untuk pengemasan kayu. Peti, palet, dan dunnage kayu solid harus dipanaskan hingga suhu 56°C selama 30 menit dan diberi stempel IPPC. Kayu yang tidak memenuhi persyaratan dapat ditolak atau difumigasi dengan biaya Anda sendiri."
-  - q: "Bagaimana cara menghentikan karatan suku cadang mobil di dalam wadah?"
+  - q: "Bagaimana cara menghentikan karatan suku cadang mobil di dalam kontainer?"
     a: "Gunakan tiga lapisan secara bersamaan: kertas atau film VCI di dekat permukaan logam, penghalang kelembapan di sekitar bagian tersebut, dan bahan pengering di dalam wadahnya. Minyak saja tidak cukup untuk perjalanan laut yang jauh, dan pengikat baja dapat menimbulkan karat."
   - q: "Apa itu hujan kontainer dan bagaimana cara mencegahnya?"
     a: "Kondensasi ini terbentuk saat kontainer mendingin di malam hari dan uap air di udara menetes ke kargo. Kendalikan dengan pengering, pemuatan kering, penghalang kelembapan, dan kartu indikator kelembapan. Kontainer berukuran 40 kaki sering kali membutuhkan 12 hingga 14 kg pengering kalsium klorida."
@@ -30,11 +30,11 @@ faqs:
     a: "Mintalah video langsung dari jalur pengepakan, foto bagian dalam peti sebelum ditutup, bahan pengering dan VCI yang digunakan, serta stempel IPPC. Panduan audit virtual kami menunjukkan cara menjalankan pemeriksaan tersebut."
 ---
 
-Seorang importir Rotterdam membuka sebuah kontainer dan menemukan rumah diferensial dengan lubang pemasangan yang retak. Peti sudah terlihat kokoh saat pabrik mengirimkan foto. Pengikat baja telah bergesekan di salah satu sudut, pengecoran bergeser seiring dengan gulungan kapal, dan sebagian seharga 1.850 dolar menjadi rongsokan. Pengangkut menyebutkan pengepakan sebagai penyebabnya dan menolak. Perusahaan asuransi mengutip klausul yang sama. Tawaran penyelesaian mencapai 666,67 SDR, sekitar 900 dolar, dan itu pun membutuhkan perlawanan.
+Seorang importir Rotterdam membuka sebuah kontainer dan menemukan rumah diferensial dengan lubang pemasangan yang retak. Peti sudah terlihat kokoh saat pabrik mengirimkan foto. Pengikat baja telah bergesekan di salah satu sudut, pengecoran bergeser seiring dengan gulungan kapal, dan sebagian seharga 1.850 dolar menjadi rongsokan. Pengangkut menyebutkan pengepakan sebagai penyebabnya dan menolak. Perusahaan asuransi menawarkan klausul yang sama. Tawaran penyelesaian mencapai 666,67 SDR, sekitar 900 dolar, dan itu pun membutuhkan perlawanan.
 
 Mengemas suku cadang mobil untuk angkutan laut bukanlah pekerjaan yang mudah dilakukan dengan menggunakan selotip dan gelembung. Ini adalah rekayasa risiko. Kontainer akan melakukan hal-hal tertentu pada kargo Anda selama 25 hingga 40 hari, dan dokumen yang Anda tandatangani akan menentukan siapa yang membayarnya. Panduan ini mencakup kedua bagian: cara mengemas, dan bagaimana aturan klaim membentuk arti sebenarnya dari "cukup baik".
 
-## Apa yang Sebenarnya Dilakukan Wadah terhadap Kemasan Anda
+## Apa yang Sebenarnya Dilakukan Kontainer terhadap Kemasan Anda
 
 Kontainer bukanlah gudang yang berpindah-pindah. Ini adalah kotak baja dengan cuacanya sendiri, dan menjalankan lima tekanan sekaligus terhadap apa pun yang Anda buat untuk mengemas suku cadang mobil untuk angkutan laut.
 
@@ -50,7 +50,7 @@ Papan bergelombang kehilangan sekitar setengah kekuatan kompresinya ketika kelem
 
 Inilah bagian yang dilewati sebagian besar artikel pengepakan, dan inilah alasan mengapa pengepakan suku cadang mobil untuk angkutan laut memerlukan spesifikasi tertulis daripada instruksi lisan. Ketika kargo tiba dalam keadaan rusak, ketiga pihak melihat pengepakan sebelum mereka melihat bagiannya.
 
-Tanggung jawab pengangkut terbatas. Berdasarkan batasan gaya Den Haag-Visby yang berlaku di banyak yurisdiksi, termasuk Kode Maritim Tiongkok, kompensasi dibatasi per paket atau per kilo, mana saja yang lebih tinggi, dengan angka per paket biasanya sekitar 666,67 SDR. Itu berarti sekitar 900 dolar. Jika paket Anda berisi turbocharger seharga 2.000 dolar, batasnya berada di bawah kerugian.
+Tanggung jawab pengangkut terbatas. Berdasarkan batasan gaya Den Haag-Visby yang berlaku di banyak yurisdiksi, termasuk Kode Maritim China, kompensasi dibatasi per paket atau per kilo, mana saja yang lebih tinggi, dengan angka per paket biasanya sekitar 666,67 SDR. Itu berarti sekitar 900 dolar. Jika paket Anda berisi turbocharger seharga 2.000 dolar, batasnya berada di bawah kerugian.
 
 Perusahaan asuransi kargo tidak termasuk pengepakan yang tidak mencukupi. Klausul kargo standar mencakup bahaya laut, bukan konsekuensi dari peti yang dibuat dari kayu hijau dengan dua paku per papan. Seorang surveyor akan memotret peti tersebut, mencatat tidak adanya penyangga, dan menurunkannya.
 
@@ -70,12 +70,12 @@ Bea Cukai dan surveyor menerapkan tes kasar: apakah pengirim yang berakal sehat,
 
 Kemasan ekspor yang baik untuk suku cadang mobil menangani empat risiko sekaligus. Sebagian besar kegagalan dalam mengemas suku cadang mobil untuk angkutan laut disebabkan oleh menutupi satu bagian dan mengabaikan sisanya.
 
-| bisnis | Keterlibatan Anda | центральный Спьяджа | ฟอลโล ทิปิโก้ |
+| Dimensi | Sumber risiko utama | Tindakan inti | Kegagalan umum |
 |---|---|---|---|
-| contohnya | 70–95% CHS, вдох, длинный выдох | Película barrera, seca, содержание seco. | Floração de ossido, moho, etykieta disueltas. |
-| Choque la vậy | บาร์โค-, Манехо- es คาร์เรเทรา-เบเวกุนโก. | Sperrblock, Suspendierung, không. | Jawaban: Unzulänglichkeiten, Unzulänglichkeiten, gereizte Oberflächen |
-| คอสโรซ่า | Humedad mais acero เปลือยเปล่า, Metais Mixtos | VCI, huile, sans feuilles d'aço | Cojinetes agarrotados, caras mecanizadas picadas |
-| bisnis | Karena itu, Anda harus menghubungi saya | Кайшас-de-Cartan, Месас-de-Borda, Плано-de-kargara คลาสสิฟิคาโด | Capa inférieure aplastada, Paleta colapsada |
+| Kelembapan | RH 70–95%, hujan kontainer, pemuatan basah | Lapisan pelindung, desikan, kontainer dry | Bercak karat, jamur, label larut |
+| Guncangan dan getaran | Goyangan kapal, penanganan, ruas jalan darat | Bantalan busa, suspensi, tanpa ruang kosong | Coran retak, braket bengkok, permukaan tergesek |
+| Korosi | Kelembapan plus baja tanpa lapisan, logam campuran | Kertas atau film VCI, oli, tanpa pengikat baja | Bearing macet, permukaan mesin berlubang kecil |
+| Penumpukan dan beban | Berat di atas, kontainer berguling | Karton terstandar, papan tepi, rencana muatan | Lapisan bawah remuk, palet runtuh |
 
 ### Kemenangan yang murah dan perekonomian yang salah
 
@@ -85,13 +85,13 @@ Papan tepi berharga beberapa sen dan mencegah sebagian besar kerusakan akibat be
 
 Tidak ada kotak universal. Sesuaikan kemasan dengan berat, kerapuhan, dan sensitivitas permukaan komponen.
 
-| Ini adalah Paket | Tip untuk Kout | sialnya | лучший влач |
+| Jenis kemasan | Biaya umum | Tingkat perlindungan | Paling cocok untuk |
 |---|---|---|---|
-| การ์ด | ya | พื้นฐาน | Filterro, Sensore, Пиккола Форма, 15 kg-клейнтейле. |
-| Caixa con schuma lub แค่โมเดลลาโต | Baik dan buruk | เบเน | ECU, Antriebe, Beleuchtung, PräzisionskomComponenten |
-| Anda tidak bisa melakukan apa pun | เครดนี | Альтернативный вариант | ban, บอมบี, เทอร์โบสเปรซากี, การ์ซาส bisnis |
-| Anda dapat melakukan ini dengan cara yang sama. | Bulan, kamu di | ลินคา | Самая большая книга из 150 книг, леерлауфгевичте, Гевичте |
-| Layanan Pembayaran dan Layanan Kredit | Itu bukan tugas saya | เครดนี | Cajas dan Granel, Pedidos dan SKU Mixtos |
+| Karton dinding ganda | Rendah | Dasar | Filter, sensor, trim kecil, suku cadang di bawah 15 kg |
+| Karton dengan busa atau sisipan cetak | Rendah hingga sedang | Baik | ECU, aktuator, lampu, rakitan presisi |
+| Peti kayu lapis | Sedang | Tinggi | Coran, pompa, turbocharger, rumah komponen hasil pemesinan |
+| Peti kayu dengan penyangga internal | Sedang hingga tinggi | Sangat tinggi | Unit di atas 150 lbs, panel bodi, poros |
+| Palet plus stretch wrap dan papan tepi | Rendah per unit | Sedang | Karton massal, pesanan SKU campuran |
 
 ### Aturan yang berlaku di seluruh kategori
 
@@ -119,7 +119,7 @@ Seorang pembeli yang mengirimkan braket aluminium mesin dalam peti kayu pinus ta
 
 ### Cara legal mengatasi kayu
 
-Kayu rekayasa dikecualikan: kayu lapis, OSB, papan partikel, dan MDF semuanya diperlakukan sebagai kayu olahan dan tidak memerlukan tanda IPPC, asalkan tidak mengandung komponen kayu solid. Peti plastik dan papan sarang lebah tugas berat juga dikecualikan. Jika pemasok Anda membuat peti dari kayu lapis dan selip kayu lapis, Anda melewatkan ISPM 15 sepenuhnya dan sering kali mendapatkan kotak yang lebih ringan dan lebih konsisten.
+Kayu rekayasa dikecualikan: kayu lapis, OSB, papan partikel, dan MDF semuanya diperlakukan sebagai kayu olahan dan tidak memerlukan tanda IPPC, asalkan tidak mengandung komponen kayu solid. Peti plastik dan papan sarang lebah beban berat juga dikecualikan. Jika pemasok Anda membuat peti dari kayu lapis dan selip kayu lapis, Anda melewatkan ISPM 15 sepenuhnya dan sering kali mendapatkan kotak yang lebih ringan dan lebih konsisten.
 
 Tanyakan yang mana yang mereka gunakan sebelum produksi. “Kami selalu menggunakan kayu” bukanlah sebuah jawaban. [Panduan klasifikasi HS](https://pepveri.com/id/resources/sourcing-considerations/incoterms-landed-cost-payment/hs-code-carbon-fiber-auto-parts/) merupakan pengingat yang berguna bahwa bahan kemasan juga dapat mengubah cara deklarasi pengiriman, terutama ketika bahan kayu atau komposit mendominasi muatan.
 
@@ -129,11 +129,11 @@ Hujan kontainer adalah kondensasi, bukan kebocoran. Udara lembab yang hangat di 
 
 Anda melawannya di tiga sisi sekaligus: menghilangkan sumber kelembapan, memperlambat perpindahan, dan melindungi permukaan logam.
 
-| melarang | Дешешант (Клоруро де Кальчо) | โคลอคาซ่า | นซุงเกน |
+| Kontainer | Desikan (kalsium klorida) | Penempatan | Tambahan |
 |---|---|---|---|
-| 20 hari | Dari 6 dan 8 kilokalori | Pos di parede dan kantung laga di bagian Superiore | 2 hari yang lalu |
-| 40 hari | sekitar 12 hingga 14 kilo | Bài đăng ngang hàng, túi siêu nhân, túi đổ le Final du Porta | pada 3-4 |
-| 40 Тортас Акк, Марго Виахе | 14-18 jam Giêng | Gott, więcej một khác trên Piso-Niveau | Layanan Pelanggan |
+| 20ft | 6–8 kg | Tiang dinding plus kantong di atas kargo | 2 kartu indikator kelembapan |
+| 40ft | 12–14 kg | Tiang dinding, kantong atas, kantong di ujung pintu | 3–4 kartu |
+| 40 kaki HC, pelayaran jauh | 14–18 kg | Sama, plus unit tingkat lantai dasar | Lapisan pelindung pada palet |
 
 ### Sistem tiga bagian VCI
 
@@ -151,7 +151,7 @@ Pita baja di sekitar bagian mesin menciptakan pasangan galvanik saat kondensasi 
 
 ### Pemuatan basah membatalkan semuanya
 
-Palet yang diisi air hujan, atau lantai wadah yang telah dicuci dan tidak dikeringkan, memasukkan berliter-liter air yang tidak dapat diserap oleh pengering apa pun. Mintalah foto lantai kontainer dan pemuatannya, dan tolak muatan basah. Anggaran pengering untuk 40 kaki adalah 14 kg. Lantai basah menambah ratusan.
+Palet yang diisi air hujan, atau lantai kontainer yang telah dicuci dan tidak dikeringkan, memasukkan berliter-liter air yang tidak dapat diserap oleh pengering apa pun. Mintalah foto lantai kontainer dan pemuatannya, dan tolak muatan basah. Anggaran pengering untuk 40 kaki adalah 14 kg. Lantai basah menambah ratusan.
 
 ## Memblokir, Memperkuat, dan Membuat Palet Suku Cadang Mobil untuk Pengiriman
 
@@ -166,7 +166,7 @@ Pengekangan internal inilah yang membedakan peti yang bertahan dengan peti yang 
 
 ### Disiplin palet
 
-Gunakan satu tapak: EUR 1200×800 mm, industri 1200×1000, atau Amerika Utara 1016×1219. Tidak ada overhang, karena overhang itulah yang terkoyak di dalam wadah. Papan sudut di keempat tepi vertikal. Pemasok yang mengirimkan palet 1.250 mm ke dalam standar 1.200 mm akan membuang-buang ruang lantai pada setiap muatan, jadi cantumkan tapak pada spesifikasi.
+Gunakan satu tapak: EUR 1200×800 mm, industri 1200×1000, atau Amerika Utara 1016×1219. Tidak ada overhang, karena overhang itulah yang terkoyak di dalam kontainer. Papan sudut di keempat tepi vertikal. Pemasok yang mengirimkan palet 1.250 mm ke dalam standar 1.200 mm akan membuang-buang ruang lantai pada setiap muatan, jadi cantumkan tapak pada spesifikasi.
 
 ### Tandai pusat gravitasi
 
@@ -208,81 +208,72 @@ Untuk pesanan pertama, tambahkan pemeriksaan pra-pengiriman dengan foto setiap S
 
 ## Pertanyaan yang Sering Diajukan
 
-<details>
-<summary><strong>1. Mengapa suku cadang mobil memerlukan kemasan khusus untuk angkutan laut?</strong></summary>
+<details><summary><strong>1. Mengapa suku cadang mobil memerlukan kemasan khusus untuk angkutan laut?</strong></summary>
 
-Sebuah wadah melewati perubahan suhu selama 25 hingga 40 hari, kelembapan di atas 70%, kondensasi, dan getaran konstan. Pengemasan yang berfungsi di truk sering kali gagal di laut. Papan bergelombang dapat kehilangan sekitar setengah kekuatan tekannya pada kelembapan tinggi.
-
-</details>
-
-<details>
-<summary><strong>2. Apa itu ISPM 15 dan apakah saya memerlukannya?</strong></summary>
-
-Ini adalah standar internasional untuk kemasan kayu. Peti, palet, dan dunnage kayu solid harus dipanaskan hingga suhu 56°C selama 30 menit dan diberi stempel IPPC. Kayu yang tidak memenuhi persyaratan dapat ditolak atau difumigasi dengan biaya Anda sendiri.
+Sebuah kontainer melewati perubahan suhu selama 25 hingga 40 hari, kelembapan di atas 70%, kondensasi, dan getaran konstan. Pengemasan yang dilakukan di atas truk sering kali gagal di laut. Papan bergelombang dapat kehilangan sekitar setengah kekuatan kompresinya pada kelembapan tinggi.
 
 </details>
 
-<details>
-<summary><strong>3. Bagaimana cara menghentikan karatan suku cadang mobil di dalam wadah?</strong></summary>
+<details><summary><strong>2. Apa itu ISPM 15 dan apakah saya memerlukannya?</strong></summary>
 
-Gunakan tiga lapisan secara bersamaan: kertas atau film VCI di dekat permukaan logam, penghalang kelembapan di sekeliling komponen, dan bahan pengering di dalam wadahnya. Minyak saja tidak cukup untuk perjalanan laut yang panjang, dan tali pengikat baja dapat menimbulkan karat.
-
-</details>
-
-<details>
-<summary><strong>4. Apa itu hujan kontainer dan bagaimana cara mencegahnya?</strong></summary>
-
-Ini adalah kondensasi yang terbentuk ketika kontainer mendingin di malam hari dan uap air di udara menetes ke kargo. Kendalikan dengan pengering, pemuatan kering, penghalang kelembapan, dan kartu indikator kelembapan. Kontainer berukuran 40 kaki seringkali membutuhkan 12 hingga 14 kg pengering kalsium klorida.
+Ini adalah standar internasional untuk pengemasan kayu. Peti, palet, dan dunnage kayu solid harus dipanaskan hingga suhu 56°C selama 30 menit dan diberi stempel IPPC. Kayu yang tidak memenuhi persyaratan dapat ditolak atau difumigasi dengan biaya Anda sendiri.
 
 </details>
 
-<details>
-<summary><strong>5. Bolehkah saya menuntut ganti rugi jika terjadi kerusakan kemasan?</strong></summary>
+<details><summary><strong>3. Bagaimana cara menghentikan karatan suku cadang mobil di dalam kontainer?</strong></summary>
 
-Seringkali hanya sebagian. Operator dan perusahaan asuransi mengecualikan pengepakan yang tidak mencukupi, dan tanggung jawab biasanya dibatasi per paket, misalnya 666,67 SDR berdasarkan aturan yang relevan. Suku cadang bernilai tinggi yang rusak karena pengepakan yang buruk dapat menyebabkan kerugian terbesar bagi Anda.
-
-</details>
-
-<details>
-<summary><strong>6. Kotak, peti atau palet, mana yang harus saya gunakan?</strong></summary>
-
-Bagian ringan dengan berat kurang dari 15 kg dapat dibawa dalam karton yang kuat. Barang elektronik yang rapuh memerlukan perlindungan busa dan antistatis. Unit berat di atas sekitar 150 lbs memerlukan peti ISPM 15 dengan penyangga internal. Pesanan dalam jumlah besar dikirim dalam palet dengan stretch wrap.
+Gunakan tiga lapisan secara bersamaan: kertas atau film VCI di dekat permukaan logam, penghalang kelembapan di sekitar bagian tersebut, dan bahan pengering di dalam wadahnya. Minyak saja tidak cukup untuk perjalanan laut yang jauh, dan pengikat baja dapat menimbulkan karat.
 
 </details>
 
-<details>
-<summary><strong>7. Berapa banyak pengering yang saya perlukan?</strong></summary>
+<details><summary><strong>4. Apa itu hujan kontainer dan bagaimana cara mencegahnya?</strong></summary>
 
-Itu tergantung pada ukuran kontainer dan lama pelayaran. Kontainer berukuran 20 kaki biasanya menggunakan 6 hingga 8 kg kalsium klorida; 40 kaki menggunakan 12 hingga 14 kg. Tempatkan tiang di dinding dan tas di atas muatan, dan tambahkan kartu kelembapan di dalam kemasan yang tertutup rapat.
-
-</details>
-
-<details>
-<summary><strong>8. Apa yang harus saya sampaikan kepada pemasok saya tentang pengepakan sebelum produksi?</strong></summary>
-
-Tentukan metode pengemasan dalam pesanan pembelian, minta kayu ISPM 15 di mana digunakan, minta foto saat pengepakan, dan ikat pembayaran akhir ke inspeksi pengepakan. Spesifikasi yang tersisa secara verbal adalah spesifikasi yang tidak dapat Anda klaim.
+Kondensasi ini terbentuk saat kontainer mendingin di malam hari dan uap air di udara menetes ke kargo. Kendalikan dengan pengering, pemuatan kering, penghalang kelembapan, dan kartu indikator kelembapan. Kontainer berukuran 40 kaki sering kali membutuhkan 12 hingga 14 kg pengering kalsium klorida.
 
 </details>
 
-<details>
-<summary><strong>9. Bagaimana cara memeriksa pengepakan tanpa mengunjungi pabrik?</strong></summary>
+<details><summary><strong>5. Bolehkah saya menuntut ganti rugi jika terjadi kerusakan kemasan?</strong></summary>
+
+Seringkali hanya sebagian. Operator dan perusahaan asuransi mengecualikan pengepakan yang tidak memadai, dan tanggung jawab biasanya dibatasi per paket, misalnya 666,67 SDR berdasarkan aturan yang relevan. Bagian bernilai tinggi yang rusak karena pengepakan yang buruk dapat menyebabkan kerugian paling besar bagi Anda.
+
+</details>
+
+<details><summary><strong>6. Kotak, peti atau palet, mana yang harus saya gunakan?</strong></summary>
+
+Barang-barang ringan yang beratnya di bawah sekitar 15 kg dapat dibawa dalam karton yang kuat. Barang-barang elektronik yang rapuh memerlukan busa dan perlindungan anti-statis. Barang-barang berat yang beratnya di atas sekitar 150 pon memerlukan peti ISPM 15 dengan penahan internal. Pesanan dalam jumlah besar akan dikirim dalam palet dengan bungkus regangan.
+
+</details>
+
+<details><summary><strong>7. Berapa banyak bahan pengering yang saya perlukan?</strong></summary>
+
+Hal ini tergantung pada ukuran kontainer dan lama pelayaran. Kontainer berukuran 20 kaki biasanya menggunakan 6 hingga 8 kg kalsium klorida; kontainer berukuran 40 kaki menggunakan 12 hingga 14 kg. Tempatkan tiang di dinding dan tas di atas muatan, dan tambahkan kartu kelembapan di dalam kemasan yang tersegel.
+
+</details>
+
+<details><summary><strong>8. Apa yang harus saya sampaikan kepada pemasok saya tentang pengepakan sebelum produksi?</strong></summary>
+
+Tentukan metode pengemasan dalam pesanan pembelian, mewajibkan kayu ISPM 15 di tempat yang digunakan, mintalah foto saat pengepakan, dan ikat pembayaran akhir ke inspeksi pengepakan. Spesifikasi yang ditinggalkan secara lisan adalah spesifikasi yang tidak dapat Anda klaim.
+
+</details>
+
+<details><summary><strong>9. Bagaimana cara memeriksa pengepakan tanpa mengunjungi pabrik?</strong></summary>
 
 Mintalah video langsung dari jalur pengepakan, foto bagian dalam peti sebelum ditutup, bahan pengering dan VCI yang digunakan, serta stempel IPPC. Panduan audit virtual kami menunjukkan cara menjalankan pemeriksaan tersebut.
 
 </details>
 
 ## Sumber Daya Terkait
-- [Pengiriman Suku Cadang Mobil dari Tiongkok: Opsi Pengangkutan untuk Importir](https://pepveri.com/id/resources/sourcing-considerations/incoterms-landed-cost-payment/shipping-auto-parts-from-china/) — bagaimana volume pengemasan mengubah jumlah yang Anda bayar.
-- [Cara Menghitung Landed Cost untuk Suku Cadang Mobil yang Diimpor dari Tiongkok](https://pepveri.com/id/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/) — dengan biaya pengemasan dan kerusakan sesuai dengan margin Anda.
+- [Pengiriman Suku Cadang Mobil dari China: Opsi Pengangkutan untuk Importir](https://pepveri.com/id/resources/sourcing-considerations/incoterms-landed-cost-payment/shipping-auto-parts-from-china/) — bagaimana volume pengemasan mengubah jumlah yang Anda bayar.
+- [Cara Menghitung Biaya Total Impor untuk Suku Cadang Mobil yang Diimpor dari China](https://pepveri.com/id/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/) — dengan biaya pengemasan dan kerusakan sesuai dengan margin Anda.
 - [Incoterms untuk Impor Suku Cadang Mobil: EXW, FOB, CIF, DAP & DDP](https://pepveri.com/id/resources/sourcing-considerations/incoterms-landed-cost-payment/incoterms-for-auto-parts-import/) — titik di mana risiko pengepakan menjadi tanggung jawab Anda.
 - [Klasifikasi HS, Bea & Biaya Tersembunyi untuk Suku Cadang Mobil Komposit Serat Karbon](https://pepveri.com/id/resources/sourcing-considerations/incoterms-landed-cost-payment/hs-code-carbon-fiber-auto-parts/) — menyatakan kemasan kayu dan komposit dengan benar.
 - [Audit Pabrik Virtual untuk Suku Cadang Mobil](https://pepveri.com/id/resources/sourcing-considerations/supplier-verification-factory-audit/virtual-factory-audit-auto-parts/) — jalankan pemeriksaan pengepakan melalui video.
 - [Audit Kapasitas Pabrik Suku Cadang Mobil](https://pepveri.com/id/resources/sourcing-considerations/supplier-verification-factory-audit/factory-capacity-audit-auto-parts/) — pastikan saluran dapat dikemas sesuai spesifikasi pada volume.
 - [Strategi Daftar Vendor yang Disetujui untuk Pemasok Suku Cadang Mobil](https://pepveri.com/id/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/) — melacak kinerja pengepakan sebagai KPI pemasok.
-- [Perkakas & Pembuatan Cetakan Suku Cadang Mobil di Tiongkok](https://pepveri.com/id/resources/sourcing-considerations/product-development-customization/auto-parts-tooling-mold-making-china/) — bagaimana suku cadang dikemas untuk pengiriman pertama.
-- [Sumber Suku Cadang Mobil EV dari Tiongkok](https://pepveri.com/id/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/) — kemasan barang berbahaya untuk baterai.
-- [Verifikasi Pemasok Suku Cadang Mobil Tiongkok Sebelum Memesan Dalam Jumlah Besar](https://pepveri.com/id/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) — periksa pabriknya sebelum Anda memercayai kemasannya.
+- [Perkakas & Pembuatan Cetakan Suku Cadang Mobil di China](https://pepveri.com/id/resources/sourcing-considerations/product-development-customization/auto-parts-tooling-mold-making-china/) — bagaimana suku cadang dikemas untuk pengiriman pertama.
+- [Pengadaan Suku Cadang Mobil EV dari China](https://pepveri.com/id/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/) — kemasan barang berbahaya untuk baterai.
+- [Verifikasi Pemasok Suku Cadang Mobil China Sebelum Memesan Dalam Jumlah Besar](https://pepveri.com/id/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) — periksa pabriknya sebelum Anda memercayai kemasannya.
 
 ## Berhenti Menebak Saat Pengepakan
 
-Sebagian besar klaim kerusakan hilang sebelum wadah dimuat: tidak ada spesifikasi tertulis, tidak ada bukti foto, tidak ada film penghalang, tidak ada jumlah pengering. Pepveri menuliskan spesifikasi pengepakan ke dalam pesanan pembelian, mengawasi jalur pengepakan, memotret bagian dalam peti dan stempel IPPC, dan memeriksa lantai kontainer sebelum pintu ditutup. Beri tahu kami apa yang Anda kirim dan kami akan mengirimkan kembali rencana pengepakan yang benar-benar dapat diikuti oleh pemasok Anda.
+Sebagian besar klaim kerusakan hilang sebelum kontainer dimuat: tidak ada spesifikasi tertulis, tidak ada bukti foto, tidak ada film penghalang, tidak ada jumlah pengering. Pepveri menuliskan spesifikasi pengepakan ke dalam pesanan pembelian, mengawasi jalur pengepakan, memotret bagian dalam peti dan stempel IPPC, dan memeriksa lantai kontainer sebelum pintu ditutup. Beri tahu kami apa yang Anda kirim dan kami akan mengirimkan kembali rencana pengepakan yang benar-benar dapat diikuti oleh pemasok Anda.

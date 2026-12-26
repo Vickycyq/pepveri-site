@@ -1,10 +1,10 @@
 ---
-title: "Suku Cadang Mobil OE, OEM, VIN, Asli, dan Purnajual: Apa Bedanya bagi Pembeli"
-description: "Dekode suku cadang mobil OE, OEM, OES, asli dan purnajual. Pelajari bagaimana nomor VIN dan OE bekerja sama, temukan klaim kualitas OE yang salah, dan beli nilai yang tepat."
-lead: "Dekode suku cadang mobil OE, OEM, OES, asli dan purnajual. Pelajari bagaimana nomor VIN dan OE bekerja sama, temukan klaim kualitas OE yang salah, dan beli nilai yang tepat."
+title: "Perbedaan Suku Cadang OE dan OEM: VIN, Asli, Purnajual"
+description: "Dekode OE, OEM, OES, asli, dan purnajual. Pahami cara VIN dan nomor OE bekerja bersama, dan beli nilai yang tepat."
+lead: "Dekode OE, OEM, OES, asli, dan purnajual. Pahami cara VIN dan nomor OE bekerja bersama, dan beli nilai yang tepat."
 layout: "article"
 category: "auto-parts-sourcing-basics"
-categoryTitle: "Dasar-dasar Sumber Suku Cadang Mobil China"
+categoryTitle: "Dasar-dasar Pengadaan Suku Cadang Mobil China"
 url: "/id/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-oem-vin-genuine-aftermarket-parts-difference/"
 weight: 10
 date: "2026-12-11"
@@ -13,7 +13,7 @@ faqs:
   - q: "Apa perbedaan antara suku cadang mobil OE dan OEM?"
     a: "OE mendeskripsikan suku cadang yang dipasang di pabrik, atau nomor referensi pabrikannya. OEM sebenarnya berarti perusahaan yang membuat suku cadang tersebut untuk pembuat kendaraan. Di ritel, penjual sering menggunakan OEM yang berarti kotak bermerek dealer. Periksa nomor dan pembuatnya, bukan kata pada daftar."
   - q: "Apakah suku cadang asli dan suku cadang OEM sama?"
-    a: "Suku cadang asli disertakan dalam kemasan pembuat kendaraan beserta nomor dan garansinya. Suku cadang OEM memiliki merek dan nomor pembuat komponen, dijual di luar saluran dealer. Verifikasi referensi yang tepat sebelum Anda mengasumsikan kesetaraan.\""
+    a: "Suku cadang asli disertakan dalam kemasan pembuat kendaraan beserta nomor dan garansinya. Suku cadang OEM memiliki merek dan nomor pembuat komponen, dijual di luar saluran dealer. Verifikasi referensi yang tepat sebelum Anda mengasumsikan kesetaraan.”"
   - q: "Apa yang dimaksud dengan OES pada suku cadang mobil?"
     a: "Pemasok Peralatan Asli. Ini mengidentifikasi perusahaan yang memasok suku cadang ke pembuat kendaraan dan juga menjual dengan mereknya sendiri. Kotak OES tidak secara otomatis identik dengan suku cadang asli. Periksa nomor pemasok, referensi silang, dan aplikasinya."
   - q: "Apakah VIN memberitahuku bagian mana yang cocok?"
@@ -25,30 +25,30 @@ faqs:
   - q: "Apa arti kualitas OE pada daftar suku cadang?"
     a: "Itu adalah klaim kepatuhan penjual, bukan sertifikasi. Disebutkan bahwa suku cadang tersebut dimaksudkan agar sesuai dengan spesifikasi aslinya. Mintalah nomor referensi, data pengujian, spesifikasi material, dan referensi silang. Tanpa bukti, frasa tersebut tidak akan berpengaruh."
   - q: "Mengapa dua listing untuk bagian yang sama memiliki harga yang berbeda?"
-    a: "Biasanya kelas, merek, saluran, dan apa yang disertakan berbeda. Satu kutipan mungkin asli dengan garansi, yang lain kotak pemasok OE, yang lain salinan anggaran tanpa semak atau baut. Bandingkan nomor bagian, sisi, jumlah, isi dan ketentuan pengembalian terlebih dahulu."
+    a: "Biasanya kelas, merek, saluran, dan apa yang disertakan berbeda. Satu penawaran mungkin asli dengan garansi, yang lain kotak pemasok OE, yang lain salinan anggaran tanpa semak atau baut. Bandingkan nomor bagian, sisi, jumlah, isi dan ketentuan pengembalian terlebih dahulu."
   - q: "Dapatkah saya memercayai suatu komponen karena produk tersebut dikemas dalam kemasan bermerek?"
     a: "Tidak. Kemasan adalah hal yang paling mudah untuk disalin. Periksa identitas pemasok, jejak faktur, konsistensi label, dan catatan batch. Untuk komponen yang berkaitan dengan keselamatan, simpan foto kotak dan label dengan dokumen pesanan Anda."
 ---
 
 ---
 
-Tiga pemasok mengutip kelompok kendali yang sama. Ada yang menyebutnya asli. Yang satu mengatakan OEM. Yang satu bilang kualitas OE. Harganya $42, $26, dan $11. Anda tidak dapat menilai kutipan mana pun sampai Anda mengetahui arti setiap kata.
+Tiga pemasok menawarkan kelompok kendali yang sama. Ada yang menyebutnya asli. Yang satu mengatakan OEM. Yang satu bilang kualitas OE. Harganya $42, $26, dan $11. Anda tidak dapat menilai penawaran mana pun sampai Anda mengetahui arti setiap kata.
 
-Suku cadang mobil OE vs OEM vs purnajual bukanlah kuis kosakata. Lakukan kesalahan dan Anda mengirimkan komponen yang salah, kehilangan klaim garansi, atau membayar logo yang tidak pernah Anda perlukan. Panduan ini mendefinisikan setiap label. Ini menunjukkan bagaimana nomor VIN dan OE bekerja sama. Itu diakhiri dengan tabel keputusan yang dapat Anda gunakan pada kutipan berikutnya.
+Suku cadang mobil OE vs OEM vs purnajual bukanlah kuis kosakata. Lakukan kesalahan dan Anda mengirimkan komponen yang salah, kehilangan klaim garansi, atau membayar logo yang tidak pernah Anda perlukan. Panduan ini mendefinisikan setiap label. Ini menunjukkan bagaimana nomor VIN dan OE bekerja sama. Itu diakhiri dengan tabel keputusan yang dapat Anda gunakan pada penawaran berikutnya.
 
 ## Lima Label yang Paling Membingungkan Pembeli
 
 Penjual menggunakan kata-kata ini dengan longgar. Masing-masing mempunyai arti yang sempit. Sebagian besar panduan tentang suku cadang mobil OE vs OEM vs aftermarket berhenti pada satu kalimat. Di sini Anda mendapatkan gambaran lengkapnya.
 
-| เทอร์มิน | ya, ya | Pembayaran Anda | คานาล | โอ เควลโล เช โฮ โปรวาโต |
+| Istilah | Siapa yang membuat | Merek pada kotak | Saluran | Yang dibuktikannya |
 |---|---|---|---|---|
-| บาร์ดโซ | Layanan Pelanggan Spesifikasi Khusus Fahrzeugherstellers | Layanan Pelanggan | Россо деи дистрибуторов | Anda dapat melakukan ini dengan cara yang sama. |
-| HAI/HE | Ini adalah salah satu hal yang paling penting dalam hal ini. | Itu saja. | Layanan Pelanggan | เบซีฮุง ซูร์, คีเนอ bạn có thể làm điều đó. |
-| OEM | สเต็ปฟรีสเต็ป; Кейн Кляйнхендлер, Кейн HANдлерменю | Зменяй сень | Зменяй сень | Bagaimana cara menangani masalah ini? |
-| Layanan Pelanggan | asuransi kesehatan | Anda tidak bisa melakukan apa pun | pendekatan yang tepat | Bagaimana cara menangani masalah ini? |
-| Gebraucht/wiederaufbereitet | Außerhalb des Fahrzeugs หรือ форма для рекомендаций | Markus yang Tidak Dikenal | Komunikasi | bisnis |
+| Asli | Pembuat komponen, sesuai spesifikasi pembuat kendaraan | Pabrikan kendaraan | Jaringan dealer | Spesifikasi pabrik plus garansi pabrikan |
+| OE / OES | Pembuat komponen yang memasok pembuat kendaraan | Merek milik pemasok | Grosir dan eceran | Hubungan pasokan, bukan spesifikasi identik |
+| OEM | Ketat dari pabrik; di ritel, sering kotak dealer | Bervariasi | Bervariasi | Tidak ada yang berdiri sendiri |
+| Purnajual | Produsen independen | Merek sendiri atau tanpa merek | Pasar terbuka | Tidak ada yang berdiri sendiri |
+| Bekas / rekondisi | Kendaraan lain atau bengkel perakit ulang | Tidak ada atau merek toko | Pembongkar kendaraan | Kondisi saja |
 
-Seorang pembeli yang bekerja dengan saya meminta pompa air kepada tiga pabrik. Ketiganya menulis "kualitas OEM" pada kutipannya. Hanya satu orang yang dapat menyebutkan nama pemasok aslinya dan menunjukkan referensi silangnya. Pemasok itu memenangkan pesanan. Kata di halaman itu tidak memutuskannya. Buktinya memang demikian.
+Seorang pembeli yang bekerja dengan saya meminta pompa air kepada tiga pabrik. Ketiganya menulis "kualitas OEM" pada penawarannya. Hanya satu orang yang dapat menyebutkan nama pemasok aslinya dan menunjukkan referensi silangnya. Pemasok itu memenangkan pesanan. Kata di halaman itu tidak memutuskannya. Buktinya memang demikian.
 
 ### Mengapa "OEM" Memiliki Dua Arti
 
@@ -62,7 +62,7 @@ Ajukan satu pertanyaan untuk memperbaikinya. “Apakah yang Anda maksud adalah p
 
 OES berarti Pemasok Peralatan Asli. Ini menunjuk pada perusahaan yang memasok pembuat kendaraan dan juga menjual atas namanya sendiri.
 
-Inilah jebakannya. Pemasok dapat membuat satu suku cadang untuk pabrik dan suku cadang lain untuk pasar purna jual. Keduanya mengusung merek yang sama. Hanya satu yang cocok dengan gambar aslinya. Periksa nomor pemasok dan referensi silang. Jangan pernah membeli hanya berdasarkan reputasi merek.
+Inilah jebakannya. Pemasok dapat membuat satu suku cadang untuk pabrik dan suku cadang lain untuk pasar purnajual. Keduanya mengusung merek yang sama. Hanya satu yang cocok dengan gambar aslinya. Periksa nomor pemasok dan referensi silang. Jangan pernah membeli hanya berdasarkan reputasi merek.
 
 ## Suku Cadang Mobil Asli vs OEM: Jalur Sama, Kotak Berbeda
 
@@ -98,12 +98,12 @@ Salah satu bengkel memesan 30 sensor sesuai nomor yang tertera pada unit lama. P
 
 Gunakan pesanan ini setiap saat:
 
-1. Baca NIK dari mobil, bukan daftarnya.
+1. Baca VIN dari mobil, bukan daftarnya.
 2. Dekode dan catat mesin, pabrik, pasar, dan tanggal produksi.
 3. Tarik nomor OE dari katalog pembuat atau part lama.
 4. Periksa supersesi saat ini.
 5. Cocokkan referensi silang pemasok dengan nomor tersebut.
-6. Baca catatan perlengkapan untuk kiri, kanan, depan dan belakang.
+6. Baca catatan kecocokan untuk kiri, kanan, depan dan belakang.
 7. Foto bagian lama di samping yang baru sebelum Anda memasangnya.
 
 Lewati langkah keempat dan Anda membeli suku cadang yang sudah tidak ada lagi di sistem pembuatnya. Lewati langkah enam dan Anda membeli suku cadang yang tepat untuk sisi mobil yang salah.
@@ -127,7 +127,7 @@ Sekarang tambahkan skenario. Seorang pembeli menemukan radiator dengan harga 40 
 
 Untuk latar belakang kategori, lihat bagaimana [suku cadang OE cocok dengan pasar yang lebih luas](https://pepveri.com/id/resources/auto-parts-sourcing-basics/industrial-clusters-markets/oem-aftermarket-used-auto-parts/).
 
-## Perangkap Perlengkapan: Jeda Produksi dan Spesifikasi Pasar
+## Perangkap Kecocokan: Jeda Produksi dan Spesifikasi Pasar
 
 Nama model yang sama tidak berarti bagian yang sama. Dua jebakan menyebabkan sebagian besar pesanan salah.
 
@@ -168,15 +168,15 @@ Risiko pemalsuan meningkat seiring dengan suku cadang yang populer. Kampas rem y
 
 Cocokkan nilai dengan pekerjaan. Gunakan tabel ini sebagai titik awal. Ini mengubah suku cadang mobil OE vs OEM vs aftermarket dari permainan nama menjadi keputusan pembelian.
 
-| bisnis | Ini adalah hal yang paling penting | เปอร์ช |
+| Situasi | Titik awal yang masuk akal | Mengapa |
 |---|---|---|
-| Anda tidak dapat melakukannya. | Anda tidak dapat melakukannya | Apakah Anda bisa melakukannya? bisnis |
-| Mengapa Anda Harus Melakukannya? | Apa yang harus dilakukan jika Anda ingin melakukan hal yang sama | Mungkin bisa disesuaikan, ya |
-| cara yang mudah untuk mengatasi masalah ini | Оригинальный, совместимый с с VIN | La Kodifizierung et l'Uberarbeitung มีทุกอย่างให้เลือก |
-| Cara Mengatasi Masalah Ini | Fornecedor Originale lub OE rastreável | ฉันดูแล della brigata ha superato l'orrore |
-| Moldura hoặc aus dem Katalog stammendes Fahrzeug | Sangat berguna | ไม่ใช่ Kakak più |
-| Mise à jour de la Wiedergabe | Layanan dan Layanan Markus | Die Absicht ist, ตาย Etiket mieux zu gestalten |
-| Cara Mengatasi Masalah Ini | Deskripsi Hersteller von Möglichkeiten gemäß Vos | Anda dapat melakukannya. |
+| Mobil baru dalam masa garansi | Asli atau saluran dealer | Membuat jalur klaim tetap sederhana |
+| Suku cadang servis rutin | Pemasok OE bermutu atau purnajual terbukti | Kecocokan sama, biaya lebih rendah |
+| Modul elektronik kompleks | Asli, dicocokkan dengan VIN | Pengodean dan revisi itu penting |
+| Komponen kritis keselamatan | Asli atau pemasok OE yang dapat dilacak | Biaya kegagalan melebihi penghematan |
+| Trim atau panel bodi yang sudah tidak diproduksi | Suku cadang asli bekas | Tidak ada stok baru |
+| Peningkatan performa | Spesialis purnajual terdokumentasi | Maksud desain mengalahkan label |
+| Program label sendiri | Produsen purnajual sesuai spesifikasi Anda | Anda mengendalikan gambarnya |
 
 Operator armada kecil di Polandia menggunakan tabel ini untuk campuran filter, cakram rem, dan rumah kaca spion. Dia membeli filter dari merek aftermarket, cakram dari pemasok OE, dan kaca spion bekas. Dia menyimpan suku cadang asli untuk modul elektronik. Tagihan suku cadang tahunannya turun 22 persen tanpa kenaikan klaim garansi.
 
@@ -203,111 +203,111 @@ Untuk gambaran biaya yang lebih luas, baca [catatan tentang MOQ, waktu tunggu da
 
 **1. Apa perbedaan antara suku cadang mobil OE dan OEM?**
 
-<details>
-<summary>Menjawab</summary>
+<details><summary>Menjawab</summary>
 
-OE mendeskripsikan suku cadang yang dipasang di pabrik, atau nomor referensi pabrikan untuk suku cadang tersebut. OEM yang dimaksud adalah perusahaan yang membuat suku cadang tersebut untuk pembuat kendaraan. Di ritel, penjual sering menggunakan OEM yang berarti kotak bermerek dealer. Periksa nomor dan pembuatnya, bukan kata pada daftar.
+OE mendeskripsikan suku cadang yang dipasang di pabrik, atau nomor referensi pabrikannya. OEM sebenarnya berarti perusahaan yang membuat suku cadang tersebut untuk pembuat kendaraan. Di ritel, penjual sering menggunakan OEM yang berarti kotak bermerek dealer. Periksa nomor dan pembuatnya, bukan kata pada daftar.
+
 </details>
 
 **2. Apakah suku cadang asli dan suku cadang OEM sama?**
 
-<details>
-<summary>Menjawab</summary>
+<details><summary>Menjawab</summary>
 
-Mereka bisa saja merupakan bagian fisik yang sama dari lini yang sama, namun keduanya bukan produk yang sama. Suku cadang asli disertakan dalam kemasan pembuat kendaraan beserta nomor dan garansinya. Suku cadang OEM mempunyai merek dan nomor pembuat komponen, dijual di luar saluran dealer. Verifikasi referensi yang tepat sebelum Anda mengasumsikan kesetaraan.
+Suku cadang asli disertakan dalam kemasan pembuat kendaraan beserta nomor dan garansinya. Suku cadang OEM memiliki merek dan nomor pembuat komponen, dijual di luar saluran dealer. Verifikasi referensi yang tepat sebelum Anda mengasumsikan kesetaraan.”
+
 </details>
 
 **3. Apa yang dimaksud dengan OES pada suku cadang mobil?**
 
-<details>
-<summary>Menjawab</summary>
+<details><summary>Menjawab</summary>
 
-Pemasok Peralatan Asli. Ini mengidentifikasi perusahaan yang memasok suku cadang ke pembuat kendaraan dan juga menjual dengan mereknya sendiri. Kotak OES tidak secara otomatis identik dengan suku cadang aslinya. Periksa nomor pemasok, referensi silang dan aplikasi.
+Pemasok Peralatan Asli. Ini mengidentifikasi perusahaan yang memasok suku cadang ke pembuat kendaraan dan juga menjual dengan mereknya sendiri. Kotak OES tidak secara otomatis identik dengan suku cadang asli. Periksa nomor pemasok, referensi silang, dan aplikasinya.
+
 </details>
 
 **4. Apakah VIN memberitahuku bagian mana yang cocok?**
 
-<details>
-<summary>Menjawab</summary>
+<details><summary>Menjawab</summary>
 
-VIN mengidentifikasi kendaraan sebenarnya, bukan bagiannya. Ini mengungkapkan mesin, pabrik, model tahun dan trim, yang mempersempit katalog. Anda masih memerlukan nomor komponen OE, tanggal produksi, dan kode opsi untuk mengonfirmasi kecocokan. Dekode VIN adalah titik awal, bukan jaminan.
+VIN mengidentifikasi kendaraan sebenarnya, bukan suku cadangnya. VIN mengungkapkan mesin, pabrik, tahun model, dan trim, sehingga mempersempit katalog. Anda masih memerlukan nomor suku cadang OE, tanggal produksi, dan kode opsi untuk mengonfirmasi pemasangan. Dekode VIN adalah titik awal, bukan jaminan.
+
 </details>
 
 **5. Apa itu nomor OE dan apakah itu bukti keasliannya?**
 
-<details>
-<summary>Menjawab</summary>
+<details><summary>Menjawab</summary>
 
-Nomor OE adalah referensi pembuat kendaraan untuk suatu suku cadang, digunakan untuk mencari dan memeriksa ulang suku cadang yang benar. Itu bukan bukti bahwa suatu bagian itu asli. Nomor juga akan digantikan, sehingga nomor yang lebih lama dapat memilih bagian yang lebih baru. Konfirmasikan sumber dan referensi terkini.
+Nomor OE adalah referensi pembuat kendaraan untuk suatu suku cadang, digunakan untuk mencari dan memeriksa silang barang yang benar. Ini bukan bukti bahwa suku cadang tersebut asli. Nomor juga akan diganti, sehingga nomor yang lebih lama dapat diganti dengan suku cadang yang lebih baru. Konfirmasikan sumber dan referensi terkini.
+
 </details>
 
 **6. Apakah suku cadang purnajual membatalkan garansi saya?**
 
-<details>
-<summary>Menjawab</summary>
+<details><summary>Menjawab</summary>
 
-Di Amerika Serikat, tidak. Berdasarkan Undang-Undang Garansi Magnuson-Moss, penggunaan suku cadang purnajual atau daur ulang tidak secara otomatis membatalkan garansi. Pabrikan harus menunjukkan bahwa suku cadang tersebut menyebabkan kegagalan sebelum menolak klaim. Aturan berbeda di pasar lain.
+Di Amerika Serikat, tidak. Berdasarkan Undang-Undang Jaminan Magnuson-Moss, penggunaan suku cadang purnajual atau daur ulang tidak secara otomatis membatalkan garansi. Pabrikan harus menunjukkan bahwa suku cadang tersebut menyebabkan kegagalan sebelum menolak klaim. Peraturan berbeda di pasar lain.
+
 </details>
 
 **7. Apa arti kualitas OE pada daftar suku cadang?**
 
-<details>
-<summary>Menjawab</summary>
+<details><summary>Menjawab</summary>
 
-Ini adalah klaim kepatuhan oleh penjual, bukan sertifikasi. Dikatakan bagian tersebut dimaksudkan agar sesuai dengan spesifikasi aslinya. Mintalah nomor referensi, data pengujian, spesifikasi material dan referensi silang. Tanpa bukti, ungkapan tersebut tidak memiliki bobot.
+Itu adalah klaim kepatuhan penjual, bukan sertifikasi. Disebutkan bahwa suku cadang tersebut dimaksudkan agar sesuai dengan spesifikasi aslinya. Mintalah nomor referensi, data pengujian, spesifikasi material, dan referensi silang. Tanpa bukti, frasa tersebut tidak akan berpengaruh.
+
 </details>
 
 **8. Mengapa dua listing untuk bagian yang sama memiliki harga yang berbeda?**
 
-<details>
-<summary>Menjawab</summary>
+<details><summary>Menjawab</summary>
 
-Biasanya grade, merk, channel dan yang disertakan berbeda-beda. Satu penawaran mungkin asli dengan garansi, penawaran lain mungkin berupa kotak pemasok OE, dan penawaran lainnya merupakan salinan anggaran tanpa bantalan atau baut. Bandingkan nomor bagian, sisi, jumlah, isi, dan ketentuan pengembalian terlebih dahulu.
+Biasanya kelas, merek, saluran, dan apa yang disertakan berbeda. Satu penawaran mungkin asli dengan garansi, yang lain kotak pemasok OE, yang lain salinan anggaran tanpa semak atau baut. Bandingkan nomor bagian, sisi, jumlah, isi dan ketentuan pengembalian terlebih dahulu.
+
 </details>
 
 **9. Dapatkah saya memercayai suatu komponen karena produk tersebut dikemas dalam kemasan bermerek?**
 
-<details>
-<summary>Menjawab</summary>
+<details><summary>Menjawab</summary>
 
-Tidak. Kemasan adalah hal yang paling mudah untuk ditiru. Periksa identitas pemasok, jejak faktur, konsistensi label, dan catatan batch. Untuk komponen yang berhubungan dengan keselamatan, simpan foto kotaknya dan beri label dengan dokumen pesanan Anda.
+Tidak. Kemasan adalah hal yang paling mudah untuk disalin. Periksa identitas pemasok, jejak faktur, konsistensi label, dan catatan batch. Untuk komponen yang berkaitan dengan keselamatan, simpan foto kotak dan label dengan dokumen pesanan Anda.
+
 </details>
 
 ## Sumber Daya Terkait
-- [Klasifikasi HS, Tugas & Biaya Tersembunyi untuk Suku Cadang Mobil Komposit Serat Karbon](https://pepveri.com/id/resources/sourcing-considerations/incoterms-landed-cost-payment/hs-code-carbon-fiber-auto-parts/) — 6815 versus 8708 dan tumpukan tugas.
-- [Ketentuan Pembayaran untuk Pesanan Suku Cadang Mobil Tiongkok: T/T, L/C, Escrow, dan Risiko Perdagangan](https://pepveri.com/id/resources/sourcing-considerations/incoterms-landed-cost-payment/payment-terms-china-auto-parts/) — T/T, L/C, dan escrow untuk pesanan Tiongkok.
-- [Cara Menghitung Landed Cost untuk Suku Cadang Mobil yang Diimpor dari Tiongkok](https://pepveri.com/id/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/) — bea masuk, biaya, dan biaya sebenarnya per unit.
+- [Klasifikasi HS, Bea Masuk & Biaya Tersembunyi untuk Suku Cadang Mobil Komposit Serat Karbon](https://pepveri.com/id/resources/sourcing-considerations/incoterms-landed-cost-payment/hs-code-carbon-fiber-auto-parts/) — 6815 versus 8708 dan tumpukan bea masuk.
+- [Ketentuan Pembayaran untuk Pesanan Suku Cadang Mobil China: T/T, L/C, Escrow, dan Risiko Perdagangan](https://pepveri.com/id/resources/sourcing-considerations/incoterms-landed-cost-payment/payment-terms-china-auto-parts/) — T/T, L/C, dan escrow untuk pesanan China.
+- [Cara Menghitung Biaya Total Impor untuk Suku Cadang Mobil yang Diimpor dari China](https://pepveri.com/id/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/) — bea masuk, biaya, dan biaya sebenarnya per unit.
 - [Incoterms untuk Impor Suku Cadang Mobil: EXW, FOB, CIF, DAP & DDP](https://pepveri.com/id/resources/sourcing-considerations/incoterms-landed-cost-payment/incoterms-for-auto-parts-import/) — EXW, FOB, CIF, DAP dan DDP untuk impor suku cadang mobil.
-- [Sumber Suku Cadang Mobil EV dari Tiongkok: Kepatuhan, Pengiriman & Perlengkapan](https://pepveri.com/id/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/) — UN38.3, pengiriman dan perlengkapan perangkat lunak untuk suku cadang EV.
-- [Alur Kerja Pengembangan Produk Suku Cadang Mobil Serat Karbon: Pemindaian 3D, Cetakan, Layup, Penyembuhan](https://pepveri.com/id/resources/sourcing-considerations/product-development-customization/carbon-fiber-auto-parts-product-development-workflow/) — dari pemindaian 3D hingga cetakan, layup, dan perawatan.
-- [Perkakas & Pembuatan Cetakan Suku Cadang Mobil di Tiongkok: Risiko, Waktu Pengerjaan & Kepemilikan](https://pepveri.com/id/resources/sourcing-considerations/product-development-customization/auto-parts-tooling-mold-making-china/) — memiliki peralatan di balik suku cadang purnajual.
-- [Pengembangan & Kustomisasi Produk Suku Cadang Mobil dari Tiongkok: Alur Kerja Penuh](https://pepveri.com/id/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/) — alur kerja pengembangan penuh.
+- [Pengadaan Suku Cadang Mobil EV dari China: Kepatuhan, Pengiriman & Kecocokan](https://pepveri.com/id/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/) — UN38.3, pengiriman dan kecocokan perangkat lunak untuk suku cadang EV.
+- [Alur Kerja Pengembangan Produk Suku Cadang Mobil Serat Karbon: Pemindaian 3D, Cetakan, Layup, Pengawetan](https://pepveri.com/id/resources/sourcing-considerations/product-development-customization/carbon-fiber-auto-parts-product-development-workflow/) — dari pemindaian 3D hingga cetakan, layup, dan perawatan.
+- [Perkakas & Pembuatan Cetakan Suku Cadang Mobil di China: Risiko, Waktu Pengerjaan & Kepemilikan](https://pepveri.com/id/resources/sourcing-considerations/product-development-customization/auto-parts-tooling-mold-making-china/) — memiliki peralatan di balik suku cadang purnajual.
+- [Pengembangan & Kustomisasi Produk Suku Cadang Mobil dari China: Alur Kerja Penuh](https://pepveri.com/id/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/) — alur kerja pengembangan penuh.
 - [Kemampuan Penelusuran Material Serat Karbon: Dari Lot Serat hingga Bagian Jadi](https://pepveri.com/id/resources/sourcing-considerations/supplier-verification-factory-audit/carbon-fiber-material-traceability/) — verifikasi rantai material.
 - [Pemeringkatan & Pengelolaan Pemasok Suku Cadang Mobil Setelah Audit: Strategi AVL](https://pepveri.com/id/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/) — memberi peringkat dan mengelola pemasok setelah audit.
 - [Audit Kapasitas Pabrik Suku Cadang Mobil: Bisakah Pemasok Anda Mengirimkan Volume Anda?](https://pepveri.com/id/resources/sourcing-considerations/supplier-verification-factory-audit/factory-capacity-audit-auto-parts/) — verifikasi bahwa mereka dapat mengirimkan volume Anda.
-- [Audit Pabrik Virtual untuk Suku Cadang Mobil: Apa yang Harus Diperiksa Tanpa Mengunjungi Tiongkok](https://pepveri.com/id/resources/sourcing-considerations/supplier-verification-factory-audit/virtual-factory-audit-auto-parts/) — verifikasi pemasok tanpa terbang.
-- [Roda Tempa vs Roda Cor: Perbedaan & Sumber dari Tiongkok](https://pepveri.com/id/resources/auto-parts-sourcing-basics/auto-parts-terms/forged-vs-cast-wheels-sourcing-china/) — mengevaluasi konstruksi roda.
+- [Audit Pabrik Virtual untuk Suku Cadang Mobil: Apa yang Harus Diperiksa Tanpa Mengunjungi China](https://pepveri.com/id/resources/sourcing-considerations/supplier-verification-factory-audit/virtual-factory-audit-auto-parts/) — verifikasi pemasok tanpa terbang.
+- [Roda Tempa vs Roda Cor: Perbedaan & Sumber dari China](https://pepveri.com/id/resources/auto-parts-sourcing-basics/auto-parts-terms/forged-vs-cast-wheels-sourcing-china/) — mengevaluasi konstruksi roda.
 - [Suku Cadang Mobil Serat Karbon vs Fiberglass: Perbedaan Visual & Kualitas](https://pepveri.com/id/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-vs-fiberglass-auto-parts-differences/) — membedakan karbon dari fiberglass.
 - [Suku Cadang Mobil Serat Karbon: Prepreg, Layup Basah & Karbon Kering](https://pepveri.com/id/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-auto-parts-prepreg-wet-layup-dry-carbon/) — perbedaan ketiga proses karbon.
-- [Suku Cadang Mobil Mesin CNC: Pengadaan dari Tiongkok](https://pepveri.com/id/resources/auto-parts-sourcing-basics/auto-parts-terms/cnc-machined-auto-parts-sourcing-china/) — cara mendapatkan suku cadang mesin khusus.
-- [Pengadaan Suku Cadang Mobil Purnajual dari Tiongkok: Tingkatan & Kesalahan Kualitas](https://pepveri.com/id/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/) — penjelasan empat tingkat kualitas.
-- [Apa Itu Nomor Bagian OE & Cara Menggunakannya di Sumber Tiongkok](https://pepveri.com/id/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-part-number-sourcing-auto-parts-china/) — baca nomor bagian aslinya.
+- [Suku Cadang Mobil Mesin CNC: Pengadaan dari China](https://pepveri.com/id/resources/auto-parts-sourcing-basics/auto-parts-terms/cnc-machined-auto-parts-sourcing-china/) — cara mendapatkan suku cadang mesin khusus.
+- [Pengadaan Suku Cadang Mobil Purnajual dari China: Tingkatan & Kesalahan Kualitas](https://pepveri.com/id/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/) — penjelasan empat tingkat kualitas.
+- [Apa Itu Nomor Bagian OE & Cara Menggunakannya di Sumber China](https://pepveri.com/id/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-part-number-sourcing-auto-parts-china/) — baca nomor bagian aslinya.
 
 - [OEM vs purnajual vs suku cadang mobil bekas](https://pepveri.com/id/resources/auto-parts-sourcing-basics/industrial-clusters-markets/oem-aftermarket-used-auto-parts/) — saluran mana yang sesuai dengan pesanan Anda.
-- [Cara menemukan pemasok suku cadang mobil yang andal di Tiongkok](https://pepveri.com/id/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/find-reliable-auto-parts-suppliers/) — dasar-dasar penemuan dan pemeriksaan.
+- [Cara menemukan pemasok suku cadang mobil yang andal di China](https://pepveri.com/id/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/find-reliable-auto-parts-suppliers/) — dasar-dasar penemuan dan pemeriksaan.
 - [Verifikasi pemasok sebelum pesanan massal](https://pepveri.com/id/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) — PPAP, Cpk, dan tonggak pembayaran.
 - [Perbedaan pabrik, pedagang, distributor dan grosir](https://pepveri.com/id/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/) — jenis pemasok dibandingkan.
 - [Sumber di Alibaba dan 1688](https://pepveri.com/id/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/sourcing-auto-parts-alibaba-1688/) — alat dan batasan platform.
 - [Saluran sumber suku cadang mobil dibandingkan](https://pepveri.com/id/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-sourcing-channels/) — tempat setiap saluran bekerja.
-- [Data dan tren ekspor suku cadang mobil Tiongkok](https://pepveri.com/id/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-export-data-trends/) — sinyal permintaan berdasarkan kategori.
-- [Mengapa bekerja dengan agen sumber](https://pepveri.com/id/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) — verifikasi lokal dan biaya.
+- [Data dan tren ekspor suku cadang mobil China](https://pepveri.com/id/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-export-data-trends/) — sinyal permintaan berdasarkan kategori.
+- [Mengapa bekerja dengan agen pengadaan](https://pepveri.com/id/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) — verifikasi lokal dan biaya.
 - [MOQ suku cadang mobil, waktu tunggu dan harga](https://pepveri.com/id/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/) — pendorong volume dan harga.
-- [Cara mengimpor suku cadang mobil dari Tiongkok](https://pepveri.com/id/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/) — proses impor lengkap.
+- [Cara mengimpor suku cadang mobil dari China](https://pepveri.com/id/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/) — proses impor lengkap.
 - [Sertifikasi suku cadang mobil: IATF 16949, DOT dan E-Mark](https://pepveri.com/id/resources/sourcing-considerations/supplier-verification-factory-audit/auto-parts-compliance-certifications/) — sertifikat berdasarkan pasar.
-- [Penjelasan kualitas suku cadang mobil Tiongkok](https://pepveri.com/id/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/) — cara menguji pemasok.
+- [Penjelasan kualitas suku cadang mobil China](https://pepveri.com/id/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/) — cara menguji pemasok.
 
 ## Bekerja Dengan Mitra Pengadaan Pepveri
 
 Labelnya murah. Bukti membutuhkan waktu. Suku cadang mobil OE vs OEM vs purnajual hanya penting setelah seseorang memecahkan kode VIN, mencari nomor OE saat ini, membaca referensi silang, dan mengonfirmasi pabrik mana yang membuat suku cadang tersebut.
 
-Pepveri melakukan hal tersebut di lapangan. Kami memverifikasi pemasok, mencocokkan referensi dengan pembuatan kendaraan yang sebenarnya, dan mengumpulkan dokumen sebelum Anda berkomitmen. Jika Anda membandingkan kutipan yang semuanya bertuliskan OEM, bicarakan dengan kami.
+Pepveri melakukan hal tersebut di lapangan. Kami memverifikasi pemasok, mencocokkan referensi dengan pembuatan kendaraan yang sebenarnya, dan mengumpulkan dokumen sebelum Anda berkomitmen. Jika Anda membandingkan penawaran yang semuanya bertuliskan OEM, bicarakan dengan kami.

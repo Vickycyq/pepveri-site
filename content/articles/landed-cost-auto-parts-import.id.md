@@ -1,7 +1,7 @@
 ---
-title: "Cara Menghitung Landed Cost Suku Cadang Mobil yang Diimpor dari China"
-description: "Rumus biaya tetap langkah demi langkah untuk suku cadang mobil dari Tiongkok: bea, Bagian 301, MPF, HMF, biaya broker, contoh pengerjaan, dan biaya tersembunyi yang terlewatkan oleh pembeli."
-lead: "Rumus biaya tetap langkah demi langkah untuk suku cadang mobil dari Tiongkok: bea, Bagian 301, MPF, HMF, biaya broker, contoh pengerjaan, dan biaya tersembunyi yang terlewatkan oleh pembeli."
+title: "Cara Menghitung Biaya Total Impor Suku Cadang Mobil"
+description: "Rumus biaya total impor langkah demi langkah: bea masuk, Section 301, MPF, HMF, biaya broker, contoh hitungan, dan biaya tersembunyi."
+lead: "Rumus biaya total impor langkah demi langkah: bea masuk, Section 301, MPF, HMF, biaya broker, contoh hitungan, dan biaya tersembunyi."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Pertimbangan Sumber"
@@ -10,79 +10,79 @@ weight: 20
 date: "2026-12-11"
 draft: false
 faqs:
-  - q: "Berapa biaya mendarat dalam impor suku cadang mobil?"
+  - q: "Berapa biaya total impor dalam impor suku cadang mobil?"
     a: "Ini adalah total biaya suatu suku cadang pada saat tiba di gudang Anda: harga produk, pengiriman, asuransi, bea, tarif, biaya bea cukai, biaya perantara, dan pengiriman lokal. Faktur pemasok hanyalah baris pertama."
-  - q: "Bagaimana cara menghitung biaya pendaratan per unit?"
+  - q: "Bagaimana cara menghitung biaya total impor per unit?"
     a: "Tambahkan setiap baris biaya untuk pengiriman, lalu bagi dengan jumlah unit. Simpan biaya tetap seperti biaya broker dan MPF ​​sebagai baris terpisah sehingga Anda dapat melihat perubahannya seiring dengan ukuran pesanan."
   - q: "Apakah bea dihitung berdasarkan nilai FOB atau CIF?"
     a: "Di Amerika Serikat, bea didasarkan pada nilai transaksi, umumnya nilai FOB di pelabuhan luar negeri; pengangkutan dan asuransi tidak termasuk. UE dan sebagian besar negara penilai WTO menggunakan basis CIF, sehingga nilai yang dikenakan bea masuk mencakup pengangkutan dan asuransi."
   - q: "Apa itu MPF dan HMF?"
     a: "MPF adalah Biaya Pemrosesan Barang Dagangan, 0,3464% dari nilai yang dimasukkan dalam batas minimum dan maksimum menurut undang-undang. HMF adalah Biaya Pemeliharaan Pelabuhan, 0,125%, berlaku untuk pengiriman laut saja. Keduanya adalah biaya federal AS."
-  - q: "Bagaimana Pasal 301 mempengaruhi biaya perolehan suku cadang mobil?"
-    a: "Banyak suku cadang mobil asal Tiongkok yang mengenakan bea tambahan Pasal 301 di atas tarif HTS normal. Tarifnya bergantung pada klasifikasi produk. Selalu konfirmasikan angka terkini untuk kode 10 digit Anda sebelum menentukan harga."
+  - q: "Bagaimana Section 301 mempengaruhi biaya perolehan suku cadang mobil?"
+    a: "Banyak suku cadang mobil asal China yang mengenakan bea tambahan Section 301 di atas tarif HTS normal. Tarifnya bergantung pada klasifikasi produk. Selalu konfirmasikan angka terkini untuk kode 10 digit Anda sebelum menentukan harga."
   - q: "Biaya tersembunyi apa yang dilupakan importir?"
     a: "Sebaran konversi mata uang, biaya transfer, pemeriksaan bea cukai, demurrage dan penahanan, pengujian produk, biaya tambahan pada musim puncak, pengiriman ke daerah terpencil dan bea yang dibayarkan atas barang yang dikembalikan yang tidak dapat diperoleh kembali."
-  - q: "Mengapa biaya mendarat per unit saya turun ketika saya memesan lebih banyak?"
+  - q: "Mengapa biaya total impor per unit saya turun ketika saya memesan lebih banyak?"
     a: "Biaya tetap seperti biaya broker, obligasi, dan minimum MPF tersebar di lebih banyak unit. Pengangkutan juga meningkat seiring dengan volume. Inilah sebabnya mengapa pesanan percobaan dalam jumlah kecil bisa terlihat mahal per unitnya."
   - q: "Apakah saya memerlukan broker bea cukai untuk menghitung ini?"
     a: "Untuk pengiriman dengan tarif bertumpuk atau nilai di atas ambang masuk informal, broker berlisensi akan membayar biayanya. Mereka juga dapat mengonfirmasi kode HTS Anda dan tarif saat ini."
-  - q: "Apa kesalahan biaya mendarat yang paling umum?"
+  - q: "Apa kesalahan biaya total impor yang paling umum?"
     a: "Menggunakan harga faktur pemasok sebagai harga pokok barang Anda. Penetapan harga suatu suku cadang sebelum menambahkan bea, biaya, dan pengiriman dapat mengubah margin yang sehat menjadi kerugian tanpa peringatan apa pun dalam data penjualan Anda."
 ---
 
-Seorang distributor memberi harga pada bantalan rem sebesar $5,00 dari pabrik di Shanghai dan menetapkan margin ritelnya pada kisaran harga tersebut. Enam bulan kemudian dia menemukan suku cadang itu sebenarnya dijual dengan harga $7,45. Bea masuk, tarif Tiongkok, biaya dan angkutan truk telah bertambah 49%. Setiap penjualan ternyata lebih kecil dari yang terlihat. Dia telah membangun model penetapan harga pada faktur dan mengabaikan semuanya setelahnya.
+Seorang distributor memberi harga pada bantalan rem sebesar $5,00 dari pabrik di Shanghai dan menetapkan margin ritelnya pada kisaran harga tersebut. Enam bulan kemudian dia menemukan suku cadang itu sebenarnya dijual dengan harga $7,45. Bea masuk, tarif China, biaya dan angkutan truk telah bertambah 49%. Setiap penjualan ternyata lebih kecil dari yang terlihat. Dia telah membangun model penetapan harga pada faktur dan mengabaikan semuanya setelahnya.
 
-Panduan ini menunjukkan cara menghitung biaya tetap untuk suku cadang mobil yang diimpor dari Tiongkok, baris demi baris. Rumusnya tidak rumit. Disiplinnya adalah mengumpulkan setiap baris dan memperbarui yang berubah. Incoterms memutuskan siapa yang membayar setiap tagihan; panduan ini menunjukkan cara menjumlahkannya. Jika Anda ingin perbandingan istilah demi istilah terlebih dahulu, baca [panduan Incoterms](https://pepveri.com/id/resources/sourcing-considerations/incoterms-landed-cost-payment/incoterms-for-auto-parts-import/) kami.
+Panduan ini menunjukkan cara menghitung biaya total impor untuk suku cadang mobil yang diimpor dari China, baris demi baris. Rumusnya tidak rumit. Disiplinnya adalah mengumpulkan setiap baris dan memperbarui yang berubah. Incoterms memutuskan siapa yang membayar setiap tagihan; panduan ini menunjukkan cara menjumlahkannya. Jika Anda ingin perbandingan istilah demi istilah terlebih dahulu, baca [panduan Incoterms](https://pepveri.com/id/resources/sourcing-considerations/incoterms-landed-cost-payment/incoterms-for-auto-parts-import/) kami.
 
 ## Mengapa Penawaran Pemasok Bukan Biaya Anda
 
 Harga pabrik adalah baris pertama dari biaya perolehan, bukan total. Pada saat suatu suku cadang mencapai gudang Anda, beberapa tagihan lain telah dibayar: pengangkutan, asuransi, bea, tarif, biaya federal, perantara, pelabuhan, dan truk.
 
-Kesenjangan ini lebih besar dari perkiraan sebagian besar importir baru. Contoh yang diterbitkan sebanyak 1.000 unit dengan harga faktur $20 menghasilkan $24,42 per unit dari pemasok non-Tiongkok, sekitar 22% di atas stiker. Sumber barang yang sama berasal dari Tiongkok dengan tarif Section 301 dan totalnya naik menjadi sekitar $29,42, yang merupakan premi sebesar 47%.
+Kesenjangan ini lebih besar dari perkiraan sebagian besar importir baru. Contoh yang diterbitkan sebanyak 1.000 unit dengan harga faktur $20 menghasilkan $24,42 per unit dari pemasok non-China, sekitar 22% di atas stiker. Sumber barang yang sama berasal dari China dengan tarif Section 301 dan totalnya naik menjadi sekitar $29,42, yang merupakan premi sebesar 47%.
 
 Tiga alasan menjadikan hal ini lebih penting dalam suku cadang mobil.
 
-- Suku cadang memiliki perbedaan tugas yang besar berdasarkan kode HS, seringkali terpisah beberapa poin persentase.
-- Barang-barang asal Tiongkok dapat dikenakan tarif tambahan Pasal 301 di atas tarif dasar.
+- Suku cadang memiliki perbedaan bea masuk yang besar berdasarkan kode HS, seringkali terpisah beberapa poin persentase.
+- Barang-barang asal China dapat dikenakan tarif tambahan Section 301 di atas tarif dasar.
 - Suku cadang mobil berukuran besar, sehingga biaya pengiriman dan pelabuhan menambah uang riil per unit.
 
 Pembeli yang memberi harga sesuai faktur tidak hanya mendapat penghasilan lebih sedikit. Dia menjual dengan kerugian dan hanya melihatnya ketika kuartal tersebut ditutup.
 
 ### Nomor yang termasuk dalam model penetapan harga Anda
 
-Gunakan biaya tetap per unit sebagai dasar untuk setiap keputusan harga. Lipat gandakan dengan margin target Anda, lalu tambahkan biaya pasar dan cadangan pengembalian. Produk dengan faktur $5,00 dan biaya masuk $7,45 tidak dapat memiliki harga eceran yang sama dengan harga sebenarnya $5,00. Kesenjangan bukanlah pilihan margin. Ini adalah perhitungan yang harus Anda lakukan sebelum listingan ditayangkan.
+Gunakan biaya total impor per unit sebagai dasar untuk setiap keputusan harga. Lipat gandakan dengan margin target Anda, lalu tambahkan biaya pasar dan cadangan pengembalian. Produk dengan faktur $5,00 dan biaya total impor $7,45 tidak dapat memiliki harga eceran yang sama dengan harga sebenarnya $5,00. Kesenjangan bukanlah pilihan margin. Ini adalah perhitungan yang harus Anda lakukan sebelum listingan ditayangkan.
 
 Melakukannya dengan benar akan mengubah cara Anda mencari sumber. Anda akan mulai membandingkan pemasok berdasarkan biaya perolehan dibandingkan harga FOB, dan pabrik murah dengan kode tarif tinggi tidak akan lagi terlihat murahan.
 
-## Rumus Biaya Darat, Baris demi Baris
+## Rumus Biaya total impor, Baris demi Baris
 
 Rumus kerjanya adalah penjumlahan. Tuliskan sekali dan gunakan pada setiap pesanan.
 
-**Biaya mendarat = biaya produk + pengiriman + asuransi + bea + tarif khusus + biaya federal + biaya pelabuhan + obligasi + biaya broker + pengiriman lokal**
+**Biaya total impor = biaya produk + pengiriman + asuransi + bea + tarif khusus + biaya federal + biaya pelabuhan + obligasi + biaya broker + pengiriman lokal**
 
-| สคลาดนิค | цича Эло Кобра | Tidak perlu | квадо atерриза |
+| Komponen | Siapa yang menagihnya | Dasar umum | Saat tiba di tujuan |
 |---|---|---|---|
-| Tidak ada yang bisa dilakukan | บีเอเทรา | Terima kasih atas fotonya | Anda dapat melakukan hal ini. |
-| Фрота Интернационале | bisnis | Aplikasi Pelumas CBM | Keine Reservierung dan Freiheit |
-| Pinjaman yang Dapat Dibayar | bisnis | 0,3–0,5 % tăng | Itu benar |
-| Jawabannya | Panggilan Telepon | Tasa HTS × Tapferkeit อิมโพนิเวล | bisnis |
-| อับชนิตา 301 | Panggilan Telepon | Tasa × Tapferkeit อิมโพนิเวล | bisnis |
-| МПФ dan HMФ | Panggilan Telepon | Layanan Pelanggan | bisnis |
-| bisnis | bisnis | Ini bukan masalah | เลกาดา |
-| บอม dan กอร์เรดอร์ | Кораджо-люб Фиданцато | Layanan Bisnis | bisnis |
-| Bisnis Online | bisnis | ไม่เป็นไร | Kebijakan Privasi |
+| Biaya produk | Pemasok | Nilai faktur | Sebelum atau pada saat pengiriman |
+| Angkutan internasional | Pengangkut atau freight forwarder | Per kontainer, CBM, atau kg | Saat pemesanan atau pelepasan |
+| Asuransi kargo | Perusahaan asuransi | 0,3–0,5% dari nilai | Sebelum keberangkatan |
+| Bea masuk dasar | Otoritas bea cukai | Tarif HTS × nilai kena bea | Saat masuk |
+| Section 301 | Otoritas bea cukai | Tarif × nilai kena bea | Saat masuk |
+| MPF dan HMF | Otoritas bea cukai | Persentase nilai yang dideklarasikan | Saat masuk |
+| Pelabuhan dan penanganan | Terminal dan agen | Tetap per pengiriman | Saat tiba |
+| Obligasi dan broker | Broker atau surety | Per pengajuan atau tahunan | Saat masuk |
+| Pengantaran lokal | Perusahaan truk | Per pengiriman | Setelah pelepasan bea cukai |
 
 ### Biaya pemerintah versus harga pasar
 
-Dua kelompok berperilaku berbeda. Tugas, MPF dan HMF ditentukan oleh aturan. Anda dapat mencarinya. Pengangkutan, biaya broker dan angkutan truk dikutip. Mereka bergerak sesuai permintaan, bahan bakar, dan musim. Simpan di kolom terpisah di lembar Anda sehingga Anda dapat mengetahui angka mana yang berubah ketika totalnya berpindah.
+Dua kelompok berperilaku berbeda. Bea masuk, MPF dan HMF ditentukan oleh aturan. Anda dapat mencarinya. Pengangkutan, biaya broker, dan angkutan truk dihitung dari penawaran. Mereka bergerak sesuai permintaan, bahan bakar, dan musim. Simpan di kolom terpisah di lembar Anda sehingga Anda dapat mengetahui angka mana yang berubah ketika totalnya berpindah.
 
-Salah satu disiplin yang berguna adalah memberi cap tanggal pada setiap penawaran barang. Freightos melaporkan tarif laut Asia ke Pantai Barat AS sekitar $1.916 per kontainer dan Pantai Timur sekitar $3.457 pada bulan Februari 2026. Kutipan dari bulan yang berbeda bukanlah masukan saat ini.
+Salah satu disiplin yang berguna adalah memberi cap tanggal pada setiap penawaran barang. Freightos melaporkan tarif laut Asia ke Pantai Barat AS sekitar $1.916 per kontainer dan Pantai Timur sekitar $3.457 pada bulan Februari 2026. Penawaran dari bulan yang berbeda bukanlah masukan saat ini.
 
-### Mengapa biaya tetap untuk suku cadang mobil yang diimpor dari Tiongkok membutuhkan lembaran hidup
+### Mengapa biaya total impor suku cadang mobil dari China butuh lembar kerja yang terus diperbarui
 
 Tarif tarif, ongkos angkut dan nilai tukar semuanya bergerak. Lembaran yang akurat pada bulan Januari bisa saja salah pada bulan Maret. Tinjau kembali garis bea dan tarif setiap kali ada pemberitahuan pemerintah yang mengubah tarif, dan perbarui tarif angkutan setidaknya sekali dalam triwulan. Model dengan masukan lama terlihat presisi dan lebih buruk daripada tidak ada model sama sekali.
 
-## Langkah 1: Mulailah Dengan Basis Tugas yang Tepat
+## Langkah 1: Mulailah Dengan Dasar Bea Masuk yang Tepat
 
 Sebelum Anda mengalikan apa pun, putuskan pada nomor berapa kewajiban tersebut berlaku. Ini adalah langkah yang paling sering dilakukan pembeli salah, dan ini berubah antar pasar.
 
@@ -112,19 +112,19 @@ Pembeli pertama kali membandingkan dua perusahaan ekspedisi dan memilih penawara
 
 ## Langkah 3: Hitung Bea Masuk Suku Cadang Mobil
 
-Tugas dimulai dengan klasifikasi HS bagian Anda. Sistem Harmonisasi menggunakan kode enam digit secara internasional, dengan lebih banyak digit yang ditambahkan secara lokal. Di Amerika Serikat, subpos HTS 10 digit menentukan tarifnya.
+Bea masuk dimulai dengan klasifikasi HS bagian Anda. Sistem Harmonisasi menggunakan kode enam digit secara internasional, dengan lebih banyak digit yang ditambahkan secara lokal. Di Amerika Serikat, subpos HTS 10 digit menentukan tarifnya.
 
-### Tarif dasar ditambah tarif Tiongkok
+### Tarif dasar ditambah tarif China
 
-Untuk suku cadang asal Tiongkok, garis tugas dapat memiliki dua lapisan. Yang pertama adalah tarif HTS normal. Yang kedua adalah bea tambahan Pasal 301 yang berlaku untuk kode tersebut. Tumpukan ini; mereka tidak saling menggantikan.
+Untuk suku cadang asal China, lapis bea masuk dapat memiliki dua lapisan. Yang pertama adalah tarif HTS normal. Yang kedua adalah bea tambahan Section 301 yang berlaku untuk kode tersebut. Tumpukan ini; mereka tidak saling menggantikan.
 
-Tarif dan daftar telah berubah berulang kali. Perlakukan gambar apa pun dalam artikel sebagai contoh perencanaan, bukan kutipan. Konfirmasikan tarif saat ini untuk kode 10 digit persis Anda dengan CBP atau broker berlisensi sebelum Anda menetapkan harga.
+Tarif dan daftar telah berubah berulang kali. Perlakukan gambar apa pun dalam artikel sebagai contoh perencanaan, bukan penawaran. Konfirmasikan tarif saat ini untuk kode 10 digit persis Anda dengan CBP atau broker berlisensi sebelum Anda menetapkan harga.
 
 Kesalahan klasifikasi itu mahal. Kesalahan satu digit dapat menggeser nilai tukar sebanyak dua digit dan membuat Anda terkena penalti. Apabila suatu bagian secara wajar dapat masuk dalam dua kode, mintalah keputusan yang mengikat. [Panduan data ekspor](https://pepveri.com/id/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-export-data-trends/) menunjukkan bagaimana kategori didefinisikan dalam statistik perdagangan, yang membantu menyusun pertanyaan.
 
 ### Jaga agar margin kesalahan tetap terlihat
 
-Tidak ada angka biaya tetap yang tepat dalam satuan sen. Pengangkutan barang berpindah, pialang memberikan penawaran yang berbeda dan bea cukai mungkin menilai kembali kiriman. Tambahkan garis kontingensi beberapa persen ke model Anda dan lacak variansnya saat entri ditutup. Jika estimasi Anda selalu rendah, kesenjangan tersebut akan memberi tahu Anda input mana yang diremehkan. Seiring waktu, putaran umpan balik tersebut membuat penghitungan biaya tetap untuk suku cadang mobil yang diimpor dari Tiongkok menjadi lebih cepat dan lebih dapat diandalkan.
+Tidak ada angka biaya total impor yang tepat sampai ke satuan sen. Pengangkutan barang berpindah, pialang memberikan penawaran yang berbeda dan bea cukai mungkin menilai kembali kiriman. Tambahkan garis kontingensi beberapa persen ke model Anda dan lacak variansnya saat entri ditutup. Jika estimasi Anda selalu rendah, kesenjangan tersebut akan memberi tahu Anda input mana yang diremehkan. Seiring waktu, putaran umpan balik tersebut membuat penghitungan biaya tetap untuk suku cadang mobil yang diimpor dari China menjadi lebih cepat dan lebih dapat diandalkan.
 
 ## Langkah 4: Tambahkan Biaya yang Tidak Dapat Anda Hindari
 
@@ -139,34 +139,34 @@ Biaya bea cukai kecil secara individual dan persisten. Setiap entri membawanya.
 
 ### Mengapa biaya tetap menghukum pesanan kecil
 
-MPF memiliki minimum. Seorang broker memiliki batas minimum. Ikatan tetap ada baik wadahnya penuh atau hampir kosong. Pada pengiriman udara kecil, biaya tetap ini tersebar pada beberapa unit dan mendominasi biaya per unit.
+MPF memiliki minimum. Seorang broker memiliki batas minimum. Obligasi tetap ada baik kontainernya penuh atau hampir kosong. Pada pengiriman udara kecil, biaya tetap ini tersebar pada beberapa unit dan mendominasi biaya per unit.
 
 Satu pesanan kecil yang terdiri dari 50 aksesori khusus membawa MPF minimum dan biaya broker $175. Kedua jalur itu saja menambahkan beberapa dolar ke setiap unit. Biaya yang sama untuk kontainer berkapasitas 2.000 unit hampir tidak berlaku. Inilah sebabnya mengapa pesanan uji coba pertama Anda selalu terlihat lebih buruk daripada pesanan produksi.
 
 ## Contoh Pengerjaan 1: 2.000 Kampas Rem oleh LCL
 
-Angka-angka memperjelas metode ini. Berikut adalah contoh yang dipublikasikan dengan angka bulat: 2.000 unit seharga $5,00 FOB Shanghai, dikirimkan dengan muatan kurang dari kontainer. Bea adalah dasar 3,4% ditambah 7,5% Pasal 301, keduanya diterapkan pada nilai pabean $10.000.
+Angka-angka memperjelas metode ini. Berikut adalah contoh yang dipublikasikan dengan angka bulat: 2.000 unit seharga $5,00 FOB Shanghai, dikirimkan dengan muatan kurang dari kontainer. Bea adalah dasar 3,4% ditambah 7,5% Section 301, keduanya diterapkan pada nilai pabean $10.000.
 
-| Panduan Bisnis | ya | bisnis |
+| Item baris | Jumlah | Per unit |
 |---|---|---|
-| baiklah, FOOB | 10 000,00 ya | 5,00 ya |
-| Armada dan Recargas Marítimas LCL | 2.400,00 ya | 1,20 menit |
-| tang 3,4 % | 340,00 ya | 0,17 hari |
-| sekitar 301 atau 7,5% | 750,00 ya | 0,38 hari |
-| MF 0,3464 % | 34,64 hari | 0,02 điểm โดลลาร์รา |
-| GMF 0,125 % | 12 jam 50 menit | 0,01 hari |
-| Pinjaman yang Dapat Dibayar | 120,00 ya | 0,06 hari |
-| lagipula, ISF sedang berlangsung | 550,00 ya | 0,27 hari |
-| bisnis | 700,00 ya | 0,35 hari |
-| **Przejdź lakukan kein Ziel** | **14 907,14 $** | **7,45$** |
+| Produk, FOB | $10,000.00 | $5.00 |
+| Angkutan laut LCL dan biaya tambahan | $2,400.00 | $1.20 |
+| Bea masuk 3,4% | $340.00 | $0.17 |
+| Section 301 sebesar 7,5% | $750.00 | $0.38 |
+| MPF at 0.3464% | $34.64 | $0.02 |
+| HMF at 0.125% | $12.50 | $0.01 |
+| Asuransi kargo | $120.00 | $0.06 |
+| Pelepasan bea cukai, ISF, dan bagian obligasi | $550.00 | $0.27 |
+| Drayage dan pengantaran | $700.00 | $0.35 |
+| **Biaya total impor** | **$14,907.14** | **$7.45** |
 
-Suku cadang yang tampak seperti pembelian $5,00 akan dijual dengan harga $7,45, sekitar 49% di atas faktur. Beri harga $5,00 dan Anda memberikan seluruh selisihnya. Perhatikan bahwa ongkos angkut adalah 16% dari total dan bea ditambah tarif Tiongkok adalah 7%. Tidak ada yang terlihat dalam kutipan pemasok.
+Suku cadang yang tampak seperti pembelian $5,00 akan dijual dengan harga $7,45, sekitar 49% di atas faktur. Beri harga $5,00 dan Anda memberikan seluruh selisihnya. Perhatikan bahwa ongkos angkut adalah 16% dari total dan bea ditambah tarif China adalah 7%. Tidak ada yang terlihat dalam penawaran pemasok.
 
 ## Contoh Pekerjaan 2: Pengiriman Udara Kecil
 
 Sekarang kecilkan pesanannya. Lima puluh aksesori khusus seharga $80 masing-masing menghasilkan faktur $4.000. Angkutan udara dengan harga $6 per kilo pada 75 kilo berharga $450. Asuransi adalah $0,50 per unit. Bea dasar adalah 4,5%, atau $3,60 per unit. Minimum MPF berlaku, dan broker mengenakan biaya $175. Pengiriman lokal menambahkan $250.
 
-Biaya pendaratan mencapai sekitar $102,23 per unit dibandingkan harga produk $80. Persentasenya mirip dengan contoh di laut, tetapi biaya tetapnya lebih merugikan. Minimum MPF dan biaya broker hanya 50 unit. Buat model ukuran pesanan Anda sendiri daripada menyalin angka per unit orang lain.
+Biaya total impor mencapai sekitar $102,23 per unit dibandingkan harga produk $80. Persentasenya mirip dengan contoh di laut, tetapi biaya tetapnya lebih merugikan. Minimum MPF dan biaya broker hanya 50 unit. Buat model ukuran pesanan Anda sendiri daripada menyalin angka per unit orang lain.
 
 Untuk barang yang memerlukan penanganan barang berbahaya, tambahkan angkutan khusus. [Panduan suku cadang mobil EV](https://pepveri.com/id/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/) mencakup pengiriman tersebut.
 
@@ -174,15 +174,15 @@ Untuk barang yang memerlukan penanganan barang berbahaya, tambahkan angkutan khu
 
 Rumusnya mencakup garis standar. Beberapa biaya lainnya muncul kemudian dan mudah untuk diabaikan.
 
-| Ini adalah masalah yang sangat serius | Jawabannya | Ketika itu terjadi |
+| Biaya tersembunyi | Kisaran umum | Saat mengejutkan Anda |
 |---|---|---|
-| Terima kasih banyak | 1–3 % pembayaran | Ini tentang hal itu |
-| bisnis | 25-től 50 aмериканских долларов, 1-től 3%-ig | Jawabannya |
-| Anda tidak dapat menghubungi Zusätzliche Ausrüstung. | Nilai 100 hingga 300 untuk jumlah yang Anda bayarkan | Jangan lakukan ini |
-| Mungkin tidak ada larangan dan tidak ada larangan lagi. | 500 hingga 5 000 untuk SKU pro | นำเข้า |
-| Laden Sie es vorübergehend auf | 20-40% pembayaran | itu benar |
-| Masuk ke dalam Zona éloignées | Nilai 200 hingga 800 untuk jumlah yang Anda bayarkan | Anda tidak bisa melakukan apa pun |
-| Imposto เงียบขรึมเหมือนdevolusi | ผลรวมปาโก, ปาเรมโบลซาโด | Lorsque nous vous đề xuất Kunden ผลิตภัณฑ์ abgeben |
+| Konversi mata uang | 1–3% dari nilai | Saat Anda membayar dalam RMB |
+| Transfer bank atau letter of credit | $25–50, or 1–3% | Saat pembayaran |
+| Pemeriksaan bea cukai dan penyimpanan | $100–300 per hari | Saat kiriman ditahan |
+| Pengujian dan sertifikasi produk | $500–5.000 per SKU | Sebelum Anda bisa mengimpor |
+| Biaya tambahan musim puncak | 20–40% di atas penawaran | Agustus–Oktober |
+| Pengantaran ke daerah terpencil | $200–800 per pengiriman | Bila gudang Anda di pedalaman |
+| Bea masuk atas barang yang dikembalikan | Sudah dibayar penuh, tidak dikembalikan | Saat pelanggan mengembalikan barang |
 
 Sebuah kontainer yang disimpan di Long Beach untuk urusan dokumentasi dikenakan biaya sebesar $275 per hari bagi importir selama empat hari. Itu berarti $1.100 untuk kiriman senilai $6.000, uang yang belum pernah dia contohkan. Penahanan tiga hari pada pesanan lain menambah $3 per unit.
 
@@ -190,87 +190,78 @@ Pengembalian patut mendapat perhatian khusus. Bea masuk yang dibayarkan atas imp
 
 ### Membuat lembaran yang dapat Anda gunakan kembali
 
-Buat kolom untuk SKU pemasok, harga satuan, jumlah, kode HTS, tarif bea, pengangkutan, asuransi, bea, MPF, HMF, broker, pengiriman dan total per unit. Tambahkan kolom tanggal untuk setiap tarif yang dikutip. Pada akhirnya, kalikan total per unit Anda dengan kuantitas dan bandingkan dengan faktur pengirim dan ringkasan entri. Jika kedua angka tersebut tidak sesuai, carilah selisihnya sebelum Anda menetapkan harga.
+Buat kolom untuk SKU pemasok, harga satuan, jumlah, kode HTS, tarif bea, pengangkutan, asuransi, bea, MPF, HMF, broker, pengiriman dan total per unit. Tambahkan kolom tanggal untuk setiap tarif yang diberikan. Pada akhirnya, kalikan total per unit Anda dengan kuantitas dan bandingkan dengan faktur pengirim dan ringkasan entri. Jika kedua angka tersebut tidak sesuai, carilah selisihnya sebelum Anda menetapkan harga.
 
 ## Pertanyaan yang Sering Diajukan
 
-<details>
-<summary><strong>1. Berapa biaya tetap dalam impor suku cadang mobil?</strong></summary>
+<details><summary><strong>1. Berapa biaya total impor dalam impor suku cadang mobil?</strong></summary>
 
-Ini adalah total biaya suatu suku cadang pada saat tiba di gudang Anda: harga produk, pengiriman, asuransi, bea masuk, tarif, biaya bea cukai, biaya perantara, dan pengiriman lokal. Faktur pemasok hanya baris pertama.
-
-</details>
-
-<details>
-<summary><strong>2. Bagaimana cara menghitung biaya mendarat per unit?</strong></summary>
-
-Tambahkan setiap baris biaya pengiriman, lalu bagi dengan jumlah unit. Simpan biaya tetap seperti biaya broker dan MPF ​​sebagai baris terpisah sehingga Anda dapat melihat perubahannya seiring dengan ukuran pesanan.
+Ini adalah total biaya suatu suku cadang pada saat tiba di gudang Anda: harga produk, pengiriman, asuransi, bea, tarif, biaya bea cukai, biaya perantara, dan pengiriman lokal. Faktur pemasok hanyalah baris pertama.
 
 </details>
 
-<details>
-<summary><strong>3. Apakah bea dihitung berdasarkan nilai FOB atau CIF?</strong></summary>
+<details><summary><strong>2. Bagaimana cara menghitung biaya total impor per unit?</strong></summary>
+
+Tambahkan setiap baris biaya untuk pengiriman, lalu bagi dengan jumlah unit. Simpan biaya tetap seperti biaya broker dan MPF ​​sebagai baris terpisah sehingga Anda dapat melihat perubahannya seiring dengan ukuran pesanan.
+
+</details>
+
+<details><summary><strong>3. Apakah bea dihitung berdasarkan nilai FOB atau CIF?</strong></summary>
 
 Di Amerika Serikat, bea didasarkan pada nilai transaksi, umumnya nilai FOB di pelabuhan luar negeri; pengangkutan dan asuransi tidak termasuk. UE dan sebagian besar negara penilai WTO menggunakan basis CIF, sehingga nilai yang dikenakan bea masuk mencakup pengangkutan dan asuransi.
 
 </details>
 
-<details>
-<summary><strong>4. Apa itu MPF dan HMF?</strong></summary>
+<details><summary><strong>4. Apa itu MPF dan HMF?</strong></summary>
 
 MPF adalah Biaya Pemrosesan Barang Dagangan, 0,3464% dari nilai yang dimasukkan dalam batas minimum dan maksimum menurut undang-undang. HMF adalah Biaya Pemeliharaan Pelabuhan, 0,125%, berlaku untuk pengiriman laut saja. Keduanya adalah biaya federal AS.
 
 </details>
 
-<details>
-<summary><strong>5. Bagaimana Pasal 301 mempengaruhi biaya tetap untuk suku cadang mobil?</strong></summary>
+<details><summary><strong>5. Bagaimana Section 301 mempengaruhi biaya perolehan suku cadang mobil?</strong></summary>
 
-Banyak suku cadang mobil asal Tiongkok mengenakan bea tambahan Pasal 301 di atas tarif HTS normal. Tarifnya tergantung pada klasifikasi produk. Selalu konfirmasikan angka terkini untuk kode 10 digit Anda sebelum menentukan harga.
-
-</details>
-
-<details>
-<summary><strong>6. Biaya tersembunyi apa yang dilupakan importir?</strong></summary>
-
-Selisih konversi mata uang, biaya transfer, pemeriksaan bea cukai, demurrage dan penahanan, pengujian produk, biaya tambahan pada musim puncak, pengiriman ke daerah terpencil dan bea yang dibayarkan atas barang yang dikembalikan yang tidak dapat diperoleh kembali.
+Banyak suku cadang mobil asal China yang mengenakan bea tambahan Section 301 di atas tarif HTS normal. Tarifnya bergantung pada klasifikasi produk. Selalu konfirmasikan angka terkini untuk kode 10 digit Anda sebelum menentukan harga.
 
 </details>
 
-<details>
-<summary><strong>7. Mengapa biaya mendarat per unit saya turun ketika saya memesan lebih banyak?</strong></summary>
+<details><summary><strong>6. Biaya tersembunyi apa yang dilupakan importir?</strong></summary>
 
-Biaya tetap seperti biaya broker, obligasi dan minimum MPF tersebar di lebih banyak unit. Pengangkutan juga meningkat seiring dengan volume. Inilah sebabnya mengapa pesanan percobaan dalam jumlah kecil bisa terlihat mahal per buahnya.
+Sebaran konversi mata uang, biaya transfer, pemeriksaan bea cukai, demurrage dan penahanan, pengujian produk, biaya tambahan pada musim puncak, pengiriman ke daerah terpencil dan bea yang dibayarkan atas barang yang dikembalikan yang tidak dapat diperoleh kembali.
 
 </details>
 
-<details>
-<summary><strong>8. Apakah saya memerlukan broker bea cukai untuk menghitung ini?</strong></summary>
+<details><summary><strong>7. Mengapa biaya total impor per unit saya turun ketika saya memesan lebih banyak?</strong></summary>
+
+Biaya tetap seperti biaya broker, obligasi, dan minimum MPF tersebar di lebih banyak unit. Pengangkutan juga meningkat seiring dengan volume. Inilah sebabnya mengapa pesanan percobaan dalam jumlah kecil bisa terlihat mahal per unitnya.
+
+</details>
+
+<details><summary><strong>8. Apakah saya memerlukan broker bea cukai untuk menghitung ini?</strong></summary>
 
 Untuk pengiriman dengan tarif bertumpuk atau nilai di atas ambang masuk informal, broker berlisensi akan membayar biayanya. Mereka juga dapat mengonfirmasi kode HTS Anda dan tarif saat ini.
 
 </details>
 
-<details>
-<summary><strong>9. Apa kesalahan biaya mendarat yang paling umum?</strong></summary>
+<details><summary><strong>9. Apa kesalahan biaya total impor yang paling umum?</strong></summary>
 
-Menggunakan harga faktur pemasok sebagai harga pokok barang Anda. Penetapan harga suatu suku cadang sebelum menambahkan bea masuk, biaya, dan pengiriman dapat mengubah margin yang sehat menjadi kerugian tanpa peringatan apa pun dalam data penjualan Anda.
+Menggunakan harga faktur pemasok sebagai harga pokok barang Anda. Penetapan harga suatu suku cadang sebelum menambahkan bea, biaya, dan pengiriman dapat mengubah margin yang sehat menjadi kerugian tanpa peringatan apa pun dalam data penjualan Anda.
 
 </details>
 
 ## Sumber Daya Terkait
-- [Klasifikasi HS, Tugas & Biaya Tersembunyi untuk Suku Cadang Mobil Komposit Serat Karbon](https://pepveri.com/id/resources/sourcing-considerations/incoterms-landed-cost-payment/hs-code-carbon-fiber-auto-parts/) — lembar biaya setelah klasifikasi.
+- [Klasifikasi HS, Bea Masuk & Biaya Tersembunyi untuk Suku Cadang Mobil Komposit Serat Karbon](https://pepveri.com/id/resources/sourcing-considerations/incoterms-landed-cost-payment/hs-code-carbon-fiber-auto-parts/) — lembar biaya setelah klasifikasi.
 - [Ketentuan Pembayaran untuk Pesanan Suku Cadang Mobil China: T/T, L/C, Escrow, dan Risiko Perdagangan](https://pepveri.com/id/resources/sourcing-considerations/incoterms-landed-cost-payment/payment-terms-china-auto-parts/) — total biaya penuh setelah pembayaran.
 
 - [Incoterms untuk Impor Suku Cadang Mobil: EXW, FOB, CIF, DAP & DDP](https://pepveri.com/id/resources/sourcing-considerations/incoterms-landed-cost-payment/incoterms-for-auto-parts-import/) — istilah mana yang menetapkan setiap baris biaya.
-- [Sumber Suku Cadang Mobil EV dari Tiongkok: Kepatuhan, Pengiriman & Perlengkapan](https://pepveri.com/id/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/) — biaya tambahan untuk kargo yang diatur.
+- [Pengadaan Suku Cadang Mobil EV dari China: Kepatuhan, Pengiriman & Kecocokan](https://pepveri.com/id/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/) — biaya tambahan untuk kargo yang diatur.
 - [Data & Tren Ekspor Suku Cadang Mobil China](https://pepveri.com/id/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-export-data-trends/) — kategori dan konteks klasifikasi.
-- [Verifikasi Pemasok Suku Cadang Mobil Tiongkok Sebelum Pesanan Massal](https://pepveri.com/id/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) — konfirmasikan siapa yang menjual kepada siapa sebelum Anda menyatakan nilainya.
-- [Mengapa Bekerja dengan Agen Pemasok Suku Cadang Mobil Tiongkok](https://pepveri.com/id/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) — ketika bantuan lokal dapat membayar sendiri.
-- [Risiko Umum Pengadaan Suku Cadang Mobil dari Pasar Tiongkok](https://pepveri.com/id/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/) — biaya lain yang muncul setelah penawaran.
+- [Verifikasi Pemasok Suku Cadang Mobil China Sebelum Pesanan Massal](https://pepveri.com/id/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) — konfirmasikan siapa yang menjual kepada siapa sebelum Anda menyatakan nilainya.
+- [Mengapa Bekerja dengan Agen Pemasok Suku Cadang Mobil China](https://pepveri.com/id/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) — ketika bantuan lokal dapat membayar sendiri.
+- [Risiko Umum Pengadaan Suku Cadang Mobil dari Pasar China](https://pepveri.com/id/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/) — biaya lain yang muncul setelah penawaran.
 - [Saluran Pengadaan Suku Cadang Mobil China Dibandingkan](https://pepveri.com/id/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/china-auto-parts-sourcing-channels/) — bagaimana setiap saluran menyusun harga.
 - [Alur Kerja Pengembangan & Kustomisasi Produk Suku Cadang Mobil](https://pepveri.com/id/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/) — biaya sebelum pengiriman pertama.
-- [Pengiriman Suku Cadang Mobil dari Tiongkok: Opsi Pengangkutan untuk Importir](https://pepveri.com/id/resources/sourcing-considerations/incoterms-landed-cost-payment/shipping-auto-parts-from-china/) — bagaimana mode dan dasar penagihan menentukan jalur pengangkutan.
+- [Pengiriman Suku Cadang Mobil dari China: Opsi Pengangkutan untuk Importir](https://pepveri.com/id/resources/sourcing-considerations/incoterms-landed-cost-payment/shipping-auto-parts-from-china/) — bagaimana mode dan dasar penagihan menentukan jalur pengangkutan.
 
 ## Bekerja Dengan Mitra Sumber
 
-Menghitung biaya pendaratan tidaklah sulit. Mengumpulkan setiap masukan dengan benar membutuhkan pengetahuan lokal dan data terkini. Pepveri memeriksa klasifikasi HS, lapisan bea dan tarif saat ini, cakupan pengangkutan dan biaya yang diterima setelah izin. Jika Anda mengimpor suku cadang mobil dari Tiongkok, bicarakan dengan kami sebelum Anda menetapkan harga dari penawaran pemasok.
+Menghitung biaya total impor tidaklah sulit. Mengumpulkan setiap masukan dengan benar membutuhkan pengetahuan lokal dan data terkini. Pepveri memeriksa klasifikasi HS, lapisan bea dan tarif saat ini, cakupan pengangkutan dan biaya yang diterima setelah izin. Jika Anda mengimpor suku cadang mobil dari China, bicarakan dengan kami sebelum Anda menetapkan harga dari penawaran pemasok.

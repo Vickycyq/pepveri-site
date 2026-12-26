@@ -1,7 +1,7 @@
 ---
-title: "Keterlacakan Bahan Serat Karbon: Dari Lot Serat hingga Bagian Jadi"
-description: "Verifikasi ketertelusuran material serat karbon secara menyeluruh. Ikuti lot dari serat hingga bagian jadi, temukan kerusakannya, jalankan tes penelusuran nomor seri dan baca MTR dan CoC."
-lead: "Verifikasi ketertelusuran material serat karbon secara menyeluruh. Ikuti lot dari serat hingga bagian jadi, temukan kerusakannya, jalankan tes penelusuran nomor seri dan baca MTR dan CoC."
+title: "Ketertelusuran Serat Karbon: Dari Lot Serat ke Bagian Jadi"
+description: "Cara memverifikasi ketertelusuran material serat karbon: ikuti lot dari serat ke bagian jadi, temukan titik putus, cek nomor seri, baca MTR dan CoC."
+lead: "Cara memverifikasi ketertelusuran material serat karbon: ikuti lot dari serat ke bagian jadi, temukan titik putus, cek nomor seri, baca MTR dan CoC."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Pertimbangan Sumber"
@@ -34,7 +34,7 @@ Sebuah merek menarik kembali sejumlah tutup cermin karbon setelah lapisan bening
 
 ## Mengapa Karbon Menuntut Rantai yang Lebih Dalam
 
-Dengan baja atau aluminium, materialnya dilengkapi dengan grade dan sertifikat pabrik, dan bagiannya dibentuk oleh mesin. Karbon berbeda. Sebagian besar performa akhirnya tercipta selama produksi. Sudut peletakan, urutan lapisan, kandungan resin, suhu pengawetan, dan waktu semuanya mengubah hasil.
+Dengan baja atau aluminium, materialnya dilengkapi dengan tingkat mutu dan sertifikat pabrik, dan bagiannya dibentuk oleh mesin. Karbon berbeda. Sebagian besar performa akhirnya tercipta selama produksi. Sudut peletakan, urutan lapisan, kandungan resin, suhu pengawetan, dan waktu semuanya mengubah hasil.
 
 Dua bagian dari cetakan yang sama dapat berbeda jika batch prepreg, waktu peletakan, atau tekanan pengeringan berbeda. Pabrik yang tidak dapat menelusuri masukan-masukan tersebut tidak dapat menjelaskan suatu hasil. Pabrik yang dapat melacaknya dapat menemukan penyebabnya dan membatasi kerusakannya.
 
@@ -46,14 +46,14 @@ Kedalamannya harus sesuai dengan risikonya. Potongan trim interior dekoratif tid
 
 Anggaplah keterlacakan sebagai sebuah silsilah. Setiap tahap harus menyerahkan identitasnya ke tahap berikutnya. Putuskan satu mata rantai dan rantai itu tidak lagi berguna.
 
-| misalnya | Panduan Pengguna | Ini dia, โดยło Sie wissen müssen |
+| Tautan | Identitas yang harus dicatat | Yang harus dibuktikannya |
 |---|---|---|
-| 1. Fazern dan Garts | HEрстеллер, Грау, Каррет atau Lot де Резина | chất liệu tốt. |
-| 2. Ролло Форимпрегнирт | ban, แฮร์สเตลลุงสดาเทน, นุทซ์ลิเชส เลเบน | Anda dapat menggunakan làm điều đó dan làm điều đó. |
-| 3. kartu kredit | ID комплекта винколато неллько деи паэси | Les capas vinieron de cerollo. |
-| 4. บันเดยา | Ordem de trabalho, оператор, เทมโป เด เอสเปรา | Zur Verwendung dan Genehmigung des Cronograms. |
-| 5. Эсекузионе делла кура | ID de lote, courbe decycle, Ferramente, Vide | Вечеринка — это вечеринка велосипедного กีฬา. |
-| 6. Cuộc sống của bạn | Ya, Prüfregister | ตาย geschieht บำรุง Ihre eigenen Controllen |
+| 1. Serat dan resin | Produsen, tingkat mutu, gulungan atau batch resin | Material yang disetujui sudah tiba |
+| 2. Gulungan prepreg | Lot internal, tanggal produksi, umur simpan | Material masih berlaku dan terkendali |
+| 3. Kit potong | ID kit ditautkan ke gulungan induk | Lapisan berasal dari gulungan tersebut |
+| 4. Layup | Perintah kerja, sudut lapisan, operator, waktu di luar freezer | Jadwal yang disetujui telah dipakai |
+| 5. Siklus pengawetan | ID batch, kurva siklus, alat, vakum | Suku cadang menjalani siklus yang tercatat |
+| 6. Suku cadang jadi | Nomor seri, catatan inspeksi | Unit ini lolos pemeriksaannya sendiri |
 
 Pemasok yang dapat memandu Anda melalui keenamnya menjalankan proses yang terkendali. Seorang pemasok yang hanya memiliki sekotak sertifikat di bagian akhir sedang menyusun cerita setelah kejadian tersebut.
 
@@ -80,7 +80,7 @@ Kehidupan di luar membuat hal ini menjadi lebih buruk. Prepreg mulai menua saat 
 
 Pada saat layup, pengelana harus menyebutkan revisi gambar, perintah kerja, perkakas dan instruksi kerja. Tujuannya sederhana: menjaga jadwal laminasi yang disetujui tetap melekat pada bagian sebenarnya yang sedang dibuat. Jumlah lapis, sudut, dan ketertiban perlu ditandatangani di stasiun.
 
-Catatan penyembuhan adalah inti dari ketertelusuran karbon. Untuk menjalankan autoklaf, autoklaf harus menyimpan resep terprogram, kurva suhu dan tekanan terukur, hasil vakum, waktu mulai dan selesai, serta alarm atau penyimpangan dari siklus yang disetujui. Termokopel yang dikalibrasi penting di sini. Bagan dari probe yang tidak dikalibrasi hanyalah sebuah gambar, bukan bukti.
+Catatan pengawetan adalah inti dari ketertelusuran karbon. Untuk menjalankan autoklaf, autoklaf harus menyimpan resep terprogram, kurva suhu dan tekanan terukur, hasil vakum, waktu mulai dan selesai, serta alarm atau penyimpangan dari siklus yang disetujui. Termokopel yang dikalibrasi penting di sini. Bagan dari probe yang tidak dikalibrasi hanyalah sebuah gambar, bukan bukti.
 
 Jika beberapa bagian berbagi satu muatan pengawetan, catatan batch harus menyebutkan setiap bagian pada muatan tersebut. Kalau tidak, penyimpangan mempengaruhi himpunan yang tidak diketahui. Sebuah pabrik menemukan penyimpangan dua derajat pada salah satu rak autoklaf. Karena bebannya dicatat, mereka mengidentifikasi bagian-bagian yang tepat, menggantinya dan menambahkan termokopel pada posisi tersebut. Tanpa catatan beban, penyebabnya tidak akan pernah ditemukan.
 
@@ -101,23 +101,23 @@ Pertanyaan yang berguna bukanlah "apakah Anda memiliki nomor seri?" Kebanyakan p
 
 Jalankan ini sebagai tes langsung. Pilih serial dari bagian yang sudah jadi dan minta pemasok untuk mengambil catatannya dalam satu hari. Latihan sederhana ini membuktikan lebih banyak tentang keterlacakan material serat karbon dibandingkan kuesioner audit apa pun. Pabrik dengan rekaman live akan melakukannya. Pabrik yang catatannya ada di brosur akan mengirimkan akta generik atau meminta waktu seminggu.
 
-Seorang pembeli asal Eropa mencobanya pada dua pemasok karbon. Seseorang mengirimkan data lot, kurva penyembuhan, dan pemeriksaan per unit dalam empat jam. Yang lain menjawab bahwa bagian itu "dari kumpulan standar". Yang pertama mendapat programnya. Yang kedua kalah tanpa negosiasi harga.
+Seorang pembeli asal Eropa mencobanya pada dua pemasok karbon. Seseorang mengirimkan data lot, kurva pengawetan, dan pemeriksaan per unit dalam empat jam. Yang lain menjawab bahwa bagian itu "dari kumpulan standar". Yang pertama mendapat programnya. Yang kedua kalah tanpa negosiasi harga.
 
 ## Baca Sertifikat untuk Apa yang Mereka Katakan
 
 Pemasok mengirimkan dokumen dengan nama yang meyakinkan. Pelajari perbedaannya, karena masing-masing menjawab pertanyaan yang berbeda dan tidak satupun dari mereka membuktikan keseluruhan rantainya sendiri. Pembeli yang memahami ketertelusuran bahan serat karbon membaca makalah ini sebagai bagian dari satu catatan, bukan sebagai jawaban lengkap.
 
-| Terima kasih | bisnis | Tidak bisa |
+| Dokumen | Isinya | Yang tidak dibuktikannya |
 |---|---|---|
-| MTR – Biaya Pengiriman Barang | Phương pháp: Grad, Widestand, Modul, Tg, Metode Uji | Ini untuk Anda, vie ce qui se passe |
-| CoC: zgodnosc | Ini adalah materi yang spesifik. | Wertvolle Medikamente หรือ Identitätsnachweis für Sie |
-| Sertifikat Layanan – Layanan | Panduan Pengguna Lainnya | Die Geschichte der Heilung dan Peça |
-| Рестрация кура | Anda bisa melakukannya, Anda bisa melakukannya, dan Anda bisa melakukannya, dan Anda bisa melakukannya | Ini adalah cara untuk melakukan kolokalisasi dengan cara yang tepat |
-| Informasikan Sie sich über die Kiểm tra | Abmessungen dan Abmessungen eines Stücks dan einer Menge | Genealogie des Prozesses yang harus Anda selesaikan. |
+| MTR — laporan uji material | Sifat terukur: tingkat mutu, kekuatan, modulus, Tg, metode uji | Bahwa batch ini masuk ke suku cadang Anda |
+| CoC — Certificate of Conformance (sertifikat kesesuaian) | Pernyataan bahwa material memenuhi spesifikasi yang disebutkan | Nilai terukur atau identitas batch saja |
+| COA — Certificate of Analysis (sertifikat analisis) | Hasil uji terkait lot tertentu | Riwayat pengawetan dan penanganan suku cadang |
+| Catatan pengawetan | Suhu, tekanan, dan vakum aktual untuk satu siklus | Bahwa material yang tepat telah disusun |
+| Laporan inspeksi | Dimensi dan cacat untuk satu suku cadang atau batch | Silsilah proses lengkap |
 
 Setiap dokumen mencakup satu irisan. Ketertelusuran adalah tindakan menyatukan irisan-irisan tersebut. Tumpukan sertifikat tanpa nomor lot bersama bukanlah sebuah rantai.
 
-Perhatikan satu trik umum. Seorang pemasok mengutip kekuatan tarik serat kering dari lembar data, misalnya 5.800 MPa, seolah-olah itu adalah nilai laminasi. Laminasi yang diawetkan tidak akan mencapai angka tersebut. Tanyakan metode pengujian mana yang menghasilkan gambar tersebut dan berapa banyak benda uji yang diuji. Standar bernama seperti ASTM D3039 dan ASTM D2344 mengubah kata sifat menjadi data. [Panduan perbandingan proses kami](https://pepveri.com/id/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-auto-parts-prepreg-wet-layup-dry-carbon/) menjelaskan mengapa serat yang sama dapat berakhir di bagian yang sangat berbeda.
+Perhatikan satu trik umum. Seorang pemasok menawarkan kekuatan tarik serat kering dari lembar data, misalnya 5.800 MPa, seolah-olah itu adalah nilai laminasi. Laminasi yang diawetkan tidak akan mencapai angka tersebut. Tanyakan metode pengujian mana yang menghasilkan gambar tersebut dan berapa banyak benda uji yang diuji. Standar bernama seperti ASTM D3039 dan ASTM D2344 mengubah kata sifat menjadi data. [Panduan perbandingan proses kami](https://pepveri.com/id/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-auto-parts-prepreg-wet-layup-dry-carbon/) menjelaskan mengapa serat yang sama dapat berakhir di bagian yang sangat berbeda.
 
 ## Dimana Rantainya Putus
 
@@ -137,12 +137,12 @@ Setiap handoff membutuhkan aturan. Jika material meninggalkan pabrik, rekaman te
 
 Tidak setiap bagian memerlukan paket rekaman yang sama. Menentukan secara berlebihan hanya membuang-buang uang. Kurang menentukan membuat Anda terekspos.
 
-| Ini dia | Layanan Pelanggan | Jawabannya |
+| Jenis suku cadang | Kedalaman ketertelusuran | Alasan umum |
 |---|---|---|
-| Namanya, Cubierta Cosmetica | Anda dapat melakukan hal yang sama, Anda dapat melakukan hal yang sama, dan dapat melakukan hal yang sama. | Aparência eo juste dominam |
-| Nyeri karroceria, peças aerodinâmicas | Materialmenge, Entsorgung, Kuriermenge, การตรวจสอบ | bisnis |
-| bạn có thể làm được điều đó | Vollständige, Inspeksi durch den Staat, Testsieg | Keamanan dan keamanan tidak ada habisnya |
-| Tidak ada yang perlu dilakukan dan tidak ada cara lain yang bisa dilakukan | Silsilah yang Perlu Diperhatikan, Kontrol yang Dapat Diperbaiki, dan Perubahan yang Dapat Diperpanjang. | Pembayaran dan Pembayaran |
+| Trim interior, penutup kosmetik | Identitas material, pemeriksaan kunci, penerimaan akhir | Penampilan dan kecocokan lebih menentukan |
+| Panel bodi, part aerodinamika | Lot material, layup, batch pengawetan, inspeksi | Konsistensi dan cakupan garansi |
+| Braket struktural, suku cadang suspensi | Silsilah lengkap, inspeksi per unit, keterkaitan uji | Keselamatan dan ketertelusuran lapangan |
+| Komponen kedirgantaraan atau medis | Silsilah lengkap, revisi terkendali, penyimpanan lama | Regulasi dan keselamatan penerbangan |
 
 Tulis kedalaman yang diperlukan ke dalam pesanan pembelian. Sebutkan pengidentifikasi mana yang Anda harapkan dan seberapa cepat Anda mengharapkannya. Pemasok yang mengetahui kebutuhan sejak awal akan memasukkan catatan ke dalam pekerjaan. Orang yang mempelajarinya setelah pengiriman akan berimprovisasi. [Panduan daftar vendor yang disetujui](https://pepveri.com/id/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/) menunjukkan cara menjaga persyaratan ini tetap berlaku setelah persetujuan.
 
@@ -150,96 +150,87 @@ Tulis kedalaman yang diperlukan ke dalam pesanan pembelian. Sebutkan pengidentif
 
 **1. Apa yang dimaksud dengan ketertelusuran bahan serat karbon?**
 
-<details>
-<summary>Menjawab</summary>
+<details><summary>Menjawab</summary>
 
-Ini adalah kemampuan untuk merekonstruksi bagaimana suatu bagian selesai dibuat. Catatan yang dapat ditelusuri menghubungkan komponen tersebut dengan lot serat, batch resin, layup, siklus pengeringan, dan hasil inspeksi. Tanpa rantai itu, sertifikat hanya membuktikan sedikit tentang bagian spesifik yang ada di tangan Anda.
+Ini adalah kemampuan untuk merekonstruksi bagaimana suatu komponen jadi dibuat. Catatan yang dapat ditelusuri menghubungkan komponen tersebut dengan lot seratnya, batch resin, layup, siklus pengawetan, dan hasil inspeksi. Tanpa rantai tersebut, sertifikat hanya akan membuktikan sedikit tentang komponen spesifik yang ada di tangan Anda.
 
 </details>
 
 **2. Apa yang seharusnya diberitahukan oleh nomor lot serat karbon kepada Anda?**
 
-<details>
-<summary>Menjawab</summary>
+<details><summary>Menjawab</summary>
 
-Nomor lot akan membuka riwayat lengkap batch tersebut. Dokumen tersebut harus mengungkapkan spul serat dan batch resin, kapan bahan tersebut dibuat, umur simpan dan riwayat freezernya, bagian mana yang menggunakannya, serta catatan perawatan dan inspeksi yang terkait dengan bagian tersebut.
+Nomor lot harus membuka sejarah lengkap dari batch tersebut. Ini harus mengungkapkan spul serat dan batch resin, kapan bahan tersebut dibuat, umur simpan dan riwayat freezernya, bagian mana yang menggunakannya, dan catatan perawatan dan inspeksi yang terkait dengan bagian-bagian tersebut.
 
 </details>
 
 **3. Apa itu kehidupan di luar dan mengapa itu penting?**
 
-<details>
-<summary>Menjawab</summary>
+<details><summary>Menjawab</summary>
 
-Masa pakai adalah waktu yang dapat dihabiskan prepreg di luar freezer sebelum harus digunakan atau dibuang. Gulungan yang terlalu lama diletakkan di bangku tidak akan sesuai spesifikasi. Ketertelusuran harus menunjukkan catatan waktu keluar dan freezer setiap gulungan, tidak hanya tanggal kedatangannya.
+Masa habis adalah waktu yang dapat dihabiskan prepreg di luar freezer sebelum harus digunakan atau dibuang. Gulungan yang disimpan terlalu lama tidak akan memenuhi spesifikasi. Ketertelusuran harus menunjukkan catatan waktu keluar dan freezer setiap gulungan, bukan hanya tanggal kedatangannya.
 
 </details>
 
 **4. Apa perbedaan MTR dan CoC?**
 
-<details>
-<summary>Menjawab</summary>
+<details><summary>Menjawab</summary>
 
-Laporan Uji Material mencantumkan properti yang diukur seperti tingkat serat, kekuatan tarik, dan modulus terhadap metode pengujian yang disebutkan. Sertifikat Kesesuaian menyatakan bahwa material memenuhi spesifikasi. MTR menunjukkan data uji; CoC adalah pernyataan kepatuhan.
+Laporan Pengujian Material berisi daftar properti terukur seperti tingkat serat, kekuatan tarik, dan modulus terhadap metode pengujian yang disebutkan. Sertifikat Kesesuaian menyatakan bahwa material memenuhi spesifikasi. MTR menunjukkan data pengujian; CoC adalah pernyataan kepatuhan.
 
 </details>
 
 **5. Bagaimana cara menjalankan uji ketertelusuran pada pemasok?**
 
-<details>
-<summary>Menjawab</summary>
+<details><summary>Menjawab</summary>
 
-Pilih nomor seri dari komponen yang sudah jadi dan minta pemasok untuk mengambil catatan lengkapnya dalam satu hari. Jawabannya harus menyebutkan lot material, cetakan, proses pengeringan dan hasil inspeksi untuk unit tersebut. Balasan yang lambat atau umum berarti catatan tersebut tidak aktif.
+Pilih nomor seri dari komponen yang sudah jadi dan minta pemasok untuk mengambil catatan lengkapnya dalam satu hari. Jawabannya harus menyebutkan lot material, cetakan, proses pengeringan, dan hasil pemeriksaan untuk unit tersebut. Balasan yang lambat atau umum berarti catatan tersebut tidak aktif.
 
 </details>
 
 **6. Di manakah biasanya ketertelusuran serat karbon terganggu?**
 
-<details>
-<summary>Menjawab</summary>
+<details><summary>Menjawab</summary>
 
-Rusak ketika gulungan dibelah tanpa menyimpan bagian induknya, ketika peralatan potong diberi label ulang, ketika bahan sisa dikembalikan ke penyimpanan tanpa diketahui identitasnya, atau ketika proses pengawetan atau pengecatan dikirim ke toko lain. Setiap pemindahan harus menjaga identitas aslinya.
+Pecah ketika gulungan dibelah tanpa menyimpan bagian induknya, ketika peralatan potong diberi label ulang, ketika bahan sisa dikembalikan ke penyimpanan tanpa diketahui identitasnya, atau ketika proses seperti pengawetan atau pengecatan dikirim ke toko lain. Setiap pemindahan harus mempertahankan identitas aslinya.
 
 </details>
 
 **7. Apakah saya memerlukan kemampuan penelusuran penuh untuk setiap suku cadang mobil berbahan karbon?**
 
-<details>
-<summary>Menjawab</summary>
+<details><summary>Menjawab</summary>
 
-Tidak. Potongan hiasan dekoratif memerlukan kedalaman yang lebih kecil dibandingkan bagian struktural atau pengaman. Program otomotif, kedirgantaraan, dan medis menuntut catatan terdalam. Untuk komponen kosmetik, identitas material, pemeriksaan proses utama, dan penerimaan akhir biasanya sudah cukup. Sesuaikan kedalaman dengan risikonya.
+Tidak. Bagian hiasan dekoratif memerlukan lebih sedikit kedalaman dibandingkan bagian struktural atau keselamatan. Program otomotif, ruang angkasa, dan medis memerlukan catatan terdalam. Untuk bagian kosmetik, identitas material, pemeriksaan proses utama, dan penerimaan akhir biasanya sudah cukup. Cocokkan kedalamannya dengan risikonya.
 
 </details>
 
 **8. Standar apa yang mencakup ketertelusuran material?**
 
-<details>
-<summary>Menjawab</summary>
+<details><summary>Menjawab</summary>
 
-ISO 9001 klausul 8.5.2 mencakup identifikasi dan ketertelusuran dalam produksi. Program otomotif menambahkan IATF 16949, dan pekerjaan dirgantara sering kali menambahkan ekspektasi AS9100D dan NADCAP. Standar tidak terlalu penting dibandingkan apakah pemasok dapat menunjukkan catatan lengkap untuk pihak Anda.
+ISO 9001 klausul 8.5.2 mencakup identifikasi dan ketertelusuran dalam produksi. Program otomotif menambahkan IATF 16949, dan pekerjaan dirgantara sering kali menambahkan ekspektasi AS9100D dan NADCAP. Standar ini tidak terlalu penting dibandingkan apakah pemasok dapat menunjukkan catatan lengkap untuk bagian Anda.
 
 </details>
 
 **9. Dapatkah perusahaan perdagangan memberikan ketertelusuran yang nyata?**
 
-<details>
-<summary>Menjawab</summary>
+<details><summary>Menjawab</summary>
 
-Jarang. Ketertelusuran ada pada tanaman yang memotong, meletakkan, dan mengawetkan bagian tersebut. Seorang pedagang dapat meneruskan sertifikat, namun ia tidak dapat merekonstruksi proses penyembuhan atau mengidentifikasi gulungan mana yang masuk ke dalam laminasi. Beli dari pabrik yang memiliki catatan.
+Jarang sekali. Ketertelusuran ada di pabrik yang memotong, meletakkan, dan mengawetkan bagian tersebut. Seorang pedagang dapat meneruskan sertifikat, namun ia tidak dapat merekonstruksi proses pengawetan atau mengidentifikasi gulungan mana yang masuk ke dalam laminasi. Beli dari pabrik yang memiliki catatan tersebut.
 
 </details>
 
 ## Sumber Daya Terkait
 - [Klasifikasi HS, Bea & Biaya Tersembunyi untuk Suku Cadang Mobil Komposit Serat Karbon](https://pepveri.com/id/resources/sourcing-considerations/incoterms-landed-cost-payment/hs-code-carbon-fiber-auto-parts/) — catatan batch yang mendukung deklarasi.
-- [Ketentuan Pembayaran untuk Pesanan Suku Cadang Mobil Tiongkok: T/T, L/C, Escrow, dan Risiko Perdagangan](https://pepveri.com/id/resources/sourcing-considerations/incoterms-landed-cost-payment/payment-terms-china-auto-parts/) — T/T, L/C, dan escrow untuk pesanan Tiongkok.
-- [Cara Menghitung Landed Cost untuk Suku Cadang Mobil yang Diimpor dari Tiongkok](https://pepveri.com/id/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/) — bea masuk, biaya, dan biaya sebenarnya per unit.
+- [Ketentuan Pembayaran untuk Pesanan Suku Cadang Mobil China: T/T, L/C, Escrow, dan Risiko Perdagangan](https://pepveri.com/id/resources/sourcing-considerations/incoterms-landed-cost-payment/payment-terms-china-auto-parts/) — T/T, L/C, dan escrow untuk pesanan China.
+- [Cara Menghitung Biaya Total Impor untuk Suku Cadang Mobil yang Diimpor dari China](https://pepveri.com/id/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/) — bea masuk, biaya, dan biaya sebenarnya per unit.
 - [Incoterms untuk Impor Suku Cadang Mobil: EXW, FOB, CIF, DAP & DDP](https://pepveri.com/id/resources/sourcing-considerations/incoterms-landed-cost-payment/incoterms-for-auto-parts-import/) — EXW, FOB, CIF, DAP dan DDP untuk impor suku cadang mobil.
-- [Sumber Suku Cadang Mobil EV dari Tiongkok: Kepatuhan, Pengiriman & Perlengkapan](https://pepveri.com/id/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/) — UN38.3, pengiriman dan perlengkapan perangkat lunak untuk suku cadang EV.
+- [Pengadaan Suku Cadang Mobil EV dari China: Kepatuhan, Pengiriman & Kecocokan](https://pepveri.com/id/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/) — UN38.3, pengiriman dan kecocokan perangkat lunak untuk suku cadang EV.
 - [Alur Kerja Pengembangan Produk Suku Cadang Mobil Serat Karbon: Pemindaian 3D, Cetakan, Layup, Cure](https://pepveri.com/id/resources/sourcing-considerations/product-development-customization/carbon-fiber-auto-parts-product-development-workflow/) — bagaimana rekaman curing dan layup terhubung ke suatu bagian.
-- [Perkakas & Pembuatan Cetakan Suku Cadang Mobil di Tiongkok: Risiko, Waktu Pengerjaan & Kepemilikan](https://pepveri.com/id/resources/sourcing-considerations/product-development-customization/auto-parts-tooling-mold-making-china/) — ketertelusuran dari kumpulan serat hingga perkakas.
-- [Pengembangan & Kustomisasi Produk Suku Cadang Mobil dari Tiongkok: Alur Kerja Penuh](https://pepveri.com/id/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/) — alur kerja pengembangan penuh.
+- [Perkakas & Pembuatan Cetakan Suku Cadang Mobil di China: Risiko, Waktu Pengerjaan & Kepemilikan](https://pepveri.com/id/resources/sourcing-considerations/product-development-customization/auto-parts-tooling-mold-making-china/) — ketertelusuran dari kumpulan serat hingga perkakas.
+- [Pengembangan & Kustomisasi Produk Suku Cadang Mobil dari China: Alur Kerja Penuh](https://pepveri.com/id/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/) — alur kerja pengembangan penuh.
 
-- [Cara Menemukan Pabrik Komposit Serat Karbon yang Andal di Tiongkok](https://pepveri.com/id/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/carbon-fiber-composite-factories-china/) — paket dokumen yang dapat diminta dari pemasok.
+- [Cara Menemukan Pabrik Komposit Serat Karbon yang Andal di China](https://pepveri.com/id/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/carbon-fiber-composite-factories-china/) — paket dokumen yang dapat diminta dari pemasok.
 - [Suku Cadang Mobil Serat Karbon: Prepreg, Layup Basah & Karbon Kering](https://pepveri.com/id/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-auto-parts-prepreg-wet-layup-dry-carbon/) — bagaimana proses mengubah suku cadang.
 - [Suku Cadang Mobil Serat Karbon vs Fiberglass](https://pepveri.com/id/resources/auto-parts-sourcing-basics/auto-parts-terms/carbon-fiber-vs-fiberglass-auto-parts-differences/) — identifikasi material sebelum Anda menjiplaknya.
 - [Audit Pabrik Virtual untuk Suku Cadang Mobil](https://pepveri.com/id/resources/sourcing-considerations/supplier-verification-factory-audit/virtual-factory-audit-auto-parts/) — periksa catatan tanpa terbang.
@@ -247,4 +238,4 @@ Jarang. Ketertelusuran ada pada tanaman yang memotong, meletakkan, dan mengawetk
 
 ## Bekerja Sama dengan Mitra Penelusuran
 
-Tumpukan sertifikat mudah dirakit. Rantai langsung dari lot serat ke nomor seri tidak. Pepveri memeriksa catatan lot, menjalankan uji penelusuran nomor seri di lantai, meninjau catatan penyembuhan dan masa pakai, serta mengonfirmasi bahwa setiap langkah di luar menyimpan identitasnya. Jika Anda memerlukan ketertelusuran bahan serat karbon yang diverifikasi sebelum Anda merilis suatu program, hubungi kami dan buktikan rantainya.
+Tumpukan sertifikat mudah dirakit. Rantai langsung dari lot serat ke nomor seri tidak. Pepveri memeriksa catatan lot, menjalankan uji penelusuran nomor seri di lantai, meninjau catatan pengawetan dan masa pakai, serta mengonfirmasi bahwa setiap langkah di luar menyimpan identitasnya. Jika Anda memerlukan ketertelusuran bahan serat karbon yang diverifikasi sebelum Anda merilis suatu program, hubungi kami dan buktikan rantainya.

@@ -1,7 +1,7 @@
 ---
-title: "Pemeringkatan & Pengelolaan Pemasok Suku Cadang Mobil Setelah Audit: Strategi Daftar Vendor yang Disetujui"
-description: "Ubah audit yang telah berlalu menjadi pengendalian yang berkelanjutan. Buat daftar vendor yang disetujui, skor pemasok, tetapkan pemicu KPI, jalankan loop CAPA, dan pertahankan sumber cadangan tetap hangat."
-lead: "Ubah audit yang telah berlalu menjadi pengendalian yang berkelanjutan. Buat daftar vendor yang disetujui, skor pemasok, tetapkan pemicu KPI, jalankan loop CAPA, dan pertahankan sumber cadangan tetap hangat."
+title: "Daftar Vendor Tepercaya: Kelola Pemasok Setelah Audit"
+description: "Ubah hasil audit menjadi kendali berkelanjutan: daftar vendor disetujui, skor pemasok, pemicu KPI, loop CAPA, dan pemasok cadangan."
+lead: "Ubah hasil audit menjadi kendali berkelanjutan: daftar vendor disetujui, skor pemasok, pemicu KPI, loop CAPA, dan pemasok cadangan."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Pertimbangan Sumber"
@@ -48,12 +48,12 @@ Pembeli yang menjalankan AVL yang serius membuat keputusan lebih cepat. Mereka t
 
 Daftar nama yang datar bukanlah AVL. Ini adalah buku alamat. AVL yang sebenarnya menilai setiap pemasok dan memberikan konsekuensi pada penilaian tersebut.
 
-| คลาสสิค | Уручом поноуни | Пшеслий командосов | โพสเตอร์ซ |
+| Grade | Status | Izin pesanan | Tinjauan |
 |---|---|---|---|
-| Dan – Terima kasih | Rendimento estável dan Totalement Qualify | Larangan Volllständiger, itu saja. | Реаудитория-Ярбух |
-| Б-Бедингт | Eingeordnet mit einem Element des besseren ชื่อ | Anda dapat melakukan hal yang sama dengan yang Anda lakukan. | 90 malam |
-| C – Pengiriman | Layanan yang berguna | Satu menit tidak dihitung | Terima kasih |
-| Д-Эntкалкт | bạn có thể làm được điều đó | Kemungkinan besar masalah ini tidak dapat diselesaikan dengan cara apa pun | Bacalah itu nanti |
+| A — Disetujui | Terkualifikasi penuh, performa stabil | Volume penuh, program prioritas | Audit ulang tahunan |
+| B — Bersyarat | Lolos dengan satu item perbaikan yang disebutkan | Pesanan normal, tanpa program baru | evaluasi 90 hari |
+| C — Masa percobaan | Memperbaiki masalah serius | Hanya pesanan kecil, tanpa rilis otomatis | Bulanan sampai ditutup |
+| D — Tidak memenuhi syarat | Gagal atau keluar atas kemauan sendiri | Tidak ada pesanan pembelian baru | Kualifikasi ulang dari langkah pertama |
 
 Tulis cakupannya di setiap baris. Pemasok yang disetujui untuk rotor rem tidak secara otomatis disetujui untuk bantalan rem, dan pabrik yang memenuhi syarat untuk suku cadang purnajual mungkin tidak memenuhi syarat untuk program OE. Catat bagian keluarga, situs, tanggal persetujuan dan orang yang menandatangani.
 
@@ -69,14 +69,14 @@ Seorang pembeli Polandia menyimpan satu spreadsheet dengan empat kolom untuk ini
 
 Kartu skor adalah mesin dari daftar. Ini mengubah opini menjadi angka yang dapat Anda bandingkan antar pemasok dan antar bulan.
 
-| หมวดหมู่ | Ini adalah hal yang sama | เมดิดา | Чционка |
+| Kategori | Berat umum | Ukuran | Sumber |
 |---|---|---|---|
-| Ya | 30% | PPM, Rückfalltaxa, Defizitflucht | Ya ampun. |
-| trega | 25% | Layanan Pelanggan bisnis | Полецения д'ачат, рецепты |
-| ya | 15% | Stabilität der Preise, Zahlungsbedingungen, ลาเกอร์เวอร์วาห์รัง | โคตาโชเอส, ฟาตอส |
-| Вражливосьц | 10% | Cotização-Tempo, Reaktionstempo, Проблема управления | Perusahaan |
-| Кумприменто | 10% | Bạn, คารสนับสนุน, ความปลอดภัย, ความปลอดภัย | Jangan khawatir, jangan khawatir. |
-| คาปาซิต | 10% | Anda tidak bisa melakukan apa pun | Аудитория вместительности, Kronoграмма |
+| Mutu | 30% | PPM, tingkat retur, cacat lolos | Inspeksi barang masuk, klaim |
+| Penyerahan | 25% | Tepat waktu dan lengkap, variasi waktu pengerjaan | Pesanan pembelian, kuitansi |
+| Biaya | 15% | Stabilitas harga, syarat pembayaran, biaya perkakas | Penawaran, faktur |
+| Daya tanggap | 10% | Waktu penawaran, waktu balasan, penanganan masalah | Catatan korespondensi |
+| Kepatuhan | 10% | Status sertifikat, ketertelusuran, temuan audit | Dokumen, audit |
+| Kapasitas | 10% | Utilisasi, cadangan untuk program Anda | Audit kapasitas, jadwal |
 
 Bobot adalah titik awal, bukan hukum. Jika Anda mengimpor suku cadang keselamatan, tingkatkan kualitas dan kepatuhan. Jika Anda menjalankan program musiman, tingkatkan penayangannya. Pertahankan bobot yang sama sepanjang tahun sehingga trennya berarti.
 
@@ -88,9 +88,9 @@ Pengiriman berarti tepat waktu secara penuh. Pemasok yang mengirimkan 90 persen 
 
 ### Biaya, daya tanggap, kepatuhan, dan kapasitas
 
-Biaya lebih dari harga satuan. Sertakan biaya perkakas, syarat pembayaran, dan penyimpangan biaya selama setahun. Pemasok yang menahan harga selama dua belas bulan bisa bernilai lebih dari pemasok yang mengutip dua persen lebih sedikit dan membuka kembali harga setiap kuartal.
+Biaya lebih dari harga satuan. Sertakan biaya perkakas, syarat pembayaran, dan penyimpangan biaya selama setahun. Pemasok yang menahan harga selama dua belas bulan bisa bernilai lebih dari pemasok yang menawarkan dua persen lebih sedikit dan membuka kembali harga setiap kuartal.
 
-Daya tanggap mudah dinilai dan mudah diabaikan. Catat berapa lama waktu yang dibutuhkan untuk mengutip dan seberapa cepat suatu masalah mendapatkan jawaban yang sebenarnya. Pemasok yang membalas dalam satu jam dengan akar masalahnya berbeda dengan pemasok yang membalas dalam seminggu dengan janji.
+Daya tanggap mudah dinilai dan mudah diabaikan. Catat berapa lama waktu yang dibutuhkan untuk menawarkan dan seberapa cepat suatu masalah mendapatkan jawaban yang sebenarnya. Pemasok yang membalas dalam satu jam dengan akar masalahnya berbeda dengan pemasok yang membalas dalam seminggu dengan janji.
 
 Kepatuhan mencakup sertifikat, ketertelusuran, dan penutupan audit. Sertifikat yang sudah kadaluwarsa harus ditampilkan pada kartu skor pada hari sertifikat tersebut habis masa berlakunya, bukan pada audit berikutnya. Kapasitas melacak apakah pemasok masih memiliki ruang untuk volume Anda. [Panduan audit kapasitas kami](https://pepveri.com/id/resources/sourcing-considerations/supplier-verification-factory-audit/factory-capacity-audit-auto-parts/) menjelaskan cara menetapkan baseline.
 
@@ -162,100 +162,91 @@ Seorang pembeli asal Belanda menghapuskan sebuah pabrik setelah dua cacat lolos 
 
 **1. Apa yang dimaksud dengan daftar vendor yang disetujui?**
 
-<details>
-<summary>Menjawab</summary>
+<details><summary>Menjawab</summary>
 
-Ini adalah catatan bertingkat mengenai pemasok tempat Anda memenuhi syarat untuk membeli. Daftar vendor yang disetujui dan baik bukanlah daftar datar. Ini memberi peringkat pada setiap pemasok berdasarkan kinerja dan menetapkan batas pesanan, tanggal peninjauan, dan ketentuan untuk tetap berada dalam daftar. Hal ini mengubah audit satu kali menjadi pengendalian berkelanjutan.
+Ini adalah catatan bertingkat mengenai pemasok yang memenuhi syarat untuk membeli. Daftar vendor yang disetujui dan baik bukanlah daftar datar. Daftar ini memberi peringkat pada setiap pemasok berdasarkan kinerja dan menetapkan batas pesanan, tanggal peninjauan, dan kondisi untuk tetap berada dalam daftar. Ini mengubah audit satu kali menjadi pengendalian berkelanjutan.
 
 </details>
 
 **2. Kapan pemasok harus ditambahkan ke daftar vendor yang disetujui?**
 
-<details>
-<summary>Menjawab</summary>
+<details><summary>Menjawab</summary>
 
-Setelah dokumen, sampel berbayar, batch percobaan dan pemeriksaan kapasitas semuanya lulus. Audit saja tidak cukup. Catat ruang lingkup yang disetujui, karena pemasok yang memenuhi syarat untuk braket mungkin tidak memenuhi syarat untuk suku cadang keselamatan.
+Setelah dokumen, sampel berbayar, batch uji coba, dan pemeriksaan kapasitas semuanya lulus. Audit saja tidak cukup. Catat ruang lingkup persetujuannya, karena pemasok yang memenuhi syarat untuk braket mungkin tidak memenuhi syarat untuk suku cadang keselamatan.
 
 </details>
 
 **3. Apa yang harus diukur oleh kartu skor pemasok suku cadang mobil?**
 
-<details>
-<summary>Menjawab</summary>
+<details><summary>Menjawab</summary>
 
-Kualitas, pengiriman, biaya, daya tanggap, kepatuhan, dan kapasitas. Kualitas biasanya berarti PPM atau tingkat pengembalian; pengiriman berarti tepat waktu penuh. Berikan bobot pada setiap kategori, ambil angka dari catatan nyata, dan beri skor pada jadwal yang sama setiap bulan.
+Kualitas biasanya berarti PPM atau tingkat pengembalian;
 
 </details>
 
 **4. Ambang batas KPI apa yang harus ditetapkan importir?**
 
-<details>
-<summary>Menjawab</summary>
+<details><summary>Menjawab</summary>
 
-Perlakukan angka sebagai panduan, bukan aturan. Banyak pembeli memperhatikan PPM, pengiriman tepat waktu di atas tingkat yang ditetapkan, dan skor gabungan yang memicu peninjauan ketika turun. Tetapkan nomor Anda sendiri dari kategori dan riwayat Anda, dan tuliskan titik pemicunya ke dalam perjanjian pemasok.
+Perlakukan angka sebagai panduan, bukan aturan. Banyak pembeli memperhatikan PPM, pengiriman tepat waktu di atas tingkat yang ditetapkan, dan skor gabungan yang memicu peninjauan ketika turun. Tetapkan angka Anda sendiri dari kategori dan riwayat Anda, dan tuliskan titik pemicunya ke dalam perjanjian pemasok.
 
 </details>
 
 **5. Seberapa sering saya harus meninjau kinerja pemasok?**
 
-<details>
-<summary>Menjawab</summary>
+<details><summary>Menjawab</summary>
 
-Kumpulkan data setiap bulan dan adakan tinjauan formal setiap tiga bulan. Audit ulang setiap tahun, atau lebih cepat setelah terjadi kerusakan serius. Pemasok yang hanya mendengar kabar dari Anda ketika ada kerusakan tidak akan membaik dengan sendirinya.
+Kumpulkan data setiap bulan dan lakukan tinjauan formal setiap tiga bulan. Audit ulang setiap tahun, atau lebih cepat setelah terjadi kerusakan serius. Pemasok yang hanya mendengar kabar dari Anda ketika ada kerusakan tidak akan membaik dengan sendirinya.
 
 </details>
 
 **6. Apa itu laporan CAPA atau 8D?**
 
-<details>
-<summary>Menjawab</summary>
+<details><summary>Menjawab</summary>
 
-Tindakan korektif dan preventif. Setelah terjadi kerusakan, pemasok mendokumentasikan masalahnya, akar permasalahannya, penahanannya, perbaikan permanennya, pemilik dan tanggalnya. Perulangan ditutup hanya ketika Anda memverifikasi bahwa perbaikan berhasil pada batch selanjutnya. Sebuah laporan saja tidak menutupnya.
+Tindakan perbaikan dan pencegahan. Setelah terjadi kerusakan, pemasok mendokumentasikan masalahnya, akar permasalahannya, penahanannya, perbaikan permanennya, pemilik dan tanggalnya. Perulangan ditutup hanya ketika Anda memverifikasi perbaikan berhasil pada batch berikutnya. Laporan saja tidak menutupnya.
 
 </details>
 
 **7. Mengapa saya memerlukan sumber kedua untuk bagian yang sama?**
 
-<details>
-<summary>Menjawab</summary>
+<details><summary>Menjawab</summary>
 
-Setiap pemasok mempunyai kuartal yang buruk. Cadangan bernama melindungi Anda dari pabrik yang dipenuhi pelanggan yang lebih besar, kehilangan operator utama, atau mengalami kegagalan perkakas. Jaga agar cadangan tetap hangat dengan pesanan kecil sehingga garis dan gambar Anda tetap terkini.
+Setiap pemasok mempunyai kuartal yang buruk. Cadangan bernama melindungi Anda dari pabrik yang dipenuhi pelanggan yang lebih besar, kehilangan operator utama, atau mengalami kegagalan perkakas. Jaga cadangan tetap hangat dengan pesanan kecil sehingga lini produk dan gambar Anda tetap terkini.
 
 </details>
 
 **8. Apa yang seharusnya memicu penurunan peringkat pemasok?**
 
-<details>
-<summary>Menjawab</summary>
+<details><summary>Menjawab</summary>
 
-Kesalahan berulang setelah peringatan terdokumentasi, cacat yang sampai ke pelanggan Anda, sertifikat yang tidak berlaku lagi, atau perubahan subkontraktor yang tidak disetujui. Berikan jendela perbaikan yang jelas. Pindahkan pesanan baru ke tingkat yang lebih tinggi selagi pesanan diperbaiki.
+Kesalahan yang berulang setelah peringatan terdokumentasi, cacat yang sampai ke pelanggan Anda, sertifikat yang kedaluwarsa, atau pergantian subkontraktor yang tidak disetujui. Berikan jendela perbaikan yang jelas. Pindahkan pesanan baru ke tingkat yang lebih tinggi sementara pesanan diperbaiki.
 
 </details>
 
 **9. Bagaimana cara menghapus pemasok tanpa mengganggu pasokan?**
 
-<details>
-<summary>Menjawab</summary>
+<details><summary>Menjawab</summary>
 
-Kualifikasi alternatifnya terlebih dahulu, lalu ubah volume secara bertahap, bukan sekaligus. Biarkan pemasok keluar tetap aktif sampai penggantinya melewati batch pertama Anda. Dokumentasikan alasannya. Jalan keluar yang bersih melindungi pasokan dan pengaruh Anda dengan vendor lainnya.
+Pertama-tama tentukan alternatifnya, lalu ubah volume secara bertahap, bukan sekaligus. Biarkan pemasok keluar tetap aktif sampai penggantinya melewati batch pertama Anda. Dokumentasikan alasannya. Jalan keluar yang bersih akan melindungi pasokan dan pengaruh Anda dengan vendor yang tersisa.
 
 </details>
 
 ## Sumber Daya Terkait
-- [Klasifikasi HS, Tugas & Biaya Tersembunyi untuk Suku Cadang Mobil Komposit Serat Karbon](https://pepveri.com/id/resources/sourcing-considerations/incoterms-landed-cost-payment/hs-code-carbon-fiber-auto-parts/) — 6815 versus 8708 dan tumpukan tugas.
+- [Klasifikasi HS, Bea Masuk & Biaya Tersembunyi untuk Suku Cadang Mobil Komposit Serat Karbon](https://pepveri.com/id/resources/sourcing-considerations/incoterms-landed-cost-payment/hs-code-carbon-fiber-auto-parts/) — 6815 versus 8708 dan tumpukan bea masuk.
 - [Ketentuan Pembayaran untuk Pesanan Suku Cadang Mobil China: T/T, L/C, Escrow, dan Risiko Perdagangan](https://pepveri.com/id/resources/sourcing-considerations/incoterms-landed-cost-payment/payment-terms-china-auto-parts/) — catat syarat pembayaran.
-- [Cara Menghitung Landed Cost untuk Suku Cadang Mobil yang Diimpor dari Tiongkok](https://pepveri.com/id/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/) — bea masuk, biaya, dan biaya sebenarnya per unit.
+- [Cara Menghitung Biaya Total Impor untuk Suku Cadang Mobil yang Diimpor dari China](https://pepveri.com/id/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/) — bea masuk, biaya, dan biaya sebenarnya per unit.
 - [Incoterms untuk Impor Suku Cadang Mobil: EXW, FOB, CIF, DAP & DDP](https://pepveri.com/id/resources/sourcing-considerations/incoterms-landed-cost-payment/incoterms-for-auto-parts-import/) — catat persyaratan pengiriman.
-- [Sumber Suku Cadang Mobil EV dari Tiongkok: Kepatuhan, Pengiriman & Perlengkapan](https://pepveri.com/id/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/) — UN38.3, pengiriman dan perlengkapan perangkat lunak untuk suku cadang EV.
-- [Alur Kerja Pengembangan Produk Suku Cadang Mobil Serat Karbon: Pemindaian 3D, Cetakan, Layup, Penyembuhan](https://pepveri.com/id/resources/sourcing-considerations/product-development-customization/carbon-fiber-auto-parts-product-development-workflow/) — dari pemindaian 3D hingga cetakan, layup, dan perawatan.
-- [Perkakas & Pembuatan Cetakan Suku Cadang Mobil di Tiongkok: Risiko, Waktu Pengerjaan & Kepemilikan](https://pepveri.com/id/resources/sourcing-considerations/product-development-customization/auto-parts-tooling-mold-making-china/) — mengontrol catatan perkakas di seluruh pemasok.
-- [Pengembangan & Kustomisasi Produk Suku Cadang Mobil dari Tiongkok: Alur Kerja Penuh](https://pepveri.com/id/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/) — kelola pemasok setelah peluncuran.
+- [Pengadaan Suku Cadang Mobil EV dari China: Kepatuhan, Pengiriman & Kecocokan](https://pepveri.com/id/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/) — UN38.3, pengiriman dan kecocokan perangkat lunak untuk suku cadang EV.
+- [Alur Kerja Pengembangan Produk Suku Cadang Mobil Serat Karbon: Pemindaian 3D, Cetakan, Layup, Pengawetan](https://pepveri.com/id/resources/sourcing-considerations/product-development-customization/carbon-fiber-auto-parts-product-development-workflow/) — dari pemindaian 3D hingga cetakan, layup, dan perawatan.
+- [Perkakas & Pembuatan Cetakan Suku Cadang Mobil di China: Risiko, Waktu Pengerjaan & Kepemilikan](https://pepveri.com/id/resources/sourcing-considerations/product-development-customization/auto-parts-tooling-mold-making-china/) — mengontrol catatan perkakas di seluruh pemasok.
+- [Pengembangan & Kustomisasi Produk Suku Cadang Mobil dari China: Alur Kerja Penuh](https://pepveri.com/id/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/) — kelola pemasok setelah peluncuran.
 - [Kemampuan Penelusuran Bahan Serat Karbon: Dari Lot Serat hingga Bagian Jadi](https://pepveri.com/id/resources/sourcing-considerations/supplier-verification-factory-audit/carbon-fiber-material-traceability/) — menjaga ketertelusuran di AVL.
 
 - [Audit Pabrik Virtual untuk Suku Cadang Mobil](https://pepveri.com/id/resources/sourcing-considerations/supplier-verification-factory-audit/virtual-factory-audit-auto-parts/) — pemeriksaan yang ada sebelum daftar.
 - [Audit Kapasitas Pabrik Suku Cadang Mobil](https://pepveri.com/id/resources/sourcing-considerations/supplier-verification-factory-audit/factory-capacity-audit-auto-parts/) — menetapkan dasar kapasitas untuk kartu skor Anda.
 - [Cara Mengunjungi Pasar & Pabrik Suku Cadang Mobil China](https://pepveri.com/id/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) — mencakup rencana orientasi empat tahap.
-- [Cara Memverifikasi Pemasok Suku Cadang Mobil Tiongkok Sebelum Memesan Dalam Jumlah Besar](https://pepveri.com/id/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) — dokumen memeriksa balik persetujuan.
+- [Cara Memverifikasi Pemasok Suku Cadang Mobil China Sebelum Memesan Dalam Jumlah Besar](https://pepveri.com/id/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) — dokumen memeriksa balik persetujuan.
 - [Pengadaan Suku Cadang Mobil Purnajual: Tingkatan & Kesalahan Kualitas](https://pepveri.com/id/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/) — menyelaraskan tingkatan pemasok dengan tingkatan suku cadang.
 
 ## Bekerja Dengan Mitra Manajemen Pemasok

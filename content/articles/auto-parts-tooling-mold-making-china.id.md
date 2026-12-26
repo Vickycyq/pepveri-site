@@ -1,7 +1,7 @@
 ---
-title: "Perkakas & Pembuatan Cetakan Suku Cadang Mobil di Tiongkok: Risiko, Waktu Proses & Kepemilikan"
-description: "Siapa pemilik cetakan yang Anda bayar di Tiongkok? Waktu tunggu perkakas yang sebenarnya, klausul kepemilikan, jebakan pembayaran, dan cara menghindari situasi penyanderaan perkakas."
-lead: "Siapa pemilik cetakan yang Anda bayar di Tiongkok? Waktu tunggu perkakas yang sebenarnya, klausul kepemilikan, jebakan pembayaran, dan cara menghindari situasi penyanderaan perkakas."
+title: "Pembuatan Cetakan Suku Cadang Mobil di China: Risiko"
+description: "Siapa pemilik cetakan yang Anda bayar? Waktu tunggu sebenarnya, klausul kepemilikan, jebakan pembayaran, dan cara menghindari penyanderaan perkakas."
+lead: "Siapa pemilik cetakan yang Anda bayar? Waktu tunggu sebenarnya, klausul kepemilikan, jebakan pembayaran, dan cara menghindari penyanderaan perkakas."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Pertimbangan Sumber"
@@ -11,8 +11,8 @@ date: "2026-12-11"
 draft: false
 faqs:
   - q: "Siapa pemilik cetakan injeksi buatan China?"
-    a: "Pembeli, tetapi hanya jika perjanjian perkakas ditandatangani oleh perusahaan yang memegang cetakan menyebutkan pembeli sebagai pemilik dan harga perkakas dibayar. Berdasarkan Pasal 783 KUH Perdata Tiongkok, pembuat cetakan yang terutang pembayaran dapat menyimpan cetakan yang sudah jadi kecuali kontrak mengatur hal ini. Letakkan klausul tersebut sebelum setoran pertama."
-  - q: "Berapa lama waktu yang dibutuhkan untuk pengerjaan suku cadang mobil di Tiongkok?"
+    a: "Pembeli, tetapi hanya jika perjanjian perkakas ditandatangani oleh perusahaan yang memegang cetakan menyebutkan pembeli sebagai pemilik dan harga perkakas dibayar. Berdasarkan Pasal 783 KUH Perdata China, pembuat cetakan yang terutang pembayaran dapat menyimpan cetakan yang sudah jadi kecuali kontrak mengatur hal ini. Letakkan klausul tersebut sebelum setoran pertama."
+  - q: "Berapa lama waktu yang dibutuhkan untuk pengerjaan suku cadang mobil di China?"
     a: "Rencanakan 10 hingga 16 minggu dari ujung ke ujung. Yaitu sekitar satu minggu untuk penawaran, satu minggu untuk evaluasi, 6 hingga 10 minggu untuk membuat alat, 1 hingga 2 minggu untuk sampel dan revisi, dan 1 hingga 6 minggu untuk pengiriman. Sampel aluminium T1 dapat tiba dalam 7 hingga 15 hari; cetakan baja rongga tunggal membutuhkan waktu 4 hingga 8 minggu; cetakan otomotif besar 10 hingga 14 minggu. Tambahkan dua minggu jika proyek Anda melewati Tahun Baru Imlek."
   - q: "Apa itu sampel T1 dan apa bedanya dengan T0?"
     a: "T0 adalah uji coba pertama internal pabrik, dijalankan tanpa Anda, sering kali dengan tanda tenggelam dan lampu kilat yang terlihat. T1 adalah pengambilan sampel pertama dalam resin yang ditentukan dan dikirimkan kepada Anda dengan laporan dimensi. T2 adalah proses koreksi jika T1 meleset dari cetakan. Tanda tangani sampel emas hanya setelah dimensi dan fungsi T1 atau T2 lulus."
@@ -32,15 +32,15 @@ faqs:
 
 Seorang pembeli di Eropa membayar $18.000 untuk sebuah cetakan injeksi. Sampelnya lolos. Enam bulan kemudian dia meminta untuk memindahkan alat tersebut ke pabrik kedua. Pabrik pertama menolak. Cetakan itu, kata mereka, adalah milik mereka. Dia tidak punya klausul untuk ditunjukkan. Alat itu ada di bengkel yang tidak dapat dijangkaunya.
 
-Ini adalah risiko nyata dalam pembuatan perkakas dan cetakan suku cadang mobil di Tiongkok. Baja itu asli. Sampelnya nyata. Namun kepemilikan, waktu pengerjaan, dan risiko semuanya tergantung pada kontrak yang Anda tandatangani sebelum ada orang yang memotong baja. Panduan ini menjelaskan angka, klausa, dan jebakan. Ini memberi Anda pertanyaan untuk ditanyakan sebelum Anda mentransfer deposit.
+Ini adalah risiko nyata dalam pembuatan perkakas dan cetakan suku cadang mobil di China. Baja itu asli. Sampelnya nyata. Namun kepemilikan, waktu pengerjaan, dan risiko semuanya tergantung pada kontrak yang Anda tandatangani sebelum ada orang yang memotong baja. Panduan ini menjelaskan angka, klausa, dan jebakan. Ini memberi Anda pertanyaan untuk ditanyakan sebelum Anda mentransfer deposit.
 
-## Kepemilikan Cetakan di Tiongkok Dimulai Dengan Kontrak, Bukan Faktur
+## Kepemilikan Cetakan di China Dimulai Dengan Kontrak, Bukan Faktur
 
-Kebanyakan pembeli beranggapan bahwa membayar sebuah cetakan berarti itu menjadi milik mereka. Di Tiongkok, asumsi tersebut bisa saja gagal. Itulah pelajaran pertama dalam pembuatan perkakas dan cetakan suku cadang mobil di Tiongkok: faktur membuktikan bahwa Anda membayar, bukan milik Anda. Kepemilikan menciptakan praduga kepemilikan yang kuat. Jika alat tersebut berada di bengkel pemasok dan kontraknya tidak berlaku, pabrik dapat memperlakukannya sebagai asetnya sendiri.
+Kebanyakan pembeli beranggapan bahwa membayar sebuah cetakan berarti itu menjadi milik mereka. Di China, asumsi tersebut bisa saja gagal. Itulah pelajaran pertama dalam pembuatan perkakas dan cetakan suku cadang mobil di China: faktur membuktikan bahwa Anda membayar, bukan milik Anda. Kepemilikan menciptakan praduga kepemilikan yang kuat. Jika alat tersebut berada di bengkel pemasok dan kontraknya tidak berlaku, pabrik dapat memperlakukannya sebagai asetnya sendiri.
 
 ### Mengapa membayar baja tidak menjadikannya milik Anda
 
-Hukum Tiongkok mempertajam hal ini. Pasal 783 KUH Perdata memberikan hak gadai kepada pembuat cetakan atas pekerjaan yang telah selesai bilamana pembayarannya terhutang. Sederhananya, jika Anda membayar lebih rendah atau menyengketakan faktur, pabrik dapat menyimpan cetakannya kecuali perjanjian Anda mengatur hal itu. Hak ada secara default. Anda harus menghapusnya secara tertulis.
+Hukum China mempertajam hal ini. Pasal 783 KUH Perdata memberikan hak gadai kepada pembuat cetakan atas pekerjaan yang telah selesai bilamana pembayarannya terhutang. Sederhananya, jika Anda membayar lebih rendah atau menyengketakan faktur, pabrik dapat menyimpan cetakannya kecuali perjanjian Anda mengatur hal itu. Hak ada secara default. Anda harus menghapusnya secara tertulis.
 
 Seorang importir Jerman mengetahui hal ini dengan susah payah. Dia memesan cetakan bemper seharga $12.000 dan membayar setengahnya di muka. Ketika harga per satuan naik 18% saat negosiasi ulang, dia menolak kenaikan tersebut. Pabrik menolak melepaskan alat tersebut. Lini produknya terhenti selama empat bulan. Dia tidak memiliki klausul untuk ditegakkan.
 
@@ -64,31 +64,31 @@ Jangan pernah mentransfer seluruh biaya perkakas pada tanda tangan. Membayar 100
 
 Standar pasar adalah rilis bertahap yang dikaitkan dengan bukti fisik.
 
-| โครงสร้าง | ya | Апаланкаменто-дю-Компрадор | bisnis |
+| Struktur | Saat Anda membayar | Daya tawar pembeli | Di mana cocoknya |
 |---|---|---|---|
-| Minggu 30/50/20 | Депо/мострас Т1/мостра-дорада-маис пилото | Альтернативный вариант | Ferramentas Personalnalisés, Meistens dan 2Fällen |
-| tidak 40/30/30 | Pedido / Тест T1 / Endgültige Genehmigung | เครดนี | Gewöhnliche Kaufleute aus der Vergangenheit. |
-| 100% baik | เนลเปย์ | ฮิงกุโน | Layanan Pelanggan |
+| tahapan 50/30/20 | Uang muka / sampel T1 / golden sample plus produksi percobaan | Tinggi | Perkakas khusus, sebagian besar kasus |
+| tahapan 40/30/30 | Pesanan / sampel T1 / persetujuan akhir | Sedang | Pembeli berulang dengan riwayat |
+| 100% di muka | Pada pesanan pembelian | Tidak ada | Hindari untuk pekerjaan khusus |
 
 Ikat setiap tahapan pada sebuah dokumen, bukan janji. Minta laporan mesin pengukur koordinat di T1. Mintalah laporan penerimaan yang ditandatangani pada pembayaran akhir. Pemasok yang menyambut baik hal ini sudah terbiasa dengan pembeli yang serius.
 
-### Perangkap "jamur bebas" yang diamortisasi
+### Perangkap "tanpa cetakan" yang diamortisasi
 
 Penawaran yang diamortisasi terlihat murah hati. Sebuah pabrik mengatakan akan membuat cetakan senilai $15.000 secara gratis dan mengganti biaya 50.000 bagian pertama. Baca cetakan kecilnya. Ada dua hal yang salah.
 
 Pertama, pabrik biasanya mempunyai kepemilikan sah. Anda tidak dapat memindahkan alat jika harga satuan tetap tinggi setelah 50.000 potong. Seorang pembeli Polandia mengetahui hal ini setelah harga satuannya bertahan pada $4,10 untuk 70.000 suku cadang. Cetakan itu "gratis", jadi dia tidak punya alat untuk dipindahkan.
 
-Kedua, cetakan bebas sering kali menggunakan baja lunak yang murah. Alat "gratis" milik seorang pembeli mati dengan 20.000 tembakan. Alat yang diperkeras dengan harga yang kira-kira sama akan menghasilkan setengah juta. Lihat [panduan nilai agen sumber kami](https://pepveri.com/id/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) untuk mengetahui bagaimana agen menentukan harga trade-off ini.
+Kedua, cetakan bebas sering kali menggunakan baja lunak yang murah. Alat "gratis" milik seorang pembeli mati dengan 20.000 tembakan. Alat yang diperkeras dengan harga yang kira-kira sama akan menghasilkan setengah juta. Lihat [panduan nilai agen pengadaan kami](https://pepveri.com/id/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) untuk mengetahui bagaimana agen menentukan harga trade-off ini.
 
-## Waktu Proses Perkakas di Tiongkok, Dibagi Berdasarkan Tahapannya
+## Waktu Proses Perkakas di China, Dibagi Berdasarkan Tahapannya
 
-Pembeli sering kali menentukan harga baja dan melupakan segala sesuatu di sekitarnya. Dalam perkakas suku cadang mobil dan pembuatan cetakan di Tiongkok, pembuatan cetakan hanyalah satu bagian dari kalender.
+Pembeli sering kali menentukan harga baja dan melupakan segala sesuatu di sekitarnya. Dalam perkakas suku cadang mobil dan pembuatan cetakan di China, pembuatan cetakan hanyalah satu bagian dari kalender.
 
 ### Seperti apa sebenarnya kalender itu
 
 Rencanakan 10 hingga 16 minggu dari ujung ke ujung.
 
-- Minggu 1: kumpulkan kutipan dan jawab pertanyaan teknis.
+- Minggu 1: kumpulkan penawaran dan jawab pertanyaan teknis.
 - Minggu 2: mengevaluasi, bernegosiasi dan melakukan pemesanan peralatan.
 - Minggu 3 hingga 10: membuat alat, dengan DFM dan pembelian baja di muka.
 - Minggu 9 hingga 12: Sampel dan revisi T1.
@@ -97,14 +97,14 @@ Rencanakan 10 hingga 16 minggu dari ujung ke ujung.
 
 Jenis alat mengubah angka secara tajam.
 
-| Ini adalah contohnya | Эспозиционе Т1 | Layanan Bisnis | Ini |
+| Jenis alat | Sampel T1 | Siklus perkakas penuh | Penggunaan umum |
 |---|---|---|---|
-| bisnis | 7 hingga 15 malam | nomor 3 dan 5 nomor | Manajemen Keuangan bisnis |
-| Layanan Pelanggan | tahap 4 tahap 8 tahap 8 tahap | Tidak 6-8 | 10.000-ถึง 100.000-ig |
-| Vielfältig lub vertraut | tahap 5 dan tahap 9 | tidak 8-10 | sekitar 100 000 ng |
-| Вельки самоход Мул | tidak 10, tidak 14 | tidak 10, tidak 14 | baiklah, ทาเบิลรอส |
-| Трокель Прогрессиво Семпличи | tahap 4 dan tahap 6 | tahap 4 dan tahap 6 | Wsparcie, Selandia Baru |
-| Anda bisa melakukannya | Dall'8 dan 12 phần | Dall'8 dan 12 phần | Paineis de carroceria |
+| Aluminium prototipe | 7–15 hari | 3–5 minggu | Pemeriksaan kecocokan, volume kecil |
+| Baja satu rongga | 4–8 minggu | 6–8 minggu | 10 ribu–100 ribu suku cadang |
+| Multi-rongga atau satu keluarga | 5–9 minggu | 8–10 minggu | 100 ribu+ suku cadang |
+| Cetakan otomotif besar | 10–14 minggu | 10–14 minggu | Bumper, dasbor |
+| Dies progresif sederhana | 4–6 minggu | 4–6 minggu | Braket, klip |
+| Dies transfer | 8–12 minggu | 8–12 minggu | Panel bodi |
 
 Ada tiga hal yang meregangkan jadwal. Permukaan Kelas A memerlukan penyelesaian tangan berulang kali. Baja yang dikeraskan dipotong perlahan dan memerlukan perlakuan panas. Dan kecepatan persetujuan Anda sendiri juga penting: satu minggu yang hilang dalam menunggu persetujuan sampel adalah satu minggu dimana pabrik tidak dapat kembali.
 
@@ -135,25 +135,25 @@ Jika suku cadang Anda harus sesuai dengan referensi asli, [Panduan nomor suku ca
 
 Kelas baja adalah tempat harga rendah biasanya menyembunyikan penghematannya. Cocokkan baja dengan volume dan resin Anda.
 
-| Terima kasih | Дурецца | ซุปตาร์ | гмина Ужиткова | Anda tidak dapat melakukan hal ini |
+| Grade baja | Kekerasan | Perkiraan umur pakai | Penggunaan umum | Dampak pada waktu pengerjaan |
 |---|---|---|---|---|
-| Nomor telepon P20/718 | 28-32 malam | 100 000 - 300 000 ชิปเมนท์ | Lagi pula, itu adalah-เด-ไบชุ-ทอม. | คำอธิบาย |
-| 718H/НАК80 | 30-40 menit | 300 000-től 500 000 đô la | Peças Kosmetik oleh Alto Brilho | ООН плюс великий |
-| H13/8407 | 46-52 menit | 500 000–1 dolar+ ดอลลาร์ | Ada yang lain, dan ada yang lain. | +15-20% |
-| S136 Bahasa Indonesia | 48-52 menit | 500 000–1 dolar+ ดอลลาร์ | Chắc chắn rồi, bạn ơi. | +15-20% |
-| S50C | sekitar 25 HRC | Sekitar 20.000 przykładów | Bezpłatne znaczki การส่งเสริม «bezpłatne» | Anda tidak dapat melakukannya |
+| P20 / 718 pra-pengerasan | 28–32 HRC | 100 ribu–300 ribu suntikan | Rumah komponen, suku cadang bervolume kecil | Dasar |
+| 718H / NAK80 | 30–40 HRC | 300 ribu–500 ribu suntikan | Suku cadang kosmetik kilap tinggi | Sedikit lebih lama |
+| H13 / 8407 | 46–52 HRC | 500 ribu–1 juta+ suntikan | Dies produksi, nilon berpengisi | +15–20% |
+| S136 stainless | 48–52 HRC | 500 ribu–1 juta+ suntikan | Resin korosif, medis | +15–20% |
+| S50C lunak | Di bawah 25 HRC | Sekitar 20 ribu suntikan | Cetakan promosi "gratis" | Cepat, umur pendek |
 
 ### Bagaimana pemasok menurunkan kualitas baja tanpa berbohong
 
-Kutipan dapat menyebutkan suatu nilai dan tetap memberikan sesuatu yang lebih lembut. Mintalah sertifikat pabrik untuk blok sebenarnya. Mintalah pembacaan kekerasan pada sisipan yang sudah jadi. Urutkan target kehidupan dalam jumlah tembakan, bukan tahun.
+Penawaran dapat menyebutkan suatu nilai dan tetap memberikan sesuatu yang lebih lembut. Mintalah sertifikat pabrik untuk blok sebenarnya. Mintalah pembacaan kekerasan pada sisipan yang sudah jadi. Urutkan target kehidupan dalam jumlah tembakan, bukan tahun.
 
-Seorang pembeli di Dubai menentukan H13 untuk rumah berisi kaca. Alat tersebut dikutip dengan benar tetapi berfungsi dengan baik pada 30.000 tembakan. Uji kekerasan menunjukkan 34 HRC, bukan 48 yang dia bayarkan. Pemasok mengganti sisipan, tetapi hanya setelah klausul kontrak memaksanya.
+Seorang pembeli di Dubai menentukan H13 untuk rumah berisi kaca. Alat tersebut ditawarkan dengan benar tetapi berfungsi dengan baik pada 30.000 tembakan. Uji kekerasan menunjukkan 34 HRC, bukan 48 yang dia bayarkan. Pemasok mengganti sisipan, tetapi hanya setelah klausul kontrak memaksanya.
 
 Proses sama pentingnya dengan nilai. Pembuat cetakan dengan CNC dan EDM internal mengontrol jadwal. Orang yang mengirimkan latihan menambahkan antrian yang tidak dapat Anda lihat. [Panduan sumber CNC kami](https://pepveri.com/id/resources/auto-parts-sourcing-basics/auto-parts-terms/cnc-machined-auto-parts-sourcing-china/) menunjukkan seperti apa kemampuan internal.
 
 ## Tujuh Klausul yang Dibutuhkan Setiap Perjanjian Perkakas
 
-Janji lisan tidak akan membantu Anda dalam perselisihan. Di bidang perkakas suku cadang mobil dan pembuatan cetakan di Tiongkok, perjanjiannya tidak perlu panjang. Dokumen tersebut harus spesifik dan ditandatangani oleh perusahaan yang benar-benar memegang alat tersebut.
+Janji lisan tidak akan membantu Anda dalam perselisihan. Di bidang perkakas suku cadang mobil dan pembuatan cetakan di China, perjanjiannya tidak perlu panjang. Dokumen tersebut harus spesifik dan ditandatangani oleh perusahaan yang benar-benar memegang alat tersebut.
 
 - **Kepemilikan mutlak.** Nyatakan bahwa semua perkakas, inti, rongga, slide, hot runner, elektroda, dan file CAD yang dibayar adalah milik pembeli sejak pembayaran pertama.
 - **Penandaan fisik.** Memerlukan ukiran laser atau pelat terpaku dengan nama perusahaan Anda dan ID alat unik. Fotolah saat serah terima.
@@ -169,7 +169,7 @@ Kepemilikan saja tidak menghilangkan dampak buruk dari bangunan tersebut. Klausu
 
 Jika pabrik menolak untuk menandatangani salah satu dari ketujuh hal tersebut, perlakukan penolakan tersebut sebagai data. Ini memberitahu Anda bagaimana hubungan itu akan berakhir.
 
-## Memindahkan Jamur Keluar dari Tiongkok
+## Memindahkan Cetakan Keluar dari China
 
 Anda dapat memindahkan cetakan ke pabrik baru, dan banyak pembeli yang melakukannya. Rencanakan sisi bea cukai sebelum Anda memesan operator.
 
@@ -192,7 +192,7 @@ Memiliki cetakan tidak selalu merupakan hasil yang tepat. Jujurlah tentang batas
 
 - Alat yang tetap berada di satu pemasok akan digunakan dengan lembut. Alat yang ingin Anda pindahkan mungkin memerlukan bentuk yang lebih kokoh.
 - Pabrik menyimpan cetakan Anda secara gratis hanya saat Anda terus memesan. Periode idle yang lama menimbulkan gesekan.
-- Jamur di luar negeri sulit diperbaiki dengan cepat. Alat lokal memberi Anda teknisi satu jam perjalanan.
+- Cetakan di luar negeri sulit diperbaiki dengan cepat. Alat lokal memberi Anda teknisi satu jam perjalanan.
 - Transfer membutuhkan uang dan waktu. Pada program bervolume rendah, penghematan mungkin tidak dapat menutupi perpindahan tersebut.
 
 Jika masalah Anda yang sebenarnya adalah pemasok yang tidak dapat Anda percayai, memindahkan cetakan akan mengatasi gejalanya. [Panduan risiko sumber kami](https://pepveri.com/id/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/) mencakup serangkaian masalah yang lebih luas, dan [verifikasi di lokasi](https://pepveri.com/id/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) dapat menunjukkan kepada Anda di mana sebenarnya alat tersebut berada. Untuk pilihan regional, [panduan cetakan Ningbo dan Yuyao](https://pepveri.com/id/resources/auto-parts-sourcing-basics/industrial-clusters-markets/ningbo-yuyao-mold-sourcing/) memetakan distrik tersebut.
@@ -224,84 +224,75 @@ Jalankan daftar ini secara berurutan. Setiap langkah menghilangkan risiko terten
 - Foto alat tersebut dan catat kondisinya.
 - Berikan sampel yang disetujui dan pengaturan proses kepada pabrik baru.
 
-Lakukan pekerjaan perkakas suku cadang mobil dan pembuatan cetakan di Tiongkok sebelum pemesanan, bukan setelah perselisihan. Cetakan adalah barang modal. Perlakukan dokumen dengan hati-hati seperti baja.
+Lakukan pekerjaan perkakas suku cadang mobil dan pembuatan cetakan di China sebelum pemesanan, bukan setelah perselisihan. Cetakan adalah barang modal. Perlakukan dokumen dengan hati-hati seperti baja.
 
 ## Pertanyaan yang Sering Diajukan
 
-<details>
-<summary><strong>1. Siapa pemilik cetakan injeksi buatan China?</strong></summary>
+<details><summary><strong>1. Siapa pemilik cetakan injeksi buatan China?</strong></summary>
 
-Pembeli, tetapi hanya jika perjanjian perkakas ditandatangani oleh perusahaan yang memegang cetakan tersebut, menyebutkan pembeli sebagai pemilik dan harga perkakas telah dibayar. Berdasarkan Pasal 783 KUH Perdata Tiongkok, pembuat cetakan yang memiliki hutang dapat menyimpan cetakan yang sudah jadi kecuali jika kontrak mengatur hal ini. Letakkan klausul tersebut sebelum setoran pertama.
-
-</details>
-
-<details>
-<summary><strong>2. Berapa lama waktu yang dibutuhkan untuk pengerjaan suku cadang mobil di Tiongkok?</strong></summary>
-
-Rencanakan 10 hingga 16 minggu dari ujung ke ujung. Yaitu sekitar satu minggu untuk penawaran harga, satu minggu untuk evaluasi, 6 hingga 10 minggu untuk membuat alat, 1 hingga 2 minggu untuk sampel dan revisi, dan 1 hingga 6 minggu untuk pengiriman. Sampel aluminium T1 dapat tiba dalam 7 hingga 15 hari; cetakan baja rongga tunggal membutuhkan waktu 4 hingga 8 minggu; cetakan otomotif besar 10 hingga 14 minggu. Tambahkan dua minggu jika proyek Anda melewati Tahun Baru Imlek.
+Pembeli, tetapi hanya jika perjanjian perkakas ditandatangani oleh perusahaan yang memegang cetakan menyebutkan pembeli sebagai pemilik dan harga perkakas dibayar. Berdasarkan Pasal 783 KUH Perdata China, pembuat cetakan yang terutang pembayaran dapat menyimpan cetakan yang sudah jadi kecuali kontrak mengatur hal ini. Letakkan klausul tersebut sebelum setoran pertama.
 
 </details>
 
-<details>
-<summary><strong>3. Apa yang dimaksud dengan sampel T1 dan apa bedanya dengan T0?</strong></summary>
+<details><summary><strong>2. Berapa lama waktu yang dibutuhkan untuk pengerjaan suku cadang mobil di China?</strong></summary>
 
-T0 adalah uji coba internal pabrik yang pertama, dijalankan tanpa Anda, sering kali dengan tanda tenggelam dan lampu kilat yang terlihat. T1 adalah sampel pertama yang diambil dari resin yang ditentukan dan dikirimkan kepada Anda dengan laporan dimensi. T2 adalah proses koreksi jika T1 salah mencetak. Tanda tangani sampel emas hanya setelah dimensi dan fungsi T1 atau T2 berlalu.
-
-</details>
-
-<details>
-<summary><strong>4. Apa yang dimaksud dengan penyanderaan perkakas dan bagaimana cara menghindarinya?</strong></summary>
-
-Ini terjadi ketika pemasok menolak melepaskan cetakan Anda karena perselisihan harga atau kualitas. Cegah hal ini dengan klausul kepemilikan yang eksplisit, label aset fisik dengan nama perusahaan Anda, hak penghapusan tanpa syarat dalam beberapa hari tertentu, dan klausul jaminan yang menyatakan pabrik memegang alat tersebut hanya untuk pesanan Anda.
+Rencanakan 10 hingga 16 minggu dari ujung ke ujung. Yaitu sekitar satu minggu untuk penawaran, satu minggu untuk evaluasi, 6 hingga 10 minggu untuk membuat alat, 1 hingga 2 minggu untuk sampel dan revisi, dan 1 hingga 6 minggu untuk pengiriman. Sampel aluminium T1 dapat tiba dalam 7 hingga 15 hari; cetakan baja rongga tunggal membutuhkan waktu 4 hingga 8 minggu; cetakan otomotif besar 10 hingga 14 minggu. Tambahkan dua minggu jika proyek Anda melewati Tahun Baru Imlek.
 
 </details>
 
-<details>
-<summary><strong>5. Haruskah saya membayar 100% di muka untuk perkakas?</strong></summary>
+<details><summary><strong>3. Apa itu sampel T1 dan apa bedanya dengan T0?</strong></summary>
 
-Tidak. Membayar penuh akan menghilangkan leverage Anda selama pengambilan sampel. Struktur yang umum adalah deposit 50% pada pesanan perkakas, 30% pada sampel T1 yang disetujui, dan 20% setelah sampel emas dan uji coba. Ikat setiap pembayaran dengan dokumen objektif seperti laporan CMM, bukan janji lisan.
-
-</details>
-
-<details>
-<summary><strong>6. Apakah perkakas gratis itu bagus?</strong></summary>
-
-Kadang-kadang, tapi bacalah cetakan kecilnya. Dalam skema diamortisasi, pabrik biasanya mempertahankan kepemilikan sah dan membagi biaya cetakan pada volume tertentu seperti 50.000 buah. Jika harga per potong tetap tinggi setelah volume tersebut, atau Anda ingin memindahkan cetakannya, Anda memiliki sedikit pengaruh. Cetakan bebas juga sering kali dibuat dari baja lunak dengan umur yang jauh lebih pendek.
+T0 adalah uji coba pertama internal pabrik, dijalankan tanpa Anda, sering kali dengan tanda tenggelam dan lampu kilat yang terlihat. T1 adalah pengambilan sampel pertama dalam resin yang ditentukan dan dikirimkan kepada Anda dengan laporan dimensi. T2 adalah proses koreksi jika T1 meleset dari cetakan. Tanda tangani sampel emas hanya setelah dimensi dan fungsi T1 atau T2 lulus.
 
 </details>
 
-<details>
-<summary><strong>7. Kelas baja apa yang sebaiknya digunakan pada cetakan suku cadang mobil saya?</strong></summary>
+<details><summary><strong>4. Apa itu penyanderaan perkakas dan bagaimana cara menghindarinya?</strong></summary>
 
-Cocokkan baja dengan volume dan resin. P20 atau 718 cocok untuk sekitar 100.000 hingga 300.000 tembakan; 718H atau NAK80 cocok untuk 300.000 hingga 500.000; S136 atau H13 yang dikeraskan cocok untuk 500.000 hingga 1.000.000 atau lebih. Mintalah sertifikat pabrik dan pembacaan kekerasan, karena nilai yang tertera pada penawaran bukan merupakan bukti adanya baja di dalam blok.
-
-</details>
-
-<details>
-<summary><strong>8. Bisakah saya mengirimkan cetakan saya ke pabrik lain?</strong></summary>
-
-Ya. Cetakan dinyatakan berdasarkan HS 8480.71 dan peti kayu solid memerlukan perawatan ISPM 15. Kirimkan file desain, sertifikat baja, dokumen hot-runner, tata letak pendinginan, suku cadang, laporan dimensi akhir, dan sampel yang disetujui dengan alat tersebut. Cetakan baru Anda akan menjalankan uji coba pertamanya terhadap referensi tersebut.
+Hal ini terjadi ketika pemasok menolak melepaskan cetakan Anda saat terjadi perselisihan harga atau kualitas. Cegah dengan klausul kepemilikan yang jelas, label aset fisik dengan nama perusahaan Anda, hak penghapusan tanpa syarat dalam beberapa hari tertentu, dan klausul jaminan yang menyatakan bahwa pabrik memegang alat tersebut hanya untuk pesanan Anda.
 
 </details>
 
-<details>
-<summary><strong>9. Apa yang harus saya periksa sebelum pembayaran perkakas pertama?</strong></summary>
+<details><summary><strong>5. Haruskah saya membayar 100% di muka untuk perkakas?</strong></summary>
 
-Perjanjian perkakas yang ditandatangani dari perusahaan yang benar-benar memegang cetakan, izin usahanya, kadar baja dan jumlah rongga yang tertulis dalam pesanan, DFM yang disetujui dan simulasi pengisian, serta papan nama dan rencana nomor aset yang jelas. Jika pemasok menolak hal-hal tersebut, perlakukan itu sebagai tanda bahaya.
+Tidak. Membayar penuh akan menghilangkan pengaruh Anda selama pengambilan sampel. Struktur umumnya adalah deposit 50% pada pesanan perkakas, 30% pada sampel T1 yang disetujui, dan 20% setelah sampel emas dan uji coba. Ikat setiap pembayaran dengan dokumen objektif seperti laporan CMM, bukan janji lisan.
+
+</details>
+
+<details><summary><strong>6. Apakah perkakas gratis itu bagus?</strong></summary>
+
+Kadang-kadang, tapi bacalah rinciannya. Dalam skema diamortisasi, pabrik biasanya mempertahankan kepemilikan sah dan membagi biaya cetakan pada volume tertentu seperti 50.000 lembar. Jika harga satuan tetap tinggi setelah volume tersebut, atau Anda ingin memindahkan cetakan, Anda memiliki sedikit pengaruh. Cetakan bebas juga sering kali dibuat dari baja lunak dengan umur yang jauh lebih pendek.
+
+</details>
+
+<details><summary><strong>7. Tingkat baja apa yang harus digunakan pada cetakan suku cadang mobil saya?</strong></summary>
+
+Sesuaikan baja dengan volume dan resin. P20 atau 718 cocok untuk sekitar 100.000 hingga 300.000 tembakan; 718H atau NAK80 cocok untuk 300.000 hingga 500.000; S136 atau H13 yang diperkeras cocok untuk 500.000 hingga 1.000.000 atau lebih. Mintalah sertifikat pabrik dan pembacaan kekerasan, karena nilai pada penawaran adalah bukan bukti baja di blok itu.
+
+</details>
+
+<details><summary><strong>8. Bisakah saya mengirimkan cetakan saya ke pabrik lain?</strong></summary>
+
+Ya. Cetakan dinyatakan berdasarkan HS 8480.71 dan peti kayu solid memerlukan perawatan ISPM 15. Kirimkan file desain, sertifikat baja, dokumen hot-runner, tata letak pendingin, suku cadang, laporan dimensi akhir, dan sampel yang disetujui dengan alat tersebut. Cetakan baru Anda akan menjalankan uji coba pertamanya sendiri terhadap referensi tersebut.
+
+</details>
+
+<details><summary><strong>9. Apa yang harus saya periksa sebelum pembayaran perkakas pertama?</strong></summary>
+
+Perjanjian perkakas yang ditandatangani dari perusahaan yang benar-benar memegang cetakan, izin usahanya, kadar baja dan jumlah rongga yang tertulis dalam pesanan, DFM yang disetujui dan simulasi pengisian, serta papan nama dan rencana nomor aset yang jelas. Jika pemasok menolak semua ini, perlakukan itu sebagai tanda bahaya.
 
 </details>
 
 ## Sumber Daya Terkait
-- [Klasifikasi HS, Tugas & Biaya Tersembunyi untuk Suku Cadang Mobil Komposit Serat Karbon](https://pepveri.com/id/resources/sourcing-considerations/incoterms-landed-cost-payment/hs-code-carbon-fiber-auto-parts/) — 6815 versus 8708 dan tumpukan tugas.
-- [Ketentuan Pembayaran untuk Pesanan Suku Cadang Mobil Tiongkok: T/T, L/C, Escrow, dan Risiko Perdagangan](https://pepveri.com/id/resources/sourcing-considerations/incoterms-landed-cost-payment/payment-terms-china-auto-parts/) — pembayaran bertahap untuk perkakas.
-- [Cara Menghitung Landed Cost untuk Suku Cadang Mobil yang Diimpor dari Tiongkok](https://pepveri.com/id/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/) — bea masuk, biaya, dan biaya sebenarnya per unit.
+- [Klasifikasi HS, Bea Masuk & Biaya Tersembunyi untuk Suku Cadang Mobil Komposit Serat Karbon](https://pepveri.com/id/resources/sourcing-considerations/incoterms-landed-cost-payment/hs-code-carbon-fiber-auto-parts/) — 6815 versus 8708 dan tumpukan bea masuk.
+- [Ketentuan Pembayaran untuk Pesanan Suku Cadang Mobil China: T/T, L/C, Escrow, dan Risiko Perdagangan](https://pepveri.com/id/resources/sourcing-considerations/incoterms-landed-cost-payment/payment-terms-china-auto-parts/) — pembayaran bertahap untuk perkakas.
+- [Cara Menghitung Biaya Total Impor untuk Suku Cadang Mobil yang Diimpor dari China](https://pepveri.com/id/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/) — bea masuk, biaya, dan biaya sebenarnya per unit.
 - [Incoterms untuk Impor Suku Cadang Mobil: EXW, FOB, CIF, DAP & DDP](https://pepveri.com/id/resources/sourcing-considerations/incoterms-landed-cost-payment/incoterms-for-auto-parts-import/) — EXW, FOB, CIF, DAP dan DDP untuk impor suku cadang mobil.
-- [Pengadaan Suku Cadang Mobil EV dari Tiongkok: Kepatuhan, Pengiriman & Perlengkapan](https://pepveri.com/id/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/) — aturan perkakas yang masih berlaku untuk suku cadang EV.
-- [Alur Kerja Pengembangan Produk Suku Cadang Mobil Serat Karbon: Pemindaian 3D, Cetakan, Layup, Penyembuhan](https://pepveri.com/id/resources/sourcing-considerations/product-development-customization/carbon-fiber-auto-parts-product-development-workflow/) — cetakan kerja dan kepemilikan cetakan produksi.
+- [Pengadaan Suku Cadang Mobil EV dari China: Kepatuhan, Pengiriman & Kecocokan](https://pepveri.com/id/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/) — aturan perkakas yang masih berlaku untuk suku cadang EV.
+- [Alur Kerja Pengembangan Produk Suku Cadang Mobil Serat Karbon: Pemindaian 3D, Cetakan, Layup, Pengawetan](https://pepveri.com/id/resources/sourcing-considerations/product-development-customization/carbon-fiber-auto-parts-product-development-workflow/) — cetakan kerja dan kepemilikan cetakan produksi.
 
 - [Pengembangan & Kustomisasi Produk Suku Cadang Mobil: Alur Kerja Penuh](https://pepveri.com/id/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/) — di mana perkakas berada di tujuh gerbang.
 - [Pengadaan Cetakan Ningbo & Yuyao: Perjalanan 3 Hari](https://pepveri.com/id/resources/auto-parts-sourcing-basics/industrial-clusters-markets/ningbo-yuyao-mold-sourcing/) — distrik mana yang membuat cetakan mana.
-- [Suku Cadang Mobil Mesin CNC: Sumber dari Tiongkok](https://pepveri.com/id/resources/auto-parts-sourcing-basics/auto-parts-terms/cnc-machined-auto-parts-sourcing-china/) — kemampuan internal dan pemeriksaan FAI.
+- [Suku Cadang Mobil Mesin CNC: Sumber dari China](https://pepveri.com/id/resources/auto-parts-sourcing-basics/auto-parts-terms/cnc-machined-auto-parts-sourcing-china/) — kemampuan internal dan pemeriksaan FAI.
 - [Verifikasi Pemasok Suku Cadang Mobil Sebelum Pesanan Massal](https://pepveri.com/id/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) — pemeriksaan sebelum setoran pertama.
 - [Risiko Pengadaan Suku Cadang Mobil dan Cara Agen Menguranginya](https://pepveri.com/id/resources/auto-parts-sourcing-basics/industrial-clusters-markets/auto-parts-sourcing-risks-agent/) — rangkaian risiko yang lebih luas.
 - [Mengapa Bekerja Dengan Agen Pengadaan](https://pepveri.com/id/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/why-work-with-sourcing-agent/) — apa yang dihemat agen dalam pengambilan keputusan peralatan.
@@ -313,4 +304,4 @@ Perjanjian perkakas yang ditandatangani dari perusahaan yang benar-benar memegan
 
 ## Bekerja Dengan Mitra Perkakas
 
-Penawaran cetakan murah mudah didapat. Alat yang sebenarnya Anda miliki, dapat diperiksa dan dipindahkan tidaklah demikian. Pepveri meninjau perjanjian perkakas, memeriksa baja dan bukti sampel, dan menyaksikan uji coba dijalankan sebelum Anda melepaskan pembayaran akhir. Jika Anda merencanakan pembuatan perkakas dan cetakan suku cadang mobil di Tiongkok, bicarakan dengan kami dan dapatkan klausul kepemilikan tepat sebelum baja dipotong.
+Penawaran cetakan murah mudah didapat. Alat yang sebenarnya Anda miliki, dapat diperiksa dan dipindahkan tidaklah demikian. Pepveri meninjau perjanjian perkakas, memeriksa baja dan bukti sampel, dan menyaksikan uji coba dijalankan sebelum Anda melepaskan pembayaran akhir. Jika Anda merencanakan pembuatan perkakas dan cetakan suku cadang mobil di China, bicarakan dengan kami dan dapatkan klausul kepemilikan tepat sebelum baja dipotong.

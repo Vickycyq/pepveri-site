@@ -1,7 +1,7 @@
 ---
-title: "Audit Pabrik Virtual untuk Suku Cadang Mobil: Apa yang Harus Diperiksa Tanpa Mengunjungi Tiongkok"
-description: "Audit pemasok suku cadang mobil tanpa terbang ke Tiongkok. Skrip perjalanan langsung, pemeriksaan silang dokumen, tanda bahaya, dan kapan harus menambahkan pemeriksa pihak ketiga."
-lead: "Audit pemasok suku cadang mobil tanpa terbang ke Tiongkok. Skrip perjalanan langsung, pemeriksaan silang dokumen, tanda bahaya, dan kapan harus menambahkan pemeriksa pihak ketiga."
+title: "Audit Pabrik Virtual Suku Cadang: Cek Tanpa ke China"
+description: "Audit pemasok tanpa terbang ke China: skrip tur pabrik langsung, pemeriksaan silang dokumen, tanda bahaya, dan kapan perlu inspektor pihak ketiga."
+lead: "Audit pemasok tanpa terbang ke China: skrip tur pabrik langsung, pemeriksaan silang dokumen, tanda bahaya, dan kapan perlu inspektor pihak ketiga."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Pertimbangan Sumber"
@@ -10,7 +10,7 @@ weight: 50
 date: "2026-12-11"
 draft: false
 faqs:
-  - q: "Dapatkah saya memverifikasi pemasok suku cadang mobil Tiongkok tanpa mengunjungi secara langsung?"
+  - q: "Dapatkah saya memverifikasi pemasok suku cadang mobil China tanpa mengunjungi secara langsung?"
     a: "Ya, tapi dengan batasan. Audit video langsung ditambah pemeriksaan dokumen dapat memastikan lokasi tersebut ada, mesin bekerja, dan orang-orang mengetahui prosesnya. Audit tersebut tidak dapat membuktikan ketertelusuran batch atau bahwa pabrik membuat pesanan Anda dengan tepat. Tambahkan inspeksi pihak ketiga ketika taruhannya tinggi."
   - q: "Mengapa saya harus menolak rekaman video pabrik?"
     a: "Klip dapat digunakan kembali di antara para penjual. Rekaman tur menunjukkan apa yang seseorang ingin Anda lihat, difilmkan sesuai keinginan mereka. Mintalah panggilan langsung ke mana Anda mengarahkan perjalanan, minta pemberhentian tak terjadwal di gudang, dan perhatikan bagaimana pemasok bereaksi terhadap pertanyaan yang tidak terduga."
@@ -68,21 +68,21 @@ Mintalah kejutan kecil selama berjalan. Reaksi lebih penting daripada jawabannya
 - "Berhenti di bangku inspeksi dan tunjukkan padaku laporan pertama hari ini."
 - "Berjalanlah ke area pemuatan. Apa yang sedang dikemas untuk dikirim sekarang?"
 
-Pemasok yang menjalankan jalur nyata menangani hal ini dengan mudah. Orang yang meminjam bengkel mulai membuat alasan. Seorang pembeli di Guangdong meminta "pabrik" untuk menunjukkan mesin yang membuat sampelnya. Panggilan itu berakhir. Dua hari kemudian, penjual yang sama mengutipnya dari nama perusahaan yang berbeda.
+Pemasok yang menjalankan jalur nyata menangani hal ini dengan mudah. Orang yang meminjam bengkel mulai membuat alasan. Seorang pembeli di Guangdong meminta "pabrik" untuk menunjukkan mesin yang membuat sampelnya. Panggilan itu berakhir. Dua hari kemudian, penjual yang sama menawarkannya dari nama perusahaan yang berbeda.
 
 ## Agenda Audit Virtual 60 Menit
 
 Tur video acak membuang-buang waktu. Jalankan agenda tetap dan bandingkan pemasok berdasarkan bukti yang sama. Audit pabrik virtual terstruktur memakan waktu sekitar satu jam dan memberi Anda catatan yang dapat Anda pertahankan nanti.
 
-| เท็มป | เซกเมนท์ | Ini adalah konferensi yang menyenangkan |
+| Waktu | Segmen | Yang dikonfirmasi |
 |---|---|---|
-| 0-5 jam | bisnis | ใบอนุญาต на фотокамеру, название zbieżna |
-| 5–15 hari | APLIKASI MATERI PRIMA | Ya, Anda bisa melakukannya. |
-| 15 menit 30 menit | Panduan Bisnis | Funzionanti gép, azonosító cel, ออร์ดินี ดิ ลาโวโร |
-| 30 menit 40 menit | ลาวอโร с току | Jika Anda tidak dapat melakukan apa pun, Anda harus melakukan hal yang sama. |
-| 40-50 hari | bisnis | Medidores, этические калибры, конфигурация теста, проверка |
-| 50-55 | Layanan Pelanggan | Cajas, มารยาท, estoque, envio para quem. |
-| 55 phần 60 phần | กนทัส | Eigentum des Prozesses, Unterauftragnehmer, Kapazität. |
+| 0–5 menit | Pengantar dan identitas | Izin ditunjukkan di kamera, nama cocok dengan kontak |
+| 5–15 menit | Gudang bahan baku | Tingkat mutu, label batch, kondisi penyimpanan |
+| 15–30 menit | Lini produksi | Mesin beroperasi, pelat nama, perintah kerja |
+| 30–40 menit | Barang dalam proses | Suku cadang di berbagai tahap, bukan hanya barang jadi |
+| 40–50 menit | Inspeksi dan laboratorium | Alat ukur, label kalibrasi, setelan uji, catatan |
+| 50–55 menit | Pengemasan dan pengiriman | Karton, label, stok, pengiriman untuk siapa |
+| 55–60 menit | Pertanyaan | Kepemilikan proses, subkontrak, kapasitas |
 
 Ikuti urutan yang sama dengan setiap kandidat. Kemudian catatan Anda disusun, dan audit pabrik virtual menjadi perbandingan yang adil, bukan serangkaian tayangan. Tanyakan siapa yang memiliki setiap langkah dalam proses tersebut. Pemasok yang mengatakan "kami melakukan segalanya" di lokasi kecil berarti menyebarkan kebenaran atau menyembunyikan subkontraktor. Tuliskan nama mesin dan nomor batch yang Anda lihat. Saat Anda berbicara dengan pemasok berikutnya, pertanyaan yang sama akan lebih tajam.
 
@@ -139,15 +139,15 @@ Seorang importir di Dubai mengirimkan pesanan pertama senjata suspensi yang nila
 
 Tidak ada metode yang selalu benar. Cocokkan metode dengan risiko dan tahapannya.
 
-| bisnis | Wykorzystaj виртуальный | Wykorzystaj witrynę เว็บ |
+| Situasi | Pakai virtual | Dipakai di lokasi |
 |---|---|---|
-| Kontak Lainnya, Banyak Pelanggan | melarang | ya |
-| Pedido de teste pequeno, peça de baso riesgo | melarang | ya |
-| Anbieter в другом регионе | melarang | ทาลโวลต้า |
-| Kontrol Kontak yang Dapat Dilakukan | Layanan Pelanggan | Ya, kamu bisa melakukannya |
-| Dukungan Wielkie ผลิตภัณฑ์ | ya | melarang |
-| Saya tidak bisa membantu Anda | Kebijakan Privasi | окресово полностью окресово |
-| สนามกีฬาอื่น dan Falha de Qualidade | Panduan Bisnis | «Faцер Эйне Беглеитунг» |
+| Kontak pertama, banyak kandidat | Ya | No |
+| Pesanan percobaan kecil, suku cadang berisiko rendah | Ya | No |
+| Pemasok di wilayah berbeda | Ya | Mungkin |
+| Suku cadang keselamatan atau struktural | Hanya penyaringan | Ya, sebelum produksi volume |
+| Produksi pertama bervolume besar | No | Ya |
+| Memperbarui pemasok jangka panjang | Pemeriksaan cepat | Audit penuh berkala |
+| Sengketa atau kegagalan mutu | Langkah pertama | Tindak lanjut |
 
 Jalur murahnya virtual dulu, baru di tempat nanti. Gunakan panggilan untuk memotong daftar delapan menjadi dua. Kemudian belanjakan anggaran perjalanan Anda untuk dua hal penting. [Panduan sumber langsung kami](https://pepveri.com/id/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) menjelaskan apa yang harus dilakukan setelah Anda mulai bekerja.
 
@@ -173,73 +173,65 @@ Pemasok yang mempersiapkan daftar ini bukanlah pertanda buruk. Pemasok yang meno
 
 ## Pertanyaan Umum
 
-**1. Dapatkah saya memverifikasi pemasok suku cadang mobil Tiongkok tanpa mengunjungi secara langsung?**
+**1. Dapatkah saya memverifikasi pemasok suku cadang mobil China tanpa mengunjungi secara langsung?**
 
-<details>
-<summary>Menjawab</summary>
+<details><summary>Menjawab</summary>
 
-Ya, tapi dengan batasan. Audit video langsung ditambah pemeriksaan dokumen dapat mengonfirmasi keberadaan situs, mesin berjalan, dan orang-orang mengetahui prosesnya. Ini tidak dapat membuktikan ketertelusuran batch atau bahwa pabrik membuat pesanan Anda dengan tepat. Tambahkan inspeksi pihak ketiga ketika taruhannya tinggi.
+Ya, tapi dengan batasan. Audit video langsung ditambah pemeriksaan dokumen dapat memastikan lokasi tersebut ada, mesin bekerja, dan orang-orang mengetahui prosesnya. Audit tersebut tidak dapat membuktikan ketertelusuran batch atau bahwa pabrik membuat pesanan Anda dengan tepat. Tambahkan inspeksi pihak ketiga ketika taruhannya tinggi.
 
 </details>
 
 **2. Mengapa saya harus menolak rekaman video pabrik?**
 
-<details>
-<summary>Menjawab</summary>
+<details><summary>Menjawab</summary>
 
-Klip digunakan kembali antar penjual. Rekaman tur menunjukkan apa yang seseorang ingin Anda lihat, difilmkan sesuai keinginan mereka. Mintalah panggilan langsung ke mana Anda mengarahkan perjalanan, minta pemberhentian tidak terjadwal di gudang, dan perhatikan bagaimana pemasok bereaksi terhadap pertanyaan tak terduga.
+Klip dapat digunakan kembali di antara para penjual. Rekaman tur menunjukkan apa yang seseorang ingin Anda lihat, difilmkan sesuai keinginan mereka. Mintalah panggilan langsung ke mana Anda mengarahkan perjalanan, minta pemberhentian tak terjadwal di gudang, dan perhatikan bagaimana pemasok bereaksi terhadap pertanyaan yang tidak terduga.
 
 </details>
 
 **3. Apa yang harus saya cari saat berjalan-jalan di pabrik?**
 
-<details>
-<summary>Menjawab</summary>
+<details><summary>Menjawab</summary>
 
-Perhatikan rute dari gerbang melalui penyimpanan bahan mentah, jalur produksi, pekerjaan yang sedang berjalan, inspeksi, dan area pengepakan. Cari papan nama mesin, kartu batch, label kalibrasi, dan pekerjaan aktif. Tembok barang jadi saja tidak banyak membuktikannya.
+Perhatikan rute dari gerbang melalui penyimpanan bahan mentah, jalur produksi, pekerjaan dalam proses, inspeksi, dan area pengepakan. Carilah papan nama mesin, kartu batch, label kalibrasi, dan pekerjaan aktif. Dinding barang jadi saja tidak banyak membuktikan hal ini.
 
 </details>
 
 **4. Bagaimana saya tahu video itu benar-benar pabrik mereka?**
 
-<details>
-<summary>Menjawab</summary>
+<details><summary>Menjawab</summary>
 
-Minta mereka untuk menunjukkan izin usaha dan tanda pabrik dalam satu gambar, dengan tanggal hari ini tertulis di atas kertas. Periksa nama dengan registrasi USCC. Tanyakan kepada pekerja apa yang mereka buat. Periksa ulang alamat di peta. Beberapa konfirmasi kecil mengalahkan satu video yang dipoles.
+Minta mereka untuk menunjukkan izin usaha dan tanda pabrik dalam gambar yang sama, dengan tanggal hari ini tertulis di atas kertas. Periksa nama tersebut dengan registrasi USCC. Tanyakan kepada para pekerja apa yang mereka buat. Periksa kembali alamat di peta. Beberapa konfirmasi kecil mengalahkan satu video yang dipoles.
 
 </details>
 
 **5. Apa yang tidak dapat diverifikasi oleh audit virtual?**
 
-<details>
-<summary>Menjawab</summary>
+<details><summary>Menjawab</summary>
 
-Ini tidak dapat membuktikan siapa sebenarnya yang membuat batch Anda, kapasitas bulanan sebenarnya, apakah sertifikat mencakup jalur tersebut, atau apakah pemasok melakukan subkontrak. Untuk itu, Anda memerlukan catatan batch, laporan pengujian, inspeksi pihak ketiga, atau kunjungan ke lokasi sebelum melakukan pemesanan dalam jumlah besar.
+Hal ini tidak dapat membuktikan siapa sebenarnya yang membuat batch Anda, kapasitas bulanan sebenarnya, apakah sertifikat mencakup jalur tersebut, atau apakah pemasok melakukan subkontrak. Untuk itu, Anda memerlukan catatan batch, laporan pengujian, inspeksi pihak ketiga, atau kunjungan ke lokasi sebelum melakukan pesanan dalam jumlah besar.
 
 </details>
 
 **6. Kapan saya harus membayar untuk inspeksi pabrik pihak ketiga?**
 
-<details>
-<summary>Menjawab</summary>
+<details><summary>Menjawab</summary>
 
-Jika pesanan pertama berjumlah besar, suku cadang tersebut terkait dengan keselamatan, Anda tidak memiliki riwayat sebelumnya dengan pemasok, atau video tersebut menimbulkan keraguan. Seorang inspektur dapat memeriksa saluran, menyaksikan sampel, dan mengonfirmasi dokumen di lokasi untuk mengetahui sebagian kecil dari potensi kerugian.
+Ketika pesanan pertama dalam jumlah besar, suku cadang tersebut terkait dengan keselamatan, Anda tidak memiliki riwayat sebelumnya dengan pemasok, atau video tersebut menimbulkan keraguan. Seorang inspektur dapat memeriksa saluran, menyaksikan sampel, dan mengonfirmasi dokumen di lokasi untuk mengetahui potensi kerugian yang kecil.
 
 </details>
 
 **7. Apa perbedaan antara audit virtual dan audit di tempat?**
 
-<details>
-<summary>Menjawab</summary>
+<details><summary>Menjawab</summary>
 
-Audit virtual cepat, murah, dan bagus untuk penyaringan. Audit di lokasi memungkinkan Anda menyentuh komponen, membuka mesin, memeriksa kalibrasi, dan membaca catatan batch tanpa filter. Gunakan virtual untuk memilih, dan di tempat sebelum Anda berkomitmen pada volume.
+Audit virtual cepat, murah, dan bagus untuk penyaringan. Audit di lokasi memungkinkan Anda menyentuh komponen, membuka mesin, memeriksa kalibrasi, dan membaca catatan batch tanpa filter. Gunakan audit virtual untuk memilih, dan di lokasi sebelum Anda berkomitmen pada volume.
 
 </details>
 
 **8. Dokumen apa yang harus saya periksa ulang saat melakukan panggilan video?**
 
-<details>
-<summary>Menjawab</summary>
+<details><summary>Menjawab</summary>
 
 Izin usaha dan kode 18 digitnya, cakupan sertifikat IATF 16949 atau ISO, sertifikat material terbaru, dan nama bank penerima. Masing-masing harus sesuai dengan nama dan situs yang Anda lihat di kamera.
 
@@ -247,31 +239,30 @@ Izin usaha dan kode 18 digitnya, cakupan sertifikat IATF 16949 atau ISO, sertifi
 
 **9. Apa saja tanda bahaya dalam audit pabrik virtual?**
 
-<details>
-<summary>Menjawab</summary>
+<details><summary>Menjawab</summary>
 
-Menolak panggilan langsung, sinyal turun pada momen-momen penting, hanya menampilkan bagian yang sudah jadi, tanda yang tidak sesuai dengan lisensi, penawaran yang tidak sesuai dengan ukuran pabrik, dan sampel yang datang dari alamat berbeda. Kedua hal ini harus menghentikan pesanan.
+Menolak panggilan langsung, sinyal turun pada saat-saat penting, hanya menampilkan bagian yang sudah jadi, tanda yang tidak sesuai dengan lisensi, penawaran yang tidak sesuai dengan ukuran pabrik, dan sampel yang datang dari alamat berbeda. Dua di antaranya harus menghentikan pesanan.
 
 </details>
 
 ## Sumber Daya Terkait
-- [Klasifikasi HS, Tugas & Biaya Tersembunyi untuk Suku Cadang Mobil Komposit Serat Karbon](https://pepveri.com/id/resources/sourcing-considerations/incoterms-landed-cost-payment/hs-code-carbon-fiber-auto-parts/) — 6815 versus 8708 dan tumpukan tugas.
-- [Ketentuan Pembayaran untuk Pesanan Suku Cadang Mobil Tiongkok: T/T, L/C, Escrow, dan Risiko Perdagangan](https://pepveri.com/id/resources/sourcing-considerations/incoterms-landed-cost-payment/payment-terms-china-auto-parts/) — T/T, L/C, dan escrow untuk pesanan Tiongkok.
-- [Cara Menghitung Landed Cost untuk Suku Cadang Mobil yang Diimpor dari Tiongkok](https://pepveri.com/id/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/) — bea masuk, biaya, dan biaya sebenarnya per unit.
+- [Klasifikasi HS, Bea Masuk & Biaya Tersembunyi untuk Suku Cadang Mobil Komposit Serat Karbon](https://pepveri.com/id/resources/sourcing-considerations/incoterms-landed-cost-payment/hs-code-carbon-fiber-auto-parts/) — 6815 versus 8708 dan tumpukan bea masuk.
+- [Ketentuan Pembayaran untuk Pesanan Suku Cadang Mobil China: T/T, L/C, Escrow, dan Risiko Perdagangan](https://pepveri.com/id/resources/sourcing-considerations/incoterms-landed-cost-payment/payment-terms-china-auto-parts/) — T/T, L/C, dan escrow untuk pesanan China.
+- [Cara Menghitung Biaya Total Impor untuk Suku Cadang Mobil yang Diimpor dari China](https://pepveri.com/id/resources/sourcing-considerations/incoterms-landed-cost-payment/landed-cost-auto-parts-import/) — bea masuk, biaya, dan biaya sebenarnya per unit.
 - [Incoterms untuk Impor Suku Cadang Mobil: EXW, FOB, CIF, DAP & DDP](https://pepveri.com/id/resources/sourcing-considerations/incoterms-landed-cost-payment/incoterms-for-auto-parts-import/) — EXW, FOB, CIF, DAP dan DDP untuk impor suku cadang mobil.
-- [Sumber Suku Cadang Mobil EV dari Tiongkok: Kepatuhan, Pengiriman & Perlengkapan](https://pepveri.com/id/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/) — UN38.3, pengiriman dan perlengkapan perangkat lunak untuk suku cadang EV.
-- [Alur Kerja Pengembangan Produk Suku Cadang Mobil Serat Karbon: Pemindaian 3D, Cetakan, Layup, Penyembuhan](https://pepveri.com/id/resources/sourcing-considerations/product-development-customization/carbon-fiber-auto-parts-product-development-workflow/) — dari pemindaian 3D hingga cetakan, layup, dan perawatan.
-- [Perkakas & Pembuatan Cetakan Suku Cadang Mobil di Tiongkok: Risiko, Waktu Pengerjaan & Kepemilikan](https://pepveri.com/id/resources/sourcing-considerations/product-development-customization/auto-parts-tooling-mold-making-china/) — kepemilikan, waktu pengerjaan, dan risiko dalam perkakas khusus.
-- [Pengembangan & Kustomisasi Produk Suku Cadang Mobil dari Tiongkok: Alur Kerja Penuh](https://pepveri.com/id/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/) — alur kerja pengembangan penuh.
+- [Pengadaan Suku Cadang Mobil EV dari China: Kepatuhan, Pengiriman & Kecocokan](https://pepveri.com/id/resources/sourcing-considerations/category-auto-parts-sourcing-guides/sourcing-ev-auto-parts-from-china/) — UN38.3, pengiriman dan kecocokan perangkat lunak untuk suku cadang EV.
+- [Alur Kerja Pengembangan Produk Suku Cadang Mobil Serat Karbon: Pemindaian 3D, Cetakan, Layup, Pengawetan](https://pepveri.com/id/resources/sourcing-considerations/product-development-customization/carbon-fiber-auto-parts-product-development-workflow/) — dari pemindaian 3D hingga cetakan, layup, dan perawatan.
+- [Perkakas & Pembuatan Cetakan Suku Cadang Mobil di China: Risiko, Waktu Pengerjaan & Kepemilikan](https://pepveri.com/id/resources/sourcing-considerations/product-development-customization/auto-parts-tooling-mold-making-china/) — kepemilikan, waktu pengerjaan, dan risiko dalam perkakas khusus.
+- [Pengembangan & Kustomisasi Produk Suku Cadang Mobil dari China: Alur Kerja Penuh](https://pepveri.com/id/resources/sourcing-considerations/product-development-customization/auto-parts-product-development-workflow/) — alur kerja pengembangan penuh.
 - [Kemampuan Penelusuran Bahan Serat Karbon: Dari Lot Serat hingga Bagian Jadi](https://pepveri.com/id/resources/sourcing-considerations/supplier-verification-factory-audit/carbon-fiber-material-traceability/) — periksa catatan melalui video.
 - [Pemeringkatan & Pengelolaan Pemasok Suku Cadang Mobil Setelah Audit: Strategi AVL](https://pepveri.com/id/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/) — kelola pemasok setelah audit.
 - [Audit Kapasitas Pabrik Suku Cadang Mobil: Bisakah Pemasok Anda Mengirimkan Volume Anda?](https://pepveri.com/id/resources/sourcing-considerations/supplier-verification-factory-audit/factory-capacity-audit-auto-parts/) — verifikasi klaim kapasitas melalui video.
 
-- [Cara Memverifikasi Pemasok Suku Cadang Mobil Tiongkok Sebelum Pesanan Massal](https://pepveri.com/id/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) — lapisan dokumen verifikasi.
-- [Cara Menemukan Pemasok Suku Cadang Mobil yang Andal di Tiongkok](https://pepveri.com/id/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/find-reliable-auto-parts-suppliers/) — buatlah daftar pendek sebelum Anda mengaudit.
+- [Cara Memverifikasi Pemasok Suku Cadang Mobil China Sebelum Pesanan Massal](https://pepveri.com/id/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) — lapisan dokumen verifikasi.
+- [Cara Menemukan Pemasok Suku Cadang Mobil yang Andal di China](https://pepveri.com/id/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/find-reliable-auto-parts-suppliers/) — buatlah daftar pendek sebelum Anda mengaudit.
 - [Pabrik, Pedagang, Distributor, dan Pedagang Besar](https://pepveri.com/id/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/factory-trader-distributor-wholesaler/) — ketahui siapa yang menelepon.
 - [Cara Mengunjungi Pasar & Pabrik Suku Cadang Mobil China](https://pepveri.com/id/resources/auto-parts-sourcing-basics/industrial-clusters-markets/visit-china-auto-parts-markets-factories/) — versi audit ini di lokasi.
-- [Cara Menemukan Pabrik Komposit Serat Karbon yang Andal di Tiongkok](https://pepveri.com/id/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/carbon-fiber-composite-factories-china/) — contoh jalan-jalan untuk satu kategori.
+- [Cara Menemukan Pabrik Komposit Serat Karbon yang Andal di China](https://pepveri.com/id/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/carbon-fiber-composite-factories-china/) — contoh jalan-jalan untuk satu kategori.
 - [Apa Itu Nomor Bagian OE dan Cara Menggunakannya](https://pepveri.com/id/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-part-number-sourcing-auto-parts-china/) — masukkan nomor yang benar dalam permintaan audit.
 - [Pengemasan Suku Cadang Mobil untuk Pengangkutan Laut](https://pepveri.com/id/resources/sourcing-considerations/incoterms-landed-cost-payment/packing-auto-parts-sea-freight/) — menjalankan pemeriksaan pengepakan melalui panggilan video langsung.
 

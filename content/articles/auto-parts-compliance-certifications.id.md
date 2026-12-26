@@ -1,7 +1,7 @@
 ---
-title: "Panduan Kepatuhan Suku Cadang Mobil: IATF 16949, ECE, CCC, dan Aturan Impor"
-description: "Panduan pembeli untuk kepatuhan suku cadang mobil: IATF 16949, ISO 9001, ECE R90, E-mark, CCC, dan DOT. Pelajari sertifikat mana yang sesuai dengan pasar mana."
-lead: "Panduan pembeli untuk kepatuhan suku cadang mobil: IATF 16949, ISO 9001, ECE R90, E-mark, CCC, dan DOT. Pelajari sertifikat mana yang sesuai dengan pasar mana."
+title: "Sertifikasi Suku Cadang Mobil: IATF 16949, ECE, CCC, DOT"
+description: "Sertifikat mana untuk pasar mana: IATF 16949, ISO 9001, ECE R90, E-mark, CCC, dan DOT untuk suku cadang mobil."
+lead: "Sertifikat mana untuk pasar mana: IATF 16949, ISO 9001, ECE R90, E-mark, CCC, dan DOT untuk suku cadang mobil."
 layout: "article"
 category: "sourcing-considerations"
 categoryTitle: "Pertimbangan Sumber"
@@ -40,7 +40,7 @@ Panduan kepatuhan suku cadang mobil yang serius dimulai dengan satu pemisahan. S
 
 **Sertifikasi sistem** menjelaskan pabriknya. ISO 9001 dan IATF 16949 ada di sini. Mereka mengatakan pabrik tersebut telah mendokumentasikan proses, peralatan yang dikalibrasi, kemampuan penelusuran, tindakan perbaikan, dan audit internal. Mereka tidak mengatakan apa pun tentang apakah bagian tertentu berfungsi, cocok, atau legal di pasar Anda.
 
-**Sertifikasi produk** menjelaskan bagiannya. ECE R90 untuk komponen gesekan rem, tanda E berdasarkan peraturan PBB untuk penerangan, CCC untuk pasar Tiongkok, tanda DOT untuk ban dan lampu tujuan AS. Ini terikat pada nomor bagian, laporan pengujian dan, biasanya, penandaan pada produk.
+**Sertifikasi produk** menjelaskan bagiannya. ECE R90 untuk komponen gesekan rem, tanda E berdasarkan peraturan PBB untuk penerangan, CCC untuk pasar China, tanda DOT untuk ban dan lampu tujuan AS. Ini terikat pada nomor bagian, laporan pengujian dan, biasanya, penandaan pada produk.
 
 Keduanya independen. Pabrik dengan sertifikasi sistem yang kuat dapat memproduksi suku cadang tanpa persetujuan produk, selama pabrik tersebut tidak menjual suku cadang tersebut ke pasar yang diatur. Pabrik distributor Jerman persis seperti itu: sistem yang sangat baik, tidak ada persetujuan R90 pada kompon gesekan tersebut.
 
@@ -54,14 +54,14 @@ Ajukan dua pertanyaan terpisah sebagai gantinya. Sistem mutu manakah yang mencak
 
 ISO 9001 adalah standar manajemen mutu umum. Industri mana pun bisa menahannya. IATF 16949 adalah perpanjangan otomotif: memerlukan ISO 9001 sebagai dasar dan menambahkan persyaratan khusus otomotif seputar persyaratan spesifik pelanggan, keamanan produk, analisis mode kegagalan, rencana pengendalian, pemeliharaan, manajemen perkakas, dan ketertelusuran.
 
-| | Contoh 9001 | ИATФ16949 |
+| | ISO 9001 | IATF 16949 |
 |---|---|---|
-| อัลค์คานส์ | Terima kasih kepada Квалкер | Wartungs- dan Produktionskosten für Kraftfahrzeuge. |
-| Gratis | ฮิงกุโน | Anda harus menerapkan ISO 9001. |
-| Sejarah dan Keterlibatan | layanan kesehatan | 12 hari yang dapat Anda habiskan, kartu kredit di masa mendatang |
-| Tournée Presso l'ออดิทอเรียม | 3 malam | 3 латы венцей ANTипасто |
-| Anda perlu | Anda dapat melakukan hal ini. | Apa yang Harus Dilakukan di IATF |
-| bisnis | Система дистрибуции | Bagaimana cara mengatur ulang kartu kredit Anda? |
+| Cakupan | Industri apa pun | Suku cadang produksi dan layanan otomotif |
+| Persyaratan dasar | Tidak ada | ISO 9001 harus sudah diterapkan |
+| Riwayat performa | Tidak diperlukan | data mutu 12 bulan, atau surat kesesuaian bila lebih baru |
+| Siklus audit | 3 tahun plus pengawasan | 3 tahun plus pengawasan tahunan |
+| Diterbitkan oleh | Lembaga terakreditasi mana pun | Hanya lembaga sertifikasi berkontrak IATF |
+| Mencakup | Sistem manajemen | Sistem plus persyaratan khusus otomotif |
 
 ### Aturan 12 bulan yang membuat pabrik baru tersandung
 
@@ -94,12 +94,12 @@ Hal ini tidak memberi tahu Anda bahwa pabrik tersebut mempunyai kapasitas cadang
 
 Persetujuan produk bersifat spesifik pasar, dan di sinilah sebagian besar kegagalan kepatuhan suku cadang mobil terjadi. Kampas rem yang sama memerlukan bukti berbeda di Munich, Detroit dan Shanghai.
 
-| มาร์เค | โครงสร้าง | Ini adalah hal yang penting | Terima kasih |
+| Pasar | Kerangka | Suku cadang yang umum tercakup | Sifat |
 |---|---|---|---|
-| Уния Европейская | รูปแบบ ECE, ONU, Marke E | điện thoại di động (R90), điện thoại di động (R112, R148), điện thoại di động, dan | Kesalahan ketik adalah bagian dari suatu teknik |
-| Layanan Pelanggan | FMVSS, sertifikasi otomatis | เบเลอชตุง, ไฟรลิชท์, , เอเชียทีค | Layanan Bisnis Layanan Pelanggan |
-| ฟาร์ฟอร์ | ซีซีซี | Sicherheitskristalle, Sicherheitsringe, Beleuchtung, Spiegel, Reposacabezas, Tacógrafos, Refletiva-Sinalisierung | Layanan Terceros, yang Diberikan dalam Katalog |
-| Гольфо, Роша, Бразилия | ОСГ, САО, ИНМЕТРО | Inne หมวดหมู่ pojazdów | Persyaratan Layanan |
+| Uni Eropa | Regulasi UN ECE, tanda E | Gesekan rem (R90), lampu (R112, R148), spion, kaca | Persetujuan tipe oleh layanan teknis |
+| Amerika Serikat | FMVSS, sertifikasi mandiri | Lampu, rem, ban, kaca, jok | Produsen menetapkan, lembaga menegakkan |
+| China | CCC | Kaca keselamatan, sabuk pengaman, lampu, spion, head restraint, takograf, tanda reflektif | Sertifikasi pihak ketiga, berbasis katalog |
+| Teluk, Rusia, Brasil | GSO, EAC, INMETRO | Kategori kendaraan luas | Persetujuan tipe regional |
 
 ### Aturan yang menentukan segalanya
 
@@ -115,26 +115,26 @@ Keduanya digunakan sebagai sinonim. Sebenarnya tidak.
 
 **An E-mark** adalah penandaan berdasarkan peraturan PBB mana pun yang berlaku pada suatu komponen. Pencahayaan adalah hal yang umum, bersama dengan kaca spion, kaca, dan sabuk pengaman. Tanda tersebut memuat nomor peraturan dan negara pemberi persetujuan.
 
-| | harga R90 | Bạn có thể làm điều đó (เอาเซอร์ฮาลบ์ แดร์ ฟอร์ชริฟเทิน) |
+| | ECE R90 | Tanda E (regulasi lain) |
 |---|---|---|
-| Anda tidak dapat melakukannya | Pастильяс และ Форрос де Фрио | Beleuchtung, Spiegel, วิดีโอ, Cinturões stb. melarang. |
-| Perusahaan yang terhormat | Peça OE. | Homologacja oleh Teil einer Nationalen Behörde |
-| คลาสสิค | Jika Geneco adalah salah satu produk yang paling penting, Anda tidak perlu melakukan apa pun. | Jika Anda tidak dapat melakukan hal ini, Anda mungkin tidak dapat melakukannya. |
-| ¿Chuyển giao cho người khác? | Tidak dengan Genehmigten Varianten | Vâng, ปิอุตโตสโต เช อิล ทิปโอ омологато |
+| Berlaku untuk | Kampas dan lapisan rem | Lampu, spion, kaca, sabuk, dan lainnya |
+| Jalur pemberian persetujuan | Uji layanan teknis terhadap suku cadang OE | Persetujuan tipe oleh otoritas nasional |
+| Penandaan | Nomor persetujuan pada produk atau kemasan | Huruf E dan nomor dalam lingkaran, plus nomor regulasi |
+| Bisa dipakai untuk suku cadang lain? | Tidak, terikat pada varian yang disetujui | Tidak, terikat pada tipe yang disetujui |
 
 ### Sertifikat yang asli tetapi tidak mencakup bagian Anda
 
-Pemasok dapat memegang persetujuan R90 asli untuk bentuk bantalan yang populer dan mengutipnya dalam bentuk yang berbeda. Dokumennya asli, nomor bagian di PO Anda tidak ada di sana. Bea Cukai mungkin tidak menangkap hal ini. Manajer kualitas distributor akan melakukannya.
+Pemasok dapat memegang persetujuan R90 asli untuk bentuk bantalan yang populer dan menawarkannya dalam bentuk yang berbeda. Dokumennya asli, nomor bagian di PO Anda tidak ada di sana. Bea Cukai mungkin tidak menangkap hal ini. Manajer kualitas distributor akan melakukannya.
 
 Cantumkan nomor persetujuan pada pesanan pembelian dan minta nomor tersebut pada kotak. Jika pemasok tidak dapat mencetaknya, persetujuan tidak mencakup bagian tersebut.
 
 ### Dimana ECE berhenti bekerja
 
-Tanda E adalah persetujuan Eropa. Ia tidak melakukan perjalanan ke Amerika Serikat, dan tidak memenuhi CCC Tiongkok. Banyak pabrik di Tiongkok yang memiliki persetujuan E-mark karena Eropa adalah pasar ekspor terbesar mereka, kemudian menawarkan suku cadang yang sama di AS tanpa pekerjaan FMVSS. [Panduan tingkatan kualitas purnajual](https://pepveri.com/id/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/) menjelaskan bagaimana status persetujuan yang dipetakan ke pembeli tingkatan tersebut sebenarnya dikutip.
+Tanda E adalah persetujuan Eropa. Ia tidak melakukan perjalanan ke Amerika Serikat, dan tidak memenuhi CCC China. Banyak pabrik di China yang memiliki persetujuan E-mark karena Eropa adalah pasar ekspor terbesar mereka, kemudian menawarkan suku cadang yang sama di AS tanpa pekerjaan FMVSS. [Panduan tingkatan kualitas purnajual](https://pepveri.com/id/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/) menjelaskan bagaimana status persetujuan yang dipetakan ke pembeli tingkatan tersebut sebenarnya dikutip.
 
 ## CCC Tahun 2026: Pengumuman Yang Mengubah Tujuh Bagian Kategori
 
-Regulator pasar Tiongkok memindahkan tujuh kategori suku cadang otomotif dari deklarasi mandiri ke sertifikasi CCC pihak ketiga.
+Regulator pasar China memindahkan tujuh kategori suku cadang otomotif dari deklarasi mandiri ke sertifikasi CCC pihak ketiga.
 
 - **Kategori:** kaca pengaman, sabuk pengaman, penerangan eksternal, perangkat penglihatan tidak langsung, penahan kepala kursi, perekam mengemudi, tanda reflektif tubuh.
 - **Pengumuman:** SAMR No. 57, diterbitkan pada bulan Januari 2026.
@@ -143,13 +143,13 @@ Regulator pasar Tiongkok memindahkan tujuh kategori suku cadang otomotif dari de
 
 ### Mengapa hal ini penting jika Anda mengimpor ke AS atau Eropa
 
-Bukan karena barang Anda membutuhkan CCC. Mereka tidak akan melakukannya, kecuali mereka memasuki pasar Tiongkok. Hal ini penting karena akan merombak basis pemasok. Pabrik penerangan yang menjual di dalam negeri berdasarkan deklarasi mandiri sekarang harus lulus inspeksi pabrik dan pengujian produk, dan beberapa pabrik kecil tidak. Harapkan konsolidasi, pergerakan harga, dan perubahan waktu tunggu di tujuh kategori tersebut hingga tahun 2027.
+Bukan karena barang Anda membutuhkan CCC. Mereka tidak akan melakukannya, kecuali mereka memasuki pasar China. Hal ini penting karena akan merombak basis pemasok. Pabrik penerangan yang menjual di dalam negeri berdasarkan deklarasi mandiri sekarang harus lulus inspeksi pabrik dan pengujian produk, dan beberapa pabrik kecil tidak. Harapkan konsolidasi, pergerakan harga, dan perubahan waktu tunggu di tujuh kategori tersebut hingga tahun 2027.
 
-Ketika pemasok Tiongkok mengutip lampu atau kaca untuk ekspor pada tahun 2027, tanyakan apakah mereka memegang sertifikat CCC yang baru. Pabrik yang lolos pemeriksaan pihak ketiga adalah pihak yang berbeda dengan pabrik yang mengisi formulir.
+Ketika pemasok China menawarkan lampu atau kaca untuk ekspor pada tahun 2027, tanyakan apakah mereka memegang sertifikat CCC yang baru. Pabrik yang lolos pemeriksaan pihak ketiga adalah pihak yang berbeda dengan pabrik yang mengisi formulir.
 
 ### Jangan biarkan pemasok membalikkan aturan
 
-Beberapa penjual menyiratkan bahwa CCC diperlukan untuk setiap suku cadang buatan Tiongkok. Tidak. CCC berlaku untuk produk yang dijual ke pasar Tiongkok, dalam kategori yang tercantum. Kaliper rem yang ditujukan ke Texas tidak memerlukan CCC. Apa pun yang mengacaukan hal ini biasanya merupakan taktik penjualan, dan ini perlu diperhatikan.
+Beberapa penjual menyiratkan bahwa CCC diperlukan untuk setiap suku cadang buatan China. Tidak. CCC berlaku untuk produk yang dijual ke pasar China, dalam kategori yang tercantum. Kaliper rem yang ditujukan ke Texas tidak memerlukan CCC. Apa pun yang mengacaukan hal ini biasanya merupakan taktik penjualan, dan ini perlu diperhatikan.
 
 ## Amerika Serikat: FMVSS, DOT dan Sertifikasi Mandiri
 
@@ -177,21 +177,21 @@ Bahkan suku cadang yang tersertifikasi penuh pun bisa gagal di jalurnya. Sertifi
 
 ### Dimana kepatuhan terhadap dokumen secara diam-diam dilanggar
 
-Ketertelusuran adalah kesenjangan yang biasa terjadi. Sertifikat mencakup suatu periode produksi, dan bagian yang dibuat di luar periode tersebut tidak tercakup dengan cara yang sama. Jika pemasok Anda tidak dapat menunjukkan nomor lot yang menghubungkan suku cadang yang dikirim ke batch uji, sertifikat menjelaskan produk yang berbeda dari yang ada di wadah Anda. [Panduan ketertelusuran material](https://pepveri.com/id/resources/sourcing-considerations/supplier-verification-factory-audit/carbon-fiber-material-traceability/) menunjukkan seperti apa rantai banyak-ke-bagian, dan ini berlaku lebih dari sekadar komposit.
+Ketertelusuran adalah kesenjangan yang biasa terjadi. Sertifikat mencakup suatu periode produksi, dan bagian yang dibuat di luar periode tersebut tidak tercakup dengan cara yang sama. Jika pemasok Anda tidak dapat menunjukkan nomor lot yang menghubungkan suku cadang yang dikirim ke batch uji, sertifikat menjelaskan produk yang berbeda dari yang ada di kontainer Anda. [Panduan ketertelusuran material](https://pepveri.com/id/resources/sourcing-considerations/supplier-verification-factory-audit/carbon-fiber-material-traceability/) menunjukkan seperti apa rantai banyak-ke-bagian, dan ini berlaku lebih dari sekadar komposit.
 
 ## Daftar Periksa Kepatuhan Pembeli Sebelum Pemesanan Pertama
 
 Kerjakan kolomnya. Kolom kanan adalah satu-satunya yang mengakhiri diskusi.
 
-| bisnis | Terima kasih | Anda tidak bisa melakukannya, Anda bisa melakukannya Anda bisa |
+| Suku cadang dan pasar | Sertifikat yang diminta | Dokumen yang benar-benar membuktikannya |
 |---|---|---|
-| Pastiglie ngoài trời, UE | harga R90 | Analisa dari produk-produk yang dihasilkan oleh pihak berwenang, karena Legate all'imballaggio, bạn co itu aku điều đó. |
-| UE, UE | Phụ kiện E Baixo R112 dan R148 | Genehmigung durch ตาย Number der Regulierungsbehörde und des Landes |
-| Bạn có thể làm điều đó, ไคเตย | ซีซีซี | Ini CCC, pada tahun 2027. |
-| Ini adalah hal yang paling penting, EE. HAI. | Sertifikasi FMVSS | Aplikasi DOT lub AS Benötigen |
-| ส่วน Qu'importe quelle, qu'importe quel Marché | ISO 9001 dan IATF 16949 | WPisz dat bazowę dell'IATF, для местных организаций, так |
-| Pieza nueva, apa yang sedang dilakukan Marché. | PPAP — главный продукт | Bestellen Sie a Firmenpräsentation กับข้อมูลข่าวสาร. |
-| tidak ada yang terjadi | отварзания | Letztes Jahr VDA 6.3 dan Thính phòng beziehung |
+| Kampas rem, UE | ECE R90 | Nomor persetujuan yang mencantumkan varian suku cadang Anda, tercetak di kotak |
+| Lampu, UE | Tanda E menurut R112 atau R148 | Persetujuan dengan nomor regulasi dan negara pemberi |
+| Lampu atau kaca keselamatan, China | CCC | Sertifikat dalam katalog CCC, berlaku mulai 2027 |
+| Lampu atau ban, AS | Sertifikasi mandiri FMVSS | Laporan uji plus tanda DOT atau AS yang diwajibkan |
+| Suku cadang apa pun, pasar mana pun | ISO 9001 or IATF 16949 | Entri basis data IATF yang menyebut lokasi produksi |
+| Suku cadang baru, pasar mana pun | PPAP atau artikel pertama | Submission warrant bertanda tangan plus laporan dimensi |
+| Pesanan ulang | Audit proses | Laporan audit VDA 6.3 terbaru atau audit pihak kedua |
 
 ### Lima pertanyaan yang mengakhiri sebagian besar argumen kepatuhan
 
@@ -209,80 +209,71 @@ Simpan folder kepatuhan per bagian: sertifikat, persetujuan, laporan pengujian, 
 
 ## Pertanyaan yang Sering Diajukan
 
-<details>
-<summary><strong>1. Apa perbedaan antara IATF 16949 dan ISO 9001?</strong></summary>
+<details><summary><strong>1. Apa perbedaan antara IATF 16949 dan ISO 9001?</strong></summary>
 
-ISO 9001 adalah standar manajemen mutu umum untuk industri apa pun. IATF 16949 mengembangkannya dengan persyaratan khusus otomotif. Tidak ada yang mensertifikasi suatu produk; keduanya menggambarkan bagaimana pabrik mengelola kualitas.
-
-</details>
-
-<details>
-<summary><strong>2. Apakah IATF 16949 wajib untuk suku cadang mobil purnajual?</strong></summary>
-
-Biasanya tidak. Hal ini secara efektif diwajibkan bagi pemasok Tingkat 1 hingga pembuat kendaraan. Untuk suku cadang purnajual murni bersifat sukarela, meskipun beberapa pembeli memerlukannya. Kontrak pelanggan dan manual pemasok memutuskan.
+ISO 9001 adalah standar manajemen mutu umum untuk industri apa pun. IATF 16949 dibuat berdasarkan persyaratan khusus otomotif. Tidak ada yang mensertifikasi produk; keduanya menjelaskan cara pabrik mengelola kualitas.
 
 </details>
 
-<details>
-<summary><strong>3. Apakah sertifikat IATF 16949 berarti suku cadangnya bagus?</strong></summary>
+<details><summary><strong>2. Apakah IATF 16949 wajib untuk suku cadang mobil purnajual?</strong></summary>
 
-Tidak. Ini berarti pabrik menjalankan sistem mutu otomotif yang terdokumentasi. Anda masih memerlukan bukti tingkat produk seperti ECE R90 untuk bantalan rem, laporan dimensi, atau PPAP untuk komponen tertentu.
+Biasanya tidak. Hal ini secara efektif diwajibkan bagi pemasok Tingkat 1 hingga pembuat kendaraan. Untuk suku cadang purnajual murni, hal ini bersifat sukarela, meskipun beberapa pembeli memerlukannya. Kontrak pelanggan dan manual pemasok menentukan.
 
 </details>
 
-<details>
-<summary><strong>4. Bagaimana cara memverifikasi sertifikat IATF 16949?</strong></summary>
+<details><summary><strong>3. Apakah dengan sertifikat IATF 16949 berarti suku cadangnya bagus?</strong></summary>
+
+Tidak. Artinya, pabrik menjalankan sistem mutu otomotif yang terdokumentasi. Anda masih memerlukan bukti tingkat produk seperti ECE R90 untuk bantalan rem, laporan dimensi, atau PPAP untuk suku cadang tertentu.
+
+</details>
+
+<details><summary><strong>4. Bagaimana cara memverifikasi sertifikat IATF 16949?</strong></summary>
 
 Gunakan Pemeriksaan Validitas Sertifikat IATF, konfirmasikan bahwa badan penerbit memiliki kontrak dengan IATF, dan periksa apakah cakupannya mencakup lokasi produksi sebenarnya. Sertifikat di kantor pusat tidak mencakup pabrik di kota lain.
 
 </details>
 
-<details>
-<summary><strong>5. Apa itu ECE R90 dan bagian mana yang memerlukannya?</strong></summary>
+<details><summary><strong>5. Apa itu ECE R90 dan suku cadang mana yang membutuhkannya?</strong></summary>
 
-ECE R90 adalah peraturan PBB untuk penggantian suku cadang gesekan rem yang dijual di Eropa. Pengujian membandingkan performa dengan suku cadang aslinya, termasuk performa dingin, sensitivitas kecepatan, pemudaran dan pemulihan, kompresibilitas, dan kekuatan geser.
-
-</details>
-
-<details>
-<summary><strong>6. Apa perbedaan antara ECE R90 dan E-mark?</strong></summary>
-
-R90 berlaku untuk bagian gesekan rem. Tanda E berdasarkan peraturan PBB berlaku untuk kategori lain seperti penerangan. Nomor peraturan itu penting; nilai untuk satu kategori tidak berpindah ke kategori lain.
+ECE R90 adalah peraturan PBB untuk suku cadang gesekan rem pengganti yang dijual di Eropa. Pengujian membandingkan kinerja dengan suku cadang asli, termasuk kinerja dingin, sensitivitas kecepatan, pemudaran dan pemulihan, kompresibilitas, dan kekuatan geser.
 
 </details>
 
-<details>
-<summary><strong>7. Apa yang berubah dengan sertifikasi CCC pada tahun 2026?</strong></summary>
+<details><summary><strong>6. Apa perbedaan antara ECE R90 dan E-mark?</strong></summary>
+
+R90 berlaku untuk bagian gesekan rem. Tanda E berdasarkan peraturan PBB berlaku untuk kategori lain seperti penerangan. Nomor peraturan itu penting; tanda untuk satu kategori tidak berpindah ke kategori lain.
+
+</details>
+
+<details><summary><strong>7. Apa yang berubah dengan sertifikasi CCC pada tahun 2026?</strong></summary>
 
 Pengumuman SAMR 57 memindahkan tujuh kategori suku cadang otomotif dari deklarasi mandiri ke sertifikasi pihak ketiga. Pendaftaran dibuka 1 Juli 2026, konversi jatuh tempo pada 31 Desember 2026, dan sertifikat serta tanda menjadi wajib pada 1 Januari 2027.
 
 </details>
 
-<details>
-<summary><strong>8. Apakah suku cadang mobil memerlukan persetujuan DOT di Amerika Serikat?</strong></summary>
+<details><summary><strong>8. Apakah suku cadang mobil memerlukan persetujuan DOT di Amerika Serikat?</strong></summary>
 
-AS umumnya menggunakan sertifikasi mandiri pabrikan terhadap FMVSS daripada sistem persetujuan tipe. Suku cadang dengan tanda E tidak secara otomatis mematuhi peraturan di AS. Tanyakan standar apa yang disertifikasi oleh pemasok.
+AS umumnya menggunakan sertifikasi mandiri pabrikan terhadap FMVSS daripada sistem persetujuan tipe. Suku cadang dengan tanda E tidak secara otomatis mematuhi standar di AS. Tanyakan standar apa yang disertifikasi oleh pemasok.
 
 </details>
 
-<details>
-<summary><strong>9. Sertifikasi apa yang harus saya minta pada pesanan purnajual pertama?</strong></summary>
+<details><summary><strong>9. Sertifikasi apa yang harus saya minta pada pesanan purnajual pertama?</strong></summary>
 
 Mulailah dengan aturan pasar untuk bagian tertentu. Mintalah IATF 16949 atau ISO 9001 sebagai sinyal sistem, sertifikat produk yang relevan untuk tujuan, dan contoh laporan pengujian. Verifikasi setiap dokumen sebelum pembayaran.
 
 </details>
 
 ## Sumber Daya Terkait
-- [Verifikasi Pemasok Suku Cadang Mobil Tiongkok Sebelum Pesanan Massal](https://pepveri.com/id/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) — pemeriksaan dokumen yang berada di samping sertifikasi.
+- [Verifikasi Pemasok Suku Cadang Mobil China Sebelum Pesanan Massal](https://pepveri.com/id/resources/auto-parts-sourcing-basics/china-auto-part-sourcing-guide/verify-auto-parts-suppliers-bulk-orders/) — pemeriksaan dokumen yang berada di samping sertifikasi.
 - [Audit Pabrik Virtual untuk Suku Cadang Mobil](https://pepveri.com/id/resources/sourcing-considerations/supplier-verification-factory-audit/virtual-factory-audit-auto-parts/) — konfirmasikan bahwa situs tersertifikasi adalah situs yang memproduksi pesanan Anda.
 - [Audit Kapasitas Pabrik Suku Cadang Mobil](https://pepveri.com/id/resources/sourcing-considerations/supplier-verification-factory-audit/factory-capacity-audit-auto-parts/) — hal yang tidak pernah tercakup dalam sertifikat.
 - [Strategi Daftar Vendor yang Disetujui untuk Pemasok Suku Cadang Mobil](https://pepveri.com/id/resources/sourcing-considerations/supplier-verification-factory-audit/approved-vendor-list-auto-parts-suppliers/) — melacak masa berlaku sertifikat sebagai KPI pemasok.
 - [Kemampuan Penelusuran Bahan Serat Karbon](https://pepveri.com/id/resources/sourcing-considerations/supplier-verification-factory-audit/carbon-fiber-material-traceability/) — bagaimana bukti dari banyak bagian dibuat.
 - [Tingkatan Kualitas Suku Cadang Mobil Aftermarket](https://pepveri.com/id/resources/auto-parts-sourcing-basics/auto-parts-terms/aftermarket-auto-parts-sourcing-china-quality-tiers/) — apa yang dinyatakan dalam status persetujuan tentang tingkatan yang Anda beli.
 - [OE, OEM, VIN, dan Suku Cadang Asli vs Purnajual](https://pepveri.com/id/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-oem-vin-genuine-aftermarket-parts-difference/) — mengapa "kualitas OEM" bukan merupakan klaim kepatuhan.
-- [Sumber Suku Cadang Mobil berdasarkan Nomor Suku Cadang OE](https://pepveri.com/id/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-part-number-sourcing-auto-parts-china/) — bukti pelengkap yang tidak dapat diberikan sertifikasi kepada Anda.
+- [Pengadaan Suku Cadang Mobil berdasarkan Nomor Suku Cadang OE](https://pepveri.com/id/resources/auto-parts-sourcing-basics/auto-parts-terms/oe-part-number-sourcing-auto-parts-china/) — bukti pelengkap yang tidak dapat diberikan sertifikasi kepada Anda.
 - [Klasifikasi HS, Bea & Biaya Tersembunyi untuk Suku Cadang Mobil Komposit Serat Karbon](https://pepveri.com/id/resources/sourcing-considerations/incoterms-landed-cost-payment/hs-code-carbon-fiber-auto-parts/) — sisi pabean dari file yang sama.
-- [Pengiriman Suku Cadang Mobil dari Tiongkok: Opsi Pengangkutan untuk Importir](https://pepveri.com/id/resources/sourcing-considerations/incoterms-landed-cost-payment/shipping-auto-parts-from-china/) — perpindahan yang bergantung pada kelengkapan dokumen.
+- [Pengiriman Suku Cadang Mobil dari China: Opsi Pengangkutan untuk Importir](https://pepveri.com/id/resources/sourcing-considerations/incoterms-landed-cost-payment/shipping-auto-parts-from-china/) — perpindahan yang bergantung pada kelengkapan dokumen.
 
 ## Periksa Dokumen Sebelum Anda Membayar
 
